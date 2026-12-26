@@ -155,15 +155,15 @@
     - taiping
     - crimea
     - rivolta-1857
-    - {quando: "1859", titolo: "Darwin e l’evoluzione"}
-    - {quando: "1859-1870", titolo: "L’unità d’Italia: Cavour, i Borbone, Francia e Inghilterra, il brigantaggio"}
+    - darwin
+    - unita-italia
     - circassi
-    - {quando: "1861-1865", titolo: "La guerra civile americana"}
+    - guerra-civile-usa
     - triplice-alleanza
-    - {quando: "1868", titolo: "Il Giappone Meiji"}
-    - {quando: "1864-1871", titolo: "Bismarck e l’unità tedesca"}
-    - {quando: "1871", titolo: "La Comune di Parigi"}
-    - {quando: "1873-1904", titolo: "La guerra di Aceh"}
+    - meiji
+    - unita-tedesca
+    - comune-parigi
+    - aceh
     - little-bighorn
     - {quando: "1878-1885", titolo: "La «conquista del deserto» in Argentina"}
     - {quando: "circa 1880-1910", titolo: "Lo sterminio dei selk’nam"}

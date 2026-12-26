@@ -1,0 +1,123 @@
+id: unita-tedesca
+titolo: "Bismarck e l’unità tedesca"
+inizio: 1864
+fine: 1871
+dataTesto: "1864-1871"
+periodoLocale: "Confederazione germanica, Prussia"
+luoghi:
+  - {nome: "Berlino", lat: 52.52, lon: 13.4}
+  - {nome: "Dybbøl", lat: 54.91, lon: 9.76}
+  - {nome: "Sadowa (Hradec Králové)", lat: 50.3, lon: 15.75}
+  - {nome: "Sedan", lat: 49.7, lon: 4.94}
+  - {nome: "Versailles", lat: 48.8, lon: 2.13}
+  - {nome: "Strasburgo", lat: 48.57, lon: 7.75}
+aree: [europa]
+temi: [guerre, diritti]
+inBreve: "Tre guerre in sette anni, ognuna preparata con cura perché sembri colpa dell’altro. Un ministro conservatore realizza il sogno dei liberali del 1848 senza chiedere loro il permesso. L’Impero tedesco nasce nella reggia dei re di Francia, durante l’assedio di Parigi. La vittoria è così completa da rendere quasi impossibile la pace."
+antefatti:
+  - {quando: "1848-1849", testo: "Il parlamento di Francoforte offre la corona al re di Prussia, che la rifiuta.", fonti: [clark], evento: rivoluzioni-1848}
+  - {quando: "1834-1862", testo: "Un’unione doganale e le ferrovie avvicinano gli Stati tedeschi senza l’Austria. Bismarck governa senza l’approvazione del parlamento e aumenta l’esercito.", fonti: [clark, sangue]}
+fatti:
+  - {testo: "Nel 1864 Prussia e Austria tolsero alla Danimarca Schleswig e Holstein. Circa 200.000 danesi finirono sotto la Prussia.", fonti: [praga, clark]}
+  - {testo: "Nel 1866 la Prussia sconfisse l’Austria a Sadowa in sette settimane. Annesse Hannover, Assia, Francoforte.", fonti: [praga, clark]}
+  - {testo: "Il 13 luglio 1870 Bismarck accorciò un telegramma del re da Ems, in modo che sembrasse un insulto. La Francia dichiarò guerra sei giorni dopo.", fonti: [ems, wawro]}
+  - {testo: "Il 18 gennaio 1871 Guglielmo I fu proclamato imperatore a Versailles. Morirono circa 180.000 soldati. Il vaiolo diffuso dalla guerra uccise centinaia di migliaia di civili in Europa.", fonti: [wawro, vaiolo1871]}
+  - {testo: "La Francia pagò cinque miliardi di franchi e perse l’Alsazia e parte della Lorena.", fonti: [francoforte]}
+potere:
+  rapporto: "L’esercito più moderno del continente contro avversari isolati uno per volta."
+  giustificazione: "Difendere l’onore e la nazione tedesca."
+  riscontro: "Bismarck stesso raccontò con orgoglio come aveva provocato i francesi. Anche Parigi cercava la guerra, e la dichiarò."
+  fonti: [ems, wawro]
+bilancio:
+  vantaggio: "La Prussia, l’industria tedesca, il prestigio dei militari."
+  danno: "I soldati, gli assediati di Parigi, danesi, polacchi e alsaziani inglobati, i paesi bruciati per rappresaglia."
+  prevale: "L’Impero tedesco, fino al 1918."
+  fonti: [francoforte, clark, bebel]
+prospettive:
+  - parte: "Bismarck e la Prussia"
+    ruolo: vincitore
+    sintesi: "Non con i discorsi si decidono le grandi questioni, ma con il ferro e il sangue."
+    racconto: "Lo disse nel 1862 a una commissione. Dopo il 1871 si dichiarò sazio e lavorò per la pace, con un sistema di alleanze. Introdusse le prime assicurazioni sociali e perseguitò cattolici e socialisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Prussia al comando, monarchia salva."
+      timori: "La rivoluzione, poi una coalizione di nemici."
+      convinzioni: "Il diritto segue la forza."
+    fonti: [sangue, ems]
+  - parte: "Patrioti e liberali tedeschi"
+    ruolo: vincitore
+    sintesi: "Che cosa abbiamo fatto per meritare la grazia di vivere questo?"
+    racconto: "Lo scrisse lo storico Sybel, vecchio liberale. Molti perdonarono a Bismarck il disprezzo per il parlamento. Avevano finalmente una patria."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità, commercio, orgoglio."
+      timori: "Tornare divisi."
+      convinzioni: "La nazione vale una rinuncia."
+    fonti: [sybel]
+  - parte: "Francia"
+    ruolo: sconfitto
+    sintesi: "Pensarci sempre, parlarne mai."
+    racconto: "È una frase di Gambetta sull’Alsazia. Il governo imperiale era entrato in guerra a cuor leggero, parole di un ministro. I prigionieri furono 400.000."
+    voce: diretta
+    motivi:
+      obiettivi: "Prestigio, poi la rivincita."
+      timori: "Essere una potenza di second’ordine."
+      convinzioni: "Alsaziani si diventa per scelta."
+    fonti: [gambetta, wawro]
+  - parte: "Alsaziani e lorenesi"
+    ruolo: vittima
+    sintesi: "Dichiariamo nullo un patto che dispone di noi senza il nostro consenso."
+    racconto: "I loro deputati lo lessero all’Assemblea francese nel 1871. Parlavano per lo più un dialetto tedesco e si sentivano francesi. Circa 130.000 o più scelsero di partire."
+    voce: diretta
+    motivi:
+      obiettivi: "Decidere a chi appartenere."
+      timori: "Cambiare divisa a ogni guerra."
+      convinzioni: "Una nazione è volontà."
+    fonti: [bordeaux]
+  - parte: "Oppositori tedeschi"
+    ruolo: osservatore
+    sintesi: "Non un uomo e non un soldo per la conquista."
+    racconto: "August Bebel e Wilhelm Liebknecht votarono contro l’annessione e furono condannati per alto tradimento. Marx previde che avrebbe gettato la Francia nelle braccia della Russia."
+    voce: diretta
+    interessi: "Fermarsi alla difesa. Pagarono con la prigione."
+    fonti: [bebel, marx]
+intreccio: "I popoli volevano uno Stato, e i principi una corona. Bismarck diede ai primi ciò che volevano, nella forma voluta dai secondi. Ogni guerra servì a unire i tedeschi contro qualcuno. Quando i nemici finirono, l’abitudine era rimasta."
+vociMancanti: "I franchi tiratori fucilati senza processo. I civili di Bazeilles e Strasburgo. I polacchi della Prussia, a cui fu tolta la lingua a scuola."
+valutazione:
+  consenso:
+    - {testo: "L’unità fu realizzata dall’alto, con guerre limitate e diplomazia.", fonti: [clark, wawro]}
+  contesi:
+    - {testo: "Se Bismarck seguisse un piano o cogliesse occasioni.", fonti: [clark]}
+    - {testo: "Se da qui partisse una via speciale verso il Novecento. Molti storici oggi ne dubitano.", fonti: [clark]}
+  miti:
+    - {mito: "La Francia fu ingannata da un telegramma falso.", realta: "Il testo fu accorciato, non inventato. Parigi aveva già chiesto più del necessario.", fonti: [ems, wawro]}
+certezza: {livello: alto, motivazione: "Archivi di tutte le potenze sono aperti."}
+conseguenze:
+  breve:
+    - {testo: "In Francia cade l’impero, nasce la repubblica e a Parigi esplode la Comune.", fonti: [wawro]}
+  lungo:
+    - {testo: "L’Alsazia-Lorena impedisce ogni riconciliazione fino al 1914.", fonti: [gambetta, marx]}
+    - {testo: "Sconfitte Austria e Francia, l’Italia ottiene Venezia e Roma.", fonti: [praga]}
+lettura:
+  testo:
+    - "La Germania sognata dai liberali doveva nascere da un voto. Nacque da un’incoronazione tra ufficiali, in casa del vinto. I presenti la ricordarono come il giorno più bello. Il vinto anche, a modo suo."
+    - "Marx, Bebel e i deputati alsaziani scrissero nel 1871 che cosa sarebbe successo. Non erano profeti. Avevano solo chiesto il parere di chi non era stato invitato nella sala degli specchi."
+  fonti: [ems, bordeaux, bebel, clark]
+collegati:
+  - {id: rivoluzioni-1848, nota: "Il tentativo parlamentare fallito."}
+  - {id: sette-anni, nota: "La Prussia di Federico II."}
+  - {id: unita-italia, nota: "Un’unificazione parallela e alleata."}
+  - {id: comune-parigi, nota: "La rivolta dopo l’assedio."}
+fonti:
+  - {id: sangue, tipo: primaria, citazione: "Otto von Bismarck, discorso alla commissione bilancio, 30 settembre 1862"}
+  - {id: ems, tipo: primaria, citazione: "Dispaccio di Ems, 13 luglio 1870, e Bismarck, Pensieri e ricordi, 1898", nota: "Ammissione del protagonista."}
+  - {id: praga, tipo: primaria, citazione: "Trattati di Vienna, 30 ottobre 1864, e di Praga, 23 agosto 1866"}
+  - {id: francoforte, tipo: primaria, citazione: "Trattato di Francoforte, 10 maggio 1871"}
+  - {id: sybel, tipo: primaria, citazione: "Heinrich von Sybel, lettera a H. Baumgarten, 27 gennaio 1871"}
+  - {id: gambetta, tipo: primaria, citazione: "Léon Gambetta, discorso di Saint-Quentin, 16 novembre 1871"}
+  - {id: bordeaux, tipo: primaria, citazione: "Protesta dei deputati di Alsazia e Lorena, Bordeaux, 1 marzo 1871"}
+  - {id: bebel, tipo: primaria, citazione: "August Bebel, discorsi al Reichstag, 1870-1871, e Aus meinem Leben, 1910-1914"}
+  - {id: marx, tipo: primaria, citazione: "Karl Marx, Secondo indirizzo sulla guerra franco-prussiana, 9 settembre 1870"}
+  - {id: vaiolo1871, tipo: secondaria, citazione: "M. Smallman-Raynor, A. D. Cliff, War Epidemics, 2004"}
+  - {id: clark, tipo: secondaria, citazione: "C. Clark, Iron Kingdom: The Rise and Downfall of Prussia, 2006"}
+  - {id: wawro, tipo: secondaria, citazione: "G. Wawro, The Franco-Prussian War, 2003"}

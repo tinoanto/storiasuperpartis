@@ -109,6 +109,8 @@ collegati:
   - {id: fame-irlandese, nota: "La stessa crisi agricola."}
   - {id: abolizione-schiavitu, nota: "La Francia la abolì in quei mesi."}
   - {id: suffragio, nota: "Le richieste delle donne, poi."}
+  - {id: unita-italia, nota: "L’unità italiana arrivata per altra via."}
+  - {id: unita-tedesca, nota: "L’unità tedesca fatta dai re."}
 fonti:
   - {id: manifesto, tipo: primaria, citazione: "Karl Marx, Friedrich Engels, Manifesto del partito comunista, febbraio 1848"}
   - {id: francia1848, tipo: primaria, citazione: "Decreti del governo provvisorio francese, febbraio-aprile 1848"}

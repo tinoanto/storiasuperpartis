@@ -1,0 +1,163 @@
+id: unita-italia
+titolo: "L’unità d’Italia"
+inizio: 1859
+fine: 1871
+dataTesto: "1859-1871"
+periodoLocale: "Risorgimento; Stati preunitari"
+luoghi:
+  - {nome: "Torino", lat: 45.07, lon: 7.69}
+  - {nome: "Plombières", lat: 47.97, lon: 6.46}
+  - {nome: "Marsala", lat: 37.8, lon: 12.44}
+  - {nome: "Napoli", lat: 40.85, lon: 14.27}
+  - {nome: "Pontelandolfo", lat: 41.29, lon: 14.69}
+  - {nome: "Roma", lat: 41.9, lon: 12.48}
+aree: [europa]
+temi: [guerre, diritti, economia]
+inBreve: "Un’idea di libertà, un piccolo regno ambizioso e due grandi potenze in gara tra loro. In undici anni l’Italia divisa diventa uno Stato. La Francia vuole un alleato e due province. L’Inghilterra vuole un paese amico nel Mediterraneo, che non sia né francese né borbonico. Nel Sud molti accolgono Garibaldi per la terra e non la ottengono. Segue una guerra di cui per un secolo si parlerà come di briganti."
+antefatti:
+  - {quando: "1815-1849", testo: "L’Austria domina la penisola. I Borbone di Napoli reprimono le rivolte del 1820, 1848 e 1849, e bombardano Messina.", fonti: [riall, dirienzo], evento: rivoluzioni-1848}
+  - {quando: "1838-1840", testo: "La Sicilia fornisce gran parte dello zolfo del mondo, comprato soprattutto dall’industria britannica. Ferdinando II ne affida la vendita a una società francese. Londra manda navi da guerra e sequestra bastimenti napoletani, finché il contratto è annullato.", fonti: [parlzolfo, dirienzo]}
+  - {quando: "1851-1856", testo: "Gladstone visita le carceri di Napoli e le chiama negazione di Dio. Cavour manda soldati in Crimea e ottiene un posto tra le potenze. Nel 1856 Londra e Parigi rompono i rapporti con Napoli.", fonti: [gladstone, dirienzo], evento: crimea}
+fatti:
+  - {testo: "Nel luglio 1858, a Plombières, Cavour e Napoleone III decisero in segreto di provocare una guerra con l’Austria. In cambio Parigi avrebbe avuto Savoia e Nizza.", fonti: [plombieres]}
+  - {testo: "Nel 1859, dopo Solferino, Napoleone III si fermò. Le insurrezioni del centro e l’appoggio diplomatico di Londra permisero al Piemonte di annettere Toscana ed Emilia.", fonti: [russell, riall]}
+  - {testo: "L’11 maggio 1860 Garibaldi sbarcò a Marsala con circa mille uomini. Nel porto c’erano due navi da guerra britanniche, a protezione dei commercianti di vino. Le navi borboniche tardarono a sparare.", fonti: [hansard, riall]}
+  - {testo: "In luglio Londra rifiutò la proposta francese di fermare Garibaldi allo stretto. In ottobre il ministro Russell approvò in un dispaccio pubblico l’intervento piemontese.", fonti: [russell]}
+  - {testo: "Dal 1861 al 1865 oltre 100.000 soldati combatterono nel Sud contro bande di contadini, ex soldati borbonici e criminali. I morti tra i cosiddetti briganti furono almeno 5.200 secondo Molfese, 8-9.000 o più secondo studi recenti.", fonti: [massari, molfese, ciconte]}
+  - {testo: "Il Veneto arrivò nel 1866 grazie alla vittoria prussiana, Roma nel 1870 dopo la sconfitta francese.", fonti: [riall]}
+potere:
+  rapporto: "Un regno di circa cinque milioni di abitanti, appoggiato a turno da Francia e Inghilterra. Contro, Stati isolati e poi contadini senza rappresentanza."
+  giustificazione: "L’Italia una e libera, chiesta dai plebisciti."
+  riscontro: "Il desiderio di unità era vero tra molti cittadini. I plebisciti si votarono in pubblico, quando tutto era deciso. Al primo parlamento votò meno del 2 per cento degli abitanti."
+  fonti: [plombieres, plebisciti, riall]
+bilancio:
+  vantaggio: "La monarchia sabauda, i grandi proprietari del Nord e del Sud, chi comprò le terre della Chiesa. L’Inghilterra, che vide nascere un rivale della Francia senza spendere un soldato."
+  danno: "I contadini meridionali. I soldati borbonici internati, i civili delle rappresaglie, i popoli di frontiera ceduti senza essere ascoltati davvero."
+  prevale: "Il Regno d’Italia, con un’unità politica e una frattura sociale."
+  fonti: [russell, massari, felice]
+prospettive:
+  - parte: "Cavour e il Piemonte"
+    ruolo: vincitore
+    sintesi: "Se facessimo per noi quel che facciamo per l’Italia, saremmo gran bricconi."
+    racconto: "La frase gli è attribuita. Nella lettera al re raccontò la ricerca del pretesto sulla carta geografica: doveva essere una guerra non rivoluzionaria e in apparenza non provocata. Conosceva Parigi e Londra meglio di Napoli."
+    voce: diretta
+    motivi:
+      obiettivi: "Un regno costituzionale nel Nord, poi tutta la penisola."
+      timori: "La repubblica di Mazzini più dell’Austria."
+      convinzioni: "Il progresso lo portano le classi moderate."
+    fonti: [plombieres, riall]
+  - parte: "Gran Bretagna"
+    ruolo: terzo
+    sintesi: "Un popolo che edifica la propria libertà, tra i voti dell’Europa."
+    racconto: "Così Russell nel 1860. Il governo simpatizzava davvero con i liberali. Ambasciatori e ministri scrivevano anche di equilibrio, di porti e di non lasciare il Mediterraneo alla Francia. A Bronte, in Sicilia, gli eredi di Nelson possedevano un ducato."
+    voce: diretta
+    motivi:
+      obiettivi: "Un’Italia forte abbastanza da contenere Parigi, e porti aperti."
+      timori: "Un’Italia satellite della Francia."
+      convinzioni: "La costituzione inglese è un modello."
+    fonti: [russell, gladstone, parlzolfo]
+  - parte: "Francia di Napoleone III"
+    ruolo: terzo
+    sintesi: "La Francia merita qualcosa in cambio."
+    racconto: "Voleva sostituire l’Austria, e non far nascere una grande potenza ai propri confini. Prese Nizza e la Savoia. Poi difese il papa a Roma per non perdere i cattolici francesi."
+    voce: diretta
+    motivi:
+      obiettivi: "Influenza, confini, gloria."
+      timori: "I propri cattolici, la Prussia sul Reno."
+      convinzioni: "I popoli hanno diritto a una nazione, se ci conviene."
+    fonti: [plombieres, riall]
+  - parte: "Garibaldi e i volontari"
+    ruolo: vincitore
+    sintesi: "Le potenze ci guardano, il popolo ci segue."
+    racconto: "Decretò in Sicilia la divisione delle terre comunali e la fine della tassa sul macinato. Ad agosto, a Bronte, i contadini si sollevarono e uccisero sedici persone. Bixio fece fucilare cinque uomini dopo un processo di poche ore."
+    voce: diretta
+    motivi:
+      obiettivi: "Italia unita, meglio se repubblicana."
+      timori: "La guerra civile con il Piemonte."
+      convinzioni: "Libertà per tutti i popoli."
+    fonti: [bixio, riall]
+  - parte: "Regno borbonico"
+    ruolo: sconfitto
+    sintesi: "Traditi da chi ci stava accanto."
+    racconto: "Francesco II, ventiquattro anni, scrisse da Gaeta di essere stato derubato del trono dal cugino, in piena pace e senza dichiarazione di guerra. Aveva concesso tardi una costituzione. Molti generali e ministri erano passati dall’altra parte, alcuni per convinzione, altri per denaro."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare un regno antico di sette secoli."
+      timori: "La rivoluzione e l’abbandono dell’Europa."
+      convinzioni: "Un re non vende i propri sudditi."
+    fonti: [francesco, dirienzo]
+  - parte: "Contadini del Sud e insorti"
+    ruolo: vittima
+    sintesi: "Ci avete tolto il re, e non ci avete dato la terra."
+    racconto: "L’inchiesta parlamentare di Massari riconobbe la causa: la miseria del bracciante. Il capo Carmine Crocco, ex soldato di Garibaldi, raccontò la propria vita in carcere. Le bande uccisero anche soldati prigionieri e paesani liberali. Roma e i Borbone in esilio mandavano denaro."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, vendetta, il ritorno del re."
+      timori: "La fucilazione, l’incendio del paese."
+      convinzioni: "Il re era lontano, i galantuomini vicini."
+    fonti: [crocco, massari, ciconte]
+  - parte: "Papa e cattolici"
+    ruolo: sconfitto
+    sintesi: "Non possiamo né dobbiamo riconciliarci."
+    racconto: "Pio IX perse uno Stato vecchio di mille anni. Scomunicò i responsabili e vietò ai cattolici di votare."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza della Chiesa."
+      timori: "Essere suddito di un re."
+      convinzioni: "Il potere temporale garantisce quello spirituale."
+    fonti: [pio]
+intreccio: "Senza i volontari e i patrioti l’unità non avrebbe avuto un motivo. Senza la gara tra Parigi e Londra non avrebbe avuto uno spazio. Cavour usò gli uni e le altre. Quando entrarono i contadini, con la loro richiesta, tutti gli altri si trovarono d’accordo."
+vociMancanti: "I tredici, o forse molti di più, uccisi a Pontelandolfo e Casalduni. Le brigantesse, fotografate morte. I soldati di leva piemontesi e lombardi, mandati a sparare in un paese di cui non capivano la lingua."
+valutazione:
+  consenso:
+    - {testo: "L’unità nacque da un movimento nazionale di minoranza, dalla politica piemontese e dal favore delle potenze insieme.", fonti: [riall, dirienzo]}
+    - {testo: "Il favore britannico fu determinante sul piano diplomatico e navale. Non ci sono prove che Londra abbia organizzato la spedizione.", fonti: [riall, dirienzo, hansard]}
+  contesi:
+    - {testo: "Quanto Londra avesse voluto la caduta dei Borbone. Di Rienzo vi legge una lunga ostilità nata anche dallo zolfo. Altri storici danno più peso alla debolezza interna del regno.", fonti: [dirienzo, riall]}
+    - {testo: "Quanti morirono nella repressione. Le cifre di centinaia di migliaia, diffuse in libri recenti, non hanno documenti. Quelle ufficiali sono incomplete.", fonti: [molfese, ciconte]}
+    - {testo: "A Pontelandolfo, il 14 agosto 1861, dopo l’uccisione di circa 45 soldati, il paese fu incendiato. I registri danno tredici morti, altri autori alcune centinaia o più.", fonti: [pontelandolfo, ciconte]}
+    - {testo: "Se nel 1861 il Sud fosse povero quanto il Nord o già più arretrato.", fonti: [daniele, felice]}
+  miti:
+    - {mito: "Mille eroi liberarono da soli il Sud.", realta: "Ricevettero rinforzi per oltre 20.000 uomini. L’esercito borbonico era diviso, molti siciliani già in rivolta, e le potenze avevano deciso di non fermarli.", fonti: [riall, hansard]}
+    - {mito: "Le navi inglesi sbarcarono Garibaldi a Marsala.", realta: "Non lo fecero, e i comandanti chiesero solo di risparmiare i depositi britannici. La loro presenza complicò il fuoco borbonico.", fonti: [hansard, riall]}
+    - {mito: "A Fenestrelle morirono migliaia di soldati borbonici.", realta: "I registri studiati da Barbero mostrano pochi decessi. L’internamento e l’umiliazione ci furono.", fonti: [barbero]}
+certezza: {livello: alto, motivazione: "Trattati, dispacci e inchieste sono pubblici. Incerti sono i morti della repressione e il peso degli aiuti segreti."}
+conseguenze:
+  breve:
+    - {testo: "La legge Pica, del 1863, sospende le garanzie nel Sud e autorizza tribunali militari e fucilazioni.", fonti: [pica]}
+    - {testo: "Leva obbligatoria e tasse sul macinato provocano rivolte, a Palermo nel 1866 e in Emilia nel 1869.", fonti: [riall]}
+  lungo:
+    - {testo: "Tra il 1876 e il 1915 emigrano circa 14 milioni di italiani, prima dal Nord e poi soprattutto dal Sud.", fonti: [felice]}
+    - {testo: "Il nuovo Stato cerca colonie in Eritrea, Etiopia e Libia.", fonti: [riall]}
+lettura:
+  testo:
+    - "Chi credette nell’Italia ci credette davvero, e molti ne morirono. Le potenze che la favorirono pensavano al Mediterraneo. Le due cose non si escludono, e si capisce meglio il risultato tenendole insieme."
+    - "A scuola si è studiato per un secolo il quadro di Teano. Il rapporto di Massari, che spiegava al parlamento la fame dei braccianti, fu discusso in seduta segreta. Anche i paesi bruciati erano Italia, da pochi mesi."
+  fonti: [plombieres, russell, massari, francesco, dirienzo, riall]
+collegati:
+  - {id: rivoluzioni-1848, nota: "La sconfitta da cui i moderati trassero la lezione."}
+  - {id: crimea, nota: "La guerra con cui Cavour entrò tra le potenze."}
+  - {id: adua, nota: "L’espansione coloniale del nuovo Stato."}
+  - {id: libia, nota: "Un’altra occupazione raccontata a lungo come benefica."}
+  - {id: unita-tedesca, nota: "L’altra unificazione, che portò Venezia e Roma all’Italia."}
+fonti:
+  - {id: plombieres, tipo: primaria, citazione: "Camillo di Cavour, lettera a Vittorio Emanuele II, 24 luglio 1858", nota: "Voce del protagonista, segreta allora."}
+  - {id: russell, tipo: primaria, citazione: "John Russell, dispacci a James Hudson, 31 agosto e 27 ottobre 1860"}
+  - {id: hansard, tipo: primaria, citazione: "Parlamento britannico, dibattiti sullo sbarco di Marsala, maggio-giugno 1860"}
+  - {id: gladstone, tipo: primaria, citazione: "William Gladstone, Due lettere al conte di Aberdeen, 1851"}
+  - {id: parlzolfo, tipo: primaria, citazione: "Parlamento britannico, carte sulla questione degli zolfi di Sicilia, 1840"}
+  - {id: francesco, tipo: primaria, citazione: "Francesco II di Borbone, proclama da Gaeta, 8 dicembre 1860"}
+  - {id: plebisciti, tipo: primaria, citazione: "Atti dei plebisciti di Napoli e Sicilia, 21 ottobre 1860"}
+  - {id: bixio, tipo: primaria, citazione: "Atti del processo di Bronte, agosto 1860", nota: "Riscoperti e studiati nel Novecento."}
+  - {id: massari, tipo: primaria, citazione: "Giuseppe Massari, relazione della commissione d’inchiesta sul brigantaggio, 1863", nota: "Voce dello Stato, critica sulle cause sociali."}
+  - {id: crocco, tipo: primaria, citazione: "Carmine Crocco, Come divenni brigante, 1903", nota: "Memorie dettate in carcere."}
+  - {id: pica, tipo: primaria, citazione: "Legge 15 agosto 1863, n. 1409, detta legge Pica"}
+  - {id: pio, tipo: primaria, citazione: "Pio IX, Sillabo, 1864, e disposizione Non expedit, 1868-1874"}
+  - {id: pontelandolfo, tipo: primaria, citazione: "Registri parrocchiali e comunali di Pontelandolfo e diario del bersagliere Carlo Margolfo, 1861"}
+  - {id: riall, tipo: secondaria, citazione: "L. Riall, Sicily and the Unification of Italy, 1998; Garibaldi, 2007", nota: "Storica irlandese."}
+  - {id: dirienzo, tipo: secondaria, citazione: "E. Di Rienzo, Il Regno delle Due Sicilie e le potenze europee, 1830-1861, 2012", nota: "Insiste sull’ostilità britannica."}
+  - {id: molfese, tipo: secondaria, citazione: "F. Molfese, Storia del brigantaggio dopo l’Unità, 1964"}
+  - {id: ciconte, tipo: secondaria, citazione: "E. Ciconte, La grande mattanza, 2018"}
+  - {id: barbero, tipo: secondaria, citazione: "A. Barbero, I prigionieri dei Savoia, 2012"}
+  - {id: daniele, tipo: secondaria, citazione: "V. Daniele, P. Malanima, Il divario Nord-Sud in Italia, 2011", nota: "Divario piccolo nel 1861."}
+  - {id: felice, tipo: secondaria, citazione: "E. Felice, Perché il Sud è rimasto indietro, 2013", nota: "Divario già presente."}

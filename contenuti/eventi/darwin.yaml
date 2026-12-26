@@ -1,0 +1,126 @@
+id: darwin
+titolo: "Darwin e l’evoluzione"
+inizio: 1859
+fine: 1871
+dataTesto: "1859-1871"
+periodoLocale: "scienze naturali, età vittoriana"
+luoghi:
+  - {nome: "Down House (Downe)", lat: 51.33, lon: 0.05}
+  - {nome: "Galápagos", lat: -0.75, lon: -90.3}
+  - {nome: "Ternate", lat: 0.79, lon: 127.37}
+  - {nome: "Oxford", lat: 51.75, lon: -1.25}
+aree: [europa, sud-america, asia-sudorientale]
+temi: [scienza, religioni]
+inBreve: "Un naturalista prudente tiene per vent’anni un’idea nel cassetto. Poi riceve una lettera dalle isole Molucche: un altro ha avuto la stessa idea. Le specie cambiano, e la natura seleziona senza volere niente. La biologia comincia di nuovo da lì. Altri useranno quelle parole per dire che i forti hanno ragione, cosa che la teoria non dice."
+antefatti:
+  - {quando: "IX-XVIII secolo", testo: "Studiosi come al-Jahiz descrivono la lotta tra animali. Buffon e altri si chiedono se le specie cambino.", fonti: [jahiz, browne]}
+  - {quando: "1809-1844", testo: "Lamarck propone una trasformazione delle specie. Mary Anning e altri trovano fossili di animali scomparsi.", fonti: [browne]}
+  - {quando: "1831-1836", testo: "Darwin viaggia sul Beagle. A Edimburgo aveva imparato a conservare gli animali da John Edmonstone, ex schiavo della Guyana.", fonti: [darwinauto, browne]}
+fatti:
+  - {testo: "Nel 1858 Alfred Russel Wallace scrisse a Darwin da Ternate una teoria quasi uguale alla sua. I due testi furono letti insieme a Londra il 1° luglio.", fonti: [wallace, browne]}
+  - {testo: "L’origine delle specie uscì il 24 novembre 1859.", fonti: [origine]}
+  - {testo: "Nel 1860, a Oxford, il vescovo Wilberforce e il biologo Huxley discussero in pubblico. Le parole esatte non furono registrate.", fonti: [wilberforce, browne]}
+  - {testo: "Nel 1871 Darwin applicò la teoria all’uomo e indicò l’Africa come probabile luogo d’origine.", fonti: [discendenza]}
+  - {testo: "Genetica, fossili e DNA hanno confermato la discendenza comune.", fonti: [nas]}
+potere:
+  rapporto: "Uno scienziato ricco e stimato, con accesso a riviste e società. Raccoglitori indigeni e donne lavoravano per la scienza senza comparire."
+  giustificazione: "Leggere i fatti senza ricorrere a miracoli."
+  riscontro: "La teoria resistette alle prove. L’uso politico fatto da altri no."
+  fonti: [origine, wallace, gould]
+bilancio:
+  vantaggio: "La medicina, l’agricoltura, chiunque studi la vita."
+  danno: "Le persone classificate come razze inferiori da chi si diceva darwinista."
+  prevale: "La teoria, tra gli scienziati, dopo circa ottant’anni di discussioni."
+  fonti: [gould, nas, bowler]
+prospettive:
+  - parte: "Charles Darwin"
+    ruolo: protagonista
+    sintesi: "È come confessare un omicidio."
+    racconto: "Lo scrisse a un amico nel 1844. Temeva di ferire la moglie Emma, credente. La morte della figlia Annie, a dieci anni, gli tolse ciò che restava della fede. Odiava la schiavitù. Nel 1871 scrisse anche pagine su razze selvagge destinate a sparire."
+    voce: diretta
+    motivi:
+      obiettivi: "Capire, senza scandali."
+      timori: "Avere torto, avere ragione."
+      convinzioni: "Le prove vengono prima."
+    fonti: [darwinlettere, discendenza]
+  - parte: "Alfred Russel Wallace"
+    ruolo: protagonista
+    sintesi: "Mi basta che la teoria porti il suo nome."
+    racconto: "Di famiglia modesta, si manteneva vendendo insetti. Il malese Ali raccolse per lui migliaia di esemplari. Non si lamentò mai del secondo posto. Era socialista e difese i diritti delle donne."
+    voce: diretta
+    motivi:
+      obiettivi: "Esplorare e capire."
+      timori: "La febbre, la povertà."
+      convinzioni: "La mente umana richiede una spiegazione ulteriore."
+    fonti: [wallace]
+  - parte: "Chiese"
+    ruolo: terzo
+    sintesi: "Che cosa resta della dignità dell’uomo?"
+    racconto: "Il vescovo Wilberforce fece anche obiezioni scientifiche serie. Altri religiosi, come Asa Gray, botanico, non videro contrasti. Nel 1996 Giovanni Paolo II disse che l’evoluzione è più che un’ipotesi. Movimenti creazionisti la rifiutano ancora."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere il senso della vita umana."
+      timori: "Una morale senza fondamento."
+      convinzioni: "Dio crea, anche attraverso il tempo."
+    fonti: [wilberforce, papa]
+  - parte: "Darwinisti sociali"
+    ruolo: responsabile
+    sintesi: "La sopravvivenza del più adatto."
+    racconto: "L’espressione è di Herbert Spencer. Con essa si giustificarono povertà, imperi e poi leggi per sterilizzare persone. Galton, cugino di Darwin, inventò la parola eugenetica."
+    voce: diretta
+    motivi:
+      obiettivi: "Presentare il potere come natura."
+      timori: "La degenerazione della razza."
+      convinzioni: "La società è una gara."
+    fonti: [spencer, gould]
+  - parte: "Chi fu misurato"
+    ruolo: vittima
+    sintesi: "Mi misuraste il cranio e scriveste che ero vicino alla scimmia."
+    racconto: "Musei e zoo umani esposero persone di popoli colonizzati. Saartjie Baartman era stata mostrata già prima di Darwin. Il razzismo scientifico è più antico della teoria e la usò."
+    voce: altrui
+    motivi:
+      obiettivi: "Essere visti come persone."
+      timori: "L’esibizione, anche dopo la morte."
+      convinzioni: "Siamo la stessa famiglia."
+    fonti: [gould]
+intreccio: "Le navi dell’impero portavano naturalisti, e i naturalisti portavano indietro domande. L’idea della lotta veniva in parte da Malthus, che scriveva sui poveri. Tornò alla società con il prestigio della scienza, e lì fece danni."
+vociMancanti: "Ali, John Edmonstone, i raccoglitori delle isole. Le donne che scrivevano a Darwin le proprie osservazioni, ammesse nelle note."
+valutazione:
+  consenso:
+    - {testo: "L’evoluzione per selezione naturale è uno dei fatti meglio dimostrati della scienza.", fonti: [nas, browne]}
+  contesi:
+    - {testo: "Quanto Darwin condividesse i pregiudizi del suo tempo. Credeva a una sola umanità, e la ordinava per gradi di civiltà.", fonti: [discendenza, gould]}
+    - {testo: "Quanto la teoria influì sull’eugenetica e sul nazismo. Molti storici indicano radici più larghe.", fonti: [bowler, gould]}
+  miti:
+    - {mito: "Darwin disse che l’uomo discende dalla scimmia.", realta: "Scrisse che uomini e scimmie hanno antenati comuni.", fonti: [discendenza]}
+    - {mito: "Vince il più forte.", realta: "Lascia più discendenti chi è adatto a un ambiente. Può essere il più piccolo, o quello che collabora.", fonti: [origine, bowler]}
+certezza: {livello: alto, motivazione: "Lettere, taccuini e pubblicazioni sono completi."}
+conseguenze:
+  breve:
+    - {testo: "Il libro è discusso in tutta Europa. In Italia De Filippi e altri lo difendono già nel 1864.", fonti: [browne]}
+  lungo:
+    - {testo: "Tra Ottocento e Novecento decine di paesi approvano leggi eugenetiche.", fonti: [gould]}
+    - {testo: "Darwin aveva ragione sull’Africa, come mostrano fossili e genetica.", fonti: [nas]}
+lettura:
+  testo:
+    - "La teoria dice come cambiano gli esseri viventi e non come dovrebbero comportarsi. Il salto dalla prima cosa alla seconda lo fecero uomini che avevano già deciso chi doveva vincere."
+    - "Tolse all’essere umano un posto a parte e gliene diede uno in una famiglia di quasi quattro miliardi di anni. Per alcuni fu un’offesa, per altri la parentela più grande che si potesse immaginare."
+  fonti: [origine, discendenza, wallace, gould]
+collegati:
+  - {id: homo-sapiens, nota: "L’origine africana che Darwin aveva previsto."}
+  - {id: galileo, nota: "Un’altra teoria che spostò l’uomo dal centro."}
+  - {id: tasmania, nota: "Un popolo di cui si parlò come di una specie destinata a sparire."}
+fonti:
+  - {id: origine, tipo: primaria, citazione: "Charles Darwin, On the Origin of Species, 1859"}
+  - {id: discendenza, tipo: primaria, citazione: "Charles Darwin, The Descent of Man, 1871"}
+  - {id: darwinauto, tipo: primaria, citazione: "Charles Darwin, Autobiografia, 1876"}
+  - {id: darwinlettere, tipo: primaria, citazione: "Charles Darwin, lettera a J. D. Hooker, 11 gennaio 1844, e corrispondenza"}
+  - {id: wallace, tipo: primaria, citazione: "Alfred Russel Wallace, On the Tendency of Varieties to Depart Indefinitely, 1858, e The Malay Archipelago, 1869"}
+  - {id: jahiz, tipo: primaria, citazione: "Al-Jahiz, Libro degli animali, IX secolo"}
+  - {id: wilberforce, tipo: primaria, citazione: "Samuel Wilberforce, recensione dell’Origine, Quarterly Review, luglio 1860"}
+  - {id: spencer, tipo: primaria, citazione: "Herbert Spencer, Principles of Biology, 1864"}
+  - {id: papa, tipo: primaria, citazione: "Giovanni Paolo II, messaggio alla Pontificia accademia delle scienze, 22 ottobre 1996"}
+  - {id: browne, tipo: secondaria, citazione: "J. Browne, Charles Darwin, 1995 e 2002"}
+  - {id: bowler, tipo: secondaria, citazione: "P. J. Bowler, Evolution: The History of an Idea, 1984"}
+  - {id: gould, tipo: secondaria, citazione: "S. J. Gould, The Mismeasure of Man, 1981, ed. 1996"}
+  - {id: nas, tipo: secondaria, citazione: "Accademia nazionale delle scienze degli Stati Uniti, Science, Evolution, and Creationism, 2008"}

@@ -109,6 +109,7 @@ collegati:
   - {id: little-bighorn, nota: "L’espansione verso ovest che seguì."}
   - {id: rivoluzione-francese, nota: "La rivoluzione che seguì in Francia."}
   - {id: sentiero-lacrime, nota: "Che cosa accadde ai popoli vicini cinquant’anni dopo."}
+  - {id: guerra-civile-usa, nota: "La guerra nata dalla schiavitù rimasta."}
 fonti:
   - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione d’indipendenza, 4 luglio 1776"}
   - {id: jefferson, tipo: primaria, citazione: "Thomas Jefferson, bozza della Dichiarazione, giugno 1776"}

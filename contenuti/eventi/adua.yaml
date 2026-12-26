@@ -88,6 +88,7 @@ collegati:
   - {id: haiti, nota: "Vittorie che smentirono l’idea della superiorità militare europea."}
   - {id: little-bighorn, nota: "Vincere una battaglia non sempre basta a vincere la guerra. Ad Adua bastò."}
   - {id: aksum, nota: "L’antico regno etiope."}
+  - {id: unita-italia, nota: "Lo Stato nato da poco cerca colonie."}
 fonti:
   - {id: uccialli, tipo: primaria, citazione: "Trattato di Uccialli, 2 maggio 1889, art. 17, testi italiano e amarico"}
   - {id: proclama, tipo: primaria, citazione: "Menelik II, proclama di mobilitazione, settembre 1895", nota: "Proclama attestato da studi etiopi; il testo circola in versioni e traduzioni diverse, qui non confrontate."}

@@ -2,7 +2,7 @@
 
 PWA in italiano che sintetizza le fonti storiche di tutte le parti, non solo dei vincitori, per far capire i motivi di ogni attore di un evento.
 
-**Stato:** prototipo con 172 eventi. Le sintesi sono scritte con l'AI, senza consultare per intero le opere citate.
+**Stato:** prototipo con 179 eventi. Le sintesi sono scritte con l'AI, senza consultare per intero le opere citate.
 
 ## Avvio
 

@@ -1,0 +1,119 @@
+id: guerra-civile-usa
+titolo: "La guerra civile americana"
+inizio: 1861
+fine: 1865
+dataTesto: "1861-1865"
+periodoLocale: "Stati Uniti e Confederazione"
+luoghi:
+  - {nome: "Charleston (Fort Sumter)", lat: 32.75, lon: -79.87}
+  - {nome: "Gettysburg", lat: 39.83, lon: -77.23}
+  - {nome: "Vicksburg", lat: 32.35, lon: -90.88}
+  - {nome: "Atlanta", lat: 33.75, lon: -84.39}
+  - {nome: "Mankato (Minnesota)", lat: 44.16, lon: -94}
+aree: [nord-america]
+temi: [guerre, diritti, economia]
+inBreve: "Undici Stati lasciano l’Unione per conservare la schiavitù. Il Nord combatte per tenerli dentro, e all’inizio dice di non voler toccare gli schiavi. Sono loro a cambiare la guerra, fuggendo a centinaia di migliaia. Muoiono circa 700.000 soldati. Quattro milioni di persone diventano libere, e scoprono presto che una legge non basta."
+antefatti:
+  - {quando: "1787-1850", testo: "La costituzione protegge la schiavitù. Il cotone ne moltiplica il valore, e anche banche e fabbriche del Nord ci guadagnano.", fonti: [mcpherson], evento: indipendenza-usa}
+  - {quando: "1850-1860", testo: "Una legge obbliga il Nord a restituire i fuggitivi. La Corte suprema dichiara che i neri non hanno diritti. John Brown tenta una rivolta. Lincoln, contrario a estendere la schiavitù, è eletto presidente.", fonti: [mcpherson, dredscott]}
+fatti:
+  - {testo: "Il 12 aprile 1861 i confederati bombardarono Fort Sumter.", fonti: [mcpherson]}
+  - {testo: "Le dichiarazioni di secessione del Mississippi e di altri Stati nominano la schiavitù come causa principale.", fonti: [secessione]}
+  - {testo: "Il 1° gennaio 1863 Lincoln dichiarò liberi gli schiavi nei territori ribelli. Circa 180.000 neri combatterono per l’Unione.", fonti: [proclama, douglass]}
+  - {testo: "Il conto tradizionale era di 620.000 soldati morti. J. David Hacker, dai censimenti, stima circa 750.000. Due su tre per malattia.", fonti: [hacker]}
+  - {testo: "Tra gli ex schiavi fuggiti nei campi morirono decine di migliaia di persone, forse molte di più, per fame e vaiolo.", fonti: [downs]}
+  - {testo: "Durante la guerra l’esercito impiccò 38 dakota a Mankato e uccise circa 150 cheyenne e arapaho a Sand Creek.", fonti: [sandcreek]}
+potere:
+  rapporto: "Il Nord aveva il doppio degli abitanti e quasi tutte le fabbriche. I padroni avevano potere assoluto su un terzo degli abitanti del Sud."
+  giustificazione: "Per il Sud, diritti degli Stati. Per il Nord, l’Unione."
+  riscontro: "Il Sud aveva chiesto un potere federale forte quando serviva a riprendere i fuggitivi."
+  fonti: [secessione, dredscott, mcpherson]
+bilancio:
+  vantaggio: "Gli schiavi liberati. L’industria e le ferrovie del Nord."
+  danno: "I soldati, gli ex schiavi morti nei campi, i civili della Georgia e della Virginia. I popoli nativi, che persero altre terre."
+  prevale: "L’Unione. Dopo il 1877, nel Sud, di nuovo i bianchi."
+  fonti: [hacker, downs, foner]
+prospettive:
+  - parte: "Schiavi e neri liberi"
+    ruolo: protagonista
+    sintesi: "Chi vuole essere libero deve colpire per primo."
+    racconto: "Frederick Douglass citò il verso e chiese armi. Harriet Tubman guidò un’incursione che liberò oltre 700 persone. Chi restava nelle piantagioni rallentava il lavoro e informava l’esercito."
+    voce: diretta
+    motivi:
+      obiettivi: "Libertà, terra, figli ritrovati."
+      timori: "La vendita, il ritorno dei padroni."
+      convinzioni: "Questa guerra è sulla schiavitù, anche se nessuno lo dice."
+    fonti: [douglass, freedmen]
+  - parte: "Confederati"
+    ruolo: sconfitto
+    sintesi: "La nostra pietra angolare è che il negro non è uguale al bianco."
+    racconto: "Lo disse il vicepresidente Stephens nel marzo 1861. La maggior parte dei soldati non possedeva schiavi. Molti combattevano per la casa, l’onore, la paura di una rivolta."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare un ordine sociale."
+      timori: "L’uguaglianza e la rovina."
+      convinzioni: "La schiavitù è naturale e cristiana."
+    fonti: [stephens, secessione]
+  - parte: "Lincoln e il Nord"
+    ruolo: vincitore
+    sintesi: "Se potessi salvare l’Unione senza liberare nessuno schiavo, lo farei."
+    racconto: "Lo scrisse nel 1862, quando il decreto era già pronto nel cassetto. Tre anni dopo parlò di una guerra mandata da Dio per il sangue tratto con la frusta. Nel 1863, a New York, bianchi poveri contrari alla leva linciarono dei neri."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare l’Unione, poi abolire."
+      timori: "Perdere gli Stati di confine."
+      convinzioni: "Una casa divisa non può reggersi."
+    fonti: [lincoln, mcpherson]
+  - parte: "Soldati e civili"
+    ruolo: vittima
+    sintesi: "La guerra è crudeltà, e non la si può abbellire."
+    racconto: "Lo scrisse il generale Sherman ai cittadini di Atlanta prima di farli sgomberare. In prigioni come Andersonville morirono 13.000 uomini. Le donne di Richmond assaltarono i forni per il pane."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Dissenteria, amputazioni."
+      convinzioni: "Ognuno prega lo stesso Dio."
+    fonti: [sherman, mcpherson]
+intreccio: "Un paese aveva scritto l’uguaglianza e praticato il contrario. Finché c’era terra nuova, il conflitto veniva spostato più a ovest. Quando si dovette decidere, il Sud preferì uscire. Gli schiavi, fuggendo, obbligarono tutti a dire di che cosa si trattava."
+vociMancanti: "Gli ex schiavi morti nei campi, sepolti senza nome. Le donne nere, lavandaie, spie, infermiere. I nativi, chiamati a combattere da entrambi e poi puniti."
+valutazione:
+  consenso:
+    - {testo: "La schiavitù fu la causa fondamentale della secessione.", fonti: [mcpherson, foner]}
+  contesi:
+    - {testo: "Quanti morirono, soprattutto tra i confederati e gli ex schiavi.", fonti: [hacker, downs]}
+    - {testo: "Quanto contarono Lincoln e quanto gli stessi schiavi nell’abolizione.", fonti: [mcpherson, foner]}
+  miti:
+    - {mito: "La guerra fu per i diritti degli Stati.", realta: "Gli atti di secessione dicono quale diritto: possedere schiavi.", fonti: [secessione]}
+    - {mito: "Migliaia di neri combatterono volontari per il Sud.", realta: "Furono portati come servi e lavoratori forzati. L’arruolamento fu autorizzato solo a tre settimane dalla fine.", fonti: [mcpherson]}
+certezza: {livello: alto, motivazione: "Documenti enormi da ogni parte. I totali dei morti sono stime statistiche."}
+conseguenze:
+  breve:
+    - {testo: "Tre emendamenti aboliscono la schiavitù e danno cittadinanza e voto agli uomini neri.", fonti: [emendamenti]}
+  lungo:
+    - {testo: "Dal 1877 terrore, leggi segregazioniste e lavoro dei detenuti annullano gran parte dei diritti.", fonti: [foner]}
+    - {testo: "Il cotone manca nel mondo. India ed Egitto ne coltivano di più, e si indebitano.", fonti: [mcpherson]}
+lettura:
+  testo:
+    - "Nessuno dei due governi entrò in guerra per liberare gli schiavi. Uno la fece per tenerli. È una differenza abbastanza grande da bastare a un giudizio."
+    - "I liberati chiedevano quaranta acri. A molti furono dati e poi tolti, per restituirli agli ex padroni. La pace tra bianchi fu fatta in fretta, e il conto lo pagarono gli altri per un secolo."
+  fonti: [secessione, stephens, douglass, freedmen, foner]
+collegati:
+  - {id: indipendenza-usa, nota: "La contraddizione rimasta dal 1787."}
+  - {id: abolizione-schiavitu, nota: "Le altre abolizioni del secolo."}
+  - {id: diritti-civili, nota: "I diritti promessi allora, un secolo dopo."}
+  - {id: little-bighorn, nota: "L’esercito, poi, contro le pianure."}
+fonti:
+  - {id: secessione, tipo: primaria, citazione: "Dichiarazioni delle cause di secessione di Carolina del Sud, Mississippi, Georgia e Texas, 1860-1861", nota: "Voce dei confederati."}
+  - {id: stephens, tipo: primaria, citazione: "Alexander Stephens, discorso della pietra angolare, 21 marzo 1861"}
+  - {id: lincoln, tipo: primaria, citazione: "Abraham Lincoln, lettera a Horace Greeley, 22 agosto 1862, e secondo discorso inaugurale, 4 marzo 1865"}
+  - {id: proclama, tipo: primaria, citazione: "Emancipation Proclamation, 1 gennaio 1863"}
+  - {id: douglass, tipo: primaria, citazione: "Frederick Douglass, Men of Color, to Arms!, 21 marzo 1863"}
+  - {id: freedmen, tipo: primaria, citazione: "Testimonianze di ex schiavi in I. Berlin et al. (a cura di), Freedom: A Documentary History of Emancipation, dal 1982"}
+  - {id: dredscott, tipo: primaria, citazione: "Corte suprema, Dred Scott contro Sandford, 6 marzo 1857"}
+  - {id: sherman, tipo: primaria, citazione: "William T. Sherman, lettera al sindaco di Atlanta, 12 settembre 1864"}
+  - {id: sandcreek, tipo: primaria, citazione: "Congresso, inchiesta sul massacro di Sand Creek, 1865"}
+  - {id: emendamenti, tipo: primaria, citazione: "XIII, XIV e XV emendamento, 1865-1870"}
+  - {id: mcpherson, tipo: secondaria, citazione: "J. M. McPherson, Battle Cry of Freedom, 1988"}
+  - {id: foner, tipo: secondaria, citazione: "E. Foner, Reconstruction, 1988"}
+  - {id: hacker, tipo: secondaria, citazione: "J. D. Hacker, «A Census-Based Count of the Civil War Dead», Civil War History 57, 2011"}
+  - {id: downs, tipo: secondaria, citazione: "J. Downs, Sick from Freedom, 2012"}

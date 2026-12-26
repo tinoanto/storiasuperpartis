@@ -99,6 +99,7 @@ collegati:
   - {id: haiti, nota: "La prima abolizione, conquistata con le armi."}
   - {id: rivoluzione-industriale, nota: "L’economia che cambiava nello stesso tempo."}
   - {id: diritti-civili, nota: "Che cosa mancò dopo la libertà."}
+  - {id: guerra-civile-usa, nota: "L’abolizione negli Stati Uniti."}
 fonti:
   - {id: legge1833, tipo: primaria, citazione: "Slavery Abolition Act, 28 agosto 1833"}
   - {id: sharpe, tipo: primaria, citazione: "Henry Bleby, Death Struggles of Slavery, 1853", nota: "Missionario, riporta le parole di Sharpe."}

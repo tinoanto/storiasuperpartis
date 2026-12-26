@@ -95,6 +95,7 @@ lettura:
 collegati:
   - {id: banda, nota: "L’inizio del dominio olandese."}
   - {id: indonesia-1965, nota: "Altri massacri nella stessa isola."}
+  - {id: aceh, nota: "L’ultima grande conquista olandese."}
 fonti:
   - {id: babad, tipo: primaria, citazione: "Diponegoro, Babad Diponegoro, 1831-1832", nota: "Autobiografia, scritta in esilio."}
   - {id: dekock, tipo: primaria, citazione: "H. M. de Kock, rapporti e diario, 1825-1830"}

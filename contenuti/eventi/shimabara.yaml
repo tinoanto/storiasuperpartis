@@ -96,6 +96,7 @@ collegati:
   - {id: corea-1592, nota: "La guerra finita quarant’anni prima."}
   - {id: samurai, nota: "Le origini del potere militare."}
   - {id: riforma, nota: "La divisione tra cristiani che spinse gli olandesi a sparare."}
+  - {id: meiji, nota: "La riapertura, due secoli dopo."}
 fonti:
   - {id: lettere, tipo: primaria, citazione: "Lettere degli assediati del castello di Hara, gennaio-febbraio 1638"}
   - {id: couckebacker, tipo: primaria, citazione: "Nicolaes Couckebacker, diario e lettere della base olandese di Hirado, 1637-1638", nota: "Osservatore esterno, poi parte in causa."}

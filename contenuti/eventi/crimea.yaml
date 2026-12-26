@@ -105,6 +105,7 @@ collegati:
   - {id: circassi, nota: "L’espulsione che seguì pochi anni dopo."}
   - {id: kazan-siberia, nota: "L’espansione russa tra i popoli musulmani."}
   - {id: costantinopoli-1453, nota: "L’impero che tutti volevano ereditare."}
+  - {id: unita-italia, nota: "Che cosa ne ricavò il Piemonte."}
 fonti:
   - {id: nesselrode, tipo: primaria, citazione: "Dispacci di G. H. Seymour sui colloqui con Nicola I, gennaio-febbraio 1853, e note di K. Nesselrode"}
   - {id: tolstoj, tipo: primaria, citazione: "Lev Tolstoj, Racconti di Sebastopoli, 1855-1856", nota: "Testimone, in forma letteraria."}

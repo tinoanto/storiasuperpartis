@@ -77,6 +77,7 @@ collegati:
   - {id: uscita-africa, nota: "Il viaggio di una parte dei discendenti."}
   - {id: strumenti-pietra, nota: "Le tecniche ereditate da specie precedenti."}
   - {id: apartheid, nota: "Un regime che divise le persone in razze."}
+  - {id: darwin, nota: "Chi per primo indicò l’Africa."}
 fonti:
   - {id: hublin, tipo: primaria, citazione: "J.-J. Hublin et al., «New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens», Nature 546, 2017", nota: "Pubblica i fossili."}
   - {id: vidal, tipo: primaria, citazione: "C. M. Vidal et al., «Age of the oldest known Homo sapiens from eastern Africa», Nature 601, 2022", nota: "Pubblica la nuova datazione."}

@@ -1,0 +1,106 @@
+id: aceh
+titolo: "La guerra di Aceh"
+inizio: 1873
+fine: 1914
+dataTesto: "1873-1914"
+periodoLocale: "sultanato di Aceh, Sumatra"
+luoghi:
+  - {nome: "Banda Aceh", lat: 5.55, lon: 95.32}
+  - {nome: "Kuta Reh (Gayo Lues)", lat: 3.95, lon: 97.35}
+  - {nome: "Lampadang", lat: 5.47, lon: 95.23}
+aree: [asia-sudorientale]
+temi: [guerre, colonialismo, religioni]
+inBreve: "Un sultanato antico, ricco di pepe, si trova sulla rotta del canale di Suez appena aperto. L’Olanda lo attacca dopo aver comprato il silenzio inglese con un trattato. Pensa a una campagna di settimane. Durerà quarant’anni. Gli ufficiali fanno fotografare i cadaveri di donne e bambini ai piedi dei suoi soldati, come un trofeo."
+antefatti:
+  - {quando: "XVI-XVIII secolo", testo: "Aceh combatte i portoghesi, commercia con gli ottomani e ha avuto quattro sultane regnanti.", fonti: [reid]}
+  - {quando: "1824-1871", testo: "Un trattato anglo-olandese garantisce l’indipendenza di Aceh. Nel 1871 un altro la cancella. In cambio Londra riceve i forti olandesi in Africa.", fonti: [sumatra, reid], evento: ashanti}
+fatti:
+  - {testo: "Nel marzo 1873 l’Olanda dichiarò guerra. La prima spedizione fallì, e il generale Köhler fu ucciso.", fonti: [dichiarazione, reid]}
+  - {testo: "Nel gennaio 1874 fu preso il palazzo. Il sultano morì di colera, portato dalle truppe. La guerriglia continuò.", fonti: [reid]}
+  - {testo: "Dal 1898 Van Heutsz, consigliato dallo studioso Snouck Hurgronje, usò colonne leggere per inseguire i capi religiosi.", fonti: [snouck, reid]}
+  - {testo: "Il 14 giugno 1904, a Kuta Reh, le truppe di Van Daalen uccisero 561 persone: 313 uomini, 189 donne e 59 bambini, secondo il loro stesso rapporto.", fonti: [kempees]}
+  - {testo: "Le stime dei morti di Aceh vanno da 60.000 a oltre 100.000, su circa mezzo milione di abitanti, in gran parte per malattie e fame.", fonti: [reid, kreike]}
+potere:
+  rapporto: "Uno Stato coloniale con artiglieria e soldati reclutati a Giava e nelle Molucche, contro un paese grande come una provincia."
+  giustificazione: "Fermare la pirateria e la tratta. Impedire l’arrivo di altre potenze."
+  riscontro: "Il timore era che Aceh trattasse con americani e italiani. La pirateria era un problema minore."
+  fonti: [dichiarazione, reid]
+bilancio:
+  vantaggio: "Le compagnie del petrolio e del tabacco, lo Stato olandese. I nobili di Aceh che si sottomisero."
+  danno: "La popolazione di Aceh e dei Gayo. I lavoratori forzati giavanesi al seguito, morti a migliaia."
+  prevale: "L’Olanda, senza mai sentirsi al sicuro."
+  fonti: [kreike, reid, multatuli]
+prospettive:
+  - parte: "Combattenti di Aceh"
+    ruolo: sconfitto
+    sintesi: "Meglio morire che vivere sotto gli infedeli."
+    racconto: "Il poema Hikayat Prang Sabi prometteva il paradiso ai caduti. Era vietato possederne una copia. Cut Nyak Dhien combatté per anni dopo la morte del marito, e quasi cieca fu tradita da un compagno impietosito."
+    voce: altrui
+    motivi:
+      obiettivi: "Indipendenza, fede."
+      timori: "L’esilio, la vergogna."
+      convinzioni: "La guerra è un dovere religioso."
+    fonti: [hikayat, reid]
+  - parte: "Governo e ufficiali olandesi"
+    ruolo: responsabile
+    sintesi: "Le nostre truppe hanno fatto il loro dovere."
+    racconto: "Così nei rapporti. Il tenente Kempees pubblicò le foto dei villaggi conquistati in un libro celebrativo. In patria Van Heutsz ebbe monumenti."
+    voce: diretta
+    motivi:
+      obiettivi: "Completare l’arcipelago, vendicare le sconfitte."
+      timori: "Una potenza rivale a Sumatra."
+      convinzioni: "Portiamo ordine e pace."
+    fonti: [kempees, dichiarazione]
+  - parte: "Snouck Hurgronje"
+    ruolo: terzo
+    sintesi: "Colpite i religiosi e trattate con i nobili."
+    racconto: "Islamista di fama, aveva vissuto alla Mecca fingendosi convertito, o convertendosi. Il suo sapere guidò la guerra. Poi criticò le stragi di Van Daalen."
+    voce: diretta
+    motivi:
+      obiettivi: "Un governo coloniale efficace."
+      timori: "Una guerra senza strategia."
+      convinzioni: "Conoscere serve a governare."
+    fonti: [snouck]
+  - parte: "Critici in Olanda"
+    ruolo: osservatore
+    sintesi: "Sono fatti che gridano al cielo."
+    racconto: "In parlamento qualcuno paragonò le truppe agli unni. Già nel 1872 Multatuli aveva scritto al re che la guerra era cercata con pretesti. Un ufficiale, Wekker, descrisse in forma anonima le esecuzioni."
+    voce: diretta
+    interessi: "Fermare la vergogna, o almeno il costo."
+    fonti: [multatuli, wekker]
+intreccio: "Il canale di Suez cambiò il valore di uno stretto. Due potenze si scambiarono territori africani e asiatici come figurine. L’Olanda, umiliata dalla prima sconfitta, non poté più tornare indietro senza sembrare piccola."
+vociMancanti: "I 59 bambini di Kuta Reh, e il solo sopravvissuto seduto accanto ai corpi nella fotografia. I soldati giavanesi e ambonesi, mandati da un popolo sottomesso a sottometterne un altro."
+valutazione:
+  consenso:
+    - {testo: "Fu la guerra coloniale più lunga e costosa dell’Olanda, con uccisioni di massa di civili.", fonti: [reid, kreike]}
+  contesi:
+    - {testo: "Quanti morirono.", fonti: [reid, kreike]}
+    - {testo: "Se si possa parlare di genocidio. Kreike parla di genocidio indiretto, per la distruzione dei villaggi. Altri di guerra di sterminio locale.", fonti: [kreike, reid]}
+  miti:
+    - {mito: "La guerra finì nel 1904.", realta: "L’Olanda lo dichiarò. Attacchi e ribellioni continuarono fino all’arrivo dei giapponesi, nel 1942.", fonti: [reid]}
+certezza: {livello: alto, motivazione: "I crimini sono documentati e fotografati dagli autori. Il numero complessivo è stimato."}
+conseguenze:
+  breve:
+    - {testo: "Aceh è governata con i militari. La Shell comincia a estrarre petrolio.", fonti: [reid]}
+  lungo:
+    - {testo: "Gli abitanti di Aceh sostengono l’Indonesia nel 1945, poi si ribellano anche a Giacarta. La pace arriva nel 2005, dopo lo tsunami.", fonti: [helsinki]}
+lettura:
+  testo:
+    - "Quelle fotografie furono fatte per vantarsene. Nessuno le aveva rubate. Oggi si guardano nello stesso libro, stampate con la stessa cura, e dicono il contrario di ciò che volevano dire."
+    - "Nel trattato del 1871 Aceh vale quanto alcuni forti in Ghana. Ad Aceh e a Elmina si combatté negli stessi mesi. È difficile trovare una pagina che spieghi più in breve che cosa fosse un impero."
+  fonti: [kempees, hikayat, sumatra, reid]
+collegati:
+  - {id: giava-1825, nota: "La precedente grande guerra olandese nell’arcipelago."}
+  - {id: ashanti, nota: "L’altra metà dello scambio tra Olanda e Gran Bretagna."}
+  - {id: banda, nota: "L’inizio della conquista delle isole."}
+fonti:
+  - {id: sumatra, tipo: primaria, citazione: "Trattato di Sumatra tra Gran Bretagna e Paesi Bassi, 2 novembre 1871"}
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione di guerra dei Paesi Bassi ad Aceh, 26 marzo 1873"}
+  - {id: hikayat, tipo: primaria, citazione: "Hikayat Prang Sabi, poema, circa 1881, attribuito a Teungku Chik Pante Kulu", nota: "Voce di Aceh."}
+  - {id: snouck, tipo: primaria, citazione: "C. Snouck Hurgronje, De Atjèhers, 1893-1894, e pareri al governo"}
+  - {id: kempees, tipo: primaria, citazione: "J. C. J. Kempees, De tocht van Overste van Daalen door de Gajō-, Alas- en Bataklanden, 1905", nota: "Ammissione degli autori, con fotografie."}
+  - {id: multatuli, tipo: primaria, citazione: "Multatuli, lettera aperta al re, 1872"}
+  - {id: wekker, tipo: primaria, citazione: "W. A. van Oorschot (Wekker), Hoe beschaafd Nederland in de twintigste eeuw vrede en orde schept op Atjeh, 1907"}
+  - {id: helsinki, tipo: primaria, citazione: "Memorandum d’intesa tra Indonesia e Movimento per Aceh libero, Helsinki, 15 agosto 2005"}
+  - {id: reid, tipo: secondaria, citazione: "A. Reid, The Contest for North Sumatra, 1969; An Indonesian Frontier, 2005"}
+  - {id: kreike, tipo: secondaria, citazione: "E. Kreike, «Genocide in the Kampongs?», Journal of Genocide Research 14, 2012"}

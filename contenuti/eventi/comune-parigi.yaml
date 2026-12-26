@@ -1,0 +1,112 @@
+id: comune-parigi
+titolo: "La Comune di Parigi"
+inizio: 1871
+fine: 1871
+dataTesto: "18 marzo - 28 maggio 1871"
+periodoLocale: "Terza Repubblica francese"
+luoghi:
+  - {nome: "Parigi", lat: 48.86, lon: 2.35}
+  - {nome: "Versailles", lat: 48.8, lon: 2.13}
+  - {nome: "Nuova Caledonia", lat: -22.27, lon: 166.45}
+aree: [europa, oceania]
+temi: [diritti, guerre, economia]
+inBreve: "Dopo un assedio in cui si sono mangiati i topi, Parigi rifiuta di consegnare i cannoni e si governa da sola. Per settantadue giorni operai e artigiani decidono di scuole, affitti, lavoro notturno. Poi l’esercito rientra e fucila migliaia di prigionieri in una settimana. I vinti diventeranno una leggenda, i vincitori costruiranno una basilica."
+antefatti:
+  - {quando: "1870-1871", testo: "La Prussia assedia Parigi per quattro mesi. La città, ridotta alla fame, vuole combattere ancora. Il governo firma la pace.", fonti: [goncourt, tombs1999], evento: unita-tedesca}
+  - {quando: "febbraio-marzo 1871", testo: "Un’assemblea in maggioranza monarchica, eletta dalle campagne, cancella la sospensione di affitti e debiti e sceglie Versailles come sede.", fonti: [tombs1999]}
+fatti:
+  - {testo: "Il 18 marzo i soldati mandati a prendere i cannoni di Montmartre fraternizzarono con la folla. Due generali furono uccisi.", fonti: [michel, tombs1999]}
+  - {testo: "Il 28 marzo fu proclamata la Comune, eletta da circa 230.000 cittadini. Separò Chiesa e Stato e affidò officine abbandonate ai lavoratori.", fonti: [decreti]}
+  - {testo: "Dal 21 al 28 maggio l’esercito riprese la città. Fucilò prigionieri a gruppi, anche nei giardini.", fonti: [macmahon, lissagaray]}
+  - {testo: "Le stime dei comunardi uccisi andavano da 17.000 a oltre 20.000. Robert Tombs, dai registri dei cimiteri, indica tra 5.700 e 7.400.", fonti: [tombs2012, macmahon]}
+  - {testo: "I comunardi fucilarono circa cento ostaggi, tra cui l’arcivescovo Darboy, e incendiarono le Tuileries e altri palazzi.", fonti: [tombs1999, lissagaray]}
+  - {testo: "Oltre 40.000 persone furono arrestate, e più di 4.000 deportate in Nuova Caledonia.", fonti: [tombs1999]}
+potere:
+  rapporto: "Una milizia cittadina male organizzata contro 130.000 soldati, molti appena liberati dai prussiani per questo."
+  giustificazione: "Salvare la civiltà dalla barbarie rossa."
+  riscontro: "La maggior parte delle fucilazioni avvenne dopo la resa e senza processo."
+  fonti: [macmahon, tombs2012]
+bilancio:
+  vantaggio: "I conservatori, e la repubblica moderata che rassicurò le campagne."
+  danno: "Gli operai di Parigi, soprattutto degli arrondissement orientali."
+  prevale: "Il governo di Thiers."
+  fonti: [tombs1999, lissagaray]
+prospettive:
+  - parte: "I comunardi"
+    ruolo: sconfitto
+    sintesi: "Vogliamo una repubblica che sia anche del pane."
+    racconto: "Louise Michel, maestra, combatté sulle barricate e al processo chiese la morte: se mi lasciate vivere, non smetterò di gridare vendetta. In Nuova Caledonia insegnò ai kanak e ne difese la rivolta."
+    voce: diretta
+    motivi:
+      obiettivi: "Autogoverno, lavoro, scuola laica."
+      timori: "Un re, i prussiani, la fame."
+      convinzioni: "Il popolo può governarsi."
+    fonti: [michel, decreti]
+  - parte: "Thiers e Versailles"
+    ruolo: vincitore
+    sintesi: "L’espiazione sarà completa."
+    racconto: "Thiers lo annunciò ai prefetti. Molti deputati di provincia pensavano davvero che Parigi volesse imporre a tutta la Francia la propria rivoluzione, per la quarta volta in ottant’anni."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, pace, credito per pagare i prussiani."
+      timori: "Il ritorno del 1793."
+      convinzioni: "Il voto delle campagne vale quanto le barricate."
+    fonti: [thiers]
+  - parte: "Donne di Parigi"
+    ruolo: sconfitto
+    sintesi: "Noi non chiediamo la pace, ma la guerra a oltranza."
+    racconto: "L’Unione delle donne di Élisabeth Dmitrieff organizzò cooperative e chiese parità di salario. La stampa inventò le petroliere, incendiarie urlanti, per lo più innocenti."
+    voce: diretta
+    motivi:
+      obiettivi: "Lavoro, divorzio, istruzione."
+      timori: "La fucilazione al primo secchio d’acqua."
+      convinzioni: "Nessuna uguaglianza senza le donne."
+    fonti: [donne, michel]
+  - parte: "Borghesi e cattolici"
+    ruolo: terzo
+    sintesi: "È un salasso, e tale salasso rinvia di una generazione la nuova rivoluzione."
+    racconto: "Lo annotò Edmond de Goncourt, freddamente. Altri parigini moderati cercarono invano di mediare, e molti nascosero i vicini."
+    voce: diretta
+    motivi:
+      obiettivi: "Riaprire i negozi."
+      timori: "Il fuoco."
+      convinzioni: "La proprietà e la fede."
+    fonti: [goncourt]
+intreccio: "Una guerra perduta, quattro mesi di fame e un’assemblea eletta altrove divisero due France che non si conoscevano. Ognuna vedeva nell’altra la rovina. I prussiani guardavano dalle colline."
+vociMancanti: "I fucilati senza nome. I kanak della Nuova Caledonia, che videro arrivare i deportati e persero altra terra. I soldati di campagna, convinti di combattere contro dei banditi."
+valutazione:
+  consenso:
+    - {testo: "La repressione fu la più sanguinosa in una città dell’Europa occidentale nell’Ottocento.", fonti: [tombs1999, merriman]}
+  contesi:
+    - {testo: "Quanti furono uccisi. La revisione di Tombs ha riaperto un dibattito ancora in corso.", fonti: [tombs2012, merriman]}
+    - {testo: "Se fu il primo governo operaio, come disse Marx, o una rivolta patriottica e cittadina.", fonti: [marx, tombs1999]}
+  miti:
+    - {mito: "Le petroliere incendiarono Parigi.", realta: "Nessuna donna fu condannata su prove certe per gli incendi.", fonti: [donne, tombs1999]}
+certezza: {livello: alto, motivazione: "Processi, decreti e giornali sono abbondanti. Le uccisioni sommarie non furono registrate."}
+conseguenze:
+  breve:
+    - {testo: "Il movimento operaio francese resta senza capi per un decennio.", fonti: [lissagaray]}
+  lungo:
+    - {testo: "Marx e poi Lenin ne fanno un modello, e una lezione su come non perdere.", fonti: [marx]}
+    - {testo: "Il Sacro Cuore di Montmartre è costruito dove tutto era cominciato, per voto di espiazione.", fonti: [merriman]}
+lettura:
+  testo:
+    - "La Comune uccise ostaggi innocenti, un vescovo tra loro. L’esercito uccise in una settimana decine di volte tanto. Nessuno dei due fatti si annulla con l’altro, e la proporzione resta."
+    - "I decreti dei settantadue giorni parlano di fornai che non lavorino la notte, di pegni da restituire, di orfani. Lette oggi, sembrano le richieste meno pericolose del mondo."
+  fonti: [decreti, michel, goncourt, tombs2012]
+collegati:
+  - {id: unita-tedesca, nota: "La guerra da cui nacque."}
+  - {id: rivoluzioni-1848, nota: "Le giornate di giugno, a Parigi."}
+  - {id: rivoluzione-francese, nota: "Il ricordo che divideva le due parti."}
+fonti:
+  - {id: decreti, tipo: primaria, citazione: "Journal officiel de la Commune, marzo-maggio 1871"}
+  - {id: michel, tipo: primaria, citazione: "Louise Michel, Mémoires, 1886, e atti del processo, dicembre 1871"}
+  - {id: donne, tipo: primaria, citazione: "Union des femmes pour la défense de Paris, appelli, aprile-maggio 1871"}
+  - {id: thiers, tipo: primaria, citazione: "Adolphe Thiers, discorsi e telegrammi ai prefetti, maggio 1871"}
+  - {id: macmahon, tipo: primaria, citazione: "Maresciallo MacMahon e generale Appert, rapporti e testimonianze sulle operazioni, 1871-1875", nota: "Voce dell’esercito, ammette 17.000 morti."}
+  - {id: goncourt, tipo: primaria, citazione: "Edmond de Goncourt, Journal, 1870-1871"}
+  - {id: lissagaray, tipo: primaria, citazione: "P.-O. Lissagaray, Histoire de la Commune de 1871, 1876", nota: "Comunardo."}
+  - {id: marx, tipo: primaria, citazione: "Karl Marx, La guerra civile in Francia, 1871"}
+  - {id: tombs1999, tipo: secondaria, citazione: "R. Tombs, The Paris Commune, 1871, 1999"}
+  - {id: tombs2012, tipo: secondaria, citazione: "R. Tombs, «How Bloody Was La Semaine Sanglante of 1871? A Revision», Historical Journal 55, 2012"}
+  - {id: merriman, tipo: secondaria, citazione: "J. Merriman, Massacre: The Life and Death of the Paris Commune, 2014", nota: "Accetta cifre più alte."}

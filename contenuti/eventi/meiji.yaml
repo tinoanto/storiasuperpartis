@@ -1,0 +1,124 @@
+id: meiji
+titolo: "Il Giappone Meiji"
+inizio: 1868
+fine: 1912
+dataTesto: "1868-1912"
+periodoLocale: "restaurazione Meiji"
+luoghi:
+  - {nome: "Edo / Tokyo", lat: 35.68, lon: 139.76}
+  - {nome: "Kagoshima", lat: 31.6, lon: 130.56}
+  - {nome: "Sapporo (Hokkaido)", lat: 43.06, lon: 141.35}
+  - {nome: "Naha (Okinawa)", lat: 26.21, lon: 127.68}
+aree: [asia-orientale]
+temi: [economia, diritti, colonialismo]
+inBreve: "Navi da guerra americane aprono il Giappone sotto minaccia. Quindici anni dopo un gruppo di samurai abbatte lo shogun in nome di un imperatore ragazzo, e in una generazione costruisce fabbriche, scuole ed esercito. Lo fa per non diventare una colonia. Ci riesce, e subito comincia ad averne. Pagano contadini, ragazze delle filande, ainu e abitanti delle Ryukyu."
+antefatti:
+  - {quando: "1639-1853", testo: "Il Giappone limita i contatti con l’Occidente. L’istruzione e i commerci interni sono però sviluppati.", fonti: [gordon], evento: shimabara}
+  - {quando: "1853-1858", testo: "Il commodoro Perry arriva con navi a vapore. Seguono trattati ineguali, dazi bassi e stranieri fuori dalla legge giapponese. L’esempio della Cina spaventa.", fonti: [perry, gordon], evento: guerra-oppio}
+fatti:
+  - {testo: "Nel gennaio 1868 i domini di Satsuma e Chōshū proclamarono il ritorno del potere all’imperatore. Una guerra civile fece circa 8.000 morti.", fonti: [giuramento, gordon]}
+  - {testo: "Tra il 1871 e il 1873 furono aboliti i domini e i privilegi di casta, e introdotte scuola, leva e tassa sulla terra.", fonti: [gordon, sangue]}
+  - {testo: "Nel 1869 il governo occupò Hokkaido, terra degli ainu, e vietò lingua, caccia e tatuaggi. Nel 1879 annesse il regno delle Ryukyu.", fonti: [chiri, siddle]}
+  - {testo: "Nel 1877 l’ultima rivolta dei samurai, guidata da Saigō Takamori, fu schiacciata da un esercito di contadini.", fonti: [gordon]}
+  - {testo: "Nel 1889 arrivò la prima costituzione dell’Asia orientale. Votava l’1 per cento.", fonti: [costituzione]}
+  - {testo: "Il Giappone sconfisse la Cina nel 1895 e la Russia nel 1905. Prese Taiwan e poi la Corea.", fonti: [gordon]}
+potere:
+  rapporto: "Prima un paese minacciato da potenze più forti. Poi una potenza sopra i vicini più deboli."
+  giustificazione: "Paese ricco, esercito forte."
+  riscontro: "La minaccia occidentale era reale. Ainu, Ryukyu e coreani non minacciavano nessuno."
+  fonti: [perry, fukuzawa, siddle]
+bilancio:
+  vantaggio: "I nuovi dirigenti, le grandi famiglie d’affari, nel tempo gran parte dei giapponesi istruiti."
+  danno: "I contadini, le operaie tessili, i samurai poveri, gli ainu, i popoli conquistati."
+  prevale: "Il Giappone imperiale, fino al 1945."
+  fonti: [gordon, nomugi, siddle]
+prospettive:
+  - parte: "I dirigenti Meiji"
+    ruolo: vincitore
+    sintesi: "Il sapere sarà cercato in tutto il mondo."
+    racconto: "Lo dice il Giuramento del 1868. Metà del governo partì per diciotto mesi a studiare America ed Europa. Tornò convinta che senza industria si veniva mangiati."
+    voce: diretta
+    motivi:
+      obiettivi: "Parità con l’Occidente."
+      timori: "Finire come Cina e India."
+      convinzioni: "L’imperatore unisce il popolo."
+    fonti: [giuramento, iwakura]
+  - parte: "Contadini"
+    ruolo: terzo
+    sintesi: "Una tassa di sangue."
+    racconto: "Così il decreto chiamava la leva con un’espressione francese. In alcuni villaggi si credette che volessero davvero il sangue, e scoppiarono rivolte. A Chichibu nel 1884 migliaia chiesero la cancellazione dei debiti."
+    voce: diretta
+    motivi:
+      obiettivi: "Meno tasse, tenere i figli."
+      timori: "Usurai e caserma."
+      convinzioni: "Il nuovo mondo chiede più del vecchio."
+    fonti: [sangue, chichibu]
+  - parte: "Ragazze delle filande"
+    ruolo: vittima
+    sintesi: "Lavorare in fabbrica è lavorare in prigione, mancano solo le catene."
+    racconto: "È il verso di una loro canzone. Molte avevano dodici o tredici anni, vendute con un contratto firmato dal padre. La seta pagò le navi da guerra. Tante tornarono a casa con la tubercolosi."
+    voce: diretta
+    motivi:
+      obiettivi: "Mandare denaro, rivedere il villaggio."
+      timori: "La malattia, il debito."
+      convinzioni: "Il sacrificio per la famiglia."
+    fonti: [nomugi]
+  - parte: "Ainu e Ryukyu"
+    ruolo: vittima
+    sintesi: "Un tempo questa terra era la nostra libertà."
+    racconto: "Chiri Yukie, ainu, trascrisse i canti degli dèi prima di morire a diciannove anni. Alle Ryukyu l’ultimo re Shō Tai fu portato a Tokyo. Alcuni funzionari chiesero aiuto alla Cina e uno si uccise."
+    voce: diretta
+    motivi:
+      obiettivi: "Lingua e terra."
+      timori: "Essere mostrati alle fiere come curiosità."
+      convinzioni: "Gli dèi abitano ogni cosa."
+    fonti: [chiri, siddle]
+  - parte: "Fukuzawa e gli intellettuali"
+    ruolo: osservatore
+    sintesi: "Il cielo non crea un uomo sopra o sotto un altro."
+    racconto: "Fukuzawa Yukichi lo scrisse nel 1872 per lodare l’istruzione. Nel 1885 un testo attribuito a lui invitava a trattare Cina e Corea come fanno gli occidentali."
+    voce: diretta
+    interessi: "Civiltà e indipendenza, lontano da un’Asia vista come arretrata."
+    fonti: [fukuzawa]
+intreccio: "La lezione imparata dai cannoni di Perry fu precisa: contano le navi e i trattati che si possono imporre. Il Giappone la studiò per difendersi, la applicò alla Corea nel 1876, con un trattato identico, e poi non si fermò."
+vociMancanti: "Le operaie morte lontano da casa. I burakumin, liberati per legge e discriminati di fatto. Le ragazze povere mandate nei bordelli dell’Asia sudorientale."
+valutazione:
+  consenso:
+    - {testo: "Fu una delle trasformazioni più rapide della storia, guidata dall’alto e pagata soprattutto dalle campagne.", fonti: [gordon]}
+  contesi:
+    - {testo: "Se fu una rivoluzione o una restaurazione.", fonti: [gordon, jansen]}
+    - {testo: "Se l’imperialismo fosse nato dalla paura, dall’economia o dall’ideologia.", fonti: [jansen, gordon]}
+  miti:
+    - {mito: "Il Giappone passò dal medioevo alla modernità in una notte.", realta: "Aveva già città enormi, mercati e un’alta alfabetizzazione.", fonti: [jansen]}
+    - {mito: "Saigō era l’ultimo samurai contro i fucili.", realta: "I suoi uomini usarono fucili e cannoni finché ebbero munizioni.", fonti: [gordon]}
+certezza: {livello: alto, motivazione: "Archivi ricchi e testimonianze popolari. Le voci ainu e ryukyuane sono state raccolte tardi."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1899 finiscono i privilegi degli stranieri.", fonti: [gordon]}
+  lungo:
+    - {testo: "Nel 2019 una legge riconosce gli ainu come popolo indigeno, senza diritti sulla terra.", fonti: [ainu]}
+    - {testo: "La strada verso la Manciuria e la seconda guerra mondiale parte da qui.", fonti: [gordon]}
+lettura:
+  testo:
+    - "Il Giappone evitò di essere colonizzato, e in Asia molti lo guardarono con speranza. Un coreano del 1905 vide arrivare gli stessi trattati e le stesse navi, con un’altra bandiera."
+    - "Nei libri la seta giapponese è una statistica di successo. In una canzone è una prigione senza catene. Erano le stesse balle, sullo stesso molo."
+  fonti: [giuramento, nomugi, chiri, gordon]
+collegati:
+  - {id: shimabara, nota: "La chiusura che finì in questi anni."}
+  - {id: corea-1592, nota: "La prima invasione della Corea, tre secoli prima."}
+  - {id: samurai, nota: "La classe che si abolì da sola."}
+  - {id: hiroshima, nota: "La fine dell’impero nato allora."}
+fonti:
+  - {id: perry, tipo: primaria, citazione: "Lettera del presidente Fillmore e relazione della spedizione Perry, 1852-1856"}
+  - {id: giuramento, tipo: primaria, citazione: "Giuramento della Carta, 6 aprile 1868"}
+  - {id: iwakura, tipo: primaria, citazione: "Kume Kunitake, relazione della missione Iwakura, 1878"}
+  - {id: sangue, tipo: primaria, citazione: "Decreto del Gran consiglio sulla leva, 28 novembre 1872"}
+  - {id: costituzione, tipo: primaria, citazione: "Costituzione dell’Impero del Giappone, 11 febbraio 1889"}
+  - {id: fukuzawa, tipo: primaria, citazione: "Fukuzawa Yukichi, L’incoraggiamento al sapere, 1872-1876, e Datsu-A Ron, 1885", nota: "L’attribuzione del secondo testo è discussa."}
+  - {id: chichibu, tipo: primaria, citazione: "Atti dei processi per la rivolta di Chichibu, 1884-1885"}
+  - {id: chiri, tipo: primaria, citazione: "Chiri Yukie, Ainu shin’yōshū, 1923", nota: "Voce ainu."}
+  - {id: nomugi, tipo: primaria, citazione: "Yamamoto Shigemi, Aa Nomugi tōge, 1968", nota: "Raccolta di centinaia di interviste a ex operaie."}
+  - {id: ainu, tipo: primaria, citazione: "Giappone, legge sulla promozione degli ainu, 26 aprile 2019"}
+  - {id: gordon, tipo: secondaria, citazione: "A. Gordon, A Modern History of Japan, 4ª ed. 2020"}
+  - {id: jansen, tipo: secondaria, citazione: "M. B. Jansen, The Making of Modern Japan, 2000"}
+  - {id: siddle, tipo: secondaria, citazione: "R. Siddle, Race, Resistance and the Ainu of Japan, 1996"}

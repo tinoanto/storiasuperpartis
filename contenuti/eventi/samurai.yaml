@@ -97,6 +97,7 @@ collegati:
   - {id: buddha, nota: "La fede che i monaci portarono al popolo."}
   - {id: tang-an-lushan, nota: "Quando la forza militare sfugge alla corte."}
   - {id: corea-1592, nota: "L’invasione della Corea, quando la guerra civile finì."}
+  - {id: meiji, nota: "La fine dei samurai."}
 fonti:
   - {id: azuma, tipo: primaria, citazione: "Azuma kagami, circa 1300", nota: "Cronaca di Kamakura, favorevole agli Hojo."}
   - {id: heike, tipo: primaria, citazione: "Heike monogatari, versione del 1371", nota: "Epica recitata, non cronaca."}
