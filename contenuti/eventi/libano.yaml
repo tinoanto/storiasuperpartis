@@ -110,6 +110,7 @@ collegati:
   - {id: mandato-palestina, nota: "Le frontiere disegnate dopo l’impero ottomano."}
   - {id: occupazione-1967, nota: "La guerra che armò la resistenza palestinese."}
   - {id: suez-ungheria, nota: "La crisi regionale precedente."}
+  - {id: hama-1982, nota: "Che cosa faceva intanto la Siria in casa."}
 fonti:
   - {id: chaftari, tipo: primaria, citazione: "Assaad Chaftari, lettera di scuse, febbraio 2000, e La vérité même si ma voix tremble, 2015", nota: "Ex capo dei servizi delle Forze libanesi."}
   - {id: jumblatt, tipo: primaria, citazione: "Kamal Jumblatt, I Speak for Lebanon, 1978"}

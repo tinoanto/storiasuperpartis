@@ -1,0 +1,140 @@
+id: fine-urss
+titolo: "La fine dell’Unione Sovietica"
+inizio: 1985
+fine: 1993
+dataTesto: "1991"
+periodoLocale: "Unione Sovietica e nuovi Stati"
+luoghi:
+  - {nome: "Mosca", lat: 55.75, lon: 37.62}
+  - {nome: "Vilnius", lat: 54.69, lon: 25.28}
+  - {nome: "Baku", lat: 40.41, lon: 49.87}
+  - {nome: "Foresta di Belovežskaja", lat: 52.58, lon: 23.8}
+aree: [europa, asia-centrale]
+temi: [economia, diritti, guerre]
+inBreve: "Una superpotenza con ventisettemila testate atomiche si scioglie in una casa di caccia, firmata da tre uomini dopo una cena. Per lituani e georgiani è la fine di un’occupazione. Per milioni di pensionati è la perdita dei risparmi e del nome del paese. Pochi si arricchiscono in modo mai visto. Gli uomini russi cominciano a morire a cinquantasette anni."
+antefatti:
+  - {quando: "1922-1985", testo: "L’Unione unisce quindici repubbliche con la forza e con un’idea. L’economia rallenta, le armi e l’Afghanistan costano molto.", fonti: [kotkin2, zubok], evento: rivoluzione-russa}
+  - {quando: "1985-1988", testo: "Gorbačëv avvia riforme e trasparenza. Si riaprono gli archivi delle stragi.", fonti: [gorbacev91, zubok], evento: chernobyl}
+fatti:
+  - {testo: "Nel 1988 a Sumgait, in Azerbaigian, folle uccisero decine di armeni. Cominciò la guerra per il Nagorno-Karabakh.", fonti: [dewaal]}
+  - {testo: "Nel 1989 due milioni di persone si presero per mano da Tallinn a Vilnius.", fonti: [viabaltica]}
+  - {testo: "L’esercito uccise civili a Tbilisi nel 1989, a Baku nel 1990 e a Vilnius nel gennaio 1991.", fonti: [gennaiovilnius, dewaal]}
+  - {testo: "Nel marzo 1991 in nove repubbliche il 76 per cento votò per un’Unione rinnovata. Sei repubbliche boicottarono.", fonti: [referendum91]}
+  - {testo: "Il 19 agosto 1991 dirigenti comunisti tentarono un colpo di Stato, fallito in tre giorni.", fonti: [gkcp]}
+  - {testo: "Il 1° dicembre il 90 per cento degli ucraini votò per l’indipendenza. L’8 Russia, Ucraina e Bielorussia sciolsero l’Unione.", fonti: [belovez, referendum91]}
+potere:
+  rapporto: "Un centro in crisi contro repubbliche e un presidente russo, El’cin, che voleva il potere."
+  giustificazione: "Salvare lo Stato. Liberare le nazioni."
+  riscontro: "Le repubbliche baltiche erano state annesse con un patto segreto nel 1940. Per le altre la storia è diversa."
+  fonti: [viabaltica, zubok, belovez]
+bilancio:
+  vantaggio: "Dirigenti e giovani affaristi che comprarono fabbriche e petrolio per poco. I popoli che volevano uno Stato."
+  danno: "Pensionati, operai, donne sole. I profughi del Caucaso e del Tagikistan."
+  prevale: "Le nuove repubbliche e gli Stati Uniti."
+  fonti: [stuckler, zubok, dewaal]
+prospettive:
+  - parte: "Movimenti nazionali"
+    ruolo: vincitore
+    sintesi: "Non usciamo dall’Unione, non ci siamo mai entrati."
+    racconto: "Così i lituani, guidati dal musicologo Landsbergis. A Vilnius quattordici persone disarmate morirono sotto i carri davanti alla torre della televisione."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza, ritorno in Europa."
+      timori: "Un altro 1940."
+      convinzioni: "L’impero cade quando nessuno ha più paura."
+    fonti: [viabaltica, gennaiovilnius]
+  - parte: "Gorbačëv e i riformatori"
+    ruolo: sconfitto
+    sintesi: "La società ha ottenuto la libertà."
+    racconto: "Lo disse nel discorso delle dimissioni. Non volle usare l’esercito su larga scala, e non seppe fare la riforma economica. Le morti di Tbilisi e Vilnius restarono senza un colpevole chiaro."
+    voce: diretta
+    motivi:
+      obiettivi: "Un socialismo libero, un’Unione volontaria."
+      timori: "La guerra civile come in Jugoslavia."
+      convinzioni: "Si può cambiare senza sangue."
+    fonti: [gorbacev91, zubok]
+  - parte: "El’cin e i liberali russi"
+    ruolo: vincitore
+    sintesi: "Prendete tutta la sovranità che riuscite a inghiottire."
+    racconto: "Salì su un carro armato contro i golpisti. Due anni dopo fece bombardare il parlamento. Vendette lo Stato a prezzi stracciati con consiglieri occidentali."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere, mercato, Russia."
+      timori: "Il ritorno dei comunisti."
+      convinzioni: "Meglio in fretta che bene."
+    fonti: [belovez, zubok]
+  - parte: "Cittadini comuni"
+    ruolo: vittima
+    sintesi: "Vivevamo in un paese e una mattina ce n’era un altro."
+    racconto: "Svetlana Aleksievič raccolse suicidi, innamorati, venditori di pentole. La maestra che aveva la pensione di dieci anni comprò un cappotto."
+    voce: diretta
+    motivi:
+      obiettivi: "Pane, un lavoro, verità."
+      timori: "Il futuro."
+      convinzioni: "La libertà era diversa da come la immaginavamo in cucina."
+    fonti: [aleksievicu]
+  - parte: "Golpisti e nostalgici"
+    ruolo: sconfitto
+    sintesi: "Un pericolo mortale incombe sulla patria."
+    racconto: "Così il comunicato del 19 agosto. Putin definì poi la fine dell’Unione la più grande catastrofe geopolitica del secolo."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare lo Stato e il rango."
+      timori: "Lo smembramento, l’Occidente."
+      convinzioni: "Ci hanno venduti."
+    fonti: [gkcp, putin05]
+  - parte: "Stati Uniti e Occidente"
+    ruolo: vincitore
+    sintesi: "Per grazia di Dio l’America ha vinto la guerra fredda."
+    racconto: "Bush lo disse nel gennaio 1992. Pochi mesi prima, a Kiev, aveva invitato gli ucraini a evitare un nazionalismo suicida."
+    voce: diretta
+    motivi:
+      obiettivi: "Controllo delle testate, mercati."
+      timori: "Bombe atomiche in vendita."
+      convinzioni: "È la fine della storia."
+    fonti: [bush92]
+intreccio: "La trasparenza mostrò che l’Unione si reggeva sulla paura, e la paura diminuiva. La crisi rese costoso stare insieme. El’cin per togliere il posto a Gorbačëv tolse il paese da sotto entrambi."
+vociMancanti: "I tagiki, travolti da una guerra civile con decine di migliaia di morti. I russi rimasti fuori dalla Russia. Le badanti ucraine e moldave partite per l’Italia."
+valutazione:
+  consenso:
+    - {testo: "L’Unione finì soprattutto per cause interne: crisi economica, nazionalità, lotta tra dirigenti.", fonti: [zubok, kotkin2, gorbacev91]}
+  contesi:
+    - {testo: "Se potesse essere salvata con riforme.", fonti: [zubok, referendum91, kotkin2]}
+    - {testo: "Quanto la terapia d’urto causò l’aumento dei morti. Uno studio lo collega alle privatizzazioni rapide, altri danno più peso all’alcol. In Russia si contano circa tre milioni di morti in più.", fonti: [stuckler, bhattacharya]}
+  miti:
+    - {mito: "L’abbatté Reagan con le spese militari.", realta: "Pesarono, ma i documenti sovietici mettono al centro petrolio, debiti e conflitti interni.", fonti: [zubok, kotkin2]}
+    - {mito: "La voleva morta tutto il popolo.", realta: "In primavera la maggioranza dei votanti in nove repubbliche volle conservarla rinnovata. In dicembre gli ucraini votarono altro.", fonti: [referendum91]}
+certezza: {livello: alto, motivazione: "Protagonisti vivi a lungo, archivi in parte richiusi in Russia."}
+conseguenze:
+  breve:
+    - {testo: "Ucraina, Bielorussia e Kazakistan consegnano le testate. Nel 1994 Russia, Stati Uniti e Regno Unito garantiscono i confini ucraini.", fonti: [budapest]}
+  lungo:
+    - {testo: "Guerre in Georgia, Moldavia, Cecenia, Tagikistan, Nagorno-Karabakh. Nel 2023 circa 100.000 armeni lasciano il Karabakh.", fonti: [dewaal]}
+    - {testo: "Il risentimento per quella fine è usato per giustificare la guerra contro l’Ucraina.", fonti: [putin05, zubok]}
+lettura:
+  testo:
+    - "Un’Unione fatta di popoli presi con la forza non aveva un diritto a durare. Chi ci era nato aveva diritto a non perdere tutto in un inverno. I vincitori videro la prima cosa e chiamarono la seconda un costo di transizione."
+    - "Un impero atomico finì con poche decine di morti nelle sue piazze. Non era mai successo. Lo si deve anche a un uomo che molti dei suoi concittadini disprezzano, perché non ordinò di sparare abbastanza."
+  fonti: [viabaltica, gorbacev91, aleksievicu, gkcp, zubok]
+collegati:
+  - {id: rivoluzione-russa, nota: "L’inizio di ciò che finì."}
+  - {id: muro-berlino, nota: "La caduta dei regimi alleati."}
+  - {id: chernobyl, nota: "Il disastro che tolse la fiducia."}
+  - {id: afghanistan-1979, nota: "La guerra che la logorò."}
+  - {id: guerra-fredda, nota: "Lo scontro che si chiuse."}
+fonti:
+  - {id: viabaltica, tipo: primaria, citazione: "Fronti popolari baltici, appello della Via baltica, 23 agosto 1989"}
+  - {id: gennaiovilnius, tipo: primaria, citazione: "Tribunale di Vilnius, sentenza sui fatti del 13 gennaio 1991, 27 marzo 2019"}
+  - {id: referendum91, tipo: primaria, citazione: "Dati ufficiali dei referendum del 17 marzo e del 1 dicembre 1991"}
+  - {id: gkcp, tipo: primaria, citazione: "Comitato statale per lo stato d’emergenza, appello al popolo sovietico, 18-19 agosto 1991"}
+  - {id: belovez, tipo: primaria, citazione: "Accordo di Belaveža, 8 dicembre 1991"}
+  - {id: gorbacev91, tipo: primaria, citazione: "Michail Gorbačëv, discorso di dimissioni, 25 dicembre 1991, e memorie"}
+  - {id: bush92, tipo: primaria, citazione: "George H. W. Bush, discorsi, 1 agosto 1991 e 28 gennaio 1992"}
+  - {id: budapest, tipo: primaria, citazione: "Memorandum di Budapest, 5 dicembre 1994"}
+  - {id: putin05, tipo: primaria, citazione: "Vladimir Putin, messaggio all’Assemblea federale, 25 aprile 2005"}
+  - {id: aleksievicu, tipo: primaria, citazione: "Svetlana Aleksievič, Tempo di seconda mano, 2013"}
+  - {id: stuckler, tipo: secondaria, citazione: "D. Stuckler, L. King, M. McKee, «Mass Privatisation and the Post-Communist Mortality Crisis», The Lancet 373, 2009"}
+  - {id: bhattacharya, tipo: secondaria, citazione: "J. Bhattacharya et al., «The Gorbachev Anti-Alcohol Campaign and Russia’s Mortality Crisis», 2013"}
+  - {id: dewaal, tipo: secondaria, citazione: "T. de Waal, Black Garden, 2003 e ed. successive"}
+  - {id: kotkin2, tipo: secondaria, citazione: "S. Kotkin, Armageddon Averted, 2001"}
+  - {id: zubok, tipo: secondaria, citazione: "V. Zubok, Collapse: The Fall of the Soviet Union, 2021", nota: "Storico russo."}

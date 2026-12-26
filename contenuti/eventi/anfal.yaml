@@ -1,0 +1,118 @@
+id: anfal
+titolo: "Al-Anfal, lo sterminio dei curdi in Iraq"
+inizio: 1986
+fine: 1989
+dataTesto: "1986-1989"
+periodoLocale: "Kurdistan iracheno"
+luoghi:
+  - {nome: "Halabja", lat: 35.18, lon: 45.99}
+  - {nome: "Topzawa", lat: 35.4, lon: 44.3}
+  - {nome: "Koreme", lat: 36.9, lon: 43.15}
+  - {nome: "Nugra Salman", lat: 30.42, lon: 44.55}
+aree: [vicino-oriente-nord-africa]
+temi: [diritti, guerre]
+inBreve: "Il governo iracheno dà alla campagna il nome di un capitolo del Corano, il bottino. Quattromila villaggi curdi sono distrutti con esplosivi e ruspe. A Halabja, in un pomeriggio di marzo, il gas uccide migliaia di persone che scappano. Gli uomini tra i quindici e i settant’anni sono portati nel deserto e fucilati in fosse. Lo Stato registra tutto, e i suoi registri lo accuseranno."
+antefatti:
+  - {quando: "1916-1975", testo: "La spartizione dell’impero ottomano lascia i curdi divisi in quattro Stati. In Iraq autonomia promessa e guerra si alternano. Nel 1975 Stati Uniti e Iran li abbandonano.", fonti: [mcdowall], evento: trattati-1919}
+  - {quando: "1983", testo: "Circa 8.000 uomini del clan Barzani sono sequestrati e uccisi.", fonti: [hrwanfal], evento: iran-iraq}
+fatti:
+  - {testo: "Nel marzo 1987 Ali Hassan al-Majid ebbe pieni poteri sul nord. Un ordine prevedeva di uccidere ogni persona trovata nelle zone proibite.", fonti: [majid, hrwanfal]}
+  - {testo: "Il 16 marzo 1988 l’aviazione bombardò con i gas Halabja, da poco presa da curdi e iraniani. Morirono da 3.200 a 5.000 civili.", fonti: [halabja, hiltermann2]}
+  - {testo: "Tra febbraio e settembre 1988 otto operazioni portarono via gli abitanti dei villaggi.", fonti: [hrwanfal]}
+  - {testo: "Human Rights Watch stima da 50.000 a 100.000 uccisi. Le organizzazioni curde dicono 182.000.", fonti: [hrwanfal, majid]}
+  - {testo: "Furono colpiti anche assiri, yazidi e turcomanni che vivevano tra i curdi.", fonti: [hrwanfal]}
+potere:
+  rapporto: "Un esercito con aviazione e gas contro contadini e qualche migliaio di guerriglieri."
+  giustificazione: "Punire chi aveva aiutato l’Iran in guerra."
+  riscontro: "Donne e bambini furono fucilati lontano dal fronte. Le operazioni continuarono dopo la tregua."
+  fonti: [majid, hrwanfal, taimour]
+bilancio:
+  vantaggio: "Funzionari e tribù alleate, che ebbero terre e bestiame. Le ditte che avevano venduto gli impianti."
+  danno: "I contadini curdi del Garmian e di Badinan."
+  prevale: "Il governo iracheno, per tre anni."
+  fonti: [hrwanfal, vananraat]
+prospettive:
+  - parte: "Curdi"
+    ruolo: vittima
+    sintesi: "Mi alzai dalla fossa e un’altra pallottola mi colpì alla schiena."
+    racconto: "Taimour Abdullah Ahmad aveva dodici anni. Una famiglia beduina araba lo nascose. Le vedove dell’Anfal attesero per anni, né sposate né vedove."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere nei propri villaggi."
+      timori: "L’elenco, il camion."
+      convinzioni: "La montagna non bastò."
+    fonti: [taimour, vedove]
+  - parte: "Governo iracheno"
+    ruolo: responsabile
+    sintesi: "Li ucciderò tutti con le armi chimiche. Chi dirà qualcosa?"
+    racconto: "È la voce di al-Majid in una registrazione. Al processo gli chiesero dei 182.000 morti, e rispose che non potevano essere più di centomila."
+    voce: diretta
+    motivi:
+      obiettivi: "Un nord arabo e svuotato, il petrolio di Kirkuk."
+      timori: "Il tradimento durante la guerra."
+      convinzioni: "Sono sabotatori."
+    fonti: [majid]
+  - parte: "Peshmerga"
+    ruolo: sconfitto
+    sintesi: "Pensavamo che avrebbero cercato noi."
+    racconto: "I partiti di Talabani e Barzani si erano combattuti a lungo. L’aiuto iraniano parve l’unica via, e diede al regime il pretesto."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia."
+      timori: "Il gas."
+      convinzioni: "Saddam cadrà con la guerra."
+    fonti: [mcdowall, hiltermann2]
+  - parte: "Curdi con il governo"
+    ruolo: terzo
+    sintesi: "Aprii la strada ai soldati, e non sapevo per dove."
+    racconto: "Migliaia, detti piccoli asini, servivano come guide per paga o per evitare la leva. Alcuni salvarono gente, altri la consegnarono."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la propria tribù."
+      timori: "Finire sull’altro camion."
+      convinzioni: "È lo Stato, non si può fermare."
+    fonti: [hrwanfal]
+  - parte: "Governi stranieri"
+    ruolo: osservatore
+    sintesi: "Potrebbe essere stato l’Iran."
+    racconto: "Washington lo suggerì in un primo momento, pur avendo indicazioni diverse. Poi il Senato votò sanzioni, e il governo le frenò. Gli affari con l’Iraq continuarono fino al 1990."
+    voce: diretta
+    interessi: "Contenere Teheran, vendere grano."
+    fonti: [hiltermann2, galbraith]
+intreccio: "La guerra con l’Iran offrì al regime la copertura. L’idea di un nord da arabizzare era più vecchia. Il silenzio sui gas usati contro gli iraniani mostrò che si poteva fare anche in casa."
+vociMancanti: "Le ragazze che, secondo un documento, sarebbero state vendute a locali egiziani. Gli assiri cristiani. I soldati iracheni di leva che lasciarono fuggire qualcuno."
+valutazione:
+  consenso:
+    - {testo: "Il regime uccise in modo pianificato decine di migliaia di civili curdi.", fonti: [hrwanfal, majid, tribunaleirq]}
+  contesi:
+    - {testo: "Il numero dei morti.", fonti: [hrwanfal, vedove]}
+    - {testo: "Se tutto l’Anfal o solo alcuni atti siano genocidio. Lo affermano Human Rights Watch e il tribunale iracheno. Nel processo olandese a un mercante di materie chimiche i giudici di primo grado lo riconobbero, quelli d’appello lo condannarono per crimini di guerra.", fonti: [tribunaleirq, vananraat, hrwanfal]}
+  miti:
+    - {mito: "A Halabja furono gli iraniani.", realta: "Superstiti, medici e documenti iracheni indicano l’aviazione di Baghdad.", fonti: [halabja, hiltermann2]}
+certezza: {livello: alto, motivazione: "Diciotto tonnellate di documenti dello Stato iracheno e molte fosse aperte."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1991 i curdi insorgono e fuggono in massa. Una zona protetta fa nascere una regione autonoma.", fonti: [mcdowall, galbraith]}
+  lungo:
+    - {testo: "Al-Majid è impiccato nel 2010. Saddam, impiccato nel 2006 per un altro crimine, non ha una sentenza per l’Anfal.", fonti: [tribunaleirq]}
+    - {testo: "A Halabja si contano ancora tumori e malattie respiratorie.", fonti: [halabja]}
+lettura:
+  testo:
+    - "Taimour aveva dodici anni quando un uomo in divisa gli sparò. Da adulto lo ripeté in tribunale. Raccontò di avere visto lacrime nei suoi occhi. Gli sparò lo stesso."
+    - "Le potenze che nel 2003 mostravano le foto di Halabja le avevano già viste nel 1988. Allora consigliavano prudenza. Ai curdi importava poco del motivo per cui qualcuno finalmente guardava. Importava che non l’avesse fatto prima."
+  fonti: [taimour, vedove, majid, hrwanfal, mcdowall]
+collegati:
+  - {id: iran-iraq, nota: "La guerra che fece da copertura."}
+  - {id: trattati-1919, nota: "Lo Stato curdo promesso e cancellato."}
+  - {id: grande-guerra, nota: "L’introduzione delle armi chimiche."}
+fonti:
+  - {id: majid, tipo: primaria, citazione: "Registrazioni di Ali Hassan al-Majid, 1987-1989, e ordine SF/4008, 20 giugno 1987", nota: "Il responsabile."}
+  - {id: taimour, tipo: primaria, citazione: "Taimour Abdullah Ahmad, testimonianza, 1991 e 2006"}
+  - {id: vedove, tipo: primaria, citazione: "Testimonianze di donne dell’Anfal, raccolte da K. Mlodoch e Haukari, dal 1999"}
+  - {id: halabja, tipo: primaria, citazione: "Testimonianze e missioni mediche a Halabja, 1988 e 1998"}
+  - {id: galbraith, tipo: primaria, citazione: "Commissione Esteri del Senato americano, Chemical Weapons Use in Kurdistan, ottobre 1988"}
+  - {id: tribunaleirq, tipo: primaria, citazione: "Alto tribunale iracheno, sentenza sull’Anfal, 24 giugno 2007"}
+  - {id: vananraat, tipo: primaria, citazione: "Tribunale dell’Aia, sentenza contro Frans van Anraat, 23 dicembre 2005, e Corte d’appello, 9 maggio 2007"}
+  - {id: hrwanfal, tipo: secondaria, citazione: "Human Rights Watch, Genocide in Iraq: The Anfal Campaign, 1993", nota: "Basato su archivi iracheni e interviste."}
+  - {id: hiltermann2, tipo: secondaria, citazione: "J. Hiltermann, A Poisonous Affair, 2007"}
+  - {id: mcdowall, tipo: secondaria, citazione: "D. McDowall, A Modern History of the Kurds, 1996 e ed. successive"}

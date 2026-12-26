@@ -121,6 +121,7 @@ collegati:
   - {id: palestina-1948, nota: "I profughi di Gaza e il conflitto precedente."}
   - {id: guerra-algeria, nota: "Il motivo francese contro Nasser."}
   - {id: sessantotto, nota: "Un’altra primavera schiacciata."}
+  - {id: muro-berlino, nota: "Questa volta i carri non arrivarono."}
 fonti:
   - {id: nasser, tipo: primaria, citazione: "Gamal Abdel Nasser, discorso di Alessandria, 26 luglio 1956"}
   - {id: sevres, tipo: primaria, citazione: "Protocollo di Sèvres, 24 ottobre 1956", nota: "La copia britannica fu distrutta, quella israeliana conservata."}

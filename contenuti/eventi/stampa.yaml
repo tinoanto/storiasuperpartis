@@ -84,6 +84,7 @@ collegati:
   - {id: tenochtitlan, nota: "Le lettere di Cortés, stampate in Europa, diffusero presto la versione dei conquistatori."}
   - {id: scrittura, nota: "L’invenzione che la stampa moltiplicò."}
   - {id: streghe, nota: "Libri che diffusero anche la paura."}
+  - {id: web, nota: "Le parole che si moltiplicano di nuovo."}
 fonti:
   - {id: shenkuo, tipo: primaria, citazione: "Shen Kuo, Mengxi bitan (Appunti dal ruscello dei sogni), 1088 circa"}
   - {id: jikji, tipo: primaria, citazione: "Jikji, tempio Heungdeoksa di Cheongju, 1377", nota: "L’unico volume superstite è alla Bibliothèque nationale de France."}

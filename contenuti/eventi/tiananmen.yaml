@@ -1,0 +1,135 @@
+id: tiananmen
+titolo: "Piazza Tiananmen"
+inizio: 1989
+fine: 1989
+dataTesto: "aprile-giugno 1989"
+periodoLocale: "Repubblica popolare cinese"
+luoghi:
+  - {nome: "Pechino", lat: 39.9, lon: 116.39}
+  - {nome: "Muxidi", lat: 39.91, lon: 116.33}
+  - {nome: "Chengdu", lat: 30.66, lon: 104.06}
+  - {nome: "Hong Kong", lat: 22.28, lon: 114.16}
+aree: [asia-orientale]
+temi: [diritti]
+inBreve: "Studenti piangono un dirigente riformatore e restano in piazza sette settimane. Un milione di persone li appoggia, operai compresi. La notte tra il 3 e il 4 giugno l’esercito del popolo entra a Pechino sparando sul popolo, soprattutto nelle strade che portano alla piazza. Un uomo con due borse della spesa ferma una colonna di carri. Nessuno sa chi fosse. In Cina quella data non si può scrivere."
+antefatti:
+  - {quando: "1976-1988", testo: "Dopo Mao le riforme portano benessere, ma anche corruzione e inflazione. Gli studenti chiedono meno privilegi e più libertà.", fonti: [zhao, calhoun], evento: rivoluzione-culturale}
+  - {quando: "15 aprile 1989", testo: "Muore Hu Yaobang, dirigente destituito perché troppo aperto.", fonti: [carte, calhoun]}
+fatti:
+  - {testo: "Il 26 aprile il giornale del partito definì la protesta un tumulto.", fonti: [editoriale]}
+  - {testo: "Il 13 maggio, alla vigilia della visita di Gorbačëv, centinaia di studenti cominciarono lo sciopero della fame.", fonti: [calhoun, chailing]}
+  - {testo: "Il 20 maggio fu proclamata la legge marziale. I cittadini bloccarono i soldati per due settimane. Il segretario Zhao Ziyang fu contrario e rimosso.", fonti: [zhao]}
+  - {testo: "Nella notte tra il 3 e il 4 giugno i soldati aprirono il fuoco a Muxidi e lungo viale Chang’an. Alcuni militari furono uccisi dalla folla.", fonti: [madritian, wurenhua]}
+  - {testo: "Gli ultimi studenti lasciarono la piazza all’alba dopo una trattativa.", fonti: [wurenhua, calhoun]}
+  - {testo: "Ci furono scontri e uccisioni anche a Chengdu. Migliaia di arrestati, soprattutto operai, e decine di fucilati.", fonti: [lim, amnestycina]}
+potere:
+  rapporto: "Fino a 200.000 soldati contro civili con pietre e bottiglie."
+  giustificazione: "Reprimere una rivolta controrivoluzionaria."
+  riscontro: "La maggior parte dei morti erano passanti, operai e studenti nelle strade. I soldati usarono pallottole vere contro i palazzi."
+  fonti: [madritian, wurenhua, editoriale]
+bilancio:
+  vantaggio: "Il gruppo dirigente. Poi le imprese straniere, con una Cina aperta agli affari."
+  danno: "Gli operai, puniti più degli studenti. Le famiglie, sorvegliate."
+  prevale: "Il partito comunista."
+  fonti: [amnestycina, lim, zhao]
+prospettive:
+  - parte: "Studenti"
+    ruolo: sconfitto
+    sintesi: "Siamo in ginocchio e non ci rispondete."
+    racconto: "Tre di loro si inginocchiarono sui gradini del parlamento con una petizione. Erano divisi, a volte vanitosi, giovanissimi. Alcuni volevano andarsene prima."
+    voce: diretta
+    motivi:
+      obiettivi: "Dialogo, libertà di stampa, fine della corruzione."
+      timori: "L’accusa di tradimento."
+      convinzioni: "Lo facciamo perché amiamo il paese."
+    fonti: [chailing, calhoun]
+  - parte: "Operai e abitanti"
+    ruolo: vittima
+    sintesi: "Gli studenti sono i nostri figli."
+    racconto: "Portavano acqua, coperte, autobus per le barricate. Un operaio tirò vernice sul ritratto di Mao con due amici e perse la ragione in sedici anni di prigione."
+    voce: diretta
+    motivi:
+      obiettivi: "Sindacati liberi, prezzi."
+      timori: "L’essere dimenticati."
+      convinzioni: "L’esercito non sparerà."
+    fonti: [operai89]
+  - parte: "Madri di Tiananmen"
+    ruolo: vittima
+    sintesi: "Mio figlio aveva diciassette anni e una pallottola nella schiena."
+    racconto: "Ding Zilin, professoressa, raccolse oltre duecento nomi, uno per uno. Ogni anno è sorvegliata."
+    voce: diretta
+    motivi:
+      obiettivi: "Verità, risarcimento, responsabili."
+      timori: "Morire prima."
+      convinzioni: "I morti hanno un nome."
+    fonti: [madritian]
+  - parte: "Deng Xiaoping e i dirigenti duri"
+    ruolo: responsabile
+    sintesi: "Senza stabilità si perde tutto."
+    racconto: "Deng era stato perseguitato dai giovani di Mao, e un figlio era rimasto paralizzato. Vide in piazza un’altra Rivoluzione culturale."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare partito e riforme economiche."
+      timori: "Il caos, l’esempio polacco."
+      convinzioni: "Tra vent’anni ci daranno ragione."
+    fonti: [deng89, editoriale]
+  - parte: "Zhao Ziyang"
+    ruolo: sconfitto
+    sintesi: "Siamo arrivati troppo tardi."
+    racconto: "Lo disse agli studenti in piazza, piangendo. Passò quindici anni agli arresti e registrò di nascosto le memorie su cassette di musica."
+    voce: diretta
+    motivi:
+      obiettivi: "Dialogo e legge."
+      timori: "Essere il segretario che spara."
+      convinzioni: "Le richieste erano ragionevoli."
+    fonti: [zhao]
+  - parte: "Governi stranieri"
+    ruolo: osservatore
+    sintesi: "Il presidente Bush vuole conservare il rapporto."
+    racconto: "Condannarono e applicarono sanzioni. In luglio un inviato americano era già in segreto a Pechino."
+    voce: diretta
+    interessi: "Mercato e alleanza."
+    fonti: [bush89, lim]
+intreccio: "Una società che respirava meglio chiese un passo in più. I vecchi capi, usciti dalle guerre e dalle purghe, conoscevano solo la vittoria o la caduta. La trattativa fallì per la durezza degli uni e l’inesperienza degli altri, con un peso molto diverso di armi."
+vociMancanti: "I soldati di campagna, tenuti senza notizie e mandati a sparare. I pochi che rifiutarono, come il generale Xu Qinxian. Gli abitanti uccisi alle finestre."
+valutazione:
+  consenso:
+    - {testo: "L’esercito uccise centinaia di civili almeno, e la maggior parte fuori dalla piazza.", fonti: [madritian, wurenhua, calhoun]}
+  contesi:
+    - {testo: "Quanti morirono. Il governo parlò di circa 200-300, soldati compresi. Una cifra di 2.600, attribuita alla Croce Rossa cinese, fu smentita. Un dispaccio britannico riferì 10.000. Molti studiosi pensano a una cifra tra alcune centinaia e circa tremila.", fonti: [chenxitong, donald, wurenhua]}
+  miti:
+    - {mito: "Migliaia di studenti furono schiacciati nella piazza.", realta: "Gli ultimi uscirono vivi. Undici furono travolti da un carro poco lontano, a Liubukou.", fonti: [wurenhua, calhoun]}
+    - {mito: "Volevano la democrazia americana.", realta: "Chiedevano soprattutto dialogo e meno corruzione, e cantavano l’Internazionale.", fonti: [calhoun, chailing]}
+certezza: {livello: medio, motivazione: "Molti testimoni e filmati. Gli archivi cinesi sono chiusi e parlarne è un reato."}
+conseguenze:
+  breve:
+    - {testo: "Le riforme economiche ripartono dal 1992, quelle politiche no.", fonti: [zhao, lim]}
+  lungo:
+    - {testo: "La crescita toglie centinaia di milioni di persone dalla miseria. Per il governo dimostra che aveva ragione.", fonti: [deng89, lim]}
+    - {testo: "Dal 2020 anche a Hong Kong la veglia annuale è proibita e gli organizzatori sono in carcere.", fonti: [hongkong]}
+lettura:
+  testo:
+    - "Deng contava su vent’anni di silenzio e di crescita. Li ha avuti, e molti cinesi oggi ritengono che il prezzo sia valso la pena. Non possono però saperlo davvero, perché non è permesso dire quanto fu."
+    - "Chi fossero l’uomo delle borse e il soldato che non lo schiacciò resta ignoto. Si parla sempre del primo. Anche il secondo, quel giorno, si rifiutò di fare una cosa."
+  fonti: [chailing, madritian, zhao, deng89, wurenhua]
+collegati:
+  - {id: rivoluzione-culturale, nota: "Il ricordo che guidò Deng."}
+  - {id: cina-1949, nota: "Lo Stato fondato in quella piazza."}
+  - {id: muro-berlino, nota: "L’altro esito, cinque mesi dopo."}
+  - {id: cina-1911, nota: "Le idee di repubblica e di scienza dei primi studenti."}
+fonti:
+  - {id: editoriale, tipo: primaria, citazione: "Renmin Ribao, editoriale, 26 aprile 1989"}
+  - {id: deng89, tipo: primaria, citazione: "Deng Xiaoping, discorso ai comandanti, 9 giugno 1989"}
+  - {id: chenxitong, tipo: primaria, citazione: "Chen Xitong, rapporto al Comitato permanente, 30 giugno 1989", nota: "Versione ufficiale."}
+  - {id: zhao, tipo: primaria, citazione: "Zhao Ziyang, Prisoner of the State, 2009", nota: "Memorie registrate in segreto."}
+  - {id: chailing, tipo: primaria, citazione: "Dichiarazione dello sciopero della fame, 13 maggio 1989, e testimonianze di Chai Ling, Wang Dan e Liu Xiaobo"}
+  - {id: operai89, tipo: primaria, citazione: "Volantini della Federazione autonoma dei lavoratori di Pechino, maggio 1989, e testimonianza di Lu Decheng"}
+  - {id: madritian, tipo: primaria, citazione: "Madri di Tiananmen, elenco delle vittime, dal 1993"}
+  - {id: donald, tipo: primaria, citazione: "Alan Donald, ambasciatore britannico, telegramma, 5 giugno 1989", nota: "Riporta una voce di seconda mano."}
+  - {id: bush89, tipo: primaria, citazione: "George H. W. Bush, lettera a Deng Xiaoping, 20 giugno 1989"}
+  - {id: hongkong, tipo: primaria, citazione: "Alleanza di Hong Kong, scioglimento, 25 settembre 2021, e atti dei processi"}
+  - {id: carte, tipo: secondaria, citazione: "A. J. Nathan, P. Link, The Tiananmen Papers, 2001", nota: "Autenticità in parte discussa."}
+  - {id: amnestycina, tipo: secondaria, citazione: "Amnesty International, China: The Massacre of June 1989 and Its Aftermath, 1990"}
+  - {id: wurenhua, tipo: secondaria, citazione: "Wu Renhua, ricerche sul 4 giugno, 2007-2014", nota: "Storico e partecipante."}
+  - {id: calhoun, tipo: secondaria, citazione: "C. Calhoun, Neither Gods nor Emperors, 1994"}
+  - {id: lim, tipo: secondaria, citazione: "L. Lim, The People’s Republic of Amnesia, 2014"}

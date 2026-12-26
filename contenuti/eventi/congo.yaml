@@ -99,6 +99,7 @@ collegati:
   - {id: bantu, nota: "Come si formarono i popoli che Leopoldo sottomise."}
   - {id: berlino-1884, nota: "La conferenza che riconobbe lo Stato di Leopoldo II."}
   - {id: lumumba, nota: "Che cosa accadde all’indipendenza."}
+  - {id: aids, nota: "Le strade coloniali e un virus."}
 fonti:
   - {id: berlino, tipo: primaria, citazione: "Atto generale della conferenza di Berlino, 26 febbraio 1885"}
   - {id: williams, tipo: primaria, citazione: "G. W. Williams, lettera aperta a Leopoldo II, 18 luglio 1890"}

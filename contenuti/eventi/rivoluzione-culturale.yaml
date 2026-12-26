@@ -112,6 +112,7 @@ collegati:
   - {id: terrore-staliniano, nota: "Un’altra purga dentro un partito comunista."}
   - {id: tibet-1950, nota: "La distruzione dei monasteri."}
   - {id: sessantotto, nota: "I giovani che da lontano la ammiravano."}
+  - {id: tiananmen, nota: "Il fantasma evocato nel 1989."}
 fonti:
   - {id: circolare, tipo: primaria, citazione: "Partito comunista cinese, circolare del 16 maggio 1966, e decisione in sedici punti, 8 agosto 1966"}
   - {id: ji, tipo: primaria, citazione: "Ji Xianlin, The Cowshed, 1998", nota: "Memoria di un perseguitato."}

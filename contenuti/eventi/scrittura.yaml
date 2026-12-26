@@ -98,6 +98,7 @@ collegati:
   - {id: stampa, nota: "Quando i testi poterono moltiplicarsi."}
   - {id: mansa-musa, nota: "Una storia africana tramandata anche a voce."}
   - {id: zhou, nota: "Le ossa oracolari, primi testi cinesi sicuri."}
+  - {id: web, nota: "L’archivio diventa mondiale."}
 fonti:
   - {id: tavolette, tipo: primaria, citazione: "Tavolette protocuneiformi di Uruk, circa 3300-3000 a.C.", nota: "Documenti dell’amministrazione."}
   - {id: abido, tipo: primaria, citazione: "Etichette della tomba U-j di Abido, scavi di G. Dreyer, 1988-1998"}

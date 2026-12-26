@@ -1,0 +1,132 @@
+id: web
+titolo: "Il web"
+inizio: 1969
+fine: 2026
+dataTesto: "1991, reti dal 1969"
+periodoLocale: "tutti i continenti"
+luoghi:
+  - {nome: "Ginevra (CERN)", lat: 46.23, lon: 6.05}
+  - {nome: "Arlington (ARPA)", lat: 38.88, lon: -77.1}
+  - {nome: "Silicon Valley", lat: 37.39, lon: -122.08}
+  - {nome: "Nairobi", lat: -1.29, lon: 36.82}
+  - {nome: "Pechino", lat: 39.9, lon: 116.4}
+aree: [europa, nord-america, africa-subsahariana, asia-orientale]
+temi: [scienza, economia, diritti]
+inBreve: "Un fisico inglese propone un sistema per non perdere i documenti del laboratorio. Il capo annota: vago, ma interessante. Poi il CERN lo regala a tutti. Trent’anni dopo due terzi dell’umanità sono collegati. Si trovano parenti, ricette e rivoluzioni. Poche aziende sanno di noi più dei nostri amici, e in Kenya qualcuno guarda per due dollari l’ora le immagini che noi non vedremo."
+antefatti:
+  - {quando: "1957-1983", testo: "La guerra fredda finanzia la ricerca. Nasce ARPANET, con regole aperte che permettono a reti diverse di parlarsi.", fonti: [abbate, licklider], evento: guerra-fredda}
+  - {quando: "1945-1985", testo: "Donne programmano i primi computer. In Cile e in Francia si provano altre reti.", fonti: [abbate, medina]}
+fatti:
+  - {testo: "Nel marzo 1989 Tim Berners-Lee presentò il progetto al CERN. Il primo sito fu in linea alla fine del 1990 e aperto a tutti nell’agosto 1991.", fonti: [berners]}
+  - {testo: "Il 30 aprile 1993 il CERN rinunciò a ogni diritto sul web.", fonti: [cern93]}
+  - {testo: "Alla fine degli anni 1990 nacquero i motori di ricerca, che poi vendettero pubblicità costruita sui comportamenti.", fonti: [zuboff, brin]}
+  - {testo: "Nel 2013 Edward Snowden rivelò la sorveglianza di massa dei servizi americani e britannici.", fonti: [snowden]}
+  - {testo: "La Cina costruì una rete filtrata, con proprie grandi aziende.", fonti: [cina-web]}
+  - {testo: "In Myanmar la missione dell’ONU giudicò Facebook determinante nella diffusione dell’odio contro i rohingya.", fonti: [onufb]}
+  - {testo: "Circa 5,5-6 miliardi di persone usano internet. Più di due miliardi ne sono fuori.", fonti: [itu]}
+potere:
+  rapporto: "Poche imprese e pochi Stati con quasi tutti i dati, contro miliardi di utenti che accettano condizioni non lette."
+  giustificazione: "Collegare il mondo."
+  riscontro: "Documenti interni mostrano che le piattaforme conoscevano alcuni danni e continuarono."
+  fonti: [haugen, zuboff, brin]
+bilancio:
+  vantaggio: "Le grandi aziende americane e cinesi. Chi non aveva voce e l’ha trovata."
+  danno: "Lavoratori delle miniere e della moderazione. Minoranze bersaglio dell’odio. Giornali locali."
+  prevale: "Le piattaforme."
+  fonti: [haugen, moderatori, onufb]
+prospettive:
+  - parte: "Inventori"
+    ruolo: protagonista
+    sintesi: "Questo è per tutti."
+    racconto: "Berners-Lee lo scrisse durante le Olimpiadi del 2012. In seguito si disse deluso da ciò che il web era diventato."
+    voce: diretta
+    motivi:
+      obiettivi: "Condividere il sapere senza permesso."
+      timori: "Recinti privati."
+      convinzioni: "Se si fa pagare, muore."
+    fonti: [berners, cern93]
+  - parte: "Imprese"
+    ruolo: vincitore
+    sintesi: "Muoviti in fretta e rompi le cose."
+    racconto: "Fu il motto interno di Facebook. I fondatori di Google avevano scritto nel 1998 che un motore pagato dalla pubblicità favorisce chi paga. Poi scelsero la pubblicità."
+    voce: diretta
+    motivi:
+      obiettivi: "Crescere, attenzione, dati."
+      timori: "Il concorrente, le leggi."
+      convinzioni: "Diamo alle persone ciò che vogliono."
+    fonti: [brin, haugen]
+  - parte: "Utenti"
+    ruolo: terzo
+    sintesi: "Ho ritrovato mia sorella. E non riesco a posare il telefono."
+    racconto: "Ragazzi isolati hanno trovato amici. Altri sono stati perseguitati fino alla morte. In Africa il telefono porta soldi a villaggi senza banca."
+    voce: altrui
+    motivi:
+      obiettivi: "Parlare, lavorare, divertirsi."
+      timori: "Essere esclusi, essere esposti."
+      convinzioni: "Tanto non ho nulla da nascondere."
+    fonti: [itu, mpesa]
+  - parte: "Governi"
+    ruolo: terzo
+    sintesi: "Se si apre la finestra entrano anche le mosche."
+    racconto: "La frase è attribuita a Deng Xiaoping. Le democrazie sorvegliarono in segreto, i regimi spensero la rete nei giorni di protesta. L’Europa scrisse regole sulla riservatezza."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, controllo, tasse."
+      timori: "Le piazze, i segreti in rete."
+      convinzioni: "Lo facciamo per proteggervi."
+    fonti: [cina-web, snowden]
+  - parte: "Lavoratori invisibili"
+    ruolo: vittima
+    sintesi: "Leggevo testi così tutto il giorno. Poi non dormivo."
+    racconto: "Moderatori di Nairobi hanno fatto causa e fondato un sindacato. In Congo si scava il cobalto delle batterie, anche con le mani dei bambini."
+    voce: diretta
+    motivi:
+      obiettivi: "Salario, cure, un contratto."
+      timori: "L’immagine successiva."
+      convinzioni: "La nuvola pesa, la portiamo noi."
+    fonti: [moderatori, cobalto]
+intreccio: "Una rete nata con denaro militare fu disegnata aperta da ricercatori che si fidavano tra loro. Quella fiducia non aveva previsto miliardi di sconosciuti né chi li avrebbe venduti. L’apertura permise la creatività e anche il monopolio."
+vociMancanti: "Le lingue indigene, quasi assenti dalla rete. Chi non è collegato e perde servizi. I primi amministratori volontari dei forum."
+valutazione:
+  consenso:
+    - {testo: "Il web nacque da ricerca pubblica e fu ceduto senza brevetti.", fonti: [cern93, berners, abbate]}
+  contesi:
+    - {testo: "Se rafforzi la democrazia o la logori. Gli studi danno risultati diversi secondo i paesi.", fonti: [zuboff, haidtweb, onufb]}
+    - {testo: "Quanto danneggi la salute mentale dei ragazzi. Alcuni psicologi vedono un nesso forte, altri effetti piccoli.", fonti: [haidtweb, haugen]}
+  miti:
+    - {mito: "Internet e web sono la stessa cosa.", realta: "Internet è la rete, più vecchia di vent’anni. Il web è un servizio che vi corre sopra.", fonti: [abbate, berners]}
+    - {mito: "ARPANET fu costruita per resistere a una guerra atomica.", realta: "Serviva a condividere computer costosi. L’altra idea era di un ricercatore diverso, Paul Baran.", fonti: [abbate, licklider]}
+certezza: {livello: alto, motivazione: "Le origini sono ben documentate. Gli effetti sono ancora in corso."}
+conseguenze:
+  breve:
+    - {testo: "Tra il 1995 e il 2000 una bolla di aziende gonfia le borse e scoppia.", fonti: [abbate, brin]}
+  lungo:
+    - {testo: "Nel 2010-2011 le rivolte arabe usano la rete, e i governi imparano a usarla contro di loro.", fonti: [snowden, cina-web]}
+    - {testo: "Dal 2022 programmi addestrati su testi e immagini della rete scrivono e disegnano. Si discute di lavoro, diritti d’autore e verità.", fonti: [itu, moderatori]}
+lettura:
+  testo:
+    - "La proposta di Berners-Lee serviva a non perdere informazioni quando qualcuno se ne andava. Oggi il problema è quasi l’opposto, niente si perde e qualcuno lo compra. Lo stesso strumento, con un proprietario diverso."
+    - "Chi scrive questa scheda, chi la legge e il ragazzo che ha estratto il cobalto sono collegati dallo stesso oggetto. Due su tre possono parlarne in rete. La storia del web comincia bene quando si aggiunge il terzo."
+  fonti: [berners, cern93, moderatori, haugen, abbate]
+collegati:
+  - {id: stampa, nota: "L’altra moltiplicazione delle parole."}
+  - {id: scrittura, nota: "Il primo modo di non perdere un’informazione."}
+  - {id: guerra-fredda, nota: "Il denaro che pagò la prima rete."}
+  - {id: rohingya, nota: "L’odio diffuso da una piattaforma."}
+fonti:
+  - {id: berners, tipo: primaria, citazione: "Tim Berners-Lee, Information Management: A Proposal, marzo 1989, e lettere aperte, 2017-2024"}
+  - {id: cern93, tipo: primaria, citazione: "CERN, dichiarazione sul software del World Wide Web, 30 aprile 1993"}
+  - {id: licklider, tipo: primaria, citazione: "J. C. R. Licklider, memorandum sulla rete intergalattica, 1963, e Paul Baran, RAND, 1964"}
+  - {id: brin, tipo: primaria, citazione: "S. Brin, L. Page, «The Anatomy of a Large-Scale Hypertextual Web Search Engine», 1998"}
+  - {id: snowden, tipo: primaria, citazione: "Documenti di Edward Snowden, The Guardian e The Washington Post, dal 5 giugno 2013"}
+  - {id: haugen, tipo: primaria, citazione: "Frances Haugen, documenti interni di Facebook e testimonianza al Senato americano, 5 ottobre 2021"}
+  - {id: onufb, tipo: primaria, citazione: "ONU, missione d’inchiesta sul Myanmar, rapporto, 12 settembre 2018"}
+  - {id: moderatori, tipo: primaria, citazione: "African Content Moderators Union, testimonianze e atti giudiziari di Nairobi, 2022-2024"}
+  - {id: cobalto, tipo: secondaria, citazione: "Amnesty International, This Is What We Die For, 2016"}
+  - {id: mpesa, tipo: secondaria, citazione: "W. Jack, T. Suri, studi su M-Pesa in Kenya, 2011-2016"}
+  - {id: itu, tipo: secondaria, citazione: "Unione internazionale delle telecomunicazioni, Facts and Figures, 2024-2025"}
+  - {id: cina-web, tipo: secondaria, citazione: "M. E. Roberts, Censored, 2018"}
+  - {id: haidtweb, tipo: secondaria, citazione: "A. Orben, A. Przybylski, 2019, e J. Haidt, La generazione ansiosa, 2024", nota: "Posizioni opposte."}
+  - {id: medina, tipo: secondaria, citazione: "E. Medina, Cybernetic Revolutionaries, 2011"}
+  - {id: zuboff, tipo: secondaria, citazione: "S. Zuboff, Il capitalismo della sorveglianza, 2019"}
+  - {id: abbate, tipo: secondaria, citazione: "J. Abbate, Inventing the Internet, 1999"}

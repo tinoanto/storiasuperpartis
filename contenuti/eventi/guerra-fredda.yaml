@@ -123,6 +123,9 @@ collegati:
   - {id: bangladesh, nota: "Un massacro taciuto per un’alleanza."}
   - {id: angola-mozambico, nota: "Due paesi usati per procura."}
   - {id: afghanistan-1979, nota: "L’ultima grande guerra per procura."}
+  - {id: chernobyl, nota: "Il segreto che esplose."}
+  - {id: muro-berlino, nota: "La notte in cui cominciò a finire."}
+  - {id: fine-urss, nota: "La fine dello scontro."}
 fonti:
   - {id: truman, tipo: primaria, citazione: "Harry Truman, discorso al Congresso, 12 marzo 1947"}
   - {id: kennan, tipo: primaria, citazione: "George Kennan, telegramma lungo, 22 febbraio 1946"}

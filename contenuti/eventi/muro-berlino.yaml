@@ -1,0 +1,129 @@
+id: muro-berlino
+titolo: "La caduta del Muro"
+inizio: 1989
+fine: 1990
+dataTesto: "9 novembre 1989"
+periodoLocale: "Germania Est e Ovest, Europa orientale"
+luoghi:
+  - {nome: "Berlino", lat: 52.52, lon: 13.4}
+  - {nome: "Lipsia", lat: 51.34, lon: 12.37}
+  - {nome: "Danzica", lat: 54.35, lon: 18.65}
+  - {nome: "Timișoara", lat: 45.76, lon: 21.23}
+aree: [europa]
+temi: [diritti, economia]
+inBreve: "Un funzionario legge davanti ai giornalisti un foglio che non aveva studiato. Quando entrano in vigore i nuovi permessi di uscita? Subito, a quanto ne so. Quella notte migliaia di persone vanno al confine, e un ufficiale senza ordini alza la sbarra. In pochi mesi cadono sei governi, quasi tutti senza sangue. Per molti è la libertà. Per molti, nei mesi dopo, è anche il licenziamento."
+antefatti:
+  - {quando: "1945-1961", testo: "La Germania è divisa. Circa tre milioni di persone lasciano l’Est. Il 13 agosto 1961 il governo chiude Berlino con un muro.", fonti: [sarotte], evento: guerra-fredda}
+  - {quando: "1980-1988", testo: "In Polonia nasce Solidarność, un sindacato di dieci milioni di iscritti. Gorbačëv lascia capire che non manderà carri armati.", fonti: [solidarnosc, kotkin]}
+fatti:
+  - {testo: "Al muro di Berlino morirono almeno 140 persone.", fonti: [morti]}
+  - {testo: "In Polonia il 4 giugno 1989 Solidarność vinse le elezioni. L’Ungheria aprì il confine con l’Austria.", fonti: [solidarnosc, sarotte]}
+  - {testo: "Il 9 ottobre a Lipsia 70.000 persone sfilarono con le candele. La polizia non sparò.", fonti: [lipsia]}
+  - {testo: "Il 9 novembre Günter Schabowski annunciò per errore l’apertura immediata. L’ufficiale Harald Jäger fece passare la folla.", fonti: [schabowski, jager]}
+  - {testo: "In Romania la repressione uccise oltre mille persone. Ceaușescu e la moglie furono fucilati dopo un processo di un’ora.", fonti: [romania]}
+  - {testo: "Il 3 ottobre 1990 la Germania fu riunita.", fonti: [sarotte]}
+potere:
+  rapporto: "Regimi con enormi polizie e poca fiducia in sé stessi, contro folle disarmate."
+  giustificazione: "Difendere il socialismo."
+  riscontro: "I capi della Germania Est conoscevano dai propri economisti la bancarotta."
+  fonti: [schurer, kotkin]
+bilancio:
+  vantaggio: "Chi poté viaggiare, votare, scrivere. Imprese e proprietari dell’Ovest."
+  danno: "I lavoratori dell’Est licenziati, spesso donne. I lavoratori vietnamiti e mozambicani, aggrediti o rimandati a casa."
+  prevale: "La Germania Ovest e la democrazia liberale."
+  fonti: [mau, sarotte, contrattisti]
+prospettive:
+  - parte: "Cittadini dell’Est"
+    ruolo: vincitore
+    sintesi: "Noi siamo il popolo."
+    racconto: "A Lipsia, qualche settimana dopo, diventò noi siamo un popolo. La donna che era fuggita in mongolfiera e quella che rimpianse l’asilo gratuito raccontano entrambe la verità."
+    voce: diretta
+    motivi:
+      obiettivi: "Viaggiare, votare, non essere spiati."
+      timori: "Una soluzione cinese."
+      convinzioni: "Il governo ha più paura di noi."
+    fonti: [lipsia, mau]
+  - parte: "Oppositori e riformatori"
+    ruolo: terzo
+    sintesi: "Volevamo la giustizia e abbiamo ottenuto lo Stato di diritto."
+    racconto: "Lo disse la pittrice Bärbel Bohley. Molti volevano una Germania Est diversa. Alle elezioni del marzo 1990 ebbero pochi voti."
+    voce: diretta
+    motivi:
+      obiettivi: "Un socialismo democratico."
+      timori: "Essere comprati."
+      convinzioni: "Si poteva fare altro."
+    fonti: [bohley]
+  - parte: "Dirigenti e guardie"
+    ruolo: sconfitto
+    sintesi: "Aprite tutto, qui verremo travolti."
+    racconto: "Jäger aveva chiamato i superiori molte volte quella notte. Il capo della Stasi Mielke disse in parlamento di amare tutti gli esseri umani, e il parlamento rise."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare lo Stato, la carriera."
+      timori: "Il linciaggio."
+      convinzioni: "Eseguivamo gli ordini."
+    fonti: [jager, schurer]
+  - parte: "Governi occidentali"
+    ruolo: terzo
+    sintesi: "Non un pollice verso est."
+    racconto: "Il segretario di Stato americano Baker lo disse a Gorbačëv nel febbraio 1990 parlando della Germania. Non entrò in nessun trattato. Thatcher e Mitterrand temevano una Germania grande."
+    voce: diretta
+    motivi:
+      obiettivi: "Stabilità, vittoria."
+      timori: "Il ritorno della potenza tedesca."
+      convinzioni: "Bisogna fare presto."
+    fonti: [baker, sarotte]
+  - parte: "Gorbačëv"
+    ruolo: terzo
+    sintesi: "La vita punisce chi arriva tardi."
+    racconto: "La frase famosa è una sintesi giornalistica. Fece dire ai soldati di restare in caserma. In Russia molti lo considerano colui che cedette tutto."
+    voce: diretta
+    motivi:
+      obiettivi: "Riformare il socialismo, una casa comune europea."
+      timori: "Una guerra civile."
+      convinzioni: "Ogni popolo sceglie la sua strada."
+    fonti: [gorbacev89, kotkin]
+intreccio: "L’economia non reggeva e Mosca non copriva più. La gente se ne accorse prima dei capi. Il fatto che nessuno sparasse dipese da decisioni prese in pochi minuti da persone spaventate, a Lipsia e a Berlino."
+vociMancanti: "Gli abitanti dei quartieri operai dell’Est negli anni 1990. I rom romeni aggrediti dopo la rivoluzione. I lavoratori mozambicani, che aspettano ancora parte del salario."
+valutazione:
+  consenso:
+    - {testo: "Furono decisivi i movimenti popolari e la scelta di Mosca di non intervenire.", fonti: [kotkin, gorbacev89, lipsia]}
+  contesi:
+    - {testo: "Quanto contò la pressione militare americana. Molti in Occidente la mettono al primo posto, altri storici guardano a Gorbačëv e ai polacchi.", fonti: [sarotte, kotkin]}
+    - {testo: "Che cosa fu promesso sull’allargamento della NATO. Ci furono assicurazioni a voce, senza accordo scritto. Mosca parla di tradimento.", fonti: [baker, sarotte]}
+  miti:
+    - {mito: "Lo buttò giù Reagan.", realta: "Il muro fu aperto per un errore durante una conferenza stampa, dopo mesi di proteste.", fonti: [schabowski, jager]}
+certezza: {livello: alto, motivazione: "Archivi aperti, filmati, protagonisti che hanno raccontato."}
+conseguenze:
+  breve:
+    - {testo: "Migliaia di cittadini occupano gli uffici della Stasi e salvano i fascicoli.", fonti: [bohley, lipsia]}
+  lungo:
+    - {testo: "A Est quattro lavoratori su cinque cambiano o perdono il posto in pochi anni.", fonti: [mau]}
+    - {testo: "L’allargamento a est della NATO e dell’Unione europea, chiesto da quei paesi, è per Mosca un motivo di rottura.", fonti: [sarotte]}
+lettura:
+  testo:
+    - "Harald Jäger aveva una pistola, un ordine vecchio e una folla davanti. Poteva finire come a Pechino cinque mesi prima. Disse poi di avere pianto. Non era un eroe, e fece la cosa giusta."
+    - "Per i polacchi e i baltici il 1989 è il ritorno a casa. Per un’operaia tessile di Chemnitz può essere l’anno in cui la fabbrica fu venduta per un marco. Raccontarle solo che ha vinto la libertà è vero, e la fa arrabbiare."
+  fonti: [lipsia, bohley, jager, gorbacev89, mau]
+collegati:
+  - {id: guerra-fredda, nota: "La divisione che finì quella notte."}
+  - {id: seconda-guerra, nota: "La sconfitta che divise la Germania."}
+  - {id: suez-ungheria, nota: "La volta in cui i carri arrivarono."}
+  - {id: sessantotto, nota: "Praga, un’altra primavera repressa."}
+  - {id: tiananmen, nota: "L’esito opposto, pochi mesi prima."}
+  - {id: fine-urss, nota: "Il passo successivo."}
+fonti:
+  - {id: solidarnosc, tipo: primaria, citazione: "Accordi di Danzica, 31 agosto 1980, e Tavola rotonda polacca, 5 aprile 1989"}
+  - {id: lipsia, tipo: primaria, citazione: "Appello dei sei di Lipsia, 9 ottobre 1989, e testimonianze dei manifestanti"}
+  - {id: schabowski, tipo: primaria, citazione: "Günter Schabowski, conferenza stampa, 9 novembre 1989, registrazione"}
+  - {id: jager, tipo: primaria, citazione: "Harald Jäger, in G. Haase-Hindenberg, Der Mann, der die Mauer öffnete, 2007"}
+  - {id: schurer, tipo: primaria, citazione: "Gerhard Schürer, analisi della situazione economica della RDT, 30 ottobre 1989"}
+  - {id: bohley, tipo: primaria, citazione: "Bärbel Bohley, dichiarazioni, e appello del Neues Forum, 10 settembre 1989"}
+  - {id: gorbacev89, tipo: primaria, citazione: "Michail Gorbačëv, discorso di Berlino Est, 6 ottobre 1989, e di Strasburgo, 6 luglio 1989"}
+  - {id: baker, tipo: primaria, citazione: "Verbali dei colloqui Baker-Gorbačëv, 9 febbraio 1990, National Security Archive"}
+  - {id: romania, tipo: primaria, citazione: "Indagini e dati romeni sulla rivoluzione del dicembre 1989, IRRD"}
+  - {id: contrattisti, tipo: primaria, citazione: "Testimonianze di lavoratori a contratto mozambicani e vietnamiti della RDT"}
+  - {id: morti, tipo: secondaria, citazione: "H.-H. Hertle, M. Nooke, Die Todesopfer an der Berliner Mauer, 2009 e aggiornamenti"}
+  - {id: mau, tipo: secondaria, citazione: "S. Mau, Lütten Klein, 2019", nota: "Sociologo cresciuto a Rostock."}
+  - {id: kotkin, tipo: secondaria, citazione: "S. Kotkin, Uncivil Society, 2009"}
+  - {id: sarotte, tipo: secondaria, citazione: "M. E. Sarotte, The Collapse, 2014, e Not One Inch, 2021"}

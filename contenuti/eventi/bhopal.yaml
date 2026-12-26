@@ -1,0 +1,122 @@
+id: bhopal
+titolo: "Bhopal"
+inizio: 1984
+fine: 1984
+dataTesto: "2-3 dicembre 1984"
+periodoLocale: "India, Madhya Pradesh"
+luoghi:
+  - {nome: "Bhopal", lat: 23.28, lon: 77.41}
+  - {nome: "Danbury (sede Union Carbide)", lat: 41.39, lon: -73.45}
+aree: [asia-meridionale, nord-america]
+temi: [economia, diritti, scienza]
+inBreve: "In una notte fredda da una fabbrica di pesticidi esce una nuvola che pesa più dell’aria e scende sulle baracche. La gente si sveglia con gli occhi in fiamme e corre nella direzione sbagliata, perché nessuna sirena suona. Muoiono in migliaia prima dell’alba. L’azienda americana paga in media poche centinaia di dollari a ferito. Il terreno è ancora avvelenato."
+antefatti:
+  - {quando: "1960-1980", testo: "L’India aumenta i raccolti con sementi, concimi e pesticidi. La Union Carbide, con soci indiani, apre a Bhopal.", fonti: [lapierre, hanna]}
+  - {quando: "1981-1984", testo: "Un operaio muore per una fuga. Il giornalista Rajkumar Keswani scrive che Bhopal è seduta su un vulcano. Le vendite calano e si taglia sulla sicurezza.", fonti: [keswani, ucc82]}
+fatti:
+  - {testo: "Nella notte tra il 2 e il 3 dicembre 1984 entrò acqua in un serbatoio di isocianato di metile. Uscirono circa 40 tonnellate di gas.", fonti: [csir, broughton]}
+  - {testo: "La refrigerazione era spenta, la torcia smontata, il depuratore insufficiente.", fonti: [csir, broughton]}
+  - {testo: "Il governo riconobbe 5.295 morti. Amnesty stima 7-10.000 nei primi giorni. Oltre 500.000 persone furono esposte.", fonti: [amnestybhopal, governoindia]}
+  - {testo: "I medici chiesero la composizione del gas e non ebbero risposte chiare.", fonti: [hanna, amnestybhopal]}
+  - {testo: "Nel 1989 la Corte suprema indiana approvò un accordo da 470 milioni di dollari.", fonti: [accordo89]}
+  - {testo: "Il presidente dell’azienda, Warren Anderson, arrestato e liberato in poche ore, lasciò l’India e non vi tornò mai.", fonti: [amnestybhopal]}
+potere:
+  rapporto: "Una multinazionale e uno Stato in cerca di investimenti contro abitanti di baraccopoli."
+  giustificazione: "Portare progresso e lavoro. Poi, un sabotaggio."
+  riscontro: "Un’ispezione della stessa azienda nel 1982 aveva elencato 61 pericoli."
+  fonti: [ucc82, csir, amnestybhopal]
+bilancio:
+  vantaggio: "Gli azionisti, le cui azioni risalirono dopo l’accordo."
+  danno: "I poveri dei quartieri vicini, molti musulmani, e i figli nati dopo."
+  prevale: "L’azienda."
+  fonti: [accordo89, amnestybhopal, hanna]
+prospettive:
+  - parte: "Superstiti"
+    ruolo: vittima
+    sintesi: "Non vogliamo elemosina, vogliamo che qualcuno venga in tribunale."
+    racconto: "Rashida Bee e Champa Devi Shukla, una musulmana e una indù, operaie, guidarono marce fino a Delhi. Hamida Bi perse la nipotina quella notte."
+    voce: diretta
+    motivi:
+      obiettivi: "Cure, bonifica, processo."
+      timori: "Un altro figlio malato."
+      convinzioni: "I fiori di Bhopal non sono ancora appassiti."
+    fonti: [superstiti]
+  - parte: "Union Carbide e Dow"
+    ruolo: responsabile
+    sintesi: "È stato un dipendente scontento."
+    racconto: "L’azienda pagò uno studio che lo sosteneva e non fece mai il nome in tribunale. Dow, che la comprò nel 2001, dice di non avere ereditato responsabilità."
+    voce: diretta
+    motivi:
+      obiettivi: "Limitare i danni agli azionisti."
+      timori: "Un processo americano."
+      convinzioni: "La filiale era autonoma."
+    fonti: [ucckalelkar]
+  - parte: "Governo indiano"
+    ruolo: responsabile
+    sintesi: "Rappresenteremo noi le vittime."
+    racconto: "Una legge tolse ai superstiti il diritto di fare causa da soli. Poi lo Stato accettò un settimo di quanto aveva chiesto."
+    voce: diretta
+    motivi:
+      obiettivi: "Investimenti stranieri, chiudere presto."
+      timori: "Spaventare le imprese."
+      convinzioni: "Un processo durerebbe vent’anni."
+    fonti: [governoindia, accordo89]
+  - parte: "Lavoratori della fabbrica"
+    ruolo: terzo
+    sintesi: "Sentimmo bruciare gli occhi e pensammo a una piccola perdita."
+    racconto: "Il tecnico T. R. Chouhan raccontò manuali in inglese e personale dimezzato. Il vice capostazione Ghulam Dastagir fermò i treni in arrivo, salvò centinaia di persone e perse un figlio."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere il posto."
+      timori: "Il capo, poi il gas."
+      convinzioni: "Lo dicevamo da anni."
+    fonti: [chouhan]
+  - parte: "Agricoltori"
+    ruolo: terzo
+    sintesi: "Quel veleno ci aveva salvato il raccolto."
+    racconto: "Per molti contadini i pesticidi significavano non dipendere dal grano americano."
+    voce: altrui
+    motivi:
+      obiettivi: "Rese sicure."
+      timori: "La carestia."
+      convinzioni: "La colpa è di chi l’ha tenuto male."
+    fonti: [lapierre]
+intreccio: "L’India voleva sfamarsi e attirare capitali, l’azienda voleva spendere meno in una fabbrica in perdita. Le baracche crebbero accanto ai serbatoi perché i poveri vanno dove c’è lavoro. Ogni risparmio sembrava piccolo."
+vociMancanti: "I mendicanti e i lavoratori di passaggio alla stazione, morti senza nome. Le ragazze esposte, rifiutate come mogli. I bambini nati con malformazioni, che nessuno studio pubblico ha seguito a lungo."
+valutazione:
+  consenso:
+    - {testo: "Il disastro fu possibile per sistemi di sicurezza spenti o insufficienti, noti alla direzione.", fonti: [ucc82, csir, broughton]}
+  contesi:
+    - {testo: "Come entrò l’acqua. L’azienda parla di sabotaggio, gli scienziati indiani di manutenzione e impianti difettosi.", fonti: [ucckalelkar, csir, chouhan]}
+    - {testo: "Quanti morirono per gli effetti successivi. Le organizzazioni indicano oltre 22.000 in totale.", fonti: [superstiti, amnestybhopal]}
+  miti:
+    - {mito: "Fu una fatalità del terzo mondo.", realta: "Lo stesso gruppo aveva nella fabbrica americana sorella sistemi più sicuri.", fonti: [broughton, amnestybhopal]}
+certezza: {livello: alto, motivazione: "Causa materiale chiara. L’inizio e i morti di lungo periodo sono discussi."}
+conseguenze:
+  breve:
+    - {testo: "Nel 2010 sette dirigenti indiani sono condannati a due anni e liberati su cauzione.", fonti: [amnestybhopal]}
+  lungo:
+    - {testo: "In molti paesi nascono leggi sul diritto di sapere quali veleni stanno nelle fabbriche.", fonti: [broughton]}
+    - {testo: "Solo nel gennaio 2025 circa 337 tonnellate di rifiuti tossici sono state portate via. Terra e acqua restano contaminate.", fonti: [rimozione]}
+lettura:
+  testo:
+    - "Keswani scrisse tre articoli prima del disastro. L’ultimo diceva che un giorno la città avrebbe potuto svegliarsi morta. Nessuno lo citò finché non accadde. Dopo ebbe un premio, e avrebbe preferito avere torto."
+    - "Un ferito indiano fu valutato intorno ai cinquecento dollari. Un portavoce di Dow disse nel 2002 che per un indiano erano abbastanza. Di solito questa differenza non viene detta. Qui è stata detta."
+  fonti: [superstiti, keswani, ucckalelkar, csir, amnestybhopal]
+collegati:
+  - {id: rivoluzione-industriale, nota: "L’inizio delle fabbriche tra le case dei poveri."}
+  - {id: spartizione-india, nota: "Lo Stato nato allora."}
+fonti:
+  - {id: keswani, tipo: primaria, citazione: "Rajkumar Keswani, articoli su Rapat e Jansatta, 1982-1984", nota: "Avvertimenti ignorati."}
+  - {id: ucc82, tipo: primaria, citazione: "Union Carbide, Operational Safety Survey, maggio 1982", nota: "Ispezione interna dell’azienda."}
+  - {id: csir, tipo: primaria, citazione: "CSIR, S. Varadarajan et al., rapporto scientifico, dicembre 1985", nota: "Inchiesta indiana."}
+  - {id: ucckalelkar, tipo: primaria, citazione: "A. S. Kalelkar, Arthur D. Little, studio sulla causa, 1988", nota: "Pagato dall’azienda."}
+  - {id: chouhan, tipo: primaria, citazione: "T. R. Chouhan, Bhopal: The Inside Story, 1994", nota: "Tecnico della fabbrica."}
+  - {id: superstiti, tipo: primaria, citazione: "Testimonianze di Rashida Bee, Champa Devi Shukla e Hamida Bi, International Campaign for Justice in Bhopal"}
+  - {id: accordo89, tipo: primaria, citazione: "Corte suprema dell’India, accordo, 14 febbraio 1989"}
+  - {id: governoindia, tipo: primaria, citazione: "Governo dell’India, Bhopal Gas Leak Disaster Act, 1985, e dati sui risarcimenti"}
+  - {id: rimozione, tipo: primaria, citazione: "Alta corte del Madhya Pradesh, ordinanza sui rifiuti, 3 dicembre 2024, e notizie sull’esecuzione, gennaio 2025"}
+  - {id: amnestybhopal, tipo: secondaria, citazione: "Amnesty International, Clouds of Injustice, 2004"}
+  - {id: broughton, tipo: secondaria, citazione: "E. Broughton, «The Bhopal Disaster and Its Aftermath», Environmental Health 4, 2005"}
+  - {id: hanna, tipo: secondaria, citazione: "B. Hanna, W. Morehouse, S. Sarangi, The Bhopal Reader, 2005", nota: "Vicini ai superstiti."}
+  - {id: lapierre, tipo: secondaria, citazione: "D. Lapierre, J. Moro, Mezzanotte e cinque a Bhopal, 2001"}

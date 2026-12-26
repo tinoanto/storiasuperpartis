@@ -113,6 +113,7 @@ collegati:
   - {id: tibet-1950, nota: "La conquista che seguì la vittoria."}
   - {id: grande-balzo, nota: "Che cosa accadde ai contadini dieci anni dopo."}
   - {id: rivoluzione-culturale, nota: "La rivoluzione contro il suo partito."}
+  - {id: tiananmen, nota: "Quarant’anni dopo, nella stessa piazza."}
 fonti:
   - {id: mao, tipo: primaria, citazione: "Mao Zedong, Rapporto sull’inchiesta nello Hunan, 1927, e direttive sulla campagna contro i controrivoluzionari, 1951"}
   - {id: snow, tipo: primaria, citazione: "Edgar Snow, Red Star Over China, 1937", nota: "Giornalista americano favorevole."}

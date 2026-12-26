@@ -98,6 +98,7 @@ lettura:
 collegati:
   - {id: gaza, nota: "La stessa Convenzione e la stessa Corte. I due casi restano distinti."}
   - {id: srebrenica, nota: "Allora la Corte condannò uno Stato per non aver prevenuto, qui per aver commesso."}
+  - {id: web, nota: "Il ruolo di Facebook."}
 fonti:
   - {id: suukyi, tipo: primaria, citazione: "Aung San Suu Kyi, intervento alla Corte internazionale di giustizia, 11 dicembre 2019", nota: "Difesa di una parte."}
   - {id: ffm, tipo: primaria, citazione: "Missione d’inchiesta dell’ONU sul Myanmar, rapporto, 2018", nota: "Il Myanmar le negò l’accesso; lavorò su testimonianze e immagini satellitari."}

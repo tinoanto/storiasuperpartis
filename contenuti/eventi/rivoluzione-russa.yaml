@@ -114,6 +114,7 @@ collegati:
   - {id: holodomor, nota: "La carestia di dieci anni dopo."}
   - {id: cosacchi-1648, nota: "Le stragi di ebrei di tre secoli prima, negli stessi luoghi."}
   - {id: terrore-staliniano, nota: "Dove portò il partito unico."}
+  - {id: fine-urss, nota: "Come finì, settantaquattro anni dopo."}
 fonti:
   - {id: decreti, tipo: primaria, citazione: "Decreti sulla pace e sulla terra, 8 novembre 1917"}
   - {id: costituente, tipo: primaria, citazione: "Risultati elettorali e decreto di scioglimento dell’Assemblea costituente, novembre 1917 - gennaio 1918"}

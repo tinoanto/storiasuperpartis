@@ -1,0 +1,122 @@
+id: chernobyl
+titolo: "Chernobyl"
+inizio: 1986
+fine: 1986
+dataTesto: "26 aprile 1986"
+periodoLocale: "Unione Sovietica, Ucraina e Bielorussia"
+luoghi:
+  - {nome: "Centrale di Chernobyl", lat: 51.39, lon: 30.1}
+  - {nome: "Gomel", lat: 52.44, lon: 30.98}
+  - {nome: "Kiev", lat: 50.45, lon: 30.52}
+  - {nome: "Forsmark (Svezia)", lat: 60.4, lon: 18.17}
+aree: [europa]
+temi: [scienza, diritti, economia]
+inBreve: "Una prova di sicurezza fa esplodere un reattore. I pompieri salgono sul tetto in camicia. A Pryp’jat’ i bambini giocano all’aperto per un giorno e mezzo, perché nessuno avverte. Lo dice al mondo una centrale svedese. Seicentomila persone vengono mandate a ripulire. Quanti siano morti dipende da chi conta: meno di cento, quattromila, decine di migliaia."
+antefatti:
+  - {quando: "1954-1985", testo: "L’Unione Sovietica punta sul nucleare, civile e militare. Gravi incidenti, come quello di Majak nel 1957, sono tenuti segreti.", fonti: [plokhy2, higginbotham], evento: guerra-fredda}
+  - {quando: "1975-1983", testo: "Tecnici conoscono un difetto dei reattori RBMK. L’informazione non arriva agli operatori.", fonti: [insag, legasov]}
+fatti:
+  - {testo: "Il 26 aprile 1986, all’1.23, il reattore 4 esplose durante una prova con vari sistemi di sicurezza spenti.", fonti: [insag]}
+  - {testo: "Due lavoratori morirono subito, altre 28 persone in pochi mesi per le radiazioni.", fonti: [unscear]}
+  - {testo: "Pryp’jat’ fu evacuata dopo circa 36 ore. In tutto furono spostate circa 350.000 persone.", fonti: [higginbotham, unscear]}
+  - {testo: "Il 1° maggio a Kiev si tenne la parata.", fonti: [plokhy2]}
+  - {testo: "Circa 70 per cento della ricaduta colpì la Bielorussia.", fonti: [aleksievicc, plokhy2]}
+  - {testo: "Tra chi era bambino si contarono oltre 6.000 tumori alla tiroide entro il 2005, in gran parte curati. Bastava vietare subito il latte contaminato.", fonti: [unscear]}
+potere:
+  rapporto: "Lo Stato sovietico, unico padrone dell’informazione, contro cittadini tenuti all’oscuro."
+  giustificazione: "Evitare il panico."
+  riscontro: "I verbali mostrano che i vertici conoscevano i livelli e ordinarono dichiarazioni rassicuranti."
+  fonti: [politburo86, plokhy2]
+bilancio:
+  vantaggio: "Nessuno. L’industria nucleare riuscì a dare la colpa agli operatori per anni."
+  danno: "Pompieri, liquidatori, contadini bielorussi e ucraini."
+  prevale: "Il segreto, per poco. Poi la glasnost."
+  fonti: [politburo86, insag, legasov]
+prospettive:
+  - parte: "Pompieri e liquidatori"
+    ruolo: vittima
+    sintesi: "Non avvicinatevi a lui, non è più suo marito, è un oggetto radioattivo."
+    racconto: "Lo dissero alla moglie incinta di un pompiere, Ljudmila Ihnatenko, che restò lo stesso. Tre tecnici aprirono le valvole sotto il reattore, e due di loro vivevano ancora decenni dopo."
+    voce: diretta
+    motivi:
+      obiettivi: "Spegnere, salvare le città."
+      timori: "Quello che non si vede."
+      convinzioni: "Se non noi, chi?"
+    fonti: [aleksievicc]
+  - parte: "Abitanti evacuati"
+    ruolo: vittima
+    sintesi: "Ci dissero di prendere le cose per tre giorni."
+    racconto: "Lasciarono cani e gatti, che i soldati poi abbatterono. Alcune anziane tornarono nella zona. Avevano già visto la fame e i tedeschi."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "I medici che distolgono lo sguardo."
+      convinzioni: "Qui la terra è bella, non può uccidere."
+    fonti: [aleksievicc]
+  - parte: "Operatori della centrale"
+    ruolo: terzo
+    sintesi: "Abbiamo fatto tutto giusto."
+    racconto: "Lo ripeteva Aleksandr Akimov morendo. Il vice ingegnere Djatlov, condannato, passò il resto della vita a dimostrare il difetto del reattore. Un’agenzia internazionale nel 1992 gli diede in parte ragione."
+    voce: diretta
+    motivi:
+      obiettivi: "Finire la prova."
+      timori: "Il superiore."
+      convinzioni: "Quel pulsante doveva spegnerlo."
+    fonti: [insag, djatlov]
+  - parte: "Governo sovietico"
+    ruolo: responsabile
+    sintesi: "La situazione è sotto controllo."
+    racconto: "Gorbačëv parlò in televisione dopo diciotto giorni. Scrisse poi che Chernobyl forse fu la vera causa della fine dell’Unione Sovietica. Lo scienziato Valerij Legasov disse molto a Vienna, non tutto, e si uccise nel 1988."
+    voce: diretta
+    motivi:
+      obiettivi: "Prestigio, ordine."
+      timori: "Il panico, l’Occidente."
+      convinzioni: "Prima l’inchiesta, poi le notizie."
+    fonti: [politburo86, legasov, gorbacev]
+  - parte: "Europa e industria nucleare"
+    ruolo: osservatore
+    sintesi: "Da noi non può succedere."
+    racconto: "In Francia si disse che la nuvola non era arrivata. In Italia si vietò l’insalata e nel 1987 un referendum fermò le centrali."
+    voce: altrui
+    interessi: "Rassicurare, o capire."
+    fonti: [insag, plokhy2]
+intreccio: "Un difetto conosciuto, una prova rinviata e una catena di comando in cui nessuno voleva portare cattive notizie. Il segreto nato per la bomba governava anche la luce elettrica. Il silenzio fece più malati dell’esplosione."
+vociMancanti: "I soldati di leva estoni, tagiki, georgiani portati a spalare il tetto. Le donne incinte spinte ad abortire. I minatori che scavarono sotto il reattore."
+valutazione:
+  consenso:
+    - {testo: "L’incidente nacque da un reattore difettoso, violazioni delle regole e segretezza.", fonti: [insag, legasov, higginbotham]}
+  contesi:
+    - {testo: "Quanti morirono o moriranno. L’OMS stima fino a 4.000 tra i più esposti e 9.000 in tutta l’area. Altri calcoli arrivano a 16-60.000. I morti accertati sono meno di cento.", fonti: [unscear, who2006, fairlie]}
+    - {testo: "Quanto valgano le stime alle dosi basse. Dipendono da un modello che per definizione non si può verificare caso per caso.", fonti: [unscear, fairlie]}
+  miti:
+    - {mito: "Fu solo un errore umano.", realta: "Lo sostenne Mosca nel 1986. Il difetto delle barre di controllo fu ammesso dopo.", fonti: [insag, djatlov]}
+    - {mito: "La zona è un deserto.", realta: "Vi vivono lupi e cavalli, e animali tornano perché mancano gli uomini. Gli effetti sulla loro salute sono discussi.", fonti: [plokhy2]}
+certezza: {livello: alto, motivazione: "La dinamica è chiara. Il bilancio sanitario è incerto per sua natura."}
+conseguenze:
+  breve:
+    - {testo: "I movimenti ecologisti in Ucraina e Bielorussia diventano movimenti per l’indipendenza.", fonti: [plokhy2]}
+  lungo:
+    - {testo: "Nel 2016 una grande cupola copre il reattore. Nel 2022 soldati russi occupano la centrale per cinque settimane, nel 2025 un drone danneggia la cupola.", fonti: [plokhy2, iaea25]}
+lettura:
+  testo:
+    - "Ljudmila Ihnatenko raccontò la sua storia a Svetlana Aleksievič. È una storia d’amore, prima di essere una storia di radiazioni. Nei rapporti il marito è una delle ventotto persone."
+    - "Chi difende il nucleare ricorda che il carbone uccide più persone ogni anno. I dati gli danno ragione. Chi lo teme ricorda che allora si mentì per diciotto giorni, e che la fiducia non si misura in sievert. Si può pensare alle due cose insieme."
+  fonti: [aleksievicc, legasov, djatlov, insag, unscear]
+collegati:
+  - {id: guerra-fredda, nota: "Il segreto atomico."}
+  - {id: hiroshima, nota: "L’altra faccia dell’energia nucleare."}
+  - {id: holodomor, nota: "La stessa terra, un altro silenzio dello Stato."}
+  - {id: fine-urss, nota: "Il disastro prima del crollo."}
+fonti:
+  - {id: politburo86, tipo: primaria, citazione: "Protocolli segreti del gruppo operativo del Politburo su Chernobyl, 1986, editi da A. Jarošinskaja"}
+  - {id: legasov, tipo: primaria, citazione: "Valerij Legasov, rapporto di Vienna, agosto 1986, e registrazioni, 1988"}
+  - {id: djatlov, tipo: primaria, citazione: "Anatolij Djatlov, Chernobyl. Come fu, 1995", nota: "Uno dei condannati."}
+  - {id: gorbacev, tipo: primaria, citazione: "Michail Gorbačëv, discorso, 14 maggio 1986, e «Turning Point at Chernobyl», 2006"}
+  - {id: aleksievicc, tipo: primaria, citazione: "Svetlana Aleksievič, Preghiera per Chernobyl, 1997", nota: "Voci di testimoni, rielaborate dall’autrice."}
+  - {id: insag, tipo: primaria, citazione: "Agenzia internazionale per l’energia atomica, INSAG-7, 1992", nota: "Corregge il rapporto del 1986."}
+  - {id: iaea25, tipo: primaria, citazione: "Agenzia internazionale per l’energia atomica, aggiornamenti sull’Ucraina, febbraio 2025"}
+  - {id: unscear, tipo: secondaria, citazione: "UNSCEAR, rapporto 2008, allegato D, 2011"}
+  - {id: who2006, tipo: secondaria, citazione: "Organizzazione mondiale della sanità, Health Effects of the Chernobyl Accident, 2006"}
+  - {id: fairlie, tipo: secondaria, citazione: "I. Fairlie, D. Sumner, The Other Report on Chernobyl (TORCH), 2006 e 2016", nota: "Commissionato da ecologisti."}
+  - {id: higginbotham, tipo: secondaria, citazione: "A. Higginbotham, Midnight in Chernobyl, 2019"}
+  - {id: plokhy2, tipo: secondaria, citazione: "S. Plokhy, Chernobyl: History of a Tragedy, 2018"}

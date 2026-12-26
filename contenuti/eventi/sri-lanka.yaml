@@ -1,0 +1,129 @@
+id: sri-lanka
+titolo: "La guerra civile in Sri Lanka"
+inizio: 1983
+fine: 2009
+dataTesto: "1983-2009"
+periodoLocale: "Sri Lanka"
+luoghi:
+  - {nome: "Jaffna", lat: 9.66, lon: 80.01}
+  - {nome: "Colombo", lat: 6.93, lon: 79.86}
+  - {nome: "Mullivaikkal", lat: 9.3, lon: 80.79}
+  - {nome: "Kattankudy", lat: 7.68, lon: 81.73}
+aree: [asia-meridionale]
+temi: [guerre, diritti, religioni]
+inBreve: "Su un’isola di templi buddhisti e indù la maggioranza decide che la lingua dello Stato è la sua. I tamil protestano in pace per vent’anni, poi arrivano le bombe. Le Tigri inventano le cinture esplosive e arruolano bambini. Nel 2009 l’esercito chiude oltre trecentomila civili su una spiaggia e vi spara sopra. Entrambi i vincitori possibili avevano ucciso anche i propri."
+antefatti:
+  - {quando: "1815-1948", testo: "La Gran Bretagna porta lavoratori tamil dall’India nelle piantagioni e assume molti tamil del nord negli uffici.", fonti: [desilva, tambiah], evento: indipendenze-africane}
+  - {quando: "1948-1977", testo: "Il nuovo Stato toglie la cittadinanza ai tamil delle piantagioni. Nel 1956 il singalese diventa sola lingua ufficiale. Seguono pogrom.", fonti: [legge56, tambiah]}
+fatti:
+  - {testo: "Nel 1981 poliziotti e uomini di governo bruciarono la biblioteca di Jaffna con circa 95.000 volumi.", fonti: [tambiah, uthr]}
+  - {testo: "Nel luglio 1983, dopo l’uccisione di 13 soldati, folle aiutate da elenchi elettorali uccisero da 400 a 3.000 tamil.", fonti: [tambiah]}
+  - {testo: "Le Tigri tamil uccisero rivali tamil, contadini singalesi, un presidente e l’ex primo ministro indiano Rajiv Gandhi. Nel 1990 massacrarono fedeli musulmani a Kattankudy e cacciarono circa 70.000 musulmani dal nord.", fonti: [uthr, musulmani]}
+  - {testo: "Truppe indiane, intervenute nel 1987, commisero a loro volta stragi.", fonti: [uthr]}
+  - {testo: "Tra il 1987 e il 1990 lo Stato schiacciò anche una rivolta di giovani singalesi, con decine di migliaia di morti.", fonti: [desilva, uthr]}
+  - {testo: "Nel 2009 l’esercito bombardò zone dichiarate sicure e ospedali. Le Tigri trattennero i civili come scudi e spararono a chi fuggiva. Morirono forse 40.000 civili in pochi mesi.", fonti: [panel2011, uthr]}
+potere:
+  rapporto: "Lo Stato contro una minoranza. Dentro la minoranza, un gruppo armato senza rivali."
+  giustificazione: "Salvare l’unità dell’isola. Ottenere una patria."
+  riscontro: "Le garanzie ai tamil furono firmate e stracciate più volte. Le Tigri non ammettevano altri rappresentanti."
+  fonti: [legge56, panel2011, uthr]
+bilancio:
+  vantaggio: "I Rajapaksa, al potere come vincitori."
+  danno: "I civili tamil del nord. I musulmani dell’est, i contadini di confine."
+  prevale: "Lo Stato."
+  fonti: [weiss, panel2011, musulmani]
+prospettive:
+  - parte: "Civili tamil"
+    ruolo: vittima
+    sintesi: "Seppellii mia figlia nel bunker e ripresi a camminare."
+    racconto: "Racconti di Mullivaikkal parlano di code per il latte colpite dai cannoni. Le madri degli scomparsi protestano sulla strada dal 2017."
+    voce: diretta
+    motivi:
+      obiettivi: "Sapere dove sono gli arresi."
+      timori: "I due eserciti."
+      convinzioni: "Siamo cittadini anche noi."
+    fonti: [testtamil]
+  - parte: "Tigri tamil"
+    ruolo: sconfitto
+    sintesi: "La nostra sete è la patria tamil."
+    racconto: "Vellupillai Prabhakaran portava al collo una capsula di cianuro, e così i suoi. Prima di loro il partito moderato aveva trattato invano."
+    voce: diretta
+    motivi:
+      obiettivi: "Tamil Eelam."
+      timori: "La resa."
+      convinzioni: "Solo le armi ci hanno fatto ascoltare."
+    fonti: [prabhakaran, uthr]
+  - parte: "Governo e maggioranza singalese"
+    ruolo: vincitore
+    sintesi: "È stata un’operazione umanitaria, con zero vittime civili."
+    racconto: "Lo dichiarò il governo. Molti singalesi si sentono minoranza rispetto ai tamil dell’India, e avevano perso figli negli autobus fatti esplodere."
+    voce: diretta
+    motivi:
+      obiettivi: "Un’isola unita e buddhista."
+      timori: "Un pezzo di paese in meno."
+      convinzioni: "Senza terroristi siamo tutti uguali."
+    fonti: [governosl]
+  - parte: "Musulmani"
+    ruolo: vittima
+    sintesi: "Ci diedero due ore e centocinquanta rupie."
+    racconto: "Parlano tamil, ma non si considerano tamil. Molti vissero vent’anni in capanne vicino alle saline di Puttalam."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Il prossimo turno."
+      convinzioni: "Nessuna delle due nazioni è la nostra."
+    fonti: [musulmani]
+  - parte: "ONU e Stati"
+    ruolo: osservatore
+    sintesi: "Un grave fallimento."
+    racconto: "Così la stessa ONU, nel 2012, definì il proprio silenzio. Cina, Pakistan, India e occidentali aiutarono Colombo in vari modi."
+    voce: diretta
+    interessi: "Stabilità, guerra al terrorismo."
+    fonti: [petrie, panel2011]
+  - parte: "Dissidenti delle due parti"
+    ruolo: osservatore
+    sintesi: "Quando finalmente sarò ucciso, sarà il governo a uccidermi."
+    racconto: "Lo scrisse il direttore singalese Lasantha Wickrematunge in un editoriale uscito dopo il suo assassinio. La medica tamil Rajini Thiranagama fu uccisa nel 1989, secondo i colleghi dalle Tigri."
+    voce: diretta
+    interessi: "Verità su tutti."
+    fonti: [lasantha, uthr]
+intreccio: "Una maggioranza che si sentiva vittima del colonialismo fece leggi da padrona. I moderati tamil persero credito a ogni promessa tradita. Le Tigri occuparono quel vuoto e lo difesero uccidendo chi parlava di compromesso."
+vociMancanti: "I tamil delle piantagioni di tè, i più poveri, di cui nessuno dei due nazionalismi si occupava. I bambini soldato. Le vedove singalesi dell’esercito, anch’esse contadine."
+valutazione:
+  consenso:
+    - {testo: "Ci sono prove credibili di crimini di guerra e contro l’umanità di entrambe le parti, e la maggior parte dei civili uccisi nel 2009 morì sotto i colpi del governo.", fonti: [panel2011, uthr]}
+  contesi:
+    - {testo: "Quanti morirono alla fine. L’ONU indicò fino a 40.000, il governo circa 9.000 compresi i combattenti, organizzazioni tamil oltre 100.000.", fonti: [panel2011, governosl, petrie]}
+    - {testo: "Se si tratti di genocidio, come sostengono molte organizzazioni tamil e il parlamento canadese.", fonti: [testtamil, panel2011]}
+  miti:
+    - {mito: "È un odio di duemila anni.", realta: "Le due comunità vissero a lungo mescolate. La contesa nacque con censimenti, scuole e voto moderni.", fonti: [tambiah, desilva]}
+certezza: {livello: medio, motivazione: "Buone inchieste dell’ONU. Lo Stato non ha permesso indagini indipendenti sul terreno."}
+conseguenze:
+  breve:
+    - {testo: "Circa 280.000 civili tamil sono chiusi per mesi in campi recintati.", fonti: [weiss, petrie]}
+  lungo:
+    - {testo: "Nel 2022 la bancarotta e una rivolta pacifica cacciano il presidente Gotabaya Rajapaksa, capo della difesa nel 2009.", fonti: [hrwsl]}
+    - {testo: "Le fosse comuni sono ancora aperte una alla volta, e nessun alto ufficiale è stato condannato.", fonti: [hrwsl]}
+lettura:
+  testo:
+    - "Rajini Thiranagama aveva curato i feriti delle Tigri. Poi scrisse che cosa facevano ai loro, con la stessa precisione che usava per l’esercito. Fu uccisa mentre tornava in bicicletta dagli esami. I suoi colleghi hanno continuato quel lavoro per vent’anni."
+    - "Lo Stato racconta una vittoria sul terrorismo. Le Tigri furono davvero un’organizzazione terrorista, e questo non dice nulla su un ospedale centrato dai cannoni. Sulla spiaggia i civili scappavano da tutti e due."
+  fonti: [testtamil, lasantha, uthr, musulmani, panel2011]
+collegati:
+  - {id: kalinga, nota: "Il buddhismo che dall’India arrivò nell’isola."}
+  - {id: spartizione-india, nota: "L’altra divisione lasciata dal dominio britannico."}
+  - {id: buddha, nota: "La religione invocata dalla maggioranza."}
+fonti:
+  - {id: legge56, tipo: primaria, citazione: "Ceylon, Official Language Act n. 33, 1956, e patto Bandaranaike-Chelvanayakam, 26 luglio 1957"}
+  - {id: prabhakaran, tipo: primaria, citazione: "Vellupillai Prabhakaran, discorsi annuali per la giornata degli eroi, 1989-2008"}
+  - {id: governosl, tipo: primaria, citazione: "Ministero della Difesa dello Sri Lanka, Humanitarian Operation: Factual Analysis, luglio 2011"}
+  - {id: testtamil, tipo: primaria, citazione: "Testimonianze di sopravvissuti raccolte da F. Harrison, Still Counting the Dead, 2012"}
+  - {id: musulmani, tipo: primaria, citazione: "Commissione cittadina sull’espulsione dei musulmani del nord, rapporto, 2011"}
+  - {id: lasantha, tipo: primaria, citazione: "Lasantha Wickrematunge, «And Then They Came for Me», The Sunday Leader, 11 gennaio 2009"}
+  - {id: uthr, tipo: primaria, citazione: "University Teachers for Human Rights (Jaffna), rapporti, 1988-2009", nota: "Docenti tamil critici verso tutte le parti."}
+  - {id: panel2011, tipo: primaria, citazione: "Panel di esperti del segretario generale ONU, rapporto sullo Sri Lanka, 31 marzo 2011"}
+  - {id: petrie, tipo: primaria, citazione: "ONU, rapporto Petrie sull’azione delle Nazioni Unite in Sri Lanka, novembre 2012", nota: "Autocritica."}
+  - {id: hrwsl, tipo: secondaria, citazione: "Human Rights Watch, rapporti sullo Sri Lanka, 2022-2024"}
+  - {id: tambiah, tipo: secondaria, citazione: "S. J. Tambiah, Sri Lanka: Ethnic Fratricide and the Dismantling of Democracy, 1986"}
+  - {id: desilva, tipo: secondaria, citazione: "K. M. de Silva, A History of Sri Lanka, 1981 e ed. successive"}
+  - {id: weiss, tipo: secondaria, citazione: "G. Weiss, The Cage, 2011", nota: "Ex portavoce dell’ONU a Colombo."}

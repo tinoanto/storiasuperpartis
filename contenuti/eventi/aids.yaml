@@ -1,0 +1,130 @@
+id: aids
+titolo: "L’AIDS"
+inizio: 1981
+fine: 2026
+dataTesto: "dal 1981"
+periodoLocale: "tutti i continenti"
+luoghi:
+  - {nome: "Atlanta", lat: 33.75, lon: -84.39}
+  - {nome: "Kinshasa", lat: -4.32, lon: 15.31}
+  - {nome: "San Francisco", lat: 37.77, lon: -122.42}
+  - {nome: "Johannesburg", lat: -26.2, lon: 28.05}
+  - {nome: "Parigi", lat: 48.86, lon: 2.35}
+aree: [africa-subsahariana, nord-america, europa, sud-america, asia-sudorientale]
+temi: [epidemie, diritti, scienza, economia]
+inBreve: "Cinque giovani uomini di Los Angeles muoiono di una polmonite che non dovrebbe uccidere. Per anni si parla di peste dei gay, e i governi aspettano. I malati imparano la medicina da soli e bloccano gli uffici. Nel 1996 arrivano farmaci che salvano, ma costano diecimila dollari l’anno. In Africa se ne muore per altri dieci anni. In tutto sono morti oltre quaranta milioni di persone."
+antefatti:
+  - {quando: "1900-1930", testo: "Il virus passa dagli scimpanzé agli esseri umani in Africa centrale, probabilmente attraverso la caccia.", fonti: [pepin, faria]}
+  - {quando: "1920-1970", testo: "Ferrovie, lavoro migrante e campagne coloniali con siringhe riusate lo diffondono intorno a Kinshasa.", fonti: [faria, pepin], evento: congo}
+fatti:
+  - {testo: "Il 5 giugno 1981 le autorità sanitarie americane segnalarono i primi casi.", fonti: [mmwr]}
+  - {testo: "Nel 1983 un gruppo francese isolò il virus. Una lunga disputa con i laboratori americani finì con un accordo sul merito.", fonti: [barre, shilts]}
+  - {testo: "Negli anni 1980 migliaia di emofilici furono infettati da prodotti del sangue. In più paesi aziende e autorità sapevano del rischio e continuarono a venderli.", fonti: [sangue]}
+  - {testo: "Nel 1996 le terapie combinate cominciarono a salvare vite nei paesi ricchi.", fonti: [unaids, epstein]}
+  - {testo: "In Sudafrica il presidente Mbeki negò che il virus causasse la malattia. Uno studio attribuisce al ritardo oltre 330.000 morti.", fonti: [mbeki, chigwedere]}
+  - {testo: "Nel 2001 l’indiana Cipla offrì le cure a circa 350 dollari l’anno. Le aziende ritirarono la causa contro il Sudafrica.", fonti: [cipla, epstein]}
+potere:
+  rapporto: "Malati, spesso già disprezzati, contro indifferenza, prezzi e pregiudizi."
+  giustificazione: "Prudenza scientifica, difesa dei brevetti, morale."
+  riscontro: "Farmaci copiati salvarono milioni di persone. I tentennamenti si concentrarono dove i malati contavano meno."
+  fonti: [shilts, cipla, chigwedere]
+bilancio:
+  vantaggio: "Le case farmaceutiche. Anche la ricerca sui virus e il movimento dei pazienti."
+  danno: "Africani, soprattutto giovani donne e bambini. Omosessuali, tossicodipendenti, emofilici, prostitute."
+  prevale: "I trattamenti, per tre quarti dei malati."
+  fonti: [unaids, sangue, epstein]
+prospettive:
+  - parte: "Malati e attivisti"
+    ruolo: protagonista
+    sintesi: "Silenzio uguale morte."
+    racconto: "Era il motto di ACT UP. Nel 1983 a Denver i malati chiesero di non essere chiamati vittime. Il sudafricano Zackie Achmat, sieropositivo, rifiutò le cure finché non fossero disponibili per tutti."
+    voce: diretta
+    motivi:
+      obiettivi: "Farmaci, dignità."
+      timori: "Morire soli, senza funerale."
+      convinzioni: "Gli esperti siamo anche noi."
+    fonti: [denver, achmat]
+  - parte: "Governi"
+    ruolo: responsabile
+    sintesi: "Non è un argomento da conferenza stampa."
+    racconto: "Il portavoce di Reagan rispose con battute alle prime domande. L’Uganda parlò invece apertamente e i contagi scesero. In Cina contadini furono infettati vendendo il sangue."
+    voce: diretta
+    motivi:
+      obiettivi: "Non allarmare, non spendere."
+      timori: "L’elettorato, lo scandalo."
+      convinzioni: "Riguarda altri."
+    fonti: [speakes, shilts]
+  - parte: "Scienziati"
+    ruolo: terzo
+    sintesi: "Vedemmo il virus al microscopio, e pensammo a chi sarebbe morto prima della cura."
+    racconto: "Françoise Barré-Sinoussi continuò a lavorare con i malati. La rivalità tra gruppi e la fretta costarono errori."
+    voce: diretta
+    motivi:
+      obiettivi: "Capire e curare."
+      timori: "Arrivare tardi."
+      convinzioni: "Il virus non ha morale."
+    fonti: [barre, epstein]
+  - parte: "Case farmaceutiche"
+    ruolo: terzo
+    sintesi: "Senza brevetti non ci sono nuove cure."
+    racconto: "Investirono e trovarono farmaci, spesso partendo da ricerche pubbliche. Trentanove aziende fecero causa al Sudafrica di Mandela, poi si ritirarono."
+    voce: diretta
+    motivi:
+      obiettivi: "Profitto, protezione dei brevetti."
+      timori: "L’esempio per altri farmaci."
+      convinzioni: "Il prezzo finanzia la ricerca."
+    fonti: [cipla]
+  - parte: "Famiglie e religioni"
+    ruolo: terzo
+    sintesi: "Dissero a tutti che era tubercolosi."
+    racconto: "Alcuni predicatori parlarono di castigo. Suore e preti assistettero i moribondi che gli ospedali rifiutavano. La Chiesa cattolica si oppose al preservativo. In Africa le nonne crebbero milioni di orfani."
+    voce: altrui
+    motivi:
+      obiettivi: "Proteggere, salvare l’anima."
+      timori: "La vergogna."
+      convinzioni: "Si può morire di silenzio."
+    fonti: [nonne, shilts]
+intreccio: "Il virus viaggiò sulle strade della colonia e della povertà. Trovò persone che la società già non voleva vedere, e questo gli diede tempo. I malati si organizzarono proprio perché erano stati lasciati soli."
+vociMancanti: "Le donne africane contagiate dai mariti. I detenuti. I primi morti di Kinshasa, classificati sotto altri nomi."
+valutazione:
+  consenso:
+    - {testo: "La malattia è causata dal virus HIV, giunto dai primati.", fonti: [barre, faria, pepin]}
+  contesi:
+    - {testo: "Come cominciò la diffusione. Pépin dà molto peso alle iniezioni coloniali, altri all’urbanizzazione e alla prostituzione.", fonti: [pepin, faria]}
+    - {testo: "Quanti morirono per i ritardi dei singoli governi.", fonti: [chigwedere, shilts]}
+  miti:
+    - {mito: "Un assistente di volo canadese, il paziente zero, la portò in America.", realta: "Studi genetici del 2016 lo escludono. Il virus circolava a New York dal 1970 circa.", fonti: [worobey]}
+    - {mito: "Fu creata in laboratorio.", realta: "Il KGB diffuse la voce dal 1983. La genetica la smentisce.", fonti: [pepin, faria]}
+certezza: {livello: alto, motivazione: "Dati medici e genetici solidi. I numeri africani dei primi decenni sono stime."}
+conseguenze:
+  breve:
+    - {testo: "Nasce un modello di paziente informato che cambia la medicina.", fonti: [epstein, denver]}
+  lungo:
+    - {testo: "Dal 2003 un programma americano e il Fondo globale portano cure a milioni di persone.", fonti: [unaids]}
+    - {testo: "Nel 2025 i tagli agli aiuti, soprattutto americani, mettono di nuovo a rischio prevenzione e cure.", fonti: [unaids]}
+lettura:
+  testo:
+    - "Il virus non scelse nessuno. Furono gli altri a decidere chi meritava una conferenza stampa. Quando si ammalarono i bambini e le attrici se ne cominciò a parlare con un altro tono."
+    - "Chi difendeva i brevetti e chi li copiava voleva, a parole, la stessa cosa, che ci fossero nuove cure. Tra il 1996 e il 2003 si poté misurare la distanza tra le due posizioni. Erano gli anni in cui la cura esisteva e non arrivava."
+  fonti: [denver, achmat, barre, cipla, unaids]
+collegati:
+  - {id: congo, nota: "Le strade coloniali del contagio."}
+  - {id: influenza-1918, nota: "Un’altra epidemia raccontata male."}
+  - {id: apartheid, nota: "Il paese che ne fu più colpito."}
+fonti:
+  - {id: mmwr, tipo: primaria, citazione: "CDC, «Pneumocystis Pneumonia, Los Angeles», MMWR, 5 giugno 1981"}
+  - {id: barre, tipo: primaria, citazione: "F. Barré-Sinoussi et al., Science 220, 20 maggio 1983, e discorso Nobel, 2008"}
+  - {id: denver, tipo: primaria, citazione: "Principi di Denver, giugno 1983", nota: "Voce dei malati."}
+  - {id: speakes, tipo: primaria, citazione: "Trascrizioni delle conferenze stampa di Larry Speakes, Casa Bianca, 1982-1984"}
+  - {id: achmat, tipo: primaria, citazione: "Zackie Achmat e Treatment Action Campaign, documenti, dal 1998"}
+  - {id: mbeki, tipo: primaria, citazione: "Thabo Mbeki, lettera ai capi di Stato, 3 aprile 2000, e discorso di Durban, 9 luglio 2000"}
+  - {id: cipla, tipo: primaria, citazione: "Offerta di Cipla a Medici senza frontiere, febbraio 2001, e atti della causa PMA contro Sudafrica"}
+  - {id: nonne, tipo: primaria, citazione: "Testimonianze delle nonne africane, Stephen Lewis Foundation, dal 2006"}
+  - {id: sangue, tipo: primaria, citazione: "Inchiesta britannica sul sangue infetto, rapporto finale, 20 maggio 2024, e atti del processo francese, 1992-1999"}
+  - {id: unaids, tipo: secondaria, citazione: "UNAIDS, rapporti globali, ed. 2024-2026"}
+  - {id: chigwedere, tipo: secondaria, citazione: "P. Chigwedere et al., «Estimating the Lost Benefits of Antiretroviral Drug Use in South Africa», JAIDS 49, 2008"}
+  - {id: faria, tipo: secondaria, citazione: "N. R. Faria et al., «The Early Spread and Epidemic Ignition of HIV-1», Science 346, 2014"}
+  - {id: worobey, tipo: secondaria, citazione: "M. Worobey et al., «1970s and Patient 0 HIV-1 Genomes», Nature 539, 2016"}
+  - {id: pepin, tipo: secondaria, citazione: "J. Pépin, The Origins of AIDS, 2011"}
+  - {id: epstein, tipo: secondaria, citazione: "S. Epstein, Impure Science, 1996"}
+  - {id: shilts, tipo: secondaria, citazione: "R. Shilts, And the Band Played On, 1987", nota: "Giornalista. La sua tesi sul paziente zero è superata."}

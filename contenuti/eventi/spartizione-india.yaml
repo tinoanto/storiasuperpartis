@@ -107,6 +107,7 @@ collegati:
   - {id: greco-turca, nota: "Il precedente citato per dividere i popoli."}
   - {id: gandhi, nota: "La lotta che la precedette."}
   - {id: bangladesh, nota: "La seconda spartizione."}
+  - {id: sri-lanka, nota: "Un’altra isola divisa dell’Asia meridionale."}
 fonti:
   - {id: lahore, tipo: primaria, citazione: "Lega musulmana, risoluzione di Lahore, marzo 1940", nota: "Il testo non contiene la parola Pakistan."}
   - {id: jinnah, tipo: primaria, citazione: "M. A. Jinnah, discorso all’Assemblea costituente del Pakistan, 11 agosto 1947"}

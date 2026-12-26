@@ -113,6 +113,7 @@ collegati:
   - {id: rivoluzione-russa, nota: "La rivoluzione nata dalla guerra."}
   - {id: influenza-1918, nota: "L’epidemia che viaggiò con le truppe."}
   - {id: trattati-1919, nota: "La pace che seguì."}
+  - {id: anfal, nota: "I gas, settant’anni dopo."}
 fonti:
   - {id: owen, tipo: primaria, citazione: "Wilfred Owen, Poesie, 1917-1918"}
   - {id: indiani, tipo: primaria, citazione: "Lettere di soldati indiani, 1914-1918, edite da D. Omissi, Indian Voices of the Great War, 1999", nota: "Conservate dalla censura militare."}

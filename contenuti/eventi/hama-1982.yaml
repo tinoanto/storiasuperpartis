@@ -1,0 +1,118 @@
+id: hama-1982
+titolo: "Hama e la Siria degli Assad"
+inizio: 1982
+fine: 1982
+dataTesto: "febbraio 1982"
+periodoLocale: "Siria ba’thista"
+luoghi:
+  - {nome: "Hama", lat: 35.13, lon: 36.75}
+  - {nome: "Tadmur (Palmira)", lat: 34.55, lon: 38.28}
+  - {nome: "Damasco", lat: 33.51, lon: 36.29}
+aree: [vicino-oriente-nord-africa]
+temi: [diritti, religioni, guerre]
+inBreve: "Una città di ruote ad acqua è circondata dall’esercito del proprio paese. Dentro ci sono alcune centinaia di insorti islamisti che hanno ucciso funzionari e chiesto la rivolta. Per quasi un mese carri e bulldozer abbattono interi quartieri. I morti sono da diecimila a quarantamila. Nessuna televisione mostra nulla. Per trent’anni i siriani diranno solo: i fatti."
+antefatti:
+  - {quando: "1920-1970", testo: "Mandato francese, molti colpi di Stato. Nel 1970 prende il potere Hafez al-Assad, della minoranza alawita, a lungo povera e disprezzata.", fonti: [seale, vandam], evento: mandato-palestina}
+  - {quando: "1976-1981", testo: "Un gruppo armato islamista uccide alawiti e funzionari, nel 1979 decine di cadetti ad Aleppo. Il regime risponde con migliaia di arresti.", fonti: [lefevre, seale]}
+fatti:
+  - {testo: "Il 27 giugno 1980, dopo un attentato ad Assad, soldati uccisero in cella circa 500-1.000 detenuti a Tadmur.", fonti: [tadmur]}
+  - {testo: "Nel luglio 1980 una legge punì con la morte la sola appartenenza ai Fratelli musulmani.", fonti: [legge49]}
+  - {testo: "Il 2 febbraio 1982 insorti a Hama respinsero un’irruzione, chiamarono alla rivolta e uccisero decine di funzionari.", fonti: [lefevre, seale]}
+  - {testo: "Le Brigate di difesa di Rifaat al-Assad e altri reparti bombardarono la città per settimane, poi rastrellarono e uccisero i civili.", fonti: [shrc, amnestysiria]}
+  - {testo: "Furono distrutti in tutto o in parte interi quartieri, decine di moschee e alcune chiese.", fonti: [shrc, amnestysiria]}
+  - {testo: "Le stime vanno da 10.000 a 40.000 morti. Migliaia di arrestati non tornarono.", fonti: [shrc, amnestysiria, trialhama]}
+potere:
+  rapporto: "Circa 12.000 soldati con artiglieria contro qualche centinaio di armati e 250.000 abitanti."
+  giustificazione: "Sradicare il terrorismo dei Fratelli musulmani."
+  riscontro: "Le uccisioni continuarono quando gli scontri erano finiti."
+  fonti: [shrc, lefevre, amnestysiria]
+bilancio:
+  vantaggio: "La famiglia Assad, sicura per trent’anni."
+  danno: "Gli abitanti di Hama. I detenuti politici di ogni tendenza."
+  prevale: "Il regime."
+  fonti: [seale, khalifa, vandam]
+prospettive:
+  - parte: "Abitanti di Hama"
+    ruolo: vittima
+    sintesi: "Ci chiesero di uscire uno per famiglia. Uscì mio fratello."
+    racconto: "Superstiti raccontarono solo dopo decenni e spesso da fuori. Molte donne rimasero senza sapere se considerarsi vedove."
+    voce: diretta
+    motivi:
+      obiettivi: "Seppellire."
+      timori: "Parlare davanti ai figli."
+      convinzioni: "Noi non eravamo con nessuno dei due."
+    fonti: [shrc]
+  - parte: "Regime"
+    ruolo: responsabile
+    sintesi: "La morte mille volte ai Fratelli musulmani."
+    racconto: "Lo disse Assad in un discorso di marzo. Gli alawiti ricordavano secoli di umiliazione e molti temevano davvero un massacro."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare al potere."
+      timori: "Una rivolta sunnita."
+      convinzioni: "O noi o loro."
+    fonti: [assad82, seale]
+  - parte: "Insorti islamisti"
+    ruolo: sconfitto
+    sintesi: "Dio ci manderà il paese intero."
+    racconto: "Il gruppo combattente era diviso dai Fratelli musulmani in esilio, che avevano promesso aiuto e non lo diedero. Uccidevano per appartenenza religiosa."
+    voce: diretta
+    motivi:
+      obiettivi: "Rovesciare un regime empio."
+      timori: "L’arresto."
+      convinzioni: "Le altre città ci seguiranno."
+    fonti: [lefevre]
+  - parte: "Oppositori laici"
+    ruolo: vittima
+    sintesi: "Mi accusarono di essere un Fratello musulmano, e sono cristiano."
+    racconto: "Mustafa Khalifa lo racconta nel romanzo sulla propria prigionia. A Tadmur comunisti e islamisti furono torturati negli stessi cortili."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere, ricordare."
+      timori: "Guardare in faccia la guardia."
+      convinzioni: "Dentro la prigione c’è tutta la Siria."
+    fonti: [khalifa]
+  - parte: "Altri governi"
+    ruolo: osservatore
+    sintesi: "Regole di Hama."
+    racconto: "Le chiamò così il giornalista americano Thomas Friedman, che visitò le macerie appiattite. I governi seppero in poche settimane e quasi nessuno protestò."
+    voce: diretta
+    interessi: "Stabilità, accordi con Damasco."
+    fonti: [friedman, amnestysiria]
+intreccio: "Un regime nato dalla paura di una minoranza rispose a un terrorismo vero punendo una città. Il silenzio degli altri gli insegnò che il metodo funzionava. Il figlio lo applicò trent’anni dopo a un paese intero."
+vociMancanti: "I cristiani di Hama e le loro chiese. I soldati di leva che si rifiutarono e furono fucilati. Gli alawiti uccisi solo perché alawiti."
+valutazione:
+  consenso:
+    - {testo: "L’esercito uccise migliaia di civili in modo indiscriminato e deliberato.", fonti: [shrc, amnestysiria, trialhama]}
+  contesi:
+    - {testo: "Quanti morirono. L’atto d’accusa svizzero parla di 3.000-60.000. Nessuna fossa era stata aperta fino al 2024.", fonti: [trialhama, shrc]}
+    - {testo: "Se fu usato gas. Alcune testimonianze lo dicono, mancano prove certe.", fonti: [amnestysiria]}
+  miti:
+    - {mito: "Era tutta una città di terroristi.", realta: "Gli armati erano poche centinaia.", fonti: [lefevre, seale]}
+certezza: {livello: medio, motivazione: "I fatti sono confermati da molte fonti, i numeri no. I siriani possono indagare solo da poco."}
+conseguenze:
+  breve:
+    - {testo: "L’opposizione siriana è finita per una generazione.", fonti: [vandam]}
+  lungo:
+    - {testo: "Nel 2011 le prime grandi manifestazioni riempiono di nuovo la piazza di Hama.", fonti: [lefevre, vandam]}
+    - {testo: "Rifaat al-Assad muore nel gennaio 2026. Il processo aperto in Svizzera si chiude senza sentenza.", fonti: [trialhama]}
+lettura:
+  testo:
+    - "Chi temeva i Fratelli musulmani aveva visto cadetti uccisi per la loro religione. Quella paura era reale. Fu usata per spianare case in cui dormivano persone che non avevano ucciso nessuno."
+    - "Per trent’anni in Siria un padre abbassava la voce prima di dire il nome della città. I ragazzi capivano dal tono. Nel dicembre 2024 il regime è caduto, e il 2 febbraio successivo Hama ha potuto commemorare i suoi morti in piazza per la prima volta."
+  fonti: [shrc, khalifa, assad82, lefevre, seale]
+collegati:
+  - {id: mandato-palestina, nota: "Le frontiere e le minoranze del periodo coloniale."}
+  - {id: libano, nota: "La guerra vicina in cui la Siria era impegnata."}
+fonti:
+  - {id: assad82, tipo: primaria, citazione: "Hafez al-Assad, discorso, 7 marzo 1982"}
+  - {id: legge49, tipo: primaria, citazione: "Repubblica araba siriana, legge n. 49, 7 luglio 1980"}
+  - {id: tadmur, tipo: primaria, citazione: "Confessioni di membri delle Brigate di difesa alla televisione giordana, febbraio 1981"}
+  - {id: khalifa, tipo: primaria, citazione: "Mustafa Khalifa, La conchiglia, 2008", nota: "Romanzo di un ex detenuto."}
+  - {id: shrc, tipo: primaria, citazione: "Syrian Human Rights Committee, Massacre of Hama, 1999-2006", nota: "Organizzazione vicina all’opposizione islamista."}
+  - {id: friedman, tipo: primaria, citazione: "Thomas L. Friedman, From Beirut to Jerusalem, 1989"}
+  - {id: trialhama, tipo: primaria, citazione: "TRIAL International e procura federale svizzera, atti sul caso Rifaat al-Assad, 2013-2026"}
+  - {id: amnestysiria, tipo: secondaria, citazione: "Amnesty International, Report to the Government of the Syrian Arab Republic, 1983"}
+  - {id: seale, tipo: secondaria, citazione: "P. Seale, Asad: The Struggle for the Middle East, 1988", nota: "Biografo con accesso ad Assad."}
+  - {id: vandam, tipo: secondaria, citazione: "N. van Dam, The Struggle for Power in Syria, 1979 e ed. successive"}
+  - {id: lefevre, tipo: secondaria, citazione: "R. Lefèvre, Ashes of Hama, 2013"}
