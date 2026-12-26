@@ -24,7 +24,7 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
         </section>
         <section>
           <h2>Quanto fidarsi oggi</h2>
-          <p>Questo è un prototipo. {bozze} schede su {eventi.length} sono bozze scritte da un’intelligenza artificiale e non riviste da storici. Delle {fonti.length} fonti citate, per {riscontrate} è stata riscontrata l’esistenza con una ricerca; le altre sono da verificare. In nessun caso è stato controllato il testo integrale. Non usare le schede come riferimento per studio o pubblicazioni.</p>
+          <p>Questo è un prototipo. {bozze} schede su {eventi.length} sono bozze scritte da un’intelligenza artificiale e non riviste da storici. Per {riscontrate} fonti su {fonti.length} una ricerca in rete ha confermato che l’opera esiste. Non significa che dica proprio ciò che la scheda le attribuisce: nessuna è stata letta per intero, e questo controllo spetta a uno storico. Non usare le schede come riferimento per studio o pubblicazioni.</p>
         </section>
         <section>
           <h2>Che cosa manca</h2>

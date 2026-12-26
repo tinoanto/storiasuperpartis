@@ -19,7 +19,7 @@ prospettive:
   - parte: Governo e mercanti britannici
     ruolo: vincitore
     sintesi: Difendiamo i nostri sudditi, le loro proprietà e il libero commercio.
-    racconto: Il governo insistette sulla sicurezza dei cittadini, sul risarcimento e sul rifiuto cinese di relazioni alla pari. I mercanti fecero pressione per la guerra. Non tutti erano d’accordo; alla Camera dei Comuni Gladstone definì ingiusta la guerra e il governo si salvò per pochi voti.
+    racconto: Il governo insistette sulla sicurezza dei cittadini, sul risarcimento e sul rifiuto cinese di relazioni alla pari. I mercanti fecero pressione per la guerra. Non tutti erano d’accordo; alla Camera dei Comuni Gladstone definì ingiusta la guerra e il governo si salvò per nove voti, 271 contro 262.
     interessi: Entrate fiscali dell’India, pagamento del tè, accesso al mercato cinese.
     fonti: [hansard, platt]
   - parte: Corte Qing e Lin Zexu
@@ -53,10 +53,10 @@ conseguenze:
 collegati:
   - {id: adua, nota: "Trattati diseguali e contese sul loro significato."}
 fonti:
-  - {id: lin, tipo: primaria, riscontrata: false, citazione: "Lin Zexu, lettera alla regina Vittoria, 1839", nota: "Pubblicata, ma probabilmente mai ricevuta dalla regina."}
-  - {id: hansard, tipo: primaria, riscontrata: false, citazione: "Dibattiti alla Camera dei Comuni sulla guerra con la Cina, aprile 1840 (Hansard)"}
+  - {id: lin, tipo: primaria, riscontrata: true, citazione: "Lin Zexu, lettera alla regina Vittoria, 1839", nota: "Pubblicata, ma probabilmente mai ricevuta dalla regina."}
+  - {id: hansard, tipo: primaria, riscontrata: true, citazione: "Dibattiti alla Camera dei Comuni sulla guerra con la Cina, aprile 1840 (Hansard)"}
   - {id: nanchino, tipo: primaria, riscontrata: true, citazione: "Trattato di Nanchino, 29 agosto 1842"}
-  - {id: lovell, tipo: secondaria, riscontrata: false, citazione: "J. Lovell, The Opium War, 2011"}
-  - {id: mao, tipo: secondaria, riscontrata: false, citazione: "Mao Haijian, The Qing Empire and the Opium War, trad. ingl. 2016"}
-  - {id: platt, tipo: secondaria, riscontrata: false, citazione: "S. R. Platt, Imperial Twilight, 2018"}
-  - {id: bauer, tipo: secondaria, riscontrata: false, citazione: "R. Bauer, The Peasant Production of Opium in Nineteenth-Century India, 2019"}
+  - {id: lovell, tipo: secondaria, riscontrata: true, citazione: "J. Lovell, The Opium War, 2011"}
+  - {id: mao, tipo: secondaria, riscontrata: true, citazione: "Mao Haijian, The Qing Empire and the Opium War, trad. ingl. 2016", nota: "Edizione originale cinese del 1995."}
+  - {id: platt, tipo: secondaria, riscontrata: true, citazione: "S. R. Platt, Imperial Twilight, 2018"}
+  - {id: bauer, tipo: secondaria, riscontrata: true, citazione: "R. Bauer, The Peasant Production of Opium in Nineteenth-Century India, 2019"}

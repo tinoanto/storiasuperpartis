@@ -55,7 +55,7 @@ collegati:
 fonti:
   - {id: editto13, tipo: primaria, riscontrata: true, citazione: "Ashoka, Editto maggiore su roccia XIII"}
   - {id: separati, tipo: primaria, riscontrata: true, citazione: "Ashoka, Editti separati di Dhauli e Jaugada"}
-  - {id: kharavela, tipo: primaria, riscontrata: false, citazione: "Iscrizione di Hathigumpha del re Kharavela", nota: "Datazione e lettura di vari passi sono discusse."}
-  - {id: mahavamsa, tipo: primaria, riscontrata: false, citazione: "Mahavamsa (cronaca di Sri Lanka) e Ashokavadana", nota: "Testi religiosi composti secoli dopo i fatti."}
+  - {id: kharavela, tipo: primaria, riscontrata: true, citazione: "Iscrizione di Hathigumpha del re Kharavela", nota: "Datazione e lettura di vari passi sono discusse."}
+  - {id: mahavamsa, tipo: primaria, riscontrata: true, citazione: "Mahavamsa (cronaca di Sri Lanka) e Ashokavadana", nota: "Testi religiosi composti secoli dopo i fatti."}
   - {id: thapar, tipo: secondaria, riscontrata: true, citazione: "R. Thapar, Aśoka and the Decline of the Mauryas, 1961"}
   - {id: olivelle, tipo: secondaria, riscontrata: true, citazione: "P. Olivelle, Ashoka. Portrait of a Philosopher King, 2023"}

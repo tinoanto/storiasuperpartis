@@ -54,11 +54,11 @@ collegati:
   - {id: haiti, nota: "Dal lavoro forzato indigeno alla tratta africana nelle Americhe coloniali."}
   - {id: peste-nera, nota: "Epidemie e potere in due mondi diversi."}
 fonti:
-  - {id: cortes, tipo: primaria, riscontrata: false, citazione: "H. Cortés, Cartas de relación, 1519-1526"}
-  - {id: diaz, tipo: primaria, riscontrata: false, citazione: "B. Díaz del Castillo, Historia verdadera de la conquista de la Nueva España, pubbl. 1632"}
-  - {id: fiorentino, tipo: primaria, riscontrata: false, citazione: "Codice Fiorentino, Libro XII, completato negli anni 1570", nota: "Redatto da autori nahua sotto la guida del frate Bernardino de Sahagún."}
-  - {id: tlatelolco, tipo: primaria, riscontrata: false, citazione: "Annali di Tlatelolco, XVI secolo", nota: "La data di redazione è discussa."}
-  - {id: lienzo, tipo: primaria, riscontrata: false, citazione: "Lienzo de Tlaxcala, metà del XVI secolo", nota: "Noto da copie."}
-  - {id: restall, tipo: secondaria, riscontrata: false, citazione: "M. Restall, When Montezuma Met Cortés, 2018"}
-  - {id: townsend, tipo: secondaria, riscontrata: false, citazione: "C. Townsend, Fifth Sun. A New History of the Aztecs, 2019"}
+  - {id: cortes, tipo: primaria, riscontrata: true, citazione: "H. Cortés, Cartas de relación, 1519-1526"}
+  - {id: diaz, tipo: primaria, riscontrata: true, citazione: "B. Díaz del Castillo, Historia verdadera de la conquista de la Nueva España, pubbl. 1632"}
+  - {id: fiorentino, tipo: primaria, riscontrata: true, citazione: "Codice Fiorentino, Libro XII, manoscritto del 1577 circa", nota: "Redatto da autori nahua sotto la guida del frate Bernardino de Sahagún."}
+  - {id: tlatelolco, tipo: primaria, riscontrata: true, citazione: "Annali di Tlatelolco, XVI secolo", nota: "La data del 1528 riportata dalla tradizione è contestata; James Lockhart propone gli anni 1540 o dopo."}
+  - {id: lienzo, tipo: primaria, riscontrata: true, citazione: "Lienzo de Tlaxcala, 1552 circa", nota: "L’originale è perduto; si conosce da copie del 1773 e dell’Ottocento."}
+  - {id: restall, tipo: secondaria, riscontrata: true, citazione: "M. Restall, When Montezuma Met Cortés, 2018"}
+  - {id: townsend, tipo: secondaria, riscontrata: true, citazione: "C. Townsend, Fifth Sun. A New History of the Aztecs, 2019"}
   - {id: townsend2003, tipo: secondaria, riscontrata: true, citazione: "C. Townsend, «Burying the White Gods», American Historical Review 108, 2003"}

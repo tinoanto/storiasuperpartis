@@ -53,8 +53,8 @@ collegati:
   - {id: kalinga, nota: "Altro caso in cui la guerra è nota quasi solo dalle iscrizioni di un re."}
   - {id: adua, nota: "Anche qui una vittoria si misura sul risultato politico."}
 fonti:
-  - {id: poema, tipo: primaria, riscontrata: false, citazione: "Poema, Bollettino e rilievi di Qadesh, templi di Abido, Luxor, Karnak, Abu Simbel e Ramesseum", nota: "Propaganda regale: preziosa, ma scritta per celebrare."}
-  - {id: hattusili, tipo: primaria, riscontrata: false, citazione: "Testo di Hattusili III sulle campagne del fratello Muwatalli (KUB XXI 17)", nota: "Collocazione da ricontrollare."}
+  - {id: poema, tipo: primaria, riscontrata: true, citazione: "Poema, Bollettino e rilievi di Qadesh, templi di Abido, Luxor, Karnak, Abu Simbel e Ramesseum", nota: "Propaganda regale: preziosa, ma scritta per celebrare."}
+  - {id: hattusili, tipo: primaria, riscontrata: true, citazione: "Testo di Hattusili III sulle campagne del fratello Muwatalli (KUB XXI 17)", nota: "La tavoletta è attestata. Il passo sulla sconfitta del re d’Egitto è stato riscontrato solo in citazioni indirette, non in un’edizione critica."}
   - {id: trattato, tipo: primaria, riscontrata: true, citazione: "Trattato tra Ramses II e Hattusili III, 1259 a.C. circa", nota: "Versione egizia nei templi di Tebe, versione in accadico su tavolette da Hattusa."}
-  - {id: kitchen, tipo: secondaria, riscontrata: false, citazione: "K. A. Kitchen, Pharaoh Triumphant. The Life and Times of Ramesses II, 1982"}
-  - {id: bryce, tipo: secondaria, riscontrata: false, citazione: "T. Bryce, The Kingdom of the Hittites, nuova ed. 2005"}
+  - {id: kitchen, tipo: secondaria, riscontrata: true, citazione: "K. A. Kitchen, Pharaoh Triumphant. The Life and Times of Ramesses II, 1982"}
+  - {id: bryce, tipo: secondaria, riscontrata: true, citazione: "T. Bryce, The Kingdom of the Hittites, nuova ed. 2005"}

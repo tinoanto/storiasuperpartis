@@ -26,7 +26,7 @@ prospettive:
   - parte: Musulmani del Mediterraneo e del Vicino Oriente
     ruolo: vittima
     sintesi: Una prova mandata da Dio, che svuota città e villaggi.
-    racconto: Ibn al-Wardi, che ne morì, segue il cammino della peste da oriente. Per molti giuristi chi moriva di peste era un martire, ma i medici e i giuristi discutevano anche di contagio. Ibn Khaldun, che perse i genitori, vi lesse la fine di un’epoca.
+    racconto: Ibn al-Wardi, che ne morì ad Aleppo nel 1349, racconta il cammino della peste da oriente in prosa rimata, un genere letterario e non una cronaca. Per molti giuristi chi moriva di peste era un martire, ma i medici e i giuristi discutevano anche di contagio. Ibn Khaldun, che perse i genitori, vi lesse la fine di un’epoca.
     interessi: Conciliare dottrina religiosa ed esperienza, e difendere l’economia agricola colpita.
     fonti: [alwardi, dols]
   - parte: Comunità ebraiche
@@ -42,9 +42,10 @@ valutazione:
     - {testo: "L’accusa agli ebrei era falsa. I massacri furono persecuzioni, non una reazione comprensibile a un pericolo reale.", fonti: [clemente, cohn]}
   contesi:
     - {testo: "L’origine. Il DNA di sepolture del 1338-39 in Kirghizistan indica quell’area, ma il percorso verso il Mar Nero resta da ricostruire.", fonti: [spyrou]}
+    - {testo: "La velocità con cui la peste attraversò l’Asia. Uno studio del 2025 sostiene che l’idea di un’avanzata rapidissima nasca dall’aver preso alla lettera il racconto di Ibn al-Wardi.", fonti: [omar, alwardi]}
     - {testo: "L’uniformità della strage. Lo studio dei pollini suggerisce forti differenze da regione a regione.", fonti: [izdebski, benedictow]}
   miti:
-    - {mito: "La peste arrivò in Europa perché i Mongoli lanciarono cadaveri dentro Caffa.", realta: "Il racconto viene da un autore che probabilmente non era presente; navi, merci, pulci e roditori bastano a spiegare la diffusione.", fonti: [benedictow]}
+    - {mito: "La peste arrivò in Europa perché i Mongoli lanciarono cadaveri dentro Caffa.", realta: "Il racconto è di Gabriele de’ Mussi, che con ogni probabilità non era presente. Gli storici discutono se il lancio sia avvenuto; anche chi lo ritiene plausibile pensa che abbia pesato poco sulla diffusione.", fonti: [wheelis]}
 certezza: {livello: alto, motivazione: "Causa e gravità sono solide. Numero dei morti, origine esatta e vie di diffusione sono ancora oggetto di ricerca."}
 conseguenze:
   breve:
@@ -57,11 +58,13 @@ collegati:
   - {id: tenochtitlan, nota: "Un’altra epidemia, il vaiolo, pesa sull’esito della conquista."}
   - {id: shoah, nota: "Le accuse medievali agli ebrei furono riprese dalla propaganda antisemita moderna."}
 fonti:
-  - {id: boccaccio, tipo: primaria, riscontrata: false, citazione: "G. Boccaccio, Decameron, introduzione alla Prima giornata", nota: "Testimonianza letteraria, debitrice di modelli precedenti."}
-  - {id: alwardi, tipo: primaria, riscontrata: false, citazione: "Ibn al-Wardi, Risalat al-naba’ ‘an al-waba’, 1348 circa"}
-  - {id: clemente, tipo: primaria, riscontrata: false, citazione: "Clemente VI, bolle in difesa degli ebrei, 1348"}
+  - {id: boccaccio, tipo: primaria, riscontrata: true, citazione: "G. Boccaccio, Decameron, introduzione alla Prima giornata", nota: "Testimonianza letteraria, debitrice in particolare di Paolo Diacono."}
+  - {id: alwardi, tipo: primaria, riscontrata: true, citazione: "Ibn al-Wardi, Risalat al-naba’ ‘an al-waba’, 1348-1349", nota: "Testo letterario in prosa rimata (maqama), non una cronaca. Trad. inglese di M. W. Dols, 1974."}
+  - {id: clemente, tipo: primaria, riscontrata: true, citazione: "Clemente VI, bolle in difesa degli ebrei, 6 luglio e 26 settembre 1348", nota: "Le opere consultate non concordano su quale delle due sia la Quamvis perfidiam."}
   - {id: spyrou, tipo: secondaria, riscontrata: true, citazione: "M. A. Spyrou et al., «The source of the Black Death in fourteenth-century central Eurasia», Nature 606, 2022"}
   - {id: izdebski, tipo: secondaria, riscontrata: true, citazione: "A. Izdebski et al., studio palinologico sulla mortalità della peste nera, Nature Ecology & Evolution, 2022"}
-  - {id: benedictow, tipo: secondaria, riscontrata: false, citazione: "O. J. Benedictow, The Black Death 1346-1353. The Complete History, 2004", nota: "Propone stime di mortalità tra le più alte."}
-  - {id: dols, tipo: secondaria, riscontrata: false, citazione: "M. W. Dols, The Black Death in the Middle East, 1977"}
+  - {id: omar, tipo: secondaria, riscontrata: true, citazione: "M. Omar, N. Fancy, «Mamluk Maqāmas on the Black Death», Journal of Arabic and Islamic Studies 25, 2025"}
+  - {id: wheelis, tipo: secondaria, riscontrata: true, citazione: "M. Wheelis, «Biological Warfare at the 1346 Siege of Caffa», Emerging Infectious Diseases 8, 2002"}
+  - {id: benedictow, tipo: secondaria, riscontrata: true, citazione: "O. J. Benedictow, The Black Death 1346-1353. The Complete History, 2004", nota: "Propone stime di mortalità tra le più alte."}
+  - {id: dols, tipo: secondaria, riscontrata: true, citazione: "M. W. Dols, The Black Death in the Middle East, 1977"}
   - {id: cohn, tipo: secondaria, riscontrata: true, citazione: "S. K. Cohn Jr., «The Black Death and the Burning of Jews», Past & Present 196, 2007"}

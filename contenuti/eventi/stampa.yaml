@@ -55,10 +55,10 @@ collegati:
   - {id: peste-nera, nota: "La Magonza di Gutenberg viveva ancora in un’Europa segnata dal calo demografico della peste."}
   - {id: tenochtitlan, nota: "Le lettere di Cortés, stampate in Europa, diffusero presto la versione dei conquistatori."}
 fonti:
-  - {id: shenkuo, tipo: primaria, riscontrata: false, citazione: "Shen Kuo, Mengxi bitan (Appunti dal ruscello dei sogni), 1088 circa"}
-  - {id: jikji, tipo: primaria, riscontrata: false, citazione: "Jikji, tempio Heungdeoksa di Cheongju, 1377", nota: "L’unico volume superstite è alla Bibliothèque nationale de France."}
-  - {id: bibbia, tipo: primaria, riscontrata: false, citazione: "Bibbia a 42 linee, Magonza, 1455 circa"}
-  - {id: tsien, tipo: secondaria, riscontrata: false, citazione: "Tsien Tsuen-hsuin, Paper and Printing, in J. Needham (a cura di), Science and Civilisation in China, vol. 5, parte 1, 1985"}
-  - {id: eisenstein, tipo: secondaria, riscontrata: false, citazione: "E. L. Eisenstein, The Printing Press as an Agent of Change, 1979"}
-  - {id: johns, tipo: secondaria, riscontrata: false, citazione: "A. Johns, The Nature of the Book, 1998"}
+  - {id: shenkuo, tipo: primaria, riscontrata: true, citazione: "Shen Kuo, Mengxi bitan (Appunti dal ruscello dei sogni), 1088 circa"}
+  - {id: jikji, tipo: primaria, riscontrata: true, citazione: "Jikji, tempio Heungdeoksa di Cheongju, 1377", nota: "L’unico volume superstite è alla Bibliothèque nationale de France."}
+  - {id: bibbia, tipo: primaria, riscontrata: true, citazione: "Bibbia a 42 linee, Magonza, 1455 circa"}
+  - {id: tsien, tipo: secondaria, riscontrata: true, citazione: "Tsien Tsuen-hsuin, Paper and Printing, in J. Needham (a cura di), Science and Civilisation in China, vol. 5, parte 1, 1985"}
+  - {id: eisenstein, tipo: secondaria, riscontrata: true, citazione: "E. L. Eisenstein, The Printing Press as an Agent of Change, 1979"}
+  - {id: johns, tipo: secondaria, riscontrata: true, citazione: "A. Johns, The Nature of the Book, 1998"}
   - {id: schwartz, tipo: secondaria, riscontrata: true, citazione: "K. A. Schwartz, «Did Ottoman Sultans Ban Print?», Book History 20, 2017"}

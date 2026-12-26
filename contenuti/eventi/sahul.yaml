@@ -57,4 +57,4 @@ fonti:
   - {id: oconnell, tipo: secondaria, riscontrata: true, citazione: "J. F. O’Connell, J. Allen et al., «When did Homo sapiens first reach Southeast Asia and Sahul?», PNAS 115, 2018"}
   - {id: malaspinas, tipo: secondaria, riscontrata: true, citazione: "A.-S. Malaspinas et al., «A genomic history of Aboriginal Australia», Nature 538, 2016"}
   - {id: nunn, tipo: secondaria, riscontrata: true, citazione: "P. D. Nunn, N. J. Reid, «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago», Australian Geographer 47, 2016"}
-  - {id: mabo, tipo: primaria, riscontrata: false, citazione: "High Court of Australia, Mabo v Queensland (No 2), 1992", nota: "Fonte giuridica sul riconoscimento dei titoli nativi, non sull’arrivo preistorico."}
+  - {id: mabo, tipo: primaria, riscontrata: true, citazione: "High Court of Australia, Mabo v Queensland (No 2), 1992", nota: "Fonte giuridica sul riconoscimento dei titoli nativi, non sull’arrivo preistorico."}

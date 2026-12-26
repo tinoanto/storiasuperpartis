@@ -57,13 +57,13 @@ conseguenze:
 collegati:
   - {id: peste-nera, nota: "Persecuzioni antiebraiche precedenti e lunga storia dei pregiudizi."}
 fonti:
-  - {id: wannsee, tipo: primaria, riscontrata: false, citazione: "Protocollo della conferenza di Wannsee, 20 gennaio 1942"}
-  - {id: himmler, tipo: primaria, riscontrata: false, citazione: "H. Himmler, discorso di Posen, 4 ottobre 1943"}
-  - {id: ringelblum, tipo: primaria, riscontrata: false, citazione: "Archivio Ringelblum (Oyneg Shabes), Varsavia, 1940-1943"}
-  - {id: levi, tipo: primaria, riscontrata: false, citazione: "P. Levi, Se questo è un uomo, 1947"}
-  - {id: convenzione, tipo: primaria, riscontrata: false, citazione: "Nazioni Unite, Convenzione per la prevenzione e la repressione del delitto di genocidio, 9 dicembre 1948"}
-  - {id: hilberg, tipo: secondaria, riscontrata: false, citazione: "R. Hilberg, La distruzione degli ebrei d’Europa, ed. or. 1961", nota: "La sua stima è di circa 5,1 milioni di vittime ebree; altri studi arrivano a circa 6."}
-  - {id: friedlander, tipo: secondaria, riscontrata: false, citazione: "S. Friedländer, The Years of Extermination. Nazi Germany and the Jews, 1939-1945, 2007"}
-  - {id: browning, tipo: secondaria, riscontrata: false, citazione: "C. R. Browning, Uomini comuni, ed. or. 1992"}
-  - {id: kassow, tipo: secondaria, riscontrata: false, citazione: "S. D. Kassow, Who Will Write Our History?, 2007"}
+  - {id: wannsee, tipo: primaria, riscontrata: true, citazione: "Protocollo della conferenza di Wannsee, 20 gennaio 1942", nota: "Verbale rielaborato, non trascrizione. Ne resta una sola copia su trenta."}
+  - {id: himmler, tipo: primaria, riscontrata: true, citazione: "H. Himmler, discorso di Posen, 4 ottobre 1943"}
+  - {id: ringelblum, tipo: primaria, riscontrata: true, citazione: "Archivio Ringelblum (Oyneg Shabes), Varsavia, 1940-1943"}
+  - {id: levi, tipo: primaria, riscontrata: true, citazione: "P. Levi, Se questo è un uomo, 1947"}
+  - {id: convenzione, tipo: primaria, riscontrata: true, citazione: "Nazioni Unite, Convenzione per la prevenzione e la repressione del delitto di genocidio, 9 dicembre 1948"}
+  - {id: hilberg, tipo: secondaria, riscontrata: true, citazione: "R. Hilberg, La distruzione degli ebrei d’Europa, ed. or. 1961", nota: "La sua stima è di circa 5,1 milioni di vittime ebree; altri studi arrivano a circa 6."}
+  - {id: friedlander, tipo: secondaria, riscontrata: true, citazione: "S. Friedländer, The Years of Extermination. Nazi Germany and the Jews, 1939-1945, 2007"}
+  - {id: browning, tipo: secondaria, riscontrata: true, citazione: "C. R. Browning, Uomini comuni, ed. or. 1992"}
+  - {id: kassow, tipo: secondaria, riscontrata: true, citazione: "S. D. Kassow, Who Will Write Our History?, 2007"}
   - {id: picciotto, tipo: secondaria, riscontrata: true, citazione: "L. Picciotto, Il libro della memoria. Gli ebrei deportati dall’Italia (1943-1945), 1991, nuova ed. 2002"}

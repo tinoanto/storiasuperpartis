@@ -39,7 +39,7 @@ valutazione:
     - {testo: "Fu una vittoria etiope decisiva per strategia, logistica e unità politica, non un caso fortunato.", fonti: [jonas, bahru]}
     - {testo: "L’Italia condusse una guerra coloniale di aggressione, basata anche su una lettura forzata del trattato.", fonti: [uccialli, delboca]}
   contesi:
-    - {testo: "Se la differenza tra le due versioni del trattato sia stata inganno deliberato o errore non corretto.", fonti: [bahru, delboca]}
+    - {testo: "Se la differenza tra le due versioni del trattato sia stata inganno deliberato o errore non corretto. Secondo Carlo Giglio i negoziatori avevano concordato una semplice facoltà, ma il testo italiano non fu cambiato.", fonti: [giglio, bahru, delboca]}
     - {testo: "Perché Menelik non proseguì verso l’Eritrea. Si citano rifornimenti, malattie e calcolo politico.", fonti: [jonas, bahru]}
   miti:
     - {mito: "Gli italiani persero solo perché erano pochi contro un’orda male armata.", realta: "Gli etiopi avevano molti fucili moderni e artiglieria, buona informazione e una campagna ben organizzata.", fonti: [jonas, labanca]}
@@ -54,11 +54,12 @@ collegati:
   - {id: haiti, nota: "Vittorie che smentirono l’idea della superiorità militare europea."}
   - {id: little-bighorn, nota: "Vincere una battaglia non sempre basta a vincere la guerra. Ad Adua bastò."}
 fonti:
-  - {id: uccialli, tipo: primaria, riscontrata: false, citazione: "Trattato di Uccialli, 2 maggio 1889, art. 17, testi italiano e amarico"}
-  - {id: proclama, tipo: primaria, riscontrata: false, citazione: "Menelik II, proclama di mobilitazione, settembre 1895"}
-  - {id: baratieri, tipo: primaria, riscontrata: false, citazione: "O. Baratieri, Memorie d’Africa (1892-1896), 1898", nota: "Scritto per difendersi dalle accuse."}
+  - {id: uccialli, tipo: primaria, riscontrata: true, citazione: "Trattato di Uccialli, 2 maggio 1889, art. 17, testi italiano e amarico"}
+  - {id: proclama, tipo: primaria, riscontrata: true, citazione: "Menelik II, proclama di mobilitazione, settembre 1895", nota: "Proclama attestato da studi etiopi; il testo circola in versioni e traduzioni diverse, qui non confrontate."}
+  - {id: baratieri, tipo: primaria, riscontrata: true, citazione: "O. Baratieri, Memorie d’Africa (1892-1896), 1898", nota: "Scritto per difendersi dalle accuse."}
   - {id: addis, tipo: primaria, riscontrata: true, citazione: "Trattato di Addis Abeba, ottobre 1896", nota: "Le opere consultate riportano il 23 o il 26 ottobre."}
   - {id: jonas, tipo: secondaria, riscontrata: true, citazione: "R. Jonas, The Battle of Adwa. African Victory in the Age of Empire, 2011"}
-  - {id: labanca, tipo: secondaria, riscontrata: false, citazione: "N. Labanca, In marcia verso Adua, 1993"}
-  - {id: delboca, tipo: secondaria, riscontrata: false, citazione: "A. Del Boca, Gli italiani in Africa orientale, 1976-1984"}
-  - {id: bahru, tipo: secondaria, riscontrata: false, citazione: "Bahru Zewde, A History of Modern Ethiopia, 1991"}
+  - {id: giglio, tipo: secondaria, riscontrata: true, citazione: "C. Giglio, «Article 17 of the Treaty of Uccialli», Journal of African History 6, 1965"}
+  - {id: labanca, tipo: secondaria, riscontrata: true, citazione: "N. Labanca, In marcia verso Adua, 1993"}
+  - {id: delboca, tipo: secondaria, riscontrata: true, citazione: "A. Del Boca, Gli italiani in Africa orientale, 1976-1984"}
+  - {id: bahru, tipo: secondaria, riscontrata: true, citazione: "Bahru Zewde, A History of Modern Ethiopia, 1991"}

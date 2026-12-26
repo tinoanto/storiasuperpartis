@@ -31,7 +31,7 @@ prospettive:
   - parte: Argentina
     ruolo: vincitore
     sintesi: Onore nazionale per il governo, guerra impopolare per molte province.
-    racconto: Il presidente Mitre rispose all’invasione di Corrientes. In varie province però ci furono diserzioni e rivolte, e Juan Bautista Alberdi condannò la guerra come favorevole al Brasile e a Buenos Aires.
+    racconto: Il presidente Mitre rispose all’invasione di Corrientes. In varie province però ci furono diserzioni e rivolte, e Juan Bautista Alberdi la condannò come una guerra senza motivo.
     interessi: Consolidare lo Stato centrale e ottenere territori contesi.
     fonti: [alberdi, whigham]
   - parte: Uruguay
@@ -60,11 +60,11 @@ conseguenze:
 collegati:
   - {id: haiti, nota: "Schiavitù e servizio militare nelle Americhe dell’Ottocento."}
 fonti:
-  - {id: trattato, tipo: primaria, riscontrata: false, citazione: "Trattato della Triplice Alleanza, 1° maggio 1865"}
-  - {id: centurion, tipo: primaria, riscontrata: false, citazione: "J. C. Centurión, Memorias, o reminiscencias históricas sobre la guerra del Paraguay, 1894-1901", nota: "Memorie di un ufficiale paraguaiano."}
-  - {id: alberdi, tipo: primaria, riscontrata: false, citazione: "J. B. Alberdi, El crimen de la guerra, scritto intorno al 1870"}
-  - {id: doratioto, tipo: secondaria, riscontrata: false, citazione: "F. Doratioto, Maldita guerra. Nova história da Guerra do Paraguai, 2002"}
-  - {id: whigham, tipo: secondaria, riscontrata: false, citazione: "T. L. Whigham, The Paraguayan War, 2002, e The Road to Armageddon, 2017"}
+  - {id: trattato, tipo: primaria, riscontrata: true, citazione: "Trattato della Triplice Alleanza, 1° maggio 1865"}
+  - {id: centurion, tipo: primaria, riscontrata: true, citazione: "J. C. Centurión, Memorias, o reminiscencias históricas sobre la guerra del Paraguay, dal 1894", nota: "Memorie di un ufficiale paraguaiano. I repertori divergono: tre volumi fino al 1897 o quattro fino al 1901."}
+  - {id: alberdi, tipo: primaria, riscontrata: true, citazione: "J. B. Alberdi, El crimen de la guerra, scritto nel 1869-1870, pubblicato postumo nel 1895", nota: "Opera generale contro la guerra; il conflitto con il Paraguay vi compare come esempio."}
+  - {id: doratioto, tipo: secondaria, riscontrata: true, citazione: "F. Doratioto, Maldita guerra. Nova história da Guerra do Paraguai, 2002"}
+  - {id: whigham, tipo: secondaria, riscontrata: true, citazione: "T. L. Whigham, The Paraguayan War, 2002, e The Road to Armageddon, 2017"}
   - {id: stele, tipo: secondaria, riscontrata: true, citazione: "T. L. Whigham, B. Potthast, «The Paraguayan Rosetta Stone», Latin American Research Review 34, 1999"}
   - {id: reber, tipo: secondaria, riscontrata: true, citazione: "V. B. Reber, «The Demographics of Paraguay: A Reinterpretation of the Great War, 1864-70», Hispanic American Historical Review 68, 1988"}
-  - {id: chiavenato, tipo: secondaria, riscontrata: false, citazione: "J. J. Chiavenato, Genocídio americano. A guerra do Paraguai, 1979", nota: "Testo della corrente revisionista, oggi molto criticato."}
+  - {id: chiavenato, tipo: secondaria, riscontrata: true, citazione: "J. J. Chiavenato, Genocídio americano. A guerra do Paraguai, 1979", nota: "Testo della corrente revisionista, oggi molto criticato."}

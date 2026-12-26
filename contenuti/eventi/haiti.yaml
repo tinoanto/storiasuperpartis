@@ -61,9 +61,9 @@ collegati:
   - {id: tenochtitlan, nota: "Le origini del sistema coloniale nelle Americhe."}
   - {id: adua, nota: "Un’altra vittoria su un esercito europeo diventata simbolo internazionale."}
 fonti:
-  - {id: dichiarazione, tipo: primaria, riscontrata: false, citazione: "Dichiarazione d’indipendenza di Haiti, Gonaïves, 1° gennaio 1804"}
+  - {id: dichiarazione, tipo: primaria, riscontrata: true, citazione: "Dichiarazione d’indipendenza di Haiti, Gonaïves, 1° gennaio 1804", nota: "L’originale firmato è perduto; copie a stampa sono ai National Archives di Londra."}
   - {id: ordinanza, tipo: primaria, riscontrata: true, citazione: "Ordinanza di Carlo X sull’indennità di Haiti, 1825"}
-  - {id: geggus, tipo: secondaria, riscontrata: false, citazione: "D. Geggus (a cura di), The Haitian Revolution. A Documentary History, 2014", nota: "Raccolta commentata di documenti."}
+  - {id: geggus, tipo: secondaria, riscontrata: true, citazione: "D. Geggus (a cura di), The Haitian Revolution. A Documentary History, 2014", nota: "Raccolta commentata di documenti."}
   - {id: dubois, tipo: secondaria, riscontrata: true, citazione: "L. Dubois, Avengers of the New World, 2004"}
-  - {id: james, tipo: secondaria, riscontrata: false, citazione: "C. L. R. James, The Black Jacobins, 1938"}
-  - {id: trouillot, tipo: secondaria, riscontrata: false, citazione: "M.-R. Trouillot, Silencing the Past, 1995"}
+  - {id: james, tipo: secondaria, riscontrata: true, citazione: "C. L. R. James, The Black Jacobins, 1938"}
+  - {id: trouillot, tipo: secondaria, riscontrata: true, citazione: "M.-R. Trouillot, Silencing the Past, 1995"}

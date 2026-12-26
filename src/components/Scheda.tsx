@@ -111,7 +111,7 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
             {e.fonti.map((f) => (
               <li key={f.id} id={`fonte-${f.id}`} tabIndex={-1}>
                 {f.citazione}. {f.nota && <span className="nota">{f.nota}</span>}
-                <span className="tipo">Fonte {f.tipo}. {f.riscontrata ? 'Esistenza riscontrata.' : 'Citazione da verificare.'}</span>
+                <span className="tipo">Fonte {f.tipo}. {f.riscontrata ? 'Opera riscontrata, testo non controllato.' : 'Citazione da verificare.'}</span>
               </li>
             ))}
           </ol>
