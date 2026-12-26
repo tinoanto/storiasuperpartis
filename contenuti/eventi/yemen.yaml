@@ -1,0 +1,130 @@
+id: yemen
+titolo: "La guerra in Yemen"
+inizio: 2014
+fine: 2026
+dataTesto: "dal 2014"
+periodoLocale: "Yemen"
+luoghi:
+  - {nome: "Sana’a", lat: 15.37, lon: 44.19}
+  - {nome: "Aden", lat: 12.79, lon: 45.02}
+  - {nome: "Hodeida", lat: 14.8, lon: 42.95}
+  - {nome: "Taiz", lat: 13.58, lon: 44.02}
+  - {nome: "Dahyan (Sa’da)", lat: 17.03, lon: 43.6}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, epidemie, religioni, economia]
+inBreve: "Nel paese più povero d’Arabia un movimento armato del nord prende la capitale. L’Arabia Saudita, con aerei e bombe venduti da americani e inglesi, vuole riportare il vecchio governo in poche settimane. Passano undici anni. Si colpiscono mercati, funerali, uno scuolabus. Per ogni ucciso dalle armi un altro muore di fame o di colera. Gli houthi affamano e imprigionano chi governano. Alla fine del 2026 si combatte ancora."
+antefatti:
+  - {quando: "1918-1990", testo: "Nel nord un imamato zaydita, poi una repubblica. Nel sud la colonia britannica di Aden, poi uno Stato socialista. Nel 1990 si uniscono, nel 1994 il nord vince una guerra.", fonti: [dresch]}
+  - {quando: "2004-2012", testo: "Il presidente Saleh combatte sei guerre contro gli houthi, zayditi emarginati. La rivolta del 2011 lo costringe a lasciare.", fonti: [brandt, dresch], evento: rivolte-arabe}
+fatti:
+  - {testo: "Il 21 settembre 2014 gli houthi, alleati con l’ex nemico Saleh, presero Sana’a.", fonti: [brandt, espertiyemen]}
+  - {testo: "Il 26 marzo 2015 una coalizione guidata da Arabia Saudita ed Emirati cominciò a bombardare e bloccò porti e aeroporti.", fonti: [espertiyemen, ris2216]}
+  - {testo: "L’8 ottobre 2016 bombe su un funerale a Sana’a uccisero circa 140 persone. Il 9 agosto 2018 una bomba americana colpì uno scuolabus a Dahyan, uccidendo 40 bambini.", fonti: [espertiyemen, mwatana]}
+  - {testo: "Gli houthi assediarono Taiz, seminarono mine, sottrassero aiuti e arruolarono bambini.", fonti: [espertiyemen, mwatana]}
+  - {testo: "Il colera contagiò oltre due milioni di persone dal 2016.", fonti: [oms]}
+  - {testo: "L’ONU stimò 377.000 morti entro la fine del 2021, il 60 per cento per fame e malattie.", fonti: [undpyemen]}
+  - {testo: "Una tregua ridusse i combattimenti dal 2022. Nel 2026 sono ripresi tra houthi e sauditi.", fonti: [parlamentouk, ajyemen]}
+potere:
+  rapporto: "Monarchie ricchissime contro un paese affamato. Al suo interno, uomini armati contro chi non lo è."
+  giustificazione: "Ripristinare il governo legittimo. Cacciare aggressori e corrotti."
+  riscontro: "Gli Emirati presero porti e isole nel sud. Gli houthi avevano rovesciato un accordo nazionale."
+  fonti: [espertiyemen, ris2216, mwatana]
+bilancio:
+  vantaggio: "Fabbricanti d’armi occidentali. Capi houthi e signori della guerra."
+  danno: "I bambini yemeniti sotto i cinque anni."
+  prevale: "Nessuno. Gli houthi tengono Sana’a."
+  fonti: [undpyemen, espertiyemen, parlamentouk]
+prospettive:
+  - parte: "Civili yemeniti"
+    ruolo: vittima
+    sintesi: "Scegliamo quale figlio portare all’ospedale."
+    racconto: "Un padre lo disse ai soccorritori. Le Madri dei rapiti manifestano davanti alle prigioni di tutte le parti."
+    voce: diretta
+    motivi:
+      obiettivi: "Farina, stipendi, un figlio liberato."
+      timori: "L’aereo, e il padrone del posto di blocco."
+      convinzioni: "Nessuno combatte per noi."
+    fonti: [mwatana, madriyemen]
+  - parte: "Houthi"
+    ruolo: responsabile
+    sintesi: "Morte all’America, morte a Israele, maledizione agli ebrei, vittoria all’Islam."
+    racconto: "È il loro slogan. Nacquero per difendere una minoranza trascurata e i suoi maestri. Al governo hanno frustato giornalisti e abolito diritti. L’Iran li arma, senza comandarli in tutto."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere, rispetto, un ruolo regionale."
+      timori: "Il ritorno dei sauditi e dei salafiti."
+      convinzioni: "Dio ha scelto la nostra famiglia per guidare."
+    fonti: [huthi, brandt]
+  - parte: "Arabia Saudita ed Emirati"
+    ruolo: responsabile
+    sintesi: "Tempesta decisiva."
+    racconto: "Così si chiamava l’operazione. Riad vide un’altra Hezbollah al confine e ricevette centinaia di missili. Abu Dhabi finanziò i separatisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Un vicino obbediente, i porti."
+      timori: "L’Iran."
+      convinzioni: "Durerà qualche settimana."
+    fonti: [sauditi, espertiyemen]
+  - parte: "Separatisti e gente del sud"
+    ruolo: terzo
+    sintesi: "Nel 1994 ci hanno conquistati. Non siamo mai stati sconfitti."
+    racconto: "Il Consiglio di transizione del sud, armato dagli Emirati, si è disgregato all’inizio del 2026 dopo lo scontro con i sauditi."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato ad Aden."
+      timori: "Essere governati dal nord."
+      convinzioni: "L’unità è stata un errore."
+    fonti: [stc, parlamentouk]
+  - parte: "Stati Uniti, Gran Bretagna, Iran"
+    ruolo: responsabile
+    sintesi: "Vendiamo armi, non decidiamo dove cadono."
+    racconto: "Una corte di Londra sospese per un periodo le licenze. L’Iran spediva pezzi di missile. Dal 2023 gli houthi hanno attaccato navi nel mar Rosso, dicendo di farlo per Gaza, e sono stati bombardati."
+    voce: diretta
+    motivi:
+      obiettivi: "Affari, rotte, influenza."
+      timori: "Perdere un cliente o un alleato."
+      convinzioni: "Se non noi, altri."
+    fonti: [caat, espertiyemen]
+intreccio: "Un accordo nato dopo la rivolta aveva escluso chi si sentiva già escluso. I vicini lessero una lite yemenita come un duello tra Riad e Teheran, e così finì per diventarlo. Chi vendeva bombe contava i contratti."
+vociMancanti: "I muhamashin, yemeniti neri ai margini di tutto. I migranti etiopi, uccisi al confine saudita a centinaia. Gli ultimi ebrei yemeniti, costretti a partire."
+valutazione:
+  consenso:
+    - {testo: "Esperti dell’ONU accertarono possibili crimini di guerra di tutte le parti.", fonti: [espertiyemen, mwatana]}
+  contesi:
+    - {testo: "Quanto gli houthi dipendano dall’Iran.", fonti: [brandt, espertiyemen]}
+    - {testo: "Quanti sono i morti dopo il 2021. Non c’è una stima condivisa.", fonti: [undpyemen, parlamentouk]}
+  miti:
+    - {mito: "È una guerra tra sunniti e sciiti.", realta: "Zayditi e sunniti sciafiiti pregavano nelle stesse moschee. Le cause sono potere, terra e interventi esterni.", fonti: [dresch, brandt]}
+certezza: {livello: medio, motivazione: "Inchieste serie, accesso difficile. L’ONU chiuse nel 2021 il gruppo di esperti, dopo pressioni saudite."}
+conseguenze:
+  breve:
+    - {testo: "Tre abitanti su quattro hanno bisogno di aiuto.", fonti: [undpyemen, ajyemen]}
+  lungo:
+    - {testo: "Saleh cambia di nuovo alleanza e gli houthi lo uccidono nel 2017.", fonti: [brandt]}
+    - {testo: "Nel dicembre 2026 l’ONU avverte del rischio di carestia a Taiz, di nuovo assediata.", fonti: [ajyemen]}
+lettura:
+  testo:
+    - "Sul frammento della bomba di Dahyan si leggeva il nome del fabbricante. I bambini andavano in gita. Un ingegnere in America ha disegnato quel pezzo senza sapere niente di Dahyan. Oggi può saperlo, e possiamo saperlo anche noi."
+    - "Gli houthi avevano ragioni di sentirsi disprezzati. Le hanno spese per comandare da soli, e nelle loro prigioni ci sono altri yemeniti con le stesse ragioni. Le Madri dei rapiti bussano a tutte le porte con la medesima domanda."
+  fonti: [mwatana, madriyemen, huthi, espertiyemen, undpyemen]
+collegati:
+  - {id: rivolte-arabe, nota: "La rivolta del 2011."}
+  - {id: iran-1979, nota: "La rivoluzione che sostiene gli houthi."}
+  - {id: gaza, nota: "La guerra che gli houthi dicono di voler vendicare."}
+  - {id: karbala, nota: "La memoria sciita a cui si richiamano."}
+  - {id: sudan-2023, nota: "I soldati sudanesi mandati là."}
+fonti:
+  - {id: huthi, tipo: primaria, citazione: "Abdul-Malik al-Houthi, discorsi, 2014-2025"}
+  - {id: sauditi, tipo: primaria, citazione: "Adel al-Jubeir, dichiarazione, 25 marzo 2015"}
+  - {id: ris2216, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzione 2216, 14 aprile 2015"}
+  - {id: stc, tipo: primaria, citazione: "Consiglio di transizione del sud, dichiarazione di Aden, 4 maggio 2017"}
+  - {id: madriyemen, tipo: primaria, citazione: "Associazione delle madri dei rapiti, testimonianze, dal 2016"}
+  - {id: caat, tipo: primaria, citazione: "Corte d’appello di Londra, CAAT contro Secretary of State for International Trade, 20 giugno 2019"}
+  - {id: mwatana, tipo: secondaria, citazione: "Mwatana for Human Rights, rapporti, 2015-2025", nota: "Organizzazione yemenita che indaga su tutte le parti."}
+  - {id: espertiyemen, tipo: secondaria, citazione: "ONU, gruppo di eminenti esperti sullo Yemen, rapporti, 2018-2021, e panel di esperti sulle sanzioni"}
+  - {id: undpyemen, tipo: secondaria, citazione: "UNDP, Assessing the Impact of War in Yemen, 23 novembre 2021"}
+  - {id: oms, tipo: secondaria, citazione: "Organizzazione mondiale della sanità, bollettini sul colera in Yemen, 2016-2021"}
+  - {id: parlamentouk, tipo: secondaria, citazione: "House of Commons Library, Yemen, dossier CBP-10427, 2026"}
+  - {id: ajyemen, tipo: secondaria, citazione: "Al Jazeera, servizi su Taiz e la carestia, dicembre 2026"}
+  - {id: brandt, tipo: secondaria, citazione: "M. Brandt, Tribes and Politics in Yemen, 2017"}
+  - {id: dresch, tipo: secondaria, citazione: "P. Dresch, A History of Modern Yemen, 2000"}

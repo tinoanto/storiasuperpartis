@@ -1,0 +1,123 @@
+id: uiguri
+titolo: "La repressione degli uiguri"
+inizio: 2014
+fine: 2026
+dataTesto: "dal 2017"
+periodoLocale: "Xinjiang, Cina"
+luoghi:
+  - {nome: "Kashgar", lat: 39.47, lon: 75.99}
+  - {nome: "Urumqi", lat: 43.83, lon: 87.62}
+  - {nome: "Hotan", lat: 37.11, lon: 79.92}
+aree: [asia-centrale, asia-orientale]
+temi: [diritti, religioni, colonialismo]
+inBreve: "Alle porte del deserto sorgono in pochi mesi recinti con torri di guardia. Dentro ci sono insegnanti, barbieri, nonne che avevano un tappeto da preghiera o un figlio all’estero. Pechino li chiama scuole e parla di terrorismo. Gli attentati c’erano stati davvero. Un programma informatico decide chi è sospetto. Le nascite crollano della metà in due anni. Nessuna potenza musulmana protesta. Molti dei nostri vestiti vengono da quel cotone."
+antefatti:
+  - {quando: "1759-1949", testo: "I Qing conquistano la regione dopo lo sterminio degli zungari. Gli uiguri, musulmani di lingua turca, fondano due brevi repubbliche.", fonti: [millward, bovingdon], evento: zungari}
+  - {quando: "1949-2008", testo: "La Cina comunista porta milioni di coloni han. Le proteste, come a Ghulja nel 1997, sono schiacciate.", fonti: [millward, bovingdon], evento: cina-1949}
+fatti:
+  - {testo: "Il 5 luglio 2009, a Urumqi, una protesta diventò strage. Quasi 200 morti, secondo il governo in gran parte han. Seguirono vendette e sparizioni di uiguri.", fonti: [millward, byler]}
+  - {testo: "Nel 2013-2014 militanti uiguri uccisero civili a Pechino, Urumqi e nella stazione di Kunming, dove morirono 31 persone.", fonti: [librobianco, millward]}
+  - {testo: "Dal 2017 un gran numero di persone fu rinchiuso in centri di trasformazione attraverso l’educazione.", fonti: [karakax, onu2022]}
+  - {testo: "Documenti interni ordinano di non permettere fughe e di sparare a chi scappa.", fonti: [xpf, karakax]}
+  - {testo: "L’ONU ha constatato torture, violenze sessuali credibili e limiti coercitivi alle nascite.", fonti: [onu2022]}
+  - {testo: "Tra il 2017 e il 2019 il tasso di natalità della regione diminuì di quasi metà. Migliaia di moschee e tombe furono modificate o distrutte.", fonti: [onu2022, aspi]}
+potere:
+  rapporto: "Uno Stato di un miliardo e quattrocento milioni di persone contro una minoranza di circa dodici milioni."
+  giustificazione: "Lotta a terrorismo, separatismo ed estremismo. Lavoro e sviluppo."
+  riscontro: "Tra i motivi di detenzione registrati ci sono la barba, un passaporto, avere troppi figli."
+  fonti: [karakax, onu2022, librobianco]
+bilancio:
+  vantaggio: "Imprese del cotone, del pomodoro, dei pannelli solari. L’apparato di sicurezza."
+  danno: "Uiguri, kazaki, kirghizi. Intellettuali e religiosi per primi."
+  prevale: "Il governo cinese."
+  fonti: [aspi, onu2022, byler]
+prospettive:
+  - parte: "Uiguri e kazaki detenuti"
+    ruolo: vittima
+    sintesi: "Dovevamo ringraziare il partito prima di mangiare."
+    racconto: "Lo raccontano Tursunay Ziyawudun, uigura, e Sayragul Sauytbay, kazaka costretta a insegnare in un campo. L’antropologa Rahile Dawut, che studiava i santuari, è stata condannata all’ergastolo."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare a casa, parlare la propria lingua."
+      timori: "Il parente interrogato al posto tuo."
+      convinzioni: "Non ho fatto nulla di male, ho solo pregato."
+    fonti: [sauytbay, dawut]
+  - parte: "Governo cinese"
+    ruolo: responsabile
+    sintesi: "La felicità più grande è la stabilità."
+    racconto: "Mostra strade, salari e nessun attentato dal 2017. In un discorso riservato Xi Jinping chiese di non avere alcuna pietà. Pechino respinse il rapporto dell’ONU con centotrentuno pagine."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità, frontiera, vie commerciali."
+      timori: "Un’altra Unione Sovietica."
+      convinzioni: "Prevenire è più umano che bombardare come hanno fatto altri."
+    fonti: [librobianco, xpf, risposta22]
+  - parte: "Militanti armati"
+    ruolo: responsabile
+    sintesi: "Colpiremo gli infedeli nelle loro stazioni."
+    racconto: "Un piccolo gruppo addestrato in Afghanistan e in Siria. La grande maggioranza degli uiguri non c’entrava e molti ne furono spaventati."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato islamico in Turkestan."
+      timori: "L’assimilazione."
+      convinzioni: "La Cina capisce solo il coltello."
+    fonti: [millward]
+  - parte: "Han dello Xinjiang"
+    ruolo: terzo
+    sintesi: "Dopo il 2009 mia madre non prese più l’autobus."
+    racconto: "Alcuni figli di coloni si sentono a casa e temono violenze. Altri aiutarono vicini uiguri o se ne andarono per disgusto. Molti funzionari dovettero vivere nelle case delle famiglie sorvegliate."
+    voce: altrui
+    motivi:
+      obiettivi: "Sicurezza, lavoro."
+      timori: "Gli attentati, i controlli."
+      convinzioni: "Il governo esagera, però adesso è tranquillo."
+    fonti: [byler]
+  - parte: "Altri Stati e imprese"
+    ruolo: osservatore
+    sintesi: "È un affare interno della Cina."
+    racconto: "Nel 2022 il Consiglio per i diritti umani rifiutò per due voti anche solo di discuterne. Governi musulmani lodarono Pechino. Gli Stati Uniti parlarono di genocidio, mentre combattevano una guerra commerciale."
+    voce: diretta
+    interessi: "Prestiti, mercato, cotone."
+    fonti: [votohrc, aspi]
+intreccio: "Attentati veri fornirono un pretesto a un progetto più vecchio, rendere tutti uguali alla maggioranza. La tecnologia permise di applicarlo a ogni casa. I vicini e i clienti della Cina pesarono i contratti."
+vociMancanti: "I bambini messi in collegio con i genitori detenuti. I kazaki, che parlarono per primi grazie al Kazakistan. Gli uiguri tornati liberi, che non possono raccontare al telefono."
+valutazione:
+  consenso:
+    - {testo: "Vi furono detenzioni arbitrarie di massa e discriminatorie. L’ONU ha scritto che possono essere crimini contro l’umanità.", fonti: [onu2022, karakax]}
+  contesi:
+    - {testo: "Quante persone furono detenute. Molti studiosi indicano intorno a un milione o più. L’ONU non ha potuto confermare una cifra.", fonti: [onu2022, byler]}
+    - {testo: "Se sia genocidio. Lo sostengono diversi parlamenti e un tribunale indipendente di Londra, per le misure sulle nascite. L’ONU non ha usato il termine, la Cina nega tutto.", fonti: [uyghurtribunal, onu2022, risposta22]}
+  miti:
+    - {mito: "È tutta propaganda americana.", realta: "Le prove principali sono documenti cinesi, immagini satellitari e statistiche ufficiali.", fonti: [karakax, xpf, onu2022]}
+    - {mito: "Tutti gli uiguri vogliono la separazione.", realta: "Le richieste più comuni riguardano lingua, fede, lavoro.", fonti: [bovingdon, byler]}
+certezza: {livello: medio, motivazione: "Molti documenti interni usciti di nascosto. Mancano accesso libero e dati attuali."}
+conseguenze:
+  breve:
+    - {testo: "Nel dicembre 2019 il governo dichiara che gli allievi dei centri si sono tutti diplomati.", fonti: [librobianco, risposta22]}
+  lungo:
+    - {testo: "Molti detenuti sono passati a carceri regolari con lunghe pene.", fonti: [byler, onu2022]}
+    - {testo: "Dal 2022 gli Stati Uniti vietano i prodotti della regione salvo prova contraria, e l’Unione europea prepara regole sul lavoro forzato.", fonti: [aspi, votohrc]}
+lettura:
+  testo:
+    - "Rahile Dawut raccoglieva canzoni e preghiere dei santuari del deserto, con fondi pubblici cinesi. Le autorità la premiarono. Poi fu condannata per separatismo. Molti santuari sono spariti, e i suoi libri sono rimasti a dire dove stavano."
+    - "Le vittime della stazione di Kunming meritano di essere nominate, e Pechino lo ricorda con ragione. Trentuno morti non spiegano un tappeto da preghiera scritto su un registro di polizia. Chi dice che altri hanno fatto di peggio in Iraq dice il vero e non risponde."
+  fonti: [sauytbay, dawut, librobianco, karakax, onu2022]
+collegati:
+  - {id: zungari, nota: "La conquista e lo sterminio del Settecento."}
+  - {id: cina-1949, nota: "L’arrivo dello Stato comunista."}
+  - {id: tibet-1950, nota: "L’altra regione di confine sotto controllo."}
+  - {id: undici-settembre, nota: "La guerra al terrorismo presa a modello di linguaggio."}
+fonti:
+  - {id: sauytbay, tipo: primaria, citazione: "Sayragul Sauytbay, A. Cavelius, La testimone chiave, 2020, e testimonianza di Tursunay Ziyawudun, 2021"}
+  - {id: dawut, tipo: primaria, citazione: "Rahile Dawut, scritti sui santuari uiguri, 2002-2017, e notizie sulla condanna, Dui Hua Foundation, 21 settembre 2023"}
+  - {id: karakax, tipo: primaria, citazione: "China Cables, 2019, e lista di Karakax, 2020", nota: "Documenti amministrativi cinesi usciti di nascosto."}
+  - {id: xpf, tipo: primaria, citazione: "Xinjiang Papers, 2019-2021, e Xinjiang Police Files, 2022"}
+  - {id: librobianco, tipo: primaria, citazione: "Consiglio di Stato cinese, libri bianchi sullo Xinjiang, 2018-2019", nota: "Posizione ufficiale."}
+  - {id: risposta22, tipo: primaria, citazione: "Governo cinese, risposta al rapporto dell’ONU, 31 agosto 2022"}
+  - {id: votohrc, tipo: primaria, citazione: "Consiglio ONU per i diritti umani, voto del 6 ottobre 2022, e lettere degli Stati, luglio 2019"}
+  - {id: onu2022, tipo: secondaria, citazione: "Alto commissariato ONU per i diritti umani, rapporto sullo Xinjiang, 31 agosto 2022"}
+  - {id: uyghurtribunal, tipo: secondaria, citazione: "Uyghur Tribunal, giudizio, 9 dicembre 2021", nota: "Tribunale non statale, promosso su richiesta di uiguri in esilio."}
+  - {id: aspi, tipo: secondaria, citazione: "Australian Strategic Policy Institute, Uyghurs for Sale e Cultural Erasure, 2020", nota: "Finanziato in parte da governi occidentali."}
+  - {id: byler, tipo: secondaria, citazione: "D. Byler, Terror Capitalism, 2022"}
+  - {id: bovingdon, tipo: secondaria, citazione: "G. Bovingdon, The Uyghurs: Strangers in Their Own Land, 2010"}
+  - {id: millward, tipo: secondaria, citazione: "J. A. Millward, Eurasian Crossroads, 2007 e 2021"}

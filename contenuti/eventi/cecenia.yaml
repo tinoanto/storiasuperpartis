@@ -109,6 +109,7 @@ collegati:
   - {id: deportazioni-1944, nota: "L’esilio che nessuno aveva dimenticato."}
   - {id: fine-urss, nota: "Il crollo da cui nacque l’indipendenza."}
   - {id: circassi, nota: "La conquista russa del Caucaso."}
+  - {id: ucraina, nota: "Il metodo delle città rase al suolo."}
 fonti:
   - {id: maschadov, tipo: primaria, citazione: "Trattato di pace russo-ceceno, 12 maggio 1997, e appelli di Aslan Maschadov"}
   - {id: putin99, tipo: primaria, citazione: "Vladimir Putin, dichiarazione ad Astana, 24 settembre 1999"}

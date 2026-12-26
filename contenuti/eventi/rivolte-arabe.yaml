@@ -123,6 +123,8 @@ collegati:
   - {id: web, nota: "La rete usata da entrambe le parti."}
   - {id: muro-berlino, nota: "Il paragone che tutti fecero."}
   - {id: siria, nota: "La rivolta finita peggio."}
+  - {id: yemen, nota: "La rivolta diventata guerra."}
+  - {id: sudan-2023, nota: "L’ultima rivoluzione tradita."}
 fonti:
   - {id: bouazizi, tipo: primaria, citazione: "Testimonianze di Mannoubia e Leila Bouazizi, 2010-2011"}
   - {id: tahrir, tipo: primaria, citazione: "Asmaa Mahfouz, video, 18 gennaio 2011, e testimonianze di piazza Tahrir"}

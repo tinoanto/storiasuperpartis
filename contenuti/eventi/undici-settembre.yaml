@@ -113,6 +113,7 @@ collegati:
   - {id: afghanistan-1979, nota: "La guerra da cui nacquero quelle reti."}
   - {id: iraq-2003, nota: "La guerra che ne prese a prestito il motivo."}
   - {id: moghul, nota: "Kabul, un’altra storia della città."}
+  - {id: uiguri, nota: "Una repressione che ne usò le parole."}
 fonti:
   - {id: commissione911, tipo: primaria, citazione: "Commissione nazionale sugli attentati, The 9/11 Commission Report, 22 luglio 2004"}
   - {id: binladen, tipo: primaria, citazione: "Osama bin Laden, dichiarazione del 23 febbraio 1998, e messaggi del 2002 e del 29 ottobre 2004"}

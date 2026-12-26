@@ -122,6 +122,8 @@ collegati:
   - {id: trattati-1919, nota: "La nascita dello Stato iracheno."}
   - {id: baghdad-1258, nota: "Un’altra caduta della stessa città."}
   - {id: siria, nota: "Lo Stato islamico oltre il confine."}
+  - {id: yazidi, nota: "Un popolo travolto dalle conseguenze."}
+  - {id: ucraina, nota: "L’altra aggressione del secolo."}
 fonti:
   - {id: bushirak, tipo: primaria, citazione: "George W. Bush, discorsi, 7 ottobre 2002 e 17 marzo 2003"}
   - {id: downing, tipo: primaria, citazione: "Verbale della riunione di Downing Street, 23 luglio 2002, reso noto nel 2005"}

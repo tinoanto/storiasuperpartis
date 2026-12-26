@@ -102,6 +102,7 @@ collegati:
   - {id: rivoluzione-russa, nota: "La rivoluzione e la prima carestia sovietica."}
   - {id: terrore-staliniano, nota: "Il terrore degli anni seguenti."}
   - {id: grande-balzo, nota: "La stessa politica in Cina."}
+  - {id: ucraina, nota: "La memoria nella guerra attuale."}
 fonti:
   - {id: stalin, tipo: primaria, citazione: "I. Stalin, lettera a L. Kaganovič, 11 agosto 1932", nota: "Documento interno del responsabile."}
   - {id: direttiva, tipo: primaria, citazione: "Partito e governo sovietici, direttiva sul blocco degli spostamenti dei contadini, 22 gennaio 1933", nota: "Documento interno, non destinato al pubblico."}

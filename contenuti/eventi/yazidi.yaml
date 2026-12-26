@@ -1,0 +1,123 @@
+id: yazidi
+titolo: "Il genocidio degli yazidi"
+inizio: 2014
+fine: 2017
+dataTesto: "2014-2017"
+periodoLocale: "Sinjar, Iraq del nord e Siria"
+luoghi:
+  - {nome: "Sinjar", lat: 36.32, lon: 41.86}
+  - {nome: "Kocho", lat: 36.13, lon: 41.72}
+  - {nome: "Lalish", lat: 36.77, lon: 43.3}
+  - {nome: "Raqqa", lat: 35.95, lon: 39.01}
+aree: [vicino-oriente-nord-africa]
+temi: [religioni, diritti, guerre]
+inBreve: "Gli yazidi pregano verso il sole e si tramandano settantatré persecuzioni. Il 3 agosto 2014 arriva l’altra. I soldati curdi che dovevano difenderli se ne vanno di notte. Lo Stato islamico fucila gli uomini, vende le donne con un listino e addestra i bambini a uccidere. Spiega tutto in una rivista a colori. Migliaia di yazidi sono ancora dispersi, e molti vivono in tenda."
+antefatti:
+  - {quando: "XII-XIX secolo", testo: "Intorno alla tomba di Lalish cresce una fede antica e mista, tramandata a voce. I vicini la chiamano a torto adorazione del diavolo. Seguono massacri, anche ottomani.", fonti: [acikyildiz, fuccaro]}
+  - {quando: "1975-2007", testo: "Saddam li trasferisce in villaggi nuovi e vuole che si dichiarino arabi. Dopo l’invasione americana gli attentati del 14 agosto 2007 ne uccidono centinaia.", fonti: [acikyildiz, onuyazidi], evento: iraq-2003}
+fatti:
+  - {testo: "Nel giugno 2014 lo Stato islamico conquistò Mosul.", fonti: [onuyazidi]}
+  - {testo: "All’alba del 3 agosto attaccò Sinjar. I peshmerga curdi si erano ritirati senza avvisare.", fonti: [onuyazidi, murad]}
+  - {testo: "Decine di migliaia di persone fuggirono sul monte senz’acqua. Combattenti curdi venuti dalla Siria aprirono un corridoio, gli Stati Uniti lanciarono viveri e bombe.", fonti: [onuyazidi, cetorelli]}
+  - {testo: "A Kocho, il 15 agosto, furono uccisi quasi tutti gli uomini e poi le donne anziane.", fonti: [murad, onuyazidi]}
+  - {testo: "Uno studio stima circa 3.100 morti in pochi giorni, quasi metà per sete e ferite sul monte, e 6.800 rapiti.", fonti: [cetorelli]}
+  - {testo: "Donne e bambine furono registrate, vendute e rivendute.", fonti: [dabiq, murad, onuyazidi]}
+potere:
+  rapporto: "Un gruppo con armi americane catturate contro contadini disarmati."
+  giustificazione: "Sono pagani, la legge religiosa permette di ridurli in schiavitù."
+  riscontro: "Studiosi musulmani di molti paesi respinsero quella lettura con una lettera firmata."
+  fonti: [dabiq, bagdadi, onuyazidi]
+bilancio:
+  vantaggio: "I combattenti, che ebbero case, oro e donne. Alcuni vicini."
+  danno: "Gli yazidi, le ragazze più di tutti."
+  prevale: "Nessuno. Lo Stato islamico perse il territorio nel 2017-2019."
+  fonti: [onuyazidi, cetorelli, murad]
+prospettive:
+  - parte: "Yazidi"
+    ruolo: vittima
+    sintesi: "Voglio essere l’ultima ragazza al mondo con una storia come la mia."
+    racconto: "Nadia Murad perse la madre e sei fratelli. Una famiglia sunnita di Mosul rischiò la vita per farla uscire. Il capo religioso Baba Sheikh ruppe la tradizione e riaccolse le sopravvissute."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare, giustizia."
+      timori: "Un’altra volta, e un altro silenzio."
+      convinzioni: "Siamo ancora qui."
+    fonti: [murad, babasheikh]
+  - parte: "Stato islamico"
+    ruolo: responsabile
+    sintesi: "La loro stessa esistenza è una domanda a cui dovremo rispondere nel giorno del giudizio."
+    racconto: "Lo scrissero nell’ottobre 2014 su Dabiq per giustificare lo sterminio. Tra loro c’erano migliaia di stranieri, anche europei."
+    voce: diretta
+    motivi:
+      obiettivi: "Cancellare la fede yazida, premiare i combattenti."
+      timori: "Restare senza reclute."
+      convinzioni: "Riportiamo in vita la legge."
+    fonti: [dabiq]
+  - parte: "Vicini arabi e turcomanni"
+    ruolo: terzo
+    sintesi: "Alcuni ci indicarono la porta. Altri ci nascosero."
+    racconto: "Molti yazidi riconobbero tra gli assalitori vicini e padrini di famiglia. Alcuni arabi sunniti morirono per averli aiutati. Dopo, bande yazide si vendicarono su villaggi vicini."
+    voce: altrui
+    motivi:
+      obiettivi: "Sopravvivere, a volte la terra."
+      timori: "Lo Stato islamico, poi la vendetta."
+      convinzioni: "Non eravamo tutti con loro."
+    fonti: [vicini, onuyazidi]
+  - parte: "Governo curdo iracheno"
+    ruolo: terzo
+    sintesi: "Ritirata tattica."
+    racconto: "Così alcuni comandanti. Nessuno è stato processato. Il governo pagò poi riscatti e accolse centinaia di migliaia di profughi."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere il territorio."
+      timori: "Un’avanzata su Erbil."
+      convinzioni: "Mancavano le munizioni."
+    fonti: [onuyazidi]
+  - parte: "Bambini nati dalla violenza"
+    ruolo: vittima
+    sintesi: "Mi chiesero di scegliere tra mio figlio e la mia gente."
+    racconto: "La comunità non li riconosce, la legge irachena li registra come musulmani. Alcune madri li hanno lasciati, altre sono andate via con loro."
+    voce: diretta
+    motivi:
+      obiettivi: "Un nome."
+      timori: "La domanda di chi sei figlio."
+      convinzioni: "Non ho fatto niente."
+    fonti: [bambiniyazidi]
+intreccio: "Un pregiudizio antico fece sembrare possibile ciò che un gruppo nuovo scrisse in un regolamento. Le guerre precedenti avevano distrutto l’esercito iracheno e armato gli estremisti. Chi aveva promesso protezione valutò i propri rischi."
+vociMancanti: "I circa 2.600 dispersi. I cristiani, gli shabak e i turcomanni sciiti colpiti negli stessi giorni. Chi è tornato a Sinjar tra mine e milizie rivali."
+valutazione:
+  consenso:
+    - {testo: "Lo Stato islamico commise genocidio. Lo concluse la commissione dell’ONU nel 2016 e lo hanno riconosciuto tribunali tedeschi.", fonti: [onuyazidi, francoforte, dabiq]}
+  contesi:
+    - {testo: "Quanti furono uccisi. Le autorità yazide indicano circa 5.000 morti, lo studio demografico tra 2.100 e 4.400.", fonti: [cetorelli, onuyazidi]}
+  miti:
+    - {mito: "Adorano il diavolo.", realta: "Venerano l’angelo Melek Taus e un solo Dio. Il nome del diavolo per loro è un insulto.", fonti: [acikyildiz, fuccaro]}
+certezza: {livello: alto, motivazione: "Il gruppo si vantò dei crimini. Testimonianze, fosse e un’indagine demografica li confermano."}
+conseguenze:
+  breve:
+    - {testo: "In Germania, che ne aveva accolte circa mille con i figli, sopravvissute testimoniano contro i loro carnefici.", fonti: [francoforte]}
+  lungo:
+    - {testo: "Nel 2021 l’Iraq approva una legge di risarcimento per le superstiti, applicata lentamente.", fonti: [bambiniyazidi, yazda]}
+    - {testo: "Oltre centomila yazidi vivono ancora nei campi.", fonti: [yazda]}
+lettura:
+  testo:
+    - "Nel 2021 un tribunale di Francoforte condannò un uomo per avere incatenato al sole una bambina di cinque anni finché morì di sete. La madre era in aula. Si chiama Nora. Per la prima volta un giudice pronunciò la parola genocidio per gli yazidi."
+    - "La stessa comunità che accolse le ragazze non accolse i figli nati dalla prigionia. Ha le sue ragioni, è piccola e teme di sparire. Anche una vittima può avere davanti una porta che non apre. Qualcuno, dentro, chiede di aprirla."
+  fonti: [murad, babasheikh, dabiq, cetorelli, onuyazidi]
+collegati:
+  - {id: iraq-2003, nota: "L’invasione da cui nacque lo Stato islamico."}
+  - {id: siria, nota: "L’altra metà del suo territorio."}
+  - {id: anfal, nota: "La violenza precedente nella stessa regione."}
+fonti:
+  - {id: dabiq, tipo: primaria, citazione: "Dabiq n. 4, «The Revival of Slavery Before the Hour», ottobre 2014", nota: "Rivendicazione dei responsabili."}
+  - {id: bagdadi, tipo: primaria, citazione: "Lettera aperta di 126 studiosi musulmani ad Abu Bakr al-Baghdadi, 19 settembre 2014"}
+  - {id: murad, tipo: primaria, citazione: "Nadia Murad, L’ultima ragazza, 2017, e discorso Nobel, 10 dicembre 2018"}
+  - {id: babasheikh, tipo: primaria, citazione: "Baba Sheikh Khurto Hajji Ismail, dichiarazioni, settembre 2014 e febbraio 2015"}
+  - {id: vicini, tipo: primaria, citazione: "Testimonianze di sopravvissuti e vicini, raccolte da Yazda e da Amnesty International, 2014-2015"}
+  - {id: francoforte, tipo: primaria, citazione: "Tribunale superiore di Francoforte, sentenza contro Taha al-J., 30 novembre 2021"}
+  - {id: bambiniyazidi, tipo: primaria, citazione: "Iraq, legge sulle superstiti yazide, 1 marzo 2021, e testimonianze di madri raccolte da Amnesty International, 2020"}
+  - {id: onuyazidi, tipo: secondaria, citazione: "ONU, Commissione d’inchiesta sulla Siria, They Came to Destroy, 15 giugno 2016"}
+  - {id: cetorelli, tipo: secondaria, citazione: "V. Cetorelli et al., «Mortality and Kidnapping Estimates for the Yazidi Population», PLOS Medicine, 2017"}
+  - {id: yazda, tipo: secondaria, citazione: "Yazda, rapporti sugli sfollati e i dispersi, 2021-2025", nota: "Organizzazione yazida."}
+  - {id: fuccaro, tipo: secondaria, citazione: "N. Fuccaro, The Other Kurds, 1999"}
+  - {id: acikyildiz, tipo: secondaria, citazione: "B. Açıkyıldız, The Yezidis, 2010"}

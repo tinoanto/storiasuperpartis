@@ -107,6 +107,7 @@ collegati:
   - {id: terrore-staliniano, nota: "Il sistema che la rese possibile."}
   - {id: popoli-sovietici, nota: "L’occupazione tedesca usata come accusa."}
   - {id: cecenia, nota: "Mezzo secolo dopo, un’altra guerra."}
+  - {id: ucraina, nota: "La Crimea dopo il 2014."}
 fonti:
   - {id: berija, tipo: primaria, citazione: "Telegrammi di L. Berija a Stalin, febbraio-maggio 1944, e decreto n. 5859 del Comitato di difesa, 11 maggio 1944", nota: "Ordini dei responsabili."}
   - {id: registri, tipo: primaria, citazione: "NKVD-MVD, relazioni sui coloni speciali, 1944-1953"}

@@ -91,6 +91,7 @@ collegati:
   - {id: unita-italia, nota: "Lo Stato nato da poco cerca colonie."}
   - {id: berlino-1884, nota: "Le regole della spartizione a cui l’Etiopia si oppose."}
   - {id: etiopia-1935, nota: "L’invasione di quarant’anni dopo."}
+  - {id: tigray, nota: "Lo stesso altopiano, centoventi anni dopo."}
 fonti:
   - {id: uccialli, tipo: primaria, citazione: "Trattato di Uccialli, 2 maggio 1889, art. 17, testi italiano e amarico"}
   - {id: proclama, tipo: primaria, citazione: "Menelik II, proclama di mobilitazione, settembre 1895", nota: "Proclama attestato da studi etiopi; il testo circola in versioni e traduzioni diverse, qui non confrontate."}

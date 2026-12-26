@@ -107,6 +107,7 @@ collegati:
   - {id: guerra-fredda, nota: "La gara tra i due blocchi."}
   - {id: galileo, nota: "Il primo sguardo ravvicinato alla Luna."}
   - {id: diritti-civili, nota: "Le proteste di quegli anni."}
+  - {id: clima, nota: "La fragilità vista in quella foto."}
 fonti:
   - {id: apollo, tipo: primaria, citazione: "NASA, registrazioni e diari di bordo delle missioni Apollo, 1968-1972, e M. Collins, Carrying the Fire, 1974"}
   - {id: gagarin, tipo: primaria, citazione: "Jurij Gagarin, registrazioni del volo e rapporto, 12-13 aprile 1961"}

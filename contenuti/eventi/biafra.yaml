@@ -109,6 +109,7 @@ collegati:
   - {id: indipendenze-africane, nota: "I confini ereditati."}
   - {id: sokoto, nota: "L’antico Stato del nord musulmano."}
   - {id: holodomor, nota: "Un’altra fame legata a uno scontro politico."}
+  - {id: tigray, nota: "Un altro assedio di fame."}
 fonti:
   - {id: ojukwu, tipo: primaria, citazione: "C. Odumegwu Ojukwu, proclamazione del Biafra, 30 maggio 1967, e dichiarazione di Ahiara, 1 giugno 1969"}
   - {id: gowon, tipo: primaria, citazione: "Yakubu Gowon, codice operativo per l’esercito, luglio 1967, e discorso, 15 gennaio 1970"}

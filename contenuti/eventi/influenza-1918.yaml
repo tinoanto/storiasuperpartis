@@ -97,6 +97,7 @@ collegati:
   - {id: peste-giustiniano, nota: "La prima pandemia documentata."}
   - {id: vaiolo, nota: "Una malattia che l’umanità ha sconfitto."}
   - {id: aids, nota: "L’altra grande epidemia del secolo."}
+  - {id: covid, nota: "La pandemia del secolo dopo."}
 fonti:
   - {id: nirala, tipo: primaria, citazione: "Suryakant Tripathi «Nirala», A Life Misspent (Kulli Bhat), 1939", nota: "Poeta indiano, testimone."}
   - {id: commissario, tipo: primaria, citazione: "Commissario sanitario del governo dell’India, rapporto preliminare sull’influenza, 1919", nota: "Fonte coloniale."}

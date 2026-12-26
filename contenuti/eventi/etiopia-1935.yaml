@@ -108,6 +108,7 @@ collegati:
   - {id: fascismo, nota: "Il regime che decise la guerra."}
   - {id: libia, nota: "I metodi già usati da Graziani."}
   - {id: aksum, nota: "La civiltà antica del paese invaso."}
+  - {id: tigray, nota: "Un’altra guerra taciuta."}
 fonti:
   - {id: telegrammi, tipo: primaria, citazione: "Telegrammi di Mussolini, Badoglio, Graziani e Maletti, 1935-1937, Archivio centrale dello Stato", nota: "Ammissione dei responsabili."}
   - {id: badoglio, tipo: primaria, citazione: "Pietro Badoglio, La guerra d’Etiopia, 1936"}

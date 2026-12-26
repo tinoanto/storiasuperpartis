@@ -273,13 +273,13 @@
     - crisi-2008
     - rivolte-arabe
     - siria
-    - {quando: "2014-2017", titolo: "Il genocidio degli yazidi"}
-    - {quando: "dal 2014", titolo: "La guerra in Yemen"}
-    - {quando: "2015", titolo: "L’accordo di Parigi e la crisi del clima"}
+    - yazidi
+    - yemen
+    - clima
     - rohingya
-    - {quando: "dal 2017", titolo: "La repressione degli uiguri"}
-    - {quando: "2020-2023", titolo: "La pandemia di Covid-19"}
-    - {quando: "2020-2022", titolo: "La guerra nel Tigray"}
-    - {quando: "dal 2014", titolo: "La guerra in Ucraina"}
-    - {quando: "dal 2023", titolo: "La guerra in Sudan"}
+    - uiguri
+    - covid
+    - tigray
+    - ucraina
+    - sudan-2023
     - gaza

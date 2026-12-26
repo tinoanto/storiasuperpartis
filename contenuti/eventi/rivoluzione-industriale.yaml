@@ -103,6 +103,7 @@ collegati:
   - {id: metalli, nota: "Un’altra tecnica che cambiò i rapporti di potere."}
   - {id: grande-depressione, nota: "La crisi più grave di quel sistema."}
   - {id: bhopal, nota: "Un disastro della fabbrica moderna."}
+  - {id: clima, nota: "Il conto, due secoli dopo."}
 fonti:
   - {id: sadler, tipo: primaria, citazione: "Parlamento britannico, testimonianze alla commissione Sadler sul lavoro in fabbrica, 1832", nota: "Raccolte per sostenere la riforma."}
   - {id: chadwick, tipo: primaria, citazione: "Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population, 1842"}

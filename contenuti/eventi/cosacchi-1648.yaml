@@ -101,6 +101,7 @@ collegati:
   - {id: holodomor, nota: "Un’altra tragedia della stessa terra."}
   - {id: spartizioni-polonia, nota: "La fine dello Stato indebolito da quelle guerre."}
   - {id: rivoluzione-russa, nota: "I pogrom negli stessi luoghi."}
+  - {id: ucraina, nota: "Il patto del Seicento, riletto nel presente."}
 fonti:
   - {id: hannover, tipo: primaria, citazione: "Nathan Hannover, Yeven Metzulah (L’abisso della disperazione), 1653", nota: "Testimone ebreo."}
   - {id: chmelnyckyj, tipo: primaria, citazione: "Documenti e lettere di Bohdan Chmel’nyc’kyj, 1648-1657"}

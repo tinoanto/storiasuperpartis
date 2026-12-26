@@ -95,6 +95,7 @@ collegati:
   - {id: tenochtitlan, nota: "Lo stesso virus, quando colpì popolazioni che non lo conoscevano."}
   - {id: peste-nera, nota: "Un’epidemia affrontata senza conoscerne la causa."}
   - {id: dichiarazione-1948, nota: "Il diritto alla salute e quello di decidere sul proprio corpo."}
+  - {id: covid, nota: "I vaccini, tra successo e disuguaglianza."}
 fonti:
   - {id: jenner, tipo: primaria, citazione: "E. Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae, 1798"}
   - {id: mather, tipo: primaria, citazione: "C. Mather, lettere e scritti sull’inoculazione, 1716-1721"}

@@ -1,0 +1,132 @@
+id: clima
+titolo: "L’accordo di Parigi e la crisi del clima"
+inizio: 1850
+fine: 2026
+dataTesto: "2015, crisi dal XIX secolo"
+periodoLocale: "tutto il pianeta"
+luoghi:
+  - {nome: "Parigi", lat: 48.95, lon: 2.43}
+  - {nome: "Tuvalu", lat: -8.52, lon: 179.2}
+  - {nome: "Mauna Loa", lat: 19.54, lon: -155.58}
+  - {nome: "Dhaka", lat: 23.81, lon: 90.41}
+  - {nome: "Amazzonia (Altamira)", lat: -3.2, lon: -52.21}
+aree: [europa, oceania, asia-meridionale, sud-america, nord-america, africa-subsahariana]
+temi: [scienza, economia, diritti, migrazioni]
+inBreve: "Quasi tutti i paesi firmano la promessa di tenere il riscaldamento ben sotto i due gradi. Nessuno sarà punito se non la mantiene. Il calore viene soprattutto dal carbone e dal petrolio bruciati per due secoli da pochi paesi. Lo pagano per primi pescatori, contadini e malati di chi ha bruciato meno. Alcune compagnie lo sapevano dagli anni Settanta. Nel 2026 le emissioni non sono ancora scese come promesso."
+antefatti:
+  - {quando: "1750-1950", testo: "Fabbriche, treni e centrali bruciano carbone. Nel 1856 Eunice Foote osserva che l’anidride carbonica trattiene il calore.", fonti: [foote, ipcc], evento: rivoluzione-industriale}
+  - {quando: "1958-1988", testo: "Charles Keeling misura l’aumento della CO₂. Scienziati della Exxon fanno previsioni accurate e l’azienda finanzia il dubbio. Nel 1988 James Hansen avverte il Senato americano.", fonti: [keeling, supran, hansenj]}
+fatti:
+  - {testo: "Nel 1992 a Rio gli Stati riconobbero responsabilità comuni ma diverse. A Kyoto, nel 1997, solo i paesi ricchi ebbero obblighi. Gli Stati Uniti non ratificarono.", fonti: [rio92]}
+  - {testo: "Il 12 dicembre 2015, a Parigi, 195 Stati e l’Unione europea adottarono un accordo per stare ben sotto i 2 °C e tentare 1,5 °C.", fonti: [parigi]}
+  - {testo: "Il 2024 fu il primo anno sopra 1,5 °C.", fonti: [omm]}
+  - {testo: "Il 10 per cento più ricco dell’umanità causa circa metà delle emissioni.", fonti: [chancel]}
+  - {testo: "Nel luglio 2025 la Corte internazionale di giustizia dichiarò che gli Stati hanno obblighi giuridici sul clima. L’aveva chiesto Vanuatu.", fonti: [cigclima]}
+  - {testo: "Gli Stati Uniti sono usciti di nuovo dall’accordo, con effetto dal 27 gennaio 2026.", fonti: [unclima26]}
+potere:
+  rapporto: "Paesi e imprese che hanno emesso di più, contro chi subisce di più e chi non è ancora nato."
+  giustificazione: "Crescita, sicurezza energetica, diritto a svilupparsi."
+  riscontro: "Il diritto a uscire dalla miseria è fondato. La disinformazione pagata dalle compagnie non lo era."
+  fonti: [supran, chancel, rio92]
+bilancio:
+  vantaggio: "Compagnie fossili e chi vi investe. Chi ha usato energia a basso costo per due secoli."
+  danno: "Abitanti di isole, delta e zone aride. Popoli indigeni, poveri delle città calde."
+  prevale: "Per ora il rinvio."
+  fonti: [chancel, supran, unclima26]
+prospettive:
+  - parte: "Paesi vulnerabili"
+    ruolo: vittima
+    sintesi: "Non moriamo, combattiamo."
+    racconto: "È il motto dei giovani del Pacifico. Il ministro di Tuvalu parlò alla conferenza del 2021 con l’acqua alle ginocchia. Tuvalu ha un accordo con l’Australia per accogliere i suoi abitanti."
+    voce: diretta
+    motivi:
+      obiettivi: "1,5 gradi, risarcimento dei danni."
+      timori: "Diventare un popolo senza terra."
+      convinzioni: "Non l’abbiamo causato noi."
+    fonti: [tuvalu, cigclima]
+  - parte: "Paesi emergenti"
+    ruolo: terzo
+    sintesi: "Voi avete già costruito le vostre strade."
+    racconto: "India e Cina ricordano le emissioni storiche. La Cina oggi emette più di tutti e produce la maggior parte dei pannelli solari."
+    voce: diretta
+    motivi:
+      obiettivi: "Elettricità per tutti, industria."
+      timori: "Restare poveri per salvare gli altri."
+      convinzioni: "Chi ha rotto paghi."
+    fonti: [rio92, indiaclima]
+  - parte: "Paesi ricchi e compagnie"
+    ruolo: responsabile
+    sintesi: "Lo stile di vita americano non è negoziabile."
+    racconto: "La frase è attribuita al presidente Bush padre a Rio nel 1992. L’Europa ha ridotto molto e comprato molto da fuori. I cento miliardi l’anno promessi ai poveri arrivarono in ritardo e in gran parte come prestiti."
+    voce: diretta
+    motivi:
+      obiettivi: "Competere, non irritare gli elettori."
+      timori: "La bolletta, le proteste."
+      convinzioni: "La tecnologia risolverà."
+    fonti: [supran, oxfam]
+  - parte: "Popoli indigeni"
+    ruolo: vittima
+    sintesi: "Noi siamo qui a tenere in piedi il cielo."
+    racconto: "Davi Kopenawa, yanomami, lo racconta. Proteggono gran parte delle foreste rimaste, e alcuni sono uccisi per questo. Anche miniere per le batterie e parchi eolici arrivano senza chiedere."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra riconosciuta."
+      timori: "L’incendio, il minatore."
+      convinzioni: "La foresta ha una memoria."
+    fonti: [kopenawa]
+  - parte: "Giovani e scienziati"
+    ruolo: osservatore
+    sintesi: "La nostra casa è in fiamme."
+    racconto: "Greta Thunberg cominciò da sola nel 2018. Lo stesso anno il movimento francese dei gilet gialli protestò contro una tassa che pesava su chi non aveva alternative all’auto."
+    voce: diretta
+    interessi: "Seguire i dati e dividere i costi con giustizia."
+    fonti: [thunberg, gilet]
+intreccio: "L’energia che ha liberato molti dalla fatica ha scaldato l’aria di tutti. I danni arrivano lontano e tardi, i guadagni subito e vicino. Chi sapeva ebbe interesse a confondere, e chi governava trovò comodo aspettare."
+vociMancanti: "I raccoglitori di sale e i muratori che muoiono di caldo senza essere contati. Le specie sparite. I minatori di carbone, a cui nessuno ha offerto un altro lavoro."
+valutazione:
+  consenso:
+    - {testo: "Il riscaldamento dalla metà del XIX secolo è causato dagli esseri umani, circa 1,1-1,4 °C secondo gli anni considerati.", fonti: [ipcc, omm, keeling]}
+  contesi:
+    - {testo: "Quanto debbano pagare i paesi ricchi.", fonti: [rio92, oxfam, cigclima]}
+    - {testo: "Quanto peso dare a nucleare, cattura del carbonio e riduzione dei consumi.", fonti: [ipcc, indiaclima]}
+    - {testo: "Quanti ne uccida ogni anno. Le stime sulle ondate di calore vanno da centinaia di migliaia in su, con metodi diversi.", fonti: [lancetclima, ipcc]}
+  miti:
+    - {mito: "Il clima è sempre cambiato, quindi non dipende da noi.", realta: "Cambiava per cause che oggi sono misurate e non spiegano questo aumento.", fonti: [ipcc, keeling]}
+    - {mito: "Ormai è troppo tardi.", realta: "Ogni decimo di grado evitato riduce i danni. Senza le politiche fatte finora si andava verso quattro gradi, ora verso circa due e mezzo o tre.", fonti: [ipcc, unep]}
+certezza: {livello: alto, motivazione: "Le misure sono tra le più controllate della scienza. Le previsioni hanno margini dichiarati."}
+conseguenze:
+  breve:
+    - {testo: "Il prezzo dell’energia solare scende di circa il 90 per cento in dieci anni.", fonti: [unep, indiaclima]}
+  lungo:
+    - {testo: "La conferenza di Antalya, nel novembre 2026, si chiude senza un’intesa sull’abbandono dei fossili.", fonti: [unclima26]}
+    - {testo: "L’ONU ritiene ormai inevitabile superare 1,5 °C e chiede di farlo per il minor tempo possibile.", fonti: [unclima26, unep]}
+lettura:
+  testo:
+    - "Un dirigente della Exxon lesse un grafico interno nel 1982. Mostrava, con pochissimo errore, la temperatura di oggi. La curva era giusta, e fu chiusa in un cassetto. Pubblicare quel foglio sarebbe costato meno di tutto il resto."
+    - "Un’operaia di Dhaka lavora a quaranta gradi per cucire vestiti che attraversano il mondo. Un camionista francese non può comprare un’auto elettrica. Si accusano di rado a vicenda. Li mettono contro, a volte, quelli che potrebbero pagare senza accorgersene."
+  fonti: [tuvalu, kopenawa, gilet, supran, ipcc]
+collegati:
+  - {id: rivoluzione-industriale, nota: "L’inizio delle emissioni."}
+  - {id: agricoltura, nota: "Il clima stabile in cui nacque la civiltà."}
+  - {id: sahul, nota: "Un’altra età di mari che salivano."}
+  - {id: luna, nota: "La Terra vista da lontano."}
+fonti:
+  - {id: foote, tipo: primaria, citazione: "Eunice Foote, «Circumstances Affecting the Heat of the Sun’s Rays», 1856"}
+  - {id: hansenj, tipo: primaria, citazione: "James Hansen, audizione al Senato americano, 23 giugno 1988"}
+  - {id: rio92, tipo: primaria, citazione: "Convenzione quadro dell’ONU sui cambiamenti climatici, 1992, e protocollo di Kyoto, 1997"}
+  - {id: parigi, tipo: primaria, citazione: "Accordo di Parigi, 12 dicembre 2015"}
+  - {id: tuvalu, tipo: primaria, citazione: "Simon Kofe, discorso alla COP26, novembre 2021, e Pacific Climate Warriors"}
+  - {id: indiaclima, tipo: primaria, citazione: "Narendra Modi, discorso alla COP26, 1 novembre 2021, e contributi nazionali di India e Cina"}
+  - {id: kopenawa, tipo: primaria, citazione: "Davi Kopenawa, B. Albert, La caduta del cielo, 2010"}
+  - {id: thunberg, tipo: primaria, citazione: "Greta Thunberg, discorso di Davos, 25 gennaio 2019"}
+  - {id: gilet, tipo: primaria, citazione: "Quaderni e richieste dei gilet gialli, 2018-2019"}
+  - {id: cigclima, tipo: primaria, citazione: "Corte internazionale di giustizia, parere sugli obblighi degli Stati in materia di clima, 23 luglio 2025"}
+  - {id: unclima26, tipo: primaria, citazione: "ONU, comunicati sul ritiro degli Stati Uniti e sulla COP31, 2026"}
+  - {id: keeling, tipo: secondaria, citazione: "Scripps Institution e NOAA, misure di CO₂ a Mauna Loa, dal 1958"}
+  - {id: supran, tipo: secondaria, citazione: "G. Supran, S. Rahmstorf, N. Oreskes, «Assessing ExxonMobil’s Global Warming Projections», Science 379, 2023"}
+  - {id: ipcc, tipo: secondaria, citazione: "IPCC, sesto rapporto di valutazione, 2021-2023"}
+  - {id: omm, tipo: secondaria, citazione: "Organizzazione meteorologica mondiale, State of the Global Climate 2024, 2025"}
+  - {id: unep, tipo: secondaria, citazione: "UNEP, Emissions Gap Report, ed. 2024-2025"}
+  - {id: chancel, tipo: secondaria, citazione: "L. Chancel, «Global Carbon Inequality over 1990-2019», Nature Sustainability 5, 2022"}
+  - {id: oxfam, tipo: secondaria, citazione: "OCSE, Climate Finance Provided and Mobilised, 2024, e Oxfam, Climate Finance Shadow Report, 2023"}
+  - {id: lancetclima, tipo: secondaria, citazione: "The Lancet Countdown on Health and Climate Change, 2024-2025"}

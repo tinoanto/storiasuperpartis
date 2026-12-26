@@ -1,0 +1,139 @@
+id: tigray
+titolo: "La guerra nel Tigray"
+inizio: 2020
+fine: 2022
+dataTesto: "2020-2022"
+periodoLocale: "Etiopia settentrionale, Eritrea"
+luoghi:
+  - {nome: "Mekelle", lat: 13.5, lon: 39.47}
+  - {nome: "Axum", lat: 14.13, lon: 38.72}
+  - {nome: "Mai Kadra", lat: 14.07, lon: 36.57}
+  - {nome: "Chenna (Amhara)", lat: 13, lon: 37.75}
+aree: [africa-subsahariana]
+temi: [guerre, diritti, epidemie]
+inBreve: "Un primo ministro con il Nobel per la pace manda l’esercito contro una regione del proprio paese. Vi entrano anche i soldati della vicina Eritrea. Telefoni, banche e strade sono tagliati, e il mondo non vede quasi niente. In due anni muoiono forse centinaia di migliaia di persone, molte di fame. Decine di migliaia di donne sono violentate. È tra le guerre più letali del secolo e pochi ne conoscono il nome."
+antefatti:
+  - {quando: "1974-1991", testo: "Dittatura militare e carestie. I guerriglieri del Tigray guidano la vittoria sul regime.", fonti: [markakis, plaut]}
+  - {quando: "1991-2018", testo: "Il partito tigrino domina lo Stato per ventisette anni, con crescita e carceri piene. Una guerra con l’Eritrea fa circa 100.000 morti.", fonti: [markakis, plaut]}
+  - {quando: "2018-2020", testo: "Abiy Ahmed diventa primo ministro, libera prigionieri e fa pace con l’Eritrea. Il Tigray, emarginato, tiene elezioni non autorizzate.", fonti: [abiy, plaut], evento: adua}
+fatti:
+  - {testo: "Nella notte del 3 novembre 2020 forze tigrine attaccarono le basi dell’esercito federale nella regione. Il governo lanciò l’offensiva.", fonti: [abiy, ichree]}
+  - {testo: "Il 9 novembre, a Mai Kadra, giovani tigrini uccisero centinaia di civili amhara. Seguirono uccisioni di tigrini.", fonti: [maikadra, ichree]}
+  - {testo: "Alla fine di novembre soldati eritrei uccisero centinaia di civili ad Axum.", fonti: [axumstrage]}
+  - {testo: "Milizie amhara cacciarono i tigrini dal Tigray occidentale, con campi e stragi. L’inchiesta di due organizzazioni la definì pulizia etnica.", fonti: [hrwtigray]}
+  - {testo: "Nel 2021 le forze tigrine avanzarono nelle regioni amhara e afar, uccidendo e violentando civili.", fonti: [ichree, chenna]}
+  - {testo: "L’ONU accertò che il governo aveva usato la fame come arma.", fonti: [ichree]}
+  - {testo: "La pace di Pretoria fu firmata il 2 novembre 2022.", fonti: [pretoria]}
+potere:
+  rapporto: "Due eserciti nazionali e milizie, con droni stranieri, contro una regione di sei milioni di persone che aveva però una forza armata esperta."
+  giustificazione: "Un’operazione di polizia contro una giunta criminale."
+  riscontro: "Fu tagliato il cibo a tutta la popolazione."
+  fonti: [ichree, abiy, ghent]
+bilancio:
+  vantaggio: "L’Eritrea, che si vendicò. Milizie che presero terra. Venditori di droni."
+  danno: "I civili tigrini, le donne in particolare. Poi amhara e afar."
+  prevale: "Il governo federale, con una pace fragile."
+  fonti: [hrwtigray, ichree, pretoria]
+prospettive:
+  - parte: "Civili tigrini"
+    ruolo: vittima
+    sintesi: "Dissero che un grembo tigrino non doveva più partorire."
+    racconto: "Lo hanno riferito molte donne ai medici e all’ONU. Il medico Fasika Amdeslasie operava a Mekelle senza anestetici. I funerali erano proibiti."
+    voce: diretta
+    motivi:
+      obiettivi: "Cibo, telefono, notizie dei figli."
+      timori: "Le uniformi eritree."
+      convinzioni: "Nel mondo nessuno risponde."
+    fonti: [donnetigray, fasika]
+  - parte: "Governo etiope"
+    ruolo: responsabile
+    sintesi: "Seppelliremo questo nemico con il nostro sangue e le nostre ossa."
+    racconto: "Lo scrisse Abiy nel novembre 2021. Nel discorso per il Nobel aveva detto che la guerra è l’epitome dell’inferno. Molti etiopi avevano sofferto sotto il vecchio regime tigrino e lo appoggiarono."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità dello Stato, potere."
+      timori: "Lo smembramento, i vecchi padroni."
+      convinzioni: "È stata la giunta a colpire per prima."
+    fonti: [abiy]
+  - parte: "Fronte tigrino"
+    ruolo: terzo
+    sintesi: "Resistiamo a chi vuole cancellarci."
+    racconto: "Dirigenti che avevano governato con la polizia si presentarono come vittime. La popolazione li seguì perché l’alternativa era peggiore."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, tornare a contare."
+      timori: "Lo sterminio."
+      convinzioni: "Lo Stato lo abbiamo costruito noi."
+    fonti: [tplf, plaut]
+  - parte: "Amhara e afar"
+    ruolo: vittima
+    sintesi: "Prima vennero a cercare farina, poi i miei figli."
+    racconto: "A Chenna combattenti tigrini uccisero decine di abitanti. Molti amhara considerano il Tigray occidentale terra tolta loro nel 1991."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, sicurezza."
+      timori: "Il ritorno del dominio tigrino."
+      convinzioni: "Dei nostri morti non parla nessuno."
+    fonti: [chenna, maikadra]
+  - parte: "Eritrea"
+    ruolo: responsabile
+    sintesi: "Il gioco è finito."
+    racconto: "Lo disse in sostanza il presidente Isaias Afewerki del Fronte tigrino, nemico di sempre. Negò a lungo di avere truppe. I suoi soldati sono coscritti a tempo indefinito, anche ragazzi."
+    voce: diretta
+    motivi:
+      obiettivi: "Vendetta, eliminare un rivale."
+      timori: "Un’Etiopia forte."
+      convinzioni: "Devono sparire."
+    fonti: [isaias, axumstrage]
+  - parte: "Mondo esterno"
+    ruolo: osservatore
+    sintesi: "Soluzioni africane a problemi africani."
+    racconto: "La formula servì anche a non decidere. Il capo dell’OMS, tigrino, chiese se si guardasse di meno per il colore della pelle. Emirati e Turchia fornirono droni."
+    voce: diretta
+    interessi: "Un alleato grande e stabile."
+    fonti: [tedros, ichree]
+intreccio: "Uno Stato diviso per etnie rese ogni cambio di governo una minaccia per un popolo. I vecchi padroni non accettarono di perdere, i nuovi vollero umiliarli. L’Eritrea aspettava da vent’anni."
+vociMancanti: "Gli irob e i kunama, piccoli popoli di confine. I profughi eritrei nei campi, uccisi da entrambe le parti. I disabili di guerra."
+valutazione:
+  consenso:
+    - {testo: "Tutte le parti commisero crimini di guerra. L’ONU attribuisce alle forze etiopi ed eritree anche crimini contro l’umanità.", fonti: [ichree, hrwtigray, axumstrage]}
+  contesi:
+    - {testo: "Quanti morirono. L’università di Gand stima da 162.000 a 378.000 civili, altri arrivano a 600.000 in tutto. Uno studio sottoposto a revisione calcola circa 102.000 morti in eccesso.", fonti: [ghent, studiotigray]}
+    - {testo: "Se vi sia stato genocidio dei tigrini. Lo sostiene un rapporto di giuristi del New Lines Institute. L’ONU ha segnalato il rischio senza concludere.", fonti: [newlines, ichree]}
+  miti:
+    - {mito: "Fu una guerra tra il governo e un gruppo ribelle.", realta: "Combatté anche un esercito straniero, e la fame colpì tutti gli abitanti.", fonti: [axumstrage, ichree]}
+certezza: {livello: medio, motivazione: "Prove numerose, raccolte spesso a distanza. L’ONU ha dovuto chiudere l’inchiesta nel 2023."}
+conseguenze:
+  breve:
+    - {testo: "I servizi tornano a poco a poco. Molti sfollati non possono rientrare nel Tigray occidentale.", fonti: [pretoria, hrwtigray]}
+  lungo:
+    - {testo: "Dal 2023 una nuova guerra oppone il governo alle milizie amhara, sue alleate di prima.", fonti: [markakis, ichree]}
+    - {testo: "Cresce la tensione tra Etiopia ed Eritrea per l’accesso al mare.", fonti: [plaut]}
+lettura:
+  testo:
+    - "Il comitato norvegese premiò Abiy nel 2019 e nel 2022 dovette ricordargli la sua responsabilità speciale. La pace premiata era stata fatta con l’Eritrea. Con quell’alleato entrò poi nel Tigray."
+    - "Una donna amhara di Chenna e una tigrina di Axum hanno perso entrambe i figli per mano dell’esercito dell’altra. In Etiopia ognuna sente raccontare soprattutto la propria storia. Pochi paesi avrebbero tanto bisogno di farle incontrare."
+  fonti: [donnetigray, abiy, chenna, ichree, ghent]
+collegati:
+  - {id: adua, nota: "L’Etiopia che aveva sconfitto l’Italia."}
+  - {id: etiopia-1935, nota: "L’altra guerra con stragi nel paese."}
+  - {id: aksum, nota: "L’antico regno con capitale ad Axum."}
+  - {id: biafra, nota: "La fame come arma, mezzo secolo prima."}
+fonti:
+  - {id: abiy, tipo: primaria, citazione: "Abiy Ahmed, discorso Nobel, 10 dicembre 2019, e dichiarazioni, 4 novembre 2020 e 3 novembre 2021"}
+  - {id: tplf, tipo: primaria, citazione: "Debretsion Gebremichael e Getachew Reda, dichiarazioni, 2020-2022"}
+  - {id: isaias, tipo: primaria, citazione: "Isaias Afewerki, interviste alla televisione eritrea, 2018-2023"}
+  - {id: donnetigray, tipo: primaria, citazione: "Testimonianze di donne tigrine, Amnesty International, I Don’t Know If They Realized I Was a Person, 11 agosto 2021"}
+  - {id: fasika, tipo: primaria, citazione: "Medici dell’ospedale Ayder di Mekelle, appelli, 2021-2022"}
+  - {id: maikadra, tipo: primaria, citazione: "Commissione etiope per i diritti umani, rapporto su Mai Kadra, 24 novembre 2020"}
+  - {id: chenna, tipo: primaria, citazione: "Testimonianze di abitanti di Chenna e Kobo, raccolte da Human Rights Watch, dicembre 2021"}
+  - {id: tedros, tipo: primaria, citazione: "Tedros Adhanom Ghebreyesus, conferenza stampa, 13 aprile 2022"}
+  - {id: pretoria, tipo: primaria, citazione: "Accordo per la cessazione permanente delle ostilità, Pretoria, 2 novembre 2022"}
+  - {id: axumstrage, tipo: secondaria, citazione: "Amnesty International, The Massacre in Axum, 26 febbraio 2021"}
+  - {id: hrwtigray, tipo: secondaria, citazione: "Human Rights Watch e Amnesty International, We Will Erase You from This Land, 6 aprile 2022"}
+  - {id: ichree, tipo: secondaria, citazione: "ONU, commissione internazionale di esperti sull’Etiopia, rapporti, 2022-2023"}
+  - {id: newlines, tipo: secondaria, citazione: "New Lines Institute, Genocide in Tigray, 2024"}
+  - {id: ghent, tipo: secondaria, citazione: "Università di Gand, J. Nyssen et al., stime dei morti civili, 2021-2023"}
+  - {id: studiotigray, tipo: secondaria, citazione: "Stime di mortalità in eccesso nel Tigray, studio sottoposto a revisione, 2023-2024"}
+  - {id: plaut, tipo: secondaria, citazione: "M. Plaut, S. Vaughan, Understanding Ethiopia’s Tigray War, 2023"}
+  - {id: markakis, tipo: secondaria, citazione: "J. Markakis, Ethiopia: The Last Two Frontiers, 2011"}

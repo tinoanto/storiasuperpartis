@@ -1,0 +1,132 @@
+id: sudan-2023
+titolo: "La guerra in Sudan"
+inizio: 2023
+fine: 2026
+dataTesto: "dal 15 aprile 2023"
+periodoLocale: "Sudan"
+luoghi:
+  - {nome: "Khartoum", lat: 15.5, lon: 32.56}
+  - {nome: "El Fasher", lat: 13.63, lon: 25.35}
+  - {nome: "Geneina", lat: 13.45, lon: 22.45}
+  - {nome: "El Obeid", lat: 13.18, lon: 30.22}
+  - {nome: "Port Sudan", lat: 19.62, lon: 37.22}
+aree: [africa-subsahariana]
+temi: [guerre, diritti, migrazioni, economia]
+inBreve: "Due generali che avevano rubato insieme una rivoluzione si combattono per il potere. Le strade di Khartoum si riempiono di morti. In Darfur gli eredi dei janjaweed ricominciano. A El Fasher, dopo cinquecento giorni di assedio, uccidono in tre giorni almeno seimila persone. Tredici o quattordici milioni hanno lasciato la casa. L’oro sudanese vola a Dubai e tornano droni. È la crisi umanitaria più grande del mondo, quasi senza telecamere."
+antefatti:
+  - {quando: "1898-2011", testo: "La conquista anglo-egiziana unisce popoli molto diversi e favorisce le élite della valle del Nilo. Due guerre civili portano nel 2011 alla nascita del Sud Sudan.", fonti: [berridge, dewaal3], evento: egitto-1882}
+  - {quando: "2003-2017", testo: "Il regime arma i janjaweed in Darfur, poi li trasforma in Forze di supporto rapido, con miniere d’oro e soldati affittati allo Yemen.", fonti: [dewaal3, ffm], evento: darfur}
+  - {quando: "2018-2021", testo: "Una rivolta pacifica, con molte donne, abbatte al-Bashir. Il 3 giugno 2019 i militari ne uccidono oltre cento. Nel 2021 i due generali fanno insieme un golpe contro i civili.", fonti: [salah, berridge], evento: rivolte-arabe}
+fatti:
+  - {testo: "Il 15 aprile 2023 cominciarono i combattimenti a Khartoum tra l’esercito di Abdel Fattah al-Burhan e le Forze di supporto rapido di Mohamed Hamdan Dagalo.", fonti: [burhan, hemedti, ffm]}
+  - {testo: "Nel 2023, a Geneina, le Forze di supporto rapido e milizie alleate uccisero migliaia di masalit. Esperti dell’ONU indicarono 10-15.000 morti.", fonti: [espertisudan, hrwgeneina]}
+  - {testo: "Alla fine di ottobre 2025 presero El Fasher. La missione dell’ONU stima almeno 6.000 uccisi in tre giorni e parla di tratti distintivi di genocidio contro zaghawa e fur.", fonti: [ffm, yale]}
+  - {testo: "L’esercito bombardò mercati e quartieri, bloccò aiuti e colpì civili accusati di collaborare.", fonti: [ffm]}
+  - {testo: "La carestia fu dichiarata in più zone. Decine di migliaia di morti sono accertati, le stime complessive sono molto più alte.", fonti: [ipc, ffm]}
+  - {testo: "Nel 2026 la guerra si è spostata nel Kordofan, con l’assedio di El Obeid e droni di entrambe le parti.", fonti: [onusudan26]}
+potere:
+  rapporto: "Due eserciti ben armati contro una popolazione."
+  giustificazione: "Difendere lo Stato. Difendere la democrazia dagli islamisti."
+  riscontro: "Entrambi avevano arrestato i civili che la democrazia l’avevano chiesta."
+  fonti: [burhan, hemedti, salah, ffm]
+bilancio:
+  vantaggio: "Mercanti d’oro e di droni, gli Emirati, chi rivende gli aiuti."
+  danno: "Masalit, zaghawa, fur. Le donne ovunque. I bambini affamati."
+  prevale: "Nessuno. Il paese è diviso in due."
+  fonti: [espertisudan, ffm, onusudan26]
+prospettive:
+  - parte: "Civili"
+    ruolo: vittima
+    sintesi: "Contavo i miei figli a ogni posto di blocco."
+    racconto: "Sopravvissuti di El Fasher raccontarono uomini separati e fucilati, e ospedali dove uccisero i malati."
+    voce: diretta
+    motivi:
+      obiettivi: "Mangiare, uscire, seppellire."
+      timori: "Il telefono perquisito, la tribù chiesta."
+      convinzioni: "Avevamo fatto una rivoluzione cantando."
+    fonti: [testfasher]
+  - parte: "Esercito e governo di Port Sudan"
+    ruolo: responsabile
+    sintesi: "Non tratteremo con i ribelli."
+    racconto: "Molti sudanesi, anche critici, lo preferiscono all’altra parte. Al suo fianco sono tornati gli islamisti del vecchio regime."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare lo Stato, le proprie aziende."
+      timori: "Una milizia al potere."
+      convinzioni: "Siamo l’istituzione."
+    fonti: [burhan]
+  - parte: "Forze di supporto rapido"
+    ruolo: responsabile
+    sintesi: "Combattiamo per gli emarginati contro la vecchia élite."
+    racconto: "L’emarginazione dell’ovest è reale. Dagalo, mercante di cammelli, ne ha fatto una bandiera. I suoi uomini si filmarono mentre uccidevano."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere, oro, impunità."
+      timori: "Essere sciolte."
+      convinzioni: "Khartoum ci ha sempre disprezzati."
+    fonti: [hemedti, yale]
+  - parte: "Comitati di resistenza e cucine di quartiere"
+    ruolo: protagonista
+    sintesi: "Nessuno viene, quindi cuciniamo noi."
+    racconto: "Le stanze di emergenza nate dalla rivolta sfamano milioni di persone. I volontari sono arrestati e uccisi da entrambi."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere vivi i vicini, un governo civile."
+      timori: "Finire i fagioli."
+      convinzioni: "La rivoluzione continua in pentola."
+    fonti: [cucine]
+  - parte: "Potenze esterne"
+    ruolo: responsabile
+    sintesi: "Smentiamo categoricamente."
+    racconto: "Gli Emirati negano di armare le Forze di supporto rapido, contro molti indizi raccolti dagli esperti dell’ONU. Egitto, Iran, Turchia e altri hanno aiutato l’esercito."
+    voce: diretta
+    motivi:
+      obiettivi: "Oro, porti sul mar Rosso, terra agricola."
+      timori: "Che vinca l’amico di un altro."
+      convinzioni: "Non è affar nostro, dicono."
+    fonti: [espertisudan, emirati]
+intreccio: "Un regime che governava per mezzo di milizie ne allevò una grande quanto l’esercito. I due capi temevano i civili più che la guerra. Chi comprava l’oro la pagò. Il Darfur era il precedente, rimasto senza giustizia per vent’anni."
+vociMancanti: "I profughi eritrei, etiopi e sudsudanesi, sorpresi in un’altra guerra. I nuba. Le donne che si sono uccise per non essere prese."
+valutazione:
+  consenso:
+    - {testo: "Entrambe le parti commettono crimini di guerra. Quelli etnici delle Forze di supporto rapido sono i più gravi.", fonti: [ffm, hrwgeneina, espertisudan]}
+  contesi:
+    - {testo: "Quanti sono morti. Si va da decine di migliaia accertati a stime oltre 150.000, senza un conteggio possibile.", fonti: [ffm, lshtm]}
+    - {testo: "Se sia genocidio. Gli Stati Uniti lo hanno dichiarato nel gennaio 2025. La missione dell’ONU nel 2026 ha indicato a El Fasher elementi propri del genocidio. Solo un tribunale può stabilirlo.", fonti: [ffm, blinkensudan]}
+    - {testo: "Quale sia il ruolo degli Emirati. La causa intentata dal Sudan alla Corte dell’Aia è stata respinta per mancanza di competenza, senza decidere sui fatti.", fonti: [emirati, espertisudan]}
+  miti:
+    - {mito: "È una guerra tra due generali e basta.", realta: "Vi sono dentro popolazioni prese di mira, interessi di almeno dieci paesi e una rivoluzione da schiacciare.", fonti: [dewaal3, ffm]}
+certezza: {livello: medio, motivazione: "Satelliti, filmati degli stessi autori e testimonianze. L’accesso ai luoghi è quasi impossibile."}
+conseguenze:
+  breve:
+    - {testo: "Milioni di persone passano in Ciad, Egitto e Sud Sudan, paesi già in difficoltà.", fonti: [onusudan26, ipc]}
+  lungo:
+    - {testo: "L’ONU ha chiesto miliardi di aiuti e ne ha ricevuti meno della metà.", fonti: [onusudan26]}
+    - {testo: "Alla fine del 2026 nessuna tregua è confermata.", fonti: [onusudan26]}
+lettura:
+  testo:
+    - "Nel 2019 una studentessa in abito bianco, Alaa Salah, cantava in piedi su un’automobile e la folla rispondeva. La foto fece il giro del mondo. Il mondo guardò la foto e poi si girò. Nelle cucine di Khartoum si continua a rispondere."
+    - "A El Fasher le persone uccise nel 2025 avevano spesso i genitori uccisi nel 2003. Un colpevole di allora è stato condannato nello stesso mese di ottobre in cui la città cadeva. Una giustizia che arriva dopo ventidue anni serve ancora a qualcosa. Non è riuscita a fermarli."
+  fonti: [testfasher, cucine, hemedti, ffm, espertisudan]
+collegati:
+  - {id: darfur, nota: "Le stesse milizie, vent’anni prima."}
+  - {id: egitto-1882, nota: "La conquista da cui nacque il Sudan moderno."}
+  - {id: rivolte-arabe, nota: "La rivoluzione del 2018-2019, erede di quelle."}
+  - {id: yemen, nota: "La guerra dove combatterono per denaro."}
+fonti:
+  - {id: burhan, tipo: primaria, citazione: "Abdel Fattah al-Burhan, discorsi, 2021-2026"}
+  - {id: hemedti, tipo: primaria, citazione: "Mohamed Hamdan Dagalo, messaggi registrati, 2023-2026"}
+  - {id: salah, tipo: primaria, citazione: "Alaa Salah, intervento al Consiglio di sicurezza ONU, 29 ottobre 2019, e dichiarazione delle Forze per la libertà e il cambiamento, 1 gennaio 2019"}
+  - {id: testfasher, tipo: primaria, citazione: "Testimonianze di sopravvissuti di El Fasher, raccolte dall’ONU e da organizzazioni sudanesi, 2025-2026"}
+  - {id: cucine, tipo: primaria, citazione: "Emergency Response Rooms, resoconti dei volontari, 2023-2026"}
+  - {id: emirati, tipo: primaria, citazione: "Corte internazionale di giustizia, Sudan contro Emirati Arabi Uniti, ordinanza, 5 maggio 2025"}
+  - {id: blinkensudan, tipo: primaria, citazione: "Antony Blinken, dichiarazione sul Sudan, 7 gennaio 2025"}
+  - {id: ffm, tipo: secondaria, citazione: "ONU, missione d’inchiesta indipendente sul Sudan, rapporti, 2024-2026"}
+  - {id: espertisudan, tipo: secondaria, citazione: "ONU, gruppo di esperti sul Sudan, rapporto, gennaio 2024 e successivi"}
+  - {id: yale, tipo: secondaria, citazione: "Yale Humanitarian Research Lab, analisi satellitari su El Fasher, 2025-2026"}
+  - {id: hrwgeneina, tipo: secondaria, citazione: "Human Rights Watch, The Massalit Will Not Come Home, 9 maggio 2024"}
+  - {id: ipc, tipo: secondaria, citazione: "Integrated Food Security Phase Classification, analisi sul Sudan, 2024-2026"}
+  - {id: lshtm, tipo: secondaria, citazione: "London School of Hygiene and Tropical Medicine, stime di mortalità nello Stato di Khartoum, novembre 2024"}
+  - {id: onusudan26, tipo: secondaria, citazione: "ONU, aggiornamenti umanitari sul Sudan, 2026"}
+  - {id: berridge, tipo: secondaria, citazione: "W. Berridge, J. Lynch, R. Makawi, A. de Waal, Sudan’s Unfinished Democracy, 2022"}
+  - {id: dewaal3, tipo: secondaria, citazione: "A. de Waal, The Real Politics of the Horn of Africa, 2015"}

@@ -111,6 +111,7 @@ collegati:
   - {id: congo, nota: "Le strade coloniali del contagio."}
   - {id: influenza-1918, nota: "Un’altra epidemia raccontata male."}
   - {id: apartheid, nota: "Il paese che ne fu più colpito."}
+  - {id: covid, nota: "Lo stesso scontro sui brevetti."}
 fonti:
   - {id: mmwr, tipo: primaria, citazione: "CDC, «Pneumocystis Pneumonia, Los Angeles», MMWR, 5 giugno 1981"}
   - {id: barre, tipo: primaria, citazione: "F. Barré-Sinoussi et al., Science 220, 20 maggio 1983, e discorso Nobel, 2008"}

@@ -1,0 +1,144 @@
+id: covid
+titolo: "La pandemia di Covid-19"
+inizio: 2019
+fine: 2023
+dataTesto: "2020-2023"
+periodoLocale: "tutto il pianeta"
+luoghi:
+  - {nome: "Wuhan", lat: 30.59, lon: 114.3}
+  - {nome: "Bergamo", lat: 45.7, lon: 9.67}
+  - {nome: "Manaus", lat: -3.12, lon: -60.02}
+  - {nome: "Delhi", lat: 28.61, lon: 77.21}
+  - {nome: "New York", lat: 40.71, lon: -74.01}
+aree: [asia-orientale, europa, nord-america, sud-america, asia-meridionale, africa-subsahariana]
+temi: [epidemie, scienza, economia, diritti]
+inBreve: "Un medico di Wuhan avverte i colleghi di una polmonite strana, e la polizia gli fa firmare che ha mentito. Morirà di quella malattia. In poche settimane metà del mondo è chiusa in casa. In meno di un anno ci sono i vaccini, una cosa mai vista. I paesi ricchi ne comprano più del necessario, gli altri aspettano. Muoiono almeno quindici milioni di persone. Da dove sia venuto il virus non si sa con certezza."
+antefatti:
+  - {quando: "1918-2015", testo: "L’influenza del 1918, poi SARS nel 2003 ed Ebola. Gli esperti avvertono, i governi tagliano le scorte.", fonti: [panelind, tooze2], evento: influenza-1918}
+  - {quando: "2000-2019", testo: "Foreste abbattute, commercio di animali selvatici e viaggi veloci facilitano il passaggio dei virus.", fonti: [sago, panelind]}
+fatti:
+  - {testo: "Il 30 dicembre 2019 l’oculista Li Wenliang avvisò i colleghi. Fu convocato dalla polizia. Morì il 7 febbraio.", fonti: [liwenliang]}
+  - {testo: "Il 23 gennaio 2020 Wuhan fu chiusa. L’11 marzo l’OMS dichiarò la pandemia.", fonti: [omscovid, panelind]}
+  - {testo: "In Italia e altrove gli ospedali non ebbero posto per tutti. Molti anziani morirono soli nelle residenze.", fonti: [bergamo, omsmorti]}
+  - {testo: "Nel dicembre 2020 cominciarono le vaccinazioni. Uno studio stima circa 20 milioni di vite salvate nel primo anno.", fonti: [watson]}
+  - {testo: "I paesi ricchi comprarono la maggior parte delle prime dosi. India e Sudafrica chiesero di sospendere i brevetti. Ottennero poco e tardi.", fonti: [omcderoga, watson]}
+  - {testo: "L’OMS stimò 14,8 milioni di morti in eccesso nel 2020-2021.", fonti: [omsmorti]}
+potere:
+  rapporto: "Un virus uguale per tutti e difese molto diverse tra ricchi e poveri."
+  giustificazione: "Salvare vite, salvare l’economia, difendere la libertà."
+  riscontro: "Chi lavorava con le mani morì di più. I dieci uomini più ricchi raddoppiarono il patrimonio."
+  fonti: [tooze2, oxfamcovid, omsmorti]
+bilancio:
+  vantaggio: "Aziende farmaceutiche e digitali."
+  danno: "Anziani, lavoratori poveri, minoranze, detenuti. I bambini senza scuola."
+  prevale: "I vaccini, in modo diseguale."
+  fonti: [watson, oxfamcovid, unescoscuola]
+prospettive:
+  - parte: "Medici e infermieri"
+    ruolo: protagonista
+    sintesi: "Una società sana non dovrebbe avere una sola voce."
+    racconto: "Lo disse Li Wenliang prima di morire. A Bergamo medici scrissero di dover scegliere. Sul lavoro morirono da 80.000 a 180.000 sanitari, secondo l’OMS."
+    voce: diretta
+    motivi:
+      obiettivi: "Mascherine, letti, riposo."
+      timori: "Portarlo a casa."
+      convinzioni: "Ci chiamano eroi, vorremmo i guanti."
+    fonti: [liwenliang, bergamo]
+  - parte: "Malati e famiglie"
+    ruolo: vittima
+    sintesi: "Mi diedero un sacchetto con l’orologio e il telefono acceso."
+    racconto: "A Delhi nella primavera 2021 si cercava ossigeno per strada. A Manaus finì del tutto. Milioni di persone soffrono ancora di sintomi lunghi."
+    voce: diretta
+    motivi:
+      obiettivi: "Salutare i propri morti."
+      timori: "Morire tra sconosciuti."
+      convinzioni: "Era anziano, e allora?"
+    fonti: [famigliecovid]
+  - parte: "Governi"
+    ruolo: terzo
+    sintesi: "Dovremo abituarci a perdere dei cari."
+    racconto: "Lo disse Johnson nel marzo 2020. Trump confidò a un giornalista di minimizzare. Bolsonaro la chiamò influenzetta. Pechino nascose, poi chiuse tutto per tre anni. La Nuova Zelanda e il Vietnam ebbero all’inizio pochissimi morti."
+    voce: diretta
+    motivi:
+      obiettivi: "Contenere, non perdere consenso."
+      timori: "Il crollo, l’accusa."
+      convinzioni: "Stiamo seguendo la scienza."
+    fonti: [leaders, panelind]
+  - parte: "Lavoratori essenziali e poveri"
+    ruolo: vittima
+    sintesi: "Se resto a casa non mangio."
+    racconto: "In India milioni di operai tornarono a piedi ai villaggi. In molti paesi i nativi e i neri ebbero tassi di morte doppi. Le donne portarono il peso della cura e molte furono picchiate in casa."
+    voce: diretta
+    motivi:
+      obiettivi: "Un sussidio."
+      timori: "La fila, l’autobus."
+      convinzioni: "Siamo essenziali e sostituibili."
+    fonti: [famigliecovid, oxfamcovid]
+  - parte: "Oppositori delle restrizioni"
+    ruolo: terzo
+    sintesi: "Mi avete tolto il lavoro per una cosa che non mi è stata spiegata."
+    racconto: "Alcuni diffondevano falsità e guadagnavano. Altri ponevano domande serie su scuole chiuse, bambini, obblighi. Pochi governi distinsero gli uni dagli altri."
+    voce: altrui
+    motivi:
+      obiettivi: "Decidere del proprio corpo, lavorare."
+      timori: "Uno Stato che controlla tutto."
+      convinzioni: "La paura fa più danni."
+    fonti: [restrizioni]
+  - parte: "Scienziati"
+    ruolo: protagonista
+    sintesi: "Pensavamo a una cosa sola, che funzionasse."
+    racconto: "L’ungherese Katalin Karikó aveva studiato l’RNA per decenni senza fondi. Il cinese Zhang Yongzhen pubblicò il genoma a gennaio, e il suo laboratorio fu chiuso il giorno dopo."
+    voce: diretta
+    motivi:
+      obiettivi: "Capire in fretta, condividere."
+      timori: "Sbagliare davanti a tutti."
+      convinzioni: "I dati cambiano, e noi con loro."
+    fonti: [kariko, omscovid]
+intreccio: "Un rischio annunciato trovò sistemi risparmiati fino all’osso. Il segreto dei primi giorni a Wuhan costò settimane, l’incredulità degli altri ne costò di più. Ogni paese pensò a sé con un nemico che non aveva passaporto."
+vociMancanti: "I detenuti. I marittimi bloccati per mesi sulle navi. I morti dell’Africa e dell’India non registrati. Gli asiatici insultati e aggrediti in Occidente."
+valutazione:
+  consenso:
+    - {testo: "Il virus è nuovo, imparentato con quelli dei pipistrelli, e si diffuse per aria a partire dall’area di Wuhan.", fonti: [sago, omscovid]}
+  contesi:
+    - {testo: "L’origine. Il gruppo di esperti dell’OMS nel giugno 2025 ritenne che le prove disponibili favoriscano un passaggio dagli animali. Non poté escludere un incidente di laboratorio perché la Cina non ha dato i dati richiesti. Alcuni servizi segreti propendono, con poca sicurezza, per l’incidente.", fonti: [sago, servizi]}
+    - {testo: "Quanti morirono in India. L’OMS stima 4,7 milioni, il governo indiano ne conta circa mezzo milione e contesta il metodo.", fonti: [omsmorti, indiagov]}
+    - {testo: "Quali chiusure fossero proporzionate. Molti studi concordano che chiudere le scuole a lungo fu molto dannoso.", fonti: [unescoscuola, panelind, restrizioni]}
+  miti:
+    - {mito: "Era poco più di un’influenza.", realta: "Il numero dei morti in eccesso fu molte volte superiore a quello di un’influenza stagionale.", fonti: [omsmorti]}
+    - {mito: "I vaccini hanno ucciso più del virus.", realta: "Effetti gravi esistono e sono rari. I vaccini evitarono milioni di morti, soprattutto tra gli anziani.", fonti: [watson, omscovid]}
+certezza: {livello: medio, motivazione: "Dati enormi. Origine e bilancio in molti paesi restano incerti."}
+conseguenze:
+  breve:
+    - {testo: "Oltre un miliardo e mezzo di bambini e ragazzi resta senza scuola per settimane o mesi.", fonti: [unescoscuola]}
+  lungo:
+    - {testo: "Nel maggio 2023 l’OMS dichiara finita l’emergenza. La malattia resta.", fonti: [omscovid]}
+    - {testo: "Nel maggio 2025 gli Stati adottano un accordo sulle pandemie, senza gli Stati Uniti. La condivisione di dati e vaccini resta il punto difficile.", fonti: [accordopand]}
+lettura:
+  testo:
+    - "Li Wenliang firmò un foglio in cui prometteva di non dire più il falso. Aveva detto il vero. Due mesi dopo il governo cancellò il rimprovero e lo chiamò martire. La verità su dove cominciò tutto dipende ancora da un permesso dello stesso governo."
+    - "Nel 2020 si cantava dai balconi che eravamo tutti sulla stessa barca. Era la stessa tempesta. Le barche erano diverse, e chi era a terra a distribuire pacchi non aveva un balcone. La prossima volta si potrà cominciare da qui."
+  fonti: [liwenliang, bergamo, famigliecovid, omsmorti, sago]
+collegati:
+  - {id: influenza-1918, nota: "La pandemia di un secolo prima."}
+  - {id: peste-nera, nota: "L’altra epidemia che fermò il mondo."}
+  - {id: vaiolo, nota: "La vittoria di un vaccino condiviso."}
+  - {id: aids, nota: "L’altra lotta su farmaci e brevetti."}
+fonti:
+  - {id: liwenliang, tipo: primaria, citazione: "Li Wenliang, messaggi, 30 dicembre 2019, verbale di ammonizione, 3 gennaio 2020, e intervista a Caixin, 1 febbraio 2020"}
+  - {id: bergamo, tipo: primaria, citazione: "M. Nacoti et al., medici di Bergamo, NEJM Catalyst, 21 marzo 2020"}
+  - {id: famigliecovid, tipo: primaria, citazione: "Testimonianze di familiari e lavoratori, Covid Inquiry britannica, dal 2023, e inchieste indiane, 2020-2021"}
+  - {id: leaders, tipo: primaria, citazione: "Boris Johnson, 12 marzo 2020; Donald Trump, interviste a B. Woodward, febbraio-marzo 2020; Jair Bolsonaro, 24 marzo 2020"}
+  - {id: kariko, tipo: primaria, citazione: "Katalin Karikó, Nonostante tutto, 2023, e D. Weissman, discorsi Nobel, 2023"}
+  - {id: omcderoga, tipo: primaria, citazione: "India e Sudafrica, proposta all’Organizzazione mondiale del commercio, 2 ottobre 2020, e decisione del 17 giugno 2022"}
+  - {id: indiagov, tipo: primaria, citazione: "Governo dell’India, comunicato sulle stime dell’OMS, 5 maggio 2022"}
+  - {id: servizi, tipo: primaria, citazione: "Direttore dell’intelligence nazionale americana, rapporti sull’origine, 2021 e 2023"}
+  - {id: accordopand, tipo: primaria, citazione: "Assemblea mondiale della sanità, accordo sulle pandemie, 20 maggio 2025"}
+  - {id: omscovid, tipo: primaria, citazione: "Organizzazione mondiale della sanità, dichiarazioni, 30 gennaio e 11 marzo 2020, 5 maggio 2023"}
+  - {id: panelind, tipo: secondaria, citazione: "Independent Panel for Pandemic Preparedness and Response, maggio 2021"}
+  - {id: sago, tipo: secondaria, citazione: "SAGO, gruppo consultivo dell’OMS, rapporto sulle origini di SARS-CoV-2, 27 giugno 2025"}
+  - {id: omsmorti, tipo: secondaria, citazione: "Organizzazione mondiale della sanità, stime dei morti in eccesso, 5 maggio 2022"}
+  - {id: watson, tipo: secondaria, citazione: "O. J. Watson et al., «Global Impact of the First Year of COVID-19 Vaccination», The Lancet Infectious Diseases 22, 2022"}
+  - {id: unescoscuola, tipo: secondaria, citazione: "UNESCO, UNICEF, Banca mondiale, The State of the Global Education Crisis, 2021"}
+  - {id: oxfamcovid, tipo: secondaria, citazione: "Oxfam, Inequality Kills, gennaio 2022"}
+  - {id: restrizioni, tipo: secondaria, citazione: "Commissioni d’inchiesta di Svezia, 2022, e Regno Unito, 2024-2025, sulla gestione delle restrizioni"}
+  - {id: tooze2, tipo: secondaria, citazione: "A. Tooze, L’anno del rinoceronte grigio, 2021"}

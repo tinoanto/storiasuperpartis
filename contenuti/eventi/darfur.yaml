@@ -107,6 +107,7 @@ collegati:
   - {id: ruanda, nota: "Il mai più di nove anni prima."}
   - {id: indipendenze-africane, nota: "I confini di uno Stato troppo grande e diseguale."}
   - {id: tratta-transahariana, nota: "La vecchia parola schiavo usata come insulto."}
+  - {id: sudan-2023, nota: "La guerra ricominciata nel 2023."}
 fonti:
   - {id: libronero, tipo: primaria, citazione: "The Black Book: Imbalance of Power and Wealth in Sudan, 2000"}
   - {id: testdarfur, tipo: primaria, citazione: "Testimonianze e disegni raccolti da Waging Peace e Human Rights Watch nei campi del Ciad, 2005-2007"}

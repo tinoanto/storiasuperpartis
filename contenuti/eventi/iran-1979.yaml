@@ -122,6 +122,7 @@ collegati:
   - {id: safavidi, nota: "L’origine dell’Iran sciita."}
   - {id: afghanistan-1979, nota: "Il paese vicino invaso dieci mesi dopo."}
   - {id: iran-iraq, nota: "La guerra che rafforzò il regime."}
+  - {id: yemen, nota: "Un alleato della Repubblica islamica."}
 fonti:
   - {id: khomeini, tipo: primaria, citazione: "Ruhollah Khomeini, Il governo del giurista, 1970, e interviste di Neauphle-le-Château, autunno 1978"}
   - {id: pahlavi, tipo: primaria, citazione: "Mohammad Reza Pahlavi, discorso televisivo, 6 novembre 1978, e Risposta alla storia, 1980"}

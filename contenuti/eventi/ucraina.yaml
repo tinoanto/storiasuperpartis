@@ -1,0 +1,152 @@
+id: ucraina
+titolo: "La guerra in Ucraina"
+inizio: 2014
+fine: 2026
+dataTesto: "dal 2014, invasione dal 24 febbraio 2022"
+periodoLocale: "Ucraina"
+luoghi:
+  - {nome: "Kiev", lat: 50.45, lon: 30.52}
+  - {nome: "Buča", lat: 50.55, lon: 30.22}
+  - {nome: "Mariupol’", lat: 47.1, lon: 37.55}
+  - {nome: "Donetsk", lat: 48.02, lon: 37.8}
+  - {nome: "Sebastopoli", lat: 44.6, lon: 33.52}
+aree: [europa]
+temi: [guerre, colonialismo, diritti, economia]
+inBreve: "La Russia prende la Crimea, poi arma una guerra nell’est, infine attacca un paese di quaranta milioni di abitanti da tre lati. Dice di proteggere i russi e di fermare la NATO. Trova una popolazione che combatte. Città di lingua russa sono rase al suolo per liberarle. Muoiono centinaia di migliaia di soldati. Bambini sono portati via e dati ad altre famiglie. Alla fine del 2026 non c’è ancora una tregua."
+antefatti:
+  - {quando: "IX-XIX secolo", testo: "Russi, ucraini e bielorussi hanno un antenato comune nella Rus’ di Kiev. L’Ucraina cosacca passa poi sotto gli zar, che ne vietano la lingua scritta.", fonti: [plokhy3, kappeler], evento: rus-kiev}
+  - {quando: "1932-1954", testo: "La carestia uccide milioni di ucraini. Nella guerra mondiale il paese è devastato e alcuni nazionalisti compiono stragi. Nel 1954 la Crimea passa all’Ucraina sovietica.", fonti: [plokhy3, kappeler], evento: holodomor}
+  - {quando: "1991-2013", testo: "Il 90 per cento vota per l’indipendenza. L’Ucraina cede le testate in cambio di garanzie. Nel 2008 la NATO promette a Kiev l’ingresso, senza una data.", fonti: [budapest2, bucarest], evento: fine-urss}
+fatti:
+  - {testo: "Nell’inverno 2013-2014 il presidente Janukovyč rinunciò a un accordo con l’Europa. Le proteste di Maidan finirono con circa cento manifestanti e tredici poliziotti uccisi. Il presidente fuggì.", fonti: [maidan, plokhy3]}
+  - {testo: "Nel febbraio-marzo 2014 soldati russi senza insegne occuparono la Crimea, poi annessa con un voto non riconosciuto.", fonti: [putin14, onu262]}
+  - {testo: "Nel Donbas separatisti guidati e armati dalla Russia combatterono contro Kiev. Entro il 2021 morirono oltre 14.000 persone, circa 3.400 civili.", fonti: [ohchrdonbas, cedudonbas]}
+  - {testo: "Gli accordi di Minsk non furono applicati da nessuna delle parti.", fonti: [minsk]}
+  - {testo: "Il 24 febbraio 2022 la Russia invase. A Buča, dopo la ritirata russa, si trovarono i corpi di oltre 400 civili.", fonti: [ohchrua, bucia]}
+  - {testo: "Mariupol’ fu assediata e distrutta, con migliaia di morti.", fonti: [mariupol, ohchrua]}
+  - {testo: "La Corte penale internazionale spiccò un mandato contro Putin per la deportazione di bambini.", fonti: [cpiua]}
+  - {testo: "L’ONU ha accertato oltre 15.000 civili uccisi dal 2022, e il totale reale è molto più alto. Nel solo 2026, fino a novembre, 3.305.", fonti: [ohchrua]}
+potere:
+  rapporto: "Una potenza nucleare tre volte e mezzo più popolosa contro un vicino, aiutato con armi occidentali."
+  giustificazione: "Smilitarizzare e denazificare, difendere il Donbas, fermare la NATO."
+  riscontro: "L’Ucraina non era membro della NATO e non minacciava invasioni. Putin aveva scritto che ucraini e russi sono un popolo solo."
+  fonti: [putin21, onues, ohchrua]
+bilancio:
+  vantaggio: "Industrie militari. Chi compra petrolio russo scontato."
+  danno: "I civili ucraini, soprattutto dell’est. I soldati dei due eserciti, i poveri delle regioni russe."
+  prevale: "Nessuno per ora. La Russia occupa circa un quinto del paese."
+  fonti: [ohchrua, mediazona, plokhy3]
+prospettive:
+  - parte: "Ucraini"
+    ruolo: vittima
+    sintesi: "Ho bisogno di munizioni, non di un passaggio."
+    racconto: "La frase è attribuita a Zelens’kyj, ebreo di lingua russa, a chi gli offriva la fuga. Il giornalista Mstyslav Černov filmò Mariupol’ dall’interno. Dopo quattro anni molti sono stremati e una parte accetterebbe concessioni."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere in uno Stato proprio, garanzie vere."
+      timori: "Una tregua che prepari il prossimo attacco."
+      convinzioni: "Se smettiamo di combattere spariremo noi."
+    fonti: [mariupol, sondaggi]
+  - parte: "Governo russo"
+    ruolo: responsabile
+    sintesi: "L’Ucraina moderna è stata interamente creata dalla Russia."
+    racconto: "Putin lo disse tre giorni prima dell’invasione. L’avvicinamento della NATO era vissuto a Mosca, da molto tempo, come una minaccia. I suoi testi parlano anche di terre storiche e di uno Stato vicino che non dovrebbe esistere."
+    voce: diretta
+    motivi:
+      obiettivi: "Controllo dell’Ucraina, rango di potenza."
+      timori: "Una democrazia di lingua russa accanto."
+      convinzioni: "L’Occidente vuole smembrarci."
+    fonti: [putin21, putin14]
+  - parte: "Abitanti del Donbas e della Crimea"
+    ruolo: terzo
+    sintesi: "Mia madre aspettava i russi. Le bombe russe le hanno preso la casa."
+    racconto: "Alcuni si sentono russi e soffrirono per otto anni i bombardamenti ucraini. Altri fuggirono dalle prigioni dei separatisti. I tatari di Crimea sono perseguitati. Per anni nessuno chiese loro nulla in condizioni libere."
+    voce: altrui
+    motivi:
+      obiettivi: "Non essere sparati, una pensione."
+      timori: "I due artiglieri."
+      convinzioni: "Siamo un pretesto per tutti."
+    fonti: [ohchrdonbas, cedudonbas]
+  - parte: "Russi contrari e soldati russi"
+    ruolo: terzo
+    sintesi: "Mamma, qui non c’è nessun nazista."
+    racconto: "Messaggi intercettati lo ripetono. Migliaia di persone sono state arrestate per una parola o un cartello. Centinaia di migliaia sono espatriate. Altri russi approvano o tacciono."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare, non vergognarsi."
+      timori: "La prigione, il fronte."
+      convinzioni: "Non in mio nome."
+    fonti: [antiguerra, mediazona]
+  - parte: "Stati Uniti ed Europa"
+    ruolo: terzo
+    sintesi: "Finché sarà necessario."
+    racconto: "Così dissero. Armarono Kiev abbastanza da resistere. Dal 2025 Washington preme per un accordo che riconosca di fatto le conquiste."
+    voce: diretta
+    motivi:
+      obiettivi: "Indebolire Mosca, evitare una guerra atomica, spendere meno."
+      timori: "L’allargamento, gli elettori."
+      convinzioni: "L’ordine dei confini va difeso, almeno qui."
+    fonti: [bucarest, onues]
+  - parte: "Paesi del Sud del mondo"
+    ruolo: osservatore
+    sintesi: "I problemi dell’Europa sono i problemi del mondo, e quelli del mondo non sono dell’Europa."
+    racconto: "Lo disse il ministro indiano Jaishankar. Molti condannarono l’invasione all’ONU e rifiutarono le sanzioni, ricordando Iraq e Gaza."
+    voce: diretta
+    interessi: "Grano, pace, una regola sola per tutti."
+    fonti: [sudmondo, onues]
+intreccio: "La Russia non elaborò la fine del suo impero, l’Ucraina scelse di uscirne. L’Occidente promise senza proteggere. Mosca aveva preoccupazioni che si potevano trattare. L’invasione rispose a un’altra idea, che l’Ucraina non avesse diritto a decidere."
+vociMancanti: "I coscritti di Donetsk e Luhansk, mandati avanti quasi senza armi. I rom ucraini respinti alle frontiere. Gli ucraini che rifiutano la leva, e i russi delle minoranze, buriati e daghestani, morti in proporzione più alta."
+valutazione:
+  consenso:
+    - {testo: "L’invasione del 2022 è un’aggressione vietata dalla Carta dell’ONU. Lo dichiararono 141 Stati.", fonti: [onues, ohchrua]}
+    - {testo: "Le forze russe commisero crimini di guerra su larga scala. Violazioni accertate riguardano anche forze ucraine, in numero molto inferiore.", fonti: [ohchrua, bucia, cpiua]}
+  contesi:
+    - {testo: "Quanto contò la NATO. Per Mearsheimer è la causa principale. Goldgeier, Plokhy e molti altri indicano le idee imperiali di Putin e considerano la NATO un fattore minore.", fonti: [mearsheimer, goldgeier, plokhy3]}
+    - {testo: "Quanti soldati sono morti. I nomi russi accertati da giornalisti indipendenti sono ben oltre centomila, le stime sono più alte. Kiev dichiara molto meno di quanto valutino gli osservatori.", fonti: [mediazona]}
+    - {testo: "Se nel 2022 a Istanbul fosse vicino un accordo. Restavano aperte garanzie e dimensioni dell’esercito.", fonti: [istanbul, plokhy3]}
+  miti:
+    - {mito: "In Donbas era in corso un genocidio dei russofoni.", realta: "L’ONU contò i civili uccisi, da entrambe le parti, e calarono a poche decine l’anno prima del 2022. Non trovò genocidio.", fonti: [ohchrdonbas]}
+    - {mito: "Maidan fu un golpe americano.", realta: "Washington ebbe simpatie e contatti. In piazza c’erano centinaia di migliaia di ucraini, e a maggio si votò.", fonti: [maidan, plokhy3]}
+certezza: {livello: alto, motivazione: "I crimini sono molto documentati. Perdite militari e trattative sono coperte dal segreto."}
+conseguenze:
+  breve:
+    - {testo: "Oltre sei milioni di ucraini sono rifugiati all’estero. Il prezzo di grano ed energia sale nel mondo.", fonti: [ohchrua, sudmondo]}
+  lungo:
+    - {testo: "Finlandia e Svezia entrano nella NATO, il contrario di ciò che Mosca diceva di volere.", fonti: [bucarest, plokhy3]}
+    - {testo: "A dicembre 2026 le trattative guidate da Washington non hanno prodotto un cessate il fuoco.", fonti: [ohchrua]}
+lettura:
+  testo:
+    - "Oleksandra Matvijčuk, avvocata di Kiev, documenta crimini dal 2014 e ha condiviso il Nobel del 2022 con i russi di Memorial, sciolti dal loro governo. Alcuni ucraini le rimproverarono quella compagnia. Rispose che i difensori dei diritti si aiutavano sopra i confini quando i governi li alzavano."
+    - "Si può pensare che la NATO sia stata imprudente e che l’invasione sia un crimine. Uno Stato grande può sentirsi minacciato e non per questo prendersi il vicino. Lo stesso valeva a Baghdad nel 2003. Molti nel mondo aspettano di sentirlo dire per tutti e due i casi."
+  fonti: [mariupol, putin21, ohchrdonbas, onues, plokhy3]
+collegati:
+  - {id: rus-kiev, nota: "L’origine contesa."}
+  - {id: cosacchi-1648, nota: "L’Ucraina cosacca e il patto con Mosca."}
+  - {id: holodomor, nota: "La carestia che gli ucraini ricordano."}
+  - {id: fine-urss, nota: "L’indipendenza del 1991."}
+  - {id: deportazioni-1944, nota: "I tatari di Crimea."}
+  - {id: iraq-2003, nota: "Un’altra invasione senza mandato."}
+fonti:
+  - {id: putin14, tipo: primaria, citazione: "Vladimir Putin, discorso sull’annessione della Crimea, 18 marzo 2014"}
+  - {id: putin21, tipo: primaria, citazione: "Vladimir Putin, Sull’unità storica di russi e ucraini, 12 luglio 2021, e discorsi, 21 e 24 febbraio 2022"}
+  - {id: mariupol, tipo: primaria, citazione: "Mstyslav Černov, 20 giorni a Mariupol’, 2023, e Volodymyr Zelens’kyj, discorsi, 2022-2026"}
+  - {id: antiguerra, tipo: primaria, citazione: "OVD-Info, dati sugli arresti, e lettere e intercettazioni di soldati russi, dal 2022"}
+  - {id: budapest2, tipo: primaria, citazione: "Memorandum di Budapest, 5 dicembre 1994"}
+  - {id: bucarest, tipo: primaria, citazione: "NATO, dichiarazione del vertice di Bucarest, 3 aprile 2008"}
+  - {id: minsk, tipo: primaria, citazione: "Accordi di Minsk, 5 settembre 2014 e 12 febbraio 2015"}
+  - {id: istanbul, tipo: primaria, citazione: "Bozze del comunicato di Istanbul, marzo-aprile 2022, pubblicate nel 2024"}
+  - {id: onu262, tipo: primaria, citazione: "Assemblea generale ONU, risoluzione 68/262, 27 marzo 2014"}
+  - {id: onues, tipo: primaria, citazione: "Assemblea generale ONU, risoluzione ES-11/1, 2 marzo 2022"}
+  - {id: cpiua, tipo: primaria, citazione: "Corte penale internazionale, mandati contro V. Putin e M. L’vova-Belova, 17 marzo 2023"}
+  - {id: sudmondo, tipo: primaria, citazione: "Subrahmanyam Jaishankar, intervento a Bratislava, 3 giugno 2022, e dichiarazioni dell’Unione africana"}
+  - {id: cedudonbas, tipo: primaria, citazione: "Corte europea dei diritti dell’uomo, Ucraina e Paesi Bassi contro Russia, 30 novembre 2022 e 9 luglio 2025"}
+  - {id: maidan, tipo: secondaria, citazione: "Consiglio d’Europa, International Advisory Panel, rapporto su Maidan, 31 marzo 2015"}
+  - {id: ohchrdonbas, tipo: secondaria, citazione: "Alto commissariato ONU per i diritti umani, rapporti sull’Ucraina e vittime del conflitto, 2014-2022"}
+  - {id: ohchrua, tipo: secondaria, citazione: "Alto commissariato ONU per i diritti umani e Commissione d’inchiesta sull’Ucraina, rapporti, 2022-dicembre 2026"}
+  - {id: bucia, tipo: secondaria, citazione: "Alto commissariato ONU, rapporto sulle uccisioni nelle regioni di Kiev, Černihiv e Sumy, 7 dicembre 2022"}
+  - {id: mediazona, tipo: secondaria, citazione: "Mediazona e BBC Russian, conteggio nominativo dei soldati russi morti, dal 2022"}
+  - {id: sondaggi, tipo: secondaria, citazione: "Istituto internazionale di sociologia di Kiev, sondaggi, 2022-2026"}
+  - {id: mearsheimer, tipo: secondaria, citazione: "J. J. Mearsheimer, «Why the Ukraine Crisis Is the West’s Fault», Foreign Affairs, 2014"}
+  - {id: goldgeier, tipo: secondaria, citazione: "J. Goldgeier, analisi sulle cause della guerra, Stanford, 2022-2025"}
+  - {id: kappeler, tipo: secondaria, citazione: "A. Kappeler, Ungleiche Brüder. Russen und Ukrainer, 2017"}
+  - {id: plokhy3, tipo: secondaria, citazione: "S. Plokhy, The Russo-Ukrainian War, 2023", nota: "Storico ucraino di Harvard."}
