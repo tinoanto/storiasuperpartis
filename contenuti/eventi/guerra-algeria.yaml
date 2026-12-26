@@ -109,6 +109,7 @@ collegati:
   - {id: algeria-1830, nota: "La conquista da cui tutto partì."}
   - {id: indocina-1946, nota: "La sconfitta di sei mesi prima."}
   - {id: seconda-guerra, nota: "I soldati algerini che combatterono per la Francia."}
+  - {id: suez-ungheria, nota: "L’alleato egiziano attaccato da Parigi."}
 fonti:
   - {id: fln, tipo: primaria, citazione: "Proclama del FLN, 1 novembre 1954, e piattaforma della Soummam, agosto 1956"}
   - {id: drif, tipo: primaria, citazione: "Zohra Drif, Mémoires d’une combattante de l’ALN, 2013"}

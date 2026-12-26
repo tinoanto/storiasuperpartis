@@ -100,6 +100,7 @@ collegati:
   - {id: guerra-civile-usa, nota: "La guerra che aveva promesso quei diritti."}
   - {id: gandhi, nota: "Da dove veniva il metodo nonviolento."}
   - {id: vietnam, nota: "La guerra contestata da King."}
+  - {id: sessantotto, nota: "I movimenti che ne ripresero i metodi."}
 fonti:
   - {id: king, tipo: primaria, citazione: "M. L. King, Lettera dal carcere di Birmingham, 16 aprile 1963"}
   - {id: hamer, tipo: primaria, citazione: "F. L. Hamer, testimonianza alla convention democratica, 22 agosto 1964"}

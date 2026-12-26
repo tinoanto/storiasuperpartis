@@ -107,6 +107,7 @@ collegati:
   - {id: tratta-atlantica, nota: "Il commercio che legò l’impero all’Europa."}
   - {id: mansa-musa, nota: "Un altro impero dell’oro, più a nord."}
   - {id: congo, nota: "La conquista coloniale nel centro dell’Africa."}
+  - {id: indipendenze-africane, nota: "Il regno nello Stato indipendente."}
 fonti:
   - {id: tradizione, tipo: primaria, citazione: "Tradizioni orali ashanti, tra cui la Storia degli Ashanti compilata sotto Prempeh II, anni 1930-1940", nota: "Voce della corte."}
   - {id: bowdich, tipo: primaria, citazione: "T. E. Bowdich, Mission from Cape Coast Castle to Ashantee, 1819"}

@@ -1,0 +1,129 @@
+id: indipendenze-africane
+titolo: "Le indipendenze africane"
+inizio: 1957
+fine: 1975
+dataTesto: "1957-1975"
+periodoLocale: "Africa"
+luoghi:
+  - {nome: "Accra", lat: 5.56, lon: -0.2}
+  - {nome: "Conakry", lat: 9.54, lon: -13.68}
+  - {nome: "Dakar", lat: 14.69, lon: -17.45}
+  - {nome: "Dar es Salaam", lat: -6.79, lon: 39.21}
+  - {nome: "Yaoundé", lat: 3.87, lon: 11.52}
+aree: [africa-subsahariana]
+temi: [colonialismo, diritti, economia]
+inBreve: "In diciotto anni quasi cinquanta paesi cambiano bandiera. A volte bastano scioperi e voti, a volte si combatte. I confini sono quelli tirati dagli europei. Le miniere restano spesso a chi le aveva. Chi governa deve costruire scuole, unità e bilanci tutti insieme, mentre le vecchie potenze e le nuove tirano ognuna dalla propria parte."
+antefatti:
+  - {quando: "1884-1945", testo: "Spartizione, lavoro forzato, tasse. Milioni di africani combattono in due guerre mondiali e tornano senza diritti.", fonti: [cooper], evento: berlino-1884}
+  - {quando: "1945", testo: "A Manchester il congresso panafricano chiede l’indipendenza immediata.", fonti: [manchester, nkrumah]}
+fatti:
+  - {testo: "Il Ghana diventò indipendente il 6 marzo 1957, guidato da Kwame Nkrumah.", fonti: [nkrumah]}
+  - {testo: "Nel 1958 la Guinea votò no alla Comunità francese. I funzionari francesi partirono portandosi via archivi e telefoni.", fonti: [toure, cooper]}
+  - {testo: "Nel 1960 diventarono indipendenti diciassette paesi.", fonti: [cooper, onu1514]}
+  - {testo: "In Camerun la Francia represse l’Unione delle popolazioni con villaggi bruciati e decine di migliaia di morti. Ne avvelenò un capo, Félix Moumié.", fonti: [camerun]}
+  - {testo: "Accordi riservati lasciarono a Parigi basi, moneta e precedenza sulle materie prime.", fonti: [pigeaud, cooper]}
+  - {testo: "Dal 1974, caduta la dittatura a Lisbona, finì l’impero portoghese.", fonti: [cabral, cooper]}
+potere:
+  rapporto: "Imperi indeboliti ma ancora ricchi e armati, contro movimenti con il numero dalla loro parte."
+  giustificazione: "Preparare popoli non ancora pronti."
+  riscontro: "Il Congo belga aveva formato meno di trenta laureati. L’impreparazione era il risultato di una scelta."
+  fonti: [cooper, onu1514]
+bilancio:
+  vantaggio: "Le nuove élite africane. Le imprese europee che tennero i contratti. Milioni di bambini mandati a scuola."
+  danno: "Chi scelse la rottura e fu punito. Gli oppositori dei nuovi governi."
+  prevale: "Gli Stati indipendenti, con sovranità limitata."
+  fonti: [camerun, pigeaud, cooper]
+prospettive:
+  - parte: "Capi indipendentisti"
+    ruolo: vincitore
+    sintesi: "Cercate prima il regno politico, e tutto il resto vi sarà dato."
+    racconto: "Nkrumah scrisse poi che senza economia propria il regno politico era a metà. Fece una legge per arrestare senza processo e fu rovesciato nel 1966."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità del continente, industria."
+      timori: "I capi di regione, i golpe comprati."
+      convinzioni: "L’Africa deve unirsi."
+    fonti: [nkrumah, toure]
+  - parte: "Popolazioni"
+    ruolo: protagonista
+    sintesi: "Ballammo tre giorni. Il quarto andammo al lavoro, dallo stesso padrone."
+    racconto: "Scrittori come Ngũgĩ e Sembène raccontarono la festa e la delusione. Le venditrici di Lomé e di Accra avevano finanziato i partiti."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, scuola, ospedale."
+      timori: "Le nuove tasse."
+      convinzioni: "Adesso tocca ai nostri figli."
+    fonti: [ngugi]
+  - parte: "Francia, Gran Bretagna, Portogallo"
+    ruolo: sconfitto
+    sintesi: "Meglio andarsene restando."
+    racconto: "Macmillan parlò del vento del cambiamento. Parigi concesse bandiere e tenne la moneta. Lisbona combatté fino al 1974."
+    voce: diretta
+    motivi:
+      obiettivi: "Influenza, materie prime."
+      timori: "Il comunismo, il discredito."
+      convinzioni: "Abbiamo portato la civiltà."
+    fonti: [macmillan, pigeaud]
+  - parte: "Combattenti dove non si votò"
+    ruolo: vincitore
+    sintesi: "Non dite bugie, non vantate vittorie facili."
+    racconto: "Amílcar Cabral, agronomo della Guinea portoghese, costruiva scuole durante la guerra. Fu ucciso nel 1973 da membri del suo movimento."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato per i contadini."
+      timori: "I capi che si sentono padroni."
+      convinzioni: "La gente non lotta per le idee ma per vivere meglio."
+    fonti: [cabral]
+  - parte: "Capi tradizionali e minoranze"
+    ruolo: terzo
+    sintesi: "Cambiano gli uomini, il confine passa ancora nel mio pascolo."
+    racconto: "Gli ashanti chiedevano una federazione. I tuareg e molti altri si trovarono minoranza in Stati lontani."
+    voce: altrui
+    motivi:
+      obiettivi: "Autonomia."
+      timori: "Il partito unico."
+      convinzioni: "Eravamo nazioni prima della vostra."
+    fonti: [allman]
+intreccio: "Gli imperi non potevano più pagare la repressione, e le due superpotenze non li difendevano. I movimenti unirono persone con sogni diversi. Dopo la vittoria quei sogni tornarono a scontrarsi, dentro confini fatti da altri."
+vociMancanti: "Le donne della rivolta di Thiès e di Abidjan. I militanti uccisi in Camerun, assenti dai manuali francesi fino a poco fa. I lavoratori migranti cacciati dai nuovi Stati."
+valutazione:
+  consenso:
+    - {testo: "Le indipendenze furono conquistate, anche dove furono firmate in pace.", fonti: [cooper, nkrumah, manchester]}
+  contesi:
+    - {testo: "Quanto pesi il passato coloniale nelle difficoltà successive, e quanto le scelte dei governi.", fonti: [cooper, pigeaud, nkrumah]}
+    - {testo: "Quanti morirono in Camerun. Le stime vanno da alcune decine di migliaia a oltre centomila.", fonti: [camerun]}
+  miti:
+    - {mito: "L’Africa non era pronta.", realta: "Le colonie avevano limitato di proposito scuole e cariche.", fonti: [cooper, onu1514]}
+    - {mito: "Fu un dono generoso.", realta: "Archivi e testimoni mostrano scioperi, carceri e guerre.", fonti: [camerun, toure]}
+certezza: {livello: alto, motivazione: "Archivi europei e memorie africane. Molte carte coloniali furono distrutte o portate via."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1963 nasce l’Organizzazione dell’unità africana, che accetta i confini esistenti.", fonti: [cooper]}
+  lungo:
+    - {testo: "Tra il 1963 e il 1990 decine di colpi di Stato, spesso con aiuti esterni.", fonti: [cooper]}
+    - {testo: "La speranza di vita e l’istruzione crescono molto nei primi vent’anni.", fonti: [cooper]}
+lettura:
+  testo:
+    - "Sékou Touré disse a de Gaulle di preferire la povertà nella libertà alla ricchezza nella schiavitù. Fu applaudito, poi punito. Vent’anni dopo nelle sue prigioni si moriva di fame. La prima frase resta vera, e la prigione anche."
+    - "I vecchi imperi raccontano le strade costruite. I nuovi Stati raccontano gli eroi. In mezzo ci sono venditrici, ferrovieri e maestri che pagarono i partiti con le monete. Quando si parla di fallimento bisognerebbe chiedere a loro."
+  fonti: [nkrumah, cabral, ngugi, camerun, cooper]
+collegati:
+  - {id: berlino-1884, nota: "I confini tracciati allora."}
+  - {id: seconda-guerra, nota: "I soldati africani che tornarono."}
+  - {id: ashanti, nota: "Il regno dentro il nuovo Ghana."}
+  - {id: gandhi, nota: "Un esempio per Nkrumah e altri."}
+  - {id: mau-mau, nota: "La via armata in Kenya."}
+  - {id: lumumba, nota: "L’indipendenza più contrastata."}
+  - {id: biafra, nota: "Una guerra nata dentro quei confini."}
+fonti:
+  - {id: manchester, tipo: primaria, citazione: "Quinto congresso panafricano, dichiarazione ai popoli coloniali, ottobre 1945"}
+  - {id: nkrumah, tipo: primaria, citazione: "Kwame Nkrumah, discorso di Accra, 6 marzo 1957, e Neo-Colonialism, 1965"}
+  - {id: toure, tipo: primaria, citazione: "Ahmed Sékou Touré, discorso di Conakry, 25 agosto 1958"}
+  - {id: cabral, tipo: primaria, citazione: "Amílcar Cabral, direttive di partito, 1965, e scritti"}
+  - {id: macmillan, tipo: primaria, citazione: "Harold Macmillan, discorso di Città del Capo, 3 febbraio 1960"}
+  - {id: onu1514, tipo: primaria, citazione: "Assemblea generale ONU, risoluzione 1514, 14 dicembre 1960"}
+  - {id: ngugi, tipo: primaria, citazione: "Ngũgĩ wa Thiong’o, Un chicco di grano, 1967", nota: "Romanzo di un testimone."}
+  - {id: allman, tipo: secondaria, citazione: "J. M. Allman, The Quills of the Porcupine: Asante Nationalism, 1993"}
+  - {id: camerun, tipo: secondaria, citazione: "Commissione franco-camerunese di storici, rapporto, gennaio 2025, e T. Deltombe et al., Kamerun!, 2011"}
+  - {id: pigeaud, tipo: secondaria, citazione: "F. Pigeaud, N. S. Sylla, L’arme invisible de la Françafrique, 2018", nota: "Critici del franco CFA."}
+  - {id: cooper, tipo: secondaria, citazione: "F. Cooper, Africa Since 1940, 2002"}

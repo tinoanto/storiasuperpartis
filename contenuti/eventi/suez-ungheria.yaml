@@ -1,0 +1,136 @@
+id: suez-ungheria
+titolo: "Suez e l’Ungheria"
+inizio: 1956
+fine: 1956
+dataTesto: "ottobre-novembre 1956"
+periodoLocale: "Egitto di Nasser, Ungheria socialista"
+luoghi:
+  - {nome: "Port Said", lat: 31.26, lon: 32.28}
+  - {nome: "Budapest", lat: 47.5, lon: 19.04}
+  - {nome: "Kafr Qasim", lat: 32.11, lon: 34.98}
+  - {nome: "Khan Yunis", lat: 31.34, lon: 34.31}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [guerre, colonialismo, diritti]
+inBreve: "Negli stessi giorni due potenze invadono due paesi più piccoli. Gran Bretagna, Francia e Israele attaccano l’Egitto con un accordo segreto. L’Unione Sovietica schiaccia con i carri la rivolta ungherese. Ognuna accusa l’altra di aggressione, e ha ragione. Gli egiziani hanno alle spalle il disaccordo tra i grandi e si salvano. Gli ungheresi restano soli."
+antefatti:
+  - {quando: "1869-1954", testo: "Il canale di Suez, scavato da contadini egiziani, è in mano a una compagnia franco-britannica. Truppe britanniche occupano il paese dal 1882.", fonti: [kyle], evento: egitto-1882}
+  - {quando: "1944-1953", testo: "L’Armata Rossa porta in Ungheria, ex alleata di Hitler, un regime che arresta decine di migliaia di persone.", fonti: [bekes, onuungheria], evento: guerra-fredda}
+fatti:
+  - {testo: "Il 26 luglio 1956 Nasser nazionalizzò il canale, promettendo un indennizzo, dopo il rifiuto americano di finanziare la diga di Assuan.", fonti: [nasser, kyle]}
+  - {testo: "Dal 22 al 24 ottobre britannici, francesi e israeliani firmarono in segreto a Sèvres. Israele avrebbe attaccato, gli altri sarebbero intervenuti come pacificatori.", fonti: [sevres]}
+  - {testo: "Il 29 ottobre, a Kafr Qasim, guardie di frontiera israeliane uccisero 49 cittadini arabi che tornavano dal lavoro. A Khan Yunis e Rafah l’ONU registrò centinaia di palestinesi uccisi.", fonti: [unrwa56, kafr]}
+  - {testo: "Il 23 ottobre insorse Budapest. Il governo di Imre Nagy annunciò elezioni libere e poi l’uscita dal Patto di Varsavia.", fonti: [nagy, bekes]}
+  - {testo: "Il 4 novembre i carri sovietici presero la città. Morirono circa 2.500 ungheresi e 700 sovietici. Nagy fu impiccato nel 1958.", fonti: [bekes, onuungheria]}
+  - {testo: "Pressioni americane sulla sterlina e la condanna dell’ONU obbligarono gli invasori dell’Egitto a ritirarsi.", fonti: [kyle]}
+potere:
+  rapporto: "Tre eserciti moderni contro uno Stato uscito da poco dall’occupazione. Una superpotenza contro operai e studenti."
+  giustificazione: "Separare i combattenti. Salvare il socialismo dai fascisti."
+  riscontro: "Il protocollo di Sèvres prova l’inganno. In Ungheria combattevano consigli operai."
+  fonti: [sevres, onuungheria, nagy]
+bilancio:
+  vantaggio: "Nasser. Israele, che ottenne il passaggio a Tiran. L’Unione Sovietica, che tenne il blocco."
+  danno: "Civili di Port Said e di Budapest, palestinesi di Gaza, ebrei d’Egitto espulsi."
+  prevale: "L’Egitto al sud, Mosca al nord."
+  fonti: [kyle, bekes, unrwa56]
+prospettive:
+  - parte: "Egitto"
+    ruolo: vincitore
+    sintesi: "Il canale è nostro, e pagherà la diga."
+    racconto: "Nasser lo annunciò alla radio di Alessandria. Diventò un eroe da Algeri a Baghdad. In casa incarcerava comunisti e Fratelli musulmani."
+    voce: diretta
+    motivi:
+      obiettivi: "Sovranità, sviluppo."
+      timori: "Il ritorno degli inglesi."
+      convinzioni: "In quel canale sono morti i nostri nonni."
+    fonti: [nasser]
+  - parte: "Gran Bretagna e Francia"
+    ruolo: sconfitto
+    sintesi: "Abbiamo già visto un dittatore cominciare così."
+    racconto: "Eden paragonava Nasser a Mussolini. Parigi voleva punire chi aiutava gli algerini. Eden mentì ai Comuni sull’accordo e dovette lasciare."
+    voce: diretta
+    motivi:
+      obiettivi: "Il canale, il petrolio, il rango."
+      timori: "Un nuovo Hitler sul Nilo."
+      convinzioni: "Le regole le garantiamo noi."
+    fonti: [sevres, eden]
+  - parte: "Israele"
+    ruolo: responsabile
+    sintesi: "Non possiamo aspettare che ci strangolino."
+    racconto: "L’Egitto chiudeva il golfo di Aqaba e dalla striscia di Gaza partivano incursioni. Israele rispondeva con rappresaglie molto più letali. Dayan voleva anche il Sinai."
+    voce: diretta
+    motivi:
+      obiettivi: "Navigazione, sicurezza, territorio."
+      timori: "Le armi sovietiche dell’Egitto."
+      convinzioni: "Meglio colpire per primi."
+    fonti: [dayan]
+  - parte: "Insorti ungheresi"
+    ruolo: sconfitto
+    sintesi: "Russi, tornate a casa."
+    racconto: "Un ragazzo di quindici anni, Péter Mansfeld, rubava armi per gli insorti e fu poi impiccato. Alcuni linciarono poliziotti. La radio americana lasciò credere che sarebbe arrivato un aiuto."
+    voce: diretta
+    motivi:
+      obiettivi: "Elezioni, consigli operai, neutralità."
+      timori: "L’Occidente che non viene."
+      convinzioni: "Siamo operai, non fascisti."
+    fonti: [nagy, onuungheria]
+  - parte: "Unione Sovietica"
+    ruolo: responsabile
+    sintesi: "Se cediamo in Ungheria, ci cacceranno anche dal resto."
+    racconto: "I verbali mostrano che il 30 ottobre la direzione aveva deciso di ritirarsi. Cambiò idea il giorno dopo, anche guardando a Suez."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere il blocco."
+      timori: "La NATO al confine."
+      convinzioni: "Il socialismo non torna indietro."
+    fonti: [malin]
+  - parte: "Palestinesi di Gaza e di Israele"
+    ruolo: vittima
+    sintesi: "Ci misero al muro del castello."
+    racconto: "A Khan Yunis i superstiti raccontarono uomini fatti allineare e uccisi. Israele parlò di resistenza armata."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare ai villaggi."
+      timori: "Il rastrellamento."
+      convinzioni: "Paghiamo per le guerre di altri."
+    fonti: [unrwa56, sacco]
+intreccio: "Due vecchi imperi non credevano di essere finiti, e uno più recente non voleva cominciare a finire. Suez distrasse il mondo da Budapest e tolse all’Occidente la voce per protestare. Ogni invasore usò l’altro come scusa."
+vociMancanti: "I rom combattenti di Budapest. Gli abitanti di Port Said sotto le bombe. I circa 25.000 ebrei egiziani cacciati, molti dei quali nati lì da generazioni."
+valutazione:
+  consenso:
+    - {testo: "Le due invasioni violarono la Carta dell’ONU.", fonti: [sevres, onuungheria, kyle]}
+  contesi:
+    - {testo: "Se Israele affrontasse una minaccia immediata. L’Egitto si riarmava, l’attacco fu concordato per altri scopi.", fonti: [dayan, kyle, sevres]}
+    - {testo: "Quanti civili furono uccisi a Khan Yunis e Rafah. L’ONU indicò circa 275 e 111. Le circostanze sono contestate da Israele.", fonti: [unrwa56, sacco]}
+  miti:
+    - {mito: "Gli insorti ungheresi erano fascisti.", realta: "La commissione dell’ONU trovò un moto spontaneo di studenti e operai.", fonti: [onuungheria]}
+certezza: {livello: alto, motivazione: "I verbali sovietici, il protocollo di Sèvres e l’inchiesta dell’ONU sono pubblici."}
+conseguenze:
+  breve:
+    - {testo: "Circa 200.000 ungheresi fuggono e trovano asilo in Occidente.", fonti: [bekes]}
+  lungo:
+    - {testo: "Nascono i caschi blu dell’ONU.", fonti: [kyle]}
+    - {testo: "Molti comunisti occidentali lasciano il partito. Gli arabi guardano a Mosca.", fonti: [bekes, kyle]}
+lettura:
+  testo:
+    - "Un egiziano e un ungherese ascoltavano alla radio, negli stessi giorni, il rumore dei bombardieri. A entrambi si spiegava che era per la pace. Se si fossero parlati, avrebbero capito tutto in un minuto."
+    - "Washington fermò gli alleati a Suez, e lo fece con il denaro. A Budapest non fece nulla, perché di là c’era l’atomica. La legge valse dove chi la violava dipendeva dai prestiti di qualcuno."
+  fonti: [sevres, nasser, malin, onuungheria, unrwa56]
+collegati:
+  - {id: egitto-1882, nota: "L’occupazione britannica del paese."}
+  - {id: guerra-fredda, nota: "I due blocchi e i loro limiti."}
+  - {id: palestina-1948, nota: "I profughi di Gaza e il conflitto precedente."}
+  - {id: guerra-algeria, nota: "Il motivo francese contro Nasser."}
+  - {id: sessantotto, nota: "Un’altra primavera schiacciata."}
+fonti:
+  - {id: nasser, tipo: primaria, citazione: "Gamal Abdel Nasser, discorso di Alessandria, 26 luglio 1956"}
+  - {id: sevres, tipo: primaria, citazione: "Protocollo di Sèvres, 24 ottobre 1956", nota: "La copia britannica fu distrutta, quella israeliana conservata."}
+  - {id: eden, tipo: primaria, citazione: "Anthony Eden, dichiarazione ai Comuni, 20 dicembre 1956"}
+  - {id: dayan, tipo: primaria, citazione: "Moshe Dayan, Diary of the Sinai Campaign, 1965"}
+  - {id: unrwa56, tipo: primaria, citazione: "Direttore dell’UNRWA, rapporto speciale all’Assemblea generale, dicembre 1956"}
+  - {id: kafr, tipo: primaria, citazione: "Corte distrettuale militare di Israele, sentenza su Kafr Qasim, 1958", nota: "Condanna dei propri soldati."}
+  - {id: nagy, tipo: primaria, citazione: "Imre Nagy, discorsi radiofonici, 28 ottobre-4 novembre 1956, e testimonianze di insorti"}
+  - {id: malin, tipo: primaria, citazione: "Appunti di V. Malin sulle riunioni del Presidium sovietico, ottobre-novembre 1956"}
+  - {id: onuungheria, tipo: primaria, citazione: "ONU, rapporto del Comitato speciale sull’Ungheria, 1957"}
+  - {id: sacco, tipo: secondaria, citazione: "J. Sacco, Footnotes in Gaza, 2009", nota: "Inchiesta a fumetti con testimoni."}
+  - {id: kyle, tipo: secondaria, citazione: "K. Kyle, Suez, 1991"}
+  - {id: bekes, tipo: secondaria, citazione: "C. Békés, M. Byrne, J. Rainer, The 1956 Hungarian Revolution, 2002"}

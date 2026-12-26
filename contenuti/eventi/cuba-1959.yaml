@@ -1,0 +1,126 @@
+id: cuba-1959
+titolo: "La rivoluzione cubana"
+inizio: 1953
+fine: 1961
+dataTesto: "1959"
+periodoLocale: "Repubblica di Cuba"
+luoghi:
+  - {nome: "L’Avana", lat: 23.11, lon: -82.37}
+  - {nome: "Sierra Maestra", lat: 20, lon: -76.85}
+  - {nome: "Baia dei Porci", lat: 22.07, lon: -81.03}
+aree: [mesoamerica-caraibi]
+temi: [diritti, economia, guerre]
+inBreve: "Dodici uomini sbarcati male da uno yacht finiscono per cacciare un dittatore. La rivoluzione dà terra, scuole e medici. Fucila gli aguzzini del vecchio regime dopo processi sommari, poi mette in carcere anche ex compagni. Gli Stati Uniti, che dell’isola possedevano quasi tutto, cercano di rovesciarla e di affamarla. Un milione di cubani se ne va."
+antefatti:
+  - {quando: "1898-1934", testo: "Finita la dominazione spagnola, Washington occupa Cuba e si riserva per legge il diritto di intervenire.", fonti: [platt, perez], evento: filippine-1899}
+  - {quando: "1952-1956", testo: "Fulgencio Batista prende il potere con un golpe. Nelle campagne pochi mesi di lavoro l’anno e quasi metà di analfabeti. L’Avana è un paradiso per turisti e mafia.", fonti: [perez, farber]}
+fatti:
+  - {testo: "Il 26 luglio 1953 Fidel Castro attaccò la caserma Moncada. Molti compagni furono torturati e uccisi.", fonti: [castro53]}
+  - {testo: "Dalla fine del 1956 i ribelli combatterono sulla Sierra. Nelle città militanti e studenti ebbero la maggior parte dei morti.", fonti: [farber, pais]}
+  - {testo: "Il 1° gennaio 1959 Batista fuggì. Nei mesi seguenti furono fucilate centinaia di persone.", fonti: [cij, farber]}
+  - {testo: "La riforma agraria e gli espropri colpirono anche compagnie americane. Washington tagliò gli acquisti di zucchero e nel 1960-1962 impose l’embargo.", fonti: [mallory, perez]}
+  - {testo: "Il 17 aprile 1961 circa 1.400 esuli armati dalla CIA sbarcarono alla Baia dei Porci e furono sconfitti.", fonti: [kirkpatrick]}
+  - {testo: "Nel 1961 centomila giovani insegnarono a leggere a circa 700.000 persone.", fonti: [unesco61]}
+potere:
+  rapporto: "Prima ribelli contro un esercito armato dagli Stati Uniti. Poi un’isola contro la maggiore potenza. All’interno, uno Stato contro chi dissente."
+  giustificazione: "Dignità e uguaglianza. Dall’altra parte, difesa della libertà."
+  riscontro: "Un documento americano del 1960 propone di causare fame e disperazione. Le elezioni promesse da Castro non si tennero."
+  fonti: [mallory, castro53, farber]
+bilancio:
+  vantaggio: "Contadini, neri, poveri, che ebbero terra e scuola. Il nuovo gruppo dirigente."
+  danno: "Oppositori, omosessuali chiusi in campi di lavoro, esuli. Tutti i cubani per l’embargo."
+  prevale: "Fidel Castro e il partito comunista."
+  fonti: [unesco61, umap, perez]
+prospettive:
+  - parte: "Rivoluzionari"
+    ruolo: vincitore
+    sintesi: "Condannatemi, non importa, la storia mi assolverà."
+    racconto: "Castro lo disse al processo. All’inizio negava di essere comunista. Guevara diresse le fucilazioni alla Cabaña e le rivendicò davanti all’ONU."
+    voce: diretta
+    motivi:
+      obiettivi: "Sovranità, uguaglianza."
+      timori: "L’invasione, la sorte del Guatemala."
+      convinzioni: "Chi è contro la rivoluzione non ha diritti."
+    fonti: [castro53, guevara]
+  - parte: "Contadini e afrocubani"
+    ruolo: vincitore
+    sintesi: "Mia madre firmava con una croce. A sessant’anni mi scrisse una lettera."
+    racconto: "La segregazione nei circoli e sulle spiagge finì. Parlare ancora di razzismo diventò però sospetto."
+    voce: diretta
+    motivi:
+      obiettivi: "Lavoro tutto l’anno, scuola."
+      timori: "Il ritorno dei padroni."
+      convinzioni: "Per la prima volta contiamo."
+    fonti: [unesco61]
+  - parte: "Governo e imprese americane"
+    ruolo: responsabile
+    sintesi: "Il solo modo prevedibile di togliere appoggio interno è il disagio economico."
+    racconto: "Lo scrisse un funzionario nell’aprile 1960, aggiungendo che la maggioranza dei cubani sosteneva Castro. La CIA tentò più volte di ucciderlo, anche con la mafia."
+    voce: diretta
+    motivi:
+      obiettivi: "Proprietà, sicurezza, esempio."
+      timori: "Un satellite sovietico a 150 chilometri."
+      convinzioni: "Cuba è nel nostro cortile."
+    fonti: [mallory, kirkpatrick]
+  - parte: "Rivoluzionari delusi e oppositori"
+    ruolo: sconfitto
+    sintesi: "Combattei contro una dittatura, e ne vidi nascere un’altra."
+    racconto: "Huber Matos, comandante della Sierra, denunciò la svolta comunista e passò vent’anni in carcere. Il poeta Heberto Padilla fu costretto a confessare in pubblico."
+    voce: diretta
+    motivi:
+      obiettivi: "Costituzione, elezioni."
+      timori: "Il comitato di quartiere."
+      convinzioni: "La rivoluzione era anche mia."
+    fonti: [matos, umap]
+  - parte: "Esuli"
+    ruolo: vittima
+    sintesi: "Tenni le chiavi di casa per quarant’anni."
+    racconto: "Partirono prima i ricchi, poi i professionisti, poi chiunque avesse una zattera. Molti bambini furono mandati da soli."
+    voce: altrui
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Morire a Miami."
+      convinzioni: "Ci hanno rubato il paese."
+    fonti: [farber]
+intreccio: "La lunga tutela americana fece del nazionalismo la forza principale. Ogni mossa di Washington spinse Castro verso Mosca, e lui vi trovò un modo di governare senza rivali. Il blocco diede al governo una spiegazione per tutto."
+vociMancanti: "Gli studenti e gli operai delle città, oscurati dalla leggenda della Sierra. Gli omosessuali dei campi UMAP. I contadini dell’Escambray deportati."
+valutazione:
+  consenso:
+    - {testo: "La rivoluzione ebbe un largo sostegno popolare e portò a una dittatura di partito unico.", fonti: [farber, perez, mallory]}
+  contesi:
+    - {testo: "Se Castro fosse comunista prima del 1959 o lo sia diventato anche per l’ostilità americana.", fonti: [farber, perez]}
+    - {testo: "Quanti furono giustiziati negli anni 1960. Si va da alcune centinaia a diverse migliaia.", fonti: [cij, farber]}
+  miti:
+    - {mito: "Dodici uomini fecero tutto.", realta: "La rete delle città fornì armi, denaro e scioperi, e pagò il prezzo più alto.", fonti: [pais, farber]}
+    - {mito: "Prima era un’isola fiorente.", realta: "Lo era per una parte dell’Avana. In campagna mancavano medici, acqua e scuole.", fonti: [perez, unesco61]}
+certezza: {livello: alto, motivazione: "Documenti americani aperti, archivi cubani in gran parte chiusi."}
+conseguenze:
+  breve:
+    - {testo: "Cuba si lega all’Unione Sovietica.", fonti: [perez]}
+  lungo:
+    - {testo: "Sanità e istruzione arrivano a livelli da paese ricco, i diritti politici no.", fonti: [unesco61, farber]}
+    - {testo: "L’embargo dura ancora. Nel 2026 un blocco del carburante imposto da Washington ha aggravato la penuria.", fonti: [pbs26]}
+lettura:
+  testo:
+    - "Una ragazza di sedici anni partì con una lampada a insegnare a leggere. Un comandante di trentanove entrò in prigione per avere detto che la rivoluzione cambiava. Successe a due anni di distanza, nella stessa isola."
+    - "Washington voleva che i cubani soffrissero per ribellarsi, e lo mise per iscritto. L’Avana diede la colpa al blocco anche di ciò che aveva deciso da sola. Tra i due calcoli ci sono undici milioni di persone in coda."
+  fonti: [castro53, mallory, matos, unesco61, farber]
+collegati:
+  - {id: guatemala, nota: "L’esempio che tutti avevano in mente."}
+  - {id: guerra-fredda, nota: "Lo scontro che ne decise le alleanze."}
+  - {id: filippine-1899, nota: "La guerra che portò Cuba sotto tutela."}
+  - {id: missili-cuba, nota: "La crisi di tre anni dopo."}
+fonti:
+  - {id: platt, tipo: primaria, citazione: "Emendamento Platt, 2 marzo 1901"}
+  - {id: castro53, tipo: primaria, citazione: "Fidel Castro, La storia mi assolverà, 1953"}
+  - {id: guevara, tipo: primaria, citazione: "Ernesto Guevara, discorso all’ONU, 11 dicembre 1964"}
+  - {id: matos, tipo: primaria, citazione: "Huber Matos, Cómo llegó la noche, 2002", nota: "Comandante poi detenuto."}
+  - {id: mallory, tipo: primaria, citazione: "Lestor Mallory, memorandum, 6 aprile 1960, Foreign Relations of the United States", nota: "Ammissione dello scopo dell’embargo."}
+  - {id: kirkpatrick, tipo: primaria, citazione: "CIA, rapporto dell’ispettore generale L. Kirkpatrick, ottobre 1961"}
+  - {id: umap, tipo: primaria, citazione: "Testimonianze sui campi UMAP, 1965-1968, e Heberto Padilla, La mala memoria, 1989"}
+  - {id: unesco61, tipo: primaria, citazione: "UNESCO, rapporto sulla campagna di alfabetizzazione cubana, 1965"}
+  - {id: pais, tipo: primaria, citazione: "Lettere di Frank País e documenti della lotta urbana, 1957-1958"}
+  - {id: cij, tipo: secondaria, citazione: "Commissione internazionale dei giuristi, Cuba and the Rule of Law, 1962"}
+  - {id: perez, tipo: secondaria, citazione: "L. A. Pérez Jr., Cuba: Between Reform and Revolution, 1988 e ed. successive"}
+  - {id: farber, tipo: secondaria, citazione: "S. Farber, The Origins of the Cuban Revolution Reconsidered, 2006"}
+  - {id: pbs26, tipo: secondaria, citazione: "PBS NewsHour, servizi sulla crisi del carburante a Cuba, 2026"}

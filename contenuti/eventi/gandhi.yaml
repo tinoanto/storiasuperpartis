@@ -110,6 +110,7 @@ collegati:
   - {id: spartizione-india, nota: "Come finì il dominio britannico."}
   - {id: diritti-civili, nota: "Chi riprese il metodo in America."}
   - {id: veda-caste, nota: "L’origine del sistema contestato da Ambedkar."}
+  - {id: indipendenze-africane, nota: "L’influenza sui movimenti africani."}
 fonti:
   - {id: gandhi, tipo: primaria, citazione: "M. K. Gandhi, Hind Swaraj, 1909, e autobiografia, 1927"}
   - {id: ambedkar, tipo: primaria, citazione: "B. R. Ambedkar, Annihilation of Caste, 1936, e What Congress and Gandhi Have Done to the Untouchables, 1945", nota: "Voce dalit."}

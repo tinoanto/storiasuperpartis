@@ -1,0 +1,123 @@
+id: lumumba
+titolo: "Lumumba e la crisi del Congo"
+inizio: 1960
+fine: 1965
+dataTesto: "1960-1965"
+periodoLocale: "Repubblica del Congo (Léopoldville)"
+luoghi:
+  - {nome: "Kinshasa (Léopoldville)", lat: -4.32, lon: 15.31}
+  - {nome: "Lubumbashi (Elisabethville)", lat: -11.66, lon: 27.48}
+  - {nome: "Kisangani (Stanleyville)", lat: 0.52, lon: 25.19}
+aree: [africa-subsahariana]
+temi: [colonialismo, diritti, guerre, economia]
+inBreve: "Nel giorno dell’indipendenza il re del Belgio loda l’opera del suo antenato Leopoldo. Un ex impiegato delle poste, primo ministro eletto, gli risponde parlando di frustate. Sei mesi dopo è legato a un albero e fucilato da secessionisti congolesi con ufficiali belgi presenti. Il corpo è sciolto nell’acido. Un poliziotto belga tiene per sé un dente."
+antefatti:
+  - {quando: "1885-1908", testo: "Il Congo è proprietà privata del re Leopoldo II. La gomma costa milioni di vite.", fonti: [vanreybrouck], evento: congo}
+  - {quando: "1908-1960", testo: "La colonia belga ha ospedali e miniere, e nessuna università fino al 1954. Il Katanga fornisce rame e l’uranio di Hiroshima.", fonti: [vanreybrouck, nzongola], evento: hiroshima}
+fatti:
+  - {testo: "Il 30 giugno 1960 il Congo diventò indipendente. Patrice Lumumba, vincitore delle elezioni, era primo ministro.", fonti: [discorso60]}
+  - {testo: "Pochi giorni dopo i soldati si ammutinarono contro gli ufficiali belgi. Ci furono violenze sui bianchi. Truppe belghe intervennero.", fonti: [nzongola, vanreybrouck]}
+  - {testo: "L’11 luglio il ricco Katanga di Moïse Tshombe si dichiarò indipendente con l’aiuto delle compagnie minerarie e del Belgio.", fonti: [commissione2001, nzongola]}
+  - {testo: "L’ONU inviò soldati e rifiutò di fermare la secessione con la forza. Lumumba chiese aiuto a Mosca.", fonti: [onucongo]}
+  - {testo: "La CIA ricevette l’ordine di eliminarlo. Il colonnello Mobutu prese il potere con appoggio americano.", fonti: [church75]}
+  - {testo: "Il 17 gennaio 1961 Lumumba, Mpolo e Okito furono consegnati al Katanga e fucilati.", fonti: [commissione2001, dewitte]}
+potere:
+  rapporto: "Un governo di due settimane contro l’ex padrone, le compagnie e una superpotenza."
+  giustificazione: "Proteggere i cittadini belgi, fermare il comunismo."
+  riscontro: "I ministri belgi avevano scritto di volere la sua eliminazione definitiva. Lumumba non era comunista."
+  fonti: [commissione2001, church75, dewitte]
+bilancio:
+  vantaggio: "L’Union minière e i suoi azionisti. Mobutu, al potere fino al 1997."
+  danno: "I congolesi. Le stime dei morti delle guerre civili arrivano a centomila e oltre."
+  prevale: "Mobutu e i suoi protettori."
+  fonti: [nzongola, church75]
+prospettive:
+  - parte: "Lumumba e i suoi"
+    ruolo: sconfitto
+    sintesi: "Abbiamo conosciuto ironie, insulti, colpi, mattina, mezzogiorno e sera, perché eravamo negri."
+    racconto: "Il discorso non era previsto. Fu impulsivo, e alcuni alleati lo trovarono imprudente. Nell’ultima lettera alla moglie Pauline Opango scrisse che un giorno l’Africa avrebbe scritto la propria storia."
+    voce: diretta
+    motivi:
+      obiettivi: "Un paese unito e padrone delle miniere."
+      timori: "Lo smembramento."
+      convinzioni: "Senza dignità non c’è libertà."
+    fonti: [discorso60, lettera61]
+  - parte: "Governo e imprese belghe"
+    ruolo: responsabile
+    sintesi: "L’indipendenza è la conclusione dell’opera del genio di Leopoldo."
+    racconto: "Re Baldovino lo disse davanti a chi ne portava i segni. Molti belgi erano fuggiti spaventati. La commissione parlamentare del 2001 riconobbe una responsabilità morale."
+    voce: diretta
+    motivi:
+      obiettivi: "Il rame, i propri cittadini."
+      timori: "Perdere il Katanga."
+      convinzioni: "Senza di noi crolla tutto."
+    fonti: [baldovino, commissione2001]
+  - parte: "Stati Uniti"
+    ruolo: responsabile
+    sintesi: "Un altro Castro, o peggio."
+    racconto: "Il direttore della CIA scrisse che la sua rimozione era un obiettivo urgente. Un chimico portò a Léopoldville un veleno, mai usato."
+    voce: diretta
+    motivi:
+      obiettivi: "Uranio, cobalto, tenere fuori Mosca."
+      timori: "Un Congo sovietico."
+      convinzioni: "In Africa non c’è spazio per i neutrali."
+    fonti: [church75]
+  - parte: "Rivali congolesi"
+    ruolo: vincitore
+    sintesi: "Lui vuole un padrone solo. Noi vogliamo le nostre province."
+    racconto: "Kasa-Vubu, Tshombe e Kalonji temevano uno Stato centrale. Nel Kasai l’esercito di Lumumba aveva massacrato civili luba."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, potere."
+      timori: "La vendetta."
+      convinzioni: "Lumumba ci porta alla rovina."
+    fonti: [nzongola, onucongo]
+  - parte: "ONU"
+    ruolo: terzo
+    sintesi: "Non possiamo prendere parte."
+    racconto: "Il segretario Hammarskjöld morì in un incidente aereo nel settembre 1961 andando a trattare con Tshombe. Un giudice incaricato dall’ONU ritiene plausibile un attacco esterno."
+    voce: diretta
+    motivi:
+      obiettivi: "Evitare una guerra tra blocchi."
+      timori: "Fallire la prima grande missione."
+      convinzioni: "La neutralità ci protegge."
+    fonti: [onucongo, hammarskjold]
+intreccio: "Il Belgio era partito in fretta contando di restare padrone delle miniere. Lumumba lo prese in parola e chiese tutto. Quando cercò aiuto dove poteva trovarlo, diede ai suoi nemici il pretesto che aspettavano."
+vociMancanti: "Pauline Opango, che cercò il corpo in pubblico, a seno nudo in segno di lutto. I luba del Kasai. Le vittime della rivolta dei simba e della sua repressione, congolesi a migliaia e circa duecento ostaggi stranieri."
+valutazione:
+  consenso:
+    - {testo: "Belgi e congolesi del Katanga lo uccisero con la conoscenza e il favore di Bruxelles. Washington lo voleva morto.", fonti: [commissione2001, dewitte, church75]}
+  contesi:
+    - {testo: "Fino a che punto il governo belga diede un ordine diretto. La commissione non trovò un ordine scritto di uccidere.", fonti: [commissione2001, dewitte]}
+    - {testo: "Come morì Hammarskjöld.", fonti: [hammarskjold]}
+  miti:
+    - {mito: "Lumumba era un agente sovietico.", realta: "I servizi americani stessi non ne avevano prove. Chiese aiuto prima all’ONU e a Washington.", fonti: [church75, nzongola]}
+certezza: {livello: alto, motivazione: "Due inchieste parlamentari, belga e americana, hanno aperto gli archivi."}
+conseguenze:
+  breve:
+    - {testo: "Mobutu governa trentadue anni e accumula una fortuna mentre il paese si impoverisce.", fonti: [nzongola]}
+  lungo:
+    - {testo: "Nel 2022 il Belgio restituisce il dente alla famiglia. È sepolto a Kinshasa.", fonti: [dente]}
+    - {testo: "La debolezza dello Stato prepara le guerre degli anni 1990.", fonti: [nzongola]}
+lettura:
+  testo:
+    - "Lumumba commise errori, governò settantacinque giorni e non ebbe tempo di rimediare. Mobutu ne ebbe undicimila e fu ricevuto da tutti. Fu il primo a essere descritto come un pericolo."
+    - "Quarant’anni dopo un sociologo belga aprì gli archivi e il suo parlamento gli diede in gran parte ragione. È giusto dirlo. Il figlio di Lumumba, a Bruxelles, chiese chi aveva firmato. Il processo per quella morte è ancora aperto."
+  fonti: [discorso60, lettera61, commissione2001, church75, nzongola]
+collegati:
+  - {id: congo, nota: "Il regno di Leopoldo celebrato quel giorno."}
+  - {id: indipendenze-africane, nota: "L’anno delle indipendenze."}
+  - {id: iran-1953, nota: "Un altro governo eletto eliminato."}
+  - {id: guerra-fredda, nota: "La logica dei blocchi."}
+fonti:
+  - {id: discorso60, tipo: primaria, citazione: "Patrice Lumumba, discorso dell’indipendenza, 30 giugno 1960"}
+  - {id: lettera61, tipo: primaria, citazione: "Patrice Lumumba, ultima lettera a Pauline Opango, fine 1960"}
+  - {id: baldovino, tipo: primaria, citazione: "Baldovino del Belgio, discorso di Léopoldville, 30 giugno 1960"}
+  - {id: onucongo, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzioni 143, 145, 146 e 161, 1960-1961, e commissione d’inchiesta ONU, novembre 1961"}
+  - {id: church75, tipo: primaria, citazione: "Senato degli Stati Uniti, Alleged Assassination Plots Involving Foreign Leaders, novembre 1975"}
+  - {id: commissione2001, tipo: primaria, citazione: "Camera dei rappresentanti del Belgio, commissione d’inchiesta sulla morte di Lumumba, 16 novembre 2001", nota: "Inchiesta del paese responsabile."}
+  - {id: dente, tipo: primaria, citazione: "Procura federale belga, restituzione della reliquia, 20 giugno 2022"}
+  - {id: hammarskjold, tipo: primaria, citazione: "M. C. Othman, rapporti all’Assemblea generale ONU sulla morte di Dag Hammarskjöld, 2017-2024"}
+  - {id: dewitte, tipo: secondaria, citazione: "L. De Witte, L’assassinio di Lumumba, 1999", nota: "Sociologo belga."}
+  - {id: nzongola, tipo: secondaria, citazione: "G. Nzongola-Ntalaja, The Congo from Leopold to Kabila, 2002", nota: "Storico congolese."}
+  - {id: vanreybrouck, tipo: secondaria, citazione: "D. Van Reybrouck, Congo, 2010"}

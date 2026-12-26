@@ -1,0 +1,126 @@
+id: rivoluzione-culturale
+titolo: "La Rivoluzione culturale"
+inizio: 1966
+fine: 1976
+dataTesto: "1966-1976"
+periodoLocale: "Repubblica popolare cinese"
+luoghi:
+  - {nome: "Pechino", lat: 39.9, lon: 116.4}
+  - {nome: "Wuxuan (Guangxi)", lat: 23.6, lon: 109.66}
+  - {nome: "Daoxian (Hunan)", lat: 25.53, lon: 111.6}
+  - {nome: "Lhasa", lat: 29.65, lon: 91.13}
+aree: [asia-orientale, asia-centrale]
+temi: [diritti, religioni]
+inBreve: "Mao dice ai ragazzi che ribellarsi è giusto, e milioni gli credono. Umiliano maestri, bruciano libri, spaccano statue. Una preside di Pechino è la prima a morire, bastonata dalle allieve. Quando il disordine non serve più, arriva l’esercito, e uccide più delle Guardie rosse. Chi era vittima il lunedì poteva essere carnefice il venerdì. Il partito dirà poi che fu una catastrofe."
+antefatti:
+  - {quando: "1958-1962", testo: "Dopo la carestia Mao perde parte del controllo a favore di Liu Shaoqi e Deng Xiaoping.", fonti: [macfarquhar, circolare], evento: grande-balzo}
+  - {quando: "1949-1965", testo: "Campagne politiche, etichette di classe ereditate dai figli.", fonti: [macfarquhar, walder], evento: cina-1949}
+fatti:
+  - {testo: "Il 16 maggio 1966 una circolare del partito lanciò la caccia ai rappresentanti della borghesia.", fonti: [circolare]}
+  - {testo: "Il 5 agosto le allieve uccisero a bastonate la vicepreside Bian Zhongyun. A Pechino, in agosto e settembre, morirono circa 1.700 persone.", fonti: [wang, macfarquhar]}
+  - {testo: "Furono distrutti templi, moschee, chiese, archivi e tombe, compresa quella della famiglia di Confucio.", fonti: [macfarquhar, woeser]}
+  - {testo: "Dal 1967 le fazioni si combatterono con armi da guerra. L’esercito intervenne e la maggior parte delle uccisioni venne da soldati e autorità.", fonti: [walder]}
+  - {testo: "Nel Guangxi e nello Hunan milizie uccisero famiglie intere per origine di classe. In Guangxi ci furono casi documentati di cannibalismo.", fonti: [guangxi, tan]}
+  - {testo: "Lo studioso Andrew Walder stima tra 1,1 e 1,6 milioni di morti. Circa 17 milioni di giovani furono mandati nelle campagne.", fonti: [walder, macfarquhar]}
+potere:
+  rapporto: "Un capo venerato, poi l’esercito, contro persone scelte per nascita, mestiere o invidia."
+  giustificazione: "Impedire il ritorno del capitalismo."
+  riscontro: "Liu Shaoqi, presidente della Repubblica, morì in cella senza cure. La lotta al vertice era una parte essenziale."
+  fonti: [circolare, risoluzione81b, macfarquhar]
+bilancio:
+  vantaggio: "Mao e il gruppo intorno a Jiang Qing. Operai e contadini promossi, per qualche tempo."
+  danno: "Insegnanti, famiglie dalla cattiva origine, religiosi, mongoli, tibetani. Una generazione senza scuola."
+  prevale: "Nessuno. Mao tenne il potere fino alla morte."
+  fonti: [macfarquhar, walder, guangxi]
+prospettive:
+  - parte: "Mao e i suoi alleati"
+    ruolo: responsabile
+    sintesi: "Grande disordine sotto il cielo, la situazione è eccellente."
+    racconto: "La frase gli è attribuita. Temeva di finire come Stalin, criticato dopo morto. Credeva anche davvero che il partito diventasse una casta."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere, rivoluzione continua."
+      timori: "Un Chruščëv cinese."
+      convinzioni: "I giovani purificheranno il partito."
+    fonti: [circolare, macfarquhar]
+  - parte: "Guardie rosse"
+    ruolo: responsabile
+    sintesi: "Avevamo quattordici anni e la storia ci chiamava per nome."
+    racconto: "Song Binbin, che aveva messo la fascia al braccio di Mao, chiese scusa nel 2014 per la morte della vicepreside. Il marito di Bian rifiutò le scuse."
+    voce: diretta
+    motivi:
+      obiettivi: "Essere degni della rivoluzione."
+      timori: "Essere tra i neri invece che tra i rossi."
+      convinzioni: "Il presidente Mao è il sole."
+    fonti: [scuse, rae]
+  - parte: "Perseguitati"
+    ruolo: vittima
+    sintesi: "Mi fecero inginocchiare sui vetri. Riconobbi la mia allieva."
+    racconto: "Ji Xianlin, studioso di sanscrito, raccontò la stalla dove l’università rinchiudeva i professori. Lo scrittore Lao She fu trovato morto in un lago."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, non denunciare la moglie."
+      timori: "Il cartello al collo."
+      convinzioni: "Verrà un giorno in cui si potrà dire."
+    fonti: [ji, wang]
+  - parte: "Operai e contadini"
+    ruolo: terzo
+    sintesi: "Per la prima volta potevamo criticare il direttore."
+    racconto: "Alcuni ottennero voce, medici scalzi e scuole di villaggio. Altri videro solo un’altra campagna, e fazioni che si sparavano in fabbrica."
+    voce: altrui
+    motivi:
+      obiettivi: "Salario, rispetto."
+      timori: "L’esercito."
+      convinzioni: "I dirigenti mangiano meglio di noi."
+    fonti: [walder]
+  - parte: "Minoranze"
+    ruolo: vittima
+    sintesi: "Mi ordinarono di bruciare i libri di mio nonno."
+    racconto: "In Mongolia Interna decine di migliaia di persone furono uccise in una caccia a un partito inesistente. Attivisti tibetani presero parte alle distruzioni accanto ai cinesi."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare almeno le preghiere."
+      timori: "L’accusa di separatismo."
+      convinzioni: "La nostra lingua è diventata un delitto."
+    fonti: [woeser, walder]
+intreccio: "Mao usò la rabbia vera contro i privilegi per riprendersi il potere. Un sistema che aveva diviso la gente in buoni e cattivi di nascita aveva già preparato i bersagli. La paura di essere accusati spingeva ad accusare."
+vociMancanti: "I bambini che denunciarono i genitori, come Zhang Hongbing, che fece fucilare la madre. Le ragazze violentate nei villaggi. Le vittime dei militari, meno ricordate di quelle delle Guardie rosse."
+valutazione:
+  consenso:
+    - {testo: "Fu avviata dall’alto e la maggior parte dei morti venne dalla repressione organizzata da autorità ed esercito.", fonti: [walder, tan, circolare]}
+  contesi:
+    - {testo: "Quanti morirono. Altri autori arrivano a due milioni e oltre, partendo da cronache locali incomplete.", fonti: [walder, macfarquhar]}
+    - {testo: "Se vi fosse un’idea sincera di uguaglianza. Alcuni reduci e studiosi lo sostengono, altri vedono solo una lotta per il potere.", fonti: [macfarquhar, walder]}
+  miti:
+    - {mito: "Fu opera di ragazzi scatenati.", realta: "Per i primi mesi. Le stragi più grandi furono compiute da milizie e soldati nel 1968-1971.", fonti: [walder, tan]}
+    - {mito: "Fu colpa della Banda dei quattro.", realta: "Lo disse il partito per salvare Mao. Nel 1981 ammise la sua responsabilità principale.", fonti: [risoluzione81b]}
+certezza: {livello: medio, motivazione: "Annali locali e memorie sono numerosi. Gli archivi centrali restano chiusi."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1976 Mao muore, e un mese dopo i suoi alleati sono arrestati.", fonti: [macfarquhar]}
+  lungo:
+    - {testo: "Deng Xiaoping, due volte perseguitato, avvia nel 1978 le riforme economiche.", fonti: [risoluzione81b]}
+    - {testo: "In Cina il tema è di nuovo poco discusso e il museo di Shantou è stato chiuso.", fonti: [scuse, macfarquhar]}
+lettura:
+  testo:
+    - "Zhang Hongbing aveva sedici anni quando denunciò la madre, che aveva criticato Mao in cucina. Ne aveva quasi sessanta quando scrisse ai giornali che voleva essere ricordato come un esempio da non seguire. Molti gli dissero di lasciar perdere."
+    - "Chi oggi rimpiange quegli anni ricorda che i capi avevano paura della gente. È vero, per qualche mese. Poi la gente ebbe paura di tutti, e i capi rimasti ripresero il posto."
+  fonti: [ji, wang, scuse, risoluzione81b, walder]
+collegati:
+  - {id: grande-balzo, nota: "Il fallimento che indebolì Mao."}
+  - {id: cina-1949, nota: "Lo Stato nato dalla rivoluzione."}
+  - {id: terrore-staliniano, nota: "Un’altra purga dentro un partito comunista."}
+  - {id: tibet-1950, nota: "La distruzione dei monasteri."}
+  - {id: sessantotto, nota: "I giovani che da lontano la ammiravano."}
+fonti:
+  - {id: circolare, tipo: primaria, citazione: "Partito comunista cinese, circolare del 16 maggio 1966, e decisione in sedici punti, 8 agosto 1966"}
+  - {id: ji, tipo: primaria, citazione: "Ji Xianlin, The Cowshed, 1998", nota: "Memoria di un perseguitato."}
+  - {id: rae, tipo: primaria, citazione: "Rae Yang, Spider Eaters, 1997", nota: "Ex Guardia rossa."}
+  - {id: scuse, tipo: primaria, citazione: "Scuse pubbliche di Song Binbin, 12 gennaio 2014, e di Zhang Hongbing, agosto 2013"}
+  - {id: woeser, tipo: primaria, citazione: "Tsering Woeser, Forbidden Memory, 2006", nota: "Fotografie scattate dal padre, ufficiale a Lhasa."}
+  - {id: guangxi, tipo: primaria, citazione: "Partito comunista del Guangxi, documenti sulla Rivoluzione culturale, 1987, resi noti all’estero", nota: "Inchiesta interna."}
+  - {id: risoluzione81b, tipo: primaria, citazione: "Partito comunista cinese, risoluzione su alcune questioni di storia, 27 giugno 1981"}
+  - {id: wang, tipo: secondaria, citazione: "Wang Youqin, Victims of the Cultural Revolution, 2004"}
+  - {id: tan, tipo: secondaria, citazione: "Tan Hecheng, The Killing Wind, 2010", nota: "Giornalista cinese sulla strage di Daoxian."}
+  - {id: macfarquhar, tipo: secondaria, citazione: "R. MacFarquhar, M. Schoenhals, Mao’s Last Revolution, 2006"}
+  - {id: walder, tipo: secondaria, citazione: "A. G. Walder, Agents of Disorder, 2019, e «Rebellion and Repression in China», 2014"}

@@ -227,18 +227,18 @@
     - guatemala
     - guerra-algeria
     - vietnam
-    - {quando: "1956", titolo: "Suez e l’Ungheria"}
-    - {quando: "1957-1975", titolo: "Le indipendenze africane"}
-    - {quando: "1957-1993", titolo: "L’integrazione europea"}
-    - {quando: "1959", titolo: "La rivoluzione cubana"}
-    - {quando: "1959-1962", titolo: "La carestia del Grande balzo in avanti"}
-    - {quando: "1960-1965", titolo: "Lumumba e la crisi del Congo"}
-    - {quando: "1962", titolo: "La crisi dei missili a Cuba"}
+    - suez-ungheria
+    - indipendenze-africane
+    - europa-unita
+    - cuba-1959
+    - grande-balzo
+    - lumumba
+    - missili-cuba
     - indonesia-1965
-    - {quando: "1966-1976", titolo: "La Rivoluzione culturale"}
-    - {quando: "1967-1970", titolo: "Il Biafra"}
+    - rivoluzione-culturale
+    - biafra
     - occupazione-1967
-    - {quando: "1968", titolo: "Il Sessantotto nel mondo"}
+    - sessantotto
     - {quando: "1969", titolo: "La Luna"}
     - {quando: "1960-1980", titolo: "I nuovi diritti delle donne"}
     - {quando: "1971", titolo: "La nascita del Bangladesh e i suoi massacri"}

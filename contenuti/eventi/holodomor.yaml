@@ -101,6 +101,7 @@ collegati:
   - {id: rus-kiev, nota: "La contesa sulle origini tra Mosca e Kiev."}
   - {id: rivoluzione-russa, nota: "La rivoluzione e la prima carestia sovietica."}
   - {id: terrore-staliniano, nota: "Il terrore degli anni seguenti."}
+  - {id: grande-balzo, nota: "La stessa politica in Cina."}
 fonti:
   - {id: stalin, tipo: primaria, citazione: "I. Stalin, lettera a L. Kaganovič, 11 agosto 1932", nota: "Documento interno del responsabile."}
   - {id: direttiva, tipo: primaria, citazione: "Partito e governo sovietici, direttiva sul blocco degli spostamenti dei contadini, 22 gennaio 1933", nota: "Documento interno, non destinato al pubblico."}

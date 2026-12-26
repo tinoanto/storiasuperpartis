@@ -105,6 +105,7 @@ collegati:
   - {id: berlino-1884, nota: "La spartizione che consegnò il Kenya."}
   - {id: guerra-boera, nota: "I campi per civili, mezzo secolo prima."}
   - {id: grande-guerra, nota: "I portatori africani morti per l’impero."}
+  - {id: indipendenze-africane, nota: "L’indipendenza del resto del continente."}
 fonti:
   - {id: kariuki, tipo: primaria, citazione: "J. M. Kariuki, Mau Mau Detainee, 1963", nota: "Voce di un detenuto."}
   - {id: kimathi, tipo: primaria, citazione: "Carte di Dedan Kimathi e atti del suo processo, 1956"}

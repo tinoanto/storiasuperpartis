@@ -96,6 +96,7 @@ collegati:
   - {id: guerra-oppio, nota: "Il commercio imposto con le navi."}
   - {id: algeria-1830, nota: "La conquista francese vicina."}
   - {id: berlino-1884, nota: "La gara che seguì."}
+  - {id: suez-ungheria, nota: "Come finì il controllo britannico del canale."}
 fonti:
   - {id: urabi, tipo: primaria, citazione: "Ahmad Urabi, memorie, 1910, e documenti del processo, 1882", nota: "Voce egiziana."}
   - {id: blunt, tipo: primaria, citazione: "W. S. Blunt, Secret History of the English Occupation of Egypt, 1907", nota: "Inglese favorevole a Urabi."}

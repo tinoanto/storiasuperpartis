@@ -97,6 +97,7 @@ collegati:
   - {id: tratta-transahariana, nota: "Il commercio in cui entravano molti prigionieri."}
   - {id: mansa-musa, nota: "L’islam nei regni della regione, secoli prima."}
   - {id: ashanti, nota: "Uno Stato vicino, con altri dèi e gli stessi schiavi."}
+  - {id: biafra, nota: "La regione dopo l’indipendenza."}
 fonti:
   - {id: danfodio, tipo: primaria, citazione: "Usman dan Fodio, Kitab al-Farq, circa 1806, e altri trattati", nota: "Voce del fondatore."}
   - {id: bello, tipo: primaria, citazione: "Muhammad Bello, Infaq al-Maysur, 1812", nota: "Figlio e successore."}

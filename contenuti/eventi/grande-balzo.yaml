@@ -1,0 +1,122 @@
+id: grande-balzo
+titolo: "La carestia del Grande balzo in avanti"
+inizio: 1958
+fine: 1962
+dataTesto: "1959-1962"
+periodoLocale: "Repubblica popolare cinese"
+luoghi:
+  - {nome: "Xinyang (Henan)", lat: 32.15, lon: 114.09}
+  - {nome: "Lushan", lat: 29.57, lon: 115.98}
+  - {nome: "Fengyang (Anhui)", lat: 32.87, lon: 117.56}
+  - {nome: "Pechino", lat: 39.9, lon: 116.4}
+aree: [asia-orientale]
+temi: [economia, epidemie, diritti]
+inBreve: "Mao vuole superare l’Inghilterra in quindici anni. I contadini fondono pentole per fare acciaio e i funzionari dichiarano raccolti mai visti. Lo Stato porta via il grano in base alle cifre inventate. Muoiono di fame decine di milioni di persone, forse la carestia più grande della storia. I granai pubblici non sono vuoti. Il governo parla di calamità naturali."
+antefatti:
+  - {quando: "1949-1957", testo: "La riforma dà la terra, poi le cooperative la riprendono. Nel 1957 chi critica è colpito come destrorso, circa mezzo milione di persone.", fonti: [yang, dikotter2], evento: cina-1949}
+  - {quando: "1932-1933", testo: "In Unione Sovietica la collettivizzazione ha già causato una carestia.", fonti: [yang], evento: holodomor}
+fatti:
+  - {testo: "Nel 1958 le campagne furono riunite in comuni popolari, con mense collettive e lavoro militarizzato.", fonti: [yang, li]}
+  - {testo: "Milioni di contadini furono spostati a produrre un acciaio quasi inutilizzabile mentre il raccolto marciva.", fonti: [peng59, yang]}
+  - {testo: "Nell’estate 1959, a Lushan, il ministro Peng Dehuai criticò la politica. Mao lo destituì e la requisizione aumentò.", fonti: [peng59, li]}
+  - {testo: "Nella prefettura di Xinyang morì circa un milione di persone su otto. Milizie impedivano di fuggire.", fonti: [xinyang, yang]}
+  - {testo: "La Cina continuò a esportare grano nel 1959 e nel 1960.", fonti: [yang, ograda]}
+  - {testo: "Le stime dei morti vanno da 15 a 45 milioni. Yang Jisheng ne calcola 36.", fonti: [yang, ograda, dikotter2]}
+potere:
+  rapporto: "Un partito che controllava cibo, movimento e notizie contro centinaia di milioni di contadini."
+  giustificazione: "Uscire in fretta dalla miseria."
+  riscontro: "Dalla fine del 1958 rapporti sulla fame arrivavano in alto. Chi li scriveva era punito."
+  fonti: [peng59, xinyang, yang]
+bilancio:
+  vantaggio: "I funzionari zelanti, per poco."
+  danno: "I contadini, i vecchi e i bambini per primi. Gli etichettati di classe, i tibetani."
+  prevale: "Mao, che si ritirò in seconda linea e poi si vendicò."
+  fonti: [yang, li, dikotter2]
+prospettive:
+  - parte: "Contadini"
+    ruolo: vittima
+    sintesi: "Mio padre era ancora vivo quando tornai. Gli feci una minestra e non riuscì a inghiottirla."
+    racconto: "È il ricordo di Yang Jisheng, che allora credette a una disgrazia privata. Si mangiarono corteccia, argilla e, in luoghi documentati, i morti."
+    voce: diretta
+    motivi:
+      obiettivi: "Un pugno di riso."
+      timori: "La mensa chiusa per punizione."
+      convinzioni: "Nella nostra zona il raccolto era buono."
+    fonti: [yang, xinyang]
+  - parte: "Mao e i dirigenti radicali"
+    ruolo: responsabile
+    sintesi: "Una rivoluzione ha qualche dito malato su dieci."
+    racconto: "Mao usò questa immagine per difendere la linea. Aveva davanti rapporti gonfiati e anche rapporti veri. Temeva per il proprio potere."
+    voce: diretta
+    motivi:
+      obiettivi: "Industria, comunismo subito, rango mondiale."
+      timori: "Apparire più lento di Mosca, un colpo di palazzo."
+      convinzioni: "La volontà può tutto."
+    fonti: [mao59, li]
+  - parte: "Funzionari locali"
+    ruolo: responsabile
+    sintesi: "Se dico la verità divento un nemico."
+    racconto: "Annunciavano rese di dieci volte il possibile. Poi dovevano consegnare. Alcuni picchiarono a morte chi nascondeva grano. Altri aprirono i granai e furono puniti."
+    voce: altrui
+    motivi:
+      obiettivi: "Quota, carriera, sopravvivenza."
+      timori: "L’etichetta di destrorso."
+      convinzioni: "Il vicino ha dichiarato di più."
+    fonti: [xinyang, dikotter2]
+  - parte: "Critici interni"
+    ruolo: sconfitto
+    sintesi: "Grano sparso a terra, foglie di patata appassite."
+    racconto: "Così cominciava la poesia attribuita a Peng Dehuai. Liu Shaoqi, tornato al villaggio natale, disse che la causa era per tre decimi naturale e per sette umana. Morirono entrambi perseguitati."
+    voce: diretta
+    motivi:
+      obiettivi: "Correggere."
+      timori: "Mao."
+      convinzioni: "Il partito deve ascoltare i contadini."
+    fonti: [peng59, liu]
+  - parte: "Stranieri"
+    ruolo: osservatore
+    sintesi: "Non ho visto carestia."
+    racconto: "Visitatori come Edgar Snow e François Mitterrand lo riferirono in buona fede o per simpatia. A Hong Kong arrivavano i profughi."
+    voce: diretta
+    interessi: "Capire, tra visite guidate e propaganda anticomunista."
+    fonti: [snowm]
+intreccio: "La fretta di uscire dalla povertà incontrò un sistema che premiava la menzogna. Chi sapeva tacque per paura. Una politica sbagliata poteva essere corretta nel 1959, e diventò strage perché correggerla significava dare torto a Mao."
+vociMancanti: "Le bambine, che nelle famiglie ricevevano per ultime. I detenuti dei campi del Gansu. Le minoranze del Qinghai."
+valutazione:
+  consenso:
+    - {testo: "La carestia fu causata soprattutto da scelte politiche.", fonti: [yang, ograda, liu, dikotter2]}
+  contesi:
+    - {testo: "Quanti morirono. I registri di allora sono incompleti. Alcuni autori cinesi vicini al governo danno cifre molto più basse.", fonti: [yang, ograda, dikotter2]}
+    - {testo: "Quanto pesò il clima. Ci furono siccità e piene, non eccezionali secondo Yang.", fonti: [yang, ograda]}
+    - {testo: "Se vi fosse intenzione. Dikötter parla di violenza deliberata, Ó Gráda di politica criminale nella negligenza.", fonti: [dikotter2, ograda]}
+  miti:
+    - {mito: "Furono tre anni di disastri naturali.", realta: "Lo disse il governo. Nel 1981 il partito stesso ammise gravi errori.", fonti: [risoluzione81, liu]}
+certezza: {livello: medio, motivazione: "Causa e gravità sono certe. Il totale ha un margine di decine di milioni."}
+conseguenze:
+  breve:
+    - {testo: "Dal 1961 si permettono orti privati e il cibo ritorna.", fonti: [yang]}
+  lungo:
+    - {testo: "Mao, indebolito, cercherà la rivincita con la Rivoluzione culturale.", fonti: [li, yang]}
+    - {testo: "Il libro di Yang, Lapidi, è proibito in Cina.", fonti: [yang]}
+lettura:
+  testo:
+    - "Un giornalista di partito indagò per dieci anni con la tessera in tasca, fingendo di studiare la storia della produzione di grano. Scoprì che suo padre non era morto per caso. Mise insieme trentasei milioni di lapidi in un libro."
+    - "Mao non voleva uccidere i contadini, da cui veniva. Voleva avere ragione. Quando i fatti gli diedero torto punì chi li portava, e questo basta a spiegare la seconda metà dei morti."
+  fonti: [yang, xinyang, peng59, liu, ograda]
+collegati:
+  - {id: cina-1949, nota: "La vittoria che diede il potere al partito."}
+  - {id: holodomor, nota: "La carestia sovietica con cause simili."}
+  - {id: bengala-1943, nota: "Un’altra fame dovuta a decisioni."}
+  - {id: tibet-1950, nota: "Una regione dove la fame colpì duro."}
+  - {id: rivoluzione-culturale, nota: "La rivincita di Mao."}
+fonti:
+  - {id: mao59, tipo: primaria, citazione: "Mao Zedong, discorsi alla conferenza di Lushan, luglio-agosto 1959"}
+  - {id: peng59, tipo: primaria, citazione: "Peng Dehuai, lettera a Mao, 14 luglio 1959, e memorie"}
+  - {id: liu, tipo: primaria, citazione: "Liu Shaoqi, discorso alla conferenza dei settemila quadri, 27 gennaio 1962"}
+  - {id: xinyang, tipo: primaria, citazione: "Comitato di partito dello Henan, rapporti sull’incidente di Xinyang, 1960", nota: "Documenti interni del responsabile."}
+  - {id: li, tipo: primaria, citazione: "Li Rui, appunti sulla conferenza di Lushan, editi nel 1989", nota: "Segretario di Mao, poi punito."}
+  - {id: snowm, tipo: primaria, citazione: "Edgar Snow, The Other Side of the River, 1962, e F. Mitterrand, La Chine au défi, 1961"}
+  - {id: risoluzione81, tipo: primaria, citazione: "Partito comunista cinese, risoluzione su alcune questioni di storia, 27 giugno 1981"}
+  - {id: yang, tipo: secondaria, citazione: "Yang Jisheng, Lapidi, 2008", nota: "Giornalista cinese, figlio di una vittima."}
+  - {id: dikotter2, tipo: secondaria, citazione: "F. Dikötter, Mao’s Great Famine, 2010", nota: "Stima più alta."}
+  - {id: ograda, tipo: secondaria, citazione: "C. Ó Gráda, «Great Leap into Famine: A Review Essay», Population and Development Review 37, 2011", nota: "Stima più bassa."}

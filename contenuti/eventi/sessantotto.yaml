@@ -1,0 +1,138 @@
+id: sessantotto
+titolo: "Il Sessantotto nel mondo"
+inizio: 1968
+fine: 1969
+dataTesto: "1968"
+periodoLocale: "tutti i continenti"
+luoghi:
+  - {nome: "Città del Messico (Tlatelolco)", lat: 19.45, lon: -99.14}
+  - {nome: "Parigi", lat: 48.86, lon: 2.35}
+  - {nome: "Praga", lat: 50.09, lon: 14.42}
+  - {nome: "Orangeburg (Stati Uniti)", lat: 33.49, lon: -80.86}
+  - {nome: "Dakar", lat: 14.69, lon: -17.45}
+  - {nome: "Tokyo", lat: 35.68, lon: 139.76}
+aree: [europa, nord-america, mesoamerica-caraibi, africa-subsahariana, asia-orientale]
+temi: [diritti, guerre]
+inBreve: "Nello stesso anno occupano le università ragazzi che non si conoscono, da Dakar a Tokyo, da Roma a Belgrado. Contestano padri, professori, generali, burocrati. A Parigi se ne parla come di una festa. A Città del Messico i soldati sparano sulla folla dieci giorni prima delle Olimpiadi. A Praga arrivano i carri armati. Quasi ovunque vince chi c’era già, e poco dopo tutto è un po’ diverso."
+antefatti:
+  - {quando: "1945-1967", testo: "Nascono molti bambini e le università si riempiono. La guerra del Vietnam arriva in televisione.", fonti: [suri, klimke], evento: vietnam}
+  - {quando: "1955-1967", testo: "Il movimento dei neri americani e le indipendenze offrono parole e metodi.", fonti: [klimke], evento: diritti-civili}
+fatti:
+  - {testo: "L’8 febbraio, a Orangeburg, la polizia uccise tre studenti neri. Se ne parlò poco.", fonti: [orangeburg]}
+  - {testo: "In maggio in Francia studenti e circa dieci milioni di lavoratori fermarono il paese. A giugno de Gaulle vinse le elezioni.", fonti: [seidman, grenelle]}
+  - {testo: "A Dakar, in maggio, il presidente Senghor fece intervenire l’esercito e accettò poi richieste di studenti e sindacati.", fonti: [dakar]}
+  - {testo: "Nella notte tra il 20 e il 21 agosto truppe del Patto di Varsavia occuparono la Cecoslovacchia, che sperimentava un socialismo senza censura. Morirono oltre cento civili.", fonti: [praga, suri]}
+  - {testo: "Il 2 ottobre, a Tlatelolco, soldati e tiratori scelti uccisero da decine a circa trecento persone.", fonti: [tlatelolco, femospp]}
+potere:
+  rapporto: "Stati armati contro studenti e operai quasi sempre disarmati."
+  giustificazione: "Difendere ordine, Olimpiadi, socialismo."
+  riscontro: "Documenti messicani mostrano che tiratori del governo aprirono il fuoco per simulare un attacco."
+  fonti: [femospp, praga, suri]
+bilancio:
+  vantaggio: "Le nuove generazioni, nei costumi e nei diritti. I partiti dell’ordine, alle urne."
+  danno: "Studenti messicani, cechi, neri americani, polacchi."
+  prevale: "I governi, subito. Alcune idee, più tardi."
+  fonti: [seidman, klimke, tlatelolco]
+prospettive:
+  - parte: "Studenti"
+    ruolo: protagonista
+    sintesi: "Siate realisti, chiedete l’impossibile."
+    racconto: "Lo slogan era sui muri di Parigi. Molti lodavano Mao senza sapere che cosa accadeva in Cina. Le ragazze notarono che le assemblee parlavano di libertà e chiedevano a loro il caffè."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, pace, un’altra vita."
+      timori: "Diventare come i padri."
+      convinzioni: "Tutto può cambiare adesso."
+    fonti: [muri, passerini]
+  - parte: "Operai"
+    ruolo: protagonista
+    sintesi: "Loro volevano la rivoluzione, noi anche mezz’ora di pausa."
+    racconto: "In Francia ottennero il 35 per cento in più sul salario minimo. In Italia l’autunno caldo portò allo Statuto dei lavoratori."
+    voce: diretta
+    motivi:
+      obiettivi: "Salario, dignità in fabbrica."
+      timori: "Restare senza paga."
+      convinzioni: "Senza di noi non si ferma niente."
+    fonti: [grenelle, passerini]
+  - parte: "Cecoslovacchi"
+    ruolo: sconfitto
+    sintesi: "Lenin, svegliati, sono impazziti."
+    racconto: "Lo scrissero sui muri. Lo studente Jan Palach si diede fuoco nel gennaio 1969 contro la rassegnazione. Anche otto cittadini sovietici protestarono sulla Piazza Rossa e finirono in carcere o in manicomio."
+    voce: diretta
+    motivi:
+      obiettivi: "Un socialismo dal volto umano."
+      timori: "Un altro 1956."
+      convinzioni: "Non siamo contro il socialismo."
+    fonti: [praga, palach]
+  - parte: "Governi"
+    ruolo: vincitore
+    sintesi: "La ricreazione è finita."
+    racconto: "A de Gaulle è attribuita la frase che la riforma sì, il disordine no. Il presidente messicano Díaz Ordaz rivendicò la responsabilità e disse di avere salvato il paese."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, prestigio."
+      timori: "Un complotto straniero."
+      convinzioni: "Sono figli viziati, o agenti."
+    fonti: [ordaz, suri]
+  - parte: "Famiglie e contrari"
+    ruolo: terzo
+    sintesi: "Mio figlio in piazza, mio nipote tra i poliziotti."
+    racconto: "Pier Paolo Pasolini scrisse in una poesia che i poliziotti erano figli di poveri. Maggioranze silenziose votarono per l’ordine."
+    voce: altrui
+    motivi:
+      obiettivi: "Calma, lavoro."
+      timori: "Le molotov."
+      convinzioni: "Noi alla loro età lavoravamo."
+    fonti: [pasolini]
+  - parte: "Studenti neri e del Sud del mondo"
+    ruolo: protagonista
+    sintesi: "La vostra rivolta noi la conosciamo da prima."
+    racconto: "A Dakar chiesero borse di studio e un’università meno francese. A Orangeburg volevano entrare in una sala da bowling."
+    voce: diretta
+    motivi:
+      obiettivi: "Uguaglianza, università proprie."
+      timori: "Le pallottole, da noi sono vere."
+      convinzioni: "Non siamo l’imitazione di Parigi."
+    fonti: [dakar, orangeburg]
+intreccio: "Gli stessi motivi, scuola di massa, televisione e Vietnam, si intrecciarono con cause locali molto diverse. Dove lo Stato poteva sparare senza pagare un prezzo sparò. L’incontro con gli operai fece paura più degli studenti."
+vociMancanti: "Gli studenti polacchi cacciati nel marzo 1968 insieme agli ebrei, usati come capro espiatorio. I genitori di Tlatelolco. Le donne che poi fondarono i propri movimenti."
+valutazione:
+  consenso:
+    - {testo: "Fu un insieme di movimenti contemporanei, con influenze reciproche e nessuna direzione comune.", fonti: [klimke, suri]}
+  contesi:
+    - {testo: "Quanti morirono a Tlatelolco. Il governo ne ammise una trentina. Documenti accertano almeno 44 nomi, testimoni parlano di centinaia.", fonti: [femospp, tlatelolco]}
+    - {testo: "Se cambiò il mondo o preparò un individualismo più comodo.", fonti: [suri, seidman]}
+  miti:
+    - {mito: "Fu un maggio francese.", realta: "Cominciò prima altrove, e i morti furono soprattutto fuori dalla Francia.", fonti: [tlatelolco, orangeburg, dakar]}
+certezza: {livello: alto, motivazione: "Eventi recenti e documentati. Le interpretazioni restano divise."}
+conseguenze:
+  breve:
+    - {testo: "Molte università cambiano regole e programmi.", fonti: [seidman, passerini]}
+  lungo:
+    - {testo: "In Italia, Germania e Giappone una piccola minoranza sceglie il terrorismo, e in Italia gruppi neofascisti fanno stragi.", fonti: [suri, passerini]}
+    - {testo: "Cambiano famiglia, scuola, psichiatria e ruolo delle donne.", fonti: [passerini]}
+lettura:
+  testo:
+    - "I ragazzi di Parigi sono invecchiati e hanno scritto molti libri. Quelli di Tlatelolco non hanno potuto. Per ricordare un anno intero bisogna guardare anche le piazze con meno fotografie."
+    - "A Praga si chiedeva più libertà dentro il socialismo, a Berlino più socialismo dentro la libertà. Ognuno guardava oltre il muro e vedeva ciò che gli mancava. Entrambi pensavano di essere capiti dall’altra parte."
+  fonti: [muri, praga, tlatelolco, dakar, klimke]
+collegati:
+  - {id: vietnam, nota: "La guerra che li univa."}
+  - {id: diritti-civili, nota: "Le proteste da cui presero i metodi."}
+  - {id: rivoluzione-culturale, nota: "La Cina che molti idealizzavano."}
+  - {id: suez-ungheria, nota: "I carri sovietici dodici anni prima."}
+fonti:
+  - {id: muri, tipo: primaria, citazione: "Slogan e manifesti di Parigi, maggio 1968, raccolti da J. Besançon"}
+  - {id: grenelle, tipo: primaria, citazione: "Protocollo di Grenelle, 27 maggio 1968"}
+  - {id: praga, tipo: primaria, citazione: "Duemila parole, manifesto di L. Vaculík, 27 giugno 1968, e libro nero degli storici cechi, 1968"}
+  - {id: palach, tipo: primaria, citazione: "Jan Palach, lettera, 16 gennaio 1969"}
+  - {id: tlatelolco, tipo: primaria, citazione: "Elena Poniatowska, La notte di Tlatelolco, 1971", nota: "Testimonianze."}
+  - {id: ordaz, tipo: primaria, citazione: "Gustavo Díaz Ordaz, discorso, 1 settembre 1969, e dichiarazioni, 1977"}
+  - {id: femospp, tipo: primaria, citazione: "Procura speciale messicana, Informe histórico, 2006, e documenti del National Security Archive"}
+  - {id: orangeburg, tipo: primaria, citazione: "FBI, documenti sull’incidente di Orangeburg, 1968, e testimonianza di Cleveland Sellers"}
+  - {id: dakar, tipo: secondaria, citazione: "O. Gueye, Mai 1968 au Sénégal, 2017"}
+  - {id: pasolini, tipo: primaria, citazione: "Pier Paolo Pasolini, «Il PCI ai giovani!!», giugno 1968"}
+  - {id: passerini, tipo: secondaria, citazione: "L. Passerini, Autoritratto di gruppo, 1988", nota: "Storia orale dei movimenti italiani."}
+  - {id: seidman, tipo: secondaria, citazione: "M. Seidman, The Imaginary Revolution, 2004"}
+  - {id: klimke, tipo: secondaria, citazione: "M. Klimke, J. Scharloth, 1968 in Europe, 2008"}
+  - {id: suri, tipo: secondaria, citazione: "J. Suri, Power and Protest, 2003"}

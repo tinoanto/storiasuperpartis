@@ -1,0 +1,118 @@
+id: missili-cuba
+titolo: "La crisi dei missili a Cuba"
+inizio: 1962
+fine: 1962
+dataTesto: "16-28 ottobre 1962"
+periodoLocale: "Cuba, Stati Uniti, Unione Sovietica"
+luoghi:
+  - {nome: "San Cristóbal (Cuba)", lat: 22.72, lon: -83.05}
+  - {nome: "Washington", lat: 38.9, lon: -77.04}
+  - {nome: "Mosca", lat: 55.75, lon: 37.62}
+  - {nome: "Smirne (missili americani)", lat: 38.42, lon: 27.14}
+aree: [mesoamerica-caraibi, nord-america, europa]
+temi: [guerre]
+inBreve: "Per tredici giorni si può morire tutti. L’Unione Sovietica ha messo missili nucleari a Cuba, gli Stati Uniti li hanno da tempo in Turchia. I generali di Washington vogliono bombardare, e non sanno che sull’isola le testate sono già arrivate. In fondo al mare un ufficiale sovietico convince il suo comandante a non lanciare un siluro atomico. Il compromesso finale è tenuto segreto per anni."
+antefatti:
+  - {quando: "1959-1961", testo: "La rivoluzione cubana si avvicina a Mosca. Gli Stati Uniti organizzano la Baia dei Porci.", fonti: [fursenko, castro62], evento: cuba-1959}
+  - {quando: "1961-1962", testo: "Washington schiera missili in Italia e Turchia e avvia sabotaggi contro Cuba. L’Unione Sovietica è molto indietro per numero di testate.", fonti: [mangusta, fursenko]}
+fatti:
+  - {testo: "Dall’estate 1962 Mosca portò in segreto a Cuba oltre 40.000 militari e testate nucleari.", fonti: [fursenko, gribkov]}
+  - {testo: "Il 14 ottobre un aereo spia fotografò le basi.", fonti: [excomm]}
+  - {testo: "Il 22 ottobre Kennedy annunciò il blocco navale dell’isola e pretese il ritiro.", fonti: [kennedy62]}
+  - {testo: "Il 27 ottobre un aereo americano fu abbattuto. Un sommergibile sovietico colpito da cariche di profondità portava un siluro nucleare. Vasilij Archipov si oppose al lancio.", fonti: [archipov, fursenko]}
+  - {testo: "Il 28 ottobre Chruščëv ritirò i missili. In cambio Kennedy promise di non invadere Cuba e, in segreto, di togliere i missili dalla Turchia.", fonti: [dobrynin, kennedy62]}
+potere:
+  rapporto: "Due superpotenze, con gli Stati Uniti molto superiori per testate. In mezzo un’isola di sette milioni di abitanti."
+  giustificazione: "Difendere un paese minacciato. Difendere l’emisfero."
+  riscontro: "I piani americani contro Cuba esistevano. L’inganno sovietico anche."
+  fonti: [mangusta, gribkov, excomm]
+bilancio:
+  vantaggio: "Entrambi i capi, che evitarono la guerra. Cuba, non invasa."
+  danno: "Nessuna strage. Un pilota americano, alcuni altri militari morti in incidenti, e i cubani usati come posta."
+  prevale: "Il compromesso."
+  fonti: [dobrynin, fursenko, castro62]
+prospettive:
+  - parte: "Governo americano"
+    ruolo: protagonista
+    sintesi: "Se invadiamo e abbiamo torto, nessuno resterà a dircelo."
+    racconto: "Lo disse Kennedy ricordando i suoi generali. Le registrazioni mostrano che resistette quasi da solo a chi voleva attaccare."
+    voce: diretta
+    motivi:
+      obiettivi: "Togliere i missili senza guerra."
+      timori: "Mostrarsi debole, Berlino."
+      convinzioni: "Non possiamo accettare quello che abbiamo fatto in Turchia, almeno non in pubblico."
+    fonti: [excomm, kennedy62]
+  - parte: "Governo sovietico"
+    ruolo: protagonista
+    sintesi: "Non dobbiamo tirare i capi della corda in cui avete fatto il nodo della guerra."
+    racconto: "Chruščëv lo scrisse a Kennedy nella notte del 26 ottobre. Voleva dare agli americani, diceva, un po’ della loro medicina."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere Cuba, pareggiare i missili."
+      timori: "Una guerra per errore."
+      convinzioni: "Se loro possono, possiamo anche noi."
+    fonti: [kruscev]
+  - parte: "Cubani"
+    ruolo: terzo
+    sintesi: "Hanno deciso della nostra vita senza telefonarci."
+    racconto: "Castro era pronto al sacrificio, e scrisse a Mosca che in caso di invasione bisognava colpire per primi. Si sentì tradito dal ritiro. Le reclute scavavano trincee tra le palme."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere come paese indipendente."
+      timori: "L’invasione."
+      convinzioni: "Una piccola nazione ha gli stessi diritti."
+    fonti: [castro62]
+  - parte: "Uomini nel mezzo"
+    ruolo: protagonista
+    sintesi: "Bisogna risalire e chiedere ordini a Mosca."
+    racconto: "Archipov, a oltre 45 gradi e senza contatto radio, parlò così secondo i compagni. Un anno prima aveva visto morire irradiati i colleghi di un altro sommergibile."
+    voce: diretta
+    motivi:
+      obiettivi: "Non cominciare."
+      timori: "Il comandante esausto."
+      convinzioni: "Forse non è guerra."
+    fonti: [archipov]
+  - parte: "Resto del mondo"
+    ruolo: osservatore
+    sintesi: "Andammo a scuola e il maestro ci fece pregare."
+    racconto: "In Italia, che ospitava missili americani in Puglia, quasi nessuno lo sapeva. Papa Giovanni XXIII parlò alla radio a tutti i governanti."
+    voce: altrui
+    interessi: "Che qualcuno parlasse con l’altro."
+    fonti: [giovanni]
+intreccio: "Ognuno dei due aveva messo l’altro nella posizione che non tollerava per sé. La crisi finì quando entrambi scrissero di avere paura. L’accordo segreto sulla Turchia permise a Kennedy di vincere in pubblico, e fece credere a molti che fosse bastata la fermezza."
+vociMancanti: "I marinai dei sommergibili, irrisi al ritorno. I contadini di San Cristóbal. I turchi e gli italiani, mai consultati."
+valutazione:
+  consenso:
+    - {testo: "La guerra atomica fu evitata da un compromesso e anche dal caso.", fonti: [dobrynin, archipov, fursenko]}
+  contesi:
+    - {testo: "Se il siluro sarebbe davvero partito. I racconti dei marinai differiscono.", fonti: [archipov]}
+    - {testo: "Quanto pesò la difesa di Cuba e quanto lo squilibrio nucleare nella scelta sovietica.", fonti: [fursenko, kruscev]}
+  miti:
+    - {mito: "Chruščëv cedette per primo e basta.", realta: "Cedettero entrambi. Lo scambio con la Turchia fu negato per anni.", fonti: [dobrynin, excomm]}
+    - {mito: "Tutto era sotto controllo.", realta: "A Washington ignoravano le armi nucleari tattiche già pronte a Cuba.", fonti: [gribkov, archipov]}
+certezza: {livello: alto, motivazione: "Registrazioni, lettere e archivi sovietici e cubani parziali."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1963 si crea una linea diretta tra Mosca e Washington e si vietano i test nell’atmosfera.", fonti: [fursenko]}
+  lungo:
+    - {testo: "Chruščëv è deposto nel 1964. L’Unione Sovietica raggiunge la parità di testate.", fonti: [fursenko]}
+lettura:
+  testo:
+    - "Gli studenti di politica hanno imparato per anni che bisogna essere fermi. I documenti raccontano un’altra lezione. Si salvarono perché uno offrì all’altro un modo di non perdere la faccia, e poi mentirono insieme."
+    - "Vasilij Archipov morì nel 1998 senza che quasi nessuno sapesse il suo nome. Non fece niente, nel senso preciso della parola. Ci sono giorni della storia che contano per ciò che non è successo."
+  fonti: [kruscev, excomm, castro62, archipov, fursenko]
+collegati:
+  - {id: cuba-1959, nota: "La rivoluzione che portò i missili sull’isola."}
+  - {id: guerra-fredda, nota: "La corsa alle armi."}
+  - {id: hiroshima, nota: "Che cosa facevano quelle armi."}
+fonti:
+  - {id: kennedy62, tipo: primaria, citazione: "John F. Kennedy, discorso alla nazione, 22 ottobre 1962"}
+  - {id: excomm, tipo: primaria, citazione: "Registrazioni delle riunioni alla Casa Bianca, 16-28 ottobre 1962"}
+  - {id: kruscev, tipo: primaria, citazione: "Nikita Chruščëv, lettere a Kennedy, 26 e 27 ottobre 1962, e memorie"}
+  - {id: dobrynin, tipo: primaria, citazione: "Anatolij Dobrynin, telegramma sull’incontro con Robert Kennedy, 27 ottobre 1962", nota: "Conferma lo scambio con la Turchia."}
+  - {id: castro62, tipo: primaria, citazione: "Fidel Castro, lettera a Chruščëv, 26 ottobre 1962, e discorso al comitato centrale, gennaio 1968"}
+  - {id: mangusta, tipo: primaria, citazione: "Governo degli Stati Uniti, documenti sull’operazione Mongoose, 1961-1962"}
+  - {id: gribkov, tipo: primaria, citazione: "Anatolij Gribkov, Operation ANADYR, 1994", nota: "Generale sovietico."}
+  - {id: archipov, tipo: primaria, citazione: "Racconti di Vadim Orlov e di altri marinai del sommergibile B-59, dal 2002"}
+  - {id: giovanni, tipo: primaria, citazione: "Giovanni XXIII, radiomessaggio, 25 ottobre 1962"}
+  - {id: fursenko, tipo: secondaria, citazione: "A. Fursenko, T. Naftali, One Hell of a Gamble, 1997", nota: "Uno storico russo e uno nordamericano."}

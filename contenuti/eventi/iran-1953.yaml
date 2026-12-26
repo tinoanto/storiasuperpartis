@@ -107,6 +107,7 @@ collegati:
   - {id: guerra-fredda, nota: "La paura usata per convincere Washington."}
   - {id: safavidi, nota: "La storia lunga dello Stato persiano."}
   - {id: guatemala, nota: "Lo stesso metodo, un anno dopo."}
+  - {id: lumumba, nota: "Un altro primo ministro eletto e abbattuto."}
 fonti:
   - {id: mossadeq, tipo: primaria, citazione: "Mohammad Mossadeq, arringa al processo, novembre-dicembre 1953, e memorie"}
   - {id: wilber, tipo: primaria, citazione: "CIA, D. N. Wilber, Overthrow of Premier Mossadeq, 1954, resa nota nel 2000", nota: "Storia interna dei responsabili."}

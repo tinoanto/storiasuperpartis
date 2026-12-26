@@ -1,0 +1,123 @@
+id: biafra
+titolo: "Il Biafra"
+inizio: 1967
+fine: 1970
+dataTesto: "1967-1970"
+periodoLocale: "Nigeria, Repubblica del Biafra"
+luoghi:
+  - {nome: "Enugu", lat: 6.45, lon: 7.5}
+  - {nome: "Asaba", lat: 6.2, lon: 6.73}
+  - {nome: "Uli", lat: 5.79, lon: 6.86}
+  - {nome: "Kano", lat: 12, lon: 8.52}
+aree: [africa-subsahariana]
+temi: [guerre, epidemie, economia]
+inBreve: "Gli igbo sono massacrati nel nord della Nigeria e tornano nella loro regione, che si dichiara indipendente. Lì sotto c’è il petrolio. Il governo la circonda e i bambini cominciano a morire di fame. Per la prima volta il mondo guarda una carestia in televisione. Londra vende le armi. Alla fine il generale vincitore dice che non ci sono né vincitori né vinti."
+antefatti:
+  - {quando: "1914-1960", testo: "La Gran Bretagna unisce in una colonia popoli con istituzioni molto diverse e li governa separatamente.", fonti: [falola, achebe], evento: indipendenze-africane}
+  - {quando: "1966", testo: "Un golpe di giovani ufficiali, in gran parte igbo, uccide capi del nord. Un secondo golpe e pogrom uccidono da 8.000 a 30.000 igbo, più di un milione fugge.", fonti: [achebe, falola]}
+fatti:
+  - {testo: "Il 30 maggio 1967 il colonnello Ojukwu proclamò la Repubblica del Biafra. La guerra cominciò il 6 luglio.", fonti: [ojukwu]}
+  - {testo: "Nell’ottobre 1967, ad Asaba, soldati federali uccisero centinaia di uomini e ragazzi igbo che erano usciti ad accoglierli.", fonti: [asaba]}
+  - {testo: "Il blocco di terra, mare e poi aria tagliò cibo e medicine.", fonti: [awolowo, stremlau]}
+  - {testo: "Aerei delle Chiese portarono aiuti di notte sulla pista di Uli.", fonti: [stremlau, crocerossa]}
+  - {testo: "Truppe del Biafra occuparono zone non igbo e uccisero minoranze sospette.", fonti: [saro, falola]}
+  - {testo: "Il Biafra si arrese il 15 gennaio 1970.", fonti: [gowon]}
+potere:
+  rapporto: "Un esercito armato da Gran Bretagna e Unione Sovietica contro una regione senza porti. Dentro il Biafra, igbo più forti delle minoranze."
+  giustificazione: "Salvare l’unità del paese."
+  riscontro: "Un ministro disse che la fame è un’arma legittima. Anche i capi del Biafra rifiutarono corridoi di giorno, temendo inganni e contando sull’opinione mondiale."
+  fonti: [awolowo, stremlau, ojukwu]
+bilancio:
+  vantaggio: "Le compagnie petrolifere. Il governo federale."
+  danno: "I bambini del Biafra. Le minoranze del delta."
+  prevale: "Lo Stato nigeriano."
+  fonti: [falola, saro]
+prospettive:
+  - parte: "Biafrani"
+    ruolo: sconfitto
+    sintesi: "Tornammo a casa perché altrove ci uccidevano."
+    racconto: "Chinua Achebe fu ambasciatore del Biafra, e perse l’amico poeta Christopher Okigbo. Molti capirono tardi che Ojukwu non avrebbe ceduto."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, uno Stato proprio."
+      timori: "Lo sterminio."
+      convinzioni: "Senza di noi la Nigeria non è una casa."
+    fonti: [ojukwu, achebe]
+  - parte: "Governo federale"
+    ruolo: vincitore
+    sintesi: "Tenere unita la Nigeria è un compito da portare a termine."
+    racconto: "Era uno slogan del generale Gowon, cristiano di una minoranza del centro. Distribuì ai soldati un codice di condotta, violato più volte."
+    voce: diretta
+    motivi:
+      obiettivi: "Un solo paese, il petrolio."
+      timori: "Lo smembramento a catena."
+      convinzioni: "Non è una guerra contro gli igbo."
+    fonti: [gowon, awolowo]
+  - parte: "Civili e bambini"
+    ruolo: vittima
+    sintesi: "I capelli diventavano rossi, poi non camminavano più."
+    racconto: "Medici della Croce Rossa descrissero il kwashiorkor, la fame di proteine. Ad Asaba le madri seppellirono figli in fosse nel cortile."
+    voce: diretta
+    motivi:
+      obiettivi: "Sale, latte."
+      timori: "L’aereo di giorno."
+      convinzioni: "Che colpa ha un bambino?"
+    fonti: [crocerossa, asaba]
+  - parte: "Minoranze del delta"
+    ruolo: vittima
+    sintesi: "Due eserciti ci liberarono, uno alla volta."
+    racconto: "Lo scrittore ogoni Ken Saro-Wiwa stette con il governo federale e raccontò le violenze dei biafrani. Un governo nigeriano lo impiccò nel 1995 per la sua lotta contro la Shell."
+    voce: diretta
+    motivi:
+      obiettivi: "Non essere dominati."
+      timori: "Le vendette."
+      convinzioni: "Il petrolio è sotto casa nostra."
+    fonti: [saro]
+  - parte: "Potenze e soccorritori"
+    ruolo: terzo
+    sintesi: "Il nostro interesse è il petrolio, e che finisca presto."
+    racconto: "Lo dicono in sostanza le carte britanniche. La Francia di de Gaulle armò il Biafra per indebolire la Nigeria. Alcuni medici francesi ruppero il silenzio della Croce Rossa e fondarono Medici senza frontiere."
+    voce: diretta
+    motivi:
+      obiettivi: "Contratti, influenza. Per altri, salvare vite."
+      timori: "Prolungare la guerra."
+      convinzioni: "Qualcosa si deve fare."
+    fonti: [britannici, crocerossa]
+intreccio: "Un confine coloniale tenne insieme paure mai affrontate. I pogrom resero credibile la secessione, il petrolio la rese inaccettabile. Ognuno dei due capi pensò che la fame avrebbe piegato l’altro o commosso il mondo."
+vociMancanti: "Le vittime dei pogrom del 1966, mai avute giustizia. Le donne che tennero vivi i mercati di notte. Le minoranze efik, ijaw e ogoni."
+valutazione:
+  consenso:
+    - {testo: "La fame fu in gran parte effetto del blocco.", fonti: [stremlau, awolowo, falola]}
+  contesi:
+    - {testo: "Quanti morirono. Da mezzo milione a oltre due milioni. Alcune cifre di allora furono gonfiate dalla propaganda del Biafra.", fonti: [falola, stremlau]}
+    - {testo: "Se fu genocidio. Lo sostengono molti igbo, tra cui Achebe con cautela. Osservatori internazionali del 1968 lo negarono, erano però invitati dal governo.", fonti: [achebe, osservatori]}
+  miti:
+    - {mito: "Fu una guerra di religione tra musulmani e cristiani.", realta: "Il capo federale era cristiano, e così molti suoi soldati.", fonti: [gowon, falola]}
+certezza: {livello: medio, motivazione: "Molte testimonianze. I morti non furono mai contati."}
+conseguenze:
+  breve:
+    - {testo: "Gli igbo con conti in banca ricevono venti sterline, qualunque somma avessero.", fonti: [achebe, awolowo]}
+  lungo:
+    - {testo: "Il petrolio del delta arricchisce pochi e avvelena i villaggi.", fonti: [saro]}
+    - {testo: "Nasce un modo nuovo di fare soccorso, con le sue immagini e i suoi dubbi.", fonti: [crocerossa]}
+lettura:
+  testo:
+    - "Gowon non fece impiccare i vinti e questo fu raro. Il paese scelse il silenzio come cura. Cinquant’anni dopo i nipoti trovano la guerra nei romanzi, perché a scuola non se ne parlava."
+    - "Le foto dei bambini servirono a molti. Il Biafra le mostrava per avere armi, le Chiese per avere latte. Il governo diceva che erano un trucco. Erano vere, e i bambini avevano fame nel frattempo."
+  fonti: [achebe, saro, asaba, gowon, stremlau]
+collegati:
+  - {id: indipendenze-africane, nota: "I confini ereditati."}
+  - {id: sokoto, nota: "L’antico Stato del nord musulmano."}
+  - {id: holodomor, nota: "Un’altra fame legata a uno scontro politico."}
+fonti:
+  - {id: ojukwu, tipo: primaria, citazione: "C. Odumegwu Ojukwu, proclamazione del Biafra, 30 maggio 1967, e dichiarazione di Ahiara, 1 giugno 1969"}
+  - {id: gowon, tipo: primaria, citazione: "Yakubu Gowon, codice operativo per l’esercito, luglio 1967, e discorso, 15 gennaio 1970"}
+  - {id: awolowo, tipo: primaria, citazione: "Obafemi Awolowo, dichiarazioni sul blocco e sulla moneta, 1969 e 1983"}
+  - {id: asaba, tipo: primaria, citazione: "Testimonianze di Asaba, raccolte da S. E. Bird e F. Ottanelli, The Asaba Massacre, 2017"}
+  - {id: achebe, tipo: primaria, citazione: "Chinua Achebe, There Was a Country, 2012", nota: "Voce igbo."}
+  - {id: saro, tipo: primaria, citazione: "Ken Saro-Wiwa, On a Darkling Plain, 1989", nota: "Voce ogoni, critica verso il Biafra."}
+  - {id: crocerossa, tipo: primaria, citazione: "Comitato internazionale della Croce Rossa, rapporti sul Biafra, 1968-1970, e testimonianze dei fondatori di MSF"}
+  - {id: britannici, tipo: primaria, citazione: "Foreign Office, documenti su petrolio e forniture di armi, 1967-1970, National Archives"}
+  - {id: osservatori, tipo: primaria, citazione: "Squadra internazionale di osservatori in Nigeria, rapporti, 1968-1969", nota: "Invitata dal governo federale."}
+  - {id: stremlau, tipo: secondaria, citazione: "J. J. Stremlau, The International Politics of the Nigerian Civil War, 1977"}
+  - {id: falola, tipo: secondaria, citazione: "T. Falola, M. Heaton, A History of Nigeria, 2008"}

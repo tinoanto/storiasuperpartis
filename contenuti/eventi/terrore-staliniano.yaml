@@ -107,6 +107,7 @@ collegati:
   - {id: holodomor, nota: "La carestia degli anni precedenti."}
   - {id: kazan-siberia, nota: "La Siberia come luogo di conquista e deportazione."}
   - {id: deportazioni-1944, nota: "I popoli puniti per intero."}
+  - {id: rivoluzione-culturale, nota: "Un paragone cinese."}
 fonti:
   - {id: ordine447, tipo: primaria, citazione: "NKVD, ordine operativo n. 00447, 30 luglio 1937, n. 00485, 11 agosto 1937, ed elenchi firmati da Stalin", nota: "Ordini dei responsabili."}
   - {id: statistiche, tipo: primaria, citazione: "Rapporti del ministero dell’Interno sovietico, 1953-1954, editi da V. Zemskov e altri dal 1989", nota: "Dati interni, non destinati alla propaganda."}

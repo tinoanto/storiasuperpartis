@@ -96,6 +96,7 @@ collegati:
   - {id: indipendenza-usa, nota: "La repubblica che citavano gli insorti."}
   - {id: guerra-boera, nota: "I campi per civili, negli stessi mesi."}
   - {id: aceh, nota: "Un’altra guerra coloniale nella regione."}
+  - {id: cuba-1959, nota: "L’altra colonia presa nel 1898."}
 fonti:
   - {id: bonifacio, tipo: primaria, citazione: "Documenti del Katipunan, 1892-1897"}
   - {id: aguinaldo, tipo: primaria, citazione: "Emilio Aguinaldo, manifesto, 5 gennaio 1899, e Dichiarazione d’indipendenza, 12 giugno 1898"}

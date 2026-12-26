@@ -1,0 +1,122 @@
+id: europa-unita
+titolo: "L’integrazione europea"
+inizio: 1950
+fine: 1993
+dataTesto: "1957-1993"
+periodoLocale: "Europa occidentale"
+luoghi:
+  - {nome: "Roma", lat: 41.89, lon: 12.48}
+  - {nome: "Lussemburgo", lat: 49.61, lon: 6.13}
+  - {nome: "Maastricht", lat: 50.85, lon: 5.69}
+  - {nome: "Marcinelle", lat: 50.4, lon: 4.44}
+aree: [europa]
+temi: [economia, diritti]
+inBreve: "Due paesi che si sono invasi tre volte in settant’anni mettono in comune carbone e acciaio. Altri si uniscono. Il mercato arriva prima della politica, la moneta prima della democrazia. Per chi era stato in trincea è quasi un miracolo. Intanto gli stessi Stati combattono in Algeria e in Indonesia, e nel trattato di pace d’Europa c’è anche una colonia."
+antefatti:
+  - {quando: "1914-1945", testo: "Due guerre mondiali lasciano città distrutte. A Ventotene confinati antifascisti scrivono un progetto di federazione.", fonti: [ventotene, milward], evento: seconda-guerra}
+  - {quando: "1947-1949", testo: "Gli Stati Uniti chiedono cooperazione in cambio degli aiuti del piano Marshall.", fonti: [milward, gilbert], evento: guerra-fredda}
+fatti:
+  - {testo: "Il 9 maggio 1950 il ministro francese Schuman propose una gestione comune di carbone e acciaio.", fonti: [schuman]}
+  - {testo: "Il 25 marzo 1957 Francia, Germania Ovest, Italia, Belgio, Paesi Bassi e Lussemburgo firmarono i trattati di Roma.", fonti: [roma57]}
+  - {testo: "Il trattato associò le colonie africane, e l’Algeria vi era nominata.", fonti: [roma57, hansen]}
+  - {testo: "Entrarono altri paesi. Grecia, Spagna e Portogallo arrivarono dopo la fine delle dittature.", fonti: [gilbert]}
+  - {testo: "Con il trattato di Maastricht, in vigore dal 1° novembre 1993, nacquero l’Unione europea, la cittadinanza e il progetto di moneta unica.", fonti: [maastricht]}
+  - {testo: "L’8 agosto 1956, a Marcinelle, morirono 262 minatori, 136 dei quali italiani, mandati in Belgio in cambio di carbone.", fonti: [marcinelle]}
+potere:
+  rapporto: "Stati che accettarono regole comuni, con Francia e Germania più influenti. Verso le ex colonie il rapporto rimase disuguale."
+  giustificazione: "Pace, prosperità, unione dei popoli."
+  riscontro: "Tra i membri non ci furono più guerre. Contò anche la protezione americana."
+  fonti: [schuman, hansen, milward]
+bilancio:
+  vantaggio: "Industrie esportatrici, agricoltori francesi, regioni povere aiutate dai fondi comuni."
+  danno: "Minatori e operai dei settori chiusi. Contadini africani esclusi dai mercati."
+  prevale: "Un compromesso tra Stati e istituzioni comuni."
+  fonti: [milward, hansen, marcinelle]
+prospettive:
+  - parte: "Fondatori"
+    ruolo: vincitore
+    sintesi: "L’Europa non si farà in un colpo solo."
+    racconto: "Monnet, Schuman, De Gasperi e Adenauer venivano da regioni di confine o avevano vissuto l’esilio. Partirono da interessi concreti."
+    voce: diretta
+    motivi:
+      obiettivi: "Rendere la guerra impossibile."
+      timori: "Una Germania sola, l’Unione Sovietica."
+      convinzioni: "Le nazioni sole non bastano più."
+    fonti: [schuman]
+  - parte: "Federalisti"
+    ruolo: terzo
+    sintesi: "La linea divisoria passa tra chi vuole gli Stati e chi vuole la federazione."
+    racconto: "Altiero Spinelli, Ernesto Rossi e Ursula Hirschmann volevano un’assemblea costituente. Criticarono il mercato senza popolo."
+    voce: diretta
+    motivi:
+      obiettivi: "Un governo eletto."
+      timori: "Un’Europa di burocrati."
+      convinzioni: "Lo Stato sovrano porta alla guerra."
+    fonti: [ventotene]
+  - parte: "Difensori degli Stati"
+    ruolo: terzo
+    sintesi: "L’Europa delle patrie."
+    racconto: "De Gaulle bloccò le istituzioni nel 1965. Margaret Thatcher disse di non avere tolto potere allo Stato per vederlo tornare da Bruxelles."
+    voce: diretta
+    motivi:
+      obiettivi: "Decidere a casa propria."
+      timori: "Perdere parlamento e moneta."
+      convinzioni: "La democrazia è nazionale."
+    fonti: [thatcher]
+  - parte: "Lavoratori migranti"
+    ruolo: terzo
+    sintesi: "Un quintale di carbone al giorno per ogni uomo mandato."
+    racconto: "Sette milioni di italiani, spagnoli, portoghesi, greci, turchi, marocchini costruirono il benessere del nord. In Belgio alcuni italiani dormirono in ex campi di prigionia."
+    voce: diretta
+    motivi:
+      obiettivi: "Mandare i soldi a casa."
+      timori: "La miniera, l’affitto negato."
+      convinzioni: "L’Europa l’abbiamo fatta con le braccia."
+    fonti: [marcinelle]
+  - parte: "Africani associati"
+    ruolo: osservatore
+    sintesi: "È un nuovo patto coloniale."
+    racconto: "Sékou Touré e Nkrumah criticarono l’associazione. Senghor la difese come cooperazione."
+    voce: diretta
+    interessi: "Mercati aperti e industrie proprie."
+    fonti: [africani57]
+intreccio: "La paura di una terza guerra e quella dei sovietici spinsero nella stessa direzione degli affari. Per arrivare a un accordo si evitarono le domande sul potere e sul popolo. Tornarono dopo, tutte insieme."
+vociMancanti: "Le donne, quasi assenti dalle foto di gruppo. I paesi dell’Est, a cui si parlava di Europa come se non ne facessero parte. I pescatori e i minatori dei porti e bacini chiusi."
+valutazione:
+  consenso:
+    - {testo: "L’integrazione legò economie prima nemiche e accompagnò la pace più lunga nell’Europa occidentale.", fonti: [milward, gilbert]}
+  contesi:
+    - {testo: "Se la pace sia merito dell’integrazione, della NATO o della prosperità.", fonti: [milward, gilbert]}
+    - {testo: "Se il progetto servì a superare gli Stati o a salvarli. Per Milward li salvò.", fonti: [milward]}
+    - {testo: "Quanto fu anche un modo di tenere insieme l’Africa.", fonti: [hansen, gilbert]}
+  miti:
+    - {mito: "I padri fondatori erano idealisti disinteressati.", realta: "Difendevano industrie, agricoltura e sicurezza dei propri paesi.", fonti: [milward, schuman]}
+certezza: {livello: alto, motivazione: "Archivi aperti, trattati pubblici. Si discute il significato."}
+conseguenze:
+  breve:
+    - {testo: "Il commercio tra i sei paesi si moltiplica in quindici anni.", fonti: [gilbert]}
+  lungo:
+    - {testo: "Nel 2002 circola l’euro. Nel 2004 entrano dieci paesi, otto dei quali dell’ex blocco orientale. Nel 2020 esce il Regno Unito.", fonti: [gilbert]}
+    - {testo: "Dal 2014 decine di migliaia di migranti muoiono cercando di raggiungerla dal Mediterraneo.", fonti: [oim]}
+lettura:
+  testo:
+    - "Hirschmann portò il manifesto fuori dall’isola nascosto addosso. Dentro c’era scritto che gli Stati sovrani portano alla guerra. Vent’anni dopo si discuteva del prezzo del burro. Forse servivano tutte e due le cose, una visione e una lite sul burro."
+    - "Ciò che gli europei riuscirono a fare tra loro non lo offrirono agli altri. Mentre firmavano a Roma, a Algeri si torturava. Ricordarlo non diminuisce il valore di una frontiera senza soldati. Indica fin dove arrivava."
+  fonti: [schuman, ventotene, marcinelle, africani57, milward]
+collegati:
+  - {id: seconda-guerra, nota: "La guerra da non ripetere."}
+  - {id: grande-guerra, nota: "L’altra guerra tra gli stessi paesi."}
+  - {id: guerra-algeria, nota: "La guerra coloniale di quegli stessi anni."}
+  - {id: guerra-fredda, nota: "La divisione che le diede forma."}
+fonti:
+  - {id: ventotene, tipo: primaria, citazione: "A. Spinelli, E. Rossi, Manifesto di Ventotene, 1941"}
+  - {id: schuman, tipo: primaria, citazione: "Robert Schuman, dichiarazione, 9 maggio 1950"}
+  - {id: roma57, tipo: primaria, citazione: "Trattato istitutivo della Comunità economica europea, 25 marzo 1957, artt. 131-136 e 227"}
+  - {id: maastricht, tipo: primaria, citazione: "Trattato sull’Unione europea, 7 febbraio 1992"}
+  - {id: thatcher, tipo: primaria, citazione: "Charles de Gaulle, conferenza stampa, 15 maggio 1962, e Margaret Thatcher, discorso di Bruges, 20 settembre 1988"}
+  - {id: marcinelle, tipo: primaria, citazione: "Protocollo italo-belga, 23 giugno 1946, e testimonianze di minatori di Marcinelle"}
+  - {id: africani57, tipo: primaria, citazione: "Interventi di Sékou Touré, Kwame Nkrumah e Léopold Senghor sull’associazione, 1957-1963"}
+  - {id: oim, tipo: secondaria, citazione: "Organizzazione internazionale per le migrazioni, Missing Migrants Project, dal 2014"}
+  - {id: hansen, tipo: secondaria, citazione: "P. Hansen, S. Jonsson, Eurafrica, 2014"}
+  - {id: milward, tipo: secondaria, citazione: "A. S. Milward, The European Rescue of the Nation-State, 1992"}
+  - {id: gilbert, tipo: secondaria, citazione: "M. Gilbert, European Integration: A Political History, 2012"}

@@ -109,6 +109,8 @@ collegati:
   - {id: zungari, nota: "Le guerre con cui i Qing presero l’Asia interna."}
   - {id: cina-1949, nota: "Il nuovo Stato che inviò l’esercito."}
   - {id: buddha, nota: "L’origine della religione dei monasteri."}
+  - {id: grande-balzo, nota: "La fame di quegli anni."}
+  - {id: rivoluzione-culturale, nota: "Gli anni della distruzione."}
 fonti:
   - {id: accordo17, tipo: primaria, citazione: "Accordo in diciassette punti, 23 maggio 1951"}
   - {id: dalailama, tipo: primaria, citazione: "Dalai Lama XIV, La mia terra e la mia gente, 1962, e proposta di Strasburgo, 15 giugno 1988"}
