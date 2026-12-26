@@ -111,6 +111,8 @@ collegati:
   - {id: taiping, nota: "La prima rivolta contro di loro."}
   - {id: meiji, nota: "Il modello che molti rivoluzionari avevano studiato."}
   - {id: cina-nanchino, nota: "L’invasione vent’anni dopo."}
+  - {id: cina-1949, nota: "Chi prese il potere quarant’anni dopo."}
+  - {id: tibet-1950, nota: "Che cosa accadde al Tibet dopo il 1950."}
 fonti:
   - {id: sun, tipo: primaria, citazione: "Sun Yat-sen, giuramento della Tongmenghui, 1905, e proclama del 1 gennaio 1912"}
   - {id: zourong, tipo: primaria, citazione: "Zou Rong, L’esercito rivoluzionario, 1903", nota: "Contiene odio antimanciù esplicito."}

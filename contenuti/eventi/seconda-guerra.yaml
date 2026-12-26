@@ -116,6 +116,7 @@ collegati:
   - {id: popoli-sovietici, nota: "Il fronte con più vittime."}
   - {id: espulsione-tedeschi, nota: "L’espulsione dopo la vittoria."}
   - {id: indocina-1946, nota: "La Francia torna in Asia."}
+  - {id: guerra-fredda, nota: "La rottura tra i vincitori."}
 fonti:
   - {id: patto, tipo: primaria, citazione: "Patto tedesco-sovietico e protocollo segreto, 23 agosto e 28 settembre 1939"}
   - {id: tripartito, tipo: primaria, citazione: "Patto tripartito tra Germania, Italia e Giappone, 27 settembre 1940"}

@@ -1,0 +1,126 @@
+id: guerra-algeria
+titolo: "La guerra d’Algeria"
+inizio: 1954
+fine: 1962
+dataTesto: "1954-1962"
+periodoLocale: "Algeria francese"
+luoghi:
+  - {nome: "Algeri", lat: 36.75, lon: 3.06}
+  - {nome: "Sétif", lat: 36.19, lon: 5.41}
+  - {nome: "Philippeville (Skikda)", lat: 36.88, lon: 6.91}
+  - {nome: "Parigi", lat: 48.86, lon: 2.35}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [guerre, colonialismo, diritti, religioni]
+inBreve: "Per la legge l’Algeria è Francia, ma nove abitanti su dieci non hanno gli stessi diritti. Un piccolo gruppo mette bombe in una notte di novembre. La Francia manda quasi mezzo milione di soldati e una repubblica nata contro la Gestapo usa la corrente elettrica sui prigionieri. Alla fine l’Algeria è libera. Un milione di europei parte, e chi aveva scelto la Francia è lasciato indietro."
+antefatti:
+  - {quando: "1830-1945", testo: "Conquista, terre confiscate, codice speciale per i musulmani.", fonti: [stora], evento: algeria-1830}
+  - {quando: "8 maggio 1945", testo: "Il giorno della vittoria sul nazismo, a Sétif e Guelma, una manifestazione diventa rivolta. Muoiono 102 europei. L’esercito e milizie uccidono migliaia di algerini.", fonti: [stora, tubert]}
+fatti:
+  - {testo: "Il 1° novembre 1954 il Fronte di liberazione nazionale lanciò l’insurrezione.", fonti: [fln]}
+  - {testo: "Il 20 agosto 1955, presso Philippeville, insorti uccisero 123 persone, donne e bambini compresi. La rappresaglia fece migliaia di morti.", fonti: [stora, aussaresses]}
+  - {testo: "Nel 1957 i paracadutisti piegarono Algeri con torture e sparizioni. Il matematico Maurice Audin fu ucciso in custodia.", fonti: [alleg, audin, aussaresses]}
+  - {testo: "Il FLN uccise anche algerini rivali. A Melouza, nel 1957, circa 300 abitanti.", fonti: [stora]}
+  - {testo: "Oltre due milioni di contadini furono chiusi in campi di raggruppamento.", fonti: [rocard]}
+  - {testo: "Il 17 ottobre 1961, a Parigi, la polizia uccise da decine a oltre cento manifestanti algerini, alcuni gettati nella Senna.", fonti: [house]}
+  - {testo: "L’Algeria diventò indipendente il 5 luglio 1962.", fonti: [evian]}
+potere:
+  rapporto: "Uno Stato industriale con 400.000 soldati contro alcune decine di migliaia di combattenti."
+  giustificazione: "Mantenere l’ordine in tre dipartimenti francesi."
+  riscontro: "Un voto europeo valeva quasi nove voti musulmani. La Francia riconobbe che era una guerra solo nel 1999."
+  fonti: [fln, stora, evian]
+bilancio:
+  vantaggio: "I capi militari del FLN, poi al potere. La Francia tenne per anni petrolio e basi nucleari nel Sahara."
+  danno: "I contadini algerini. Gli harki, i francesi d’Algeria sradicati."
+  prevale: "L’Algeria indipendente."
+  fonti: [evian, stora]
+prospettive:
+  - parte: "FLN e algerini in lotta"
+    ruolo: vincitore
+    sintesi: "Datemi i vostri aerei, vi daremo le nostre borse."
+    racconto: "Rispose così un dirigente catturato, Larbi Ben M’hidi, a chi gli rimproverava le bombe nei caffè. Fu poi impiccato dai parà. Zohra Drif, che mise una bomba, scrisse le proprie ragioni."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza, dignità, islam."
+      timori: "Il quadrillage, il delatore."
+      convinzioni: "Senza violenza non ci hanno mai sentiti."
+    fonti: [fln, drif]
+  - parte: "Governo ed esercito francesi"
+    ruolo: responsabile
+    sintesi: "La tortura era tollerata, se non raccomandata."
+    racconto: "Lo scrisse nel 2001 il generale Aussaresses, senza pentirsi. Il generale de Bollardière chiese di essere sollevato e fu punito. Una parte dell’esercito tentò un golpe nel 1961."
+    voce: diretta
+    motivi:
+      obiettivi: "Non ripetere l’Indocina, petrolio."
+      timori: "Perdere l’onore."
+      convinzioni: "L’Algeria siamo noi."
+    fonti: [aussaresses, bollardiere]
+  - parte: "Francesi d’Algeria"
+    ruolo: terzo
+    sintesi: "Credo nella giustizia, ma difenderò mia madre prima della giustizia."
+    racconto: "Lo disse Albert Camus, figlio di una donna delle pulizie di Algeri. Molti erano poveri, di origine spagnola, italiana, maltese, ebrea. L’OAS, armata clandestina, uccise migliaia di persone."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare."
+      timori: "La valigia o la bara."
+      convinzioni: "Questa terra l’abbiamo fatta noi."
+    fonti: [camusalg, stora]
+  - parte: "Harki"
+    ruolo: vittima
+    sintesi: "La Francia ci disarmò e prese il largo."
+    racconto: "Circa 200.000 algerini servirono l’esercito, per paga, paura o convinzione. Molti furono uccisi dopo la pace. Chi arrivò in Francia visse in campi."
+    voce: diretta
+    motivi:
+      obiettivi: "Proteggere la famiglia."
+      timori: "Il vicino di ieri."
+      convinzioni: "Ci avevano promesso di non lasciarci."
+    fonti: [harki]
+  - parte: "Oppositori francesi"
+    ruolo: osservatore
+    sintesi: "Quello che facciamo in vostro nome."
+    racconto: "Henri Alleg descrisse dal carcere le proprie torture, e il libro fu sequestrato. Lo storico Vidal-Naquet ricostruì l’uccisione di Audin."
+    voce: diretta
+    interessi: "Salvare la democrazia in Francia."
+    fonti: [alleg, audin]
+intreccio: "Centotrent’anni di disuguaglianza resero inutile ogni riforma tardiva. Il terrore degli uni e quello dello Stato si rafforzarono, e cancellarono chi cercava una convivenza. De Gaulle capì che costava troppo e scelse la Francia."
+vociMancanti: "Le donne algerine violentate dai soldati, tra cui Louisette Ighilahriz, che lo disse nel 2000. Gli abitanti del Sahara esposti ai test nucleari. I militanti del partito rivale di Messali Hadj."
+valutazione:
+  consenso:
+    - {testo: "L’esercito francese praticò la tortura in modo sistematico. Lo riconobbe il presidente Macron nel 2018 sul caso Audin.", fonti: [audin, aussaresses, alleg]}
+  contesi:
+    - {testo: "Quanti algerini morirono. L’Algeria dice un milione e mezzo. Gli storici francesi indicano da 250.000 a 400.000 circa.", fonti: [stora, ageron]}
+    - {testo: "Quanti harki furono uccisi. Le stime vanno da 10.000 a oltre 60.000.", fonti: [harki, ageron]}
+    - {testo: "Quanti morirono a Parigi nel 1961.", fonti: [house]}
+  miti:
+    - {mito: "La Francia lasciò un paese che aveva costruito.", realta: "L’86 per cento circa degli algerini nel 1954 era analfabeta.", fonti: [stora]}
+    - {mito: "Il FLN rappresentava tutti.", realta: "Si impose anche con l’assassinio dei rivali.", fonti: [stora]}
+certezza: {livello: alto, motivazione: "Archivi francesi in parte aperti, testimoni di tutte le parti. I totali sono contesi."}
+conseguenze:
+  breve:
+    - {testo: "Crolla la Quarta Repubblica. De Gaulle torna al potere nel 1958.", fonti: [stora]}
+  lungo:
+    - {testo: "Il partito unico algerino usa la guerra per legittimarsi. Negli anni 1990 il paese vive un’altra guerra civile.", fonti: [stora]}
+    - {testo: "In Francia la memoria di harki, rimpatriati e immigrati resta divisa.", fonti: [harki, house]}
+lettura:
+  testo:
+    - "Ben M’hidi e Aussaresses usarono entrambi la violenza sui civili. Il primo per ottenere diritti che uno Stato negava, il secondo per negarli. La differenza spiega i motivi. Non rende meno morta la ragazza del Milk Bar."
+    - "Camus chiese una tregua per i civili di tutte e due le parti, nel 1956, in una sala di Algeri. Fuori una folla di europei gridava a morte. Dentro, a garantire la sicurezza, c’erano anche uomini del FLN. L’incontro non ebbe seguito."
+  fonti: [fln, alleg, camusalg, harki, stora]
+collegati:
+  - {id: algeria-1830, nota: "La conquista da cui tutto partì."}
+  - {id: indocina-1946, nota: "La sconfitta di sei mesi prima."}
+  - {id: seconda-guerra, nota: "I soldati algerini che combatterono per la Francia."}
+fonti:
+  - {id: fln, tipo: primaria, citazione: "Proclama del FLN, 1 novembre 1954, e piattaforma della Soummam, agosto 1956"}
+  - {id: drif, tipo: primaria, citazione: "Zohra Drif, Mémoires d’une combattante de l’ALN, 2013"}
+  - {id: tubert, tipo: primaria, citazione: "Commissione Tubert, rapporto sui fatti di Sétif, maggio 1945", nota: "Inchiesta ufficiale interrotta."}
+  - {id: alleg, tipo: primaria, citazione: "Henri Alleg, La question, 1958", nota: "Vittima di tortura."}
+  - {id: aussaresses, tipo: primaria, citazione: "Paul Aussaresses, Services spéciaux: Algérie 1955-1957, 2001", nota: "Ammissione del responsabile."}
+  - {id: bollardiere, tipo: primaria, citazione: "Jacques de Bollardière, lettera a L’Express, 29 marzo 1957"}
+  - {id: camusalg, tipo: primaria, citazione: "Albert Camus, Chroniques algériennes, 1958, e dichiarazione di Stoccolma, 12 dicembre 1957"}
+  - {id: rocard, tipo: primaria, citazione: "Michel Rocard, Rapport sur les camps de regroupement, febbraio 1959"}
+  - {id: evian, tipo: primaria, citazione: "Accordi di Évian, 18 marzo 1962"}
+  - {id: audin, tipo: primaria, citazione: "Emmanuel Macron, dichiarazione sulla morte di Maurice Audin, 13 settembre 2018"}
+  - {id: harki, tipo: secondaria, citazione: "F.-X. Hautreux, La guerre d’Algérie des harkis, 2013"}
+  - {id: stora, tipo: secondaria, citazione: "B. Stora, Histoire de la guerre d’Algérie, 1993", nota: "Storico nato in Algeria."}
+  - {id: ageron, tipo: secondaria, citazione: "C.-R. Ageron, studi sulle perdite della guerra d’Algeria, 1992-1994"}
+  - {id: house, tipo: secondaria, citazione: "J. House, N. MacMaster, Paris 1961, 2006"}

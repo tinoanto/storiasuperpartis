@@ -1,0 +1,138 @@
+id: vietnam
+titolo: "La guerra del Vietnam"
+inizio: 1955
+fine: 1975
+dataTesto: "1955-1975"
+periodoLocale: "Vietnam del Nord e del Sud, Laos, Cambogia"
+luoghi:
+  - {nome: "Saigon (Ho Chi Minh)", lat: 10.78, lon: 106.7}
+  - {nome: "My Lai", lat: 15.18, lon: 108.87}
+  - {nome: "Hue", lat: 16.46, lon: 107.59}
+  - {nome: "Pianura delle Giare (Laos)", lat: 19.45, lon: 103.17}
+aree: [asia-sudorientale, nord-america]
+temi: [guerre, diritti]
+inBreve: "Quattro presidenti americani sanno che la guerra probabilmente non si può vincere, e continuano. Sganciano sull’Indocina più bombe che in tutta la seconda guerra mondiale. Il Nord manda i propri figli a morire a centinaia di migliaia e non racconta quanti. I contadini del Sud si trovano tra elicotteri e commissari. Gli Stati Uniti se ne vanno. I campi avvelenati restano."
+antefatti:
+  - {quando: "1954-1960", testo: "Il Vietnam è diviso. Il Sud del cattolico Diem, sostenuto da Washington, rifiuta le elezioni e perseguita oppositori e buddhisti. Nel Sud nasce il Fronte di liberazione, guidato dal Nord.", fonti: [pentagono2, goscha], evento: indocina-1946}
+fatti:
+  - {testo: "Nell’agosto 1964 il Congresso autorizzò la guerra dopo un presunto secondo attacco nel golfo del Tonchino, che non avvenne.", fonti: [tonchino, pentagono2]}
+  - {testo: "Nel 1969 i soldati americani erano 543.000.", fonti: [goscha]}
+  - {testo: "Il 16 marzo 1968, a My Lai, un reparto americano uccise 504 civili disarmati, secondo il conto vietnamita. Fu condannato un solo ufficiale.", fonti: [peers, thompson]}
+  - {testo: "Durante l’offensiva del Tet, a Hue, i comunisti uccisero da centinaia a circa 2.800 prigionieri e civili.", fonti: [hue]}
+  - {testo: "Gli aerei sparsero oltre 70 milioni di litri di erbicidi. Milioni di vietnamiti ne furono esposti.", fonti: [stellman]}
+  - {testo: "Bombardamenti segreti colpirono Laos e Cambogia.", fonti: [laos]}
+  - {testo: "Il 30 aprile 1975 il Nord prese Saigon. Centinaia di migliaia di persone furono mandate in campi di rieducazione, e molte altre fuggirono in mare.", fonti: [goscha, tang]}
+potere:
+  rapporto: "La prima potenza mondiale contro un paese contadino, armato però da Mosca e Pechino."
+  giustificazione: "Difendere la libertà del Sud, evitare il domino."
+  riscontro: "Le carte del Pentagono dicono che lo scopo principale era evitare un’umiliazione."
+  fonti: [pentagono2, goscha]
+bilancio:
+  vantaggio: "Il partito comunista. Le imprese di armamenti e chimiche."
+  danno: "I contadini vietnamiti, laotiani, cambogiani."
+  prevale: "Il Vietnam del Nord."
+  fonti: [goscha, laos, stellman]
+prospettive:
+  - parte: "Vietnam del Nord e Fronte di liberazione"
+    ruolo: vincitore
+    sintesi: "Combatteremo cinque, dieci, vent’anni o più."
+    racconto: "Il medico Dang Thuy Tram, uccisa a ventisette anni, annotava amori e mutilazioni. Le Duan, il vero capo, scelse offensive costosissime contro il parere di altri."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità e indipendenza."
+      timori: "Un’altra Ginevra."
+      convinzioni: "I nostri antenati cacciarono imperi più grandi."
+    fonti: [tram, goscha]
+  - parte: "Vietnamiti del Sud"
+    ruolo: sconfitto
+    sintesi: "Persi il paese due volte, con la guerra e con la pace."
+    racconto: "Morirono oltre 250.000 soldati del Sud. Molti volevano un paese né comunista né in mano ai generali. Truong Nhu Tang, ministro del Fronte, fuggì deluso nel 1978."
+    voce: diretta
+    motivi:
+      obiettivi: "Un Sud libero."
+      timori: "L’abbandono."
+      convinzioni: "Anche noi siamo vietnamiti."
+    fonti: [tang]
+  - parte: "Governo degli Stati Uniti"
+    ruolo: responsabile
+    sintesi: "Avevamo torto, terribilmente torto."
+    racconto: "Lo scrisse nel 1995 l’ex ministro McNamara. In privato i presidenti lo sapevano da anni. Una nota del 1965 indicava lo scopo al 70 per cento nell’evitare una sconfitta umiliante."
+    voce: diretta
+    motivi:
+      obiettivi: "Credibilità, fermare il comunismo."
+      timori: "Essere chi perde una guerra."
+      convinzioni: "Abbiamo sempre vinto."
+    fonti: [mcnamara, pentagono2]
+  - parte: "Soldati americani"
+    ruolo: terzo
+    sintesi: "Atterrai tra loro e la gente del villaggio."
+    racconto: "Il pilota Hugh Thompson fermò il massacro di My Lai minacciando i propri. Quasi tutti avevano poco più di vent’anni. I poveri e i neri partirono di più. 58.000 non tornarono."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Non sapere chi è il nemico."
+      convinzioni: "Ci avevano detto che ci aspettavano."
+    fonti: [thompson, winter]
+  - parte: "Civili"
+    ruolo: vittima
+    sintesi: "Mi strappai i vestiti in fiamme e corsi."
+    racconto: "Kim Phuc aveva nove anni quando il napalm sudvietnamita colpì Trang Bang. Sopravvisse e perdonò. In Laos si muore ancora arando i campi."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere fino al raccolto."
+      timori: "Il rumore degli elicotteri."
+      convinzioni: "Il cielo non è di nessuno."
+    fonti: [kimphuc, laos]
+  - parte: "Movimento contro la guerra"
+    ruolo: osservatore
+    sintesi: "Nessun vietcong mi ha mai chiamato negro."
+    racconto: "La frase è legata a Muhammad Ali, che rifiutò la leva e perse il titolo. Daniel Ellsberg copiò settemila pagine segrete e le diede ai giornali."
+    voce: diretta
+    interessi: "Fermarla e dire la verità al pubblico."
+    fonti: [ellsberg]
+intreccio: "Washington vide un pezzo di scacchiera e non un paese. Hanoi vide l’unità e accettò qualunque prezzo, anche quello pagato da altri. Ammettere l’errore costava voti, e ogni anno di silenzio costò decine di migliaia di vite."
+vociMancanti: "I montagnard e i hmong del Laos, usati e lasciati. I figli di soldati americani. Le vittime coreane e vietnamite dei soldati sudcoreani, colpevoli di molte stragi."
+valutazione:
+  consenso:
+    - {testo: "I governi americani ingannarono il pubblico sull’andamento e sui motivi della guerra.", fonti: [pentagono2, tonchino, mcnamara]}
+  contesi:
+    - {testo: "Quanti morirono. Hanoi indica circa 3 milioni di vietnamiti. Uno studio demografico stima circa un milione di morti di guerra fino al 1975, un altro 3,8.", fonti: [hirschman, obermeyer]}
+    - {testo: "Quante furono le uccisioni come My Lai. L’inchiesta militare accertò oltre 300 casi, molti storici pensano a molti di più.", fonti: [peers, turse]}
+  miti:
+    - {mito: "Gli Stati Uniti persero per colpa dei giornalisti e dei pacifisti.", realta: "Il pubblico si allontanò quando vide la distanza tra i comunicati e i fatti.", fonti: [pentagono2, goscha]}
+    - {mito: "Il Fronte era un movimento autonomo del Sud.", realta: "Era diretto da Hanoi, con molti aderenti locali sinceri.", fonti: [tang, goscha]}
+certezza: {livello: alto, motivazione: "I documenti americani sono in gran parte pubblici, quelli vietnamiti poco."}
+conseguenze:
+  breve:
+    - {testo: "In Cambogia il paese destabilizzato finisce in mano ai Khmer rossi.", fonti: [goscha, laos]}
+  lungo:
+    - {testo: "Nel 1995 i due paesi riprendono le relazioni. Le imprese chimiche hanno risarcito i reduci americani, non i vietnamiti.", fonti: [stellman]}
+    - {testo: "Il ricordo della guerra frena per anni gli interventi americani all’estero.", fonti: [mcnamara]}
+lettura:
+  testo:
+    - "Per My Lai quasi nessuno fu punito. Hugh Thompson fu trattato da traditore per vent’anni e poi decorato. Il paese che aveva commesso il crimine aveva anche prodotto chi lo fermò, e ci mise molto a decidere quale dei due onorare."
+    - "Un ufficiale americano doveva bruciare il diario di Thuy Tram, trovato dopo uno scontro. L’interprete sudvietnamita gli disse di non farlo, perché dentro c’era già il fuoco. Lo conservò, e nel 2005 lo fece avere alla madre."
+  fonti: [tram, tang, thompson, mcnamara, goscha]
+collegati:
+  - {id: indocina-1946, nota: "La guerra francese da cui nacque."}
+  - {id: guerra-fredda, nota: "La logica del domino."}
+  - {id: cambogia, nota: "Che cosa accadde al paese vicino."}
+  - {id: diritti-civili, nota: "Il movimento americano di quegli anni."}
+fonti:
+  - {id: tram, tipo: primaria, citazione: "Dang Thuy Tram, Diario, 1968-1970, edito nel 2005", nota: "Medico nordvietnamita."}
+  - {id: tang, tipo: primaria, citazione: "Truong Nhu Tang, A Vietcong Memoir, 1985"}
+  - {id: kimphuc, tipo: primaria, citazione: "Phan Thi Kim Phuc, Fire Road, 2017"}
+  - {id: thompson, tipo: primaria, citazione: "Hugh Thompson, deposizioni sull’eccidio di My Lai, 1969-1970"}
+  - {id: peers, tipo: primaria, citazione: "Esercito degli Stati Uniti, rapporto Peers, marzo 1970, e Vietnam War Crimes Working Group, archivi"}
+  - {id: winter, tipo: primaria, citazione: "Vietnam Veterans Against the War, Winter Soldier Investigation, 1971", nota: "Testimonianze di reduci."}
+  - {id: pentagono2, tipo: primaria, citazione: "Pentagon Papers, 1945-1967, resi pubblici nel 1971", nota: "Studio interno americano."}
+  - {id: ellsberg, tipo: primaria, citazione: "Daniel Ellsberg, Secrets, 2002, e dichiarazioni di Muhammad Ali, 1966-1967"}
+  - {id: tonchino, tipo: secondaria, citazione: "R. J. Hanyok, «Skunks, Bogies, Silent Hounds», NSA Cryptologic Quarterly, 2001, declassificato nel 2005", nota: "Storico dell’agenzia stessa."}
+  - {id: mcnamara, tipo: primaria, citazione: "Robert McNamara, In Retrospect, 1995", nota: "Ammissione del responsabile."}
+  - {id: laos, tipo: secondaria, citazione: "Legacies of War e dati dell’aviazione americana sui bombardamenti in Laos e Cambogia"}
+  - {id: stellman, tipo: secondaria, citazione: "J. M. Stellman et al., «The Extent and Patterns of Usage of Agent Orange», Nature 422, 2003"}
+  - {id: hue, tipo: secondaria, citazione: "J. H. Willbanks, The Tet Offensive: A Concise History, 2007", nota: "Cifre discusse."}
+  - {id: hirschman, tipo: secondaria, citazione: "C. Hirschman et al., «Vietnamese Casualties During the American War», Population and Development Review 21, 1995"}
+  - {id: obermeyer, tipo: secondaria, citazione: "Z. Obermeyer et al., «Fifty Years of Violent War Deaths», BMJ 336, 2008"}
+  - {id: turse, tipo: secondaria, citazione: "N. Turse, Kill Anything That Moves, 2013"}
+  - {id: goscha, tipo: secondaria, citazione: "C. Goscha, Vietnam: A New History, 2016"}

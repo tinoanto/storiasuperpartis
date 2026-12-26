@@ -101,6 +101,7 @@ collegati:
   - {id: veda-caste, nota: "L’ordine che questi maestri misero in discussione."}
   - {id: kalinga, nota: "Il re che portò il buddhismo in un impero."}
   - {id: rohingya, nota: "Violenze recenti in un Paese a maggioranza buddhista."}
+  - {id: tibet-1950, nota: "Una comunità buddhista oggi sotto controllo."}
 fonti:
   - {id: canone, tipo: primaria, citazione: "Canone pali, tra cui Vasettha Sutta, Samaññaphala Sutta e Dhammapada", nota: "Voce della comunità, scritta secondo la tradizione nel I secolo a.C."}
   - {id: vinaya, tipo: primaria, citazione: "Vinaya, Mahavagga I e Cullavagga X"}

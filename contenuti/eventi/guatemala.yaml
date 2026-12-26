@@ -1,0 +1,124 @@
+id: guatemala
+titolo: "Il colpo di Stato in Guatemala e il genocidio dei maya"
+inizio: 1954
+fine: 1996
+dataTesto: "1954-1996"
+periodoLocale: "Guatemala, popoli maya"
+luoghi:
+  - {nome: "Città del Guatemala", lat: 14.63, lon: -90.51}
+  - {nome: "Panzós", lat: 15.4, lon: -89.64}
+  - {nome: "Regione ixil (Nebaj)", lat: 15.41, lon: -91.14}
+  - {nome: "Dos Erres", lat: 16.63, lon: -90.4}
+aree: [mesoamerica-caraibi]
+temi: [diritti, colonialismo, guerre, economia]
+inBreve: "Un presidente eletto dà ai contadini le terre lasciate incolte da una compagnia americana di banane. Un colpo di Stato organizzato dalla CIA lo caccia. Seguono quarant’anni di generali e guerriglia. Nel 1982 l’esercito stabilisce che i maya ixil sono il nemico, neonati compresi. La commissione dell’ONU conterà duecentomila morti e scriverà la parola genocidio."
+antefatti:
+  - {quando: "1524-1944", testo: "Conquistadores, poi grandi piantagioni. I maya lavorano obbligati per legge fino al 1944.", fonti: [gleijeses, ceh], evento: maya}
+  - {quando: "1944-1953", testo: "Una rivoluzione porta elezioni, sindacati e una riforma agraria che paga le terre al valore dichiarato al fisco.", fonti: [gleijeses, decreto900]}
+fatti:
+  - {testo: "Il 27 giugno 1954 il presidente Jacobo Árbenz si dimise dopo un’invasione armata dalla CIA, bombardamenti e propaganda radio.", fonti: [ciaguat, gleijeses]}
+  - {testo: "Il segretario di Stato Dulles e il fratello, capo della CIA, avevano lavorato per lo studio legale della United Fruit.", fonti: [gleijeses, ciaguat]}
+  - {testo: "Dal 1960 ufficiali ribelli e poi gruppi marxisti formarono una guerriglia. Nel 1978, a Panzós, i soldati spararono su contadini q’eqchi’ che chiedevano terra.", fonti: [ceh]}
+  - {testo: "Tra il 1981 e il 1983 l’esercito compì centinaia di massacri e distrusse oltre 400 villaggi.", fonti: [ceh, sofia]}
+  - {testo: "La commissione per la verità attribuì allo Stato il 93 per cento delle violazioni e alla guerriglia il 3. L’83 per cento delle vittime identificate era maya.", fonti: [ceh]}
+  - {testo: "Il 26 aprile 1998 il vescovo Juan Gerardi, che due giorni prima aveva presentato un rapporto sui crimini, fu ucciso.", fonti: [remhi]}
+potere:
+  rapporto: "Prima una superpotenza contro un piccolo paese. Poi un esercito addestrato contro villaggi."
+  giustificazione: "Fermare il comunismo, togliere l’acqua al pesce."
+  riscontro: "Nei villaggi distrutti la guerriglia era spesso lontana. Ordini militari trovati anni dopo parlavano di popolazione nemica."
+  fonti: [sofia, ceh, ciaguat]
+bilancio:
+  vantaggio: "La United Fruit, per poco. I latifondisti e gli ufficiali diventati proprietari."
+  danno: "I maya ixil, k’iche’, q’anjob’al, achi e altri. Studenti, sindacalisti, catechisti."
+  prevale: "L’esercito."
+  fonti: [ceh, gleijeses]
+prospettive:
+  - parte: "Maya"
+    ruolo: vittima
+    sintesi: "Ci chiamarono animali e bruciarono il mais."
+    racconto: "Al processo del 2013 donne ixil con il volto coperto raccontarono gli stupri. Un sopravvissuto di Dos Erres, Ramiro Osorio, fu cresciuto da un soldato che aveva ucciso i suoi."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, giustizia, seppellire i morti."
+      timori: "Il commissario militare."
+      convinzioni: "Senza mais e senza montagna non siamo ixil."
+    fonti: [ixil, menchu]
+  - parte: "Árbenz e i riformatori"
+    ruolo: sconfitto
+    sintesi: "Il nostro unico delitto fu volere le nostre strade e la nostra terra."
+    racconto: "Era un ufficiale. Distribuì anche i propri campi. Aveva amici comunisti, pochi e influenti. Morì in esilio."
+    voce: diretta
+    motivi:
+      obiettivi: "Un paese capitalista moderno, con contadini proprietari."
+      timori: "L’invasione."
+      convinzioni: "La legge basterà."
+    fonti: [decreto900, gleijeses]
+  - parte: "Stati Uniti e United Fruit"
+    ruolo: responsabile
+    sintesi: "È una testa di ponte sovietica."
+    racconto: "La compagnia pagò campagne di stampa. I servizi compilarono liste di persone da eliminare. Dopo il golpe cercarono prove di legami con Mosca e trovarono quasi nulla."
+    voce: diretta
+    motivi:
+      obiettivi: "Affari, un esempio per il continente."
+      timori: "Il contagio."
+      convinzioni: "La vicinanza ci dà un diritto."
+    fonti: [ciaguat, clinton]
+  - parte: "Esercito e governo guatemalteco"
+    ruolo: responsabile
+    sintesi: "Se siete con noi vi daremo da mangiare, se no vi uccideremo."
+    racconto: "Il generale Ríos Montt, predicatore evangelico, parlava la domenica in televisione. Fagioli e fucili, si chiamava il programma."
+    voce: diretta
+    motivi:
+      obiettivi: "Vincere, assimilare gli indigeni."
+      timori: "Una nuova Cuba o Nicaragua."
+      convinzioni: "L’indio è stato sovvertito."
+    fonti: [sofia, riosmontt]
+  - parte: "Guerriglia"
+    ruolo: sconfitto
+    sintesi: "Pensavamo di proteggerli, e non potemmo."
+    racconto: "L’Esercito guerrigliero dei poveri entrò nelle comunità e poi si ritirò. Uccise a sua volta civili ritenuti spie."
+    voce: diretta
+    motivi:
+      obiettivi: "Rivoluzione e uguaglianza."
+      timori: "L’infiltrazione."
+      convinzioni: "Senza armi non ci daranno nulla."
+    fonti: [ceh, menchu]
+intreccio: "Un’impresa che non voleva perdere campi trovò orecchie amiche a Washington. Chiusa la via legale, alcuni presero le armi. L’esercito, cresciuto nel razzismo e nell’anticomunismo, non distinse più un guerrigliero da un maya."
+vociMancanti: "Le donne, metà delle comunità e quasi nessuna nei primi rapporti. I bambini dati in adozione. I ragazzi maya arruolati a forza nelle pattuglie, obbligati a uccidere i vicini."
+valutazione:
+  consenso:
+    - {testo: "Lo Stato commise atti di genocidio contro gruppi maya. Lo concluse la commissione dell’ONU nel 1999.", fonti: [ceh, sofia, ixil]}
+  contesi:
+    - {testo: "Quanto contarono la compagnia e quanto l’anticomunismo nella scelta del 1954. Gleijeses dà più peso al secondo.", fonti: [gleijeses, schlesinger]}
+    - {testo: "Il numero dei morti. Duecentomila è una stima, i casi documentati sono oltre 42.000.", fonti: [ceh]}
+  miti:
+    - {mito: "Rigoberta Menchú inventò tutto.", realta: "Un antropologo dimostrò che alcuni episodi personali erano cambiati. I massacri che descrisse sono confermati.", fonti: [menchu, ceh]}
+certezza: {livello: alto, motivazione: "Due commissioni, ordini militari, fosse aperte e un processo."}
+conseguenze:
+  breve:
+    - {testo: "Migliaia di profughi vivono in Messico o nella foresta.", fonti: [ceh]}
+  lungo:
+    - {testo: "Il 10 maggio 2013 Ríos Montt è condannato per genocidio. Dieci giorni dopo la Corte costituzionale annulla la sentenza.", fonti: [riosmontt, ixil]}
+    - {testo: "Nel 1999 il presidente Clinton riconosce che l’appoggio americano fu un errore.", fonti: [clinton]}
+lettura:
+  testo:
+    - "Al processo le donne ixil parlarono nella loro lingua, con un interprete, davanti all’uomo che aveva guidato lo Stato. La condanna durò dieci giorni. La sentenza annullata è ancora pubblica, e contiene i loro nomi."
+    - "La riforma del 1952 pagava alla compagnia il valore che la compagnia stessa aveva dichiarato per pagare meno tasse. Era difficile chiamarla rapina. Si preferì chiamarla comunismo."
+  fonti: [ixil, decreto900, ciaguat, ceh, gleijeses]
+collegati:
+  - {id: iran-1953, nota: "L’operazione dell’anno prima."}
+  - {id: maya, nota: "La civiltà dei loro antenati."}
+  - {id: guerra-fredda, nota: "La giustificazione usata."}
+  - {id: cile-1973, nota: "Un altro governo eletto rovesciato."}
+fonti:
+  - {id: decreto900, tipo: primaria, citazione: "Guatemala, decreto 900 di riforma agraria, 17 giugno 1952"}
+  - {id: ciaguat, tipo: primaria, citazione: "CIA, documenti sull’operazione PBSUCCESS, declassificati dal 1997, e N. Cullather, Secret History, 1994", nota: "Storia interna."}
+  - {id: sofia, tipo: primaria, citazione: "Esercito guatemalteco, piano Sofía, luglio-agosto 1982, e piano Victoria 82", nota: "Ordini militari."}
+  - {id: riosmontt, tipo: primaria, citazione: "Efraín Ríos Montt, discorsi, 1982, e atti del processo, 2013"}
+  - {id: ixil, tipo: primaria, citazione: "Testimonianze di sopravvissuti ixil e sentenza del Tribunale A di alto rischio, 10 maggio 2013"}
+  - {id: menchu, tipo: primaria, citazione: "Rigoberta Menchú, Mi chiamo Rigoberta Menchú, 1983", nota: "Voce k’iche’, con alcuni episodi rielaborati."}
+  - {id: remhi, tipo: primaria, citazione: "Arcivescovado del Guatemala, Guatemala: Nunca más (REMHI), 24 aprile 1998"}
+  - {id: clinton, tipo: primaria, citazione: "Bill Clinton, dichiarazione a Città del Guatemala, 10 marzo 1999"}
+  - {id: ceh, tipo: secondaria, citazione: "Commissione per il chiarimento storico (ONU), Guatemala: memoria del silencio, 1999"}
+  - {id: gleijeses, tipo: secondaria, citazione: "P. Gleijeses, Shattered Hope, 1991"}
+  - {id: schlesinger, tipo: secondaria, citazione: "S. Schlesinger, S. Kinzer, Bitter Fruit, 1982"}

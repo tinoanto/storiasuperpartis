@@ -100,6 +100,7 @@ collegati:
   - {id: cahokia, nota: "Un’altra grande città americana abbandonata."}
   - {id: olmechi, nota: "La società più antica della stessa regione."}
   - {id: teotihuacan, nota: "La metropoli che intervenne a Tikal."}
+  - {id: guatemala, nota: "I discendenti, perseguitati nel Novecento."}
 fonti:
   - {id: stele, tipo: primaria, citazione: "Iscrizioni di Tikal, Calakmul e altre città maya, secoli IV-X", nota: "Testi ufficiali dei sovrani: attendibili sulle date, di parte sui fatti."}
   - {id: accordi, tipo: primaria, citazione: "Accordo sull’identità e i diritti dei popoli indigeni, Guatemala, 31 marzo 1995", nota: "Usato per la presenza dei maya di oggi."}

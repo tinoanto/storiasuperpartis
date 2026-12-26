@@ -95,6 +95,7 @@ collegati:
   - {id: capo-khoikhoi, nota: "L’origine della comunità boera."}
   - {id: apartheid, nota: "Il regime costruito dai vinti di allora."}
   - {id: herero-nama, nota: "I campi nella colonia tedesca accanto, due anni dopo."}
+  - {id: mau-mau, nota: "I campi britannici, cinquant’anni dopo."}
 fonti:
   - {id: milner, tipo: primaria, citazione: "Alfred Milner, dispaccio degli iloti, 4 maggio 1899, e lettere a J. Chamberlain"}
   - {id: campbell, tipo: primaria, citazione: "Henry Campbell-Bannerman, discorso, 14 giugno 1901"}

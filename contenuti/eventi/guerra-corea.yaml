@@ -1,0 +1,124 @@
+id: guerra-corea
+titolo: "La guerra di Corea"
+inizio: 1950
+fine: 1953
+dataTesto: "1950-1953"
+periodoLocale: "Corea del Nord e del Sud"
+luoghi:
+  - {nome: "Seul", lat: 37.57, lon: 126.98}
+  - {nome: "Pyongyang", lat: 39.04, lon: 125.76}
+  - {nome: "No Gun Ri", lat: 36.22, lon: 127.88}
+  - {nome: "Jeju", lat: 33.5, lon: 126.53}
+aree: [asia-orientale]
+temi: [guerre]
+inBreve: "Un paese diviso con una riga da due ufficiali stranieri si combatte da solo e poi con mezzo mondo. Il Nord attacca, gli Stati Uniti intervengono, la Cina interviene. In tre anni Seul cambia mano quattro volte. Le bombe americane radono al suolo quasi ogni città del Nord. Muoiono da due a tre milioni di persone, soprattutto civili. La linea finisce quasi dov’era."
+antefatti:
+  - {quando: "1910-1945", testo: "La Corea è colonia giapponese. Gli esuli si dividono tra chi guarda a Mosca e chi a Washington.", fonti: [cumings], evento: corea-giappone}
+  - {quando: "1945-1950", testo: "Due governi rivendicano l’intero paese. A Jeju, dal 1948, l’esercito del Sud reprime una rivolta uccidendo da 14.000 a 30.000 abitanti. Migliaia muoiono negli scontri al confine.", fonti: [jeju, cumings]}
+fatti:
+  - {testo: "Il 25 giugno 1950 la Corea del Nord invase il Sud, con il consenso di Stalin e di Mao.", fonti: [stalin1950]}
+  - {testo: "L’ONU autorizzò un intervento guidato dagli Stati Uniti. L’Unione Sovietica era assente per protesta.", fonti: [onu1950]}
+  - {testo: "Le autorità del Sud fucilarono decine di migliaia di detenuti politici, forse oltre 100.000. Il Nord uccise prigionieri e notabili.", fonti: [verita, cumings]}
+  - {testo: "A No Gun Ri, a fine luglio 1950, soldati americani spararono per giorni su profughi sotto un ponte.", fonti: [nogunri]}
+  - {testo: "In ottobre l’intervento cinese ricacciò indietro le forze dell’ONU.", fonti: [stalin1950, cumings]}
+  - {testo: "Gli aerei americani lanciarono circa 635.000 tonnellate di bombe, 32.500 di napalm. Nel 1953 colpirono anche le dighe dei campi di riso.", fonti: [bombe, cumings]}
+  - {testo: "L’armistizio è del 27 luglio 1953. La pace non è mai stata firmata.", fonti: [armistizio]}
+potere:
+  rapporto: "Due dittature coreane, ognuna con una grande potenza dietro. Dall’alto, bombardieri senza avversari contro città."
+  giustificazione: "Liberare i fratelli del Sud. Difendere il mondo libero."
+  riscontro: "L’attacco del Nord fu preparato. Il Sud difeso era un regime autoritario che avrebbe voluto fare lo stesso."
+  fonti: [stalin1950, verita, cumings]
+bilancio:
+  vantaggio: "Il Giappone, che ripartì con le commesse militari. Le industrie belliche. I due regimi, consolidati."
+  danno: "I civili coreani, a nord più che a sud."
+  prevale: "Nessuno."
+  fonti: [cumings, armistizio]
+prospettive:
+  - parte: "Corea del Nord"
+    ruolo: responsabile
+    sintesi: "Li libereremo in tre settimane."
+    racconto: "Kim Il-sung, ex partigiano, assicurò a Stalin che il Sud sarebbe insorto. Non accadde. Dopo la guerra eliminò i rivali e raccontò di essere stato attaccato."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità sotto il proprio governo."
+      timori: "Restare un pezzo di paese."
+      convinzioni: "Siamo i veri patrioti."
+    fonti: [stalin1950]
+  - parte: "Corea del Sud"
+    ruolo: terzo
+    sintesi: "Volevamo l’unità anche noi, ma arrivarono prima loro."
+    racconto: "Syngman Rhee chiedeva armi per marciare a nord. Fece saltare il ponte sul fiume Han con i profughi sopra."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, unificare."
+      timori: "I comunisti in casa."
+      convinzioni: "Il Nord è una colonia russa."
+    fonti: [verita, cumings]
+  - parte: "Stati Uniti e ONU"
+    ruolo: terzo
+    sintesi: "Bruciammo ogni città della Corea del Nord."
+    racconto: "Lo disse il generale LeMay. Truman pensava a Monaco 1938. MacArthur voleva usare l’atomica contro la Cina e fu destituito. Migliaia di soldati di sedici paesi morirono per una terra che non conoscevano."
+    voce: diretta
+    motivi:
+      obiettivi: "Fermare l’espansione comunista."
+      timori: "Una guerra mondiale."
+      convinzioni: "L’aggressione non deve pagare."
+    fonti: [bombe, onu1950]
+  - parte: "Cina"
+    ruolo: terzo
+    sintesi: "Se le labbra spariscono, i denti hanno freddo."
+    racconto: "Pechino temeva un esercito americano al confine. Persero la vita almeno 180.000 volontari, tra cui il figlio di Mao."
+    voce: diretta
+    motivi:
+      obiettivi: "Un vicino amico."
+      timori: "Un’invasione."
+      convinzioni: "Aiutare la Corea è difendere casa."
+    fonti: [peng2]
+  - parte: "Famiglie coreane"
+    ruolo: vittima
+    sintesi: "Dissi a mia madre che tornavo in tre giorni."
+    racconto: "Milioni di famiglie furono divise. Chung Eun-yong perse due figli a No Gun Ri e per quarant’anni scrisse lettere senza risposta."
+    voce: diretta
+    motivi:
+      obiettivi: "Rivedersi."
+      timori: "Morire prima."
+      convinzioni: "Di qua e di là siamo gli stessi."
+    fonti: [nogunri, famiglie]
+intreccio: "La divisione decisa da altri trasformò un contrasto politico in due Stati nemici. Stalin rischiò sangue altrui. Washington, dopo la Cina comunista, non voleva cedere altro. Pechino non poteva avere quell’esercito alla porta."
+vociMancanti: "I bambini adottati all’estero, spesso con documenti falsi. Le vittime dei massacri anticomunisti, di cui nel Sud era vietato parlare. I nordcoreani, di cui mancano i conteggi."
+valutazione:
+  consenso:
+    - {testo: "La guerra cominciò con un’invasione del Nord dentro una guerra civile già in corso.", fonti: [stalin1950, cumings, jeju]}
+  contesi:
+    - {testo: "Quanti morirono. Tra due e tre milioni di coreani, con dati scarsi per il Nord.", fonti: [cumings]}
+    - {testo: "Se gli Stati Uniti abbiano usato armi batteriologiche. Lo sostennero Pechino e Pyongyang. Documenti sovietici usciti nel 1998 indicano una messinscena, alcuni studiosi restano incerti.", fonti: [batteri]}
+  miti:
+    - {mito: "Il Sud attaccò per primo.", realta: "I documenti sovietici mostrano la preparazione dell’invasione.", fonti: [stalin1950]}
+    - {mito: "È la guerra dimenticata.", realta: "Lo è in Occidente. In Corea continua.", fonti: [armistizio, cumings]}
+certezza: {livello: alto, motivazione: "Gli archivi sovietici e le commissioni sudcoreane hanno chiarito l’origine e molti massacri."}
+conseguenze:
+  breve:
+    - {testo: "La spesa militare americana triplica.", fonti: [cumings]}
+  lungo:
+    - {testo: "Il Sud diventa una democrazia ricca nel 1987, dopo decenni di dittatura. Il Nord è uno Stato chiuso con armi nucleari.", fonti: [verita, cumings]}
+lettura:
+  testo:
+    - "Il Nord cominciò, ed è un fatto. A Jeju e nelle prigioni del Sud il governo difeso dal mondo libero aveva già ucciso decine di migliaia di persone. È un fatto anche questo, e fu tenuto nascosto per cinquant’anni."
+    - "Dopo tre anni si firmò al 38° parallelo o quasi. Tra la linea di partenza e quella di arrivo passano pochi chilometri. Le famiglie rimaste divise non hanno quasi mai potuto attraversarli."
+  fonti: [stalin1950, nogunri, famiglie, verita, cumings]
+collegati:
+  - {id: corea-giappone, nota: "Il dominio coloniale prima della divisione."}
+  - {id: cina-1949, nota: "La rivoluzione che portò la Cina in guerra."}
+  - {id: guerra-fredda, nota: "Lo scontro tra i protettori."}
+fonti:
+  - {id: stalin1950, tipo: primaria, citazione: "Telegrammi tra Stalin, Kim Il-sung, Mao e l’ambasciatore Štykov, 1949-1950, consegnati dalla Russia nel 1994", nota: "Rivelano la preparazione."}
+  - {id: onu1950, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzioni 82, 83 e 84, 1950"}
+  - {id: armistizio, tipo: primaria, citazione: "Accordo di armistizio, Panmunjom, 27 luglio 1953"}
+  - {id: nogunri, tipo: primaria, citazione: "Chung Eun-yong, testimonianze, dal 1960, e inchiesta di Associated Press, 29 settembre 1999"}
+  - {id: famiglie, tipo: primaria, citazione: "KBS, archivio della trasmissione Cerchiamo le famiglie disperse, 1983", nota: "Memoria del mondo UNESCO."}
+  - {id: peng2, tipo: primaria, citazione: "Peng Dehuai, memorie, 1981"}
+  - {id: bombe, tipo: primaria, citazione: "Curtis LeMay, intervista all’Office of Air Force History, 1984, e rapporti della Far East Air Forces"}
+  - {id: verita, tipo: secondaria, citazione: "Commissione per la verità e la riconciliazione della Corea del Sud, rapporti, 2005-2010", nota: "Indagini sui crimini del proprio Stato."}
+  - {id: jeju, tipo: secondaria, citazione: "Comitato nazionale sui fatti di Jeju, rapporto d’inchiesta, 2003"}
+  - {id: cumings, tipo: secondaria, citazione: "B. Cumings, The Korean War: A History, 2010", nota: "Critico verso il ruolo americano."}
+  - {id: batteri, tipo: secondaria, citazione: "M. Leitenberg, «New Russian Evidence on the Korean War Biological Warfare Allegations», Cold War International History Project, 1998"}

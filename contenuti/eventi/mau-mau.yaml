@@ -1,0 +1,120 @@
+id: mau-mau
+titolo: "La rivolta dei mau mau"
+inizio: 1952
+fine: 1960
+dataTesto: "1952-1960"
+periodoLocale: "Kenya britannico"
+luoghi:
+  - {nome: "Nyeri", lat: -0.42, lon: 36.95}
+  - {nome: "Lari", lat: -1.03, lon: 36.63}
+  - {nome: "Hola", lat: -1.5, lon: 40.03}
+  - {nome: "Nairobi", lat: -1.29, lon: 36.82}
+aree: [africa-subsahariana]
+temi: [colonialismo, diritti, guerre]
+inBreve: "I kikuyu lavorano come mezzadri sulla terra che era loro. Alcuni giurano di riprenderla e uccidono coloni e, molto più spesso, altri kikuyu fedeli agli inglesi. Londra risponde chiudendo quasi un popolo intero dietro il filo spinato. Nei campi si tortura per far confessare. I documenti compromettenti saranno bruciati o nascosti, e ritrovati in un magazzino inglese nel 2011."
+antefatti:
+  - {quando: "1895-1945", testo: "La Gran Bretagna occupa il Kenya e riserva ai bianchi gli altipiani fertili. Decine di migliaia di africani muoiono nella prima guerra mondiale come portatori.", fonti: [anderson], evento: berlino-1884}
+  - {quando: "1945-1952", testo: "Reduci e mezzadri senza terra si organizzano. Petizioni e scioperi non ottengono nulla.", fonti: [kariuki, anderson]}
+fatti:
+  - {testo: "Il 20 ottobre 1952 fu dichiarata l’emergenza. Jomo Kenyatta, moderato, fu condannato in un processo con testimoni comprati.", fonti: [anderson]}
+  - {testo: "I mau mau uccisero 32 coloni civili europei e circa 1.800 civili africani. A Lari, nel marzo 1953, morirono almeno 74 persone, e nella rappresaglia forse altrettante o più.", fonti: [corfield, anderson]}
+  - {testo: "Furono impiccati 1.090 africani. Circa 80.000 o più persone passarono dai campi, e oltre un milione fu rinchiuso in villaggi recintati.", fonti: [anderson, elkins]}
+  - {testo: "A Hola, il 3 marzo 1959, guardie bastonarono a morte 11 detenuti. Si disse che avevano bevuto acqua sporca.", fonti: [hola]}
+  - {testo: "Le autorità contarono circa 11.500 ribelli uccisi. Il demografo John Blacker stima circa 50.000 morti in più del normale, metà bambini.", fonti: [blacker, corfield]}
+potere:
+  rapporto: "Un impero con aerei e campi contro contadini con armi fatte in casa."
+  giustificazione: "Difendere la civiltà da una setta di selvaggi."
+  riscontro: "La causa era la terra. Lo sapeva anche il governo, che avviò riforme durante la repressione."
+  fonti: [corfield, anderson, hola]
+bilancio:
+  vantaggio: "I kikuyu lealisti, che ebbero terre e poi potere. I coloni, per qualche anno."
+  danno: "Kikuyu, embu e meru. Donne e bambini dei villaggi recintati."
+  prevale: "La Gran Bretagna sul campo. L’indipendenza arrivò comunque nel 1963."
+  fonti: [anderson, elkins]
+prospettive:
+  - parte: "Combattenti mau mau"
+    ruolo: sconfitto
+    sintesi: "Ho giurato per la terra e per la libertà."
+    racconto: "Si chiamavano Esercito della terra e della libertà. Dedan Kimathi scriveva lettere dalla foresta, fu impiccato nel 1957. Il giuramento era imposto anche con la forza."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, wiathi, cioè padronanza di sé."
+      timori: "Il delatore."
+      convinzioni: "Chi non ha terra non è un adulto."
+    fonti: [kariuki, kimathi]
+  - parte: "Detenuti e donne dei villaggi"
+    ruolo: vittima
+    sintesi: "Mi chiesero di confessare un giuramento che non avevo fatto."
+    racconto: "Jane Muthoni Mara e altri raccontarono in tribunale a Londra violenze sessuali e castrazioni. Josiah Kariuki passò sette anni in quattordici campi."
+    voce: diretta
+    motivi:
+      obiettivi: "Uscire vivi."
+      timori: "La stanza dei controlli."
+      convinzioni: "Il giudice inglese ci ascolterà."
+    fonti: [mutua, kariuki]
+  - parte: "Governo e coloni britannici"
+    ruolo: responsabile
+    sintesi: "Se dobbiamo peccare, pecchiamo in silenzio."
+    racconto: "Lo scrisse il procuratore generale della colonia nel 1957, avvertendo il governatore. A Londra i ministri smentivano. Molti coloni vivevano con la pistola sul comodino."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere terre e prestigio."
+      timori: "La gola tagliata di notte."
+      convinzioni: "Sono malati nella mente, vanno curati."
+    fonti: [griffithjones, corfield]
+  - parte: "Kikuyu lealisti"
+    ruolo: terzo
+    sintesi: "Avevano ucciso mio padre a Lari. Presi il fucile."
+    racconto: "Capi, cristiani e piccoli proprietari videro nei mau mau una minaccia. La Guardia nazionale commise molti degli abusi. Fu anche una guerra civile."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, proprietà."
+      timori: "Il machete."
+      convinzioni: "La libertà verrà con la scuola e il lavoro."
+    fonti: [lari, anderson]
+  - parte: "Critici britannici"
+    ruolo: osservatore
+    sintesi: "Non possiamo dire: avremo norme africane in Africa e norme nostre da noi."
+    racconto: "Lo disse ai Comuni, di notte, il conservatore Enoch Powell dopo Hola. La laburista Barbara Castle aveva raccolto le prove."
+    voce: diretta
+    interessi: "Che la legge valesse anche nelle colonie."
+    fonti: [powell]
+intreccio: "La terra tolta fece il movimento, il rifiuto di ogni riforma lo rese clandestino. Gli inglesi parlarono di pazzia per non parlare di campi. I kikuyu si divisero secondo ciò che avevano da perdere."
+vociMancanti: "Le ragazze violentate dalle guardie. Le vittime africane dei mau mau, ricordate meno dei coloni. Le altre etnie, assenti dal racconto nazionale."
+valutazione:
+  consenso:
+    - {testo: "Nei campi britannici la tortura fu diffusa e conosciuta dai vertici. Lo ha ammesso il governo nel 2013.", fonti: [hague, griffithjones, elkins]}
+  contesi:
+    - {testo: "Quanti morirono. Elkins parlò di decine o centinaia di migliaia di scomparsi. Blacker ritiene la cifra più alta impossibile.", fonti: [elkins, blacker]}
+    - {testo: "Se fu una lotta nazionale o soprattutto kikuyu.", fonti: [anderson]}
+  miti:
+    - {mito: "Era una setta che odiava i bianchi.", realta: "I bianchi uccisi furono pochi. Il centro erano la terra e lo scontro tra kikuyu.", fonti: [corfield, anderson]}
+certezza: {livello: alto, motivazione: "Le carte nascoste sono state in parte pubblicate dal 2012. Molte altre furono distrutte."}
+conseguenze:
+  breve:
+    - {testo: "Il Kenya diventa indipendente nel 1963. Kenyatta tiene i grandi poderi e chiede di dimenticare.", fonti: [anderson]}
+  lungo:
+    - {testo: "Nel 2013 Londra risarcisce 5.228 superstiti ed esprime rincrescimento.", fonti: [hague]}
+    - {testo: "La distribuzione delle terre provoca ancora violenze politiche.", fonti: [anderson]}
+lettura:
+  testo:
+    - "Il procuratore della colonia sapeva che si commettevano crimini e suggerì il silenzio. La frase fu trovata tra le carte nascoste. Fu un inglese a scriverla e furono anche degli inglesi a tirarla fuori."
+    - "I mau mau uccisero bambini a Lari. Dirlo non toglie loro la terra che reclamavano. I lealisti che avevano combattuto con gli inglesi governarono poi il Kenya indipendente, e i reduci della foresta rimasero poveri."
+  fonti: [kariuki, mutua, griffithjones, anderson, elkins]
+collegati:
+  - {id: berlino-1884, nota: "La spartizione che consegnò il Kenya."}
+  - {id: guerra-boera, nota: "I campi per civili, mezzo secolo prima."}
+  - {id: grande-guerra, nota: "I portatori africani morti per l’impero."}
+fonti:
+  - {id: kariuki, tipo: primaria, citazione: "J. M. Kariuki, Mau Mau Detainee, 1963", nota: "Voce di un detenuto."}
+  - {id: kimathi, tipo: primaria, citazione: "Carte di Dedan Kimathi e atti del suo processo, 1956"}
+  - {id: mutua, tipo: primaria, citazione: "Mutua e altri contro Foreign Office, testimonianze e sentenza, Alta corte di Londra, 5 ottobre 2012"}
+  - {id: griffithjones, tipo: primaria, citazione: "Eric Griffith-Jones, nota al governatore Baring, giugno 1957, archivi di Hanslope Park", nota: "Ammissione del responsabile."}
+  - {id: lari, tipo: primaria, citazione: "Deposizioni dei superstiti di Lari, marzo-aprile 1953"}
+  - {id: hola, tipo: primaria, citazione: "Parlamento britannico, documenti sulla morte di undici detenuti a Hola, giugno 1959"}
+  - {id: powell, tipo: primaria, citazione: "Enoch Powell, discorso ai Comuni, 27 luglio 1959"}
+  - {id: corfield, tipo: primaria, citazione: "F. D. Corfield, Historical Survey of the Origins and Growth of Mau Mau, 1960", nota: "Versione ufficiale coloniale."}
+  - {id: hague, tipo: primaria, citazione: "William Hague, dichiarazione ai Comuni, 6 giugno 2013"}
+  - {id: anderson, tipo: secondaria, citazione: "D. Anderson, Histories of the Hanged, 2005"}
+  - {id: elkins, tipo: secondaria, citazione: "C. Elkins, Britain’s Gulag, 2005", nota: "Stime più alte, discusse."}
+  - {id: blacker, tipo: secondaria, citazione: "J. Blacker, «The Demography of Mau Mau», African Affairs 106, 2007"}

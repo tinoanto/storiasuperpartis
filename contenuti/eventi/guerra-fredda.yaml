@@ -1,0 +1,131 @@
+id: guerra-fredda
+titolo: "La guerra fredda"
+inizio: 1947
+fine: 1991
+dataTesto: "1947-1991"
+periodoLocale: "Stati Uniti, Unione Sovietica, paesi non allineati"
+luoghi:
+  - {nome: "Berlino", lat: 52.52, lon: 13.4}
+  - {nome: "Washington", lat: 38.9, lon: -77.04}
+  - {nome: "Mosca", lat: 55.75, lon: 37.62}
+  - {nome: "Semipalatinsk (Semej)", lat: 50.41, lon: 80.23}
+  - {nome: "Atollo di Bikini", lat: 11.6, lon: 165.38}
+  - {nome: "Bandung", lat: -6.91, lon: 107.61}
+aree: [europa, nord-america, asia-centrale, africa-subsahariana]
+temi: [guerre, economia, scienza]
+inBreve: "Due potenze alleate contro Hitler si dividono il mondo e si puntano contro decine di migliaia di bombe atomiche. Tra loro non si sparano mai. In Asia, Africa e America Latina, dove si combatte per conto loro o con le loro armi, i morti sono milioni. Ognuna dice di portare la libertà. Per ottenerla abbatte governi, anche eletti, e chiude gli occhi sui crimini degli amici."
+antefatti:
+  - {quando: "1917-1945", testo: "La rivoluzione russa spaventa le potenze occidentali, che mandano truppe. Nel 1941 il nemico comune impone un’alleanza. Nel 1945 l’Armata Rossa è a Berlino e gli Stati Uniti hanno la bomba.", fonti: [westad], evento: seconda-guerra}
+fatti:
+  - {testo: "Nel marzo 1947 il presidente Truman promise aiuto ai governi minacciati dal comunismo. Seguirono il piano Marshall e la NATO.", fonti: [truman, westad]}
+  - {testo: "Nell’Europa orientale i sovietici imposero governi fedeli, con elezioni falsate e processi.", fonti: [novikov, westad]}
+  - {testo: "L’Unione Sovietica provò la sua atomica nel 1949. Nel 1986 le testate nel mondo erano circa 70.000.", fonti: [testate]}
+  - {testo: "Gli esperimenti nucleari colpirono gli abitanti delle isole Marshall, del Kazakistan, del Nevada, dell’Algeria e della Polinesia.", fonti: [marshall, westad]}
+  - {testo: "Gli Stati Uniti aiutarono a rovesciare governi in Iran, Guatemala, Congo e Cile. L’Unione Sovietica schiacciò con i carri l’Ungheria e la Cecoslovacchia.", fonti: [church, breznev]}
+  - {testo: "Il 26 settembre 1983 il colonnello sovietico Petrov giudicò falso un allarme di attacco e non lo trasmise come certo.", fonti: [petrov]}
+potere:
+  rapporto: "Due superpotenze più o meno pari tra loro, e molto più forti di tutti gli altri."
+  giustificazione: "Difendere la libertà. Difendere la pace e i popoli oppressi."
+  riscontro: "Entrambe appoggiarono dittature quando conveniva, e i loro documenti interni lo ammettono."
+  fonti: [church, breznev, westad]
+bilancio:
+  vantaggio: "Industrie militari e apparati di sicurezza. L’Europa occidentale e il Giappone, ricostruiti con aiuti."
+  danno: "I popoli dei paesi dove le guerre furono combattute davvero."
+  prevale: "Gli Stati Uniti, rimasti soli nel 1991."
+  fonti: [westad, eisenhower, bandung]
+prospettive:
+  - parte: "Stati Uniti e alleati"
+    ruolo: vincitore
+    sintesi: "Una cortina di ferro è scesa sul continente."
+    racconto: "Il diplomatico Kennan consigliò di contenere Mosca con pazienza. Il governo scelse soprattutto le armi. Per polacchi e ungheresi l’Occidente era davvero una speranza. In patria si perseguitarono i sospetti comunisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Mercati aperti, contenere l’Unione Sovietica."
+      timori: "Un’altra Monaco."
+      convinzioni: "Il nostro sistema è quello libero."
+    fonti: [truman, kennan]
+  - parte: "Unione Sovietica e alleati"
+    ruolo: sconfitto
+    sintesi: "Ci hanno invasi tre volte. Vogliamo vicini amici."
+    racconto: "L’ambasciatore Novikov descrisse un’America in cerca di dominio. La memoria di milioni di morti era sincera. Serviva anche a tenere sottomessi i vicini."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, parità, espansione del socialismo."
+      timori: "L’accerchiamento, l’atomica altrui."
+      convinzioni: "La storia va verso di noi."
+    fonti: [novikov, breznev]
+  - parte: "Paesi non allineati"
+    ruolo: terzo
+    sintesi: "Quando gli elefanti lottano, è l’erba che soffre."
+    racconto: "Il proverbio dell’Africa orientale fu ripetuto da molti capi. A Bandung nel 1955 Sukarno, Nehru e Nasser cercarono una terza via. Alcuni di loro reprimevano gli oppositori in casa."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza, sviluppo."
+      timori: "Diventare campo di battaglia."
+      convinzioni: "Il mondo non è solo Est e Ovest."
+    fonti: [bandung]
+  - parte: "Popolazioni usate per i test"
+    ruolo: vittima
+    sintesi: "I bambini giocavano con la polvere bianca, credevano fosse neve."
+    racconto: "Accadde a Rongelap nel 1954. In Kazakistan contadini furono osservati invece che evacuati."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare a isole pulite, essere curati."
+      timori: "Le nascite senza forma."
+      convinzioni: "Ci dissero che era per il bene dell’umanità."
+    fonti: [marshall]
+  - parte: "Pacifisti e dissidenti"
+    ruolo: osservatore
+    sintesi: "Ricordate la vostra umanità, e dimenticate il resto."
+    racconto: "Lo scrissero Einstein e Russell. Il fisico Sacharov, padre della bomba sovietica, fu mandato al confino. Milioni di europei protestarono contro i missili negli anni 1980."
+    voce: diretta
+    interessi: "Disarmo a est e a ovest."
+    fonti: [russell]
+intreccio: "Ognuno vide nella difesa dell’altro un piano di attacco. Il terrore reciproco tenne ferme le armi più grandi e liberò le altre. I capi locali impararono a chiamare comunista o imperialista il proprio nemico per avere fucili."
+vociMancanti: "I popoli indigeni sulle cui terre si scavò l’uranio, dai navajo agli aborigeni. I congolesi. I disertori di entrambe le parti."
+valutazione:
+  consenso:
+    - {testo: "La pace tra le potenze convisse con guerre in altri continenti, alimentate da entrambe.", fonti: [westad, church]}
+  contesi:
+    - {testo: "Chi la cominciò. I primi storici americani incolparono Mosca, i revisionisti Washington. Dopo l’apertura degli archivi si parla di paure e ambizioni di entrambi.", fonti: [westad, gaddis]}
+    - {testo: "Quanti morirono nelle guerre collegate. Alcune stime superano i 15-20 milioni.", fonti: [westad, chamberlin]}
+  miti:
+    - {mito: "Fu fredda.", realta: "In Corea, Vietnam, Angola, Afghanistan e in molti altri paesi si morì a milioni.", fonti: [chamberlin, westad]}
+    - {mito: "Fu uno scontro tra democrazia e dittatura.", realta: "Lo fu in Europa. Altrove l’Occidente appoggiò molti dittatori.", fonti: [church, westad]}
+certezza: {livello: alto, motivazione: "Gli archivi americani e quelli dell’Est sono in gran parte aperti."}
+conseguenze:
+  breve:
+    - {testo: "L’Europa resta divisa per quarant’anni.", fonti: [westad]}
+  lungo:
+    - {testo: "Le armi nucleari sono ancora circa 12.000. I trattati che le limitavano scadono uno dopo l’altro.", fonti: [testate]}
+    - {testo: "Le milizie armate allora combattono ancora in vari paesi.", fonti: [westad]}
+lettura:
+  testo:
+    - "Un americano e un russo ricordano un tempo di paura in cui alla fine non successe. Un vietnamita, un angolano o un guatemalteco ricordano che cosa successe. Sono la stessa guerra."
+    - "Entrambi i sistemi promettevano di liberare gli uomini. A Berlino i cittadini scappavano in una direzione sola, e questo dice molto. A Città del Guatemala nessuno poteva scegliere. Anche questo va detto."
+  fonti: [truman, novikov, bandung, marshall, westad]
+collegati:
+  - {id: seconda-guerra, nota: "L’alleanza da cui nacque lo scontro."}
+  - {id: rivoluzione-russa, nota: "L’inizio dell’ostilità."}
+  - {id: hiroshima, nota: "L’arma che cambiò la guerra."}
+  - {id: cile-1973, nota: "Uno dei governi eletti e rovesciati."}
+  - {id: cina-1949, nota: "La Cina passa all’altro campo."}
+  - {id: guerra-corea, nota: "La prima guerra combattuta per procura."}
+  - {id: iran-1953, nota: "Il primo governo rovesciato dalla CIA."}
+  - {id: guatemala, nota: "Un piccolo paese travolto."}
+  - {id: vietnam, nota: "La guerra più lunga combattuta in suo nome."}
+fonti:
+  - {id: truman, tipo: primaria, citazione: "Harry Truman, discorso al Congresso, 12 marzo 1947"}
+  - {id: kennan, tipo: primaria, citazione: "George Kennan, telegramma lungo, 22 febbraio 1946"}
+  - {id: novikov, tipo: primaria, citazione: "Nikolaj Novikov, telegramma, 27 settembre 1946", nota: "Il corrispettivo sovietico."}
+  - {id: breznev, tipo: primaria, citazione: "Leonid Brežnev, discorso di Varsavia, 13 novembre 1968"}
+  - {id: bandung, tipo: primaria, citazione: "Comunicato finale della conferenza di Bandung, 24 aprile 1955"}
+  - {id: church, tipo: primaria, citazione: "Senato degli Stati Uniti, commissione Church, rapporti, 1975-1976", nota: "Inchiesta parlamentare sui propri servizi."}
+  - {id: eisenhower, tipo: primaria, citazione: "Dwight Eisenhower, discorso di commiato, 17 gennaio 1961"}
+  - {id: marshall, tipo: primaria, citazione: "Tribunale per i danni nucleari delle isole Marshall, decisioni, 1988-2008, e testimonianze di Rongelap"}
+  - {id: petrov, tipo: primaria, citazione: "Stanislav Petrov, interviste, dal 1998"}
+  - {id: russell, tipo: primaria, citazione: "Manifesto Russell-Einstein, 9 luglio 1955"}
+  - {id: testate, tipo: secondaria, citazione: "H. Kristensen, M. Korda, Nuclear Notebook, Federation of American Scientists"}
+  - {id: westad, tipo: secondaria, citazione: "O. A. Westad, The Cold War: A World History, 2017", nota: "Storico norvegese."}
+  - {id: gaddis, tipo: secondaria, citazione: "J. L. Gaddis, We Now Know, 1997"}
+  - {id: chamberlin, tipo: secondaria, citazione: "P. T. Chamberlin, The Cold War’s Killing Fields, 2018"}

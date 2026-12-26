@@ -99,6 +99,7 @@ collegati:
   - {id: ashanti, nota: "Uno Stato africano travolto in quegli anni."}
   - {id: egitto-1882, nota: "L’occupazione che accelerò la corsa."}
   - {id: cause-grande-guerra, nota: "Le rivalità coloniali e la guerra."}
+  - {id: mau-mau, nota: "Una colonia nata da quella spartizione."}
 fonti:
   - {id: attogenerale, tipo: primaria, citazione: "Atto generale della conferenza di Berlino, 26 febbraio 1885"}
   - {id: bismarck, tipo: primaria, citazione: "Otto von Bismarck, colloquio con Eugen Wolf, 5 dicembre 1888"}

@@ -99,6 +99,7 @@ collegati:
   - {id: dichiarazione-1948, nota: "Le parole che il movimento chiese di prendere sul serio."}
   - {id: guerra-civile-usa, nota: "La guerra che aveva promesso quei diritti."}
   - {id: gandhi, nota: "Da dove veniva il metodo nonviolento."}
+  - {id: vietnam, nota: "La guerra contestata da King."}
 fonti:
   - {id: king, tipo: primaria, citazione: "M. L. King, Lettera dal carcere di Birmingham, 16 aprile 1963"}
   - {id: hamer, tipo: primaria, citazione: "F. L. Hamer, testimonianza alla convention democratica, 22 agosto 1964"}

@@ -102,6 +102,7 @@ collegati:
   - {id: corea-giappone, nota: "Il dominio che finì nell’agosto 1945."}
   - {id: cina-nanchino, nota: "La guerra che la bomba concluse."}
   - {id: seconda-guerra, nota: "La guerra intera."}
+  - {id: guerra-fredda, nota: "La corsa alle bombe che seguì."}
 fonti:
   - {id: rescritto, tipo: primaria, citazione: "Imperatore Hirohito, rescritto sulla fine della guerra, 15 agosto 1945", nota: "Versione dell’imperatore."}
   - {id: stimson, tipo: primaria, citazione: "H. L. Stimson, «The Decision to Use the Atomic Bomb», Harper’s, febbraio 1947", nota: "Il ministro della Guerra americano difende la decisione."}

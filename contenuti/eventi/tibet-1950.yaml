@@ -1,0 +1,126 @@
+id: tibet-1950
+titolo: "La Cina in Tibet"
+inizio: 1950
+fine: 2026
+dataTesto: "dal 1950"
+periodoLocale: "Tibet, Repubblica popolare cinese"
+luoghi:
+  - {nome: "Lhasa", lat: 29.65, lon: 91.13}
+  - {nome: "Chamdo", lat: 31.14, lon: 97.17}
+  - {nome: "Lithang", lat: 30, lon: 100.27}
+  - {nome: "Dharamsala", lat: 32.22, lon: 76.32}
+aree: [asia-centrale, asia-orientale]
+temi: [religioni, colonialismo, diritti]
+inBreve: "L’esercito cinese entra in un paese di monasteri, pastori e nobili, che da quarant’anni si governa da solo senza che quasi nessuno lo riconosca. Dice di venire a liberarlo. Nel 1959 il Dalai Lama fugge travestito da soldato. Dei migliaia di monasteri ne restano in piedi pochissimi. Oggi ci sono ferrovie, ospedali, telecamere, e foto che è vietato tenere in casa."
+antefatti:
+  - {quando: "VII-XIX secolo", testo: "Il Tibet è un impero, poi un paese di grandi scuole buddhiste. Dal Settecento i Qing vi tengono un rappresentante e a volte un esercito.", fonti: [goldstein, shakya], evento: zungari}
+  - {quando: "1904-1949", testo: "Una spedizione britannica entra a Lhasa con massacri. Nel 1913 il Dalai Lama proclama l’indipendenza. La Cina non la accetta, le potenze evitano il tema.", fonti: [goldstein], evento: cina-1911}
+fatti:
+  - {testo: "Nell’ottobre 1950 l’esercito cinese sconfisse a Chamdo le poche truppe tibetane.", fonti: [shakya]}
+  - {testo: "Nel maggio 1951 una delegazione firmò a Pechino l’Accordo in diciassette punti, che prometteva autonomia e rispetto della religione. I delegati dissero di essere stati minacciati.", fonti: [accordo17, dalailama]}
+  - {testo: "Dal 1956 le riforme imposte nelle regioni orientali provocarono rivolte. Il monastero di Lithang fu bombardato.", fonti: [shakya, panchen]}
+  - {testo: "Il 10 marzo 1959 Lhasa insorse. Un documento militare cinese parla di 87.000 nemici eliminati, tra uccisi, feriti e catturati, fino al 1960.", fonti: [documentoplas, shakya]}
+  - {testo: "La carestia del Grande balzo e la Rivoluzione culturale fecero molti morti. Dei circa 2.700 monasteri del Tibet centrale ne rimasero attivi meno di dieci.", fonti: [panchen, shakya]}
+  - {testo: "Proteste nel 1987-1989 e nel 2008 furono represse. Dal 2009 oltre 150 tibetani si sono dati fuoco.", fonti: [ict, shakya]}
+potere:
+  rapporto: "Uno Stato di centinaia di milioni di persone contro circa tre milioni di tibetani."
+  giustificazione: "Liberare i servi e completare l’unità della Cina."
+  riscontro: "La società tibetana aveva contadini legati alla terra e pene crudeli. Nessuno chiese ai tibetani se volessero essere uniti."
+  fonti: [libro1992, dalailama, goldstein]
+bilancio:
+  vantaggio: "Lo Stato cinese: confine con l’India, acqua, minerali. Alcuni tibetani poveri, che ebbero terra e carriera."
+  danno: "Monaci, nobili, nomadi trasferiti a forza, chi esprime dissenso."
+  prevale: "La Cina."
+  fonti: [libro1992, shakya, hrw]
+prospettive:
+  - parte: "Governo cinese"
+    ruolo: responsabile
+    sintesi: "Il Tibet fa parte della Cina da secoli."
+    racconto: "Mostra strade, scuole e la fine della servitù. Nel 1980 il segretario Hu Yaobang, in visita a Lhasa, chiese scusa per la povertà e ordinò il ritiro di molti funzionari cinesi. Fu poi destituito."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità, frontiera sicura."
+      timori: "Un complotto straniero, il separatismo."
+      convinzioni: "Lo sviluppo risolverà tutto."
+    fonti: [libro1992, hu]
+  - parte: "Dalai Lama ed esuli"
+    ruolo: sconfitto
+    sintesi: "Non cerchiamo l’indipendenza, ma un’autonomia vera."
+    racconto: "Dal 1988 chiede una via di mezzo. Riconosce che il vecchio Tibet aveva bisogno di riforme. Alcuni esuli continuano a volere l’indipendenza."
+    voce: diretta
+    motivi:
+      obiettivi: "Lingua, religione, ritorno."
+      timori: "Morire in esilio, un successore scelto da Pechino."
+      convinzioni: "La violenza ci distruggerebbe."
+    fonti: [dalailama]
+  - parte: "Tibetani in Tibet"
+    ruolo: vittima
+    sintesi: "Dissero ai poveri che ora comandavano loro. Poi portarono via l’orzo."
+    racconto: "Il decimo Panchen Lama, che era rimasto con Pechino, scrisse nel 1962 una petizione sulla fame e sui monasteri. Passò quasi dieci anni in prigione."
+    voce: diretta
+    motivi:
+      obiettivi: "Mangiare, pregare, insegnare la lingua ai figli."
+      timori: "L’interrogatorio, il collegio lontano."
+      convinzioni: "Il lama tornerà."
+    fonti: [panchen, ict]
+  - parte: "Combattenti del Kham"
+    ruolo: sconfitto
+    sintesi: "Avevamo i cavalli, loro gli aerei."
+    racconto: "Il movimento dei Quattro fiumi ricevette dalla CIA armi e addestramento, sempre pochi. Nel 1972 Washington si avvicinò a Pechino e li abbandonò."
+    voce: diretta
+    motivi:
+      obiettivi: "Cacciare i cinesi."
+      timori: "Essere usati."
+      convinzioni: "Si combatte per la fede."
+    fonti: [cia]
+  - parte: "Osservatori e studiosi"
+    ruolo: osservatore
+    sintesi: "Tutti e due raccontano un Tibet che non è mai esistito."
+    racconto: "Lo sostengono storici come Goldstein e Shakya, contro la leggenda del paradiso perduto e contro quella dell’inferno feudale."
+    voce: diretta
+    interessi: "Capire, con accesso agli archivi quasi impossibile."
+    fonti: [goldstein, shakya]
+intreccio: "La Cina, umiliata per un secolo dalle potenze, volle riprendere tutti i confini dell’impero. Non vide che ai tibetani appariva come una di quelle potenze. L’India e gli occidentali preferirono non irritarla."
+vociMancanti: "I tibetani cinesi per carriera e tibetani in casa, che nessuna parte ama citare. Le monache torturate a Drapchi. I nomadi spostati in villaggi di cemento."
+valutazione:
+  consenso:
+    - {testo: "Il Tibet fu incorporato con la forza e la sua religione duramente repressa.", fonti: [shakya, goldstein, panchen]}
+  contesi:
+    - {testo: "Quanti tibetani morirono. Il governo in esilio dice 1,2 milioni. Il ricercatore Patrick French, che ne esaminò gli archivi, trovò il conto inattendibile e propose forse 500.000.", fonti: [french, shakya]}
+    - {testo: "Se il Tibet fosse uno Stato indipendente. Lo era di fatto dal 1913. Nessuna potenza lo riconobbe formalmente.", fonti: [goldstein, giuristi]}
+    - {testo: "Se si possa parlare di genocidio. Una commissione di giuristi nel 1960 lo affermò per i religiosi come gruppo, senza prove per l’intero popolo.", fonti: [giuristi]}
+  miti:
+    - {mito: "Era un paradiso spirituale.", realta: "C’erano debiti ereditari, lotte tra monasteri e punizioni corporali.", fonti: [goldstein, libro1992]}
+    - {mito: "Tutti i tibetani erano schiavi.", realta: "La maggior parte erano contadini con obblighi verso un signore e molta autonomia nella vita quotidiana.", fonti: [goldstein, shakya]}
+certezza: {livello: conteso, motivazione: "I fatti militari sono chiari. Quasi ogni cifra è contestata e gli archivi cinesi sono chiusi."}
+conseguenze:
+  breve:
+    - {testo: "Circa 80.000 tibetani seguono il Dalai Lama in India.", fonti: [dalailama]}
+  lungo:
+    - {testo: "Nel 1995 la Cina fa sparire il bambino riconosciuto dal Dalai Lama come Panchen Lama e ne nomina un altro.", fonti: [ict]}
+    - {testo: "Nel 2023 esperti dell’ONU denunciano che circa un milione di bambini tibetani è separato dalle famiglie nei collegi. Pechino nega.", fonti: [onu2023]}
+lettura:
+  testo:
+    - "La servitù andava abolita. Lo dicevano anche dei tibetani, e il giovane Dalai Lama aveva cominciato. Un esercito che la abolisce e poi decide chi può pregare non ha liberato, ha cambiato chi comanda."
+    - "Il Panchen Lama scelse di fidarsi di Pechino e scrisse la verità ai capi che riteneva amici. È la fonte più preziosa, perché non veniva da un nemico. Mao la definì una freccia avvelenata."
+  fonti: [panchen, dalailama, libro1992, goldstein, shakya]
+collegati:
+  - {id: cina-1911, nota: "La caduta dell’impero e l’indipendenza di fatto."}
+  - {id: zungari, nota: "Le guerre con cui i Qing presero l’Asia interna."}
+  - {id: cina-1949, nota: "Il nuovo Stato che inviò l’esercito."}
+  - {id: buddha, nota: "L’origine della religione dei monasteri."}
+fonti:
+  - {id: accordo17, tipo: primaria, citazione: "Accordo in diciassette punti, 23 maggio 1951"}
+  - {id: dalailama, tipo: primaria, citazione: "Dalai Lama XIV, La mia terra e la mia gente, 1962, e proposta di Strasburgo, 15 giugno 1988"}
+  - {id: panchen, tipo: primaria, citazione: "Panchen Lama X, Petizione in 70.000 caratteri, 1962, resa nota nel 1996", nota: "Critica dall’interno del sistema."}
+  - {id: documentoplas, tipo: primaria, citazione: "Regione militare del Tibet, documento sulle operazioni 1959-1960, edito in Cina"}
+  - {id: hu, tipo: primaria, citazione: "Hu Yaobang, discorso di Lhasa, 29 maggio 1980"}
+  - {id: libro1992, tipo: primaria, citazione: "Consiglio di Stato cinese, Tibet: Its Ownership and Human Rights Situation, 1992", nota: "Posizione ufficiale cinese."}
+  - {id: cia, tipo: primaria, citazione: "Dipartimento di Stato americano, Foreign Relations of the United States 1964-1968, vol. XXX, sul programma tibetano"}
+  - {id: onu2023, tipo: primaria, citazione: "Relatori speciali dell’ONU, comunicato sui collegi tibetani, 6 febbraio 2023"}
+  - {id: ict, tipo: primaria, citazione: "International Campaign for Tibet, elenco delle autoimmolazioni e casi individuali", nota: "Organizzazione favorevole ai tibetani."}
+  - {id: hrw, tipo: secondaria, citazione: "Human Rights Watch, rapporti sui trasferimenti forzati in Tibet, 2013 e 2024"}
+  - {id: giuristi, tipo: secondaria, citazione: "Commissione internazionale dei giuristi, Tibet and the Chinese People’s Republic, 1960"}
+  - {id: goldstein, tipo: secondaria, citazione: "M. C. Goldstein, A History of Modern Tibet, 1989-2019"}
+  - {id: shakya, tipo: secondaria, citazione: "Tsering Shakya, The Dragon in the Land of Snows, 1999", nota: "Storico tibetano."}
+  - {id: french, tipo: secondaria, citazione: "P. French, Tibet, Tibet, 2003"}

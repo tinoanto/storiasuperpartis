@@ -140,6 +140,7 @@ collegati:
   - {id: boxer, nota: "Le stesse potenze alleate in Cina, quattordici anni prima."}
   - {id: libia-balcani, nota: "Le guerre locali che prepararono quella mondiale."}
   - {id: grande-guerra, nota: "Che cosa accadde dopo il 4 agosto."}
+  - {id: iran-1953, nota: "Il petrolio per cui si continuò a intervenire."}
 fonti:
   - {id: alleanza1894, tipo: primaria, citazione: "Convenzione militare franco-russa, 1892-1894"}
   - {id: intesa1904, tipo: primaria, citazione: "Accordi anglo-francesi, 8 aprile 1904, con articoli segreti sul Marocco, e trattato franco-tedesco, 4 novembre 1911"}

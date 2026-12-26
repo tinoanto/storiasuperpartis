@@ -1,0 +1,120 @@
+id: taiwan-madagascar
+titolo: "Le stragi di Taiwan e del Madagascar"
+inizio: 1947
+fine: 1948
+dataTesto: "1947-1948"
+periodoLocale: "Taiwan nazionalista, Madagascar francese"
+luoghi:
+  - {nome: "Taipei", lat: 25.03, lon: 121.57}
+  - {nome: "Keelung", lat: 25.13, lon: 121.74}
+  - {nome: "Moramanga", lat: -18.95, lon: 48.23}
+  - {nome: "Mananjary", lat: -21.23, lon: 48.34}
+aree: [asia-orientale, africa-subsahariana]
+temi: [colonialismo, diritti, guerre]
+inBreve: "Due isole lontanissime, lo stesso inverno. A Taiwan un’ispettrice picchia una venditrice di sigarette e la città insorge. In Madagascar contadini con le lance attaccano le caserme. Un governo cinese e uno francese, usciti vincitori dalla guerra contro il fascismo, rispondono con stragi. Per decenni parlarne è proibito in un paese, e scomodo nell’altro."
+antefatti:
+  - {quando: "1895-1945", testo: "Taiwan è colonia giapponese. Nel 1945 passa alla Cina nazionalista, accolta con feste. Arrivano corruzione, inflazione e disprezzo.", fonti: [kerr, academia], evento: corea-giappone}
+  - {quando: "1896-1946", testo: "La Francia conquista il Madagascar e impone lavoro forzato. Nel 1946 tre deputati malgasci chiedono l’indipendenza a Parigi.", fonti: [tronchon, fremigacci]}
+fatti:
+  - {testo: "Il 28 febbraio 1947, a Taipei, le guardie spararono sulla folla. Taiwanesi si vendicarono su civili arrivati dalla Cina.", fonti: [kerr, academia]}
+  - {testo: "Dall’8 marzo truppe sbarcate a Keelung uccisero migliaia di persone, tra cui medici, avvocati e studenti.", fonti: [kerr, peng]}
+  - {testo: "Un rapporto commissionato dal governo di Taiwan nel 1992 stimò tra 18.000 e 28.000 morti. Altri studi ne indicano di meno.", fonti: [academia]}
+  - {testo: "In Madagascar, il 29 marzo 1947, insorti uccisero coloni e malgasci fedeli alla Francia.", fonti: [tronchon, fremigacci]}
+  - {testo: "A Moramanga, il 6 maggio, i soldati mitragliarono prigionieri chiusi nei vagoni. Un aereo gettò ostaggi vivi sui villaggi.", fonti: [moramanga, tronchon]}
+  - {testo: "Lo stato maggiore francese indicò 89.000 morti. Lo storico Fremigacci calcola 30-40.000, un quarto uccisi, gli altri per fame e malattie nella foresta.", fonti: [tronchon, fremigacci]}
+potere:
+  rapporto: "Eserciti regolari contro civili e insorti quasi disarmati."
+  giustificazione: "Ribelli comunisti e giapponesizzati. Selvaggi sobillati da politici."
+  riscontro: "A Taiwan si chiedevano riforme e autonomia. In Madagascar i deputati accusati avevano invitato alla calma."
+  fonti: [peng, processo, kerr]
+bilancio:
+  vantaggio: "Il regime di Chiang Kai-shek, che vi si rifugiò nel 1949. I coloni francesi."
+  danno: "Le élite taiwanesi. I contadini malgasci dell’est."
+  prevale: "I due governi, per qualche decennio il primo, per tredici anni il secondo."
+  fonti: [academia, tronchon]
+prospettive:
+  - parte: "Taiwanesi"
+    ruolo: vittima
+    sintesi: "Se ne sono andati i cani, sono arrivati i maiali."
+    racconto: "Così si diceva dei giapponesi e dei nuovi venuti. Peng Ming-min ricordò il padre, mediatore, che tornò legato e disse di vergognarsi del proprio sangue cinese."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, leggi uguali."
+      timori: "La polizia di notte."
+      convinzioni: "Pensavamo fossero fratelli."
+    fonti: [peng, kerr]
+  - parte: "Governo nazionalista cinese"
+    ruolo: responsabile
+    sintesi: "Una rivolta di pochi traditori."
+    racconto: "Il governatore Chen Yi trattò finché arrivarono i rinforzi. Chiang li mandò e proibì in ritardo le vendette. Era in guerra con i comunisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, risorse per la guerra."
+      timori: "Perdere un’altra provincia."
+      convinzioni: "Cinquant’anni di Giappone li hanno guastati."
+    fonti: [academia]
+  - parte: "Insorti malgasci"
+    ruolo: vittima
+    sintesi: "Le pallottole diventeranno acqua."
+    racconto: "Alcuni guaritori lo promettevano, come in altre rivolte. Molti avevano combattuto per la Francia libera. Si nascosero nella foresta per più di un anno."
+    voce: diretta
+    motivi:
+      obiettivi: "Libertà, fine del lavoro forzato."
+      timori: "La fame."
+      convinzioni: "La terra è degli antenati."
+    fonti: [tronchon, raseta]
+  - parte: "Governo francese e coloni"
+    ruolo: responsabile
+    sintesi: "Il Madagascar è Francia."
+    racconto: "Il governo di Parigi comprendeva socialisti, e all’inizio anche comunisti. Il processo condannò a morte i deputati, poi graziati, usando un testimone fucilato alla vigilia."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere l’Unione francese."
+      timori: "Un contagio dall’Indocina."
+      convinzioni: "I malgasci sono ingannati."
+    fonti: [processo, moramanga]
+  - parte: "Testimoni scomodi"
+    ruolo: osservatore
+    sintesi: "Noi facciamo quello che rimproveriamo ai tedeschi."
+    racconto: "Lo scrisse Albert Camus nel maggio 1947 parlando dell’Algeria e del Madagascar. Il diplomatico americano George Kerr mandò rapporti da Taipei, che Washington mise da parte."
+    voce: diretta
+    interessi: "Che si sapesse."
+    fonti: [camus, kerr]
+intreccio: "Chi aveva appena vinto una guerra in nome della libertà non accettò che altri la prendessero alla lettera. La paura del comunismo coprì tutto. Gli alleati sapevano e tacquero."
+vociMancanti: "I civili continentali uccisi a Taiwan nei primi giorni. I malgasci morti di fame nella foresta, che nessuno contò. Le vedove sorvegliate per anni."
+valutazione:
+  consenso:
+    - {testo: "In entrambi i casi la repressione colpì in gran parte persone disarmate.", fonti: [academia, tronchon, moramanga]}
+  contesi:
+    - {testo: "Quanti morirono, nelle due isole.", fonti: [academia, tronchon, fremigacci]}
+    - {testo: "Chi preparò l’insurrezione malgascia. Alcuni indicano società segrete, altri anche provocazioni coloniali.", fonti: [fremigacci, tronchon]}
+  miti:
+    - {mito: "I deputati malgasci ordinarono la rivolta.", realta: "Il loro telegramma chiedeva calma. L’accusa lo presentò come un segnale in codice.", fonti: [processo, raseta]}
+certezza: {livello: medio, motivazione: "I fatti sono certi. Archivi militari chiusi a lungo e conteggi diversi rendono incerti i numeri."}
+conseguenze:
+  breve:
+    - {testo: "A Taiwan la legge marziale dura fino al 1987, con migliaia di fucilati nel Terrore bianco.", fonti: [academia]}
+  lungo:
+    - {testo: "Nel 1995 il presidente di Taiwan chiede scusa. Il 28 febbraio è festa nazionale.", fonti: [academia]}
+    - {testo: "Nel 2005 il presidente francese Chirac definisce inaccettabile la repressione malgascia.", fonti: [chirac]}
+lettura:
+  testo:
+    - "Le due storie non hanno niente in comune, tranne il modo. Un potere che arriva da lontano scambia una protesta per un complotto. Poi scrive nei rapporti che la popolazione è tornata tranquilla."
+    - "A Taiwan i figli delle vittime hanno potuto aprire archivi e discutere cifre. In Madagascar il conto lo hanno fatto soprattutto storici francesi, tra loro in disaccordo. Conta anche chi ha i mezzi per raccontare i propri morti."
+  fonti: [peng, kerr, raseta, camus, academia, tronchon]
+collegati:
+  - {id: cina-1911, nota: "Il governo nazionalista e la sua storia."}
+  - {id: indocina-1946, nota: "L’altra guerra dell’impero francese."}
+  - {id: maji-maji, nota: "Un’altra rivolta con la promessa dell’acqua."}
+  - {id: cina-1949, nota: "Perché il governo nazionalista si rifugiò a Taiwan."}
+fonti:
+  - {id: peng, tipo: primaria, citazione: "Peng Ming-min, A Taste of Freedom, 1972", nota: "Voce taiwanese."}
+  - {id: kerr, tipo: primaria, citazione: "G. H. Kerr, Formosa Betrayed, 1965, e dispacci del 1947", nota: "Viceconsole americano, vicino ai taiwanesi."}
+  - {id: moramanga, tipo: primaria, citazione: "Rapporti militari francesi e testimonianze sul treno di Moramanga, maggio 1947"}
+  - {id: processo, tipo: primaria, citazione: "Atti del processo di Tananarive, luglio-ottobre 1948"}
+  - {id: raseta, tipo: primaria, citazione: "Telegramma dei dirigenti del MDRM, 27 marzo 1947, e testimonianze di Joseph Raseta e Jacques Rabemananjara"}
+  - {id: camus, tipo: primaria, citazione: "Albert Camus, «La contagion», Combat, 10 maggio 1947"}
+  - {id: chirac, tipo: primaria, citazione: "Jacques Chirac, discorso ad Antananarivo, 21 luglio 2005"}
+  - {id: academia, tipo: secondaria, citazione: "Yuan esecutivo di Taiwan, rapporto di ricerca sull’incidente del 28 febbraio, 1992", nota: "Commissione di storici."}
+  - {id: tronchon, tipo: secondaria, citazione: "J. Tronchon, L’insurrection malgache de 1947, 1974"}
+  - {id: fremigacci, tipo: secondaria, citazione: "J. Fremigacci, studi sull’insurrezione malgascia, 1999-2007", nota: "Stima più bassa."}

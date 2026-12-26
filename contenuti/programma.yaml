@@ -214,19 +214,19 @@
     - indocina-1946
     - spartizione-india
     - palestina-1948
-    - {quando: "1947-1991", titolo: "La guerra fredda"}
-    - {quando: "1947", titolo: "Le stragi di Taiwan e del Madagascar"}
+    - guerra-fredda
+    - taiwan-madagascar
     - apartheid
     - dichiarazione-1948
-    - {quando: "1949", titolo: "La rivoluzione comunista in Cina"}
-    - {quando: "1950-1953", titolo: "La guerra di Corea"}
-    - {quando: "dal 1950", titolo: "La Cina in Tibet"}
-    - {quando: "1952-1960", titolo: "La rivolta dei mau mau"}
-    - {quando: "1953", titolo: "Il colpo di Stato in Iran"}
+    - cina-1949
+    - guerra-corea
+    - tibet-1950
+    - mau-mau
+    - iran-1953
     - diritti-civili
-    - {quando: "1954-1996", titolo: "Il colpo di Stato in Guatemala e il genocidio dei maya"}
-    - {quando: "1954-1962", titolo: "La guerra d’Algeria"}
-    - {quando: "1955-1975", titolo: "La guerra del Vietnam"}
+    - guatemala
+    - guerra-algeria
+    - vietnam
     - {quando: "1956", titolo: "Suez e l’Ungheria"}
     - {quando: "1957-1975", titolo: "Le indipendenze africane"}
     - {quando: "1957-1993", titolo: "L’integrazione europea"}

@@ -105,6 +105,9 @@ collegati:
   - {id: seconda-guerra, nota: "L’occupazione giapponese e la carestia."}
   - {id: indipendenza-usa, nota: "Il testo citato ad Hanoi nel 1945."}
   - {id: indonesia-1945, nota: "L’altra riconquista coloniale fallita."}
+  - {id: taiwan-madagascar, nota: "La repressione in Madagascar, negli stessi mesi."}
+  - {id: guerra-algeria, nota: "La guerra che seguì subito dopo."}
+  - {id: vietnam, nota: "La guerra americana che seguì."}
 fonti:
   - {id: dichiarazione45, tipo: primaria, citazione: "Ho Chi Minh, dichiarazione d’indipendenza, 2 settembre 1945, e lettere a Truman, 1945-1946"}
   - {id: giap, tipo: primaria, citazione: "Vo Nguyen Giap, Dien Bien Phu, 1964", nota: "Voce del vincitore."}

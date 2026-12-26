@@ -1,0 +1,124 @@
+id: cina-1949
+titolo: "La rivoluzione comunista in Cina"
+inizio: 1945
+fine: 1953
+dataTesto: "1949, guerra civile 1945-1949"
+periodoLocale: "Repubblica di Cina, Repubblica popolare"
+luoghi:
+  - {nome: "Yan’an", lat: 36.59, lon: 109.49}
+  - {nome: "Changchun", lat: 43.88, lon: 125.32}
+  - {nome: "Pechino", lat: 39.9, lon: 116.4}
+  - {nome: "Taipei", lat: 25.03, lon: 121.57}
+aree: [asia-orientale]
+temi: [guerre, diritti, economia]
+inBreve: "Un partito nato con una dozzina di delegati conquista il paese più popoloso del mondo. Vince perché dà la terra ai contadini, perché è disciplinato, e perché i rivali hanno rovinato moneta e fiducia. Per molte donne è la prima legge che le protegge. Per centinaia di migliaia di proprietari, o presunti tali, è la morte in una pubblica assemblea."
+antefatti:
+  - {quando: "1911-1927", testo: "Cade l’impero, i generali si dividono il paese. Nazionalisti e comunisti si alleano, poi i primi massacrano i secondi a Shanghai.", fonti: [mitter, dikotter], evento: cina-1911}
+  - {quando: "1934-1945", testo: "I comunisti si salvano con una lunga ritirata. Durante l’invasione giapponese crescono nelle campagne del nord. Con campagne interne eliminano i dissidenti.", fonti: [snow, mitter], evento: cina-nanchino}
+fatti:
+  - {testo: "Dal 1946 la guerra civile riprese, con armi americane da una parte e, in Manciuria, aiuti sovietici dall’altra.", fonti: [libro1949, westad2]}
+  - {testo: "Nel 1948 l’inflazione distrusse i risparmi delle città nazionaliste.", fonti: [libro1949]}
+  - {testo: "L’assedio comunista di Changchun, nel 1948, lasciò morire di fame almeno 150.000 civili.", fonti: [changchun, dikotter]}
+  - {testo: "Il 1° ottobre 1949 Mao proclamò la Repubblica popolare. Circa due milioni di persone fuggirono a Taiwan.", fonti: [mao, westad2]}
+  - {testo: "La riforma agraria divise la terra tra circa 300 milioni di contadini. Fu uccisa oltre un milione di persone, secondo molte stime.", fonti: [hinton, dikotter]}
+  - {testo: "La legge sul matrimonio del 1950 vietò matrimoni forzati, concubine e vendita di bambine.", fonti: [matrimonio]}
+potere:
+  rapporto: "All’inizio i nazionalisti erano più forti per uomini e mezzi. Dopo il 1949 un partito unico contro singoli accusati."
+  giustificazione: "Liberare i contadini. Salvare la Cina dal comunismo."
+  riscontro: "La miseria nelle campagne era reale. Nelle assemblee bastava essere indicati, e i dirigenti fissarono quote di esecuzioni."
+  fonti: [hinton, mao, dikotter]
+bilancio:
+  vantaggio: "I contadini poveri, per qualche anno. Il partito, a lungo. Molte donne."
+  danno: "Proprietari grandi e piccoli, ex funzionari, i civili di Changchun."
+  prevale: "Il partito comunista."
+  fonti: [westad2, matrimonio, dikotter]
+prospettive:
+  - parte: "Comunisti"
+    ruolo: vincitore
+    sintesi: "Una rivoluzione non è un pranzo di gala."
+    racconto: "Mao lo aveva scritto nel 1927 osservando i contadini insorti. Edgar Snow trovò a Yan’an uomini sobri e convinti. Chi criticava era rieducato."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere ai contadini guidati dal partito, una Cina forte."
+      timori: "L’intervento americano."
+      convinzioni: "Il popolo cinese si è alzato in piedi."
+    fonti: [mao, snow]
+  - parte: "Contadini"
+    ruolo: terzo
+    sintesi: "Per la prima volta gli parlai guardandolo in faccia."
+    racconto: "William Hinton, agronomo americano, seguì la distribuzione in un villaggio. Vide gioia, giustizia e linciaggi. Cinque anni dopo la terra tornò collettiva."
+    voce: diretta
+    motivi:
+      obiettivi: "Un campo proprio."
+      timori: "Che i padroni tornassero."
+      convinzioni: "Chi zappa deve mangiare."
+    fonti: [hinton]
+  - parte: "Nazionalisti"
+    ruolo: sconfitto
+    sintesi: "Abbiamo perso perché il governo era marcio."
+    racconto: "Chiang lo ammise nel diario. Accusò anche Washington. A Taiwan fece la riforma agraria che non aveva fatto in Cina, e una dittatura."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato moderno, riconquistare il continente."
+      timori: "Il tradimento, le spie."
+      convinzioni: "Torneremo."
+    fonti: [libro1949, chiang]
+  - parte: "Proprietari e accusati"
+    ruolo: vittima
+    sintesi: "Avevo quattro acri. Dissero che bastavano."
+    racconto: "Memorie di figli raccontano genitori picchiati davanti ai vicini. L’etichetta di classe si ereditava per decenni."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvarsi confessando."
+      timori: "L’assemblea nel cortile."
+      convinzioni: "Eravamo poco più ricchi degli altri."
+    fonti: [dikotter, changchun]
+  - parte: "Stati Uniti e Unione Sovietica"
+    ruolo: terzo
+    sintesi: "Il risultato era fuori dal controllo del governo degli Stati Uniti."
+    racconto: "Washington lo scrisse in un libro bianco nel 1949. Anche Stalin aveva consigliato prudenza a Mao. In America si cercò chi avesse perso la Cina."
+    voce: diretta
+    motivi:
+      obiettivi: "Un alleato in Asia."
+      timori: "Un gigante nell’altro campo."
+      convinzioni: "La Cina ci deve gratitudine."
+    fonti: [libro1949, westad2]
+intreccio: "L’invasione giapponese logorò lo Stato e salvò i comunisti dalla sconfitta. I nazionalisti governavano città senza pane. Il partito offrì terra subito, e chiese obbedienza dopo."
+vociMancanti: "I soldati contadini di entrambi gli eserciti, presi con la corda. I civili di Changchun, bloccati tra due linee. Le minoranze ai confini."
+valutazione:
+  consenso:
+    - {testo: "La vittoria comunista ebbe un vasto appoggio contadino, insieme a organizzazione militare ed errori dei rivali.", fonti: [westad2, hinton, libro1949]}
+  contesi:
+    - {testo: "Quanti furono uccisi nelle campagne del 1947-1952. Le stime vanno da 800.000 a diversi milioni.", fonti: [dikotter, westad2]}
+    - {testo: "Quanto contò la terra e quanto il nazionalismo contro i giapponesi.", fonti: [mitter, westad2]}
+  miti:
+    - {mito: "Gli Stati Uniti persero la Cina.", realta: "Nessun aiuto esterno poteva sostituire un governo screditato. Lo scrissero gli stessi diplomatici.", fonti: [libro1949]}
+certezza: {livello: alto, motivazione: "Le fonti sono molte. In Cina i dati sulle violenze sono difficili da consultare."}
+conseguenze:
+  breve:
+    - {testo: "La Cina entra nella guerra di Corea nel 1950.", fonti: [westad2]}
+  lungo:
+    - {testo: "Speranza di vita e alfabetizzazione crescono molto nei decenni successivi, tra carestia e persecuzioni.", fonti: [matrimonio, westad2]}
+    - {testo: "Taiwan e Pechino rivendicano ancora ognuna la propria storia, e la questione è aperta.", fonti: [westad2]}
+lettura:
+  testo:
+    - "Il contadino di Hinton aveva ragione a volere il campo. L’assemblea che glielo diede poteva anche uccidere il vicino per quattro acri. La giustizia arrivò insieme alla licenza di fare violenza, e la seconda durò più a lungo."
+    - "Chiang si chiese nel diario perché avesse perso, e non diede la colpa solo agli altri. Mao, che aveva vinto, smise di farsi domande. Nel giro di dieci anni il prezzo fu pagato nelle stesse campagne."
+  fonti: [hinton, mao, chiang, westad2, dikotter]
+collegati:
+  - {id: cina-1911, nota: "La repubblica che non riuscì a stabilirsi."}
+  - {id: cina-nanchino, nota: "L’invasione che cambiò gli equilibri."}
+  - {id: guerra-fredda, nota: "Lo scontro mondiale in cui la Cina entrò."}
+  - {id: guerra-corea, nota: "La prima guerra della Cina popolare."}
+  - {id: tibet-1950, nota: "La conquista che seguì la vittoria."}
+fonti:
+  - {id: mao, tipo: primaria, citazione: "Mao Zedong, Rapporto sull’inchiesta nello Hunan, 1927, e direttive sulla campagna contro i controrivoluzionari, 1951"}
+  - {id: snow, tipo: primaria, citazione: "Edgar Snow, Red Star Over China, 1937", nota: "Giornalista americano favorevole."}
+  - {id: hinton, tipo: primaria, citazione: "William Hinton, Fanshen, 1966", nota: "Testimone americano favorevole alla riforma."}
+  - {id: chiang, tipo: primaria, citazione: "Chiang Kai-shek, diari, 1948-1949, Hoover Institution"}
+  - {id: libro1949, tipo: primaria, citazione: "Dipartimento di Stato americano, The China White Paper, agosto 1949"}
+  - {id: matrimonio, tipo: primaria, citazione: "Repubblica popolare cinese, legge sul matrimonio, 1 maggio 1950"}
+  - {id: changchun, tipo: primaria, citazione: "Zhang Zhenglong, Neve bianca, sangue rosso, 1989", nota: "Ufficiale cinese, libro proibito in Cina."}
+  - {id: westad2, tipo: secondaria, citazione: "O. A. Westad, Decisive Encounters, 2003"}
+  - {id: mitter, tipo: secondaria, citazione: "R. Mitter, China’s War with Japan, 2013"}
+  - {id: dikotter, tipo: secondaria, citazione: "F. Dikötter, The Tragedy of Liberation, 2013", nota: "Lettura molto critica."}

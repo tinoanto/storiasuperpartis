@@ -1,0 +1,121 @@
+id: iran-1953
+titolo: "Il colpo di Stato in Iran"
+inizio: 1951
+fine: 1953
+dataTesto: "1951-1953"
+periodoLocale: "Iran imperiale"
+luoghi:
+  - {nome: "Teheran", lat: 35.69, lon: 51.39}
+  - {nome: "Abadan", lat: 30.34, lon: 48.3}
+aree: [vicino-oriente-nord-africa]
+temi: [economia, diritti, colonialismo]
+inBreve: "Un primo ministro eletto riprende il petrolio del suo paese, da cui la Gran Bretagna guadagna più dell’Iran. Londra blocca le navi. Poi convince Washington che dietro di lui ci sono i comunisti. In pochi giorni di agosto agenti stranieri, denaro, generali e una folla lo rovesciano. Lo scià torna, il petrolio riparte. Gli iraniani non lo dimenticheranno."
+antefatti:
+  - {quando: "1901-1908", testo: "Un inglese compra per poco i diritti sul petrolio. Nasce la compagnia anglo-persiana, poi in mano allo Stato britannico.", fonti: [abrahamian, elm]}
+  - {quando: "1906-1941", testo: "Una rivoluzione dà all’Iran una costituzione. Russia e Gran Bretagna si dividono il paese in zone. Nel 1941 lo occupano di nuovo.", fonti: [abrahamian], evento: cause-grande-guerra}
+fatti:
+  - {testo: "Nel 1950 la compagnia pagò al governo britannico più tasse di quanto versò all’Iran. Ad Abadan gli operai vivevano in baracche senza luce.", fonti: [elm, farmanfarmaian]}
+  - {testo: "Il 15 marzo 1951 il parlamento votò la nazionalizzazione. Mohammad Mossadeq diventò primo ministro.", fonti: [mossadeq, abrahamian]}
+  - {testo: "La Gran Bretagna organizzò un boicottaggio mondiale. La Corte internazionale dell’Aia si dichiarò incompetente, come chiedeva l’Iran.", fonti: [aia, elm]}
+  - {testo: "Nell’agosto 1953 Mossadeq sciolse il parlamento con un referendum a voto non segreto.", fonti: [abrahamian, gasiorowski]}
+  - {testo: "Un primo tentativo fallì il 15 agosto. Il 19 una folla in parte pagata e reparti dell’esercito presero la capitale. Morirono circa 200-300 persone.", fonti: [wilber, gasiorowski]}
+potere:
+  rapporto: "Due potenze e il cartello del petrolio contro un paese che viveva di quell’entrata."
+  giustificazione: "Fermare il comunismo."
+  riscontro: "Le carte della CIA mostrano che il partito comunista non era pronto a prendere il potere. Il primo interesse britannico era il contratto."
+  fonti: [wilber, elm, gasiorowski]
+bilancio:
+  vantaggio: "Le compagnie americane, con il 40 per cento del nuovo consorzio. Lo scià."
+  danno: "I democratici iraniani, poi gli oppositori torturati dalla polizia segreta."
+  prevale: "Stati Uniti, Gran Bretagna e scià, fino al 1979."
+  fonti: [elm, abrahamian, wilber]
+prospettive:
+  - parte: "Mossadeq e i nazionalisti"
+    ruolo: sconfitto
+    sintesi: "Il mio unico delitto è aver nazionalizzato il petrolio."
+    racconto: "Lo disse al processo. Aristocratico malato, riceveva gli ambasciatori a letto. Governò con poteri speciali e perse per strada parte degli alleati."
+    voce: diretta
+    motivi:
+      obiettivi: "Sovranità, legge costituzionale."
+      timori: "Diventare un altro protettorato."
+      convinzioni: "Il petrolio è nostro."
+    fonti: [mossadeq]
+  - parte: "Governo britannico e compagnia"
+    ruolo: responsabile
+    sintesi: "È un furto, e crea un precedente."
+    racconto: "Funzionari parlavano di iraniani incapaci. Il ministro Bevin aveva ammesso che senza quel petrolio il tenore di vita inglese non era raggiungibile."
+    voce: diretta
+    motivi:
+      obiettivi: "Riprendere Abadan."
+      timori: "Suez sarà il prossimo."
+      convinzioni: "I contratti si rispettano."
+    fonti: [elm, darbyshire]
+  - parte: "Stati Uniti"
+    ruolo: responsabile
+    sintesi: "Ecco come ci liberiamo di quel pazzo."
+    racconto: "La frase è attribuita al segretario di Stato Dulles da Kermit Roosevelt, che guidò l’operazione. Truman aveva cercato un accordo. Eisenhower scelse il golpe."
+    voce: diretta
+    motivi:
+      obiettivi: "Petrolio per gli alleati, un muro contro Mosca."
+      timori: "Un’altra Cina."
+      convinzioni: "Agiamo per il bene dell’Iran."
+    fonti: [wilber, roosevelt53]
+  - parte: "Scià, ulema e generali iraniani"
+    ruolo: vincitore
+    sintesi: "Devo il trono a Dio, al mio popolo, al mio esercito e a voi."
+    racconto: "Lo disse lo scià a Roosevelt. L’ayatollah Kashani, prima alleato di Mossadeq, lo aveva abbandonato. Molti iraniani temevano davvero il caos."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere, ordine, religione."
+      timori: "La repubblica, i comunisti."
+      convinzioni: "Mossadeq ci porta alla rovina."
+    fonti: [roosevelt53, abrahamian]
+  - parte: "Comunisti e operai"
+    ruolo: terzo
+    sintesi: "Aspettammo l’ordine, e non arrivò."
+    racconto: "Il Tudeh aveva scioperato ad Abadan e attaccato a lungo Mossadeq. Il 19 agosto rimase fermo. Migliaia di militanti furono arrestati."
+    voce: altrui
+    motivi:
+      obiettivi: "Case, salari, rivoluzione."
+      timori: "La polizia."
+      convinzioni: "Il petrolio lo tiriamo fuori noi."
+    fonti: [farmanfarmaian, abrahamian]
+intreccio: "Una lite su una divisione degli utili divenne un caso di sicurezza mondiale perché così conveniva raccontarla. Mossadeq rifiutò compromessi e perse amici. L’intervento straniero trasformò una crisi interna in una ferita nazionale."
+vociMancanti: "Le famiglie degli operai di Abadan. Gli iraniani uccisi quel giorno, da una parte e dall’altra. Le donne del Fronte nazionale."
+valutazione:
+  consenso:
+    - {testo: "Stati Uniti e Gran Bretagna organizzarono e finanziarono il colpo di Stato. La CIA lo ha riconosciuto nel 2013.", fonti: [wilber, cia2013, gasiorowski]}
+  contesi:
+    - {testo: "Quanto contò la parte iraniana. Alcuni, come Bayandor, danno il peso maggiore al clero e all’esercito. Altri ritengono che senza la CIA non sarebbe accaduto.", fonti: [bayandor, gasiorowski]}
+  miti:
+    - {mito: "Mossadeq era comunista.", realta: "Era un liberale nazionalista, inviso anche al partito comunista.", fonti: [abrahamian, wilber]}
+    - {mito: "Fu solo opera di quattro agenti americani.", realta: "Il racconto di Roosevelt è gonfiato. Parteciparono molti iraniani.", fonti: [roosevelt53, bayandor]}
+certezza: {livello: alto, motivazione: "La storia interna della CIA, uscita nel 2000, e i documenti pubblicati nel 2017 confermano i fatti. Molte carte britanniche sono ancora chiuse."}
+conseguenze:
+  breve:
+    - {testo: "Lo stesso metodo è usato l’anno dopo in Guatemala.", fonti: [wilber]}
+  lungo:
+    - {testo: "Lo scià governa con la polizia segreta. Nel 1979 i rivoluzionari occupano l’ambasciata americana ricordando il 1953.", fonti: [abrahamian]}
+    - {testo: "Nel 2000 la segretaria di Stato Albright ammette il ruolo degli Stati Uniti.", fonti: [cia2013]}
+lettura:
+  testo:
+    - "Londra portò l’Iran davanti a un tribunale internazionale, e il tribunale si dichiarò incompetente. Allora si passò ad altro. La legge valeva finché poteva dare ragione al più forte."
+    - "Mossadeq fece errori politici seri, e gli iraniani avrebbero potuto giudicarlo loro. Fu tolta loro la possibilità di farlo. Venticinque anni dopo scelsero chi prometteva di non trattare più con nessuno."
+  fonti: [mossadeq, wilber, elm, abrahamian]
+collegati:
+  - {id: cause-grande-guerra, nota: "Il petrolio persiano prima del 1914."}
+  - {id: guerra-fredda, nota: "La paura usata per convincere Washington."}
+  - {id: safavidi, nota: "La storia lunga dello Stato persiano."}
+  - {id: guatemala, nota: "Lo stesso metodo, un anno dopo."}
+fonti:
+  - {id: mossadeq, tipo: primaria, citazione: "Mohammad Mossadeq, arringa al processo, novembre-dicembre 1953, e memorie"}
+  - {id: wilber, tipo: primaria, citazione: "CIA, D. N. Wilber, Overthrow of Premier Mossadeq, 1954, resa nota nel 2000", nota: "Storia interna dei responsabili."}
+  - {id: cia2013, tipo: primaria, citazione: "CIA, documenti declassificati, 19 agosto 2013, e discorso di M. Albright, 17 marzo 2000"}
+  - {id: roosevelt53, tipo: primaria, citazione: "Kermit Roosevelt, Countercoup, 1979", nota: "Racconto del protagonista, poco affidabile nei dettagli."}
+  - {id: darbyshire, tipo: primaria, citazione: "Norman Darbyshire, agente MI6, intervista, 1985, edita nel 2020"}
+  - {id: aia, tipo: primaria, citazione: "Corte internazionale di giustizia, Anglo-Iranian Oil Co., sentenza, 22 luglio 1952"}
+  - {id: farmanfarmaian, tipo: primaria, citazione: "Manucher Farmanfarmaian, Blood and Oil, 1997", nota: "Dirigente iraniano del petrolio."}
+  - {id: elm, tipo: secondaria, citazione: "M. Elm, Oil, Power, and Principle, 1992"}
+  - {id: abrahamian, tipo: secondaria, citazione: "E. Abrahamian, The Coup, 2013"}
+  - {id: gasiorowski, tipo: secondaria, citazione: "M. J. Gasiorowski, M. Byrne, Mohammad Mosaddeq and the 1953 Coup in Iran, 2004"}
+  - {id: bayandor, tipo: secondaria, citazione: "D. Bayandor, Iran and the CIA, 2010", nota: "Riduce il ruolo americano."}
