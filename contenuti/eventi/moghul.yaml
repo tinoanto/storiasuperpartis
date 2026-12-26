@@ -108,6 +108,7 @@ collegati:
   - {id: safavidi, nota: "L’impero vicino, che aiutò Babur e suo figlio."}
   - {id: spartizione-india, nota: "La divisione tra indù e musulmani nel 1947."}
   - {id: bengala-1770, nota: "La Compagnia che prese il posto dell’impero."}
+  - {id: rivolta-1857, nota: "La fine dell’ultimo imperatore."}
 fonti:
   - {id: baburnama, tipo: primaria, citazione: "Babur, Baburnama, circa 1530", nota: "Autobiografia del conquistatore."}
   - {id: abulfazl, tipo: primaria, citazione: "Abu’l Fazl, Akbarnama, circa 1596", nota: "Storia ufficiale, ammette la strage di Chittor."}

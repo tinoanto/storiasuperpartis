@@ -1,0 +1,120 @@
+id: maori
+titolo: "Le guerre per la terra dei maori"
+inizio: 1845
+fine: 1872
+dataTesto: "1845-1872"
+periodoLocale: "Aotearoa / Nuova Zelanda"
+luoghi:
+  - {nome: "Waitangi", lat: -35.27, lon: 174.08}
+  - {nome: "Rangiriri (Waikato)", lat: -37.43, lon: 175.13}
+  - {nome: "Gate Pa (Tauranga)", lat: -37.71, lon: 176.14}
+  - {nome: "Parihaka", lat: -39.29, lon: 173.84}
+aree: [oceania]
+temi: [guerre, colonialismo, diritti]
+inBreve: "Un trattato in due lingue dice due cose diverse. In inglese i maori cedono la sovranità, in maori concedono un governo e tengono la propria autorità. Vent’anni dopo i coloni sono più numerosi e vogliono la terra. La guerra porta alla confisca di oltre un milione di ettari, anche a chi non aveva combattuto."
+antefatti:
+  - {quando: "1807-1840", testo: "I fucili portati dai mercanti trasformano le guerre tra tribù. Muoiono forse 20.000 maori. Alcuni conquistano e riducono in schiavitù altri, come i moriori delle isole Chatham.", fonti: [belich, king], evento: cook-pacifico}
+  - {quando: "1840", testo: "Oltre 500 capi firmano il trattato di Waitangi, quasi tutti nella versione in lingua maori.", fonti: [trattato, orange]}
+fatti:
+  - {testo: "Nel 1845 Hōne Heke, primo firmatario, abbatté più volte il pennone con la bandiera britannica.", fonti: [orange, belich]}
+  - {testo: "Nel 1858 varie tribù elessero un re maori, per fermare le vendite di terra.", fonti: [kingitanga]}
+  - {testo: "Nel luglio 1863 le truppe britanniche invasero il Waikato. A Rangiaowhia attaccarono un villaggio dove stavano donne, anziani e bambini.", fonti: [tribunale, belich]}
+  - {testo: "Contro 18.000 soldati britannici e coloniali combatterono al massimo poche migliaia di maori. A Gate Pa, nel 1864, li sconfissero dalle trincee.", fonti: [belich]}
+  - {testo: "La legge del 1863 permise di confiscare oltre un milione di ettari. I morti furono circa 3.000, in gran parte maori.", fonti: [confische, belich]}
+potere:
+  rapporto: "Un impero mondiale contro tribù di agricoltori che a volte combatterono tra loro."
+  giustificazione: "Reprimere una ribellione alla regina."
+  riscontro: "Il re maori non aveva attaccato Auckland. La legge di confisca fu scritta mentre l’invasione cominciava. Un tribunale neozelandese l’ha definita un’ingiustizia."
+  fonti: [confische, tribunale, belich]
+bilancio:
+  vantaggio: "I coloni, le banche e gli speculatori di Auckland."
+  danno: "Le tribù del Waikato, di Taranaki e della Baia dell’Abbondanza. I moriori, prima."
+  prevale: "Il governo coloniale, senza una vittoria militare completa."
+  fonti: [tribunale, king]
+prospettive:
+  - parte: "Il movimento del re maori"
+    ruolo: sconfitto
+    sintesi: "Io ho la mia terra, voi la vostra, e sopra entrambi c’è Dio."
+    racconto: "Wiremu Tamihana, detto il creatore del re, scrisse decine di lettere per spiegare che un re maori e una regina inglese potevano convivere. Rewi Maniapoto, circondato a Ōrākau, rispose che avrebbe combattuto per sempre."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare terra e leggi proprie."
+      timori: "Che ogni vendita ne tirasse un’altra."
+      convinzioni: "La terra è un antenato, non una merce."
+    fonti: [kingitanga]
+  - parte: "Coloni e governo"
+    ruolo: vincitore
+    sintesi: "La terra incolta è sprecata nelle loro mani."
+    racconto: "Il governatore Grey parlava maori e raccoglieva leggende. Preparò la strada militare verso il Waikato e disse a Londra che Auckland stava per essere assalita."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra per nuovi immigrati."
+      timori: "Un attacco, reale o immaginato."
+      convinzioni: "Una sola legge, la nostra."
+    fonti: [grey, belich]
+  - parte: "Maori alleati della Corona"
+    ruolo: terzo
+    sintesi: "Combatto i miei nemici, non per voi."
+    racconto: "Tribù come gli Arawa e molti Ngāti Porou combatterono con i britannici per rivalità antiche, per il cristianesimo o per proteggere la propria terra. Parte di quella terra andò persa lo stesso."
+    voce: altrui
+    motivi:
+      obiettivi: "Sicurezza, prestigio."
+      timori: "Nuove religioni guerriere."
+      convinzioni: "Un’alleanza va onorata da entrambi."
+    fonti: [belich, king]
+  - parte: "Te Whiti e Parihaka"
+    ruolo: vittima
+    sintesi: "Le mie armi sono gli occhi, la bocca e il cuore."
+    racconto: "A Parihaka i maori piantavano campi e ricostruivano recinti sulle terre confiscate senza combattere. Il 5 novembre 1881 entrarono 1.600 soldati. I bambini offrirono pane e canti. Il villaggio fu distrutto e gli uomini incarcerati senza processo."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere la terra senza uccidere."
+      timori: "La violenza, anche la propria."
+      convinzioni: "La pace è più forte."
+    fonti: [parihaka]
+  - parte: "Un soldato britannico"
+    ruolo: osservatore
+    sintesi: "Non vale la pena di uccidere uomini così coraggiosi per qualche fattoria."
+    racconto: "Molti ufficiali, compreso il generale Cameron, si convinsero di combattere per l’avidità dei coloni. Cameron si dimise nel 1865."
+    voce: diretta
+    interessi: "Finire una guerra di cui non vedeva più la ragione."
+    lente: "Il tono del titolo riassume le sue lettere, non le cita."
+    fonti: [cameron, belich]
+intreccio: "Il trattato fu tradotto in fretta e ognuno credette a ciò che aveva letto. Finché i maori erano la maggioranza contava la loro versione. Dopo il 1860 contò quella inglese."
+vociMancanti: "Le famiglie di Rangiaowhia, la cui storia è stata negata a lungo. I moriori, pacifici per legge antica, quasi sterminati nel 1835 da maori venuti da fuori. Le donne che combatterono a Ōrākau."
+valutazione:
+  consenso:
+    - {testo: "La guerra del Waikato fu un’invasione per il controllo della terra.", fonti: [belich, tribunale]}
+  contesi:
+    - {testo: "Che cosa cedettero i firmatari del 1840. Nel 2014 il tribunale di Waitangi ha concluso, per le tribù del nord, che non cedettero la sovranità.", fonti: [tribunale, orange]}
+    - {testo: "Che cosa accadde esattamente a Rangiaowhia, e quanti morirono bruciati.", fonti: [belich, tribunale]}
+  miti:
+    - {mito: "Il trattato di Waitangi diede ai maori uguali diritti.", realta: "Li promise. Le confische e i tribunali fondiari fecero il contrario.", fonti: [orange, confische]}
+certezza: {livello: alto, motivazione: "Fonti maori scritte e fonti coloniali si confrontano bene. Discussi alcuni episodi."}
+conseguenze:
+  breve:
+    - {testo: "Un tribunale fondiario spezza la proprietà comune, e la terra passa di mano ancora più in fretta.", fonti: [orange]}
+  lungo:
+    - {testo: "I maori scendono a circa 42.000 nel 1896, poi risalgono. Oggi sono quasi 900.000.", fonti: [king]}
+    - {testo: "Dal 1975 un tribunale esamina le violazioni. Nel 1995 la regina firma le scuse al Waikato.", fonti: [scuse]}
+lettura:
+  testo:
+    - "Tamihana propose due autorità sotto lo stesso cielo. Fu presa per ribellione. Centotrent’anni dopo lo Stato chiese scusa a quelli che l’avevano sostenuta."
+    - "Anche i moriori avevano una legge: non uccidere. La mantennero davanti a invasori maori, e furono uccisi o ridotti in schiavitù. Chi subisce un’ingiustizia può averne commessa un’altra. Vanno scritte tutte e due."
+  fonti: [kingitanga, trattato, tribunale, king]
+collegati:
+  - {id: cook-pacifico, nota: "Il primo sbarco del 1769."}
+  - {id: polinesia, nota: "L’arrivo degli antenati dei maori."}
+  - {id: australia-1788, nota: "La colonia vicina, senza alcun trattato."}
+fonti:
+  - {id: trattato, tipo: primaria, citazione: "Trattato di Waitangi, testi maori e inglese, 6 febbraio 1840"}
+  - {id: kingitanga, tipo: primaria, citazione: "Wiremu Tamihana, lettere al governo, 1861-1865", nota: "Voce maori."}
+  - {id: grey, tipo: primaria, citazione: "George Grey, dispacci a Londra, 1861-1864"}
+  - {id: confische, tipo: primaria, citazione: "New Zealand Settlements Act, dicembre 1863"}
+  - {id: cameron, tipo: primaria, citazione: "Duncan Cameron, corrispondenza con Grey, 1865"}
+  - {id: parihaka, tipo: primaria, citazione: "Discorsi di Te Whiti-o-Rongomai e cronache dei giornalisti presenti a Parihaka, 1881"}
+  - {id: scuse, tipo: primaria, citazione: "Waikato Raupatu Claims Settlement Act, 3 novembre 1995"}
+  - {id: tribunale, tipo: primaria, citazione: "Tribunale di Waitangi, rapporti su Taranaki, 1996, sul nord (He Whakaputanga me te Tiriti), 2014, e su Te Rohe Pōtae, 2018", nota: "Commissione permanente dello Stato, con giudici maori e non."}
+  - {id: belich, tipo: secondaria, citazione: "J. Belich, The New Zealand Wars, 1986"}
+  - {id: orange, tipo: secondaria, citazione: "C. Orange, The Treaty of Waitangi, 1987"}
+  - {id: king, tipo: secondaria, citazione: "M. King, The Penguin History of New Zealand, 2003; Moriori, 1989"}

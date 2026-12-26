@@ -102,6 +102,7 @@ collegati:
   - {id: tasmania, nota: "Che cosa seguì in un’isola vicina."}
   - {id: vaiolo, nota: "Le epidemie portate dalle navi."}
   - {id: australia-1788, nota: "L’arrivo dei coloni diciotto anni dopo."}
+  - {id: maori, nota: "Le conseguenze in Aotearoa."}
 fonti:
   - {id: cook, tipo: primaria, citazione: "James Cook, diari dei tre viaggi, 1768-1779"}
   - {id: istruzioni, tipo: primaria, citazione: "Ammiragliato britannico, istruzioni segrete a Cook, 30 luglio 1768"}

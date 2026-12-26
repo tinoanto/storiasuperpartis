@@ -107,6 +107,7 @@ collegati:
   - {id: indipendenza-usa, nota: "La nascita dello Stato che firmò i trattati."}
   - {id: little-bighorn, nota: "L’espansione arriva alle pianure."}
   - {id: acadiani, nota: "Un’altra deportazione nel continente."}
+  - {id: california, nota: "La violenza contro i nativi arriva al Pacifico."}
 fonti:
   - {id: legge1830, tipo: primaria, citazione: "Indian Removal Act, 28 maggio 1830"}
   - {id: jackson, tipo: primaria, citazione: "Andrew Jackson, messaggio al Congresso, 6 dicembre 1830"}

@@ -1,0 +1,106 @@
+id: california
+titolo: "Lo sterminio dei nativi della California"
+inizio: 1846
+fine: 1873
+dataTesto: "1846-1873"
+periodoLocale: "California statunitense"
+luoghi:
+  - {nome: "Sacramento", lat: 38.58, lon: -121.49}
+  - {nome: "Clear Lake (Bloody Island)", lat: 39.15, lon: -122.89}
+  - {nome: "San Diego", lat: 32.72, lon: -117.16}
+aree: [nord-america]
+temi: [colonialismo, economia, diritti]
+inBreve: "Si trova l’oro, e in vent’anni la popolazione nativa della California passa da circa 150.000 a 30.000 persone. Fame, malattie, schiavitù, e migliaia di omicidi pagati dallo Stato. Il primo governatore lo dice in un discorso ufficiale: la guerra di sterminio continuerà finché la razza indiana non sarà estinta."
+antefatti:
+  - {quando: "1769-1834", testo: "Le missioni spagnole riuniscono a forza i popoli della costa. La popolazione scende da circa 300.000 a 150.000, soprattutto per malattie.", fonti: [madley, lindsay]}
+  - {quando: "1846-1848", testo: "Gli Stati Uniti tolgono al Messico metà del suo territorio con una guerra. Nel gennaio 1848 si trova l’oro.", fonti: [madley]}
+fatti:
+  - {testo: "Nel 1850 una legge permise di prendere bambini nativi come apprendisti e di vendere all’asta il lavoro dei vagabondi. Fu usata per la schiavitù di migliaia di persone.", fonti: [legge1850]}
+  - {testo: "Il 15 maggio 1850 l’esercito uccise tra 60 e oltre 200 pomo, soprattutto donne e bambini, su un’isola di Clear Lake.", fonti: [lyon, benson]}
+  - {testo: "Lo Stato pagò spedizioni di volontari per circa un milione e mezzo di dollari. Washington ne rimborsò gran parte.", fonti: [spese, madley]}
+  - {testo: "Benjamin Madley ha contato tra 9.492 e 16.094 nativi uccisi in modo documentato dal 1846 al 1873, probabilmente di più.", fonti: [madley]}
+  - {testo: "Diciotto trattati che riservavano terre furono respinti in segreto dal Senato nel 1852. I popoli lo seppero mezzo secolo dopo.", fonti: [trattati]}
+potere:
+  rapporto: "Centinaia di migliaia di cercatori armati, più Stato ed esercito, contro villaggi di poche decine di persone."
+  giustificazione: "Punire furti di bestiame. Un destino inevitabile."
+  riscontro: "Chi aveva perso caccia e raccolta uccideva bestiame per fame. Per un cavallo rubato si distruggevano villaggi scelti a caso."
+  fonti: [burnett, spese, madley]
+bilancio:
+  vantaggio: "Cercatori, allevatori, volontari pagati, chi vendeva bambini."
+  danno: "I popoli nativi, con ogni comunità ridotta di quattro quinti in media."
+  prevale: "Lo Stato della California."
+  fonti: [madley, legge1850]
+prospettive:
+  - parte: "Autorità e volontari"
+    ruolo: responsabile
+    sintesi: "Una guerra di sterminio continuerà finché la razza indiana non sarà estinta."
+    racconto: "Così il governatore Peter Burnett il 6 gennaio 1851. Aggiunse che lo si attendeva con doloroso rammarico. I giornali davano i conti degli scalpi."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra e oro, sicurezza dei coloni."
+      timori: "Attacchi, che costarono la vita a centinaia di coloni."
+      convinzioni: "È il destino delle razze."
+    fonti: [burnett, spese]
+  - parte: "Popoli nativi"
+    ruolo: vittima
+    sintesi: "Una donna alzò le mani con il bambino, e non servì."
+    racconto: "William Ralganal Benson, pomo, raccolse i ricordi dei sopravvissuti di Clear Lake. Spiega anche l’inizio: due coloni tenevano schiava la comunità, frustavano e affamavano, e furono uccisi."
+    voce: diretta
+    motivi:
+      obiettivi: "Mangiare, nascondere i bambini."
+      timori: "Il rapimento dei figli."
+      convinzioni: "Il mondo va tenuto in equilibrio."
+    fonti: [benson]
+  - parte: "Coloni contrari"
+    ruolo: osservatore
+    sintesi: "Il sangue di centinaia di indiani grida contro di noi."
+    racconto: "Alcuni ufficiali, giornalisti e agenti denunciarono stragi. Il giovane Bret Harte scrisse del massacro di Wiyot del 1860 e dovette lasciare la città."
+    voce: diretta
+    interessi: "Far rispettare la legge. Quasi nessuno fu mai processato."
+    fonti: [harte]
+  - parte: "Stato e discendenti oggi"
+    ruolo: osservatore
+    sintesi: "Si chiama genocidio. Così va scritto nei libri di storia."
+    racconto: "Lo disse il governatore Newsom nel 2019, chiedendo scusa a nome dello Stato. Sono oltre cento le comunità riconosciute."
+    voce: diretta
+    interessi: "Verità, terra, lingue da salvare."
+    fonti: [newsom]
+intreccio: "L’oro portò in un anno più persone di quante il paese potesse nutrire. Le querce furono abbattute e i fiumi del salmone riempiti di fango. La fame produsse furti, i furti spedizioni. La legge aveva già tolto ai nativi il diritto di testimoniare contro un bianco."
+vociMancanti: "I popoli di cui resta un nome in un elenco. I bambini venduti a San Francisco, con un cognome nuovo. Molte stragi furono raccontate solo dagli assassini."
+valutazione:
+  consenso:
+    - {testo: "La popolazione nativa crollò di circa l’80 per cento, anche per violenza sostenuta dallo Stato.", fonti: [madley, lindsay]}
+  contesi:
+    - {testo: "Quanti morirono per violenza diretta e quanti per malattia e fame.", fonti: [madley, anderson]}
+    - {testo: "Se fu genocidio. Madley, Lindsay e altri lo sostengono con ampie prove. Gary Clayton Anderson parla di pulizia etnica e crimini, e non di genocidio.", fonti: [madley, anderson]}
+  miti:
+    - {mito: "I nativi sparirono solo per le malattie.", realta: "Contarono moltissimo. I documenti di spesa delle spedizioni provano però omicidi organizzati.", fonti: [spese, madley]}
+certezza: {livello: alto, motivazione: "Leggi, bilanci, giornali e testimonianze native sono concordi. I totali restano minimi accertati."}
+conseguenze:
+  breve:
+    - {testo: "I sopravvissuti lavorano nelle fattorie costruite sulle loro terre.", fonti: [madley]}
+  lungo:
+    - {testo: "Nel 1911 esce dai boschi Ishi, ultimo degli yahi. Vive in un museo fino alla morte.", fonti: [lindsay]}
+    - {testo: "Alcune terre sono restituite. L’isola dei Wiyot è tornata al suo popolo nel 2019.", fonti: [newsom]}
+lettura:
+  testo:
+    - "Non fu un segreto. Fu discusso in parlamento, messo a bilancio e rimborsato. Poi fu dimenticato per un secolo, e ci volle uno storico con molta pazienza per rifare la somma."
+    - "Il governatore del 1851 disse che gli dispiaceva. La parola inevitabile ricorre in molti di questi discorsi. Di solito la pronuncia chi sta firmando l’ordine."
+  fonti: [burnett, spese, benson, madley]
+collegati:
+  - {id: sentiero-lacrime, nota: "La deportazione dei popoli del Sud."}
+  - {id: little-bighorn, nota: "La guerra per le pianure, negli stessi anni."}
+  - {id: tasmania, nota: "Uno sterminio coloniale simile."}
+  - {id: herero-nama, nota: "Un altro genocidio in una colonia."}
+fonti:
+  - {id: burnett, tipo: primaria, citazione: "Peter H. Burnett, messaggio annuale al parlamento della California, 6 gennaio 1851", nota: "Ammissione del responsabile."}
+  - {id: legge1850, tipo: primaria, citazione: "California, Act for the Government and Protection of Indians, 22 aprile 1850"}
+  - {id: spese, tipo: primaria, citazione: "Stato della California, conti delle spedizioni contro gli indiani, 1850-1861"}
+  - {id: lyon, tipo: primaria, citazione: "Nathaniel Lyon, rapporto su Clear Lake, 22 maggio 1850"}
+  - {id: benson, tipo: primaria, citazione: "William Ralganal Benson, racconto della strage di Clear Lake, edito 1932", nota: "Voce pomo."}
+  - {id: harte, tipo: primaria, citazione: "Bret Harte, The Northern Californian, 29 febbraio 1860"}
+  - {id: trattati, tipo: primaria, citazione: "I diciotto trattati della California, 1851-1852, resi pubblici nel 1905"}
+  - {id: newsom, tipo: primaria, citazione: "Stato della California, Executive Order N-15-19, 18 giugno 2019"}
+  - {id: madley, tipo: secondaria, citazione: "B. Madley, An American Genocide, 2016"}
+  - {id: lindsay, tipo: secondaria, citazione: "B. C. Lindsay, Murder State, 2012"}
+  - {id: anderson, tipo: secondaria, citazione: "G. C. Anderson, Ethnic Cleansing and the Indian, 2014"}

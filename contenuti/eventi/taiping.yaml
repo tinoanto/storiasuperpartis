@@ -1,0 +1,113 @@
+id: taiping
+titolo: "La rivolta dei Taiping"
+inizio: 1850
+fine: 1864
+dataTesto: "1850-1864"
+periodoLocale: "Cina dei Qing"
+luoghi:
+  - {nome: "Jintian (Guangxi)", lat: 23.5, lon: 110.1}
+  - {nome: "Nanchino", lat: 32.06, lon: 118.8}
+  - {nome: "Shanghai", lat: 31.23, lon: 121.47}
+  - {nome: "Anqing", lat: 30.54, lon: 117.05}
+aree: [asia-orientale]
+temi: [guerre, religioni, economia]
+inBreve: "Un maestro bocciato quattro volte agli esami sogna di essere il fratello minore di Gesù. Promette terra divisa in parti uguali e la fine dei manciù. Conquista un terzo della Cina. Per abbatterlo occorrono quattordici anni, eserciti privati e cannoni inglesi. È la guerra civile più sanguinosa della storia, e in Europa quasi nessuno la conosce."
+antefatti:
+  - {quando: "1839-1842", testo: "La Gran Bretagna sconfigge la Cina per vendere oppio. Tasse e prezzi dell’argento schiacciano i contadini, i trasportatori perdono il lavoro.", fonti: [platt, spence], evento: guerra-oppio}
+  - {quando: "1837-1850", testo: "Hong Xiuquan, di famiglia hakka, legge un opuscolo missionario. Le sue comunità nel Guangxi raccolgono poveri e minoranze.", fonti: [hongrengan, spence]}
+fatti:
+  - {testo: "Nel gennaio 1851 proclamò il Regno celeste della grande pace. Nel marzo 1853 prese Nanchino e ne fece la capitale. I manciù della città furono sterminati.", fonti: [spence, decreti]}
+  - {testo: "Le regole prevedevano terra a tutti, donne comprese, divieto di oppio, piedi fasciati e prostituzione. I capi vivevano però in palazzi con molte concubine.", fonti: [terre, lixiucheng]}
+  - {testo: "Nel 1856 i re Taiping si massacrarono tra loro, con migliaia di morti.", fonti: [lixiucheng, spence]}
+  - {testo: "Zeng Guofan formò un esercito provinciale. Dal 1860 britannici e francesi, che nello stesso tempo combattevano i Qing e bruciavano il Palazzo d’Estate, li aiutarono a difendere Shanghai.", fonti: [zeng, platt]}
+  - {testo: "Nanchino cadde il 19 luglio 1864. I morti in tutto si stimano in 20-30 milioni, soprattutto di fame e malattie. Nessuno poté contarli.", fonti: [zhao, platt, meyerfong]}
+potere:
+  rapporto: "Due poteri armati che si contendevano le stesse campagne. Entrambi prendevano uomini e grano."
+  giustificazione: "I Taiping: cacciare i demoni e instaurare il cielo in terra. I Qing: difendere la civiltà di Confucio."
+  riscontro: "I contadini furono uccisi dagli uni perché avevano la treccia e dagli altri perché non l’avevano."
+  fonti: [meyerfong, decreti, zeng]
+bilancio:
+  vantaggio: "I generali cinesi delle province. Le potenze europee, che ottennero porti e dogane."
+  danno: "La popolazione della valle dello Yangzi."
+  prevale: "I Qing, indeboliti, per altri cinquant’anni."
+  fonti: [platt, meyerfong, zeng]
+prospettive:
+  - parte: "Taiping"
+    ruolo: sconfitto
+    sintesi: "Ci sarà terra per tutti, cibo per tutti, vestiti per tutti."
+    racconto: "La legge agraria fu applicata poco. Hong Rengan, cugino del re, propose ferrovie, banche e giornali. Li Xiucheng, contadino divenuto generale, scrisse una lunga confessione prima dell’esecuzione, con critiche al suo sovrano."
+    voce: diretta
+    motivi:
+      obiettivi: "Una Cina senza manciù né oppio."
+      timori: "I demoni, e poi i propri compagni."
+      convinzioni: "Il Padre celeste ama tutti i popoli."
+    fonti: [terre, hongrengan, lixiucheng]
+  - parte: "Qing e Zeng Guofan"
+    ruolo: vincitore
+    sintesi: "Abbiamo ucciso, e non bisogna avere rimorsi per i ribelli."
+    racconto: "Letterato severo con sé, scriveva ai figli di essere modesti. Ordinò l’uccisione dei prigionieri. Vide nella dottrina straniera la fine di ogni legame tra padre e figlio."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare l’ordine confuciano."
+      timori: "Il caos eterno."
+      convinzioni: "Le relazioni umane reggono il mondo."
+    fonti: [zeng]
+  - parte: "Contadini e città dello Yangzi"
+    ruolo: vittima
+    sintesi: "Sulla fronte dei prigionieri tatuarono il nome del loro regno."
+    racconto: "Un bambino, Zhang Daye, sopravvisse e scrisse da vecchio Il mondo di una mosca tigre. Racconta corpi nei canali, carne umana in vendita, soldati governativi peggiori dei ribelli."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere fino al raccolto."
+      timori: "Entrambi gli eserciti."
+      convinzioni: "Il Cielo si è ammalato."
+    fonti: [zhang, meyerfong]
+  - parte: "Britannici e altri stranieri"
+    ruolo: terzo
+    sintesi: "Il commercio ha bisogno di un governo che paghi."
+    racconto: "All’inizio alcuni missionari videro nei Taiping dei cristiani. Poi li trovarono eretici. Londra scelse i Qing, che le dovevano un’indennità. Alcuni avventurieri combatterono per i ribelli."
+    voce: diretta
+    motivi:
+      obiettivi: "Tè, seta, oppio, dogane."
+      timori: "Un regno che vietava l’oppio."
+      convinzioni: "La neutralità, finché conviene."
+    fonti: [elgin, lindley, platt]
+intreccio: "La sconfitta davanti agli inglesi mostrò che l’imperatore era debole. Una religione venuta dalle stesse navi diede ai poveri la lingua della rivolta. Il governo si salvò cedendo potere a eserciti locali, e la Cina si divise."
+vociMancanti: "I manciù di Nanchino, donne e bambini, uccisi in un giorno. Le donne soldato hakka. I villaggi scomparsi dell’Anhui, dove dopo la guerra arrivarono coloni di altre regioni che trovarono solo ossa."
+valutazione:
+  consenso:
+    - {testo: "Fu una delle guerre più distruttive della storia, con cause sociali, etniche e religiose.", fonti: [spence, platt]}
+  contesi:
+    - {testo: "Quanti morirono. Si va da 20 a 70 milioni, a seconda di quale censimento si creda.", fonti: [platt, meyerfong]}
+    - {testo: "Se fossero rivoluzionari o fanatici. Nella Cina comunista furono a lungo eroi contadini.", fonti: [spence]}
+  miti:
+    - {mito: "Fu il generale Gordon a sconfiggerli.", realta: "Il suo reparto aiutò vicino a Shanghai. La guerra la decise l’esercito dello Hunan.", fonti: [platt, zeng]}
+certezza: {livello: medio, motivazione: "Testi delle due parti e testimoni sopravvissuti. I numeri sono estrapolazioni."}
+conseguenze:
+  breve:
+    - {testo: "Altre rivolte, dei nian e dei musulmani dello Yunnan e del nordovest, fanno milioni di morti.", fonti: [platt]}
+  lungo:
+    - {testo: "Il potere militare delle province prepara la fine dell’impero nel 1911.", fonti: [platt]}
+    - {testo: "Sun Yat-sen da ragazzo ammira Hong Xiuquan.", fonti: [spence]}
+lettura:
+  testo:
+    - "I Taiping promisero uguaglianza e vietarono i piedi fasciati. Uccisero anche chi portava un altro nome di Dio o la fronte rasata. Entrambe le cose erano scritte nelle loro regole."
+    - "Mentre venti milioni di persone morivano, i giornali di Londra discutevano del prezzo del tè. Il piccolo Zhang ricordava invece le mosche. Il suo libro ha aspettato più di un secolo un traduttore."
+  fonti: [terre, zhang, zeng, platt]
+collegati:
+  - {id: guerra-oppio, nota: "La sconfitta che scosse l’impero."}
+  - {id: caduta-ming, nota: "Come i manciù erano arrivati al potere."}
+  - {id: tang-an-lushan, nota: "Un’altra guerra civile dai morti incalcolabili."}
+fonti:
+  - {id: terre, tipo: primaria, citazione: "Sistema della terra della dinastia celeste, 1853"}
+  - {id: decreti, tipo: primaria, citazione: "Proclami dei re orientale e occidentale contro i manciù, 1852"}
+  - {id: hongrengan, tipo: primaria, citazione: "Hong Rengan, Nuovo trattato di governo, 1859, e racconti a T. Hamberg, 1854"}
+  - {id: lixiucheng, tipo: primaria, citazione: "Li Xiucheng, confessione, luglio 1864", nota: "Scritta in prigionia, ritoccata da Zeng."}
+  - {id: zeng, tipo: primaria, citazione: "Zeng Guofan, proclama contro i ribelli, 1854, e lettere alla famiglia"}
+  - {id: zhao, tipo: primaria, citazione: "Zhao Liewen, diario, luglio 1864", nota: "Segretario di Zeng, descrive il saccheggio di Nanchino."}
+  - {id: zhang, tipo: primaria, citazione: "Zhang Daye, Il mondo di una mosca tigre, circa 1894", nota: "Sopravvissuto bambino."}
+  - {id: elgin, tipo: primaria, citazione: "Lord Elgin e Frederick Bruce, dispacci, 1858-1862"}
+  - {id: lindley, tipo: primaria, citazione: "A. F. Lindley, Ti-ping Tien-kwoh, 1866", nota: "Inglese che combatté con i Taiping."}
+  - {id: spence, tipo: secondaria, citazione: "J. D. Spence, God’s Chinese Son, 1996"}
+  - {id: platt, tipo: secondaria, citazione: "S. R. Platt, Autumn in the Heavenly Kingdom, 2012"}
+  - {id: meyerfong, tipo: secondaria, citazione: "T. Meyer-Fong, What Remains: Coming to Terms with Civil War in 19th Century China, 2013"}

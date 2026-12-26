@@ -87,6 +87,7 @@ lettura:
 collegati:
   - {id: adua, nota: "Trattati diseguali e contese sul loro significato."}
   - {id: zungari, nota: "L’impero Qing al tempo in cui era lui a conquistare."}
+  - {id: taiping, nota: "La guerra civile nata dalla crisi."}
 fonti:
   - {id: lin, tipo: primaria, citazione: "Lin Zexu, lettera alla regina Vittoria, 1839", nota: "Pubblicata, ma probabilmente mai ricevuta dalla regina."}
   - {id: hansard, tipo: primaria, citazione: "Dibattiti alla Camera dei Comuni sulla guerra con la Cina, aprile 1840 (Hansard)", nota: "Contiene sia le ragioni del governo sia quelle di chi si opponeva."}

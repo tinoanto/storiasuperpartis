@@ -96,6 +96,7 @@ collegati:
   - {id: bengala-1943, nota: "La carestia di centosettant’anni dopo."}
   - {id: banda, nota: "La compagnia rivale, olandese."}
   - {id: sette-anni, nota: "La guerra mondiale in cui avvenne la conquista."}
+  - {id: rivolta-1857, nota: "La rivolta che chiuse l’epoca della Compagnia."}
 fonti:
   - {id: clive, tipo: primaria, citazione: "Robert Clive, lettere, 1757, e testimonianza al parlamento, 1772-1773"}
   - {id: holwell, tipo: primaria, citazione: "J. Z. Holwell, A Genuine Narrative, 1758", nota: "Racconto della cella di Calcutta, ritenuto esagerato."}

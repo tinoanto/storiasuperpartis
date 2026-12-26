@@ -1,0 +1,125 @@
+id: rivoluzioni-1848
+titolo: "Le rivoluzioni del 1848"
+inizio: 1848
+fine: 1849
+dataTesto: "1848-1849"
+periodoLocale: "Europa della Restaurazione"
+luoghi:
+  - {nome: "Palermo", lat: 38.12, lon: 13.36}
+  - {nome: "Parigi", lat: 48.86, lon: 2.35}
+  - {nome: "Vienna", lat: 48.21, lon: 16.37}
+  - {nome: "Budapest", lat: 47.5, lon: 19.04}
+  - {nome: "Francoforte", lat: 50.11, lon: 8.68}
+aree: [europa]
+temi: [diritti, guerre, economia]
+inBreve: "In poche settimane cadono governi da Palermo a Berlino. Borghesi, operai, contadini e studenti stanno sulle stesse barricate. In un anno e mezzo sono quasi tutti sconfitti, anche perché volevano cose diverse. I popoli che chiedono la libertà per sé la negano al vicino. Eppure la servitù dei contadini non torna più."
+antefatti:
+  - {quando: "1815-1847", testo: "Il congresso di Vienna rimette sul trono i vecchi re. Cospirazioni e censura si inseguono.", fonti: [sperber], evento: napoleone}
+  - {quando: "1845-1847", testo: "Raccolti pessimi e crisi delle industrie raddoppiano il prezzo del pane.", fonti: [sperber], evento: fame-irlandese}
+fatti:
+  - {testo: "Il 12 gennaio 1848 insorse Palermo, in febbraio Parigi, in marzo Vienna, Berlino, Milano, Venezia, Budapest.", fonti: [sperber]}
+  - {testo: "La Francia introdusse il voto per tutti gli uomini e abolì la schiavitù nelle colonie.", fonti: [francia1848]}
+  - {testo: "In giugno la chiusura dei laboratori per disoccupati portò gli operai di Parigi alle barricate. Morirono migliaia di persone, in gran parte insorti.", fonti: [tocqueville, sperber]}
+  - {testo: "In Ungheria, Kossuth proclamò l’indipendenza. Serbi, croati, romeni e slovacchi combatterono contro di lui. La Russia mandò circa 200.000 soldati.", fonti: [kossuth, deak]}
+  - {testo: "Nel 1849 caddero la Repubblica romana, sotto i cannoni francesi, e Venezia, per fame e colera.", fonti: [romana]}
+potere:
+  rapporto: "Folle con fucili presi nelle armerie, poi eserciti regolari rimasti fedeli ai re."
+  giustificazione: "I re difendevano l’ordine voluto da Dio, i governi borghesi la proprietà."
+  riscontro: "La repressione usò truppe di un popolo contro un altro."
+  fonti: [sperber, deak]
+bilancio:
+  vantaggio: "Contadini dell’Europa centrale, liberati dalla servitù. Alla fine sovrani e proprietari."
+  danno: "Operai di Parigi, civili di Ungheria e Transilvania, democratici esuli o fucilati."
+  prevale: "Le monarchie, ma con costituzioni o riforme in più."
+  fonti: [sperber, tocqueville]
+prospettive:
+  - parte: "Borghesi liberali"
+    ruolo: protagonista
+    sintesi: "Libertà sì, ma nell’ordine."
+    racconto: "Volevano parlamenti, giornali liberi, una nazione. Dopo giugno molti preferirono un generale a una folla. A Francoforte professori e avvocati discussero per mesi una costituzione e offrirono la corona al re di Prussia, che la rifiutò."
+    voce: diretta
+    motivi:
+      obiettivi: "Costituzione, unità nazionale."
+      timori: "La miseria armata."
+      convinzioni: "La proprietà è il fondamento della libertà."
+    fonti: [francoforte, tocqueville]
+  - parte: "Operai e artigiani"
+    ruolo: sconfitto
+    sintesi: "Pane o piombo."
+    racconto: "Era scritto sulle bandiere. A Parigi chiedevano il diritto al lavoro. Marx ed Engels pubblicarono il Manifesto proprio in febbraio e pochi lo lessero allora."
+    voce: diretta
+    motivi:
+      obiettivi: "Lavoro, salario, riconoscimento."
+      timori: "Morire di fame in una repubblica."
+      convinzioni: "Il lavoro è un diritto."
+    fonti: [manifesto, francia1848]
+  - parte: "Sovrani e generali"
+    ruolo: vincitore
+    sintesi: "Contro i democratici servono solo i soldati."
+    racconto: "Federico Guglielmo di Prussia definì la corona offerta dal parlamento un cerchio di fango e argilla. A Vienna Windisch-Grätz bombardò la città."
+    voce: altrui
+    motivi:
+      obiettivi: "Salvare corona ed esercito."
+      timori: "La fine del 1793 francese."
+      convinzioni: "Il potere viene dall’alto."
+    fonti: [prussia, sperber]
+  - parte: "Nazioni contro nazioni"
+    ruolo: terzo
+    sintesi: "Voi volete la vostra libertà sulla nostra terra."
+    racconto: "I romeni di Transilvania chiesero gli stessi diritti che Kossuth rivendicava dall’Austria. Il ceco Palacký rifiutò l’invito al parlamento tedesco. Boemo, non tedesco, scrisse."
+    voce: diretta
+    motivi:
+      obiettivi: "Lingua, scuola, autonomia."
+      timori: "Finire minoranza in casa propria."
+      convinzioni: "Ogni popolo è uguale agli altri."
+    fonti: [palacky, kossuth, deak]
+  - parte: "Donne"
+    ruolo: sconfitto
+    sintesi: "Avete abolito tutti i privilegi, tranne quello del sesso."
+    racconto: "Jeanne Deroin si candidò alle elezioni francesi del 1849, benché vietato. Louise Otto fondò un giornale in Sassonia. I club femminili furono chiusi."
+    voce: diretta
+    motivi:
+      obiettivi: "Voto e lavoro."
+      timori: "Che la rivoluzione si fermasse davanti a casa."
+      convinzioni: "La metà del popolo non può restare muta."
+    fonti: [deroin]
+intreccio: "La fame unì gruppi che non avevano gli stessi scopi. Ottenuta la costituzione, chi possedeva qualcosa volle fermarsi. Ogni nazione che si svegliava trovò un altro popolo nello stesso letto. I re aspettarono e usarono gli uni contro gli altri."
+vociMancanti: "I contadini, che decisero spesso l’esito andandosene a casa appena liberi dalle corvée. Gli ebrei, emancipati in alcune città e assaliti in altre nelle stesse settimane."
+valutazione:
+  consenso:
+    - {testo: "Le rivoluzioni furono europee, collegate tra loro, e sconfitte anche per divisioni interne.", fonti: [sperber]}
+  contesi:
+    - {testo: "Se furono un fallimento. Molte riforme tornarono entro vent’anni.", fonti: [sperber, clark]}
+  miti:
+    - {mito: "Fu la primavera dei popoli fratelli.", realta: "In Ungheria e Transilvania morirono decine di migliaia di civili in scontri tra comunità.", fonti: [deak]}
+certezza: {livello: alto, motivazione: "Giornali, atti e memorie sono abbondanti in ogni lingua."}
+conseguenze:
+  breve:
+    - {testo: "Migliaia di esuli vanno in America e a Londra.", fonti: [sperber]}
+  lungo:
+    - {testo: "Lo Statuto albertino resta in vigore e diventa la costituzione d’Italia fino al 1948.", fonti: [statuto]}
+    - {testo: "Unità italiana e tedesca verranno dagli eserciti dei re, non dai parlamenti del 1848.", fonti: [clark, sperber]}
+lettura:
+  testo:
+    - "Quasi tutti chiedevano una cosa giusta. Il guaio cominciava quando la chiedeva anche il vicino. Kossuth e i romeni di Transilvania usavano le stesse frasi, in due lingue."
+    - "I re vinsero nel 1849. Nel 1919 di quelle dinastie non ne restava quasi nessuna, e in molti paesi votavano anche le donne. Jeanne Deroin non lo vide."
+  fonti: [tocqueville, palacky, deroin, sperber]
+collegati:
+  - {id: rivoluzione-francese, nota: "Il modello e la paura di tutti."}
+  - {id: fame-irlandese, nota: "La stessa crisi agricola."}
+  - {id: abolizione-schiavitu, nota: "La Francia la abolì in quei mesi."}
+  - {id: suffragio, nota: "Le richieste delle donne, poi."}
+fonti:
+  - {id: manifesto, tipo: primaria, citazione: "Karl Marx, Friedrich Engels, Manifesto del partito comunista, febbraio 1848"}
+  - {id: francia1848, tipo: primaria, citazione: "Decreti del governo provvisorio francese, febbraio-aprile 1848"}
+  - {id: tocqueville, tipo: primaria, citazione: "Alexis de Tocqueville, Ricordi, 1850-1851", nota: "Deputato, favorevole alla repressione di giugno."}
+  - {id: francoforte, tipo: primaria, citazione: "Costituzione dell’Impero tedesco votata a Francoforte, 28 marzo 1849"}
+  - {id: prussia, tipo: primaria, citazione: "Federico Guglielmo IV, lettera a Bunsen, dicembre 1848"}
+  - {id: kossuth, tipo: primaria, citazione: "Dichiarazione d’indipendenza ungherese, 14 aprile 1849"}
+  - {id: palacky, tipo: primaria, citazione: "František Palacký, lettera a Francoforte, 11 aprile 1848"}
+  - {id: deroin, tipo: primaria, citazione: "Jeanne Deroin, manifesti e articoli in L’Opinion des femmes, 1849"}
+  - {id: romana, tipo: primaria, citazione: "Costituzione della Repubblica romana, 3 luglio 1849"}
+  - {id: statuto, tipo: primaria, citazione: "Statuto albertino, 4 marzo 1848"}
+  - {id: sperber, tipo: secondaria, citazione: "J. Sperber, The European Revolutions, 1848-1851, 2ª ed. 2005"}
+  - {id: deak, tipo: secondaria, citazione: "I. Deák, The Lawful Revolution: Louis Kossuth and the Hungarians, 1979"}
+  - {id: clark, tipo: secondaria, citazione: "C. Clark, Revolutionary Spring, 2023"}

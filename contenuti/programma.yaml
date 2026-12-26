@@ -149,12 +149,12 @@
     - abolizione-schiavitu
     - guerra-oppio
     - fame-irlandese
-    - {quando: "1845-1872", titolo: "Le guerre per la terra dei maori"}
-    - {quando: "1846-1873", titolo: "Lo sterminio dei nativi della California"}
-    - {quando: "1848", titolo: "Le rivoluzioni del 1848"}
-    - {quando: "1850-1864", titolo: "La rivolta dei Taiping"}
-    - {quando: "1853-1856", titolo: "La guerra di Crimea"}
-    - {quando: "1857-1858", titolo: "La grande rivolta indiana"}
+    - maori
+    - california
+    - rivoluzioni-1848
+    - taiping
+    - crimea
+    - rivolta-1857
     - {quando: "1859", titolo: "Darwin e l’evoluzione"}
     - {quando: "1859-1870", titolo: "L’unità d’Italia: Cavour, i Borbone, Francia e Inghilterra, il brigantaggio"}
     - circassi

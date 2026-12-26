@@ -1,0 +1,119 @@
+id: crimea
+titolo: "La guerra di Crimea"
+inizio: 1853
+fine: 1856
+dataTesto: "1853-1856"
+periodoLocale: "impero ottomano, Russia, potenze europee"
+luoghi:
+  - {nome: "Sebastopoli", lat: 44.6, lon: 33.52}
+  - {nome: "Sinope", lat: 42.03, lon: 35.15}
+  - {nome: "Istanbul (Scutari)", lat: 41.02, lon: 29.02}
+  - {nome: "Gerusalemme", lat: 31.78, lon: 35.23}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, epidemie, religioni]
+inBreve: "Monaci di due Chiese si picchiano a Betlemme per una chiave. Dietro c’è una domanda più grande: chi erediterà l’impero ottomano. Muoiono centinaia di migliaia di soldati, due su tre per malattia. Un’infermiera inglese e una giamaicana diventano famose. I tatari di Crimea, che lì abitavano, perdono la patria."
+antefatti:
+  - {quando: "1774-1783", testo: "La Russia sconfigge gli ottomani e si annette la Crimea dei tatari. Lo zar si dichiara protettore degli ortodossi.", fonti: [figes]}
+  - {quando: "1850-1853", testo: "La Francia chiede privilegi per i cattolici nei luoghi santi. Lo zar pretende un protettorato su milioni di sudditi del sultano e occupa i principati del Danubio.", fonti: [nesselrode, figes]}
+fatti:
+  - {testo: "Nell’ottobre 1853 il sultano dichiarò guerra. A Sinope la flotta russa distrusse quella ottomana.", fonti: [figes]}
+  - {testo: "Nel marzo 1854 Gran Bretagna e Francia entrarono in guerra. Nel 1855 si unì il Piemonte, per sedersi al tavolo della pace.", fonti: [cavour, figes]}
+  - {testo: "L’assedio di Sebastopoli durò undici mesi. Trincee, telegrafo, fotografi e giornalisti la resero una guerra nuova.", fonti: [russell, tolstoj]}
+  - {testo: "I morti furono tra 450.000 e 750.000, per la maggior parte di malattia. La metà o più erano russi.", fonti: [figes, edgerton]}
+  - {testo: "Dopo la guerra circa 200.000 tatari di Crimea emigrarono nell’impero ottomano.", fonti: [williams]}
+potere:
+  rapporto: "Tre imperi e un regno in cerca di prestigio contro un quarto. Il paese conteso decideva poco."
+  giustificazione: "Per lo zar, la croce. Per Londra e Parigi, la civiltà contro il dispotismo."
+  riscontro: "Londra temeva per la rotta dell’India, Napoleone III cercava gloria. Entrambe difendevano un sultano con schiavi e sudditi senza pari diritti."
+  fonti: [nesselrode, figes]
+bilancio:
+  vantaggio: "La Francia, il Piemonte, per qualche anno la Gran Bretagna."
+  danno: "I soldati contadini russi, ottomani e nordafricani. I tatari e, poco dopo, i circassi."
+  prevale: "Gli alleati, senza cambiare molto."
+  fonti: [figes, williams, cavour]
+prospettive:
+  - parte: "Nicola I e la Russia"
+    ruolo: sconfitto
+    sintesi: "Abbiamo sulle braccia un uomo malato, molto malato."
+    racconto: "Così lo zar all’ambasciatore britannico, parlando dell’impero ottomano. Proponeva di accordarsi sull’eredità. Pensava anche davvero di difendere cristiani maltrattati. Tolstoj, ufficiale a Sebastopoli, scrisse che l’unico eroe del suo racconto era la verità."
+    voce: diretta
+    motivi:
+      obiettivi: "Stretti, prestigio, protezione degli ortodossi."
+      timori: "L’Europa unita contro di lui."
+      convinzioni: "La Russia è la terza Roma."
+    fonti: [nesselrode, tolstoj]
+  - parte: "Gran Bretagna e Francia"
+    ruolo: vincitore
+    sintesi: "Aiutiamo il debole contro il forte, e intanto fermiamo la Russia."
+    racconto: "Il corrispondente Russell raccontò soldati senza cappotti e feriti senza medici. Il governo cadde. Entrambi temevano la potenza russa più di quanto amassero il sultano."
+    voce: diretta
+    motivi:
+      obiettivi: "Fermare la Russia."
+      timori: "I russi a Istanbul, poi in India."
+      convinzioni: "L’opinione pubblica vuole vittorie."
+    fonti: [russell, figes]
+  - parte: "Ottomani"
+    ruolo: vincitore
+    sintesi: "Combattono sul nostro mare per i nostri resti."
+    racconto: "Soldati turchi, egiziani e tunisini difesero Silistra e Kars, spesso senza paga. Gli alleati li usarono come portatori. Nel 1856 il sultano promise uguaglianza a tutte le religioni, sotto pressione."
+    voce: altrui
+    motivi:
+      obiettivi: "Sopravvivere."
+      timori: "Protettori quanto nemici."
+      convinzioni: "L’impero deve riformarsi."
+    fonti: [hatti, badem]
+  - parte: "Curare i feriti"
+    ruolo: osservatore
+    sintesi: "Morivano di malattia molto più che di ferite."
+    racconto: "Florence Nightingale lo dimostrò con grafici diventati celebri. Mary Seacole, giamaicana, rifiutata dalle autorità inglesi, partì a proprie spese. Dasha di Sebastopoli e le infermiere volontarie russe lavoravano dall’altra parte."
+    voce: diretta
+    interessi: "Salvare uomini, e la prova che si poteva farlo."
+    fonti: [nightingale, seacole]
+  - parte: "Tatari di Crimea"
+    ruolo: vittima
+    sintesi: "Eravamo a casa, e ci chiamarono spie."
+    racconto: "Alcuni aiutarono gli alleati, la gran parte no. Villaggi interi furono saccheggiati dai cosacchi. Molti morirono durante il viaggio verso l’Anatolia."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare con la propria fede."
+      timori: "La Siberia."
+      convinzioni: "Una terra musulmana ci accoglierà."
+    fonti: [williams]
+intreccio: "Ognuno voleva impedire all’altro di ereditare da un morto che non era morto. La stampa e l’onore resero difficile tornare indietro. Un compromesso era pronto a Vienna nel 1853, e fu rifiutato per una parola."
+vociMancanti: "I soldati servi della gleba, arruolati per venticinque anni. I tunisini morti di freddo a Sebastopoli. Le donne al seguito."
+valutazione:
+  consenso:
+    - {testo: "Fu un conflitto tra imperi, evitabile, che mostrò la disorganizzazione di tutti gli eserciti.", fonti: [figes]}
+  contesi:
+    - {testo: "Quanti morirono, soprattutto tra ottomani e russi.", fonti: [figes, badem]}
+    - {testo: "Quanto contò davvero la religione. Figes la ritiene centrale per la Russia, altri un pretesto.", fonti: [figes, badem]}
+  miti:
+    - {mito: "La carica dei seicento fu un gesto eroico.", realta: "Fu un ordine mal trasmesso. Morirono circa 110 uomini per errore.", fonti: [russell, figes]}
+certezza: {livello: alto, motivazione: "Prima guerra con telegrafo, foto e giornalisti. Incerte le perdite ottomane."}
+conseguenze:
+  breve:
+    - {testo: "La Russia sconfitta abolisce la servitù nel 1861.", fonti: [figes]}
+  lungo:
+    - {testo: "Il Piemonte ottiene di parlare dell’Italia al congresso di Parigi.", fonti: [cavour]}
+    - {testo: "Nel 1944 Stalin deporta tutti i tatari di Crimea. Nel 2014 la Russia si annette la penisola.", fonti: [williams]}
+lettura:
+  testo:
+    - "Ognuno dei governi si presentò come difensore di qualcun altro: dei cristiani, del sultano, della civiltà. Quelli difesi non furono consultati, e i tatari furono puniti da chi li governava senza aver deciso nulla."
+    - "Nightingale contò i morti e scoprì che il nemico più pericoloso erano le fogne sotto l’ospedale. In quella guerra molti ebbero coraggio. Lei ebbe anche una tabella."
+  fonti: [nesselrode, tolstoj, nightingale, figes]
+collegati:
+  - {id: circassi, nota: "L’espulsione che seguì pochi anni dopo."}
+  - {id: kazan-siberia, nota: "L’espansione russa tra i popoli musulmani."}
+  - {id: costantinopoli-1453, nota: "L’impero che tutti volevano ereditare."}
+fonti:
+  - {id: nesselrode, tipo: primaria, citazione: "Dispacci di G. H. Seymour sui colloqui con Nicola I, gennaio-febbraio 1853, e note di K. Nesselrode"}
+  - {id: tolstoj, tipo: primaria, citazione: "Lev Tolstoj, Racconti di Sebastopoli, 1855-1856", nota: "Testimone, in forma letteraria."}
+  - {id: russell, tipo: primaria, citazione: "W. H. Russell, corrispondenze per il Times, 1854-1856"}
+  - {id: nightingale, tipo: primaria, citazione: "Florence Nightingale, Notes on Matters Affecting the Health of the British Army, 1858"}
+  - {id: seacole, tipo: primaria, citazione: "Mary Seacole, Wonderful Adventures of Mrs Seacole, 1857"}
+  - {id: hatti, tipo: primaria, citazione: "Impero ottomano, editto di riforma (Islâhat Fermânı), 18 febbraio 1856"}
+  - {id: cavour, tipo: primaria, citazione: "Camillo di Cavour, discorsi al parlamento subalpino, febbraio 1855, e note al congresso di Parigi, 1856"}
+  - {id: figes, tipo: secondaria, citazione: "O. Figes, Crimea: The Last Crusade, 2010"}
+  - {id: badem, tipo: secondaria, citazione: "C. Badem, The Ottoman Crimean War, 2010", nota: "Usa archivi ottomani."}
+  - {id: edgerton, tipo: secondaria, citazione: "R. B. Edgerton, Death or Glory: The Legacy of the Crimean War, 1999"}
+  - {id: williams, tipo: secondaria, citazione: "B. G. Williams, The Crimean Tatars, 2001"}

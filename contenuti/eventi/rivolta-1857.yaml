@@ -1,0 +1,129 @@
+id: rivolta-1857
+titolo: "La grande rivolta indiana"
+inizio: 1857
+fine: 1858
+dataTesto: "1857-1858"
+periodoLocale: "India della Compagnia delle Indie orientali"
+luoghi:
+  - {nome: "Meerut", lat: 28.98, lon: 77.71}
+  - {nome: "Delhi", lat: 28.65, lon: 77.23}
+  - {nome: "Kanpur", lat: 26.45, lon: 80.33}
+  - {nome: "Lucknow", lat: 26.85, lon: 80.95}
+  - {nome: "Jhansi", lat: 25.45, lon: 78.57}
+aree: [asia-meridionale]
+temi: [guerre, colonialismo, religioni]
+inBreve: "Soldati indiani rifiutano cartucce che credono unte di grasso di mucca e di maiale. In poche ore la rivolta è a Delhi, dove un vecchio poeta è costretto a fare l’imperatore. Entrambe le parti uccidono donne e bambini. La vendetta britannica però ha un altro ordine di grandezza. Alla fine la Compagnia sparisce, e l’India passa alla regina."
+antefatti:
+  - {quando: "1757-1856", testo: "Una compagnia privata conquista l’India. Aumenta le tasse, annette regni senza eredi maschi e nel 1856 il ricco Awadh.", fonti: [wagner, pati], evento: bengala-1770}
+  - {quando: "1850-1857", testo: "Missionari, leggi sulle eredità dei convertiti e nuovi obblighi militari fanno temere una conversione forzata.", fonti: [pati, azamgarh]}
+fatti:
+  - {testo: "Il 10 maggio 1857, a Meerut, 85 soldati in catene per aver rifiutato le cartucce furono liberati dai compagni. Seguì l’uccisione di europei.", fonti: [wagner, pati]}
+  - {testo: "A Delhi il moghul Bahadur Shah Zafar fu acclamato capo. Una cinquantina di prigionieri europei e cristiani fu uccisa contro il suo parere.", fonti: [ghalib, zafar]}
+  - {testo: "A Kanpur, in luglio, furono uccisi circa 120 donne e bambini britannici, quando si avvicinava la colonna di soccorso.", fonti: [shepherd, mukherjee]}
+  - {testo: "Prima ancora di Kanpur, il colonnello Neill impiccava indiani lungo la strada da Allahabad. Villaggi interi furono bruciati.", fonti: [neill, mukherjee]}
+  - {testo: "Ripresa Delhi in settembre, i soldati ebbero giorni di saccheggio e uccisioni. Nel 1858 cadde anche Jhansi.", fonti: [ghalib, godse]}
+potere:
+  rapporto: "Un impero con rinforzi, telegrafo e truppe indiane fedeli contro insorti coraggiosi e senza un comando comune."
+  giustificazione: "Per i britannici, vendicare donne e bambini. Per gli insorti, salvare la fede."
+  riscontro: "Le rappresaglie cominciarono prima dei fatti con cui furono giustificate."
+  fonti: [neill, mukherjee, azamgarh]
+bilancio:
+  vantaggio: "La Corona britannica, i principi rimasti fedeli, i sikh premiati nell’esercito."
+  danno: "I contadini di Awadh e delle regioni vicine, gli abitanti musulmani di Delhi. I civili europei uccisi."
+  prevale: "La Gran Bretagna, fino al 1947."
+  fonti: [proclama1858, ghalib, pati]
+prospettive:
+  - parte: "Soldati e contadini insorti"
+    ruolo: sconfitto
+    sintesi: "Indù e musulmani sotto la tirannia degli infedeli e traditori inglesi."
+    racconto: "Il proclama di Azamgarh elenca tasse, commercio rovinato, impieghi vietati. Per molti la rivolta cominciò come una questione di onore e di casta."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere re, terre e rispetto."
+      timori: "La conversione, la forca."
+      convinzioni: "Due religioni, una causa."
+    fonti: [azamgarh, pati]
+  - parte: "Rani Lakshmibai e i principi spodestati"
+    ruolo: sconfitto
+    sintesi: "Non cederò la mia Jhansi."
+    racconto: "La frase è tradizione. Scrisse a lungo ai britannici per far riconoscere il figlio adottivo. Il sacerdote Godse la vide combattere a cavallo durante l’assedio e fuggire di notte."
+    voce: altrui
+    motivi:
+      obiettivi: "Il proprio regno."
+      timori: "L’umiliazione."
+      convinzioni: "L’adozione è legge antica."
+    fonti: [godse, pati]
+  - parte: "Britannici"
+    ruolo: vincitore
+    sintesi: "Lasciatemi scuoiarli vivi."
+    racconto: "Così il generale Nicholson chiese una legge per gli assassini. La paura di veder uccisi i figli era reale. Il governatore Canning chiese moderazione e fu deriso come Clemenza Canning."
+    voce: diretta
+    motivi:
+      obiettivi: "Vendetta, impero, sopravvivenza."
+      timori: "Una congiura di tutta l’India."
+      convinzioni: "Dio ci ha affidato questo popolo."
+    fonti: [shepherd, neill, nicholson]
+  - parte: "Ghalib e la gente di Delhi"
+    ruolo: vittima
+    sintesi: "Qui c’è un mare di sangue, e Dio solo sa che cosa vedrò ancora."
+    racconto: "Il poeta, pensionato della Compagnia e amico dell’imperatore, restò chiuso in casa. Pianse amici inglesi e indiani. I musulmani furono cacciati dalla città per anni."
+    voce: diretta
+    motivi:
+      obiettivi: "Che la sua città tornasse."
+      timori: "La spia, la fame, il vicino."
+      convinzioni: "I versi sopravvivono alle case."
+    fonti: [ghalib]
+  - parte: "Indiani fedeli o neutrali"
+    ruolo: terzo
+    sintesi: "Non fu un complotto, fu il vostro silenzio."
+    racconto: "Sayyid Ahmad Khan salvò famiglie inglesi, e poi scrisse un saggio per spiegare a Londra che la causa era non avere mai ascoltato gli indiani. Gran parte del paese non insorse."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, riforme."
+      timori: "Le vendette incrociate."
+      convinzioni: "Chi governa deve chiedere."
+    fonti: [sayyid]
+intreccio: "La cartuccia fu la scintilla di paure costruite in anni di annessioni. Ogni strage giustificò la successiva. Dopo la vittoria i britannici conclusero che gli indiani erano diversi, e che era meglio dividerli."
+vociMancanti: "Le donne uccise nei pozzi, inglesi e indiane. I sepoy legati alle bocche dei cannoni, senza processo. I villaggi lungo la Grand Trunk Road, che nessuno contò."
+valutazione:
+  consenso:
+    - {testo: "Le cause furono politiche, economiche, religiose e militari insieme.", fonti: [pati, wagner]}
+  contesi:
+    - {testo: "Quanti indiani morirono. Si leggono 100.000 combattenti, centinaia di migliaia di persone in tutto, e la cifra di milioni proposta da Amaresh Misra, che pochi accettano.", fonti: [david, misra]}
+    - {testo: "Se fu un ammutinamento, una rivolta popolare o la prima guerra d’indipendenza.", fonti: [pati, wagner]}
+  miti:
+    - {mito: "Le donne inglesi furono violentate in massa.", realta: "Le inchieste britanniche non trovarono prove. Le voci servirono alla vendetta.", fonti: [muir, mukherjee]}
+    - {mito: "Le cartucce non avevano grasso animale.", realta: "All’inizio fu usato sego non controllato, poi ritirato. Il timore era fondato.", fonti: [wagner]}
+certezza: {livello: medio, motivazione: "Archivi britannici enormi, voci indiane in crescita. Il numero degli indiani uccisi resta ignoto."}
+conseguenze:
+  breve:
+    - {testo: "Zafar muore in esilio a Rangoon. I figli erano stati uccisi dopo la resa.", fonti: [zafar]}
+  lungo:
+    - {testo: "L’esercito è riorganizzato per comunità, e il governo sfrutta le divisioni tra loro.", fonti: [pati, proclama1858]}
+    - {testo: "Nel Novecento la rivolta diventa simbolo dell’indipendenza.", fonti: [pati]}
+lettura:
+  testo:
+    - "La stampa inglese parlò per anni del pozzo di Kanpur. Su Neill, che faceva pulire il sangue con la lingua prima di impiccare, si scrisse che era un uomo di fede. Gli misero una statua."
+    - "Ghalib non scelse. Piangeva un amico inglese ucciso e un nipote impiccato, e molti lo giudicarono tiepido. Era forse l’unico in quei giorni a contare tutti."
+  fonti: [ghalib, azamgarh, mukherjee, sayyid]
+collegati:
+  - {id: bengala-1770, nota: "Come la Compagnia prese il potere."}
+  - {id: moghul, nota: "L’ultimo imperatore della dinastia."}
+  - {id: crimea, nota: "La guerra appena finita, da cui vennero i soldati."}
+  - {id: spartizione-india, nota: "L’uscita britannica, novant’anni dopo."}
+fonti:
+  - {id: azamgarh, tipo: primaria, citazione: "Proclama di Azamgarh, 25 agosto 1857", nota: "Voce degli insorti."}
+  - {id: zafar, tipo: primaria, citazione: "Atti del processo a Bahadur Shah Zafar, 1858"}
+  - {id: ghalib, tipo: primaria, citazione: "Mirza Ghalib, Dastanbu, 1858, e lettere, 1857-1860"}
+  - {id: godse, tipo: primaria, citazione: "Vishnubhat Godse, Majha Pravas, circa 1883", nota: "Sacerdote di passaggio, testimone di Jhansi."}
+  - {id: shepherd, tipo: primaria, citazione: "W. J. Shepherd, A Personal Narrative of the Outbreak and Massacre at Cawnpore, 1879"}
+  - {id: neill, tipo: primaria, citazione: "James Neill, lettere e ordini, giugno-luglio 1857", nota: "Ammissione del responsabile."}
+  - {id: nicholson, tipo: primaria, citazione: "John Nicholson, lettera a Herbert Edwardes, maggio 1857"}
+  - {id: muir, tipo: primaria, citazione: "William Muir, inchiesta sulle voci di violenze, 1857", nota: "Funzionario britannico, le smentisce."}
+  - {id: sayyid, tipo: primaria, citazione: "Sayyid Ahmad Khan, Le cause della rivolta indiana, 1858-1859"}
+  - {id: proclama1858, tipo: primaria, citazione: "Proclama della regina Vittoria, 1 novembre 1858"}
+  - {id: wagner, tipo: secondaria, citazione: "K. A. Wagner, The Great Fear of 1857, 2010"}
+  - {id: pati, tipo: secondaria, citazione: "B. Pati (a cura di), The 1857 Rebellion, 2007"}
+  - {id: mukherjee, tipo: secondaria, citazione: "R. Mukherjee, Spectre of Violence: The 1857 Kanpur Massacres, 1998", nota: "Storico indiano."}
+  - {id: david, tipo: secondaria, citazione: "S. David, The Indian Mutiny, 2002"}
+  - {id: misra, tipo: secondaria, citazione: "A. Misra, War of Civilisations: India AD 1857, 2007", nota: "Stima molto contestata."}
