@@ -36,6 +36,15 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
           </ul>
         </section>
         <section>
+          <h2>Come pesiamo le fonti</h2>
+          <ul className="voci">
+            <li>Nessuna fonte è neutrale per natura. Contano di più i documenti nati prima della disputa, quelli con cui i responsabili si accusano da soli e gli studi indipendenti che arrivano allo stesso risultato con metodi diversi.</li>
+            <li>Un’istituzione legata a una parte può dire il vero, ma da sola non basta: va confrontata con altre.</li>
+            <li>Quello che è provato e quello che è stimato vanno distinti. Una cifra incerta non rende incerto il fatto.</li>
+            <li>Un fatto e l’uso politico che se ne fa sono due domande diverse. Smascherare il secondo non cancella il primo.</li>
+          </ul>
+        </section>
+        <section>
           <h2>Da dove vengono i testi</h2>
           <p>Le sintesi sono scritte con l’intelligenza artificiale. Le opere citate esistono, ma non sono state consultate per intero: possono esserci errori o semplificazioni. Per studio o pubblicazioni risali alle fonti elencate in fondo a ogni scheda.</p>
         </section>

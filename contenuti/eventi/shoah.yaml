@@ -10,7 +10,7 @@ luoghi:
   - {nome: Babyn Jar (Kiev), lat: 50.47, lon: 30.45}
 aree: [europa]
 temi: [diritti, guerre]
-inBreve: La Germania nazista e i suoi collaboratori assassinano circa sei milioni di ebrei europei. Qui le prospettive non hanno lo stesso valore di verità. La versione dei responsabili è riportata come propaganda e come prova, non come una ragione tra le altre.
+inBreve: La Germania nazista e i suoi collaboratori assassinano tra cinque e sei milioni di ebrei europei. Lo sterminio è certo, il numero esatto è una stima. Qui le prospettive non hanno lo stesso valore di verità. La versione dei responsabili è riportata come propaganda e come prova, non come una ragione tra le altre.
 antefatti:
   - {quando: "Dal Medioevo", testo: "Accuse false, massacri, ghetti ed espulsioni in molti Paesi cristiani d’Europa.", fonti: [hilberg], evento: peste-nera}
   - {quando: "1933-1935", testo: "Hitler va al potere. Gli ebrei tedeschi, meno dell’uno per cento degli abitanti, sono esclusi dagli impieghi e poi dalla cittadinanza.", fonti: [hilberg]}
@@ -19,9 +19,11 @@ antefatti:
 fatti:
   - {testo: "Dal giugno 1941, con l’invasione dell’URSS, unità tedesche e collaboratori locali fucilarono in massa la popolazione ebraica.", fonti: [hilberg, browning]}
   - {testo: "Il 20 gennaio 1942 la conferenza di Wannsee coordinò tra i ministeri la «soluzione finale», già in corso.", fonti: [wannsee]}
-  - {testo: "Circa sei milioni di ebrei furono uccisi con fucilazioni, camere a gas, fame, malattie e lavoro forzato.", fonti: [hilberg, friedlander]}
+  - {testo: "Gli ebrei uccisi con fucilazioni, camere a gas, fame, malattie e lavoro forzato furono tra circa 5,1 e 6 milioni, secondo i principali studi. «Sei milioni» è l’arrotondamento più noto, non un conteggio nome per nome.", fonti: [hilberg, benz]}
+  - {testo: "Una parte dei conti è degli stessi responsabili. Un telegramma delle SS del gennaio 1943 registra 1.274.166 ebrei portati nel 1942 in quattro centri di sterminio. Il rapporto Korherr, scritto per Himmler, riporta la stessa cifra. Il rapporto Jäger elenca giorno per giorno oltre 130.000 fucilati, quasi tutti in Lituania.", fonti: [hofle, korherr, jager]}
   - {testo: "Dall’Italia furono deportate migliaia di ebrei. Agli arresti parteciparono anche autorità e polizia della Repubblica Sociale Italiana.", fonti: [picciotto]}
-  - {testo: "Il regime uccise anche circa 3,3 milioni di prigionieri di guerra sovietici, circa 1,8 milioni di civili polacchi non ebrei e almeno 250.000 rom e sinti, forse fino a 500.000.", fonti: [ushmm]}
+  - {testo: "Il regime uccise anche tra 2,5 e 3,3 milioni di prigionieri di guerra sovietici, circa 1,8 milioni di civili polacchi non ebrei e almeno 250.000 rom e sinti, forse fino a 500.000.", fonti: [otto, ushmm]}
+  - {testo: "L’Unione Sovietica perse circa 26,6 milioni di persone, di cui circa 8,7 milioni di militari. Erano russi, ucraini, bielorussi, ebrei e altri popoli. Fu l’Armata Rossa a raggiungere Majdanek, Treblinka e Auschwitz; gli americani liberarono altri campi, come Buchenwald e Dachau.", fonti: [krivosheev, ushmmlib]}
 potere:
   rapporto: "Uno Stato con esercito, polizia, leggi e industria contro civili di ogni età, privati prima dei diritti, poi dei beni, infine della vita."
   giustificazione: "Il regime si disse costretto a difendersi da una congiura ebraica mondiale."
@@ -29,9 +31,9 @@ potere:
   fonti: [himmler, friedlander, ringelblum]
 bilancio:
   vantaggio: "Il regime nazista e quanti, in Germania e nei Paesi occupati, ebbero case, aziende, posti di lavoro e manodopera forzata."
-  danno: "Gli ebrei d’Europa, circa sei milioni di uccisi, due su tre. Furono sterminati anche rom e sinti, persone con disabilità e milioni di prigionieri sovietici e civili polacchi."
-  prevale: "La Germania nazista fu sconfitta nel 1945 da Alleati che non combattevano per salvare gli ebrei. In gran parte dell’Europa orientale lo sterminio aveva ormai cancellato le comunità ebraiche."
-  fonti: [hilberg, friedlander, ushmm]
+  danno: "Gli ebrei d’Europa, tra cinque e sei milioni di uccisi, circa due su tre. Furono sterminati anche rom e sinti, persone con disabilità e milioni di prigionieri sovietici e civili polacchi."
+  prevale: "La Germania nazista fu sconfitta nel 1945. Il peso maggiore della guerra di terra in Europa fu dell’Unione Sovietica, dove cadde la gran parte dei soldati tedeschi. Nessun Alleato combatteva per salvare gli ebrei. In gran parte dell’Europa orientale lo sterminio aveva ormai cancellato le comunità ebraiche."
+  fonti: [hilberg, friedlander, ushmm, overmans]
 prospettive:
   - parte: Ebrei perseguitati
     ruolo: vittima
@@ -71,11 +73,15 @@ valutazione:
   consenso:
     - {testo: "Fu un genocidio pianificato e attuato dallo Stato nazista con la partecipazione di molti. Le prove sono schiaccianti e di origine diversa.", fonti: [wannsee, himmler, hilberg]}
     - {testo: "Gli esecutori non furono solo fanatici. Contarono anche conformismo, carriera, abitudine e antisemitismo diffuso.", fonti: [browning, friedlander]}
+    - {testo: "Le cifre si ricavano in modi diversi: registri tedeschi, liste di deportazione, censimenti di prima e dopo la guerra, ricerche Paese per Paese. Studiosi con metodi differenti arrivano tutti a più di cinque milioni.", fonti: [hilberg, benz, korherr]}
   contesi:
+    - {testo: "Il numero preciso. Le lacune maggiori riguardano i territori sovietici, dove molti furono fucilati senza elenchi. Hilberg stima 5,1 milioni; lo studio diretto da Benz va da un minimo di 5,29 a circa 6.", fonti: [hilberg, benz]}
     - {testo: "Quando e come maturò la decisione dello sterminio totale. Gli storici discutono tempi e peso di centro e periferia, non la realtà del crimine.", fonti: [hilberg, friedlander]}
     - {testo: "Il peso relativo di ideologia e pressione del gruppo tra gli esecutori.", fonti: [browning]}
   miti:
-    - {mito: "La Shoah è un’invenzione o le cifre sono state gonfiate.", realta: "È falso. Documenti nazisti, dati demografici, siti, confessioni e testimonianze convergono. Il negazionismo è propaganda, non una corrente storiografica.", fonti: [hilberg, wannsee]}
+    - {mito: "La Shoah è un’invenzione o le cifre sono state gonfiate.", realta: "È falso. Documenti nazisti, dati demografici, siti, confessioni e testimonianze convergono. Chiedere le prove è legittimo; negarle quando ci sono è propaganda.", fonti: [hilberg, benz, hofle, himmler]}
+    - {mito: "Se i morti di Auschwitz sono stati ridotti da 4 milioni a 1,1, anche il totale va ridotto.", realta: "I 4 milioni erano una stima sovietica del 1945, sbagliata. Il museo di Auschwitz l’ha corretta. Le stime di Hilberg e di Benz non si basavano su quella cifra.", fonti: [piper, hilberg, benz]}
+    - {mito: "Furono gli Stati Uniti a sconfiggere quasi da soli il nazismo.", realta: "Il loro contributo fu grande, anche con gli aiuti all’URSS. Ma la gran parte dei militari tedeschi morì sul fronte orientale. In Francia, nel 1945, il 57% indicava l’URSS come Paese decisivo; nel 2004 solo il 20%.", fonti: [overmans, ifop]}
     - {mito: "In Italia la persecuzione fu solo opera dei tedeschi.", realta: "Le leggi razziali furono italiane, e italiani parteciparono a censimenti, arresti e internamento.", fonti: [picciotto]}
 certezza: {livello: alto, motivazione: "È uno degli eventi meglio documentati della storia. Le discussioni riguardano processi decisionali e cifre di dettaglio."}
 conseguenze:
@@ -84,12 +90,15 @@ conseguenze:
     - {testo: "Processi ad alcuni responsabili; molti altri non furono mai giudicati.", fonti: [hilberg]}
   lungo:
     - {testo: "Contribuì all’adozione, nel 1948, della Convenzione sul genocidio e della Dichiarazione universale dei diritti umani.", fonti: [convenzione]}
+    - {testo: "La sua memoria è stata usata anche in politica. Storici israeliani come Segev e Zertal hanno mostrato come i governi di Israele l’abbiano richiamata per costruire la nazione e giustificare le proprie scelte. La loro lettura è discussa.", fonti: [segev, zertal]}
 lettura:
   testo:
     - "Qui ascoltare tutti non porta a una via di mezzo. Le vittime dicono che cosa accadde; i documenti dei responsabili, letti oltre gli eufemismi, lo confermano. Le ragioni dei nazisti si fondavano su una minaccia inventata: vanno conosciute per capire come fu possibile, non per concedere loro qualcosa."
     - "Il punto di vista più scomodo è quello di chi stava intorno. Paura e pericolo erano reali, ma c’era chi aiutò e chi approfittò nelle stesse condizioni. La lettura d’insieme dice che lo sterminio ebbe bisogno di fanatici, ma anche di molte persone comuni che obbedirono, guadagnarono o tacquero."
-  fonti: [ringelblum, levi, himmler, browning, friedlander]
+    - "Un crimine certo può essere usato male. La Shoah non dà a nessuno il diritto di togliere terra o vita a un altro popolo, e i palestinesi non ne furono responsabili. Vale anche il contrario: i torti di uno Stato di oggi non rendono meno veri i morti di allora."
+  fonti: [ringelblum, levi, himmler, browning, friedlander, zertal]
 collegati:
+  - {id: mandato-palestina, nota: "Una terra già promessa ad altri senza chiedere a chi la abitava, molto prima della Shoah."}
   - {id: palestina-1948, nota: "La nascita di Israele e la perdita della patria palestinese, tre anni dopo."}
   - {id: armeni, nota: "Un genocidio precedente, a lungo negato."}
   - {id: peste-nera, nota: "Persecuzioni antiebraiche precedenti e lunga storia dei pregiudizi."}
@@ -104,4 +113,16 @@ fonti:
   - {id: browning, tipo: secondaria, citazione: "C. R. Browning, Uomini comuni, ed. or. 1992"}
   - {id: kassow, tipo: secondaria, citazione: "S. D. Kassow, Who Will Write Our History?, 2007"}
   - {id: picciotto, tipo: secondaria, citazione: "L. Picciotto, Il libro della memoria. Gli ebrei deportati dall’Italia (1943-1945), 1991, nuova ed. 2002"}
-  - {id: ushmm, tipo: secondaria, citazione: "United States Holocaust Memorial Museum, Documenting Numbers of Victims of the Holocaust and Nazi Persecution", nota: "Voce aggiornata periodicamente."}
+  - {id: ushmm, tipo: secondaria, citazione: "United States Holocaust Memorial Museum, Documenting Numbers of Victims of the Holocaust and Nazi Persecution", nota: "Museo pubblico degli Stati Uniti. Dove possibile le sue cifre sono affiancate a studi di altri Paesi."}
+  - {id: hofle, tipo: primaria, citazione: "H. Höfle, telegramma sugli arrivi nei campi dell’operazione Reinhard, 11 gennaio 1943", nota: "Messaggio delle SS intercettato dai britannici, riconosciuto dagli storici solo intorno al 2000."}
+  - {id: korherr, tipo: primaria, citazione: "R. Korherr, La soluzione finale della questione ebraica europea, rapporto statistico per Himmler, marzo 1943", nota: "Originale al Bundesarchiv. Himmler fece sostituire l’espressione «trattamento speciale»."}
+  - {id: jager, tipo: primaria, citazione: "K. Jäger, elenco delle esecuzioni dell’Einsatzkommando 3, 1° dicembre 1941"}
+  - {id: benz, tipo: secondaria, citazione: "W. Benz (a cura di), Dimension des Völkermords. Die Zahl der jüdischen Opfer des Nationalsozialismus, 1991", nota: "Ricerca tedesca Paese per Paese, nella collana dell’Istituto di storia contemporanea di Monaco."}
+  - {id: piper, tipo: secondaria, citazione: "F. Piper, ricerche sul numero delle vittime di Auschwitz, Museo statale di Auschwitz-Birkenau, dal 1990", nota: "Museo pubblico polacco."}
+  - {id: otto, tipo: secondaria, citazione: "R. Otto, R. Keller, J. Nagel, «Sowjetische Kriegsgefangene in deutschem Gewahrsam 1941-1945», Vierteljahrshefte für Zeitgeschichte 56, 2008", nota: "Confronta le stime: Streit 3,3 milioni di morti, Streim 2,53."}
+  - {id: krivosheev, tipo: secondaria, citazione: "Accademia russa delle scienze, studio del 1993, e G. F. Krivosheev, studio sulle perdite militari sovietiche", nota: "Dati dello Stato russo. Altri studiosi li discutono; il totale comprende le morti per gli effetti della guerra."}
+  - {id: overmans, tipo: secondaria, citazione: "R. Overmans, Deutsche militärische Verluste im Zweiten Weltkrieg, 1999"}
+  - {id: ushmmlib, tipo: secondaria, citazione: "United States Holocaust Memorial Museum, Liberation of Nazi Camps"}
+  - {id: ifop, tipo: primaria, citazione: "Ifop, sondaggi sulla nazione che più contribuì alla sconfitta della Germania, 1945-2024"}
+  - {id: segev, tipo: secondaria, citazione: "T. Segev, Il settimo milione, ed. or. 1991"}
+  - {id: zertal, tipo: secondaria, citazione: "I. Zertal, Israele e la Shoah. La nazione e il culto della tragedia, ed. or. 2002"}
