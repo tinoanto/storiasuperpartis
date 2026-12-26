@@ -40,6 +40,20 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
         </div>
       </header>
 
+      {e.antefatti && (
+        <section className="antefatti">
+          <h2>Prima</h2>
+          <ol>
+            {e.antefatti.map((a) => (
+              <li key={a.quando}>
+                <strong>{a.quando}</strong>
+                <p>{a.testo} <Note ids={a.fonti} />{a.evento && <> <a href={`#evento-${a.evento}`}>Leggi la scheda</a></>}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
       <section className="potere">
         <h2>Chi aveva la forza, chi la subì</h2>
         <dl>

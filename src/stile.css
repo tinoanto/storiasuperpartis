@@ -108,6 +108,12 @@ button[aria-pressed='true'] { background: var(--inchiostro); color: var(--carta)
 .livelli button:last-child { border-radius: 0 3px 3px 0; border-left: 0; }
 .scheda h2 { font: 650 1.45rem/1.2 var(--ui); font-stretch: 82%; }
 .scheda h3 { font: 650 1rem/1.3 var(--ui); }
+.antefatti { margin-top: 2.5rem; max-width: 46rem; }
+.antefatti ol { list-style: none; margin: 0.8rem 0 0; padding: 0; }
+.antefatti li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 1rem; padding: 0.6rem 0; border-top: 1px solid var(--linea); }
+.antefatti strong { font: 650 0.95rem/1.6 var(--ui); }
+.antefatti p { margin: 0; font-family: var(--testo); }
+.antefatti a { color: var(--accento); }
 .potere { margin-top: 2.5rem; }
 .potere dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem; margin: 0.8rem 0 0; }
 .potere dt { font: 650 0.95rem var(--ui); border-top: 2px solid var(--rubino); padding-top: 0.5rem; }

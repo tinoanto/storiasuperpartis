@@ -9,11 +9,15 @@ const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi
 const copia = () => structuredClone(eventi[0])
 
 describe('contenuti', () => {
-  it('ha 42 schede valide in tutti i continenti abitati', () => {
-    expect(eventi).toHaveLength(42)
+  it('ha 43 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(43)
     const aree = new Set(eventi.flatMap((e) => e.aree))
     for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
       expect(aree.has(a), a).toBe(true)
+  })
+  it('lega gli eventi palestinesi in una sola storia', () => {
+    const gaza = eventi.find((e) => e.id === 'gaza')!
+    expect(gaza.antefatti?.flatMap((a) => a.evento ?? [])).toEqual(['palestina-1948', 'occupazione-1967'])
   })
   it('rifiuta schede che violano le regole editoriali', () => {
     const casi = [
@@ -60,7 +64,7 @@ describe('tempo', () => {
 describe('filtri', () => {
   const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
   it('combina i gruppi', () => {
-    expect(ids({})).toHaveLength(42)
+    expect(ids({})).toHaveLength(43)
     expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'apartheid', 'ruanda'])
     expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['peste-nera', 'vaiolo'])
     expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['guerra-oppio', 'triplice-alleanza', 'hiroshima'])

@@ -35,6 +35,11 @@ export const schemaEvento = z
     aree: z.array(z.enum(AREE)).min(1),
     temi: z.array(z.enum(TEMI)).min(1),
     inBreve: testo,
+    /** Che cosa viene prima, quando l'evento nasce da una storia lunga. Mostrati in testa alla scheda. */
+    antefatti: z
+      .array(z.strictObject({ quando: testo, testo, fonti: z.array(testo).min(1), evento: testo.optional() }))
+      .min(1)
+      .optional(),
     fatti: z.array(affermazione).min(2),
     /** Chi era più forte, come giustificò ciò che fece e che cosa mostrano le prove. Stesse domande per ogni evento. */
     potere: z.strictObject({ rapporto: testo, giustificazione: testo, riscontro: testo, fonti: z.array(testo).min(1) }),
@@ -93,7 +98,7 @@ export const schemaEvento = z
     for (const tipo of ['primaria', 'secondaria'])
       if (!e.fonti.some((f) => f.tipo === tipo)) errore(`manca una fonte ${tipo}`)
     const citate = new Set([
-      ...e.fatti, e.potere, ...e.prospettive, e.lettura, ...e.valutazione.consenso, ...e.valutazione.contesi,
+      ...(e.antefatti ?? []), ...e.fatti, e.potere, ...e.prospettive, e.lettura, ...e.valutazione.consenso, ...e.valutazione.contesi,
       ...e.valutazione.miti, ...e.conseguenze.breve, ...e.conseguenze.lungo,
     ].flatMap((a) => a.fonti))
     for (const id of citate) if (!ids.includes(id)) errore(`fonte inesistente "${id}"`)

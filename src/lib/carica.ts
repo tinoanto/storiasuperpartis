@@ -16,7 +16,7 @@ export function caricaEventi(cartella: string): Evento[] {
     })
   const ids = new Set(eventi.map((e) => e.id))
   for (const e of eventi)
-    for (const c of e.collegati)
-      if (!ids.has(c.id) || c.id === e.id) throw new Error(`${e.id}: collegamento non valido "${c.id}"`)
+    for (const id of [...e.collegati.map((c) => c.id), ...(e.antefatti ?? []).flatMap((a) => a.evento ?? [])])
+      if (!ids.has(id) || id === e.id) throw new Error(`${e.id}: collegamento non valido "${id}"`)
   return eventi.sort((a, b) => a.inizio - b.inizio)
 }

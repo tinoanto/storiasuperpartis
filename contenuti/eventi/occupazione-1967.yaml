@@ -1,0 +1,126 @@
+id: occupazione-1967
+titolo: L’occupazione di Cisgiordania e Gaza
+inizio: 1967
+fine: 2026
+dataTesto: Dal giugno 1967, in corso
+aggiornataAl: 26 dicembre 2026
+periodoLocale: Territori palestinesi sotto controllo israeliano
+luoghi:
+  - {nome: Hebron, lat: 31.53, lon: 35.1}
+  - {nome: Gerusalemme Est, lat: 31.78, lon: 35.24}
+  - {nome: Striscia di Gaza, lat: 31.42, lon: 34.36}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, colonialismo, diritti]
+inBreve: "Nel giugno 1967 Israele conquista Cisgiordania, Gerusalemme Est e Gaza. Il controllo militare, presentato come temporaneo, dura da quasi sessant’anni. Intanto centinaia di migliaia di israeliani si insediano nei territori. Hamas nasce solo nel 1987, vent’anni dopo l’inizio."
+antefatti:
+  - {quando: "1948-1949", testo: "Circa 700.000 palestinesi diventano profughi. Molti finiscono a Gaza, sotto controllo egiziano: circa due terzi degli abitanti di oggi discendono da loro o da altri profughi.", fonti: [morris, pcbs], evento: palestina-1948}
+  - {quando: "1956-1957", testo: "Israele occupa Gaza per alcuni mesi durante la crisi di Suez. L’agenzia dell’ONU per i profughi riferì di 275 uccisi a Khan Yunis e 111 a Rafah. Israele parlò di resistenza armata. Prima c’erano state incursioni armate da Gaza e rappresaglie israeliane.", fonti: [unrwa1956, filiu]}
+fatti:
+  - {testo: "Nel settembre 1967 Theodor Meron, consulente giuridico del ministero degli Esteri israeliano, avvertì il governo: gli insediamenti civili nei territori occupati violavano la Quarta Convenzione di Ginevra. Il governo procedette comunque.", fonti: [meron, gorenberg]}
+  - {testo: "In Cisgiordania i coloni erano circa 1.200 nel 1972 e quasi 23.000 nel 1983, prima che Hamas esistesse. Nel 2024 erano circa 511.000, più 234.000 a Gerusalemme Est.", fonti: [annuario, peacenow]}
+  - {testo: "Tra la fine del 1987 e il 2009 furono uccisi circa 7.400 palestinesi da israeliani e circa 1.480 israeliani da palestinesi. Dal 2008 al settembre 2023 l’ONU conta circa 6.400 palestinesi e 308 israeliani. I due conteggi in parte si sovrappongono.", fonti: [btselem, ocha]}
+  - {testo: "Nel 2005 Israele ritirò da Gaza soldati e circa 8.000 coloni, ma mantenne il controllo di confini, mare, cielo e merci. Dopo la presa del potere di Hamas, nel 2007, impose un blocco, con la collaborazione dell’Egitto al proprio confine.", fonti: [cig, filiu]}
+  - {testo: "Nel luglio 2024 la Corte internazionale di giustizia ha dichiarato illegale la presenza di Israele nei territori palestinesi occupati, con undici voti contro quattro. Su Gaza ha detto che il ritiro del 2005 non aveva cancellato del tutto gli obblighi di potenza occupante.", fonti: [cig]}
+potere:
+  rapporto: "Da una parte uno Stato con esercito, tribunali militari, permessi, confini e risorse. Dall’altra una popolazione senza Stato né voto su chi la governa. I gruppi armati palestinesi hanno ucciso molti civili, ma non hanno mai controllato la vita quotidiana degli israeliani."
+  giustificazione: "La sicurezza, dopo guerre e attentati; per una parte dei coloni e dei governi, anche il diritto storico e religioso su Giudea e Samaria."
+  riscontro: "Gli attentati furono reali e feroci. Ma la sicurezza non spiega l’arrivo di famiglie civili in un territorio occupato, che l’esercito deve poi difendere. E non può spiegarlo Hamas, che nacque quando gli insediamenti erano già una politica di Stato. Un’inchiesta del ministero della Giustizia israeliano denunciava già negli anni Ottanta che le violenze dei coloni restavano spesso impunite."
+  fonti: [meron, karp, annuario, gorenberg]
+prospettive:
+  - parte: Palestinesi sotto occupazione
+    ruolo: vittima
+    sintesi: "Siamo nati, cresciuti e invecchiati chiedendo permessi a un esercito."
+    racconto: "Raja Shehadeh, avvocato di Ramallah, descrive terre tolte per via legale e colline che cambiano. Altri raccontano posti di blocco, arresti, demolizioni e case attaccate. La resistenza fu soprattutto civile nella prima intifada, molto più armata nella seconda."
+    voce: diretta
+    motivi:
+      obiettivi: "Fine dell’occupazione, terra, uno Stato o diritti uguali, ritorno dei profughi."
+      timori: "Perdere anche ciò che resta, un pezzo alla volta."
+      convinzioni: "Un popolo occupato ha diritto di resistere. Sui mezzi, le opinioni sono divise."
+    lente: "Criticare l’Autorità Palestinese o Hamas può costare l’arresto: alcune voci sono più prudenti di quanto vorrebbero."
+    fonti: [shehadeh, khalidi]
+  - parte: Governi e forze di sicurezza di Israele
+    ruolo: responsabile
+    sintesi: "Non possiamo lasciare un territorio da cui ci attaccheranno."
+    racconto: "Ricordano le minacce arabe del 1967, gli attentati degli anni Settanta e quelli suicidi sugli autobus. Contestano la parola «occupati» e parlano di territori contesi. Alcuni ex capi dei servizi interni hanno detto pubblicamente che l’occupazione indebolisce Israele."
+    voce: diretta
+    motivi:
+      obiettivi: "Profondità strategica e controllo dei gruppi armati; per alcuni governi, annessione e nessuno Stato palestinese."
+      timori: "Un nuovo fronte a pochi chilometri dalle città; la caduta del governo se si toccano gli insediamenti."
+      convinzioni: "Il ritiro da Gaza portò i razzi, non la pace."
+    lente: "Il pericolo è vero, e serve anche a rinviare ogni decisione sulla terra."
+    fonti: [posizione, gatekeepers, shlaim]
+  - parte: Coloni israeliani
+    ruolo: responsabile
+    sintesi: "Siamo tornati nella terra dei nostri padri."
+    racconto: "Per il movimento religioso Gush Emunim insediarsi era un comando. Molti altri si trasferirono per case meno care, incentivate dallo Stato. Una minoranza attacca i palestinesi; tra i casi più gravi, la strage di 29 fedeli a Hebron nel 1994."
+    voce: diretta
+    motivi:
+      obiettivi: "Abitare la terra biblica e impedire che sia ceduta; per molti, una casa accessibile."
+      timori: "Gli attentati, che hanno ucciso anche loro e i loro figli, e lo sgombero, come a Gaza nel 2005."
+      convinzioni: "Il diritto su quella terra viene prima dei trattati."
+    fonti: [gush, gorenberg, yeshdin]
+  - parte: Gruppi armati palestinesi
+    ruolo: responsabile
+    sintesi: "Ciò che è stato preso con la forza si riprende con la forza."
+    racconto: "Prima di Hamas furono soprattutto le organizzazioni dell’OLP a colpire, anche civili e bambini, come a Ma’alot nel 1974. Dal 1993 Hamas e altri usarono attentati suicidi, mentre l’OLP aveva riconosciuto Israele. Negli anni Settanta Israele aveva tollerato la rete islamica da cui Hamas nacque, vedendola come rivale dell’OLP."
+    voce: diretta
+    motivi:
+      obiettivi: "Liberare i territori, o tutta la Palestina; guidare il movimento nazionale."
+      timori: "Essere esclusi da un accordo di pace fatto da altri."
+      convinzioni: "Israele capisce solo la forza."
+    lente: "La lotta contro un’occupazione non rende lecito colpire i civili, e a volte la violenza serviva a sconfiggere rivali palestinesi."
+    fonti: [carta, shlaim, filiu]
+intreccio: "Ogni attentato rafforzò chi in Israele diceva di non poter lasciare i territori, ogni insediamento chi tra i palestinesi diceva che trattare era inutile. Gli estremisti delle due parti colpirono anche la pace: un israeliano uccise il primo ministro Rabin nel 1995, Hamas fece esplodere autobus prima delle elezioni del 1996. Ma mentre si discuteva, una sola parte continuava a costruire sulla terra dell’altra."
+vociMancanti: "I pastori e i contadini espulsi da piccole comunità, i minori processati da tribunali militari, i soldati israeliani che hanno rifiutato di servire o hanno testimoniato, le vittime israeliane degli attentati che chiedono la pace."
+valutazione:
+  consenso:
+    - {testo: "Per quasi tutti gli Stati e per la Corte internazionale di giustizia gli insediamenti sono illegali. Israele lo contesta.", fonti: [cig, posizione]}
+    - {testo: "In ogni fase dal 1987 i palestinesi uccisi sono molti più degli israeliani.", fonti: [btselem, ocha]}
+  contesi:
+    - {testo: "Se Gaza fosse occupata tra il 2005 e il 2023. Israele dice di no, perché non aveva soldati all’interno. L’ONU ha continuato a considerarla tale. La Corte parla di obblighi proporzionati al controllo rimasto.", fonti: [cig, posizione]}
+    - {testo: "Se il sistema in Cisgiordania sia apartheid. Lo sostengono B’Tselem, Human Rights Watch e Amnesty; Israele e altri respingono il termine.", fonti: [hrw2021, posizione]}
+    - {testo: "Perché fallirono i negoziati del 2000. Israele e Clinton incolparono Arafat, altri partecipanti anche le offerte e gli insediamenti.", fonti: [shlaim, khalidi]}
+    - {testo: "Se i governi Netanyahu abbiano tenuto in vita Hamas per dividere i palestinesi. La stampa israeliana riporta sue parole in questo senso nel 2019; il suo ufficio lo nega e parla di aiuti umanitari.", fonti: [qatar]}
+  miti:
+    - {mito: "Il problema è cominciato con Hamas.", realta: "Profughi, occupazione e insediamenti sono precedenti alla sua nascita, nel 1987. Hamas ha aggravato il conflitto, non lo ha creato.", fonti: [morris, annuario, carta]}
+    - {mito: "Senza l’occupazione non ci sarebbe mai stata violenza contro gli israeliani.", realta: "Attacchi a civili ci furono anche prima del 1967, come massacri di civili palestinesi. L’occupazione è una causa centrale, non l’unica.", fonti: [morris, filiu]}
+    - {mito: "I coloni violenti sono puniti come chiunque.", realta: "Su oltre 1.600 indagini seguite dall’organizzazione israeliana Yesh Din dal 2005 al 2023, circa il 94% si chiuse senza incriminazione.", fonti: [yeshdin, karp]}
+certezza: {livello: alto, motivazione: "Date, leggi, insediamenti e vittime sono ampiamente documentati, anche da fonti israeliane. Restano contese le intenzioni e alcune definizioni giuridiche."}
+conseguenze:
+  breve:
+    - {testo: "Governo militare per i palestinesi; Gerusalemme Est annessa, un atto che quasi nessuno Stato riconosce.", fonti: [cig]}
+  lungo:
+    - {testo: "Due intifade, gli accordi di Oslo e il loro fallimento, la divisione tra Cisgiordania e Gaza.", fonti: [shlaim, khalidi]}
+    - {testo: "Il blocco di Gaza e guerre ripetute, fino al 7 ottobre 2023 e a ciò che è seguito.", fonti: [filiu, ocha]}
+lettura:
+  testo:
+    - "Gli israeliani hanno avuto paura per buone ragioni: gli attentati hanno ucciso bambini, passeggeri, famiglie. Ma la paura spiega un posto di blocco, non un quartiere di villette sulla terra di un altro. Un governo avvertito già nel 1967 dal proprio consulente che stava per violare il diritto, e che continuò, non si stava soltanto difendendo."
+    - "Dire che tutto è colpa di Hamas cancella vent’anni; dire che ogni attentato era resistenza cancella le vittime. Le due violenze si sono nutrite a vicenda, ma non erano uguali: una parte amministrava la vita dell’altra, e i morti lo mostrano. Chi ha più potere ha anche più possibilità di fermarsi."
+  fonti: [meron, karp, shehadeh, gatekeepers, btselem]
+collegati:
+  - {id: palestina-1948, nota: "Da dove vengono i profughi e la paura."}
+  - {id: gaza, nota: "Che cosa è accaduto dopo."}
+  - {id: apartheid, nota: "Il termine di paragone usato, e contestato, per la Cisgiordania."}
+fonti:
+  - {id: meron, tipo: primaria, citazione: "T. Meron, parere al ministero degli Esteri di Israele sugli insediamenti, 18 settembre 1967"}
+  - {id: karp, tipo: primaria, citazione: "Ministero della Giustizia di Israele, rapporto Karp sulle violenze contro i palestinesi in Cisgiordania, 1982, pubblicato nel 1984", nota: "Le organizzazioni dei coloni lo definirono falso; il procuratore generale lo difese."}
+  - {id: unrwa1956, tipo: primaria, citazione: "UNRWA, rapporto speciale del direttore all’Assemblea generale dell’ONU, dicembre 1956"}
+  - {id: gush, tipo: primaria, citazione: "Gush Emunim, manifesti e scritti del movimento, anni Settanta"}
+  - {id: carta, tipo: primaria, citazione: "Hamas, Statuto, 1988, e Documento di principi, 2017", nota: "Lo Statuto contiene passi apertamente antisemiti; il documento del 2017 cambia linguaggio, senza riconoscere Israele."}
+  - {id: shehadeh, tipo: primaria, citazione: "R. Shehadeh, Il pallido Dio delle colline, ed. or. 2007"}
+  - {id: gatekeepers, tipo: primaria, citazione: "Interviste a sei ex capi dello Shin Bet, in D. Moreh, The Gatekeepers, 2012"}
+  - {id: posizione, tipo: primaria, citazione: "Ministero degli Esteri di Israele, documenti sulla posizione giuridica riguardo a insediamenti e Gaza"}
+  - {id: cig, tipo: primaria, citazione: "Corte internazionale di giustizia, parere consultivo sui territori palestinesi occupati, 19 luglio 2024", nota: "È un parere, non una sentenza vincolante tra Stati."}
+  - {id: annuario, tipo: primaria, citazione: "Statistical Yearbook of Jerusalem, dati sulla popolazione degli insediamenti, 1972-2005"}
+  - {id: ocha, tipo: primaria, citazione: "ONU, OCHA, Data on casualties, dal 2008"}
+  - {id: pcbs, tipo: primaria, citazione: "Ufficio centrale di statistica palestinese, dati sui profughi, 2024-2025"}
+  - {id: btselem, tipo: secondaria, citazione: "B’Tselem, dati sulle vittime, 1987-2009"}
+  - {id: peacenow, tipo: secondaria, citazione: "Peace Now, dati sugli insediamenti, 2024"}
+  - {id: yeshdin, tipo: secondaria, citazione: "Yesh Din, dati sulle indagini per violenze di civili israeliani in Cisgiordania, 2005-2023"}
+  - {id: hrw2021, tipo: secondaria, citazione: "Human Rights Watch, A Threshold Crossed, 2021"}
+  - {id: qatar, tipo: secondaria, citazione: "Jerusalem Post e Times of Israel, sulle parole di Netanyahu riguardo ai fondi del Qatar a Gaza, marzo 2019"}
+  - {id: gorenberg, tipo: secondaria, citazione: "G. Gorenberg, The Accidental Empire, 2006"}
+  - {id: shlaim, tipo: secondaria, citazione: "A. Shlaim, Il muro di ferro, ed. or. 2000"}
+  - {id: khalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020"}
+  - {id: filiu, tipo: secondaria, citazione: "J.-P. Filiu, Gaza. A History, 2014"}
+  - {id: morris, tipo: secondaria, citazione: "B. Morris, Vittime. Storia del conflitto arabo-sionista, ed. or. 1999"}

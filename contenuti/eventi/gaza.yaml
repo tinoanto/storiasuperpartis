@@ -9,19 +9,26 @@ luoghi:
   - {nome: Striscia di Gaza, lat: 31.42, lon: 34.36}
 aree: [vicino-oriente-nord-africa]
 temi: [guerre, diritti]
-inBreve: "Il 7 ottobre 2023 Hamas e altri gruppi uccidono circa 1.200 persone in Israele e ne rapiscono 251. La risposta israeliana uccide oltre 70.000 palestinesi, sfolla quasi tutta la popolazione e distrugge gran parte di Gaza. Nel 2025 la commissione d’inchiesta dell’ONU ha concluso che è genocidio, come le maggiori organizzazioni per i diritti umani. Israele e Stati Uniti lo negano; la sentenza della Corte dell’Aia deve ancora arrivare."
+inBreve: "Gaza è una terra di profughi dal 1948, occupata dal 1967 e chiusa da un blocco dal 2007. Il 7 ottobre 2023 Hamas e altri gruppi uccidono circa 1.200 persone in Israele e ne rapiscono 251. La risposta israeliana uccide oltre 70.000 palestinesi, sfolla quasi tutta la popolazione e distrugge gran parte di Gaza. Nel 2025 la commissione d’inchiesta dell’ONU ha concluso che è genocidio, come le maggiori organizzazioni per i diritti umani. Israele e Stati Uniti lo negano; la sentenza della Corte dell’Aia deve ancora arrivare."
+antefatti:
+  - {quando: "1948", testo: "Circa 700.000 palestinesi fuggono o sono espulsi e non possono tornare. Molti arrivano a Gaza: circa due terzi degli abitanti di oggi sono profughi o loro discendenti.", fonti: [morris, pcbs], evento: palestina-1948}
+  - {quando: "1967", testo: "Israele occupa Gaza e la Cisgiordania e vi insedia coloni. Hamas non esiste ancora: nascerà nel 1987.", fonti: [filiu], evento: occupazione-1967}
+  - {quando: "1987-2005", testo: "Due rivolte palestinesi, gli accordi di Oslo e il loro fallimento, attentati suicidi contro civili israeliani, migliaia di palestinesi uccisi.", fonti: [filiu, btselemdati]}
+  - {quando: "2005-2007", testo: "Israele ritira soldati e coloni, ma continua a controllare confini, mare, cielo e merci. Hamas vince le elezioni del 2006 e l’anno dopo prende Gaza con la forza. Israele impone il blocco, con la collaborazione dell’Egitto.", fonti: [cig2024, filiu]}
+  - {quando: "2008-2023", testo: "Razzi sulle città israeliane e più offensive su Gaza. L’ONU conta circa 6.400 palestinesi e 308 israeliani uccisi in tutto il conflitto, prima del 7 ottobre.", fonti: [ochavittime]}
 fatti:
   - {testo: "Il 7 ottobre 2023 furono uccise in Israele circa 1.200 persone, in maggioranza civili, e 251 furono portate a Gaza come ostaggi. I resti dell’ultimo ostaggio sono stati restituiti nel gennaio 2026.", fonti: [coi2024, amnesty2025, ostaggi]}
   - {testo: "Il ministero della Sanità di Gaza conta quasi 75.000 palestinesi uccisi a dicembre 2026. Il conteggio non distingue civili e combattenti. Nel gennaio 2026 un responsabile militare israeliano ha accettato la cifra di circa 70.000; studi indipendenti ritengono i conteggi inferiori al vero.", fonti: [ministero, idf70, lancet]}
+  - {testo: "Tra i morti di Gaza almeno 20.179 sono bambini e ragazzi, secondo la commissione d’inchiesta dell’ONU, fino a marzo 2026. La commissione conclude che molti furono colpiti di proposito; Israele respinge il rapporto. Il 7 ottobre erano stati uccisi 40 minori in Israele.", fonti: [coibambini, coi2024]}
   - {testo: "Secondo le immagini satellitari dell’ONU, a giugno 2026 circa l’82% degli edifici era danneggiato o distrutto.", fonti: [ocha]}
-  - {testo: "Israele ha più volte limitato gli aiuti e dal 2 marzo 2025 li ha bloccati del tutto per settimane. Nell’agosto 2025 l’organismo IPC ha accertato la carestia nel governatorato di Gaza; a dicembre non era più in corso. Israele contesta quei dati.", fonti: [hrwaiuti, ipc]}
+  - {testo: "Il 9 ottobre 2023 il ministro della Difesa Gallant annunciò un assedio completo: «niente elettricità, niente cibo, niente acqua». Israele ha poi più volte limitato gli aiuti e dal 2 marzo 2025 li ha bloccati del tutto per settimane. Nell’agosto 2025 l’organismo IPC ha accertato la carestia nel governatorato di Gaza; a dicembre non era più in corso. Israele contesta quei dati.", fonti: [gallant, hrwaiuti, ipc]}
   - {testo: "La tregua è in vigore dal 10 ottobre 2025, ma le uccisioni sono continuate: oltre 1.800 palestinesi morti da allora, secondo il ministero di Gaza.", fonti: [ministero]}
   - {testo: "Il 12 giugno 2025 l’Assemblea generale dell’ONU chiese il cessate il fuoco e condannò l’uso della fame come arma di guerra: 149 Stati a favore, 12 contrari, 19 astenuti. In Consiglio di sicurezza gli Stati Uniti hanno bloccato con il veto sei risoluzioni fino al settembre 2025; l’ultima aveva il voto degli altri 14 membri.", fonti: [assemblea, veti]}
 potere:
   rapporto: "Israele ha uno degli eserciti più potenti del mondo, il sostegno militare degli Stati Uniti e il controllo di confini, cielo e aiuti. La popolazione di Gaza non può difendersi né uscire. Il 7 ottobre, per alcune ore, uomini armati ebbero lo stesso potere assoluto su civili israeliani, e lo usarono per uccidere e rapire."
-  giustificazione: "Israele invoca il 7 ottobre, la difesa e l’uso di scudi umani da parte di Hamas. Hamas invoca l’occupazione."
-  riscontro: "Difendersi da Hamas è un motivo reale, ma non spiega il blocco del cibo né la distruzione di gran parte del territorio. L’occupazione è reale, ma non spiega l’uccisione di famiglie nelle case. In entrambi i casi un torto subito è diventato la giustificazione per colpire chi non ne aveva colpa, con una scala immensamente maggiore a Gaza. In Consiglio di sicurezza il veto americano ha impedito che la condanna di gran parte degli Stati avesse effetto."
-  fonti: [coi2024, coi2025, ocha, veti, netanyahu, hamas]
+  giustificazione: "Israele invoca il 7 ottobre, la difesa e l’uso di scudi umani da parte di Hamas, e attribuisce a Hamas anche la fame. Hamas invoca l’occupazione."
+  riscontro: "Difendersi da Hamas è un motivo reale, ma non spiega il blocco del cibo né la distruzione di gran parte del territorio. Affamare i civili come metodo di guerra è vietato sempre, qualunque cosa abbia fatto il nemico. L’occupazione è reale, ma non spiega l’uccisione di famiglie nelle case. In entrambi i casi un torto subito è diventato la giustificazione per colpire chi non ne aveva colpa, con una scala immensamente maggiore a Gaza. In Consiglio di sicurezza il veto americano ha impedito che la condanna di gran parte degli Stati avesse effetto."
+  fonti: [coi2024, coi2025, protocollo, ocha, veti, netanyahu, hamas]
 prospettive:
   - parte: Palestinesi di Gaza
     ruolo: vittima
@@ -85,18 +92,21 @@ prospettive:
     voce: diretta
     interessi: "Tribunali e organizzazioni applicano il diritto, ma sono anch’essi accusati di parzialità, da una parte e dall’altra. Contano le prove che portano, non solo la firma."
     fonti: [coi2025, iags, cpi, bernstein]
-intreccio: "Ogni parte vede nell’altra la prova delle proprie paure: per molti israeliani il 7 ottobre è lo sterminio che ritorna, per molti palestinesi Gaza è la Nakba che continua. Intorno pesano interessi più freddi: la sopravvivenza politica dei governanti, il potere di Hamas, le alleanze. Gli Stati Uniti, primi fornitori di armi a Israele, fecero anche da mediatori."
+intreccio: "Il 7 ottobre non è l’inizio: arriva dopo settantacinque anni di profughi, cinquantasei di occupazione e sedici di blocco. Questo spiega il contesto, non assolve chi uccise. Ogni parte vede nell’altra la prova delle proprie paure: per molti israeliani il 7 ottobre è lo sterminio che ritorna, per molti palestinesi Gaza è la Nakba che continua. Intorno pesano interessi più freddi: la sopravvivenza politica dei governanti, il potere di Hamas, le alleanze. Gli Stati Uniti, primi fornitori di armi a Israele, fecero anche da mediatori."
 vociMancanti: "I morti sotto le macerie non ancora contati, i bambini rimasti soli, i giornalisti palestinesi uccisi, i detenuti palestinesi. Poco ascoltati anche i lavoratori stranieri uccisi o rapiti il 7 ottobre, i beduini d’Israele e chi, da entrambe le parti, rifiuta la guerra."
 valutazione:
   consenso:
     - {testo: "Il 7 ottobre furono commessi crimini di guerra, e secondo Amnesty anche crimini contro l’umanità. L’occupazione non li giustifica.", fonti: [coi2024, amnesty2025]}
     - {testo: "Le morti e la distruzione a Gaza hanno una scala eccezionale. Il 7 ottobre non le giustifica: il diritto di guerra vale anche per chi si difende.", fonti: [coi2025, ocha, lancet]}
   contesi:
+    - {testo: "Perché Hamas non è stato sconfitto. Analisti anche israeliani indicano i tunnel, nuovi arruolamenti tra chi ha perso tutto e l’assenza di un’alternativa politica. I critici del governo aggiungono che la guerra gli conveniva; il governo lo nega.", fonti: [inss, rsis]}
+    - {testo: "Se il governo israeliano avesse tollerato Hamas per tenere divisi i palestinesi, lasciando passare i fondi del Qatar. La stampa riporta parole di Netanyahu in questo senso; il suo ufficio respinge l’accusa.", fonti: [qatar]}
     - {testo: "Il significato giuridico di genocidio. Il diritto richiede l’intento di distruggere il gruppo in quanto tale. La commissione dell’ONU lo ritiene la sola conclusione ragionevole, per le dichiarazioni dei leader e la condotta sul campo.", fonti: [coi2025, bartov, btselem]}
     - {testo: "Chi lo nega sostiene che lo scopo era sconfiggere Hamas, che avvisi e aiuti contraddicono quell’intento e che i dati sulla fame sono inaffidabili.", fonti: [besa, herf, bernstein]}
     - {testo: "Quanti fossero combattenti. Il governo israeliano parla di circa un combattente ogni uno o due civili; dati militari riservati, riportati dalla stampa, indicavano circa l’83% di civili a maggio 2025. È un calcolo, non un conteggio diretto.", fonti: [idf70, dati972]}
     - {testo: "Come cambierà il giudizio. Nel novembre 2026 la Corte ha stabilito, nove voti contro sei, che il Myanmar commise genocidio contro i rohingya. Se così abbia abbassato la soglia della prova è discusso.", fonti: [myanmar]}
   miti:
+    - {mito: "Tutto è cominciato il 7 ottobre.", realta: "Quel giorno cominciò questa guerra, non il conflitto. Gaza era già sotto blocco, e per l’ONU ancora occupata.", fonti: [cig2024, ochavittime, filiu]}
     - {mito: "Gli Stati dell’ONU hanno votato che è genocidio.", realta: "La conclusione è della commissione d’inchiesta, composta da esperti indipendenti nominati dal Consiglio per i diritti umani. L’Assemblea ha condannato a larghissima maggioranza la fame come arma, senza un voto sulla parola genocidio.", fonti: [coi2025, assemblea]}
     - {mito: "La Corte dell’Aia ha già condannato Israele per genocidio.", realta: "Non ancora. Nel gennaio 2024 ha ordinato misure di protezione, riconoscendo plausibile il diritto dei palestinesi a essere protetti. Il processo prosegue: la replica del Sudafrica è attesa a novembre 2027.", fonti: [cig, scadenze]}
     - {mito: "I morti di Gaza sono un’invenzione di Hamas.", realta: "L’ONU considera affidabili quei dati, studi indipendenti indicano cifre più alte e un responsabile militare israeliano ne ha accettato l’ordine di grandezza.", fonti: [lancet, idf70]}
@@ -110,14 +120,27 @@ conseguenze:
     - {testo: "È troppo presto per dirlo. Il processo all’Aia durerà probabilmente ancora anni.", fonti: [scadenze]}
 lettura:
   testo:
-    - "La paura degli israeliani dopo il 7 ottobre è vera, e così la disperazione dei palestinesi. Nessuna delle due cancella l’altra. Uccidere e rapire civili non è resistenza; affamare e radere al suolo un territorio con chi ci abita non è difesa. Chi accetta una di queste frasi e rifiuta l’altra sta scegliendo un’appartenenza, non un criterio."
-    - "Le responsabilità non sono però uguali per scala e potere: una parte controllava cielo, confini e aiuti, e i morti palestinesi sono decine di volte più numerosi. Sulla parola genocidio, chi ha indagato per l’ONU e grandi organizzazioni, anche israeliane, risponde sì; Israele e altri studiosi no; il giudice competente deve ancora decidere. Una sentenza stabilisce una responsabilità davanti alla legge; il giudizio storico non deve aspettarla, come non l’ha aspettata per gli armeni. E un veto dice qualcosa sugli interessi di chi lo pone, non sui fatti."
+    - "La paura degli israeliani dopo il 7 ottobre è vera, e così la disperazione dei palestinesi. Ma le due storie non cominciano lo stesso giorno: chi parte dal 7 ottobre vede solo una difesa, chi ignora il 7 ottobre vede solo una resistenza. Uccidere e rapire civili non è resistenza; affamare e radere al suolo un territorio con chi ci abita non è difesa. Chi accetta una di queste frasi e rifiuta l’altra sta scegliendo un’appartenenza, non un criterio."
+    - "Le responsabilità non sono però uguali per scala e potere: una parte controllava cielo, confini e aiuti, e i morti palestinesi sono decine di volte più numerosi. Un bambino affamato non ha una colpa che il suo governo possa avergli trasmesso: per questo nessuna giustificazione regge. Sulla parola genocidio, chi ha indagato per l’ONU e grandi organizzazioni, anche israeliane, risponde sì; Israele e altri studiosi no; il giudice competente deve ancora decidere. Una sentenza stabilisce una responsabilità davanti alla legge; il giudizio storico non deve aspettarla, come non l’ha aspettata per gli armeni. E un veto dice qualcosa sugli interessi di chi lo pone, non sui fatti."
   fonti: [coi2025, coi2024, amnesty2025, btselem, bernstein]
 collegati:
+  - {id: occupazione-1967, nota: "I cinquantasei anni che precedono il 7 ottobre."}
   - {id: palestina-1948, nota: "La guerra da cui discendono i profughi di Gaza e le paure di entrambi i popoli."}
   - {id: shoah, nota: "Eventi diversi. Dalla Shoah nacque la Convenzione del 1948, la stessa legge invocata oggi all’Aia."}
   - {id: ruanda, nota: "Che cosa serve, e quanto tempo passa, perché un tribunale riconosca un genocidio."}
 fonti:
+  - {id: gallant, tipo: primaria, citazione: "Y. Gallant, dichiarazione video sull’assedio di Gaza, 9 ottobre 2023"}
+  - {id: coibambini, tipo: primaria, citazione: "Commissione d’inchiesta dell’ONU, «The essence of childhood has been destroyed», A/HRC/62/CRP.2, 23 giugno 2026", nota: "Consultato attraverso la stampa. Israele lo ha definito diffamatorio."}
+  - {id: cig2024, tipo: primaria, citazione: "Corte internazionale di giustizia, parere consultivo sui territori palestinesi occupati, 19 luglio 2024"}
+  - {id: protocollo, tipo: primaria, citazione: "Primo Protocollo aggiuntivo alle Convenzioni di Ginevra, 1977, articolo 54", nota: "Israele non lo ha ratificato, ma il divieto vale anche come diritto consuetudinario."}
+  - {id: ochavittime, tipo: primaria, citazione: "ONU, OCHA, Data on casualties, 2008-settembre 2023"}
+  - {id: pcbs, tipo: primaria, citazione: "Ufficio centrale di statistica palestinese, dati sui profughi, 2024-2025"}
+  - {id: btselemdati, tipo: secondaria, citazione: "B’Tselem, dati sulle vittime, 1987-2009"}
+  - {id: filiu, tipo: secondaria, citazione: "J.-P. Filiu, Gaza. A History, 2014"}
+  - {id: morris, tipo: secondaria, citazione: "B. Morris, The Birth of the Palestinian Refugee Problem Revisited, 2004"}
+  - {id: qatar, tipo: secondaria, citazione: "Jerusalem Post e Times of Israel, sulle parole di Netanyahu riguardo ai fondi del Qatar a Gaza, marzo 2019"}
+  - {id: inss, tipo: secondaria, citazione: "U. Dekel, «The Long-Awaited Victory Over Hamas Was Not Achieved. What Now?», INSS, febbraio 2025", nota: "Centro israeliano di studi strategici."}
+  - {id: rsis, tipo: secondaria, citazione: "RSIS, «Why Gaza Remains Israel’s Unfinished War», 14 luglio 2025"}
   - {id: abusaif, tipo: primaria, citazione: "A. Abu Saif, Don’t Look Left. A Diary of Genocide, 2024", nota: "Diario dei primi mesi. L’autore è stato ministro dell’Autorità Palestinese."}
   - {id: hamas, tipo: primaria, citazione: "Hamas, Our Narrative… Operation Al-Aqsa Flood, 21 gennaio 2024"}
   - {id: netanyahu, tipo: primaria, citazione: "B. Netanyahu, discorsi all’Assemblea generale dell’ONU, settembre 2025 e settembre 2026"}

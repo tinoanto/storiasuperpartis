@@ -89,6 +89,7 @@ lettura:
     - "Riconoscere la paura degli uni non rende accettabile il divieto di ritorno; riconoscere l’espulsione degli altri non rende illegittima la vita di chi oggi abita in Israele. I governi arabi, che parlavano in nome dei palestinesi, seguirono spesso i propri interessi. Chi perse di più fu chi poté decidere di meno."
   fonti: [dichiarazione, zureiq, morris2004, shlaim]
 collegati:
+  - {id: occupazione-1967, nota: "Che cosa accadde ai territori rimasti fuori da Israele."}
   - {id: shoah, nota: "Lo sterminio rese urgente, per molti sopravvissuti, avere uno Stato."}
   - {id: gaza, nota: "Una parte della popolazione di Gaza discende dai profughi del 1948."}
   - {id: spartizione-india, nota: "Negli stessi mesi, un’altra partenza britannica e un’altra divisione con milioni di profughi."}
