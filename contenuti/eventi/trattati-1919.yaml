@@ -116,6 +116,7 @@ collegati:
   - {id: grande-depressione, nota: "La crisi che travolse quell’equilibrio."}
   - {id: nazismo, nota: "Chi sfruttò quel rancore."}
   - {id: anfal, nota: "Che cosa accadde ai curdi dell’Iraq."}
+  - {id: iraq-2003, nota: "Lo Stato creato allora, invaso."}
 fonti:
   - {id: wilson14, tipo: primaria, citazione: "Woodrow Wilson, Quattordici punti, 8 gennaio 1918"}
   - {id: clemenceau, tipo: primaria, citazione: "Verbali del Consiglio dei Quattro, marzo-giugno 1919, editi da P. Mantoux, 1955"}

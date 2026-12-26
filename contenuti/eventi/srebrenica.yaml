@@ -96,6 +96,7 @@ lettura:
 collegati:
   - {id: ruanda, nota: "Un anno prima, un’altra protezione dell’ONU venuta meno."}
   - {id: gaza, nota: "Un altro caso in cui si discute di intento e di prevenzione mancata."}
+  - {id: jugoslavia, nota: "Le guerre intorno a quel luglio."}
 fonti:
   - {id: direttiva, tipo: primaria, citazione: "Comando supremo serbo-bosniaco, Direttiva 7, marzo 1995", nota: "Ordine di una parte, che la accusa."}
   - {id: mladic, tipo: primaria, citazione: "R. Mladić, dichiarazione filmata a Srebrenica, 11 luglio 1995", nota: "Parole del comandante responsabile."}

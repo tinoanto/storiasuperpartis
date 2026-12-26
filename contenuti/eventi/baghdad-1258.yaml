@@ -88,6 +88,7 @@ collegati:
   - {id: peste-nera, nota: "I collegamenti creati dall’Impero mongolo unirono l’Eurasia, un secolo prima della peste."}
   - {id: gengis-khan, nota: "Le origini dell’impero mongolo."}
   - {id: tamerlano, nota: "La seconda distruzione della città, nel 1401."}
+  - {id: iraq-2003, nota: "Baghdad, sette secoli e mezzo dopo."}
 fonti:
   - {id: lettera, tipo: primaria, citazione: "Hülegü, lettera a Luigi IX di Francia, 1262", nota: "Il vincitore vanta la strage: la cifra può essere gonfiata."}
   - {id: tusi, tipo: primaria, citazione: "Resoconto della presa di Baghdad attribuito a Nasir al-Din al-Tusi, aggiunto all’opera di Juvayni", nota: "Consigliere di Hülegü."}

@@ -1,0 +1,139 @@
+id: crisi-2008
+titolo: "La crisi finanziaria mondiale"
+inizio: 2007
+fine: 2012
+dataTesto: "2008"
+periodoLocale: "Stati Uniti, Europa, tutto il mondo"
+luoghi:
+  - {nome: "New York", lat: 40.71, lon: -74.01}
+  - {nome: "Cleveland", lat: 41.5, lon: -81.69}
+  - {nome: "Atene", lat: 37.98, lon: 23.73}
+  - {nome: "Reykjavik", lat: 64.15, lon: -21.94}
+aree: [nord-america, europa]
+temi: [economia, diritti]
+inBreve: "Le banche prestano soldi a chi non può restituirli, impacchettano i debiti e li vendono come oro. Qualcuno scommette che crollerà tutto, e intanto continua a venderli. Quando crolla, i governi trovano in una settimana il denaro che per gli ospedali non c’era. Milioni di famiglie perdono casa e lavoro. In prigione va quasi solo qualche banchiere islandese. Chi ha pagato di più non aveva mai sentito quelle sigle."
+antefatti:
+  - {quando: "1929-1980", testo: "Dopo la grande crisi si mettono regole alle banche. Dagli anni 1980 si tolgono una alla volta.", fonti: [tooze, fcic], evento: grande-depressione}
+  - {quando: "1999-2006", testo: "Denaro a basso costo e salari fermi. Si compra casa a debito e i prezzi raddoppiano.", fonti: [tooze, mian]}
+fatti:
+  - {testo: "Agenti e banche offrirono mutui ingannevoli, soprattutto in quartieri neri e ispanici.", fonti: [fcic, wellsbalt]}
+  - {testo: "Le agenzie di valutazione diedero il voto massimo a prodotti tossici e furono pagate da chi li vendeva.", fonti: [fcic, senatolevin]}
+  - {testo: "Goldman Sachs vendette ai clienti titoli contro cui scommetteva.", fonti: [senatolevin]}
+  - {testo: "Il 15 settembre 2008 fallì Lehman Brothers. Il credito mondiale si bloccò.", fonti: [tooze]}
+  - {testo: "Gli Stati Uniti stanziarono 700 miliardi per le banche. La banca centrale prestò migliaia di miliardi anche a istituti europei.", fonti: [tarp, tooze]}
+  - {testo: "Circa dieci milioni di famiglie americane persero la casa. I disoccupati nel mondo aumentarono di decine di milioni.", fonti: [mian, oil]}
+  - {testo: "In Europa la crisi arrivò ai debiti pubblici. In Grecia il prodotto calò di un quarto.", fonti: [grecia, tooze]}
+potere:
+  rapporto: "Istituti giudicati troppo grandi per fallire contro clienti, contribuenti e Stati piccoli."
+  giustificazione: "Diffondere il rischio e la proprietà della casa."
+  riscontro: "Messaggi interni definivano i propri prodotti spazzatura."
+  fonti: [senatolevin, fcic, wellsbalt]
+bilancio:
+  vantaggio: "Dirigenti con i premi in tasca. Chi ricomprò case e azioni a prezzi bassi."
+  danno: "Famiglie nere e ispaniche, giovani del sud Europa, malati greci, lavoratori migranti."
+  prevale: "Le grandi banche, dopo il salvataggio."
+  fonti: [mian, oil, tooze]
+prospettive:
+  - parte: "Famiglie sfrattate"
+    ruolo: vittima
+    sintesi: "Mi dissero di firmare qui e qui. Era il giorno del compleanno di mia figlia."
+    racconto: "A Cleveland il suo quartiere perse una casa su quattro. A Baltimora ex impiegati ammisero che alcune filiali chiamavano quei mutui prestiti del ghetto."
+    voce: diretta
+    motivi:
+      obiettivi: "Una casa."
+      timori: "Il cartello davanti al giardino."
+      convinzioni: "Mi avevano detto che me lo potevo permettere."
+    fonti: [wellsbalt]
+  - parte: "Banchieri"
+    ruolo: responsabile
+    sintesi: "Finché la musica suona, devi alzarti e ballare."
+    racconto: "Lo disse il capo di Citigroup nel luglio 2007. Molti si fidavano davvero dei modelli matematici."
+    voce: diretta
+    motivi:
+      obiettivi: "Profitto trimestrale."
+      timori: "Restare indietro."
+      convinzioni: "I mercati si correggono da soli."
+    fonti: [prince, senatolevin]
+  - parte: "Governi e banche centrali"
+    ruolo: terzo
+    sintesi: "Se non lo facciamo, lunedì non avremo più un’economia."
+    racconto: "Così, secondo i presenti, il capo della banca centrale americana Bernanke. Alan Greenspan ammise di avere trovato un difetto nella propria ideologia."
+    voce: diretta
+    motivi:
+      obiettivi: "Evitare un altro 1929."
+      timori: "La fila agli sportelli."
+      convinzioni: "Non c’è tempo per la giustizia."
+    fonti: [greenspan, tarp]
+  - parte: "Greci e altri paesi indebitati"
+    ruolo: vittima
+    sintesi: "La morte arrivò prima della pensione."
+    racconto: "Un farmacista di settantasette anni, Dimitris Christoulas, si uccise davanti al parlamento lasciando un biglietto. I governi greci avevano truccato i conti. I prestiti andarono in gran parte a rimborsare banche francesi e tedesche."
+    voce: diretta
+    motivi:
+      obiettivi: "Lavoro, medicine."
+      timori: "Un altro taglio."
+      convinzioni: "Paghiamo noi quello che altri si sono mangiati."
+    fonti: [christoulas, grecia]
+  - parte: "Contribuenti e creditori del nord"
+    ruolo: terzo
+    sintesi: "Perché devo pagare per chi non ha pagato le tasse?"
+    racconto: "In Germania e in Finlandia molti vedevano nei piani un premio alla furbizia. Pochi governi spiegarono dove finivano i soldi."
+    voce: altrui
+    motivi:
+      obiettivi: "Regole rispettate."
+      timori: "Pagare per sempre."
+      convinzioni: "Noi i sacrifici li abbiamo già fatti."
+    fonti: [tooze, grecia]
+  - parte: "Protesta"
+    ruolo: protagonista
+    sintesi: "Siamo il novantanove per cento."
+    racconto: "Gli indignati spagnoli e Occupy Wall Street riempirono le piazze nel 2011. Altri scontenti votarono i nazionalisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Regole, redistribuzione."
+      timori: "Che ricominciasse tutto."
+      convinzioni: "Hanno salvato loro e non noi."
+    fonti: [occupy]
+intreccio: "Salari fermi e prestiti facili si tennero in piedi a vicenda. Chi vedeva il pericolo guadagnava a tacere. Al momento del crollo la scelta fu tra salvare banche colpevoli e lasciar cadere tutti, e nessuno preparò per tempo una terza possibilità."
+vociMancanti: "I lavoratori cinesi e i muratori del Golfo rimandati a casa. Le donne che ripresero in casa le cure tagliate. I paesi poveri, colpiti dall’aumento del cibo nel 2008."
+valutazione:
+  consenso:
+    - {testo: "La crisi era evitabile. Lo concluse la commissione d’inchiesta americana.", fonti: [fcic]}
+  contesi:
+    - {testo: "Se le case comprate dai poveri abbiano causato il crollo. I dati mostrano debiti alti anche tra ceti medi e investitori.", fonti: [mian, fcic]}
+    - {testo: "Se l’austerità europea fosse necessaria. Il Fondo monetario ammise di averne sottovalutato i danni.", fonti: [fmi, grecia, tooze]}
+  miti:
+    - {mito: "Nessuno poteva prevederla.", realta: "Alcuni economisti e funzionari la previdero. Una di loro, Brooksley Born, fu messa da parte.", fonti: [fcic]}
+    - {mito: "I greci erano pigri.", realta: "Lavoravano più ore della media europea.", fonti: [grecia, oil]}
+certezza: {livello: alto, motivazione: "Commissioni parlamentari, messaggi interni e dati pubblici."}
+conseguenze:
+  breve:
+    - {testo: "L’Islanda processa i banchieri. Negli Stati Uniti finisce in carcere un solo dirigente di banca d’investimento.", fonti: [islandaspec, tooze]}
+  lungo:
+    - {testo: "Le disuguaglianze crescono e la sfiducia alimenta movimenti contro il sistema, a destra e a sinistra.", fonti: [tooze, occupy]}
+    - {testo: "Le banche salvate sono oggi più grandi.", fonti: [tooze]}
+lettura:
+  testo:
+    - "Il capo di Citigroup parlava di musica e di ballo. A Cleveland, nella stessa estate, i vicini rubavano il rame dalle case vuote. Si trattava dello stesso prodotto finanziario, visto dai due capi."
+    - "Chi salvò le banche evitò probabilmente un disastro peggiore. Lo dissero, ed è verosimile. Avrebbero potuto salvare anche i mutui, e costava meno. Scelsero, e fu una scelta, anche se la chiamarono necessità."
+  fonti: [wellsbalt, prince, christoulas, fcic, tooze]
+collegati:
+  - {id: grande-depressione, nota: "La crisi del 1929 che si voleva evitare."}
+  - {id: europa-unita, nota: "La moneta comune messa alla prova."}
+  - {id: rivoluzione-industriale, nota: "L’origine dell’economia moderna."}
+  - {id: rivolte-arabe, nota: "Il prezzo del pane due anni dopo."}
+fonti:
+  - {id: prince, tipo: primaria, citazione: "Charles Prince, intervista al Financial Times, 9 luglio 2007"}
+  - {id: greenspan, tipo: primaria, citazione: "Alan Greenspan, audizione alla Camera americana, 23 ottobre 2008"}
+  - {id: tarp, tipo: primaria, citazione: "Stati Uniti, Emergency Economic Stabilization Act, 3 ottobre 2008, e rapporti dell’ispettore SIGTARP"}
+  - {id: senatolevin, tipo: primaria, citazione: "Senato degli Stati Uniti, Wall Street and the Financial Crisis, 13 aprile 2011", nota: "Con messaggi interni delle banche."}
+  - {id: wellsbalt, tipo: primaria, citazione: "Città di Baltimora contro Wells Fargo, dichiarazioni giurate di ex dipendenti, 2009"}
+  - {id: christoulas, tipo: primaria, citazione: "Dimitris Christoulas, biglietto, 4 aprile 2012"}
+  - {id: occupy, tipo: primaria, citazione: "Manifesto ¡Democracia real ya!, 15 maggio 2011, e Dichiarazione dell’occupazione di New York, 29 settembre 2011"}
+  - {id: islandaspec, tipo: primaria, citazione: "Commissione speciale del parlamento islandese, rapporto, 12 aprile 2010"}
+  - {id: fmi, tipo: primaria, citazione: "O. Blanchard, D. Leigh, Growth Forecast Errors and Fiscal Multipliers, FMI, gennaio 2013", nota: "Autocritica."}
+  - {id: fcic, tipo: secondaria, citazione: "Financial Crisis Inquiry Commission, rapporto finale, gennaio 2011", nota: "Con opinioni dissenzienti."}
+  - {id: grecia, tipo: secondaria, citazione: "ESMT Berlin, Where Did the Greek Bailout Money Go?, 2016, e A. Kentikelenis et al., «Greece’s Health Crisis», The Lancet 383, 2014"}
+  - {id: oil, tipo: secondaria, citazione: "Organizzazione internazionale del lavoro, Global Employment Trends, 2009-2013"}
+  - {id: mian, tipo: secondaria, citazione: "A. Mian, A. Sufi, House of Debt, 2014"}
+  - {id: tooze, tipo: secondaria, citazione: "A. Tooze, Crashed, 2018"}

@@ -1,0 +1,140 @@
+id: jugoslavia
+titolo: "Le guerre in Jugoslavia"
+inizio: 1991
+fine: 1999
+dataTesto: "1992-1995, dalla Slovenia al Kosovo 1991-1999"
+periodoLocale: "ex Jugoslavia"
+luoghi:
+  - {nome: "Sarajevo", lat: 43.86, lon: 18.41}
+  - {nome: "Vukovar", lat: 45.35, lon: 19}
+  - {nome: "Omarska", lat: 44.89, lon: 16.88}
+  - {nome: "Mostar", lat: 43.34, lon: 17.81}
+  - {nome: "Pristina", lat: 42.66, lon: 21.17}
+  - {nome: "Belgrado", lat: 44.79, lon: 20.45}
+aree: [europa]
+temi: [guerre, diritti, religioni, migrazioni]
+inBreve: "Un paese dove ci si sposava tra chiese e moschee si divide a cannonate. I capi nazionalisti accendono le paure in televisione e i loro uomini svuotano i villaggi. Sarajevo è assediata per quasi quattro anni sotto gli occhi dell’ONU. Le vittime più numerose sono i bosniaci musulmani. I crimini serbi sono i più estesi, ma anche croati, bosniaci e albanesi ne commettono. Poi arriva la NATO, e bombarda anche lei dei civili."
+antefatti:
+  - {quando: "1941-1980", testo: "Durante la seconda guerra mondiale ustascia croati uccidono centinaia di migliaia di serbi, ebrei e rom, e cetnici serbi massacrano musulmani e croati. Tito vieta di parlarne e tiene insieme sei repubbliche.", fonti: [ramet, silber], evento: seconda-guerra}
+  - {quando: "1981-1990", testo: "Debiti, inflazione e la fine del comunismo. Slobodan Milošević toglie l’autonomia al Kosovo. In Croazia vince Franjo Tuđman.", fonti: [silber, memorandum], evento: muro-berlino}
+fatti:
+  - {testo: "Nel 1991 Slovenia e Croazia si dichiararono indipendenti. L’esercito jugoslavo e milizie serbe distrussero Vukovar e fucilarono circa 260 prigionieri a Ovčara.", fonti: [tpiy, silber]}
+  - {testo: "Dall’aprile 1992 forze serbo-bosniache presero il 70 per cento della Bosnia, con campi come Omarska e stupri sistematici.", fonti: [tpiy, omarska]}
+  - {testo: "L’assedio di Sarajevo uccise circa 11.500 persone.", fonti: [bbd, filipovic]}
+  - {testo: "Nel 1993 forze croate combatterono i bosniaci e uccisero oltre cento civili ad Ahmići. Forze bosniache tennero serbi in condizioni atroci a Čelebići.", fonti: [tpiy]}
+  - {testo: "Nel 1995 oltre 8.000 uomini furono uccisi a Srebrenica. In agosto l’offensiva croata Tempesta fece fuggire circa 200.000 serbi, e centinaia di anziani furono uccisi.", fonti: [tpiy, tempesta]}
+  - {testo: "In Bosnia i morti documentati sono 97.207, di cui 39.684 civili.", fonti: [bbd]}
+  - {testo: "In Kosovo, nel 1998-1999, morirono o sparirono circa 13.500 persone, in gran parte albanesi. La NATO bombardò la Serbia per 78 giorni senza mandato dell’ONU e uccise circa 500 civili.", fonti: [kosovo, hrwnato]}
+potere:
+  rapporto: "I serbi avevano ereditato la maggior parte delle armi. L’embargo dell’ONU lasciò i bosniaci quasi disarmati."
+  giustificazione: "Proteggere il proprio popolo da un nuovo 1941."
+  riscontro: "Karadžić e Tuđman discussero la spartizione della Bosnia. La paura era vera, il pericolo costruito."
+  fonti: [tpiy, silber, memorandum]
+bilancio:
+  vantaggio: "Capi nazionalisti e contrabbandieri. Nuovi Stati."
+  danno: "I bosniaci musulmani. Poi gli albanesi del Kosovo, i serbi di Croazia, i rom."
+  prevale: "Croazia e Slovenia. In Bosnia nessuno."
+  fonti: [bbd, tempesta, ramet]
+prospettive:
+  - parte: "Bosniaci musulmani"
+    ruolo: vittima
+    sintesi: "Attraversavo il ponte con le taniche e contavo fino a tre."
+    racconto: "Zlata Filipović, undici anni, tenne un diario sotto le bombe. Nusreta Sivac, giudice, fu prigioniera a Omarska insieme ai suoi torturatori di quartiere."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere in un paese per tutti."
+      timori: "Il cecchino, il vicino."
+      convinzioni: "Siamo europei, non ci lasceranno morire."
+    fonti: [filipovic, omarska]
+  - parte: "Dirigenti e forze serbe"
+    ruolo: responsabile
+    sintesi: "Portate la Bosnia all’inferno, e il popolo musulmano forse alla scomparsa."
+    racconto: "Karadžić lo disse in parlamento nell’ottobre 1991. Molti serbi ricordavano i nonni uccisi a Jasenovac. A Belgrado, per anni, altri serbi manifestarono contro la guerra."
+    voce: diretta
+    motivi:
+      obiettivi: "Tutti i serbi in uno Stato."
+      timori: "Diventare minoranza."
+      convinzioni: "Ci difendiamo."
+    fonti: [karadzic, memorandum]
+  - parte: "Croati"
+    ruolo: terzo
+    sintesi: "Vukovar non sarà dimenticata."
+    racconto: "Aggrediti nel 1991, poi alleati a turno dei bosniaci e loro nemici. A Mostar abbatterono un ponte di quattro secoli."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato entro i confini, parte della Bosnia."
+      timori: "Restare con Belgrado."
+      convinzioni: "La guerra è stata solo di difesa."
+    fonti: [tpiy, tempesta]
+  - parte: "Serbi cacciati e civili di Serbia"
+    ruolo: vittima
+    sintesi: "Partimmo sul trattore. Mia madre non volle salire."
+    racconto: "I profughi della Krajina non trovarono grande accoglienza in Serbia. A Varvarin la NATO colpì un ponte il giorno di mercato."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Di noi non si parla."
+      convinzioni: "Non eravamo tutti Milošević."
+    fonti: [tempesta, hrwnato]
+  - parte: "Albanesi del Kosovo"
+    ruolo: vittima
+    sintesi: "Per dieci anni avemmo scuole nelle cantine."
+    racconto: "Ibrahim Rugova predicò la nonviolenza. Il mondo ascoltò dopo che l’UÇK prese le armi. Dopo la guerra gruppi albanesi uccisero e cacciarono serbi e rom."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza."
+      timori: "I paramilitari."
+      convinzioni: "Senza la NATO non ci saremmo più."
+    fonti: [kosovo]
+  - parte: "ONU, Europa, Stati Uniti"
+    ruolo: terzo
+    sintesi: "È l’ora dell’Europa."
+    racconto: "Lo disse il ministro lussemburghese Poos nel 1991. I caschi blu contavano le granate. La NATO agì tardi in Bosnia, e in Kosovo senza il Consiglio di sicurezza."
+    voce: diretta
+    motivi:
+      obiettivi: "Non farsi coinvolgere, poi salvare la credibilità."
+      timori: "Un altro Vietnam."
+      convinzioni: "Sono odi antichi, non si può fare molto."
+    fonti: [tpiy, hrwnato]
+intreccio: "Quando lo Stato comune si svuotò, i dirigenti cambiarono bandiera per restare al potere e trovarono pronte memorie mai affrontate. Chi non apparteneva a una parte sola non ebbe un esercito. L’esterno riconobbe confini e non chi ci viveva."
+vociMancanti: "Le famiglie miste. I disertori, decine di migliaia. Le donne che portarono a giudizio lo stupro di guerra a Foča."
+valutazione:
+  consenso:
+    - {testo: "Le campagne di espulsione serbe in Bosnia furono pianificate. A Srebrenica fu genocidio, secondo due corti internazionali.", fonti: [tpiy, bbd]}
+    - {testo: "Tutte le parti commisero crimini, in misura diversa.", fonti: [tpiy, tempesta, kosovo]}
+  contesi:
+    - {testo: "Se vi fu genocidio anche in altri comuni nel 1992. Il tribunale non lo ha ritenuto provato, molti studiosi e superstiti lo sostengono.", fonti: [tpiy, omarska]}
+    - {testo: "Se l’intervento della NATO in Kosovo fosse giustificato. Una commissione indipendente lo definì illegale ma legittimo.", fonti: [kosovo, hrwnato]}
+    - {testo: "Se l’operazione Tempesta fosse un’espulsione pianificata. I generali croati furono condannati e poi assolti in appello.", fonti: [tempesta]}
+  miti:
+    - {mito: "Erano odi secolari.", realta: "Prima del 1991 a Sarajevo circa un matrimonio su quattro era misto.", fonti: [silber, ramet]}
+    - {mito: "Furono tutti ugualmente colpevoli.", realta: "I dati mostrano che oltre quattro quinti dei civili uccisi in Bosnia erano bosniaci musulmani.", fonti: [bbd]}
+certezza: {livello: alto, motivazione: "Dieci milioni di pagine processuali e un conteggio nome per nome."}
+conseguenze:
+  breve:
+    - {testo: "Gli accordi di Dayton del 1995 dividono la Bosnia in due entità, assai bloccate.", fonti: [silber]}
+  lungo:
+    - {testo: "Il tribunale dell’ONU condanna novanta persone, tra cui Karadžić e Mladić all’ergastolo. Milošević muore in cella prima della sentenza.", fonti: [tpiy]}
+    - {testo: "Il Kosovo si dichiara indipendente nel 2008. Serbia, Russia e altri non lo riconoscono. Mosca cita quel precedente per l’Ucraina.", fonti: [kosovo]}
+lettura:
+  testo:
+    - "Il Libro dei morti di Bosnia lo fece un gruppo che cercava i nomi di tutti, serbi compresi. Trovò un totale più basso di quello ripetuto dai politici, e ricevette minacce. Mostrò anche, meglio di qualsiasi discorso, chi era stato ucciso di più."
+    - "Un contadino serbo della Krajina e una giudice bosniaca di Prijedor persero la casa nella stessa guerra. Non per mano della stessa gente e non nella stessa misura. Riconoscere la seconda cosa non obbliga a negare la prima."
+  fonti: [filipovic, karadzic, tempesta, tpiy, bbd]
+collegati:
+  - {id: srebrenica, nota: "Il genocidio del luglio 1995."}
+  - {id: seconda-guerra, nota: "I massacri mai elaborati."}
+  - {id: muro-berlino, nota: "La fine dei regimi dell’Est."}
+  - {id: libia-balcani, nota: "Le guerre balcaniche di inizio secolo."}
+fonti:
+  - {id: memorandum, tipo: primaria, citazione: "Accademia serba delle scienze, Memorandum, 1986"}
+  - {id: karadzic, tipo: primaria, citazione: "Radovan Karadžić, discorso al parlamento bosniaco, 14-15 ottobre 1991"}
+  - {id: filipovic, tipo: primaria, citazione: "Zlata Filipović, Diario di Zlata, 1993"}
+  - {id: omarska, tipo: primaria, citazione: "Testimonianze di Nusreta Sivac e altri prigionieri di Omarska, 1993-2012"}
+  - {id: tempesta, tipo: primaria, citazione: "TPIY, Gotovina e altri, sentenze del 15 aprile 2011 e 16 novembre 2012, e Comitato Helsinki croato, rapporto, 1999"}
+  - {id: tpiy, tipo: primaria, citazione: "Tribunale penale internazionale per l’ex Jugoslavia, sentenze, 1996-2017"}
+  - {id: hrwnato, tipo: secondaria, citazione: "Human Rights Watch, Civilian Deaths in the NATO Air Campaign, 2000"}
+  - {id: kosovo, tipo: secondaria, citazione: "Commissione internazionale indipendente sul Kosovo, The Kosovo Report, 2000, e Humanitarian Law Center, Kosovo Memory Book"}
+  - {id: bbd, tipo: secondaria, citazione: "Centro di ricerca e documentazione di Sarajevo, Bosnian Book of the Dead, 2007-2012", nota: "Conteggio nominativo."}
+  - {id: silber, tipo: secondaria, citazione: "L. Silber, A. Little, The Death of Yugoslavia, 1995"}
+  - {id: ramet, tipo: secondaria, citazione: "S. P. Ramet, The Three Yugoslavias, 2006"}

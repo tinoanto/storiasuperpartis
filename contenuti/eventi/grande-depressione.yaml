@@ -104,6 +104,7 @@ collegati:
   - {id: trattati-1919, nota: "I debiti e le riparazioni che la prepararono."}
   - {id: rivoluzione-industriale, nota: "Il sistema che si inceppò."}
   - {id: nazismo, nota: "Chi ne approfittò in Germania."}
+  - {id: crisi-2008, nota: "La crisi che le somigliò di più."}
 fonti:
   - {id: mellon, tipo: primaria, citazione: "Herbert Hoover, Memoirs, vol. 3, 1952", nota: "Riferisce le parole di Mellon per criticarle."}
   - {id: roosevelt, tipo: primaria, citazione: "F. D. Roosevelt, discorso d’insediamento, 4 marzo 1933, e Social Security Act, 1935"}

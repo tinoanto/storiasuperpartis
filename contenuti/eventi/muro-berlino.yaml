@@ -112,6 +112,7 @@ collegati:
   - {id: sessantotto, nota: "Praga, un’altra primavera repressa."}
   - {id: tiananmen, nota: "L’esito opposto, pochi mesi prima."}
   - {id: fine-urss, nota: "Il passo successivo."}
+  - {id: jugoslavia, nota: "L’altra faccia della fine del comunismo."}
 fonti:
   - {id: solidarnosc, tipo: primaria, citazione: "Accordi di Danzica, 31 agosto 1980, e Tavola rotonda polacca, 5 aprile 1989"}
   - {id: lipsia, tipo: primaria, citazione: "Appello dei sei di Lipsia, 9 ottobre 1989, e testimonianze dei manifestanti"}

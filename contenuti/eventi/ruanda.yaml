@@ -108,6 +108,8 @@ collegati:
   - {id: congo, nota: "Un altro caso in cui il dominio europeo trasformò le società dell’Africa centrale."}
   - {id: shoah, nota: "Persone comuni che uccidono: una domanda che ritorna."}
   - {id: gaza, nota: "Riconoscere un genocidio mentre avviene, o solo dopo."}
+  - {id: guerre-congo, nota: "Le guerre che seguirono nel paese vicino."}
+  - {id: darfur, nota: "Il decennio dopo il mai più."}
 fonti:
   - {id: hatzfeld2000, tipo: primaria, citazione: "J. Hatzfeld, Dans le nu de la vie, 2000", nota: "Testimonianze di sopravvissuti raccolte da un giornalista."}
   - {id: hatzfeld2003, tipo: primaria, citazione: "J. Hatzfeld, Une saison de machettes, 2003", nota: "Racconti di un gruppo di assassini in carcere."}

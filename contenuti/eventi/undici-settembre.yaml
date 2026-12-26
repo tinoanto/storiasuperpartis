@@ -1,0 +1,131 @@
+id: undici-settembre
+titolo: "L’11 settembre e la guerra in Afghanistan"
+inizio: 2001
+fine: 2021
+dataTesto: "2001-2021"
+periodoLocale: "Stati Uniti, Afghanistan, Pakistan"
+luoghi:
+  - {nome: "New York", lat: 40.71, lon: -74.01}
+  - {nome: "Kabul", lat: 34.53, lon: 69.17}
+  - {nome: "Kunduz", lat: 36.73, lon: 68.86}
+  - {nome: "Guantánamo", lat: 19.9, lon: -75.13}
+  - {nome: "Waziristan", lat: 32.98, lon: 70.15}
+aree: [nord-america, asia-centrale, asia-meridionale]
+temi: [guerre, religioni, diritti]
+inBreve: "Diciannove uomini, nessuno dei quali afghano, uccidono quasi tremila persone in una mattina. Gli Stati Uniti rovesciano il regime che ospitava il loro capo e restano vent’anni. Costruiscono scuole e prigioni segrete. Muoiono quasi centottantamila persone, in gran parte afghane. Nell’agosto 2021 i talebani tornano a Kabul in pochi giorni. Le ragazze che erano andate a scuola vengono rimandate a casa."
+antefatti:
+  - {quando: "1979-1996", testo: "Guerra contro i sovietici, poi tra afghani. Osama bin Laden, saudita, vi trova una base. Le truppe americane si stabiliscono in Arabia dopo il 1990.", fonti: [binladen, commissione911], evento: afghanistan-1979}
+  - {quando: "1996-2001", testo: "I talebani portano ordine e un regime durissimo. Vietano la scuola alle ragazze e massacrano hazara.", fonti: [barfield2, rawa]}
+fatti:
+  - {testo: "L’11 settembre 2001 Al Qaida dirottò quattro aerei e uccise 2.977 persone.", fonti: [commissione911]}
+  - {testo: "I talebani chiesero prove e proposero un altro paese per il processo. Washington rifiutò. Il 7 ottobre cominciarono i bombardamenti.", fonti: [bush01, barfield2]}
+  - {testo: "Sospettati furono torturati in carceri segrete della CIA e a Guantánamo, molti senza accusa.", fonti: [senatocia]}
+  - {testo: "Nel 2015 un aereo americano distrusse l’ospedale di Medici senza frontiere a Kunduz, uccidendo 42 persone.", fonti: [msfkunduz]}
+  - {testo: "I talebani e lo Stato islamico uccisero migliaia di civili con bombe, anche in scuole e maternità. L’ONU attribuì loro la maggior parte delle vittime civili in molti anni.", fonti: [unama]}
+  - {testo: "In Afghanistan morirono circa 176.000 persone, di cui oltre 46.000 civili. In Pakistan altre 67.000.", fonti: [costi]}
+  - {testo: "Il 15 agosto 2021 i talebani entrarono a Kabul.", fonti: [doha, unama]}
+potere:
+  rapporto: "Un gruppo terrorista contro civili ignari. Poi l’alleanza più potente del mondo contro uno dei paesi più poveri."
+  giustificazione: "Guerra santa contro gli infedeli. Legittima difesa, e libertà per le donne."
+  riscontro: "Documenti interni americani mostrano dirigenti che non sapevano indicare lo scopo della guerra."
+  fonti: [papers, bush01, binladen]
+bilancio:
+  vantaggio: "Appaltatori e fabbricanti d’armi. Signori della guerra. Per vent’anni, una parte degli afghani di città."
+  danno: "I contadini afghani. Le famiglie dell’11 settembre. I musulmani sospettati ovunque."
+  prevale: "I talebani."
+  fonti: [costi, papers, unama]
+prospettive:
+  - parte: "Vittime e famiglie dell’11 settembre"
+    ruolo: vittima
+    sintesi: "Vi amo. Dite ai bambini che stavo bene."
+    racconto: "Le telefonate dalle torri sono conservate. Alcune famiglie fondarono un gruppo contro la guerra, e una delegazione incontrò a Kabul chi aveva perso figli sotto le bombe."
+    voce: diretta
+    motivi:
+      obiettivi: "Verità, giustizia."
+      timori: "Essere usati."
+      convinzioni: "Il nostro dolore non è un grido di guerra."
+    fonti: [famiglie911]
+  - parte: "Al Qaida"
+    ruolo: responsabile
+    sintesi: "Come voi ci uccidete, sarete uccisi."
+    racconto: "Bin Laden elencò le truppe in Arabia, la Palestina, le sanzioni all’Iraq. Autorità islamiche di molti paesi risposero che nulla nella fede permetteva di uccidere innocenti."
+    voce: diretta
+    motivi:
+      obiettivi: "Cacciare gli Stati Uniti, abbattere i governi arabi."
+      timori: "L’irrilevanza."
+      convinzioni: "Li trascineremo in una guerra che li dissanguerà."
+    fonti: [binladen, azhar]
+  - parte: "Stati Uniti e alleati"
+    ruolo: responsabile
+    sintesi: "O siete con noi, o siete con i terroristi."
+    racconto: "Lo disse Bush. Una sola deputata, Barbara Lee, votò contro i poteri di guerra e invitò a non diventare il male che si deplorava."
+    voce: diretta
+    motivi:
+      obiettivi: "Punire, impedire altri attacchi, poi costruire uno Stato."
+      timori: "Un’altra mattina così."
+      convinzioni: "Ci accoglieranno."
+    fonti: [bush01, papers]
+  - parte: "Talebani"
+    ruolo: vincitore
+    sintesi: "Voi avete gli orologi, noi abbiamo il tempo."
+    racconto: "La frase circolava tra i loro combattenti. Molti giovani si arruolarono dopo un’incursione notturna in casa."
+    voce: diretta
+    motivi:
+      obiettivi: "Un emirato, fuori gli stranieri."
+      timori: "Gli afghani che la pensano diversamente."
+      convinzioni: "Dio ci ha dato la vittoria due volte."
+    fonti: [talebani, barfield2]
+  - parte: "Afghani"
+    ruolo: vittima
+    sintesi: "La bomba arrivò durante il matrimonio."
+    racconto: "Fatima, studentessa di Herat, ebbe vent’anni di libri. Un contadino dell’Helmand ne ebbe venti di mine. Entrambi sono l’Afghanistan. Malalai Joya, deputata, denunciò insieme talebani, signori della guerra e NATO."
+    voce: diretta
+    motivi:
+      obiettivi: "Pace, scuola, acqua."
+      timori: "Quelli di notte e quelli di giorno."
+      convinzioni: "Nessuno è venuto per noi."
+    fonti: [rawa, unama]
+intreccio: "Un attacco feroce fu letto come una guerra tra mondi, come voleva chi l’aveva ordinato. L’Afghanistan fu il teatro perché era a portata, e la maggior parte dei suoi abitanti ignorava che cosa fossero le torri. L’aiuto passò per uomini corrotti che gli afghani già temevano."
+vociMancanti: "Gli interpreti lasciati all’aeroporto. Gli hazara, colpiti da tutti. I detenuti innocenti di Guantánamo, venduti per una taglia."
+valutazione:
+  consenso:
+    - {testo: "Al Qaida organizzò gli attentati. Lo provano confessioni, documenti e rivendicazioni.", fonti: [commissione911, binladen]}
+    - {testo: "Gli Stati Uniti praticarono la tortura, e il loro Senato la giudicò inutile anche per le indagini.", fonti: [senatocia]}
+  contesi:
+    - {testo: "Se la guerra fosse legale. Il Consiglio di sicurezza riconobbe il diritto di difesa senza autorizzare espressamente l’invasione.", fonti: [bush01, onu1373]}
+    - {testo: "Se fosse possibile ottenere bin Laden trattando.", fonti: [barfield2, bush01]}
+  miti:
+    - {mito: "Fu un’operazione interna americana.", realta: "Le indagini tecniche spiegano il crollo delle torri. I servizi commisero errori gravi, non un complotto.", fonti: [commissione911]}
+    - {mito: "Erano andati per le donne.", realta: "Gli Stati Uniti si allearono con capi che le trattavano come i talebani. Molte afghane ne ebbero lo stesso vantaggi reali.", fonti: [rawa, papers]}
+certezza: {livello: alto, motivazione: "Inchieste, documenti interni e dati dell’ONU sono pubblici."}
+conseguenze:
+  breve:
+    - {testo: "Nel 2011 bin Laden è ucciso in Pakistan.", fonti: [costi]}
+  lungo:
+    - {testo: "La guerra al terrore si allarga. Il progetto Costs of War stima oltre 900.000 morti diretti in tutti i teatri.", fonti: [costi]}
+    - {testo: "Dal 2021 l’Afghanistan è il solo paese che vieta alle ragazze la scuola dopo la primaria.", fonti: [unama]}
+lettura:
+  testo:
+    - "Phyllis e Orlando Rodriguez persero il figlio Greg nella torre nord. Scrissero subito che il governo andava verso una vendetta che avrebbe fatto morire altri figli lontano. Phyllis divenne amica della madre di un uomo condannato per il complotto. La lettera si intitolava: non in nome di nostro figlio."
+    - "Chi aveva dieci anni a Kabul nel 2001 ne aveva trenta quando i talebani tornarono. Ha avuto una giovinezza tra due divieti. Per questo la frase è stato tutto inutile, detta da lontano, non è vera, e non basta a consolare."
+  fonti: [famiglie911, binladen, bush01, rawa, costi]
+collegati:
+  - {id: afghanistan-1979, nota: "La guerra da cui nacquero quelle reti."}
+  - {id: iraq-2003, nota: "La guerra che ne prese a prestito il motivo."}
+  - {id: moghul, nota: "Kabul, un’altra storia della città."}
+fonti:
+  - {id: commissione911, tipo: primaria, citazione: "Commissione nazionale sugli attentati, The 9/11 Commission Report, 22 luglio 2004"}
+  - {id: binladen, tipo: primaria, citazione: "Osama bin Laden, dichiarazione del 23 febbraio 1998, e messaggi del 2002 e del 29 ottobre 2004"}
+  - {id: bush01, tipo: primaria, citazione: "George W. Bush, discorso al Congresso, 20 settembre 2001, e voto della Camera, 14 settembre 2001"}
+  - {id: famiglie911, tipo: primaria, citazione: "Phyllis e Orlando Rodriguez, lettera, 15 settembre 2001, e September 11th Families for Peaceful Tomorrows"}
+  - {id: azhar, tipo: primaria, citazione: "Dichiarazione di studiosi musulmani contro gli attentati, tra cui Muhammad Sayyid Tantawi e Yusuf al-Qaradawi, settembre 2001"}
+  - {id: talebani, tipo: primaria, citazione: "Abdul Salam Zaeef, My Life with the Taliban, 2010"}
+  - {id: rawa, tipo: primaria, citazione: "RAWA, documenti, e Malalai Joya, A Woman Among Warlords, 2009", nota: "Voci di donne afghane."}
+  - {id: onu1373, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzioni 1368 e 1373, settembre 2001"}
+  - {id: senatocia, tipo: primaria, citazione: "Senato degli Stati Uniti, rapporto sul programma di detenzione della CIA, 9 dicembre 2014", nota: "Inchiesta sul proprio governo."}
+  - {id: papers, tipo: primaria, citazione: "Ispettore generale SIGAR, interviste Lessons Learned, pubblicate dal Washington Post, 9 dicembre 2019"}
+  - {id: doha, tipo: primaria, citazione: "Accordo di Doha tra Stati Uniti e talebani, 29 febbraio 2020"}
+  - {id: msfkunduz, tipo: primaria, citazione: "Medici senza frontiere, rapporto interno su Kunduz, novembre 2015"}
+  - {id: unama, tipo: secondaria, citazione: "UNAMA, rapporti annuali sulla protezione dei civili, 2009-2021, e rapporti successivi"}
+  - {id: costi, tipo: secondaria, citazione: "Watson Institute, Brown University, Costs of War, 2021-2023"}
+  - {id: barfield2, tipo: secondaria, citazione: "T. Barfield, Afghanistan: A Cultural and Political History, 2010 e 2022"}

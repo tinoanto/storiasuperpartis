@@ -1,0 +1,137 @@
+id: guerre-congo
+titolo: "Le guerre del Congo"
+inizio: 1996
+fine: 2026
+dataTesto: "1996-2003, conflitto ancora aperto"
+periodoLocale: "Congo-Zaire, Ruanda, Uganda, Burundi"
+luoghi:
+  - {nome: "Goma", lat: -1.68, lon: 29.22}
+  - {nome: "Kisangani", lat: 0.52, lon: 25.19}
+  - {nome: "Tingi-Tingi", lat: -0.9, lon: 26.5}
+  - {nome: "Bukavu", lat: -2.51, lon: 28.86}
+  - {nome: "Kinshasa", lat: -4.32, lon: 15.31}
+aree: [africa-subsahariana]
+temi: [guerre, economia, colonialismo, epidemie]
+inBreve: "Dopo il genocidio dei tutsi, i colpevoli fuggono in Zaire insieme a un milione di profughi hutu. Il nuovo Ruanda li insegue, abbatte Mobutu e resta. Combattono nove Stati e decine di milizie. Quasi nessuno muore in battaglia, moltissimi muoiono di malaria e diarrea in un paese senza strade. I telefoni di tutto il mondo hanno bisogno di quel sottosuolo. È la guerra più sanguinosa dal 1945 e la meno raccontata."
+antefatti:
+  - {quando: "1885-1994", testo: "Il Congo di Leopoldo, la colonia, trent’anni di Mobutu. Lo Stato è ridotto a niente.", fonti: [stearns, vanreybrouck2], evento: lumumba}
+  - {quando: "1994", testo: "In Ruanda sono uccisi circa 800.000 tutsi e hutu contrari. Gli autori si riarmano nei campi profughi oltre il confine, nutriti dagli aiuti.", fonti: [stearns, prunier], evento: ruanda}
+fatti:
+  - {testo: "Nell’autunno 1996 truppe ruandesi e ribelli congolesi di Laurent Kabila sciolsero i campi. Centinaia di migliaia di hutu rientrarono, altri furono inseguiti nella foresta.", fonti: [mapping, umutesi]}
+  - {testo: "Un’indagine dell’ONU ha elencato 617 gravi episodi tra il 1993 e il 2003. Ritiene che gli attacchi ai profughi hutu possano costituire genocidio, se provati in tribunale. Il Ruanda respinge.", fonti: [mapping, kagame]}
+  - {testo: "Nel 1998 Kabila ruppe con Ruanda e Uganda, che invasero. Angola, Zimbabwe e Namibia lo difesero.", fonti: [prunier, cig05]}
+  - {testo: "Eserciti e milizie saccheggiarono oro, coltan e legname. Esperti dell’ONU fecero i nomi di decine di aziende, anche occidentali.", fonti: [espertionu]}
+  - {testo: "Nel 2000 truppe di Ruanda e Uganda si combatterono a Kisangani, uccidendo circa 1.200 civili.", fonti: [mapping, cig05]}
+  - {testo: "L’accordo del dicembre 2002 formò un governo comune nel 2003. A est la guerra non è finita.", fonti: [sunc, mukwege]}
+potere:
+  rapporto: "Eserciti disciplinati di piccoli Stati contro un gigante vuoto. Tutti contro i civili."
+  giustificazione: "Inseguire i genocidari. Difendere la sovranità."
+  riscontro: "Il pericolo per il Ruanda era reale nel 1996. Le miniere controllate per anni raccontano un altro interesse."
+  fonti: [espertionu, cig05, mapping]
+bilancio:
+  vantaggio: "Generali, mercanti di minerali, Kigali e Kampala. Chi compra elettronica a poco."
+  danno: "I civili dell’est, donne e ragazze sopra tutti. I profughi hutu."
+  prevale: "Joseph Kabila, e chi tiene le miniere."
+  fonti: [espertionu, mukwege, stearns]
+prospettive:
+  - parte: "Civili congolesi"
+    ruolo: vittima
+    sintesi: "Scappammo undici volte. Alla dodicesima mia madre restò seduta."
+    racconto: "Il ginecologo Denis Mukwege, a Bukavu, ha curato decine di migliaia di donne violentate. Dice che curare non basta."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare al campo, un giudice."
+      timori: "L’uomo armato, di qualunque lingua."
+      convinzioni: "Il mondo sa, e compra."
+    fonti: [mukwege, testcongo]
+  - parte: "Ruanda e Uganda"
+    ruolo: responsabile
+    sintesi: "Ci avete lasciati morire nel 1994. Ora ci difendiamo da soli."
+    racconto: "Paul Kagame lo ripete a chi lo accusa. La colpa dell’Occidente gli diede a lungo credito e silenzio."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, influenza, minerali."
+      timori: "Un altro genocidio."
+      convinzioni: "Le milizie hutu sono ancora là."
+    fonti: [kagame, espertionu]
+  - parte: "Profughi hutu"
+    ruolo: vittima
+    sintesi: "Fuggivamo dagli assassini e gli assassini fuggivano con noi."
+    racconto: "Marie Béatrice Umutesi, sociologa hutu, camminò duemila chilometri. Tra i profughi c’erano colpevoli, e soprattutto donne e bambini."
+    voce: diretta
+    motivi:
+      obiettivi: "Non essere confusi con chi aveva ucciso."
+      timori: "L’aereo da ricognizione."
+      convinzioni: "Anche i nostri morti sono morti."
+    fonti: [umutesi]
+  - parte: "Tutsi congolesi"
+    ruolo: terzo
+    sintesi: "Per i congolesi siamo ruandesi, per i ruandesi siamo congolesi."
+    racconto: "I banyamulenge subirono massacri e discorsi d’odio, anche dal governo di Kinshasa nel 1998. Alcune milizie in loro nome ne hanno commessi altri."
+    voce: diretta
+    motivi:
+      obiettivi: "Cittadinanza."
+      timori: "Il machete."
+      convinzioni: "Siamo qui da prima dei confini."
+    fonti: [testcongo, stearns]
+  - parte: "Governo congolese e alleati"
+    ruolo: terzo
+    sintesi: "La guerra tornerà da dove è venuta."
+    racconto: "Laurent Kabila, ex guerrigliero e contrabbandiere, firmò contratti minerari già durante la marcia. Fu ucciso da una guardia nel 2001. L’esercito nazionale è tra i responsabili di molte violenze."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere il paese e le rendite."
+      timori: "La spartizione."
+      convinzioni: "Siamo stati invasi."
+    fonti: [cig05, mapping]
+  - parte: "Imprese e potenze"
+    ruolo: osservatore
+    sintesi: "Non sapevamo da dove venisse."
+    racconto: "Dopo le denunce alcune leggi imposero controlli sui minerali. Commercianti belgi, tedeschi, cinesi ne trovarono altri giri."
+    voce: diretta
+    interessi: "Metalli a basso costo, amici nella regione."
+    fonti: [espertionu]
+intreccio: "Un genocidio non fermato in un paese divenne guerra in quello accanto. Uno Stato svuotato da colonizzatori e da un dittatore non poteva difendersi. L’oro e il coltan resero la guerra più redditizia della pace."
+vociMancanti: "I pigmei bambuti, cacciati e uccisi, e secondo denunce anche vittime di cannibalismo. I bambini accusati di stregoneria. I minatori."
+valutazione:
+  consenso:
+    - {testo: "La maggior parte dei morti fu causata da malattie e fame legate alla guerra.", fonti: [irc, hsr]}
+    - {testo: "Ruanda e Uganda occuparono e sfruttarono parti del paese. La Corte internazionale ha condannato l’Uganda nel 2005 e fissato 325 milioni di dollari nel 2022.", fonti: [cig05, espertionu]}
+  contesi:
+    - {testo: "Quanti morirono. L’International Rescue Committee stimò 5,4 milioni fino al 2007. Altri demografi ritengono che la mortalità normale fosse già alta e parlano di 900.000 per il periodo dopo il 2001.", fonti: [irc, hsr]}
+    - {testo: "Se la strage dei profughi hutu fu genocidio.", fonti: [mapping, kagame, umutesi]}
+  miti:
+    - {mito: "È una guerra tribale.", realta: "Le etnie sono usate. Le cause sono confini, terra, Stati vicini e miniere.", fonti: [stearns, prunier]}
+    - {mito: "Tutto è dovuto al coltan.", realta: "I minerali la alimentano. Molte zone violente non ne hanno.", fonti: [stearns]}
+certezza: {livello: medio, motivazione: "Buone inchieste dell’ONU, nessun tribunale per il periodo."}
+conseguenze:
+  breve:
+    - {testo: "Sedicimila caschi blu diventano la missione più grande dell’ONU.", fonti: [sunc]}
+  lungo:
+    - {testo: "Nel gennaio 2025 il movimento M23, sostenuto dal Ruanda secondo l’ONU, conquista Goma e poi Bukavu.", fonti: [espertionu, m23]}
+    - {testo: "Un accordo tra i due governi, promosso da Washington nel 2025 e legato anche ai minerali, non ha fermato gli scontri.", fonti: [m23]}
+lettura:
+  testo:
+    - "Kagame ha ragione quando dice che il mondo lasciò morire i tutsi. Ha torto se pensa che questo chiuda ogni altra domanda. Marie Béatrice Umutesi camminò duemila chilometri per poterne fare una."
+    - "Il dottor Mukwege ha ricevuto un premio Nobel e vive sotto scorta nel suo ospedale. Cura le figlie delle prime pazienti. Chiede da anni che il rapporto dell’ONU sui 617 crimini arrivi davanti a un giudice."
+  fonti: [testcongo, umutesi, kagame, mukwege, mapping]
+collegati:
+  - {id: ruanda, nota: "Il genocidio da cui partì tutto."}
+  - {id: lumumba, nota: "Lo Stato fatto cadere all’inizio."}
+  - {id: congo, nota: "Il primo saccheggio."}
+  - {id: aids, nota: "La malattia che si diffuse con la guerra."}
+fonti:
+  - {id: mapping, tipo: primaria, citazione: "Alto commissariato ONU per i diritti umani, DRC Mapping Report, 1 ottobre 2010"}
+  - {id: kagame, tipo: primaria, citazione: "Governo del Ruanda, osservazioni sul Mapping Report, 30 settembre 2010, e interviste di Paul Kagame"}
+  - {id: umutesi, tipo: primaria, citazione: "Marie Béatrice Umutesi, Fuir ou mourir au Zaïre, 2000", nota: "Voce di una profuga hutu."}
+  - {id: mukwege, tipo: primaria, citazione: "Denis Mukwege, discorso Nobel, 10 dicembre 2018"}
+  - {id: testcongo, tipo: primaria, citazione: "Testimonianze raccolte da Human Rights Watch e da J. Stearns nel Kivu, 1997-2010"}
+  - {id: espertionu, tipo: primaria, citazione: "ONU, panel di esperti sullo sfruttamento illegale delle risorse del Congo, 2001-2003, e gruppo di esperti, rapporti fino al 2025"}
+  - {id: cig05, tipo: primaria, citazione: "Corte internazionale di giustizia, Attività armate sul territorio del Congo, 19 dicembre 2005 e 9 febbraio 2022"}
+  - {id: sunc, tipo: primaria, citazione: "Accordo globale e inclusivo, Pretoria, 17 dicembre 2002"}
+  - {id: m23, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzione 2773, 21 febbraio 2025, e accordo di Washington, 27 giugno 2025"}
+  - {id: irc, tipo: secondaria, citazione: "International Rescue Committee, Mortality in the Democratic Republic of Congo, 2007"}
+  - {id: hsr, tipo: secondaria, citazione: "Human Security Report Project, The Shrinking Costs of War, 2010", nota: "Contesta la stima precedente."}
+  - {id: prunier, tipo: secondaria, citazione: "G. Prunier, Africa’s World War, 2009"}
+  - {id: stearns, tipo: secondaria, citazione: "J. Stearns, Dancing in the Glory of Monsters, 2011"}
+  - {id: vanreybrouck2, tipo: secondaria, citazione: "D. Van Reybrouck, Congo, 2010"}

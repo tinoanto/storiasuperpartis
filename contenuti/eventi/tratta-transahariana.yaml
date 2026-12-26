@@ -110,6 +110,7 @@ collegati:
   - {id: bantu, nota: "I popoli della costa orientale africana."}
   - {id: sundiata, nota: "L’origine del Mali, che partecipò al traffico."}
   - {id: sokoto, nota: "Lo Stato che nell’Ottocento ne fu un centro."}
+  - {id: darfur, nota: "L’eredità di un insulto."}
 fonti:
   - {id: bornu, tipo: primaria, citazione: "Lettera del re di Bornu al sultano mamelucco, circa 1391, in al-Qalqashandi, Subh al-a‘sha", nota: "Rara voce africana diretta."}
   - {id: yaqubi, tipo: primaria, citazione: "Al-Ya‘qubi, Libro dei paesi, circa 890"}

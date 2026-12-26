@@ -113,6 +113,7 @@ collegati:
   - {id: scrittura, nota: "Il primo modo di non perdere un’informazione."}
   - {id: guerra-fredda, nota: "Il denaro che pagò la prima rete."}
   - {id: rohingya, nota: "L’odio diffuso da una piattaforma."}
+  - {id: rivolte-arabe, nota: "Le piazze che lo usarono."}
 fonti:
   - {id: berners, tipo: primaria, citazione: "Tim Berners-Lee, Information Management: A Proposal, marzo 1989, e lettere aperte, 2017-2024"}
   - {id: cern93, tipo: primaria, citazione: "CERN, dichiarazione sul software del World Wide Web, 30 aprile 1993"}

@@ -262,17 +262,17 @@
     - tiananmen
     - fine-urss
     - web
-    - {quando: "1992-1995", titolo: "Le guerre in Jugoslavia"}
+    - jugoslavia
     - ruanda
     - srebrenica
-    - {quando: "1994-2009", titolo: "Le guerre in Cecenia"}
-    - {quando: "1996-2003", titolo: "Le guerre del Congo"}
-    - {quando: "2001-2021", titolo: "L’11 settembre e la guerra in Afghanistan"}
-    - {quando: "2003", titolo: "L’invasione dell’Iraq"}
-    - {quando: "dal 2003", titolo: "Il Darfur"}
-    - {quando: "2008", titolo: "La crisi finanziaria mondiale"}
-    - {quando: "2010-2012", titolo: "Le rivolte arabe"}
-    - {quando: "2011-2024", titolo: "La guerra in Siria"}
+    - cecenia
+    - guerre-congo
+    - undici-settembre
+    - iraq-2003
+    - darfur
+    - crisi-2008
+    - rivolte-arabe
+    - siria
     - {quando: "2014-2017", titolo: "Il genocidio degli yazidi"}
     - {quando: "dal 2014", titolo: "La guerra in Yemen"}
     - {quando: "2015", titolo: "L’accordo di Parigi e la crisi del clima"}

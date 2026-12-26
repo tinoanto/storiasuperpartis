@@ -1,0 +1,123 @@
+id: cecenia
+titolo: "Le guerre in Cecenia"
+inizio: 1994
+fine: 2009
+dataTesto: "1994-2009"
+periodoLocale: "Cecenia, Federazione russa"
+luoghi:
+  - {nome: "Groznyj", lat: 43.32, lon: 45.69}
+  - {nome: "Samaški", lat: 43.29, lon: 45.3}
+  - {nome: "Beslan", lat: 43.19, lon: 44.54}
+  - {nome: "Mosca", lat: 55.75, lon: 37.62}
+aree: [europa]
+temi: [guerre, diritti, religioni]
+inBreve: "Un piccolo popolo del Caucaso, tornato dall’esilio staliniano, si proclama indipendente. La Russia lo bombarda due volte. Groznyj, abitata anche da molti russi, diventa la città più distrutta della terra. Tra i ceceni crescono sequestratori e jihadisti, che portano la guerra nei teatri e in una scuola. Chi scrive queste cose viene ucciso. Alla fine comanda il figlio di un ex ribelle, per conto di Mosca."
+antefatti:
+  - {quando: "1817-1957", testo: "Guerra di conquista russa, poi la deportazione del 1944 e il ritorno.", fonti: [dunlop2, lieven], evento: deportazioni-1944}
+  - {quando: "1991-1994", testo: "Il generale Džochar Dudaev proclama l’indipendenza. Il paese si riempie di armi e traffici, molti russi se ne vanno dopo violenze.", fonti: [lieven, dunlop2], evento: fine-urss}
+fatti:
+  - {testo: "L’11 dicembre 1994 l’esercito russo entrò in Cecenia. I bombardamenti su Groznyj uccisero migliaia di civili, compresi russi anziani.", fonti: [memorial, lieven]}
+  - {testo: "Nell’aprile 1995, a Samaški, truppe dell’interno uccisero oltre cento abitanti.", fonti: [memorial]}
+  - {testo: "Nel giugno 1995 Šamil’ Basaev prese oltre 1.500 ostaggi in un ospedale russo. Nel 1996 la Russia accettò la tregua.", fonti: [politkovskaja, lieven]}
+  - {testo: "Nell’estate 1999 Basaev invase il Daghestan. In settembre bombe in palazzi russi uccisero circa 300 persone. La guerra riprese.", fonti: [satter, politkovskaja]}
+  - {testo: "Rastrellamenti e centri di filtraggio fecero sparire da 3.000 a 5.000 persone.", fonti: [memorial, cedu]}
+  - {testo: "Al teatro Dubrovka, nel 2002, morirono oltre 130 ostaggi, quasi tutti per il gas usato dalle forze speciali. A Beslan, nel 2004, morirono 334 persone, di cui 186 bambini.", fonti: [cedu, beslan]}
+potere:
+  rapporto: "Un esercito enorme contro una repubblica di un milione di abitanti. Uomini armati contro scolari."
+  giustificazione: "Ristabilire l’ordine costituzionale, combattere il terrorismo."
+  riscontro: "La Corte europea ha condannato la Russia in centinaia di casi per uccisioni e sparizioni. Anche per Beslan, per avere usato lanciarazzi con gli ostaggi dentro."
+  fonti: [cedu, beslan, memorial]
+bilancio:
+  vantaggio: "Putin, che vi costruì la sua popolarità. Il clan Kadyrov."
+  danno: "I civili ceceni. I russi di Groznyj, gli ostaggi."
+  prevale: "Mosca, tramite Kadyrov."
+  fonti: [politkovskaja, memorial, lieven]
+prospettive:
+  - parte: "Civili ceceni"
+    ruolo: vittima
+    sintesi: "Il soldato mi chiese scusa e poi mi portò via il fratello."
+    racconto: "Il chirurgo Khassan Baiev operò feriti ceceni e russi, e fu minacciato da entrambi. Molte donne cercarono corpi pagando gli ufficiali."
+    voce: diretta
+    motivi:
+      obiettivi: "Seppellire, vivere."
+      timori: "La notte, il passamontagna."
+      convinzioni: "Avevano già provato a cancellarci nel 1944."
+    fonti: [baiev, politkovskaja]
+  - parte: "Indipendentisti"
+    ruolo: sconfitto
+    sintesi: "Una libertà che nessuno riconosce è sempre libertà."
+    racconto: "Il presidente Maschadov, eletto nel 1997 con osservatori internazionali, voleva trattare. Fu ucciso nel 2005."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato."
+      timori: "L’estinzione."
+      convinzioni: "La Russia capisce solo la forza."
+    fonti: [maschadov, lieven]
+  - parte: "Jihadisti e Basaev"
+    ruolo: responsabile
+    sintesi: "Chiedetelo ai bambini ceceni morti."
+    racconto: "Basaev aveva perso undici familiari in un bombardamento. Rivendicò Beslan. Combattenti stranieri portarono un islam che molti ceceni non riconoscevano come proprio."
+    voce: diretta
+    motivi:
+      obiettivi: "Un emirato, vendetta."
+      timori: "La resa dei compromessi."
+      convinzioni: "I russi hanno votato la guerra."
+    fonti: [beslan]
+  - parte: "Governo ed esercito russi"
+    ruolo: responsabile
+    sintesi: "Li ammazzeremo anche nel cesso."
+    racconto: "Lo disse Putin nel settembre 1999. Il ministro Gračëv aveva promesso di prendere Groznyj in due ore con un reggimento."
+    voce: diretta
+    motivi:
+      obiettivi: "Integrità del paese, un esempio."
+      timori: "Un crollo come quello del 1991."
+      convinzioni: "È un problema interno."
+    fonti: [putin99, lieven]
+  - parte: "Soldati di leva e madri russe"
+    ruolo: vittima
+    sintesi: "Andai a cercarlo da sola, porta a porta."
+    racconto: "Il Comitato delle madri dei soldati entrò in Cecenia e trattò direttamente con i ribelli. Arkadij Babčenko raccontò come i soldati venivano picchiati dai propri."
+    voce: diretta
+    motivi:
+      obiettivi: "Riportarli a casa."
+      timori: "La bara chiusa."
+      convinzioni: "Mandano bambini contro bambini."
+    fonti: [babcenko]
+intreccio: "La Russia temeva di sfaldarsi, i ceceni temevano di essere eliminati ancora. La prima guerra distrusse i moderati e la seconda li rese inutili. Il terrorismo diede allo Stato la giustificazione per fare di peggio, e ne fece."
+vociMancanti: "I russi poveri di Groznyj, sepolti nei cortili dai vicini ceceni. Gli inguši. Gli omosessuali ceceni, perseguitati dal 2017."
+valutazione:
+  consenso:
+    - {testo: "Entrambe le guerre videro crimini gravi contro i civili da parte delle forze russe, e atti di terrorismo contro civili da parte di gruppi ceceni.", fonti: [cedu, memorial, beslan]}
+  contesi:
+    - {testo: "Quanti morirono. Memorial stima fino a 75.000 civili nelle due guerre. Altre cifre superano i 150.000.", fonti: [memorial, lieven]}
+    - {testo: "Chi mise le bombe del 1999. Il governo accusò militanti caucasici, poi condannati. Giornalisti e deputati, alcuni uccisi, sospettarono i servizi segreti.", fonti: [satter, politkovskaja]}
+  miti:
+    - {mito: "Fu una guerra di religione.", realta: "Cominciò come guerra di indipendenza nazionale. L’islam armato crebbe con la distruzione.", fonti: [lieven, maschadov]}
+certezza: {livello: medio, motivazione: "Memorial raccolse molte prove. La Russia lo ha sciolto nel 2021-2022 e gli archivi militari sono chiusi."}
+conseguenze:
+  breve:
+    - {testo: "Nel 2006 Anna Politkovskaja è uccisa a Mosca. Nel 2009 Natal’ja Ėstemirova, di Memorial, è sequestrata a Groznyj e uccisa.", fonti: [politkovskaja, memorial]}
+  lungo:
+    - {testo: "Ramzan Kadyrov governa con milizie proprie, torture e molti fondi federali.", fonti: [memorial, cedu]}
+    - {testo: "Il metodo di spianare le città si ripete ad Aleppo e a Mariupol’.", fonti: [lieven, cedu]}
+lettura:
+  testo:
+    - "Natal’ja Ėstemirova era figlia di un ceceno e di una russa. Annotava chi spariva, con l’ora e la targa. Fu presa una mattina davanti a casa. L’elenco è rimasto, e finì davanti alla Corte di Strasburgo."
+    - "A Beslan chi prese gli ostaggi sapeva di avere davanti dei bambini. Lo sapeva anche chi sparò sulla palestra con i lanciafiamme. Le madri di Beslan hanno accusato gli uni e gli altri, e sono state multate per averlo fatto."
+  fonti: [baiev, politkovskaja, babcenko, cedu, memorial]
+collegati:
+  - {id: deportazioni-1944, nota: "L’esilio che nessuno aveva dimenticato."}
+  - {id: fine-urss, nota: "Il crollo da cui nacque l’indipendenza."}
+  - {id: circassi, nota: "La conquista russa del Caucaso."}
+fonti:
+  - {id: maschadov, tipo: primaria, citazione: "Trattato di pace russo-ceceno, 12 maggio 1997, e appelli di Aslan Maschadov"}
+  - {id: putin99, tipo: primaria, citazione: "Vladimir Putin, dichiarazione ad Astana, 24 settembre 1999"}
+  - {id: politkovskaja, tipo: primaria, citazione: "Anna Politkovskaja, La Russia di Putin e Cecenia. Il disonore russo, 2003-2004", nota: "Giornalista russa."}
+  - {id: baiev, tipo: primaria, citazione: "Khassan Baiev, The Oath, 2003", nota: "Chirurgo ceceno."}
+  - {id: babcenko, tipo: primaria, citazione: "Arkadij Babčenko, La guerra di un soldato in Cecenia, 2006, e Comitato delle madri dei soldati"}
+  - {id: beslan, tipo: primaria, citazione: "Rivendicazione di Š. Basaev, settembre 2004, e Corte europea dei diritti dell’uomo, Tagayeva e altri contro Russia, 13 aprile 2017"}
+  - {id: cedu, tipo: primaria, citazione: "Corte europea dei diritti dell’uomo, sentenze sulla Cecenia dal 2005, tra cui Khashiyev e Akayeva, e Finogenov contro Russia, 2011"}
+  - {id: memorial, tipo: secondaria, citazione: "Memorial, rapporti sulla Cecenia, 1995-2009", nota: "Organizzazione russa indipendente."}
+  - {id: satter, tipo: secondaria, citazione: "D. Satter, Darkness at Dawn, 2003", nota: "Sostiene la responsabilità dei servizi."}
+  - {id: lieven, tipo: secondaria, citazione: "A. Lieven, Chechnya: Tombstone of Russian Power, 1998"}
+  - {id: dunlop2, tipo: secondaria, citazione: "J. B. Dunlop, Russia Confronts Chechnya, 1998"}

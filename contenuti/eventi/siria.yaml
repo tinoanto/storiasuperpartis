@@ -1,0 +1,143 @@
+id: siria
+titolo: "La guerra in Siria"
+inizio: 2011
+fine: 2026
+dataTesto: "2011-2024, transizione aperta"
+periodoLocale: "Siria"
+luoghi:
+  - {nome: "Daraa", lat: 32.62, lon: 36.1}
+  - {nome: "Aleppo", lat: 36.2, lon: 37.16}
+  - {nome: "Ghuta orientale", lat: 33.52, lon: 36.4}
+  - {nome: "Saydnaya", lat: 33.67, lon: 36.33}
+  - {nome: "Raqqa", lat: 35.95, lon: 39.01}
+  - {nome: "Latakia", lat: 35.52, lon: 35.79}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, diritti, migrazioni, religioni]
+inBreve: "Alcuni ragazzi scrivono su un muro che tocca al dottore. Il dottore è il presidente, e i ragazzi tornano senza unghie. Chi protesta è fucilato, poi qualcuno prende le armi. Arrivano iraniani, russi, turchi, americani, jihadisti di mezzo mondo. Metà dei siriani perde la casa. Dopo tredici anni il regime crolla in undici giorni. Si aprono le prigioni, e chi cercava un figlio trova registri."
+antefatti:
+  - {quando: "1970-2000", testo: "La dittatura degli Assad, la strage di Hama.", fonti: [sheikh, phillips], evento: hama-1982}
+  - {quando: "2006-2010", testo: "Una siccità gravissima e politiche agrarie sbagliate svuotano le campagne dell’est.", fonti: [phillips, sheikh], evento: rivolte-arabe}
+fatti:
+  - {testo: "Nel marzo 2011 a Daraa le forze di sicurezza spararono sui manifestanti.", fonti: [coi, daraa]}
+  - {testo: "Dal 2012 la rivolta fu guerra aperta. Il regime usò barili esplosivi, assedi e fame.", fonti: [coi]}
+  - {testo: "Il 21 agosto 2013 un attacco con gas sarin nella Ghuta uccise centinaia di persone, forse oltre 1.400.", fonti: [sellstrom, coi]}
+  - {testo: "Lo Stato islamico prese Raqqa nel 2014. Dal 2015 l’aviazione russa cambiò la guerra. La coalizione americana distrusse gran parte di Raqqa per liberarla, uccidendo centinaia di civili o più.", fonti: [raqqa, coi]}
+  - {testo: "Migliaia di detenuti furono impiccati o morirono di tortura a Saydnaya e altrove.", fonti: [caesar, saydnaya]}
+  - {testo: "L’ONU stima 306.887 civili uccisi dal 2011 al 2021. In totale i morti sono forse 580-650.000. Circa dodici milioni di persone lasciarono casa.", fonti: [ohchrs, sohr]}
+  - {testo: "L’8 dicembre 2024 forze guidate da Ahmed al-Sharaa, ex capo jihadista, presero Damasco. Assad fuggì a Mosca.", fonti: [coi26]}
+potere:
+  rapporto: "Uno Stato con aviazione, poi con la Russia e l’Iran, contro città ribelli. Gruppi armati contro minoranze e dissidenti."
+  giustificazione: "Combattere il terrorismo."
+  riscontro: "Il regime sparò prima che esistessero gruppi armati e liberò dal carcere jihadisti. La maggior parte dei civili uccisi è attribuita al governo."
+  fonti: [coi, caesar, ohchrs]
+bilancio:
+  vantaggio: "Iran, Russia e Turchia, a turno. Trafficanti e capi milizia."
+  danno: "I civili sunniti delle periferie. Yazidi, cristiani, curdi, alawiti, in luoghi e tempi diversi."
+  prevale: "Il regime fino al 2024, poi i suoi nemici islamisti."
+  fonti: [sohr, coi26, phillips]
+prospettive:
+  - parte: "Oppositori civili"
+    ruolo: vittima
+    sintesi: "Uno, uno, uno, il popolo siriano è uno."
+    racconto: "Ghiath Matar offriva acqua e fiori ai soldati. Il suo corpo tornò alla famiglia torturato. Razan Zaitouneh, avvocata, documentava i crimini di tutti e fu rapita nel 2013, probabilmente da ribelli islamisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Libertà e dignità."
+      timori: "La delazione, la barba lunga."
+      convinzioni: "Se restiamo pacifici vinceremo."
+    fonti: [matar, sheikh]
+  - parte: "Regime e sostenitori"
+    ruolo: responsabile
+    sintesi: "Assad o bruciamo il paese."
+    racconto: "Era scritto sui muri. Alawiti, cristiani e altri avevano paura di essere massacrati. Molti giovani alawiti poveri morirono per una famiglia che si arricchiva."
+    voce: diretta
+    motivi:
+      obiettivi: "Il potere, la sopravvivenza."
+      timori: "La vendetta."
+      convinzioni: "Dopo di noi verranno i tagliagole."
+    fonti: [assadint, phillips]
+  - parte: "Gruppi armati e jihadisti"
+    ruolo: responsabile
+    sintesi: "Cominciammo per proteggere le manifestazioni."
+    racconto: "Il denaro del Golfo premiava chi aveva la barba più lunga. Lo Stato islamico decapitava e vendeva donne."
+    voce: diretta
+    motivi:
+      obiettivi: "Abbattere Assad, per alcuni uno Stato islamico."
+      timori: "Restare senza munizioni."
+      convinzioni: "Dio è con noi, l’Occidente no."
+    fonti: [coi, phillips]
+  - parte: "Curdi"
+    ruolo: terzo
+    sintesi: "Kobane non cadrà."
+    racconto: "Combatterono lo Stato islamico con l’appoggio americano. Uomini e donne ebbero pari cariche. Reclutarono anche minorenni e cacciarono abitanti arabi da alcuni villaggi. La Turchia li attaccò e li espulse da Afrin."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia."
+      timori: "Ankara, essere scaricati."
+      convinzioni: "Abbiamo pagato noi per tutti."
+    fonti: [kobane, coi]
+  - parte: "Potenze esterne"
+    ruolo: responsabile
+    sintesi: "Una linea rossa per noi sono le armi chimiche."
+    racconto: "Obama lo disse e poi non intervenne. Mosca pose oltre quindici veti all’ONU. Teheran, Ankara e Riad volevano ognuna la propria Siria. Israele bombardò e occupò altro territorio nel 2024."
+    voce: diretta
+    motivi:
+      obiettivi: "Basi, rotte, rivali da colpire."
+      timori: "Perdere la faccia."
+      convinzioni: "Se non lo facciamo noi lo faranno altri."
+    fonti: [vetisiria, phillips]
+  - parte: "Profughi e famiglie"
+    ruolo: vittima
+    sintesi: "Aprirono la porta e chiesero che anno fosse."
+    racconto: "I detenuti liberati nel dicembre 2024 uscirono in una città cambiata. Alan Kurdi, due anni, era morto su una spiaggia turca nel 2015. L’Europa pagò la Turchia per tenere i profughi."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare, sapere."
+      timori: "Il mare, la frontiera."
+      convinzioni: "La Siria non è solo la guerra."
+    fonti: [saydnaya, sheikh]
+intreccio: "Un regime che conosceva solo Hama ripeté Hama ovunque. L’opposizione, senza aiuti e senza unità, fu occupata da chi portava denaro e armi. Ogni potenza impedì all’altra di vincere, e insieme impedirono ai siriani di finire."
+vociMancanti: "I palestinesi di Yarmuk, assediati fino a mangiare erba. I drusi e gli ismailiti. I circa 150.000 scomparsi."
+valutazione:
+  consenso:
+    - {testo: "Il governo Assad commise crimini contro l’umanità su larga scala. Li commise anche lo Stato islamico.", fonti: [coi, caesar, sellstrom]}
+  contesi:
+    - {testo: "Quanti morirono in tutto. L’ONU conta solo casi con prove. L’Osservatorio siriano ne ha registrati circa 618.000.", fonti: [ohchrs, sohr]}
+    - {testo: "Quanto pesò la siccità. Alcuni studi la mettono tra le cause, altri la ritengono sopravvalutata.", fonti: [phillips, sheikh]}
+    - {testo: "Chi usò il gas. Inchieste dell’ONU e dell’OPCW attribuiscono più attacchi al governo e uno, con iprite, allo Stato islamico. Mosca contesta.", fonti: [sellstrom, vetisiria]}
+  miti:
+    - {mito: "Fu fin dall’inizio una rivolta di terroristi.", realta: "Per mesi le manifestazioni furono pacifiche e di varie religioni.", fonti: [daraa, matar, coi]}
+certezza: {livello: alto, motivazione: "È forse la guerra più filmata della storia. Ora si aprono archivi e fosse."}
+conseguenze:
+  breve:
+    - {testo: "In Germania un ex colonnello siriano è condannato all’ergastolo per crimini contro l’umanità nel 2022.", fonti: [coblenza]}
+  lungo:
+    - {testo: "Nel marzo 2025 forze legate al nuovo governo e bande uccidono circa 1.400 persone, in gran parte alawiti, sulla costa. In luglio a Suwayda gli scontri con i drusi ne uccidono circa 1.700.", fonti: [coi26]}
+    - {testo: "Le sanzioni sono in gran parte tolte e oltre un milione di persone è tornato. Alla fine del 2026 la transizione è fragile.", fonti: [coi26]}
+lettura:
+  testo:
+    - "Mazen al-Hamada raccontò la propria tortura in mezza Europa e lo ascoltarono con molta attenzione. Non cambiò nulla. Tornò a Damasco, disperato, e sparì. Il suo corpo fu trovato a pochi giorni dalla caduta del regime."
+    - "Gli alawiti della costa temevano ciò che sarebbe venuto dopo Assad, e nel marzo 2025 successe. Non dà ragione al regime che li aveva usati. Mostra che la paura degli uni non finisce quando cominciano a vincere gli altri. Finisce quando c’è un giudice per tutti."
+  fonti: [daraa, matar, assadint, caesar, coi]
+collegati:
+  - {id: hama-1982, nota: "La repressione di trent’anni prima."}
+  - {id: rivolte-arabe, nota: "L’ondata da cui partì."}
+  - {id: iraq-2003, nota: "L’origine dello Stato islamico."}
+  - {id: libano, nota: "Un’altra guerra di tutti in casa di qualcuno."}
+fonti:
+  - {id: daraa, tipo: primaria, citazione: "Testimonianze di Muawiya Syasneh e di altri ragazzi di Daraa, 2011-2021"}
+  - {id: matar, tipo: primaria, citazione: "Testimonianze su Ghiath Matar e scritti di Razan Zaitouneh e del Centro di documentazione delle violazioni, 2011-2013"}
+  - {id: assadint, tipo: primaria, citazione: "Bashar al-Assad, discorsi, 30 marzo 2011 e 6 gennaio 2013, e interviste"}
+  - {id: caesar, tipo: primaria, citazione: "Fotografie di Caesar e rapporto Human Rights Watch, If the Dead Could Speak, dicembre 2015"}
+  - {id: saydnaya, tipo: primaria, citazione: "Testimonianze di detenuti di Saydnaya, Amnesty International, 2017, e racconti di liberati, dicembre 2024"}
+  - {id: sellstrom, tipo: primaria, citazione: "ONU, missione Sellström, rapporto, 16 settembre 2013, e meccanismo OPCW-ONU, 2016-2017"}
+  - {id: vetisiria, tipo: primaria, citazione: "Consiglio di sicurezza ONU, verbali dei veti sulla Siria, 2011-2023"}
+  - {id: kobane, tipo: primaria, citazione: "Testimonianze di combattenti e civili di Kobane, 2014-2015"}
+  - {id: coblenza, tipo: primaria, citazione: "Tribunale superiore di Coblenza, sentenza contro Anwar Raslan, 13 gennaio 2022"}
+  - {id: raqqa, tipo: secondaria, citazione: "Amnesty International e Airwars, War in Raqqa, 2019"}
+  - {id: ohchrs, tipo: secondaria, citazione: "Alto commissariato ONU per i diritti umani, stima delle vittime civili in Siria, 28 giugno 2022"}
+  - {id: sohr, tipo: secondaria, citazione: "Osservatorio siriano per i diritti umani, conteggi, 2011-2025", nota: "Vicino all’opposizione, conta anche i soldati."}
+  - {id: coi, tipo: secondaria, citazione: "ONU, Commissione d’inchiesta indipendente sulla Siria, rapporti, 2011-2024"}
+  - {id: coi26, tipo: secondaria, citazione: "ONU, Commissione d’inchiesta indipendente sulla Siria, rapporti, 2025-2026"}
+  - {id: phillips, tipo: secondaria, citazione: "C. Phillips, The Battle for Syria, 2016 e 2020"}
+  - {id: sheikh, tipo: secondaria, citazione: "Yassin al-Haj Saleh, The Impossible Revolution, 2017", nota: "Intellettuale siriano, ex detenuto."}

@@ -118,6 +118,7 @@ collegati:
   - {id: indocina-1946, nota: "La Francia torna in Asia."}
   - {id: guerra-fredda, nota: "La rottura tra i vincitori."}
   - {id: europa-unita, nota: "Il tentativo di non ripeterla."}
+  - {id: jugoslavia, nota: "Le memorie usate cinquant’anni dopo."}
 fonti:
   - {id: patto, tipo: primaria, citazione: "Patto tedesco-sovietico e protocollo segreto, 23 agosto e 28 settembre 1939"}
   - {id: tripartito, tipo: primaria, citazione: "Patto tripartito tra Germania, Italia e Giappone, 27 settembre 1940"}

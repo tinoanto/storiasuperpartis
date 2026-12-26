@@ -113,6 +113,7 @@ collegati:
   - {id: guerra-fredda, nota: "Le potenze che fornirono armi."}
   - {id: karbala, nota: "Il luogo santo invocato dagli iraniani."}
   - {id: anfal, nota: "Lo sterminio compiuto durante la guerra."}
+  - {id: iraq-2003, nota: "Quando le armi furono usate come pretesto."}
 fonti:
   - {id: algeri75, tipo: primaria, citazione: "Accordo di Algeri tra Iran e Iraq, 6 marzo 1975"}
   - {id: saddam, tipo: primaria, citazione: "Saddam Hussein, discorso, 17 settembre 1980, e registrazioni del consiglio, Conflict Records Research Center"}

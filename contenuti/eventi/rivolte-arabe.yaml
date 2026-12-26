@@ -1,0 +1,139 @@
+id: rivolte-arabe
+titolo: "Le rivolte arabe"
+inizio: 2010
+fine: 2013
+dataTesto: "2010-2012"
+periodoLocale: "dal Marocco al Bahrein"
+luoghi:
+  - {nome: "Sidi Bouzid", lat: 35.04, lon: 9.48}
+  - {nome: "Il Cairo", lat: 30.04, lon: 31.24}
+  - {nome: "Bengasi", lat: 32.12, lon: 20.07}
+  - {nome: "Manama", lat: 26.23, lon: 50.59}
+  - {nome: "Sana’a", lat: 15.37, lon: 44.19}
+aree: [vicino-oriente-nord-africa]
+temi: [diritti, economia, religioni]
+inBreve: "Un venditore di frutta tunisino, a cui hanno sequestrato la bilancia, si dà fuoco davanti alla prefettura. In un mese cade un dittatore, in due un altro. Milioni di persone scoprono in piazza di essere tante. Poi in Egitto torna l’esercito, in Bahrein entrano i carri sauditi, in Libia, Yemen e Siria comincia la guerra. Dieci anni dopo quasi ovunque si sta peggio. La domanda di allora è rimasta senza risposta."
+antefatti:
+  - {quando: "1950-2000", testo: "Dopo le indipendenze, regimi militari e monarchie promettono sviluppo in cambio di obbedienza.", fonti: [achcar, lynch], evento: indipendenze-africane}
+  - {quando: "2003-2010", testo: "Molti laureati senza lavoro, pane più caro, corruzione delle famiglie al potere. L’Occidente li sostiene come alleati contro il terrorismo e i migranti.", fonti: [undp, wikileaks], evento: crisi-2008}
+fatti:
+  - {testo: "Il 17 dicembre 2010 Mohamed Bouazizi si diede fuoco a Sidi Bouzid. Il 14 gennaio Ben Ali fuggì in Arabia Saudita.", fonti: [bouazizi, lynch]}
+  - {testo: "Dal 25 gennaio 2011 centinaia di migliaia di egiziani occuparono piazza Tahrir. L’11 febbraio Mubarak lasciò. Circa 850 morti.", fonti: [tahrir, lynch]}
+  - {testo: "In Libia la rivolta diventò guerra. L’ONU autorizzò la protezione dei civili, la NATO bombardò fino alla caduta di Gheddafi, ucciso il 20 ottobre.", fonti: [onu1973, libiauk]}
+  - {testo: "In Bahrein la monarchia sunnita schiacciò la protesta, soprattutto sciita, con truppe saudite.", fonti: [bassiouni]}
+  - {testo: "In Tunisia si votò e nel 2014 fu approvata una costituzione.", fonti: [tunisia]}
+  - {testo: "In Egitto il presidente eletto, l’islamista Morsi, fu deposto dai militari il 3 luglio 2013. Il 14 agosto, a Rabaa, furono uccisi almeno 817 manifestanti in un giorno.", fonti: [rabaa]}
+potere:
+  rapporto: "Regimi di polizia contro folle quasi sempre disarmate."
+  giustificazione: "Stabilità contro il caos e gli islamisti."
+  riscontro: "Gli stessi governi avevano arricchito parenti e torturato oppositori laici."
+  fonti: [wikileaks, undp, rabaa]
+bilancio:
+  vantaggio: "Militari egiziani, monarchie del Golfo, trafficanti libici."
+  danno: "I giovani, i giornalisti, poi siriani, yemeniti, libici. Migranti africani in Libia."
+  prevale: "Quasi ovunque i vecchi poteri."
+  fonti: [lynch, libiauk, rabaa]
+prospettive:
+  - parte: "Manifestanti"
+    ruolo: protagonista
+    sintesi: "Il popolo vuole la caduta del regime."
+    racconto: "Lo slogan veniva da un verso tunisino. L’egiziana Asmaa Mahfouz invitò gli uomini a scendere in piazza se avevano onore. Alcune donne furono aggredite in quella stessa piazza."
+    voce: diretta
+    motivi:
+      obiettivi: "Pane, libertà, dignità."
+      timori: "Il cecchino, il ritorno a casa."
+      convinzioni: "La paura è finita."
+    fonti: [tahrir, bouazizi]
+  - parte: "Regimi"
+    ruolo: vincitore
+    sintesi: "Io o il caos."
+    racconto: "Gheddafi promise di cercare i ribelli casa per casa. Il re del Marocco cambiò la costituzione e mantenne il trono."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare."
+      timori: "Fare la fine di Ben Ali."
+      convinzioni: "Il popolo mi ama."
+    fonti: [gheddafi, lynch]
+  - parte: "Fratelli musulmani e islamisti"
+    ruolo: sconfitto
+    sintesi: "Abbiamo aspettato ottant’anni."
+    racconto: "Vinsero molte elezioni perché erano organizzati e aiutavano i poveri. In Egitto Morsi si diede poteri straordinari. In Tunisia Ennahda accettò di lasciare il governo."
+    voce: diretta
+    motivi:
+      obiettivi: "Governare secondo l’islam."
+      timori: "La prigione, di nuovo."
+      convinzioni: "Le urne ci hanno scelto."
+    fonti: [tunisia, rabaa]
+  - parte: "Militari e loro sostenitori"
+    ruolo: vincitore
+    sintesi: "Abbiamo salvato l’Egitto dalla guerra civile."
+    racconto: "Milioni di egiziani avevano davvero manifestato contro Morsi. Molti approvarono Rabaa, e finirono poi in carcere a loro volta."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, aziende dell’esercito."
+      timori: "Gli islamisti, i processi."
+      convinzioni: "Il paese non è pronto."
+    fonti: [rabaa, lynch]
+  - parte: "Occidente, Golfo, Turchia"
+    ruolo: terzo
+    sintesi: "Siamo dalla parte giusta della storia."
+    racconto: "Lo disse Obama, dopo molte esitazioni. Parigi offrì a Ben Ali aiuto per l’ordine pubblico. Doha pagò alcuni, Riad e Abu Dhabi altri."
+    voce: diretta
+    motivi:
+      obiettivi: "Alleati, gas, influenza, meno profughi."
+      timori: "L’estremismo."
+      convinzioni: "Li conosciamo, sono affidabili."
+    fonti: [wikileaks, libiauk]
+  - parte: "Migranti africani in Libia"
+    ruolo: vittima
+    sintesi: "Mi vendettero due volte."
+    racconto: "Con la guerra i neri furono accusati di essere mercenari e uccisi a Tawergha e altrove. Poi vennero i centri di detenzione, pagati anche dall’Europa."
+    voce: diretta
+    motivi:
+      obiettivi: "Lavorare, partire."
+      timori: "La cella, il mare."
+      convinzioni: "Di questa rivoluzione ho visto le catene."
+    fonti: [tawergha]
+intreccio: "La stessa scintilla cadde in case molto diverse. Dove esercito e sindacato erano autonomi il dittatore partì. Dove lo Stato era una famiglia rispose con le armi. Le potenze parlarono di democrazia quando conveniva e di stabilità il resto del tempo."
+vociMancanti: "Le operaie tessili di Mahalla, che scioperavano dal 2006. Gli sciiti dell’Arabia Saudita. La poliziotta di Sidi Bouzid, accusata di uno schiaffo e poi assolta."
+valutazione:
+  consenso:
+    - {testo: "Furono movimenti popolari nati da cause interne, sociali e politiche.", fonti: [bouazizi, undp, lynch]}
+  contesi:
+    - {testo: "Se l’intervento in Libia abbia salvato civili o causato di peggio. Una commissione del parlamento britannico concluse che la minaccia era stata esagerata.", fonti: [libiauk, onu1973]}
+    - {testo: "Se siano fallite. Per alcuni studiosi è un processo lungo appena cominciato.", fonti: [achcar, lynch]}
+  miti:
+    - {mito: "Fu la rivoluzione di Facebook.", realta: "Aiutò a comunicare. Contavano sindacati, quartieri e tifosi di calcio, e in Egitto la rete fu spenta.", fonti: [lynch, tahrir]}
+    - {mito: "Fu organizzata dall’America.", realta: "Washington appoggiava Mubarak e fu colta di sorpresa.", fonti: [wikileaks, lynch]}
+certezza: {livello: alto, motivazione: "Moltissime testimonianze e filmati. Gli archivi dei servizi sono in gran parte chiusi."}
+conseguenze:
+  breve:
+    - {testo: "In Tunisia il sindacato e tre associazioni ricevono il premio Nobel per la pace nel 2015.", fonti: [tunisia]}
+  lungo:
+    - {testo: "Dal 2021 il presidente tunisino Saied concentra il potere e arresta gli oppositori.", fonti: [tunisia]}
+    - {testo: "Una seconda ondata nel 2019 attraversa Algeria, Sudan, Iraq e Libano.", fonti: [achcar]}
+lettura:
+  testo:
+    - "La madre di Bouazizi disse che il figlio non era un martire della politica, era un uomo umiliato. Poi vennero da tutto il mondo a chiederle che cosa significasse. Lei continuava a parlare della bilancia."
+    - "Un egiziano che applaudì i soldati nel 2013 non voleva una strage, voleva che finisse la paura. Oggi non può scriverlo. I dittatori avevano detto o noi o il caos, e si diedero da fare perché fosse vero."
+  fonti: [bouazizi, tahrir, rabaa, undp, lynch]
+collegati:
+  - {id: indipendenze-africane, nota: "Le promesse degli Stati indipendenti."}
+  - {id: crisi-2008, nota: "Il rincaro e la disoccupazione."}
+  - {id: web, nota: "La rete usata da entrambe le parti."}
+  - {id: muro-berlino, nota: "Il paragone che tutti fecero."}
+  - {id: siria, nota: "La rivolta finita peggio."}
+fonti:
+  - {id: bouazizi, tipo: primaria, citazione: "Testimonianze di Mannoubia e Leila Bouazizi, 2010-2011"}
+  - {id: tahrir, tipo: primaria, citazione: "Asmaa Mahfouz, video, 18 gennaio 2011, e testimonianze di piazza Tahrir"}
+  - {id: gheddafi, tipo: primaria, citazione: "Muammar Gheddafi, discorso televisivo, 22 febbraio 2011"}
+  - {id: onu1973, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzione 1973, 17 marzo 2011"}
+  - {id: wikileaks, tipo: primaria, citazione: "Dispacci dell’ambasciata americana a Tunisi, 2008-2009, resi noti nel dicembre 2010"}
+  - {id: bassiouni, tipo: primaria, citazione: "Commissione indipendente d’inchiesta sul Bahrein, rapporto Bassiouni, 23 novembre 2011"}
+  - {id: tunisia, tipo: primaria, citazione: "Costituzione tunisina, 27 gennaio 2014, e Quartetto per il dialogo nazionale, discorso Nobel, 2015"}
+  - {id: libiauk, tipo: primaria, citazione: "Camera dei Comuni, commissione Esteri, Libya: Examination of Intervention and Collapse, 14 settembre 2016"}
+  - {id: tawergha, tipo: primaria, citazione: "ONU, missione d’inchiesta sulla Libia, rapporti, 2012 e 2021-2023"}
+  - {id: rabaa, tipo: secondaria, citazione: "Human Rights Watch, All According to Plan, agosto 2014"}
+  - {id: undp, tipo: secondaria, citazione: "UNDP, Arab Human Development Reports, 2002-2009", nota: "Scritti da studiosi arabi."}
+  - {id: lynch, tipo: secondaria, citazione: "M. Lynch, The New Arab Wars, 2016"}
+  - {id: achcar, tipo: secondaria, citazione: "G. Achcar, The People Want, 2013"}

@@ -1,0 +1,144 @@
+id: iraq-2003
+titolo: "L’invasione dell’Iraq"
+inizio: 2003
+fine: 2011
+dataTesto: "2003-2011"
+periodoLocale: "Iraq, Stati Uniti, Gran Bretagna"
+luoghi:
+  - {nome: "Baghdad", lat: 33.31, lon: 44.37}
+  - {nome: "Falluja", lat: 33.35, lon: 43.78}
+  - {nome: "Abu Ghraib", lat: 33.29, lon: 44.07}
+  - {nome: "Samarra", lat: 34.2, lon: 43.87}
+aree: [vicino-oriente-nord-africa, nord-america]
+temi: [guerre, economia, diritti, religioni]
+inBreve: "Gli Stati Uniti e la Gran Bretagna invadono un paese dicendo che ha armi di sterminio e legami con Al Qaida. Non ha né le une né gli altri. Il dittatore cade in tre settimane. Nessuno ha pensato a che cosa viene dopo. Musei saccheggiati, esercito sciolto, prigionieri umiliati, poi autobombe nei mercati e una guerra tra vicini. Muoiono centinaia di migliaia di iracheni. Nessuno di chi decise è mai stato processato."
+antefatti:
+  - {quando: "1914-1958", testo: "La Gran Bretagna crea l’Iraq e ne guida il petrolio.", fonti: [tripp, chilcot], evento: trattati-1919}
+  - {quando: "1979-1991", testo: "Saddam Hussein massacra curdi e sciiti con armi vendute anche dall’Occidente. Nel 1990 invade il Kuwait ed è cacciato.", fonti: [tripp, onu687], evento: anfal}
+  - {quando: "1991-2003", testo: "Sanzioni durissime impoveriscono la popolazione. Gli ispettori distruggono quasi tutte le armi.", fonti: [duelfer, onu687], evento: iran-iraq}
+fatti:
+  - {testo: "Il 5 febbraio 2003 il segretario di Stato Powell presentò all’ONU prove che si rivelarono false. Una veniva da un informatore soprannominato Curveball.", fonti: [powell, duelfer]}
+  - {testo: "Il 15 febbraio milioni di persone manifestarono in circa seicento città.", fonti: [piazza03]}
+  - {testo: "Il 20 marzo cominciò l’invasione, senza autorizzazione dell’ONU.", fonti: [annan, chilcot]}
+  - {testo: "In maggio fu sciolto l’esercito iracheno e furono licenziati decine di migliaia di iscritti al partito.", fonti: [chilcot, tripp]}
+  - {testo: "Nel 2004 uscirono le foto delle torture di Abu Ghraib. Falluja fu quasi rasa al suolo. A Haditha, nel 2005, marines uccisero 24 civili.", fonti: [taguba, ibc]}
+  - {testo: "Al Qaida in Iraq fece strage di sciiti. Dopo l’attentato di Samarra del 2006 milizie delle due parti svuotarono interi quartieri.", fonti: [tripp, ibc]}
+potere:
+  rapporto: "La maggiore potenza militare contro uno Stato stremato da dodici anni di sanzioni."
+  giustificazione: "Disarmare un dittatore, liberare il popolo."
+  riscontro: "Un promemoria britannico del luglio 2002 dice che informazioni e fatti venivano aggiustati intorno alla politica."
+  fonti: [downing, chilcot, duelfer]
+bilancio:
+  vantaggio: "Imprese appaltatrici. L’Iran, liberato da un nemico. I partiti religiosi al governo."
+  danno: "I civili iracheni. Cristiani, mandei, yazidi, palestinesi d’Iraq."
+  prevale: "Sul momento gli Stati Uniti. Alla lunga Teheran."
+  fonti: [tripp, ibc, chilcot]
+prospettive:
+  - parte: "Iracheni"
+    ruolo: vittima
+    sintesi: "Il giorno che cadde la statua piansi di gioia. La settimana dopo capii."
+    racconto: "Una ragazza che si firmava Riverbend raccontò Baghdad in rete, tra blackout e rapimenti. Molti sciiti e curdi avevano sperato davvero nella fine di Saddam."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere senza dittatore e senza soldati."
+      timori: "Il posto di blocco, il nome sbagliato."
+      convinzioni: "Toglierlo toccava a noi."
+    fonti: [riverbend]
+  - parte: "Governi americano e britannico"
+    ruolo: responsabile
+    sintesi: "Non possiamo aspettare che la prova sia un fungo atomico."
+    racconto: "Lo disse Bush. Blair scrisse a Bush: sarò con te, qualunque cosa. Alcuni credevano alle proprie carte, e scartarono quelle contrarie."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, esempio, influenza sulla regione."
+      timori: "Un altro 11 settembre."
+      convinzioni: "La democrazia si diffonderà."
+    fonti: [bushirak, downing, chilcot]
+  - parte: "Regime di Saddam"
+    ruolo: sconfitto
+    sintesi: "Lasciavo il dubbio per l’Iran."
+    racconto: "Lo disse all’interrogatore americano, spiegando perché non smentiva con chiarezza. Aveva riempito decine di fosse comuni."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, sembrare forte."
+      timori: "Teheran, il proprio popolo."
+      convinzioni: "Non oseranno."
+    fonti: [piro]
+  - parte: "Insorti e milizie"
+    ruolo: responsabile
+    sintesi: "Prima gli americani. Poi quelli del quartiere accanto."
+    racconto: "Ex ufficiali senza paga, jihadisti stranieri, milizie sciite. Al-Zarqawi scrisse di voler accendere la guerra tra sunniti e sciiti."
+    voce: altrui
+    motivi:
+      obiettivi: "Cacciare gli occupanti, potere."
+      timori: "Il governo dell’altra parte."
+      convinzioni: "Con le armi si conta."
+    fonti: [zarqawi, tripp]
+  - parte: "Soldati"
+    ruolo: terzo
+    sintesi: "Cercavamo armi che non c’erano nelle case di gente che aveva paura."
+    racconto: "Chelsea Manning consegnò ai giornali il video di un elicottero che uccide passanti e due reporter. Passò sette anni in carcere."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "La strada."
+      convinzioni: "Dovevamo proteggerli."
+    fonti: [manning, taguba]
+  - parte: "Chi si oppose"
+    ruolo: osservatore
+    sintesi: "Scusatemi, non sono convinto."
+    racconto: "Lo disse in faccia al ministro americano il tedesco Joschka Fischer. L’ispettore Hans Blix chiedeva altri mesi. Una traduttrice britannica, Katharine Gun, rivelò lo spionaggio sui delegati dell’ONU."
+    voce: diretta
+    interessi: "Prove prima della guerra."
+    fonti: [piazza03, blix]
+intreccio: "Il dolore dell’11 settembre rese facile vendere una guerra preparata da prima. Chi dubitava era sospettato. La dittatura aveva distrutto ogni istituzione che non fosse sua, e quando fu tolta l’occupante tolse anche il resto."
+vociMancanti: "Gli archeologi che difesero il museo di Baghdad. Le donne, che persero diritti di famiglia. I due milioni di profughi in Siria e Giordania."
+valutazione:
+  consenso:
+    - {testo: "L’Iraq non aveva armi di distruzione di massa. Lo accertò la commissione americana.", fonti: [duelfer]}
+    - {testo: "L’invasione non fu un’ultima risorsa. Lo concluse l’inchiesta britannica nel 2016.", fonti: [chilcot]}
+  contesi:
+    - {testo: "Quanti morirono. I civili uccisi con violenza e documentati sono circa 187-210.000. Uno studio del 2006 stimò 655.000 morti in più, molto criticato. Uno del 2013 circa 461.000.", fonti: [ibc, plos, lancet06]}
+    - {testo: "Quanto contasse il petrolio.", fonti: [chilcot, tripp]}
+    - {testo: "Quanti bambini morirono per le sanzioni. Il mezzo milione citato a lungo veniva da dati manipolati dal regime.", fonti: [tripp, dyson]}
+  miti:
+    - {mito: "Si sbagliarono in buona fede.", realta: "I dubbi erano scritti nei rapporti riservati e furono tolti dalle versioni pubbliche.", fonti: [chilcot, downing]}
+certezza: {livello: alto, motivazione: "Inchieste ufficiali dei due governi che invasero."}
+conseguenze:
+  breve:
+    - {testo: "Saddam è impiccato il 30 dicembre 2006 dopo un processo contestato.", fonti: [tripp]}
+  lungo:
+    - {testo: "Dagli ex prigionieri e ufficiali nasce lo Stato islamico, che nel 2014 prende Mosul.", fonti: [tripp]}
+    - {testo: "Il precedente indebolisce il divieto di aggressione. Mosca lo citerà.", fonti: [annan, chilcot]}
+lettura:
+  testo:
+    - "Powell chiamò quel discorso una macchia sulla sua carriera. Lo disse, e in pochi hanno detto altrettanto. Curveball, l’informatore, ammise di avere inventato per far cadere Saddam. Rifarebbe tutto, aggiunse."
+    - "Per i curdi di Halabja e per le famiglie delle fosse comuni sciite, la fine di Saddam fu giustizia. Per la madre di Haditha gli americani furono gli assassini. Nessuna delle due deve cedere il posto all’altra. Chi decise la guerra non aveva chiesto a nessuna delle due."
+  fonti: [riverbend, bushirak, downing, chilcot, ibc]
+collegati:
+  - {id: undici-settembre, nota: "L’attacco usato come giustificazione."}
+  - {id: iran-iraq, nota: "Il tempo in cui Saddam era un alleato."}
+  - {id: anfal, nota: "I crimini che allora si tacquero."}
+  - {id: trattati-1919, nota: "La nascita dello Stato iracheno."}
+  - {id: baghdad-1258, nota: "Un’altra caduta della stessa città."}
+  - {id: siria, nota: "Lo Stato islamico oltre il confine."}
+fonti:
+  - {id: bushirak, tipo: primaria, citazione: "George W. Bush, discorsi, 7 ottobre 2002 e 17 marzo 2003"}
+  - {id: downing, tipo: primaria, citazione: "Verbale della riunione di Downing Street, 23 luglio 2002, reso noto nel 2005"}
+  - {id: powell, tipo: primaria, citazione: "Colin Powell, discorso al Consiglio di sicurezza, 5 febbraio 2003"}
+  - {id: blix, tipo: primaria, citazione: "Hans Blix, rapporti al Consiglio di sicurezza, gennaio-marzo 2003"}
+  - {id: onu687, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzioni 660, 661 e 687, 1990-1991"}
+  - {id: annan, tipo: primaria, citazione: "Kofi Annan, intervista alla BBC, 16 settembre 2004", nota: "Definì illegale l’invasione."}
+  - {id: piazza03, tipo: primaria, citazione: "Appelli e cronache delle manifestazioni del 15 febbraio 2003, e Joschka Fischer, Monaco, 8 febbraio 2003"}
+  - {id: riverbend, tipo: primaria, citazione: "Riverbend, Baghdad Burning, 2003-2007", nota: "Diario in rete di una ragazza irachena."}
+  - {id: zarqawi, tipo: primaria, citazione: "Abu Musab al-Zarqawi, lettera ad Al Qaida, gennaio 2004"}
+  - {id: piro, tipo: primaria, citazione: "FBI, interrogatori di Saddam Hussein, 2004"}
+  - {id: taguba, tipo: primaria, citazione: "Antonio Taguba, rapporto dell’esercito americano su Abu Ghraib, marzo 2004"}
+  - {id: manning, tipo: primaria, citazione: "Documenti consegnati da Chelsea Manning, 2010"}
+  - {id: duelfer, tipo: primaria, citazione: "Iraq Survey Group, rapporto Duelfer, 30 settembre 2004", nota: "Commissione americana."}
+  - {id: chilcot, tipo: secondaria, citazione: "The Iraq Inquiry, rapporto Chilcot, 6 luglio 2016", nota: "Inchiesta britannica."}
+  - {id: ibc, tipo: secondaria, citazione: "Iraq Body Count, banca dati, dal 2003"}
+  - {id: lancet06, tipo: secondaria, citazione: "G. Burnham et al., «Mortality after the 2003 Invasion of Iraq», The Lancet 368, 2006"}
+  - {id: plos, tipo: secondaria, citazione: "A. Hagopian et al., «Mortality in Iraq Associated with the 2003-2011 War», PLOS Medicine, 2013"}
+  - {id: dyson, tipo: secondaria, citazione: "T. Dyson, V. Cetorelli, «Changing Views on Child Mortality and Economic Sanctions in Iraq», BMJ Global Health, 2017"}
+  - {id: tripp, tipo: secondaria, citazione: "C. Tripp, A History of Iraq, 2007"}

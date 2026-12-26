@@ -1,0 +1,122 @@
+id: darfur
+titolo: "Il Darfur"
+inizio: 2003
+fine: 2020
+dataTesto: "dal 2003"
+periodoLocale: "Sudan occidentale"
+luoghi:
+  - {nome: "El Fasher", lat: 13.63, lon: 25.35}
+  - {nome: "Geneina", lat: 13.45, lon: 22.45}
+  - {nome: "Campo di Kalma", lat: 12.02, lon: 25}
+  - {nome: "Khartoum", lat: 15.5, lon: 32.56}
+aree: [africa-subsahariana]
+temi: [diritti, guerre, migrazioni]
+inBreve: "Una regione grande quasi come la Francia, tra siccità, pozzi contesi e abbandono. Quando alcuni gruppi non arabi si ribellano, il governo di Khartoum arma pastori arabi a cavallo e manda gli aerei davanti a loro. I villaggi bruciano, i pozzi si riempiono di corpi. Muoiono circa trecentomila persone. Il mondo organizza concerti. Ventidue anni dopo c’è una sola condanna, e gli stessi uomini uccidono di nuovo."
+antefatti:
+  - {quando: "1650-1916", testo: "Il Darfur è un sultanato indipendente, poi unito al Sudan dai britannici, che lo trascurano.", fonti: [dewaald, daly]}
+  - {quando: "1980-2002", testo: "Siccità e deserto spingono i pastori verso i campi. Armi dalla Libia e dal Ciad e l’idea di una supremazia araba avvelenano liti che gli anziani risolvevano.", fonti: [dewaald, libronero]}
+fatti:
+  - {testo: "Nel febbraio 2003 due movimenti, l’SLA e il JEM, attaccarono obiettivi del governo, e in aprile l’aeroporto di El Fasher.", fonti: [dewaald, libronero]}
+  - {testo: "Il governo armò milizie dette janjaweed. L’aviazione bombardava, poi arrivavano i cavalieri.", fonti: [cassese, kushayb]}
+  - {testo: "Fur, masalit e zaghawa furono uccisi, violentati, cacciati. L’ONU stima circa 300.000 morti e 2,5 milioni di sfollati.", fonti: [cassese, cred]}
+  - {testo: "Nel 2004 gli Stati Uniti parlarono di genocidio. Una commissione dell’ONU non trovò provata un’intenzione dello Stato, ma crimini non meno gravi.", fonti: [cassese, powelld]}
+  - {testo: "Nel 2009 e 2010 la Corte penale internazionale spiccò mandati contro il presidente al-Bashir, anche per genocidio.", fonti: [cpi]}
+  - {testo: "Il 6 ottobre 2025 Ali Kushayb, capo janjaweed, fu riconosciuto colpevole di 27 crimini. In dicembre ebbe vent’anni di pena.", fonti: [kushayb]}
+potere:
+  rapporto: "Uno Stato con l’aviazione contro villaggi e guerriglieri su fuoristrada."
+  giustificazione: "Reprimere una ribellione, liti tra tribù."
+  riscontro: "Furono colpiti pozzi, mulini e frutteti, lontano dai ribelli."
+  fonti: [cassese, kushayb, testdarfur]
+bilancio:
+  vantaggio: "I capi delle milizie, che presero oro e terra. Il regime."
+  danno: "Fur, masalit, zaghawa. Le donne nei campi."
+  prevale: "I janjaweed, diventati esercito."
+  fonti: [cassese, flint, dewaald]
+prospettive:
+  - parte: "Civili non arabi"
+    ruolo: vittima
+    sintesi: "Gridavano che eravamo schiavi e che la terra era loro."
+    racconto: "Disegni di bambini dei campi in Ciad mostrano elicotteri e cavalli. La Corte li ha ammessi come elementi di contesto."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare, essere protetti."
+      timori: "Uscire a cercare legna."
+      convinzioni: "Preghiamo lo stesso Dio."
+    fonti: [testdarfur]
+  - parte: "Governo del Sudan"
+    ruolo: responsabile
+    sintesi: "Non sono morte più di diecimila persone."
+    racconto: "Al-Bashir lo ripeteva. Khartoum trattava allora la pace con il sud e non voleva un secondo fronte."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare al potere spendendo poco."
+      timori: "Il crollo del paese a pezzi."
+      convinzioni: "È un complotto occidentale per il petrolio."
+    fonti: [bashir]
+  - parte: "Janjaweed e pastori arabi"
+    ruolo: responsabile
+    sintesi: "Ci diedero fucili, paga e una ragione."
+    racconto: "Musa Hilal dichiarò di avere risposto alla chiamata del governo. Altri gruppi arabi, come i rizeigat del sud, rifiutarono di partecipare. Pascoli e pozzi si stavano davvero riducendo."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, bestiame, riconoscimento."
+      timori: "Restare senza passaggio per le mandrie."
+      convinzioni: "Anche noi siamo stati dimenticati."
+    fonti: [hilal, flint]
+  - parte: "Ribelli"
+    ruolo: terzo
+    sintesi: "Khartoum mangia e noi guardiamo."
+    racconto: "Un libro nero circolato nel 2000 contava ministri e fondi per regione. I movimenti si divisero in decine di fazioni e colpirono anche loro civili e convogli."
+    voce: diretta
+    motivi:
+      obiettivi: "Una parte di potere e di bilancio."
+      timori: "La trattativa degli altri."
+      convinzioni: "Il centro ha escluso tutti."
+    fonti: [libronero, flint]
+  - parte: "Mondo esterno"
+    ruolo: osservatore
+    sintesi: "Mai più, dissero, e intanto accadeva."
+    racconto: "Milioni di persone negli Stati Uniti manifestarono. L’Unione africana mandò pochi soldati, la Cina comprò petrolio e vendette armi."
+    voce: diretta
+    interessi: "Salvare, senza rischiare."
+    fonti: [powelld, dewaald]
+intreccio: "La siccità creò la lite, le armi la resero mortale, il governo la scelse come metodo. Combattere per mezzo di altri permetteva di negare. L’odio per il colore, usato dalle milizie, divise persone che si sposavano e commerciavano da secoli."
+vociMancanti: "I bambini nati dagli stupri. I gruppi arabi neutrali. Le guide religiose e gli anziani che trattarono paci locali, spesso le sole a reggere."
+valutazione:
+  consenso:
+    - {testo: "Il governo organizzò e sostenne la campagna contro i civili.", fonti: [cassese, kushayb, cpi]}
+  contesi:
+    - {testo: "Se fu genocidio. La procura della Corte lo sostiene per tre gruppi. La commissione dell’ONU nel 2005 fu più cauta.", fonti: [cpi, cassese, powelld]}
+    - {testo: "Quanti morirono. Uno studio epidemiologico del 2010 calcola circa 300.000, quattro quinti per malattie. Altre stime arrivano a 400.000.", fonti: [cred]}
+  miti:
+    - {mito: "Fu una guerra tra arabi e africani.", realta: "Tutti sono africani, neri e musulmani. L’identità contava, e i confini erano mobili.", fonti: [dewaald, flint]}
+    - {mito: "Fu solo colpa del clima.", realta: "La siccità colpì anche paesi vicini, dove lo Stato non armò milizie.", fonti: [dewaald, cassese]}
+certezza: {livello: alto, motivazione: "Inchieste internazionali, immagini satellitari, un processo concluso."}
+conseguenze:
+  breve:
+    - {testo: "Oltre due milioni di persone vivono da vent’anni in campi.", fonti: [cred, testdarfur]}
+  lungo:
+    - {testo: "I janjaweed diventano nel 2013 le Forze di supporto rapido, comandate da Mohamed Hamdan Dagalo.", fonti: [flint, dewaald]}
+    - {testo: "Nel 2019 una rivolta abbatte al-Bashir, mai consegnato alla Corte. Nel 2023 la guerra ricomincia.", fonti: [cpi, dewaald]}
+lettura:
+  testo:
+    - "In un campo un bambino disegnò un uomo a cavallo, un elicottero, una capanna in fiamme e sua sorella. Vent’anni dopo un giudice all’Aia lesse la sentenza contro il primo condannato. La mano che aveva fatto il disegno, se è viva, ha circa trent’anni."
+    - "I pastori arabi del Darfur avevano davvero perso pascoli, e nessuno se ne occupava. Il governo avrebbe potuto scavare pozzi. Costava meno distribuire fucili, e fu quello che fece."
+  fonti: [testdarfur, libronero, hilal, cassese, dewaald]
+collegati:
+  - {id: ruanda, nota: "Il mai più di nove anni prima."}
+  - {id: indipendenze-africane, nota: "I confini di uno Stato troppo grande e diseguale."}
+  - {id: tratta-transahariana, nota: "La vecchia parola schiavo usata come insulto."}
+fonti:
+  - {id: libronero, tipo: primaria, citazione: "The Black Book: Imbalance of Power and Wealth in Sudan, 2000"}
+  - {id: testdarfur, tipo: primaria, citazione: "Testimonianze e disegni raccolti da Waging Peace e Human Rights Watch nei campi del Ciad, 2005-2007"}
+  - {id: bashir, tipo: primaria, citazione: "Omar al-Bashir, interviste, 2007-2011"}
+  - {id: hilal, tipo: primaria, citazione: "Musa Hilal, intervista video a Human Rights Watch, 27 settembre 2004"}
+  - {id: powelld, tipo: primaria, citazione: "Colin Powell, audizione al Senato americano, 9 settembre 2004"}
+  - {id: cpi, tipo: primaria, citazione: "Corte penale internazionale, mandati contro Omar al-Bashir, 4 marzo 2009 e 12 luglio 2010"}
+  - {id: kushayb, tipo: primaria, citazione: "Corte penale internazionale, sentenza contro Ali Muhammad Ali Abd-Al-Rahman, 6 ottobre 2025, e pena, 9 dicembre 2025"}
+  - {id: cassese, tipo: secondaria, citazione: "Commissione internazionale d’inchiesta sul Darfur, presidente Antonio Cassese, rapporto, 25 gennaio 2005"}
+  - {id: cred, tipo: secondaria, citazione: "O. Degomme, D. Guha-Sapir, «Patterns of Mortality Rates in Darfur Conflict», The Lancet 375, 2010"}
+  - {id: flint, tipo: secondaria, citazione: "J. Flint, A. de Waal, Darfur: A New History of a Long War, 2008"}
+  - {id: dewaald, tipo: secondaria, citazione: "A. de Waal (a cura di), War in Darfur and the Search for Peace, 2007"}
+  - {id: daly, tipo: secondaria, citazione: "M. W. Daly, Darfur’s Sorrow, 2007"}

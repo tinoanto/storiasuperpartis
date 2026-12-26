@@ -121,6 +121,7 @@ collegati:
   - {id: vietnam, nota: "Il paragone voluto a Washington."}
   - {id: iran-1979, nota: "La rivoluzione nel paese vicino, lo stesso anno."}
   - {id: fine-urss, nota: "Due anni dopo il ritiro."}
+  - {id: undici-settembre, nota: "La guerra successiva, con altri stranieri."}
 fonti:
   - {id: politburo79, tipo: primaria, citazione: "Verbali del Politburo sovietico sull’Afghanistan, 17-18 marzo e 12 dicembre 1979"}
   - {id: gates, tipo: primaria, citazione: "Robert Gates, From the Shadows, 1996, e direttiva di J. Carter, 3 luglio 1979"}

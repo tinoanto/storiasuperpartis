@@ -109,6 +109,7 @@ collegati:
   - {id: indipendenze-africane, nota: "L’anno delle indipendenze."}
   - {id: iran-1953, nota: "Un altro governo eletto eliminato."}
   - {id: guerra-fredda, nota: "La logica dei blocchi."}
+  - {id: guerre-congo, nota: "Lo Stato debole nato allora."}
 fonti:
   - {id: discorso60, tipo: primaria, citazione: "Patrice Lumumba, discorso dell’indipendenza, 30 giugno 1960"}
   - {id: lettera61, tipo: primaria, citazione: "Patrice Lumumba, ultima lettera a Pauline Opango, fine 1960"}

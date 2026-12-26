@@ -108,6 +108,7 @@ collegati:
   - {id: grande-guerra, nota: "L’altra guerra tra gli stessi paesi."}
   - {id: guerra-algeria, nota: "La guerra coloniale di quegli stessi anni."}
   - {id: guerra-fredda, nota: "La divisione che le diede forma."}
+  - {id: crisi-2008, nota: "La prova più dura per l’euro."}
 fonti:
   - {id: ventotene, tipo: primaria, citazione: "A. Spinelli, E. Rossi, Manifesto di Ventotene, 1941"}
   - {id: schuman, tipo: primaria, citazione: "Robert Schuman, dichiarazione, 9 maggio 1950"}

@@ -104,6 +104,7 @@ lettura:
 collegati:
   - {id: mandato-palestina, nota: "Le frontiere e le minoranze del periodo coloniale."}
   - {id: libano, nota: "La guerra vicina in cui la Siria era impegnata."}
+  - {id: siria, nota: "Il figlio di Assad, trent’anni dopo."}
 fonti:
   - {id: assad82, tipo: primaria, citazione: "Hafez al-Assad, discorso, 7 marzo 1982"}
   - {id: legge49, tipo: primaria, citazione: "Repubblica araba siriana, legge n. 49, 7 luglio 1980"}
