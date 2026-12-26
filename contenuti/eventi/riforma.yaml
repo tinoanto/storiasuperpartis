@@ -1,0 +1,103 @@
+id: riforma
+titolo: La Riforma protestante
+inizio: 1517
+fine: 1555
+dataTesto: 1517-1555
+periodoLocale: Sacro Romano Impero
+luoghi:
+  - {nome: Wittenberg, lat: 51.87, lon: 12.64}
+  - {nome: Augusta, lat: 48.37, lon: 10.9}
+aree: [europa]
+temi: [religioni, diritti]
+inBreve: "Un frate contesta la vendita delle indulgenze e finisce per spezzare l’unità della Chiesa d’Occidente. Contadini, principi, teologi e radicali leggono nelle sue parole cose diverse. La pace arriva dividendo i territori, non garantendo la libertà a ciascuno."
+fatti:
+  - {testo: "Il 31 ottobre 1517 Lutero inviò 95 tesi sulle indulgenze all’arcivescovo di Magonza, che divideva i proventi tra Roma e i banchieri Fugger. Che le abbia anche affisse a una porta è incerto.", fonti: [tesi, roper]}
+  - {testo: "Nel 1525 una grande rivolta contadina fu schiacciata. I morti furono decine di migliaia; la stima più citata è di circa 100.000.", fonti: [articoli, blickle]}
+  - {testo: "La pace di Augusta del 1555 lasciò ai principi la scelta tra cattolicesimo e luteranesimo. Gli altri gruppi restarono esclusi.", fonti: [augusta]}
+potere:
+  rapporto: "All’inizio un frate contro papa e imperatore. Lo salvarono un principe e la stampa. Una volta protetti dai principi, i riformatori ebbero a loro volta potere su contadini, radicali ed ebrei."
+  giustificazione: "Roma difese l’unità e l’autorità voluta da Cristo. I principi parlarono di vero Vangelo. Lutero giustificò la repressione dei contadini come difesa dell’ordine stabilito da Dio."
+  riscontro: "Le convinzioni erano profonde, ma molti principi guadagnarono terre della Chiesa. Quasi nessuno estese ad altri la libertà che aveva chiesto per sé."
+  fonti: [contadini, macculloch, blickle]
+prospettive:
+  - parte: Lutero e i riformatori
+    ruolo: protagonista
+    sintesi: "La salvezza è un dono, non si compra."
+    racconto: "Lutero raccontò la propria angoscia davanti a Dio e la scoperta della grazia. A Worms, nel 1521, rifiutò di ritrattare in nome della coscienza. Nel 1543 scrisse contro gli ebrei un testo violentissimo."
+    voce: diretta
+    motivi:
+      obiettivi: "Riportare la Chiesa alla Scrittura."
+      timori: "La dannazione delle anime ingannate; il rogo."
+      convinzioni: "La Bibbia sta sopra papi e concili."
+    lente: "Molti ricordi furono scritti da anziano, quando era già un eroe per i suoi."
+    fonti: [tesi, contadini, ebrei]
+  - parte: Papato e Carlo V
+    ruolo: terzo
+    sintesi: "Un solo monaco non può avere ragione contro mille anni."
+    racconto: "Roma sottovalutò la protesta, poi scomunicò. L’imperatore si sentì custode della fede dei padri. Molti cattolici volevano riforme, e il concilio di Trento ne approvò diverse, senza cedere sulla dottrina."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare unità, autorità e entrate."
+      timori: "Il caos, i Turchi alle porte, l’eresia che perde le anime."
+      convinzioni: "La Chiesa interpreta la Scrittura, non il singolo."
+    fonti: [carlo, macculloch]
+  - parte: Contadini in rivolta
+    ruolo: sconfitto
+    sintesi: "Cristo ci ha riscattati tutti: perché siamo servi?"
+    racconto: "I Dodici articoli chiesero di scegliere i parroci, ridurre tasse e corvée, usare boschi e fiumi. Citarono il Vangelo a ogni punto e si dissero pronti a ritirare ciò che non fosse fondato sulla Bibbia."
+    voce: diretta
+    motivi:
+      obiettivi: "Giustizia, terre comuni e fine della servitù."
+      timori: "La fame e i nuovi diritti pretesi dai signori."
+      convinzioni: "La libertà cristiana vale anche per il corpo."
+    lente: "Lutero ammise alcune ragioni, poi incitò i principi a colpirli."
+    fonti: [articoli, blickle]
+  - parte: Anabattisti e dissidenti
+    ruolo: vittima
+    sintesi: "La fede non si impone, si sceglie da adulti."
+    racconto: "Rifiutavano il battesimo dei neonati e spesso le armi e i giuramenti. Furono uccisi sia da cattolici sia da protestanti. Un gruppo prese il potere con la violenza a Münster nel 1534, e pesò sulla fama di tutti."
+    voce: diretta
+    motivi:
+      obiettivi: "Comunità di soli credenti, separate dallo Stato."
+      timori: "L’annegamento, il rogo, l’esilio."
+      convinzioni: "Nessun principe comanda sulle coscienze."
+    fonti: [schleitheim, macculloch]
+intreccio: "Una domanda sull’anima trovò un sistema di potere pieno di debiti, principi in cerca di autonomia e contadini esasperati. La stampa portò le stesse parole a tutti, e ognuno ne fece un’arma diversa."
+vociMancanti: "Le monache costrette a lasciare i conventi, le donne predicatrici subito messe a tacere, gli ebrei espulsi da città di entrambe le confessioni."
+valutazione:
+  consenso:
+    - {testo: "Fu un fatto religioso, politico e sociale insieme. La stampa ne moltiplicò la forza.", fonti: [macculloch, roper]}
+  contesi:
+    - {testo: "Se la Chiesa prima del 1517 fosse davvero in decadenza. Molti storici trovano una devozione popolare viva.", fonti: [macculloch]}
+    - {testo: "Quanto la Riforma aprì la strada alla libertà moderna. Per alcuni vi contribuì senza volerlo, attraverso la divisione.", fonti: [macculloch, blickle]}
+  miti:
+    - {mito: "Lutero voleva fondare una nuova Chiesa.", realta: "All’inizio voleva discutere un abuso. La rottura nacque dallo scontro.", fonti: [tesi, roper]}
+    - {mito: "I protestanti portarono la tolleranza.", realta: "Ginevra, Zurigo e molti principi luterani punirono il dissenso, anche con la morte.", fonti: [schleitheim, macculloch]}
+certezza: {livello: alto, motivazione: "Documentazione enorme, di tutte le parti. Restano interpretazioni diverse sul significato."}
+conseguenze:
+  breve:
+    - {testo: "Nuove Chiese, Bibbie nelle lingue parlate, riforma cattolica.", fonti: [macculloch]}
+  lungo:
+    - {testo: "Oltre un secolo di guerre in cui la religione si mescolò alla politica. Poi, per stanchezza e per scelta, forme di convivenza.", fonti: [macculloch, augusta]}
+    - {testo: "Nel 1999 cattolici e luterani hanno firmato una dichiarazione comune sul punto che li aveva divisi.", fonti: [dichiarazione]}
+lettura:
+  testo:
+    - "Lutero e Carlo V parlavano entrambi di coscienza e di fedeltà, e nessuno dei due recitava. I contadini presero sul serio la libertà di cui sentivano predicare, e per questo morirono. Ogni gruppo sapeva riconoscere la persecuzione quando la subiva, molto meno quando la praticava."
+    - "Gli anabattisti, i più deboli, avevano intuito ciò che gli altri avrebbero accettato secoli dopo: che la fede imposta non è fede. La Riforma non regalò la libertà religiosa. La rese necessaria, perché nessuno riuscì a vincere del tutto."
+  fonti: [tesi, articoli, carlo, schleitheim, macculloch]
+collegati:
+  - {id: stampa, nota: "Senza la stampa la protesta sarebbe forse rimasta locale."}
+  - {id: nicea, nota: "Un altro momento in cui un imperatore volle l’unità della fede."}
+  - {id: galileo, nota: "Lo scontro con i protestanti rese Roma più rigida sull’interpretazione della Bibbia."}
+fonti:
+  - {id: tesi, tipo: primaria, citazione: "M. Lutero, 95 tesi e lettera ad Alberto di Magonza, 31 ottobre 1517"}
+  - {id: contadini, tipo: primaria, citazione: "M. Lutero, Contro le bande brigantesche e assassine dei contadini, 1525"}
+  - {id: ebrei, tipo: primaria, citazione: "M. Lutero, Degli ebrei e delle loro menzogne, 1543", nota: "Le Chiese luterane lo hanno ripudiato nel Novecento. Fu usato dalla propaganda nazista."}
+  - {id: carlo, tipo: primaria, citazione: "Carlo V, dichiarazione alla dieta di Worms, 19 aprile 1521"}
+  - {id: articoli, tipo: primaria, citazione: "Dodici articoli dei contadini di Svevia, 1525"}
+  - {id: schleitheim, tipo: primaria, citazione: "Confessione di Schleitheim, 1527"}
+  - {id: augusta, tipo: primaria, citazione: "Pace di Augusta, 25 settembre 1555"}
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione congiunta sulla dottrina della giustificazione, 31 ottobre 1999"}
+  - {id: macculloch, tipo: secondaria, citazione: "D. MacCulloch, Riforma, ed. or. 2003"}
+  - {id: roper, tipo: secondaria, citazione: "L. Roper, Martin Lutero, ed. or. 2016"}
+  - {id: blickle, tipo: secondaria, citazione: "P. Blickle, La riforma luterana e la guerra dei contadini, ed. or. 1975"}

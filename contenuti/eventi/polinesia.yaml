@@ -1,0 +1,87 @@
+id: polinesia
+titolo: Le rotte dei polinesiani
+inizio: 1000
+fine: 1300
+dataTesto: tra circa il 1000 e il 1300
+periodoLocale: Espansione nella Polinesia orientale
+luoghi:
+  - {nome: Isole della Società, lat: -17.6, lon: -149.5}
+  - {nome: Rapa Nui, lat: -27.12, lon: -109.35}
+  - {nome: Aotearoa Nuova Zelanda, lat: -39.0, lon: 176.0}
+  - {nome: Hawaii, lat: 20.8, lon: -156.3}
+aree: [oceania, sud-america]
+temi: [scienza, migrazioni]
+inBreve: "Senza bussola né metallo, navigatori polinesiani raggiungono le isole più remote del Pacifico, da Hawaii a Rapa Nui e Aotearoa. È una delle più grandi imprese di scoperta. A lungo gli europei la attribuirono al caso o ad altri popoli."
+fatti:
+  - {testo: "Uno studio su oltre 1.400 datazioni colloca l’arrivo nelle isole della Società tra il 1025 e il 1120, e nelle isole più lontane tra il 1190 e il 1290 circa.", fonti: [wilmshurst]}
+  - {testo: "La patata dolce, originaria dell’America, era coltivata in Polinesia prima degli europei. Il DNA indica un contatto con popoli sudamericani intorno al 1200.", fonti: [ioannidis, kirch]}
+  - {testo: "Nel 1769 Tupaia, sacerdote e navigatore di Raiatea, disegnò per James Cook una carta con decine di isole.", fonti: [tupaia]}
+potere:
+  rapporto: "Le isole raggiunte erano disabitate: nessuno fu cacciato. Lo squilibrio arriva secoli dopo, quando i coloni europei controllano terre, scuole e racconti."
+  giustificazione: "Studiosi e coloni sostennero che popoli «primitivi» non potevano navigare così lontano di proposito."
+  riscontro: "Esperimenti di navigazione, archeologia e DNA lo smentiscono. Negare quella capacità aiutava anche a negare il legame dei polinesiani con le loro terre."
+  fonti: [sharp, lewis, kirch]
+prospettive:
+  - parte: Navigatori polinesiani e discendenti
+    ruolo: protagonista
+    sintesi: "Il mare non ci divideva: era la strada."
+    racconto: "Le tradizioni ricordano nomi di canoe, capi e stelle. Nel 1976 la canoa Hōkūle‘a andò da Hawaii a Tahiti senza strumenti, guidata dal micronesiano Mau Piailug, e il sapere tornò a essere insegnato."
+    voce: diretta
+    motivi:
+      obiettivi: "Terre nuove, prestigio per chi le trovava, una via d’uscita ai rivali e ai figli minori."
+      timori: "Tempeste, sete e conflitti nelle isole già piene."
+      convinzioni: "Altre isole esistono, e gli antenati ne conoscono la direzione."
+    lente: "Le genealogie servono anche a stabilire diritti e ranghi, non solo a ricordare."
+    fonti: [tradizioni, tupaia, lewis]
+  - parte: Esploratori e studiosi europei
+    ruolo: osservatore
+    sintesi: "Come ha fatto un solo popolo a spargersi così lontano?"
+    racconto: "Cook se lo chiese con ammirazione. Più tardi prevalsero le teorie della deriva casuale, di Sharp, e dell’origine americana, di Heyerdahl. Oggi sono abbandonate, tranne l’idea di qualche contatto con l’America."
+    voce: diretta
+    interessi: "Curiosità scientifica, ma anche l’idea di una gerarchia tra popoli in cui la scoperta spettava agli europei."
+    fonti: [cook, sharp, heyerdahl]
+  - parte: Popoli della costa sudamericana
+    ruolo: terzo
+    sintesi: "Un incontro rimasto senza racconto."
+    racconto: "Geni e patata dolce dicono che un contatto ci fu. Non sappiamo chi viaggiò verso chi, né in quali termini."
+    voce: altrui
+    motivi:
+      obiettivi: "Sconosciuti; forse scambio."
+      timori: "Sconosciuti."
+      convinzioni: "Sconosciute: nessuna tradizione certa ne parla."
+    fonti: [ioannidis]
+intreccio: "Una società in cui i cadetti cercavano spazio, canoe a doppio scafo e una conoscenza minuta di stelle, onde e uccelli. Il viaggio era un rischio calcolato, con piante, animali e famiglie a bordo."
+vociMancanti: "Le donne, senza le quali nessuna colonia sarebbe durata, gli equipaggi che non arrivarono, e gli animali estinti dopo l’arrivo degli esseri umani."
+valutazione:
+  consenso:
+    - {testo: "I viaggi furono in gran parte intenzionali e guidati da una navigazione molto raffinata.", fonti: [lewis, kirch]}
+  contesi:
+    - {testo: "La cronologia precisa. Altri studiosi accettano date un po’ più antiche per alcune isole.", fonti: [wilmshurst, kirch]}
+    - {testo: "Se Rapa Nui sia crollata per colpa dei suoi abitanti. Studi recenti danno più peso a ratti, malattie europee e razzie di schiavi.", fonti: [hunt]}
+  miti:
+    - {mito: "Il Pacifico fu scoperto dagli europei.", realta: "Quasi tutte le isole abitabili erano già state trovate, e molte popolate, secoli prima.", fonti: [kirch, wilmshurst]}
+certezza: {livello: medio, motivazione: "Origine e direzione dei viaggi sono certe. Date esatte e contatti con l’America sono ancora studiati."}
+conseguenze:
+  breve:
+    - {testo: "Nascita di società diverse da una stessa origine, e profondi cambiamenti negli ambienti insulari.", fonti: [kirch]}
+  lungo:
+    - {testo: "La rinascita della navigazione tradizionale è oggi un simbolo dei popoli del Pacifico.", fonti: [lewis, tradizioni]}
+lettura:
+  testo:
+    - "Cook vide una carta tracciata a memoria e la rispettò; chi venne dopo, da più lontano, preferì pensare a naufraghi fortunati. Le tradizioni e la scienza, a lungo contrapposte, oggi raccontano in sostanza lo stesso viaggio."
+    - "Non tutto è leggenda, però: gli arrivi cambiarono foreste ed estinsero specie. Riconoscere un’impresa non chiede di farne un paradiso. Chiede di chiamare scoperta quella di chi arrivò per primo."
+  fonti: [tupaia, cook, tradizioni, kirch]
+collegati:
+  - {id: sahul, nota: "Un’altra traversata, decine di migliaia di anni prima."}
+  - {id: zheng-he, nota: "Navigazione di Stato e navigazione di famiglie, a un secolo di distanza."}
+fonti:
+  - {id: tradizioni, tipo: primaria, citazione: "Tradizioni orali di Aotearoa e Hawaii, in Te Rangi Hiroa (P. Buck), Vikings of the Sunrise, 1938"}
+  - {id: tupaia, tipo: primaria, citazione: "Carta di Tupaia, 1769, copia conservata alla British Library"}
+  - {id: cook, tipo: primaria, citazione: "J. Cook, diari dei viaggi nel Pacifico, 1768-1779"}
+  - {id: wilmshurst, tipo: secondaria, citazione: "J. M. Wilmshurst et al., «High-precision radiocarbon dating…», PNAS, 2011"}
+  - {id: ioannidis, tipo: secondaria, citazione: "A. G. Ioannidis et al., «Native American gene flow into Polynesia», Nature, 2020"}
+  - {id: kirch, tipo: secondaria, citazione: "P. V. Kirch, On the Road of the Winds, 2000, nuova ed. 2017"}
+  - {id: lewis, tipo: secondaria, citazione: "D. Lewis, We, the Navigators, 1972"}
+  - {id: sharp, tipo: secondaria, citazione: "A. Sharp, Ancient Voyagers in the Pacific, 1956"}
+  - {id: heyerdahl, tipo: secondaria, citazione: "T. Heyerdahl, American Indians in the Pacific, 1952"}
+  - {id: hunt, tipo: secondaria, citazione: "T. Hunt, C. Lipo, The Statues that Walked, 2011"}

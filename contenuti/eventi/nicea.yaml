@@ -1,0 +1,86 @@
+id: nicea
+titolo: Il concilio di Nicea
+inizio: 325
+fine: 325
+dataTesto: Estate del 325
+periodoLocale: Impero romano di Costantino
+luoghi:
+  - {nome: Nicea (İznik), lat: 40.43, lon: 29.72}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [religioni]
+inBreve: "L’imperatore Costantino riunisce i vescovi per risolvere una disputa su chi sia Cristo rispetto a Dio. Il concilio condanna Ario e scrive un credo ancora recitato. La Chiesa, perseguitata pochi anni prima, impara a decidere con lo Stato accanto."
+fatti:
+  - {testo: "Parteciparono probabilmente tra 200 e 300 vescovi, quasi tutti dell’Oriente. Il numero tradizionale di 318 è simbolico.", fonti: [eusebio, hanson]}
+  - {testo: "Il credo dichiarò il Figlio «della stessa sostanza» del Padre. Ario e due vescovi che rifiutarono di firmare furono esiliati.", fonti: [credo, hanson]}
+  - {testo: "Il concilio stabilì anche regole per il clero e una data comune per la Pasqua, separata dal calendario ebraico.", fonti: [credo, eusebio]}
+potere:
+  rapporto: "L’imperatore convocava, ospitava e poteva esiliare. I vescovi avevano autorità morale e comunità alle spalle. Chi perdeva il dibattito rischiava ora una pena dello Stato."
+  giustificazione: "Unità della Chiesa e pace dell’impero, volute da Dio."
+  riscontro: "L’unità non arrivò: la disputa durò altri cinquant’anni e l’esilio colpì a turno entrambe le parti. Lo strumento usato contro Ario fu presto usato contro Atanasio, suo avversario."
+  fonti: [ayres, drake]
+prospettive:
+  - parte: Alessandro, Atanasio e la maggioranza
+    ruolo: vincitore
+    sintesi: "Se Cristo non è pienamente Dio, non può salvarci."
+    racconto: "Atanasio, allora giovane diacono, divenne poi il grande difensore di Nicea. I suoi scritti hanno fissato l’immagine di Ario per secoli."
+    voce: diretta
+    motivi:
+      obiettivi: "Escludere una dottrina che ritenevano distruttiva."
+      timori: "La divisione delle comunità e la perdita del senso della salvezza."
+      convinzioni: "Il Figlio è eterno come il Padre."
+    lente: "Scrivono da parte in causa, e chiamano «ariani» avversari molto diversi tra loro."
+    fonti: [atanasio, ayres]
+  - parte: Ario e i suoi sostenitori
+    ruolo: sconfitto
+    sintesi: "Il Padre solo è senza inizio."
+    racconto: "In una lettera Ario si dice perseguitato per aver insegnato che il Figlio ha avuto un principio. Molti vescovi rispettati la pensavano in modo simile."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere l’unicità di Dio e una lettura precisa delle Scritture."
+      timori: "Che si finisse per adorare due dèi o confondere Padre e Figlio."
+      convinzioni: "La propria era la fede ricevuta dai maestri, non una novità."
+    lente: "Le opere furono in gran parte distrutte: restano poche lettere e citazioni degli avversari."
+    fonti: [ario, hanson]
+  - parte: Costantino
+    ruolo: protagonista
+    sintesi: "Una disputa da poco che divide il mio impero."
+    racconto: "All’inizio scrisse alle due parti che litigavano per questioni minute. Al concilio appoggiò la formula vincente. Anni dopo richiamò Ario ed esiliò Atanasio."
+    voce: diretta
+    motivi:
+      obiettivi: "Un impero unito sotto un solo Dio e un solo sovrano."
+      timori: "Disordini e l’ira divina."
+      convinzioni: "L’imperatore è responsabile anche della concordia religiosa."
+    lente: "Lo conosciamo soprattutto da Eusebio, suo ammiratore, che pure al concilio era in difficoltà."
+    fonti: [eusebio, drake]
+intreccio: "Una domanda di fede vera incontrò un sovrano che voleva risposte rapide. I vescovi cercavano la verità, l’imperatore la concordia. Per un momento sembrarono la stessa cosa."
+vociMancanti: "I semplici fedeli, che pure discutevano di teologia in strada; le donne; i vescovi d’Occidente, quasi assenti; gli ebrei, di cui si parlò con disprezzo nella lettera sulla Pasqua."
+valutazione:
+  consenso:
+    - {testo: "Il concilio non fondò il cristianesimo e non chiuse il dibattito. L’accordo arrivò solo verso il 381.", fonti: [hanson, ayres]}
+  contesi:
+    - {testo: "Quanto pesò Costantino sulla formula finale. Le fonti gliela attribuiscono, ma scrivono per lodarlo o per scusarsi.", fonti: [eusebio, drake]}
+  miti:
+    - {mito: "A Nicea si scelsero i libri della Bibbia.", realta: "Nei documenti del concilio non c’è traccia di questa decisione. Il canone si formò gradualmente.", fonti: [credo, hanson]}
+    - {mito: "Fu Costantino a inventare la divinità di Cristo.", realta: "Era creduta già da molto prima. Si discuteva in che senso.", fonti: [ayres, ario]}
+certezza: {livello: medio, motivazione: "Credo e canoni sono conservati, i verbali no. Il resto viene da testimoni di parte."}
+conseguenze:
+  breve:
+    - {testo: "Decenni di concili, esili e formule contrapposte.", fonti: [hanson]}
+  lungo:
+    - {testo: "Il credo è condiviso ancora oggi da cattolici, ortodossi e gran parte dei protestanti. L’intervento dello Stato nella fede divenne un modello duraturo.", fonti: [ayres, drake]}
+lettura:
+  testo:
+    - "Ario e Atanasio temevano entrambi di tradire Dio, uno moltiplicandolo, l’altro abbassando il Figlio. Nessuno dei due discuteva di dettagli, come pensava Costantino. Ma solo il vincitore ha potuto raccontare per intero le proprie ragioni."
+    - "Chi crede può vedere in Nicea una verità chiarita, chi non crede un compromesso politico. La storia non decide tra le due letture. Mostra però un passaggio certo: da allora una comunità che aveva conosciuto la persecuzione poteva chiedere allo Stato di esiliare chi dissentiva."
+  fonti: [ario, atanasio, eusebio, drake]
+collegati:
+  - {id: egira, nota: "Un’altra comunità di fede che diventa anche ordine politico."}
+  - {id: riforma, nota: "Dodici secoli dopo, un altro imperatore e un’altra divisione."}
+fonti:
+  - {id: credo, tipo: primaria, citazione: "Credo e canoni del concilio di Nicea, 325"}
+  - {id: ario, tipo: primaria, citazione: "Ario, lettera a Eusebio di Nicomedia, 318-321 circa"}
+  - {id: eusebio, tipo: primaria, citazione: "Eusebio di Cesarea, Vita di Costantino, 339 circa, con lettere dell’imperatore"}
+  - {id: atanasio, tipo: primaria, citazione: "Atanasio, Sui decreti di Nicea, metà del IV secolo"}
+  - {id: hanson, tipo: secondaria, citazione: "R. P. C. Hanson, The Search for the Christian Doctrine of God, 1988"}
+  - {id: ayres, tipo: secondaria, citazione: "L. Ayres, Nicaea and Its Legacy, 2004"}
+  - {id: drake, tipo: secondaria, citazione: "H. A. Drake, Constantine and the Bishops, 2000"}

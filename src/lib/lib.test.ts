@@ -9,8 +9,8 @@ const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi
 const copia = () => structuredClone(eventi[0])
 
 describe('contenuti', () => {
-  it('ha 30 schede valide in tutti i continenti abitati', () => {
-    expect(eventi).toHaveLength(30)
+  it('ha 42 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(42)
     const aree = new Set(eventi.flatMap((e) => e.aree))
     for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
       expect(aree.has(a), a).toBe(true)
@@ -60,12 +60,12 @@ describe('tempo', () => {
 describe('filtri', () => {
   const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
   it('combina i gruppi', () => {
-    expect(ids({})).toHaveLength(30)
-    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['tratta-atlantica', 'congo', 'adua', 'apartheid', 'ruanda'])
-    expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['peste-nera'])
+    expect(ids({})).toHaveLength(42)
+    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'apartheid', 'ruanda'])
+    expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['peste-nera', 'vaiolo'])
     expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['guerra-oppio', 'triplice-alleanza', 'hiroshima'])
   })
   it('include gli eventi che toccano il periodo', () => {
-    expect(ids({ periodo: { da: 1350, a: 1500 } })).toEqual(['stampa', 'peste-nera'])
+    expect(ids({ periodo: { da: 1350, a: 1500 } })).toEqual(['stampa', 'peste-nera', 'zheng-he'])
   })
 })

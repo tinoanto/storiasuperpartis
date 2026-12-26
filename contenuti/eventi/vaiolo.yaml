@@ -1,0 +1,101 @@
+id: vaiolo
+titolo: La vittoria sul vaiolo
+inizio: 1796
+fine: 1980
+dataTesto: 1796-1980
+periodoLocale: Dalla prima vaccinazione di Jenner alla certificazione dell’OMS
+luoghi:
+  - {nome: Berkeley (Inghilterra), lat: 51.69, lon: -2.46}
+  - {nome: Merca (Somalia), lat: 1.72, lon: 44.77}
+  - {nome: Bihar (India), lat: 25.6, lon: 85.14}
+aree: [europa, asia-meridionale, africa-subsahariana]
+temi: [scienza, epidemie, diritti]
+inBreve: "Il vaiolo è la prima malattia umana eliminata dal pianeta. Il merito è di Jenner, ma anche di pratiche africane e asiatiche più antiche, di una collaborazione tra Stati Uniti e URSS e di migliaia di operatori locali. In alcuni luoghi si usò anche la forza."
+fatti:
+  - {testo: "Nel 1796 Edward Jenner inoculò il vaiolo bovino a un bambino di otto anni, James Phipps, poi lo espose al vaiolo: non si ammalò.", fonti: [jenner]}
+  - {testo: "Nel 1958 l’OMS approvò la proposta sovietica di eradicazione, rafforzata nel 1967. L’ultimo caso naturale fu in Somalia, nel 1977.", fonti: [oms, fenner]}
+  - {testo: "L’8 maggio 1980 l’OMS dichiarò il mondo libero dal vaiolo. La stima più diffusa per il solo Novecento è di circa 300 milioni di morti.", fonti: [oms, fenner]}
+potere:
+  rapporto: "Medici, imperi e agenzie internazionali decidevano; bambini, poveri e colonizzati erano spesso i corpi su cui si provava. I Paesi più colpiti erano quelli con meno voce."
+  giustificazione: "Salvare milioni di vite, anche contro la volontà di chi non capiva."
+  riscontro: "Le vite salvate sono reali e immense. Ma le resistenze non erano solo ignoranza: nascevano da esperienze con autorità coloniali e di polizia. In Asia meridionale, tra il 1973 e il 1975, medici inviati dall’OMS fecero pressione sui funzionari locali e in alcuni casi si vaccinò con la forza."
+  fonti: [greenough, bhattacharya]
+prospettive:
+  - parte: Jenner e i vaccinatori
+    ruolo: protagonista
+    sintesi: "La più temuta delle malattie può sparire."
+    racconto: "Jenner partì da un sapere contadino: le mungitrici che avevano avuto il vaiolo bovino erano protette. Pubblicò a sue spese e distribuì il metodo ovunque."
+    voce: diretta
+    motivi:
+      obiettivi: "Una protezione più sicura dell’inoculazione con vaiolo umano; il riconoscimento."
+      timori: "Il ridicolo e la concorrenza degli inoculatori."
+      convinzioni: "L’osservazione vale più dell’autorità."
+    lente: "Oggi un esperimento simile su un bambino non sarebbe permesso."
+    fonti: [jenner]
+  - parte: Praticanti africani e asiatici
+    ruolo: protagonista
+    sintesi: "Lo facevamo già, da prima di voi."
+    racconto: "In Cina, India e Africa occidentale si usava materiale del vaiolo per provocare una forma lieve. A Boston lo spiegò Onesimus, un africano schiavizzato, al pastore Cotton Mather, che lo teneva in schiavitù e che ne promosse l’uso nell’epidemia del 1721. Lady Montagu lo descrisse in una lettera dall’Impero ottomano."
+    voce: altrui
+    motivi:
+      obiettivi: "Proteggere figli e villaggi."
+      timori: "L’epidemia, e più tardi i divieti coloniali contro le loro pratiche."
+      convinzioni: "Una malattia lieve protegge da una grave; spesso con un rito religioso."
+    lente: "Onesimus lo conosciamo solo dalle parole di chi lo possedeva."
+    fonti: [mather, montagu]
+  - parte: Stati Uniti, URSS e OMS
+    ruolo: vincitore
+    sintesi: "Nemici, ma non davanti a un virus."
+    racconto: "Mosca propose il programma e fornì gran parte dei vaccini, Washington denaro e tecnici. I resoconti ufficiali celebrano la cooperazione e parlano poco delle costrizioni."
+    voce: diretta
+    motivi:
+      obiettivi: "Un successo mondiale, prestigio, e fine dei costi di vaccinazione anche a casa propria."
+      timori: "Il fallimento, come era accaduto con la malaria."
+      convinzioni: "La tecnica può risolvere ciò che la politica divide."
+    fonti: [oms, fenner]
+  - parte: Chi resistette
+    ruolo: terzo
+    sintesi: "Il mio corpo, i miei figli, i miei dèi."
+    racconto: "In Inghilterra operai incarcerati o multati per aver rifiutato l’obbligo; in India famiglie devote alla dea Shitala; altrove villaggi che diffidavano di chi arrivava con la polizia. Alcuni temevano rischi allora reali, come infezioni."
+    voce: altrui
+    motivi:
+      obiettivi: "Decidere per sé e per i figli."
+      timori: "Infezioni, contaminazione, controllo dello Stato."
+      convinzioni: "La malattia ha un senso che il medico non vede."
+    fonti: [durbach, greenough]
+intreccio: "La conoscenza passò da contadine, schiavi e guaritori ai medici, e tornò indietro come ordine. Il metodo decisivo, cercare i malati e vaccinare chi stava attorno, funzionò dove gli abitanti collaborarono."
+vociMancanti: "James Phipps, che non poté scegliere. I bambini orfani usati per portare il vaccino nelle Americhe nel 1803. Le vaccinatrici e gli infermieri locali, quasi mai citati per nome."
+valutazione:
+  consenso:
+    - {testo: "L’eradicazione è uno dei più grandi successi della salute pubblica.", fonti: [fenner, bhattacharya]}
+    - {testo: "L’inoculazione esisteva in Asia e in Africa ben prima di Jenner.", fonti: [mather, montagu, fenner]}
+  contesi:
+    - {testo: "Quanto pesò la coercizione. Greenough la documenta in Asia meridionale; Bhattacharya insiste anche su trattative e adattamenti locali.", fonti: [greenough, bhattacharya]}
+    - {testo: "Se distruggere i campioni di virus conservati in due laboratori, negli Stati Uniti e in Russia.", fonti: [oms]}
+  miti:
+    - {mito: "Il vaccino nacque dal genio di un solo uomo.", realta: "Nacque da saperi popolari, da pratiche di altri continenti e da un’osservazione metodica.", fonti: [jenner, mather]}
+    - {mito: "Chi rifiutava era soltanto ignorante.", realta: "Le ragioni erano varie, alcune sbagliate, altre fondate sull’esperienza. Il vaccino, comunque, funzionava.", fonti: [durbach, greenough]}
+certezza: {livello: alto, motivazione: "Il risultato è certificato. Le stime dei morti nei secoli sono approssimative."}
+conseguenze:
+  breve:
+    - {testo: "Fine delle vaccinazioni di massa contro il vaiolo.", fonti: [oms]}
+  lungo:
+    - {testo: "Modello per altre campagne, come quella contro la polio, e una lezione su fiducia e consenso.", fonti: [bhattacharya, greenough]}
+lettura:
+  testo:
+    - "Jenner, Onesimus, la contadina e il funzionario sovietico non si sarebbero mai seduti allo stesso tavolo. Il vaiolo scomparve perché ciò che sapevano finì, in modi ingiusti e disordinati, nella stessa mano."
+    - "Si può essere grati senza riserve per il risultato e critici su alcuni mezzi. Chi resisteva non aveva ragione sul vaccino, ma spesso ne aveva sul modo in cui era trattato. È la prova che anche il bene, quando viene imposto dai più forti, lascia un debito."
+  fonti: [jenner, mather, greenough, fenner]
+collegati:
+  - {id: tenochtitlan, nota: "Lo stesso virus, quando colpì popolazioni che non lo conoscevano."}
+  - {id: peste-nera, nota: "Un’epidemia affrontata senza conoscerne la causa."}
+  - {id: dichiarazione-1948, nota: "Il diritto alla salute e quello di decidere sul proprio corpo."}
+fonti:
+  - {id: jenner, tipo: primaria, citazione: "E. Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae, 1798"}
+  - {id: mather, tipo: primaria, citazione: "C. Mather, lettere e scritti sull’inoculazione, 1716-1721"}
+  - {id: montagu, tipo: primaria, citazione: "Lady M. W. Montagu, lettera da Adrianopoli, 1° aprile 1717"}
+  - {id: oms, tipo: primaria, citazione: "Assemblea mondiale della sanità, risoluzioni del 1958 e dell’8 maggio 1980"}
+  - {id: fenner, tipo: secondaria, citazione: "F. Fenner et al., Smallpox and Its Eradication, OMS, 1988", nota: "Storia ufficiale, scritta anche da protagonisti della campagna."}
+  - {id: bhattacharya, tipo: secondaria, citazione: "S. Bhattacharya, Expunging Variola, 2006"}
+  - {id: greenough, tipo: secondaria, citazione: "P. Greenough, «Intimidation, Coercion and Resistance in the Final Stages of the South Asian Smallpox Eradication Campaign», 1995"}
+  - {id: durbach, tipo: secondaria, citazione: "N. Durbach, Bodily Matters, 2005"}

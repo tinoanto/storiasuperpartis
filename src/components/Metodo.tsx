@@ -42,7 +42,7 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
             <tbody>
               {AREE.map((a) => {
                 const n = eventi.filter((e) => e.aree.includes(a)).length
-                return <tr key={a}><th scope="row">{NOMI_AREE[a]}</th><td><span className="quota" style={{ width: `${n * 1.5}rem` }} />{n}</td></tr>
+                return <tr key={a}><th scope="row">{NOMI_AREE[a]}</th><td><span className="quota" style={{ width: `${n * 0.8}rem` }} />{n}</td></tr>
               })}
             </tbody>
           </table>

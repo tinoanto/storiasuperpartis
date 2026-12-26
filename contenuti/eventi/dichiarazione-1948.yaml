@@ -1,0 +1,95 @@
+id: dichiarazione-1948
+titolo: La Dichiarazione universale dei diritti umani
+inizio: 1948
+fine: 1948
+dataTesto: 10 dicembre 1948
+periodoLocale: Dopoguerra; inizio della guerra fredda e della decolonizzazione
+luoghi:
+  - {nome: Parigi, lat: 48.86, lon: 2.29}
+aree: [europa]
+temi: [diritti]
+inBreve: "Dopo la guerra e i campi di sterminio, le Nazioni Unite proclamano che tutti gli esseri umani nascono liberi e uguali. Nessuno vota contro, otto Paesi si astengono. Molti di quelli che la approvano possiedono colonie o praticano la segregazione."
+fatti:
+  - {testo: "Fu approvata a Parigi con 48 voti a favore, nessuno contrario e 8 astensioni: il blocco sovietico, il Sudafrica e l’Arabia Saudita.", fonti: [voto]}
+  - {testo: "La scrisse un gruppo internazionale: tra gli altri Eleanor Roosevelt, il cinese P. C. Chang, il libanese Charles Malik, il francese René Cassin e l’indiana Hansa Mehta.", fonti: [morsink, glendon]}
+  - {testo: "Non era vincolante. L’ONU aveva allora 58 membri; gran parte dell’Africa e dell’Asia era ancora sotto dominio coloniale.", fonti: [voto, moyn]}
+potere:
+  rapporto: "Gli Stati vincitori della guerra guidavano l’ONU. Centinaia di milioni di persone colonizzate non avevano un seggio. Dentro il gruppo, però, i Paesi più piccoli e le donne delegate cambiarono il testo in punti importanti."
+  giustificazione: "Impedire che si ripetesse la barbarie, con principi validi per ogni popolo."
+  riscontro: "L’intento era reale, e le grandi potenze fecero in modo che non le obbligasse. Quando i neri americani portarono all’ONU la segregazione, e i colonizzati l’indipendenza, quegli stessi governi frenarono."
+  fonti: [naacp, moyn, morsink]
+prospettive:
+  - parte: Redattori della Dichiarazione
+    ruolo: protagonista
+    sintesi: "Tutti gli esseri umani, non «tutti gli uomini»."
+    racconto: "Hansa Mehta fece cambiare quella parola. Chang chiese di non fondare i diritti su una sola filosofia, Malik insistette sulla persona e la coscienza. Il testo nacque da compromessi pazienti."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno standard comune accettabile da culture diverse."
+      timori: "Il fallimento, con la guerra fredda che avanzava."
+      convinzioni: "La dignità non dipende da uno Stato."
+    fonti: [testo, morsink, glendon]
+  - parte: Blocco sovietico
+    ruolo: terzo
+    sintesi: "Diritti sulla carta, senza pane e contro gli Stati."
+    racconto: "Chiese una condanna esplicita del fascismo e denunciò razzismo e colonie dell’Occidente. Contribuì a rafforzare i diritti sociali. Taceva sui propri campi di lavoro."
+    voce: diretta
+    motivi:
+      obiettivi: "Mettere in imbarazzo l’Occidente e proteggere la sovranità dello Stato."
+      timori: "Ingerenze sui propri cittadini."
+      convinzioni: "La libertà vera richiede l’uguaglianza economica."
+    fonti: [voto, morsink]
+  - parte: Sudafrica e Arabia Saudita
+    ruolo: terzo
+    sintesi: "Non riconosciamo questa misura per tutti."
+    racconto: "Il Sudafrica, che stava introducendo l’apartheid, giudicò il testo troppo ampio. L’Arabia Saudita contestò le norme su matrimonio e cambio di religione. Altri Paesi musulmani votarono a favore, e il delegato pakistano ne difese la libertà di fede."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare le proprie leggi, razziali o religiose."
+      timori: "Un controllo esterno."
+      convinzioni: "Le differenze tra gruppi, o la legge sacra, vengono prima."
+    lente: "Le due obiezioni sono diverse: una difendeva una gerarchia razziale, l’altra una norma religiosa."
+    fonti: [voto, glendon]
+  - parte: Popoli colonizzati e afroamericani
+    ruolo: vittima
+    sintesi: "Universale? E noi?"
+    racconto: "Nel 1947 la NAACP, con W. E. B. Du Bois, presentò all’ONU un appello contro la segregazione, lasciato cadere. I movimenti anticoloniali useranno presto le parole della Dichiarazione contro chi le aveva approvate."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza e uguaglianza effettiva."
+      timori: "Che i diritti restassero un privilegio dei forti."
+      convinzioni: "Un principio universale deve valere anche contro chi lo proclama."
+    fonti: [naacp, moyn]
+intreccio: "Ogni governo voleva una promessa, e quasi nessuno voleva un tribunale. Proprio perché non obbligava, il testo poté essere ambizioso. Una volta pubblicato, non appartenne più ai governi."
+vociMancanti: "I popoli senza Stato e i popoli indigeni, i nativi americani, i rom sterminati e poco nominati, le persone omosessuali, che ancora non erano pensate come titolari di diritti."
+valutazione:
+  consenso:
+    - {testo: "Fu un’opera a più mani, non solo occidentale, e ha ispirato costituzioni e trattati in tutto il mondo.", fonti: [morsink, glendon]}
+  contesi:
+    - {testo: "Se i diritti umani siano davvero universali. Nel 1947 l’associazione degli antropologi americani avvertì del rischio di imporre valori occidentali.", fonti: [antropologi, morsink]}
+    - {testo: "Quanto contò subito. Per Moyn i diritti umani diventarono una forza politica solo negli anni Settanta.", fonti: [moyn]}
+  miti:
+    - {mito: "È un’invenzione dell’Occidente.", realta: "Delegati di Cina, Libano, India, Cile e altri vi lasciarono un’impronta riconoscibile. Il potere, nell’ONU, era però sbilanciato.", fonti: [morsink, glendon]}
+certezza: {livello: alto, motivazione: "Verbali e bozze sono pubblici. Si discute sul significato, non sui fatti."}
+conseguenze:
+  breve:
+    - {testo: "Il giorno prima l’ONU aveva approvato la Convenzione sul genocidio. Nel 1950 seguì la Convenzione europea dei diritti umani.", fonti: [glendon]}
+  lungo:
+    - {testo: "È uno dei documenti più tradotti al mondo. I patti vincolanti arrivarono nel 1966.", fonti: [glendon, moyn]}
+lettura:
+  testo:
+    - "Chi la scrisse ci credeva, chi la votò spesso faceva calcoli. I sovietici avevano ragione sulle colonie, gli occidentali sui campi di lavoro, e ciascuno usò la verità sull’altro per non rispondere della propria."
+    - "Eppure la promessa superò chi l’aveva fatta. Colonizzati, neri americani, dissidenti dell’Est la presero alla lettera. È il metro che questa raccolta prova a usare per ogni scheda, sapendo che è nato imperfetto e che i forti lo applicano ancora volentieri soprattutto ai nemici."
+  fonti: [testo, voto, naacp, morsink, moyn]
+collegati:
+  - {id: shoah, nota: "L’orrore da cui nacque l’urgenza di scriverla."}
+  - {id: palestina-1948, nota: "Gli stessi mesi, la stessa ONU."}
+  - {id: apartheid, nota: "Uno degli Stati che si astennero, e il perché."}
+fonti:
+  - {id: testo, tipo: primaria, citazione: "Dichiarazione universale dei diritti umani, risoluzione 217 A (III), 10 dicembre 1948"}
+  - {id: voto, tipo: primaria, citazione: "Assemblea generale dell’ONU, verbali e voto della terza sessione, dicembre 1948"}
+  - {id: naacp, tipo: primaria, citazione: "NAACP, An Appeal to the World, a cura di W. E. B. Du Bois, 1947"}
+  - {id: antropologi, tipo: primaria, citazione: "American Anthropological Association, Statement on Human Rights, 1947"}
+  - {id: glendon, tipo: secondaria, citazione: "M. A. Glendon, Verso un mondo nuovo, ed. or. 2001"}
+  - {id: morsink, tipo: secondaria, citazione: "J. Morsink, The Universal Declaration of Human Rights, 1999"}
+  - {id: moyn, tipo: secondaria, citazione: "S. Moyn, The Last Utopia, 2010"}

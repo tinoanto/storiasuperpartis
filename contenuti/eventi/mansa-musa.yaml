@@ -1,0 +1,92 @@
+id: mansa-musa
+titolo: Il viaggio di Mansa Musa
+inizio: 1324
+fine: 1325
+dataTesto: 1324-1325
+periodoLocale: Impero del Mali; Egitto mamelucco
+luoghi:
+  - {nome: Il Cairo, lat: 30.04, lon: 31.24}
+  - {nome: Timbuctù, lat: 16.77, lon: -3.01}
+aree: [africa-subsahariana, vicino-oriente-nord-africa]
+temi: [economia, religioni]
+inBreve: "Il sovrano del Mali attraversa il Sahara diretto alla Mecca e dona al Cairo tanto oro da farne scendere il prezzo. Il viaggio mette il suo impero sulle mappe del mondo. Rivela una rete commerciale che legava Africa, Mediterraneo e Asia."
+fatti:
+  - {testo: "Nel 1324 Musa arrivò al Cairo con un grande seguito. Al-‘Umari, che raccolse le testimonianze circa dodici anni dopo, racconta che i suoi doni fecero scendere il valore dell’oro.", fonti: [umari]}
+  - {testo: "Il Mali controllava le vie dell’oro e del sale. Gran parte dell’oro usato nel Mediterraneo veniva dall’Africa occidentale.", fonti: [levtzion]}
+  - {testo: "L’Atlante catalano del 1375 lo raffigura seduto con una pepita in mano.", fonti: [atlante]}
+potere:
+  rapporto: "Un impero africano ricco e autonomo trattava da pari con la maggiore potenza islamica del tempo. Al suo interno, però, c’erano popoli sottomessi e persone schiavizzate, che formavano parte del corteo."
+  giustificazione: "Musa si presentò come pellegrino e come sovrano musulmano generoso. Il possesso di schiavi era considerato normale, al Cairo come in Mali."
+  riscontro: "La fede appare sincera, e il viaggio fu anche diplomazia. La generosità celebrata dalle cronache si reggeva su tributi e lavoro di chi non ha lasciato parole."
+  fonti: [umari, gomez]
+prospettive:
+  - parte: Mansa Musa e la corte del Mali
+    ruolo: protagonista
+    sintesi: "Un re credente tra i grandi del mondo."
+    racconto: "Al Cairo esitò a baciare la terra davanti al sultano: disse che si prostrava solo a Dio. Tornò con studiosi e un architetto, e fece costruire moschee."
+    voce: altrui
+    motivi:
+      obiettivi: "Compiere il pellegrinaggio, farsi riconoscere, attirare sapienti e mercanti."
+      timori: "Apparire vassallo; perdere il controllo su un impero lontano per mesi."
+      convinzioni: "Il potere viene da Dio e va mostrato con la generosità."
+    lente: "Le sue parole ci arrivano da funzionari e religiosi del Cairo."
+    fonti: [umari, gomez]
+  - parte: Mercanti e funzionari del Cairo
+    ruolo: terzo
+    sintesi: "Mai visto tanto oro, né clienti così facili."
+    racconto: "Raccontarono ad al-‘Umari di ammirazione e di prezzi gonfiati a danno dei visitatori. Musa finì il denaro e dovette chiedere prestiti a interesse."
+    voce: diretta
+    motivi:
+      obiettivi: "Guadagnare e assicurarsi buoni rapporti con chi possedeva l’oro."
+      timori: "La svalutazione delle proprie monete."
+      convinzioni: "Il centro del mondo islamico è il Cairo."
+    fonti: [umari]
+  - parte: Tradizione orale del Mali
+    ruolo: osservatore
+    sintesi: "Il re che portò via l’oro."
+    racconto: "I cantori ricordano soprattutto Sundiata, il fondatore. Di Musa parlano poco, e alcune tradizioni gli rimproverano di aver sperperato la ricchezza del Paese."
+    voce: diretta
+    interessi: "Conservare la memoria delle famiglie e giudicare i re secondo valori locali, non secondo la fama all’estero."
+    fonti: [griot, gomez]
+  - parte: Persone schiavizzate e minatori
+    ruolo: vittima
+    sintesi: "L’oro ha mani che nessuno ha descritto."
+    racconto: "Le fonti contano a migliaia gli schiavi del seguito, con numeri probabilmente esagerati. I minatori delle zone aurifere, non musulmani, conservavano una certa autonomia: se forzati, riducevano la produzione."
+    voce: altrui
+    motivi:
+      obiettivi: "Sopravvivere al deserto; per i minatori, difendere usi e autonomia."
+      timori: "La vendita lungo la strada, la fatica, la conversione forzata."
+      convinzioni: "Non ci sono giunte."
+    fonti: [umari, levtzion]
+intreccio: "Musa voleva mostrare di non essere periferia, il Cairo voleva oro. Il sovrano ottenne fama, i mercanti profitto. La fama arrivò fino in Europa, dove alimentò il desiderio di raggiungere quell’oro direttamente."
+vociMancanti: "Inari Kunate, la moglie che secondo le cronache lo accompagnò con un proprio seguito, i portatori, i popoli tributari."
+valutazione:
+  consenso:
+    - {testo: "Il pellegrinaggio avvenne e colpì enormemente i contemporanei.", fonti: [umari, levtzion]}
+  contesi:
+    - {testo: "Quanto durò l’effetto sull’oro. Al-‘Umari parla di dodici anni; Schultz, studiando i cambi, lo ritiene un normale abbassamento più breve.", fonti: [umari, schultz]}
+  miti:
+    - {mito: "Fu l’uomo più ricco della storia, con 400 miliardi di dollari.", realta: "È un calcolo senza base. Non esiste un modo serio di convertire quella ricchezza in moneta attuale.", fonti: [schultz, gomez]}
+    - {mito: "L’Africa prima degli europei era isolata.", realta: "Da secoli oro, sale, libri e persone attraversavano il Sahara.", fonti: [levtzion]}
+certezza: {livello: medio, motivazione: "Una fonte vicina ai fatti e molte conferme generali. Le cifre sono poco sicure."}
+conseguenze:
+  breve:
+    - {testo: "Rapporti più stretti con Egitto e Maghreb. Timbuctù cresce come centro commerciale e di studi.", fonti: [gomez, battuta]}
+  lungo:
+    - {testo: "L’oro africano attirò più tardi i portoghesi sulla costa, all’inizio della tratta atlantica.", fonti: [levtzion]}
+lettura:
+  testo:
+    - "Al Cairo videro un re favoloso, in Europa una pepita, in Mali forse uno sprecone. Lo stesso gesto fu devozione, politica e lusso. È raro che un sovrano africano del Trecento sia ricordato in tre continenti, e conviene chiedersi perché ci stupisca."
+    - "Celebrare il Mali corregge secoli di disprezzo verso l’Africa. Ma un impero africano era un impero: aveva grandezza e catene. Raccontarlo intero è una forma di rispetto."
+  fonti: [umari, griot, atlante, gomez]
+collegati:
+  - {id: tratta-atlantica, nota: "Le rotte dell’oro cercate dagli europei diventarono rotte di schiavi."}
+  - {id: zheng-he, nota: "Un altro viaggio in cui i doni erano politica."}
+fonti:
+  - {id: umari, tipo: primaria, citazione: "Al-‘Umari, Masalik al-absar, 1337-1338 circa"}
+  - {id: battuta, tipo: primaria, citazione: "Ibn Battuta, Rihla, viaggio in Mali del 1352-1353"}
+  - {id: atlante, tipo: primaria, citazione: "Atlante catalano, attribuito a Cresques Abraham, 1375"}
+  - {id: griot, tipo: primaria, citazione: "Tradizioni orali mande dei griot, raccolte in epoca moderna"}
+  - {id: levtzion, tipo: secondaria, citazione: "N. Levtzion, Ancient Ghana and Mali, 1973"}
+  - {id: gomez, tipo: secondaria, citazione: "M. A. Gomez, African Dominion, 2018"}
+  - {id: schultz, tipo: secondaria, citazione: "W. C. Schultz, «Mansa Mūsā’s Gold in Mamluk Cairo», 2006"}

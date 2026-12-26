@@ -1,0 +1,95 @@
+id: egira
+titolo: "L’egira e la nascita dell’Islam"
+inizio: 622
+fine: 632
+dataTesto: 622-632
+periodoLocale: Arabia dell’ovest; anno 1 del calendario islamico
+luoghi:
+  - {nome: Medina (Yathrib), lat: 24.47, lon: 39.61}
+  - {nome: Mecca, lat: 21.42, lon: 39.83}
+aree: [vicino-oriente-nord-africa]
+temi: [religioni, migrazioni]
+inBreve: "Osteggiati alla Mecca, Maometto e i suoi seguaci si trasferiscono a Medina. Lì una comunità di fede diventa anche comunità politica. In dieci anni unisce gran parte dell’Arabia. Da quella partenza i musulmani contano gli anni."
+fatti:
+  - {testo: "Nel 622 Maometto lasciò la Mecca per Yathrib, poi Medina, dove fu accolto anche come arbitro tra clan in conflitto.", fonti: [ibnishaq, watt]}
+  - {testo: "Un patto, noto come Costituzione di Medina, regolò i rapporti tra credenti, clan ed ebrei della città. È ritenuto autentico dalla maggior parte degli studiosi.", fonti: [patto, lecker]}
+  - {testo: "Dopo anni di scontri, nel 630 la Mecca si arrese quasi senza combattere. Maometto morì a Medina nel 632.", fonti: [ibnishaq, watt]}
+potere:
+  rapporto: "Alla Mecca i credenti erano pochi ed esposti ai clan dominanti. A Medina il rapporto si rovesciò nel giro di pochi anni, e a farne le spese furono anche le tribù ebraiche della città."
+  giustificazione: "I capi meccani difesero le usanze dei padri. Le fonti islamiche spiegano la guerra con la persecuzione subita, e la punizione delle tribù ebraiche con la rottura dei patti."
+  riscontro: "L’ostilità contro i primi credenti è plausibile e centrale nel racconto. Le fonti islamiche raccontano che gli uomini dei Banu Qurayza furono uccisi e donne e bambini ridotti in schiavitù. Abbiamo solo questa versione, scritta oltre un secolo dopo."
+  fonti: [ibnishaq, donner, watt]
+prospettive:
+  - parte: Maometto e i primi credenti
+    ruolo: vincitore
+    sintesi: "Abbiamo lasciato tutto per servire l’unico Dio."
+    racconto: "Il Corano loda chi ha lasciato casa e beni per la fede e chi ha dato ospitalità. La tradizione racconta la fuga, il rifugio in una grotta, la fratellanza tra emigrati e medinesi."
+    voce: diretta
+    motivi:
+      obiettivi: "Praticare la fede in sicurezza e costruire una comunità giusta."
+      timori: "La persecuzione, la povertà e l’annientamento del gruppo."
+      convinzioni: "Dio è uno, ha parlato attraverso il Profeta, e tutti saranno giudicati."
+    lente: "Il Corano è vicino ai fatti ma ne parla per allusioni. Le biografie sono successive e devote."
+    fonti: [corano, ibnishaq]
+  - parte: Clan dominanti della Mecca
+    ruolo: sconfitto
+    sintesi: "Divide le famiglie e offende gli dèi dei nostri padri."
+    racconto: "Le loro obiezioni compaiono nel Corano, riportate per essere confutate. Molti si convertirono nel 630, e alcuni dei loro discendenti guidarono poi l’impero islamico."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare il santuario, i commerci e il primato."
+      timori: "La rottura dei legami di clan e la perdita di prestigio."
+      convinzioni: "Le tradizioni degli antenati meritano fedeltà."
+    fonti: [corano, watt]
+  - parte: Tribù ebraiche di Medina
+    ruolo: vittima
+    sintesi: "Alleati nel patto, poi esclusi."
+    racconto: "Compaiono nel patto come comunità con la propria religione. Le fonti raccontano poi l’espulsione di due tribù e la strage della terza. Sulla dimensione dei fatti gli storici discutono."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare terre, fede e il ruolo di ago della bilancia tra i clan arabi."
+      timori: "Essere trascinate in una guerra altrui o sottomesse."
+      convinzioni: "La rivelazione appartiene alla propria tradizione."
+    lente: "Non è giunta nessuna fonte ebraica su questi eventi."
+    fonti: [patto, donner, lecker]
+  - parte: Vicini bizantini e persiani
+    ruolo: osservatore
+    sintesi: "È apparso un profeta tra i Saraceni."
+    racconto: "Un testo cristiano ambientato nel 634 cita con diffidenza un profeta che annuncia le chiavi del paradiso. È forse tra le prime menzioni esterne, ma la data di composizione è discussa."
+    voce: diretta
+    interessi: "Capire una minaccia improvvisa, spesso letta come castigo divino."
+    fonti: [doctrina, hoyland]
+intreccio: "Medina cercava un giudice esterno, i credenti un rifugio. L’incontro creò un legame nuovo, fondato sulla fede più che sul sangue. Fu quella novità ad attirare molti e ad allarmare altri."
+vociMancanti: "Schiavi e poveri tra i primi convertiti, le donne di ogni parte, gli arabi politeisti e gli ebrei di Medina: li conosciamo quasi solo dal racconto islamico."
+valutazione:
+  consenso:
+    - {testo: "Maometto fu una figura storica e guidò a Medina una comunità religiosa e politica.", fonti: [donner, hoyland, watt]}
+  contesi:
+    - {testo: "Quanto siano affidabili i dettagli delle biografie, scritte molto dopo. Le posizioni vanno dalla fiducia prudente allo scetticismo.", fonti: [donner, hoyland]}
+    - {testo: "Che cosa accadde davvero ai Banu Qurayza. Molti storici accettano il racconto della strage, altri ne mettono in dubbio le dimensioni o lo svolgimento.", fonti: [watt, donner]}
+    - {testo: "Se il primo movimento fosse aperto anche a ebrei e cristiani monoteisti, come sostiene Donner.", fonti: [donner]}
+  miti:
+    - {mito: "L’Islam si diffuse solo con la spada.", realta: "Le conquiste ci furono e portarono potere politico. Le conversioni di massa furono in genere lente e successive, per ragioni diverse.", fonti: [donner, hoyland]}
+certezza: {livello: medio, motivazione: "Il quadro generale è solido. I dettagli dipendono da racconti messi per iscritto generazioni dopo."}
+conseguenze:
+  breve:
+    - {testo: "Gran parte dell’Arabia unita; nei decenni successivi, conquista di Siria, Egitto e Persia.", fonti: [hoyland]}
+  lungo:
+    - {testo: "L’Islam è oggi la fede di circa due miliardi di persone. Medina resta un modello, interpretato in modi molto diversi.", fonti: [donner, lecker]}
+lettura:
+  testo:
+    - "Per i credenti l’egira è un inizio sacro; per la Mecca fu una rottura; per gli ebrei di Medina l’avvio della loro fine in città. Sono tutte descrizioni dello stesso decennio, ma solo una ha potuto scriversi."
+    - "Dirlo non toglie nulla alla fede di nessuno: la storia non può stabilire se una rivelazione sia vera. Può notare che chi era perseguitato divenne forte, come era accaduto ai cristiani tre secoli prima, e che da quel momento le domande sulla giustizia riguardano anche lui."
+  fonti: [corano, patto, ibnishaq, donner]
+collegati:
+  - {id: nicea, nota: "Una fede che incontra il potere politico, in un altro tempo."}
+  - {id: traduzioni-baghdad, nota: "La civiltà che crebbe nel mondo islamico nei secoli seguenti."}
+fonti:
+  - {id: corano, tipo: primaria, citazione: "Corano, in particolare sure 8, 9, 33 e 59"}
+  - {id: patto, tipo: primaria, citazione: "Costituzione di Medina, tramandata da Ibn Ishaq e Abu ‘Ubayd"}
+  - {id: ibnishaq, tipo: primaria, citazione: "Ibn Ishaq, Vita del Profeta, VIII secolo, nella versione di Ibn Hisham"}
+  - {id: doctrina, tipo: primaria, citazione: "Doctrina Jacobi, ambientata nel 634", nota: "Alcuni studiosi la datano a decenni più tardi."}
+  - {id: watt, tipo: secondaria, citazione: "W. M. Watt, Muhammad at Medina, 1956"}
+  - {id: donner, tipo: secondaria, citazione: "F. M. Donner, Maometto e le origini dell’Islam, ed. or. 2010"}
+  - {id: hoyland, tipo: secondaria, citazione: "R. G. Hoyland, Seeing Islam as Others Saw It, 1997"}
+  - {id: lecker, tipo: secondaria, citazione: "M. Lecker, The Constitution of Medina, 2004"}

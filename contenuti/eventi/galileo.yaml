@@ -1,0 +1,90 @@
+id: galileo
+titolo: Il processo a Galileo
+inizio: 1616
+fine: 1633
+dataTesto: 1616-1633
+periodoLocale: Roma della Controriforma
+luoghi:
+  - {nome: Roma, lat: 41.9, lon: 12.48}
+  - {nome: Firenze, lat: 43.77, lon: 11.26}
+aree: [europa]
+temi: [scienza, religioni, diritti]
+inBreve: "Galileo sostiene che la Terra si muove. L’Inquisizione lo costringe ad abiurare e lo confina in casa fino alla morte. Aveva ragione, ma non aveva ancora una prova decisiva. Fu uno scontro su chi avesse il diritto di dire che cosa è vero."
+fatti:
+  - {testo: "Nel 1616 la Chiesa dichiarò il moto della Terra contrario alla Scrittura. Il cardinale Bellarmino ammonì Galileo a non sostenerlo.", fonti: [decreto, finocchiaro]}
+  - {testo: "Nel 1632 il Dialogo mise l’argomento preferito del papa in bocca a un personaggio chiamato Simplicio.", fonti: [dialogo, heilbron]}
+  - {testo: "Il 22 giugno 1633 Galileo, quasi settantenne, abiurò in ginocchio. Visse agli arresti domiciliari fino al 1642, e scrisse lì la sua opera più importante sulla meccanica.", fonti: [sentenza, heilbron]}
+potere:
+  rapporto: "Un tribunale che poteva torturare e uccidere contro un uomo anziano, famoso e con amici potenti, che gli evitarono il peggio. Trentatré anni prima Giordano Bruno era stato arso."
+  giustificazione: "Difendere la Scrittura e i fedeli da un’affermazione non provata, e punire la violazione di un ordine."
+  riscontro: "È vero che mancava una prova definitiva. Ma il tribunale non chiese di moderare i toni: proibì un’idea sul mondo naturale. Il libro restò all’Indice fino all’Ottocento, quando le prove c’erano da tempo."
+  fonti: [sentenza, finocchiaro, graney]
+prospettive:
+  - parte: Galileo
+    ruolo: sconfitto
+    sintesi: "La Scrittura insegna come si vada in cielo, non come vada il cielo."
+    racconto: "La frase, che Galileo attribuiva a un cardinale, riassume la sua lettera a Cristina di Lorena. Era credente e pensava di evitare alla Chiesa un errore. Era anche orgoglioso e tagliente."
+    voce: diretta
+    motivi:
+      obiettivi: "Far accettare il sistema di Copernico e la libertà della ricerca."
+      timori: "Il carcere, e che la Chiesa si legasse a un errore."
+      convinzioni: "Dio parla nella Bibbia e nella natura, e le due non possono contraddirsi."
+    lente: "La sua prova principale, le maree, era sbagliata."
+    fonti: [cristina, dialogo]
+  - parte: Urbano VIII e l’Inquisizione
+    ruolo: responsabile
+    sintesi: "Nessuno può legare Dio alle proprie necessità."
+    racconto: "Il papa era stato un ammiratore. Si sentì ingannato e deriso, mentre in piena guerra dei Trent’anni lo accusavano di debolezza verso gli eretici. Non tutti i giudici firmarono la sentenza."
+    voce: diretta
+    motivi:
+      obiettivi: "Riaffermare l’autorità della Chiesa sulla Scrittura."
+      timori: "Apparire deboli davanti a protestanti e Spagna."
+      convinzioni: "La scienza offre ipotesi, la fede certezze."
+    fonti: [sentenza, heilbron]
+  - parte: Bellarmino e gli astronomi prudenti
+    ruolo: terzo
+    sintesi: "Se ci fosse una prova vera, rileggeremmo la Bibbia. Finora non l’ho vista."
+    racconto: "Così scrisse Bellarmino nel 1615. Molti astronomi obiettavano che, se la Terra si muove, le stelle dovrebbero spostarsi un poco, e nessuno lo osservava. L’effetto era troppo piccolo per gli strumenti di allora."
+    voce: diretta
+    motivi:
+      obiettivi: "Usare i nuovi calcoli senza scandalo."
+      timori: "Cambiare la Scrittura per una teoria incerta."
+      convinzioni: "Un’affermazione straordinaria richiede una dimostrazione."
+    lente: "La cautela scientifica era ragionevole. Diventò censura quando la fece rispettare un tribunale."
+    fonti: [bellarmino, graney]
+intreccio: "Una questione aperta di astronomia cadde in un’epoca che non tollerava questioni aperte. Pesarono l’amicizia tradita, le rivalità tra ordini religiosi e la guerra. Galileo volle vincere in pubblico, il papa non poteva perdere in pubblico."
+vociMancanti: "Suor Maria Celeste, la figlia, di cui abbiamo le lettere ma non le risposte del padre. Gli scienziati meno famosi che, dopo il 1633, smisero di scrivere."
+valutazione:
+  consenso:
+    - {testo: "La condanna fu ingiusta e dannosa per la Chiesa e per la ricerca, soprattutto in Italia.", fonti: [finocchiaro, heilbron]}
+  contesi:
+    - {testo: "Se nel 1616 Galileo ricevette un divieto assoluto o solo un ammonimento. Un verbale non firmato e una lettera di Bellarmino non coincidono.", fonti: [decreto, finocchiaro]}
+  miti:
+    - {mito: "Dopo l’abiura disse «Eppur si muove».", realta: "La frase è attestata solo molto tempo dopo la sua morte.", fonti: [finocchiaro]}
+    - {mito: "Fu torturato e gettato in una cella.", realta: "Fu minacciato di tortura, ma non risulta che l’abbia subita. Fu confinato, prima presso amici, poi in casa.", fonti: [sentenza, finocchiaro]}
+    - {mito: "Fu lo scontro tra scienza e fede.", realta: "C’erano credenti e scienziati da entrambe le parti. Lo scontro fu sull’autorità.", fonti: [cristina, bellarmino, graney]}
+certezza: {livello: alto, motivazione: "Gli atti del processo sono pubblicati. Resta discusso l’episodio del 1616."}
+conseguenze:
+  breve:
+    - {testo: "Prudenza e autocensura nei Paesi cattolici; il Dialogo si diffuse comunque all’estero.", fonti: [heilbron]}
+  lungo:
+    - {testo: "Nel 1992 Giovanni Paolo II riconobbe gli errori dei teologi di allora.", fonti: [papa]}
+    - {testo: "Il caso è diventato un simbolo, usato spesso a sproposito da chiunque si senta incompreso.", fonti: [finocchiaro]}
+lettura:
+  testo:
+    - "Bellarmino chiedeva prove, ed era una domanda da scienziato; Galileo difendeva la libertà di cercarle, ed era una domanda giusta anche per un credente. Per un momento le due posizioni potevano convivere. Le separarono la fretta, l’orgoglio e la paura politica."
+    - "Che Galileo avesse punti deboli non rende giusta la sentenza: un errore si corregge con un argomento, non in ginocchio. E che la Chiesa avesse torto non rende sciocchi tutti i suoi uomini. Il potere di far tacere trasforma un dubbio ragionevole in un’ingiustizia."
+  fonti: [cristina, bellarmino, sentenza, finocchiaro]
+collegati:
+  - {id: riforma, nota: "Il clima di scontro che rese pericolosa ogni novità sulla Bibbia."}
+  - {id: traduzioni-baghdad, nota: "L’altro grande laboratorio in cui l’astronomia antica fu messa in dubbio."}
+fonti:
+  - {id: bellarmino, tipo: primaria, citazione: "R. Bellarmino, lettera a P. A. Foscarini, 12 aprile 1615"}
+  - {id: cristina, tipo: primaria, citazione: "G. Galilei, lettera a Cristina di Lorena, 1615"}
+  - {id: decreto, tipo: primaria, citazione: "Congregazione dell’Indice, decreto del 5 marzo 1616, e verbale del 26 febbraio 1616"}
+  - {id: dialogo, tipo: primaria, citazione: "G. Galilei, Dialogo sopra i due massimi sistemi del mondo, 1632"}
+  - {id: sentenza, tipo: primaria, citazione: "Sant’Uffizio, sentenza e abiura, 22 giugno 1633"}
+  - {id: papa, tipo: primaria, citazione: "Giovanni Paolo II, discorso alla Pontificia Accademia delle Scienze, 31 ottobre 1992"}
+  - {id: finocchiaro, tipo: secondaria, citazione: "M. A. Finocchiaro, Retrying Galileo, 1633-1992, 2005"}
+  - {id: heilbron, tipo: secondaria, citazione: "J. L. Heilbron, Galileo, 2010"}
+  - {id: graney, tipo: secondaria, citazione: "C. M. Graney, Setting Aside All Authority, 2015"}

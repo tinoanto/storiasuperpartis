@@ -1,0 +1,99 @@
+id: zheng-he
+titolo: Le flotte di Zheng He
+inizio: 1405
+fine: 1433
+dataTesto: 1405-1433
+periodoLocale: Cina Ming, regno di Yongle e successori
+luoghi:
+  - {nome: Nanchino, lat: 32.06, lon: 118.8}
+  - {nome: Malacca, lat: 2.19, lon: 102.25}
+  - {nome: Galle, lat: 6.03, lon: 80.22}
+  - {nome: Malindi, lat: -3.22, lon: 40.12}
+aree: [asia-orientale, asia-sudorientale, asia-meridionale, africa-subsahariana]
+temi: [economia, scienza]
+inBreve: "Sette spedizioni cinesi, tra le più grandi flotte mai viste, percorrono l’oceano Indiano fino all’Africa orientale. Portano doni e chiedono omaggio all’imperatore. Poi la Cina smette. Furono viaggi pacifici o dimostrazioni di forza? Un po’ entrambe le cose."
+fatti:
+  - {testo: "L’ammiraglio Zheng He, eunuco di famiglia musulmana, guidò flotte di decine o centinaia di navi con oltre 20.000 uomini.", fonti: [shilu, dreyer]}
+  - {testo: "A Galle, nello Sri Lanka, una stele del 1409 porta doni a Buddha in cinese, a una divinità indù in tamil e ad Allah in persiano.", fonti: [galle]}
+  - {testo: "La flotta intervenne anche con le armi: contro un capo a Palembang nel 1407, e nello Sri Lanka, dove tra il 1410 e il 1411 catturò un sovrano. Portato in Cina, fu poi liberato.", fonti: [shilu, wade]}
+potere:
+  rapporto: "La maggiore potenza economica del mondo contro porti e regni piccoli, che non potevano opporsi a migliaia di soldati. Alcuni, come Malacca, usarono quella potenza per difendersi dai vicini."
+  giustificazione: "Diffondere la virtù dell’imperatore e accogliere i popoli lontani in un ordine armonioso."
+  riscontro: "Non ci furono colonie né conquiste durature, a differenza di quanto accadde con gli europei. Ma l’armonia aveva un centro, e chi non lo riconosceva poteva essere rimosso."
+  fonti: [changle, shilu, wade]
+prospettive:
+  - parte: Imperatore Yongle
+    ruolo: protagonista
+    sintesi: "Tutto sotto il Cielo venga a rendere omaggio."
+    racconto: "Aveva preso il trono al nipote con la guerra civile. Ambasciatori stranieri e giraffe africane servivano a mostrare che il Cielo lo approvava."
+    voce: diretta
+    motivi:
+      obiettivi: "Legittimità, prestigio e controllo dei commerci via mare."
+      timori: "Essere visto come usurpatore."
+      convinzioni: "La Cina è il centro dell’ordine del mondo."
+    fonti: [shilu, dreyer]
+  - parte: Zheng He e i suoi equipaggi
+    ruolo: protagonista
+    sintesi: "Abbiamo visto onde alte come montagne e genti diversissime."
+    racconto: "L’iscrizione di Changle ringrazia la dea del mare. L’interprete musulmano Ma Huan descrisse mercati, religioni e costumi con curiosità e pochi giudizi."
+    voce: diretta
+    motivi:
+      obiettivi: "Servire l’imperatore, fare carriera, commerciare; per alcuni, avvicinarsi alla Mecca."
+      timori: "Tempeste, malattie e le lotte di corte."
+      convinzioni: "Gli dèi di ogni luogo meritano rispetto."
+    fonti: [changle, mahuan]
+  - parte: Funzionari confuciani
+    ruolo: terzo
+    sintesi: "Spese enormi per curiosità inutili."
+    racconto: "Contestarono i costi, la fatica dei contadini e il potere degli eunuchi. Dopo il 1433 prevalsero; più tardi si disse che un funzionario avesse nascosto o distrutto le carte dei viaggi."
+    voce: diretta
+    motivi:
+      obiettivi: "Tasse leggere, difesa del nord, buon governo."
+      timori: "Bancarotta, Mongoli e potere degli eunuchi."
+      convinzioni: "La ricchezza viene dalla terra, non dal mare."
+    lente: "La storia ufficiale fu scritta da loro."
+    fonti: [shilu, dreyer]
+  - parte: Regni dell’oceano Indiano
+    ruolo: terzo
+    sintesi: "Un protettore utile, purché riparta."
+    racconto: "Malacca trovò difesa contro il Siam e crebbe. Nello Sri Lanka il ricordo è più amaro. Molti sovrani accettarono il «tributo» come un commercio vantaggioso."
+    voce: altrui
+    motivi:
+      obiettivi: "Commercio, porcellana, seta e appoggio contro i rivali."
+      timori: "Essere deposti o trascinati nelle guerre altrui."
+      convinzioni: "Rendere omaggio non significa obbedire."
+    fonti: [mahuan, wade]
+intreccio: "Un sovrano che aveva bisogno di riconoscimento incontrò porti che avevano bisogno di affari. Quando cambiarono imperatore e minacce, e il nord tornò in pericolo, il mare smise di sembrare necessario."
+vociMancanti: "I marinai morti in viaggio, i soldati arruolati a forza, le donne dei porti, la gente comune dello Sri Lanka."
+valutazione:
+  consenso:
+    - {testo: "I viaggi seguivano rotte già note a mercanti arabi, indiani, malesi e cinesi. La novità fu la scala.", fonti: [dreyer, mahuan]}
+  contesi:
+    - {testo: "Se fosse una forma di colonialismo. Wade parla di proto-colonialismo marittimo, altri di diplomazia commerciale armata.", fonti: [wade, dreyer]}
+    - {testo: "Quanto fossero grandi le navi. Le misure tradizionali, oltre 120 metri, sono ritenute esagerate da molti esperti.", fonti: [dreyer]}
+  miti:
+    - {mito: "Zheng He scoprì l’America nel 1421.", realta: "È una tesi di successo editoriale, senza prove, respinta dagli storici.", fonti: [dreyer]}
+    - {mito: "Dopo il 1433 la Cina si chiuse al mondo.", realta: "Finì la flotta di Stato. Il commercio privato, a volte illegale, continuò.", fonti: [dreyer, wade]}
+certezza: {livello: medio, motivazione: "Itinerari e date sono documentati. Mancano i registri originali, e le dimensioni delle navi sono discusse."}
+conseguenze:
+  breve:
+    - {testo: "Malacca diventa il grande emporio della regione.", fonti: [wade]}
+  lungo:
+    - {testo: "Quando i portoghesi arrivarono, alla fine del secolo, nessuna grande flotta di Stato dominava l’oceano.", fonti: [dreyer]}
+    - {testo: "Zheng He è oggi un simbolo della Cina che si dice pacifica sul mare.", fonti: [wade]}
+lettura:
+  testo:
+    - "La stele di Galle onora tre religioni in tre lingue; poco dopo la stessa flotta catturò un re della stessa isola. Rispetto e forza non erano in contraddizione per chi si pensava al centro del mondo."
+    - "La Cina di oggi ricorda i doni, i suoi critici i soldati. Servono entrambi. Il confronto con gli europei resta istruttivo: chi aveva la flotta più grande scelse di non fondare colonie, per ragioni di bilancio e di politica più che di bontà. Quella scelta dimostra che la conquista non era inevitabile."
+  fonti: [galle, shilu, mahuan, wade]
+collegati:
+  - {id: mansa-musa, nota: "Doni, prestigio e commercio in un altro angolo dello stesso mondo connesso."}
+  - {id: tratta-atlantica, nota: "Un altro uso della superiorità navale."}
+  - {id: guerra-oppio, nota: "Quattro secoli dopo la forza sul mare stava dall’altra parte."}
+fonti:
+  - {id: galle, tipo: primaria, citazione: "Stele trilingue di Galle, 1409, Museo nazionale di Colombo"}
+  - {id: changle, tipo: primaria, citazione: "Iscrizione di Changle, 1431"}
+  - {id: mahuan, tipo: primaria, citazione: "Ma Huan, Yingya shenglan, metà del XV secolo"}
+  - {id: shilu, tipo: primaria, citazione: "Ming shilu, annali dei regni di Yongle e Xuande"}
+  - {id: dreyer, tipo: secondaria, citazione: "E. L. Dreyer, Zheng He. China and the Oceans in the Early Ming Dynasty, 2007"}
+  - {id: wade, tipo: secondaria, citazione: "G. Wade, «The Zheng He Voyages: A Reassessment», 2005"}

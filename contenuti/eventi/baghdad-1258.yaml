@@ -75,6 +75,7 @@ lettura:
     - "I conquistatori erano capaci di massacrare una città e poi di ricostruirne le scuole: la seconda cosa non cancella la prima. Chi collaborò salvò libri e vite, e insieme servì i vincitori. La storia di Baghdad non è la fine di una civiltà, ma lo fu per decine o centinaia di migliaia di abitanti."
   fonti: [lettera, ibnkathir, tusi, biran]
 collegati:
+  - {id: traduzioni-baghdad, nota: "La stagione di studi che aveva reso famosa la città."}
   - {id: gerusalemme-1099, nota: "Un’altra città santa o simbolica, con morti contati per simboli."}
   - {id: peste-nera, nota: "I collegamenti creati dall’Impero mongolo unirono l’Eurasia, un secolo prima della peste."}
 fonti:

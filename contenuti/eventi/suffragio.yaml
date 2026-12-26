@@ -1,0 +1,98 @@
+id: suffragio
+titolo: Il voto alle donne in Nuova Zelanda
+inizio: 1893
+fine: 1893
+dataTesto: 19 settembre 1893
+periodoLocale: Colonia autonoma britannica della Nuova Zelanda
+luoghi:
+  - {nome: Wellington, lat: -41.28, lon: 174.78}
+  - {nome: Christchurch, lat: -43.53, lon: 172.64}
+aree: [oceania]
+temi: [diritti]
+inBreve: "La Nuova Zelanda è il primo Paese autonomo in cui tutte le donne adulte, europee e maori, votano alle elezioni nazionali. Ci arriva dopo anni di petizioni e per pochissimi voti. Nel resto del mondo ci vorrà quasi un secolo."
+fatti:
+  - {testo: "La petizione del 1893 raccolse quasi 32.000 firme, circa una donna adulta su quattro.", fonti: [petizione, nzhistory]}
+  - {testo: "Il Consiglio legislativo approvò la legge con 20 voti contro 18. Il governatore la firmò il 19 settembre.", fonti: [legge, grimshaw]}
+  - {testo: "Le donne votarono il 28 novembre, e nei collegi maori il 20 dicembre. Poterono candidarsi al Parlamento solo dal 1919.", fonti: [nzhistory, legge]}
+potere:
+  rapporto: "Solo gli uomini potevano votare la legge che avrebbe dato il voto alle donne. Le donne maori erano escluse due volte: come donne e come parte di un popolo che aveva perso gran parte della terra."
+  giustificazione: "Si disse che la politica avrebbe rovinato la famiglia, che le donne erano già rappresentate dai mariti e che la natura le destinava alla casa."
+  riscontro: "Alle prime elezioni votò la gran parte delle donne iscritte e nessuna famiglia crollò. Dietro gli argomenti morali c’erano anche interessi, come quello dei venditori di alcol, che temevano il proibizionismo."
+  fonti: [grimshaw, nzhistory]
+prospettive:
+  - parte: Suffragiste
+    ruolo: vincitore
+    sintesi: "Siamo stanche di avere una sfera e di sentirci dire che fuori non siamo donne."
+    racconto: "Kate Sheppard e la Women’s Christian Temperance Union girarono il Paese con opuscoli e petizioni, incollate in un rotolo lungo centinaia di metri. Vedevano nel voto un mezzo contro l’alcol e la violenza in casa."
+    voce: diretta
+    motivi:
+      obiettivi: "Votare e proteggere donne e bambini con leggi migliori."
+      timori: "Il ridicolo e promesse politiche mai mantenute."
+      convinzioni: "Chi obbedisce alle leggi deve poter scegliere chi le fa."
+    lente: "Quasi tutte erano di origine europea, spesso di ceto medio e protestanti."
+    fonti: [sheppard, petizione]
+  - parte: Donne maori
+    ruolo: protagonista
+    sintesi: "Anche noi possediamo terre, e sappiamo amministrarle."
+    racconto: "Meri Mangakāhia chiese al parlamento maori autonomo non solo il voto ma l’eleggibilità. Molte donne di rango possedevano terre e autorità prima della colonizzazione, che le aveva ridotte."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere le terre rimaste e partecipare alle decisioni del proprio popolo."
+      timori: "Nuove confische e di essere dimenticate da entrambi i movimenti."
+      convinzioni: "Gli uomini non hanno ottenuto giustizia; forse la regina ascolterà le donne."
+    fonti: [mangakahia, rei]
+  - parte: Oppositori
+    ruolo: sconfitto
+    sintesi: "Una donna in politica non è più una donna."
+    racconto: "Il deputato Henry Fish raccolse firme contrarie, in parte pagate o false. Anche il primo ministro Seddon cercò di far cadere la legge: la manovra irritò due consiglieri, che cambiarono voto e la fecero passare."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare l’ordine familiare e, per alcuni, il mercato dell’alcol."
+      timori: "Il proibizionismo e un elettorato imprevedibile."
+      convinzioni: "Uomini e donne hanno compiti separati per natura."
+    lente: "C’erano anche donne contrarie, ma la loro voce arriva soprattutto da campagne organizzate da uomini."
+    fonti: [fish, grimshaw]
+  - parte: Parlamentari favorevoli
+    ruolo: terzo
+    sintesi: "È giusto, e forse voteranno per noi."
+    racconto: "John Hall presentò le petizioni in Parlamento. Era un conservatore: alcuni alleati speravano che le donne sostenessero la proprietà e l’ordine."
+    voce: diretta
+    motivi:
+      obiettivi: "Giustizia, o vantaggio elettorale, o entrambi."
+      timori: "Perdere il controllo dei propri partiti."
+      convinzioni: "Le donne istruite meritano il voto quanto uomini che non lo sono."
+    fonti: [grimshaw]
+intreccio: "Una società giovane, un movimento contro l’alcol ben organizzato, calcoli di partito sbagliati. La giustizia della causa non bastò da sola: servirono firme, pazienza e un avversario troppo furbo."
+vociMancanti: "Le donne cinesi e gli altri stranieri non naturalizzati, esclusi dal voto. Le lavoratrici che firmarono e di cui conosciamo solo il nome."
+valutazione:
+  consenso:
+    - {testo: "Fu una conquista del movimento femminile, non un dono dei politici.", fonti: [grimshaw, nzhistory]}
+  contesi:
+    - {testo: "Quanto contò il movimento contro l’alcol rispetto alle idee di uguaglianza.", fonti: [grimshaw, sheppard]}
+  miti:
+    - {mito: "Le donne ottennero il voto in Occidente e poi il resto del mondo seguì.", realta: "Il percorso non fu lineare. In Turchia votarono alle politiche prima che in Francia, Italia o Svizzera.", fonti: [adams]}
+certezza: {livello: alto, motivazione: "Petizioni, leggi e dibattiti sono conservati."}
+conseguenze:
+  breve:
+    - {testo: "Le donne votano in massa alla prima occasione.", fonti: [nzhistory]}
+  lungo:
+    - {testo: "Il modello incoraggiò movimenti in Australia, Gran Bretagna e Stati Uniti. In Italia le donne votarono per la prima volta nel 1946, in Svizzera a livello federale dal 1971.", fonti: [adams]}
+    - {testo: "Il diritto di voto non portò subito parità: la prima deputata neozelandese fu eletta nel 1933.", fonti: [nzhistory]}
+lettura:
+  testo:
+    - "Gli oppositori non erano tutti cinici: molti credevano di proteggere le donne. Ma nessuno di loro propose di chiederlo a loro. È il segno di un potere che si crede gentile. Le suffragiste lo capirono e risposero con i numeri."
+    - "Anche tra le escluse c’erano gerarchie. Mangakāhia parlava di terra mentre altre parlavano di alcol: la stessa parola, voto, conteneva bisogni diversi. Una conquista vale di più se si ricorda chi l’ha ottenuta e chi ne è rimasto fuori."
+  fonti: [sheppard, mangakahia, fish, grimshaw]
+collegati:
+  - {id: tasmania, nota: "Un’altra colonia del Pacifico, pochi decenni prima, vista da chi la subì."}
+  - {id: diritti-civili, nota: "Avere un diritto sulla carta e poterlo usare."}
+fonti:
+  - {id: petizione, tipo: primaria, citazione: "Petizione per il suffragio femminile, 1893, Archives New Zealand"}
+  - {id: sheppard, tipo: primaria, citazione: "K. Sheppard, opuscoli e articoli, 1888-1893"}
+  - {id: mangakahia, tipo: primaria, citazione: "M. Mangakāhia, discorso al Kotahitanga, 18 maggio 1893"}
+  - {id: fish, tipo: primaria, citazione: "H. S. Fish, interventi e petizioni contro il suffragio, 1891-1893"}
+  - {id: legge, tipo: primaria, citazione: "Electoral Act, Nuova Zelanda, 19 settembre 1893"}
+  - {id: grimshaw, tipo: secondaria, citazione: "P. Grimshaw, Women’s Suffrage in New Zealand, 1972"}
+  - {id: rei, tipo: secondaria, citazione: "T. Rei, Māori Women and the Vote, 1993"}
+  - {id: nzhistory, tipo: secondaria, citazione: "NZHistory, Women and the Vote, ministero della Cultura della Nuova Zelanda"}
+  - {id: adams, tipo: secondaria, citazione: "J. Adams, Women and the Vote. A World History, 2014"}

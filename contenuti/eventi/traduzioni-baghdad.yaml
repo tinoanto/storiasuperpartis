@@ -1,0 +1,94 @@
+id: traduzioni-baghdad
+titolo: Le traduzioni di Baghdad
+inizio: 762
+fine: 1000
+dataTesto: Dalla metà dell’VIII secolo alla fine del X
+periodoLocale: Califfato abbaside
+luoghi:
+  - {nome: Baghdad, lat: 33.31, lon: 44.37}
+  - {nome: Khwarazm, lat: 41.55, lon: 60.63}
+aree: [vicino-oriente-nord-africa, asia-centrale]
+temi: [scienza, economia, religioni]
+inBreve: "In due secoli quasi tutta la scienza e la filosofia greca disponibile, con opere persiane e indiane, viene tradotta in arabo. Musulmani, cristiani, ebrei e sabei lavorano insieme, ben pagati. Non si limitano a conservare: correggono e inventano."
+fatti:
+  - {testo: "Tra l’VIII e il X secolo furono tradotte quasi tutte le opere greche non letterarie reperibili, dalla medicina all’astronomia.", fonti: [gutas]}
+  - {testo: "Hunayn ibn Ishaq, medico cristiano, descrisse il proprio metodo: confrontare più manoscritti prima di tradurre.", fonti: [hunayn]}
+  - {testo: "Al-Khwarizmi scrisse trattati sull’algebra e sul calcolo con le cifre indiane. Dal suo nome viene la parola algoritmo.", fonti: [khwarizmi, saliba]}
+potere:
+  rapporto: "Tutto dipendeva da califfi, visir e ricchi mecenati. I traduttori delle minoranze religiose erano ricercati e ben pagati, ma restavano sudditi protetti, con meno diritti."
+  giustificazione: "La corte si presentava come erede legittima di Persia e Grecia, e come amica della ragione."
+  riscontro: "L’interesse per il sapere era vero, e serviva anche al prestigio e all’amministrazione. Lo stesso califfo al-Ma’mun, celebrato come illuminato, impose una dottrina con interrogatori e carcere."
+  fonti: [gutas, nadim]
+prospettive:
+  - parte: Califfi e mecenati
+    ruolo: protagonista
+    sintesi: "Il sapere dei popoli ora parla arabo."
+    racconto: "Un racconto fa apparire Aristotele in sogno ad al-Ma’mun. Gutas mostra che il movimento era iniziato prima, e sostenuto da un’intera élite, non da un solo sovrano."
+    voce: altrui
+    motivi:
+      obiettivi: "Medici, astrologi, ingegneri e la gloria di un impero universale."
+      timori: "Apparire inferiori ai Persiani e ai Bizantini."
+      convinzioni: "Chi governa il mondo deve possederne la conoscenza."
+    fonti: [nadim, gutas]
+  - parte: Traduttori e scienziati
+    ruolo: protagonista
+    sintesi: "Non vergogniamoci della verità, da qualunque popolo venga."
+    racconto: "La frase riprende un’idea di al-Kindi, il primo filosofo in lingua araba. Hunayn racconta viaggi alla ricerca di un manoscritto di Galeno, e anche invidie e intrighi di corte."
+    voce: diretta
+    motivi:
+      obiettivi: "Capire, guarire, guadagnare e farsi un nome."
+      timori: "Perdere il favore del mecenate."
+      convinzioni: "Gli antichi vanno studiati e, dove sbagliano, corretti."
+    fonti: [hunayn, kindi, khwarizmi]
+  - parte: Studiosi religiosi prudenti
+    ruolo: terzo
+    sintesi: "Non tutto ciò che è antico è utile alla fede."
+    racconto: "Alcuni diffidavano della filosofia e del potere che la usava. Ibn Hanbal fu imprigionato e frustato per aver respinto la dottrina ufficiale. Medicina e astronomia furono invece accettate da quasi tutti."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere l’autorità della rivelazione e della tradizione."
+      timori: "Che la ragione dei filosofi, o del califfo, si mettesse al posto di Dio."
+      convinzioni: "La fede non è materia di decreto."
+    lente: "La loro resistenza fu anche una difesa della coscienza contro lo Stato."
+    fonti: [hanbal, gutas]
+  - parte: Europa latina
+    ruolo: osservatore
+    sintesi: "Abbiamo riscoperto i Greci. Tramite gli Arabi."
+    racconto: "Dal XII secolo a Toledo e in Sicilia le opere arabe furono tradotte in latino. Più tardi molti umanisti le descrissero come un semplice contenitore del sapere greco."
+    voce: altrui
+    interessi: "Rivendicare un’eredità diretta dalla Grecia, riducendo il debito verso il mondo islamico."
+    fonti: [saliba]
+intreccio: "Un impero ricco, la carta appena arrivata dall’Asia, lingue e religioni diverse nella stessa città. Ognuno aveva motivi propri, dal prestigio alla cura dei malati, e il risultato superò tutti."
+vociMancanti: "I copisti e i cartai, le donne di corte istruite, gli studiosi indiani e persiani dei quali resta poco più del nome."
+valutazione:
+  consenso:
+    - {testo: "Fu un movimento ampio e durato oltre due secoli, sostenuto da gruppi e religioni diverse.", fonti: [gutas]}
+    - {testo: "Gli scienziati di lingua araba produssero conoscenze nuove, non solo traduzioni.", fonti: [saliba, khwarizmi]}
+  contesi:
+    - {testo: "Che cosa fosse la Casa della Sapienza. Per Gutas era soprattutto una biblioteca di palazzo, non un’accademia di traduttori.", fonti: [gutas, nadim]}
+  miti:
+    - {mito: "Gli arabi si limitarono a conservare la scienza greca.", realta: "La criticarono e la ampliarono, in ottica, algebra, medicina e astronomia.", fonti: [saliba]}
+    - {mito: "L’Islam è contrario alla scienza.", realta: "Per secoli la scienza più avanzata a ovest dell’India si scrisse in arabo, anche con il sostegno di uomini di religione.", fonti: [gutas, saliba]}
+certezza: {livello: alto, motivazione: "Testi e cataloghi sono conservati in gran numero. Incerto resta il ruolo di singole istituzioni."}
+conseguenze:
+  breve:
+    - {testo: "L’arabo diventa lingua internazionale della scienza.", fonti: [gutas]}
+  lungo:
+    - {testo: "Le traduzioni latine influenzarono le università europee. Avicenna vi fu studiato per secoli.", fonti: [saliba]}
+lettura:
+  testo:
+    - "Il califfo voleva gloria, il traduttore uno stipendio e un testo corretto, il teologo voleva salvare la fede dal palazzo. Nessuno pensava di costruire un ponte tra civiltà. Eppure lo fecero, perché per un po’ interessi diversi andarono nella stessa direzione."
+    - "Nessun popolo può dirsi proprietario di questa storia: greca, siriaca, persiana, indiana, araba, poi latina. Chi la usa per dimostrare una superiorità, orientale o occidentale, ne cancella metà degli autori."
+  fonti: [hunayn, kindi, hanbal, gutas]
+collegati:
+  - {id: baghdad-1258, nota: "La fine politica della città in cui tutto questo avvenne."}
+  - {id: galileo, nota: "L’astronomia greca e araba era ancora il punto di partenza."}
+  - {id: stampa, nota: "Un altro modo di moltiplicare i testi."}
+fonti:
+  - {id: hunayn, tipo: primaria, citazione: "Hunayn ibn Ishaq, Epistola sulle traduzioni di Galeno, metà del IX secolo"}
+  - {id: kindi, tipo: primaria, citazione: "Al-Kindi, Sulla filosofia prima, IX secolo"}
+  - {id: khwarizmi, tipo: primaria, citazione: "Al-Khwarizmi, trattato di algebra, 820 circa"}
+  - {id: nadim, tipo: primaria, citazione: "Ibn al-Nadim, Fihrist (Catalogo), 987"}
+  - {id: hanbal, tipo: primaria, citazione: "Racconti sulla prigionia di Ahmad ibn Hanbal, tramandati dai discepoli, IX secolo"}
+  - {id: gutas, tipo: secondaria, citazione: "D. Gutas, Greek Thought, Arabic Culture, 1998"}
+  - {id: saliba, tipo: secondaria, citazione: "G. Saliba, Islamic Science and the Making of the European Renaissance, 2007"}

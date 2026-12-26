@@ -1,0 +1,101 @@
+id: diritti-civili
+titolo: I diritti civili negli Stati Uniti
+inizio: 1954
+fine: 1968
+dataTesto: 1954-1968
+periodoLocale: Stati Uniti della segregazione
+luoghi:
+  - {nome: Montgomery, lat: 32.37, lon: -86.3}
+  - {nome: Birmingham, lat: 33.52, lon: -86.8}
+aree: [nord-america]
+temi: [diritti]
+inBreve: "Boicottaggi, marce e cause legali smontano la segregazione razziale imposta per legge nel Sud degli Stati Uniti. Milioni di persone comuni ottengono leggi sull’uguaglianza e sul voto. Allora il movimento era molto meno popolare di quanto si ricordi oggi."
+fatti:
+  - {testo: "Nel marzo 1955 la quindicenne Claudette Colvin fu arrestata a Montgomery perché non cedette il posto sull’autobus. Nove mesi dopo toccò a Rosa Parks. Il boicottaggio durò oltre un anno e finì con una sentenza della Corte Suprema.", fonti: [stanford, theoharis]}
+  - {testo: "Leggi federali vietarono la segregazione nel 1964 e gli ostacoli al voto nel 1965.", fonti: [leggi]}
+  - {testo: "Martin Luther King fu ucciso il 4 aprile 1968. Un sondaggio Gallup del 1966 indicava che quasi due americani su tre avevano di lui un’opinione sfavorevole.", fonti: [gallup, theoharis]}
+potere:
+  rapporto: "Leggi, tribunali, polizia, banche e datori di lavoro erano in mano ai bianchi. La minoranza nera aveva il numero, i soldi del biglietto dell’autobus, le chiese e la capacità di organizzarsi."
+  giustificazione: "Si parlò di diritti degli Stati, di tradizione e di «separati ma uguali»."
+  riscontro: "Le scuole e i servizi per i neri erano sistematicamente peggiori. Chi chiedeva di votare perdeva il lavoro, la casa e a volte la vita. L’FBI sorvegliò King e cercò di distruggerlo."
+  fonti: [manifesto, hamer, theoharis]
+prospettive:
+  - parte: Movimento per i diritti civili
+    ruolo: vincitore
+    sintesi: "L’ingiustizia in un luogo minaccia la giustizia ovunque."
+    racconto: "Dal carcere di Birmingham King spiegò perché non si poteva più aspettare. La contadina Fannie Lou Hamer raccontò in televisione le percosse subite per essersi iscritta al voto."
+    voce: diretta
+    motivi:
+      obiettivi: "Voto, scuola, lavoro e rispetto."
+      timori: "Bombe, linciaggi, licenziamenti; che la violenza rovinasse la causa."
+      convinzioni: "La nonviolenza costringe l’avversario a mostrarsi; la Costituzione vale per tutti."
+    lente: "Il racconto pubblico ricorda pochi leader maschi. L’organizzazione poggiava in gran parte sulle donne."
+    fonti: [king, hamer]
+  - parte: Segregazionisti del Sud
+    ruolo: sconfitto
+    sintesi: "Ci impongono da fuori di cambiare il nostro modo di vivere."
+    racconto: "Nel 1956 circa cento parlamentari firmarono un manifesto contro la sentenza sulle scuole. Alcuni usarono la legge, altri il Ku Klux Klan. Molti sceriffi facevano parte del problema."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare privilegi, lavoro a basso costo e gerarchia."
+      timori: "La perdita di status, soprattutto tra i bianchi poveri; matrimoni misti; il voto nero."
+      convinzioni: "La separazione è naturale e voluta da Dio."
+    fonti: [manifesto, branch]
+  - parte: Governo federale
+    ruolo: terzo
+    sintesi: "Sì, ma con calma."
+    racconto: "Kennedy e Johnson si mossero sotto la pressione delle piazze e delle immagini in televisione. Pesava anche la guerra fredda: la segregazione era un regalo alla propaganda sovietica."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine interno, prestigio nel mondo, voti; per alcuni, giustizia."
+      timori: "Perdere il Sud alle elezioni."
+      convinzioni: "Il cambiamento deve passare dalle leggi."
+    fonti: [leggi, dudziak]
+  - parte: Malcolm X e il potere nero
+    ruolo: terzo
+    sintesi: "Il voto o la pallottola."
+    racconto: "Molti giovani delle città del Nord non vedevano benefici nelle nuove leggi. Rifiutarono di chiedere accettazione e parlarono di orgoglio, autodifesa e controllo dei propri quartieri."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, dignità, fine della violenza della polizia."
+      timori: "Un’integrazione solo di facciata."
+      convinzioni: "Chi è aggredito ha diritto di difendersi."
+    lente: "La stampa li descrisse come l’opposto di King. Le due posizioni si influenzarono e, col tempo, si avvicinarono."
+    fonti: [malcolm, theoharis]
+intreccio: "Il movimento sapeva che la maggioranza preferiva la quiete alla giustizia. Rese la quiete impossibile, senza sparare. La violenza degli avversari, vista in televisione, fece il resto."
+vociMancanti: "Claudette Colvin, ritenuta un simbolo poco adatto perché povera, giovanissima e incinta. Bayard Rustin, tenuto in ombra perché omosessuale. Messicani-americani, asiatici e nativi, con lotte parallele."
+valutazione:
+  consenso:
+    - {testo: "Fu un movimento di massa, preparato per decenni, non l’opera di un solo leader.", fonti: [theoharis, branch]}
+  contesi:
+    - {testo: "Quanto contarono la nonviolenza, i tribunali, la guerra fredda o la paura di rivolte.", fonti: [dudziak, branch, theoharis]}
+  miti:
+    - {mito: "Rosa Parks era solo una sarta stanca.", realta: "Era un’attivista da oltre dieci anni, preparata a quel momento.", fonti: [theoharis]}
+    - {mito: "King voleva soltanto la concordia.", realta: "Criticò anche la povertà e la guerra in Vietnam, e scrisse che il moderato bianco era un ostacolo più grande del Klan.", fonti: [king, theoharis]}
+certezza: {livello: alto, motivazione: "Atti, filmati, testimonianze e sentenze sono abbondanti."}
+conseguenze:
+  breve:
+    - {testo: "Fine della segregazione legale e forte aumento degli elettori neri nel Sud.", fonti: [leggi, branch]}
+  lungo:
+    - {testo: "Ispirazione per altri movimenti nel mondo. Restano grandi divari di ricchezza, carcere e scuola, e il Voting Rights Act è stato indebolito dalla Corte Suprema nel 2013.", fonti: [theoharis, shelby]}
+lettura:
+  testo:
+    - "Oggi quasi tutti si dicono dalla parte di King, ma nel 1966 la maggioranza lo disapprovava. Chi difendeva la segregazione parlava di tradizione, chi stava in mezzo di prudenza. Le parole ragionevoli possono coprire un’ingiustizia quanto quelle feroci."
+    - "La paura dei bianchi poveri era sfruttata da chi li teneva poveri. La rabbia dei quartieri del Nord ricordava che una legge non basta. La conquista fu reale e incompleta. Fu ottenuta dai più deboli insieme, senza aspettare che i più forti si convincessero."
+  fonti: [king, manifesto, malcolm, theoharis]
+collegati:
+  - {id: tratta-atlantica, nota: "L’origine lontana di quella disuguaglianza."}
+  - {id: apartheid, nota: "Un sistema simile, negli stessi anni, dall’altra parte dell’Atlantico."}
+  - {id: dichiarazione-1948, nota: "Le parole che il movimento chiese di prendere sul serio."}
+fonti:
+  - {id: king, tipo: primaria, citazione: "M. L. King, Lettera dal carcere di Birmingham, 16 aprile 1963"}
+  - {id: hamer, tipo: primaria, citazione: "F. L. Hamer, testimonianza alla convention democratica, 22 agosto 1964"}
+  - {id: malcolm, tipo: primaria, citazione: "Malcolm X, The Ballot or the Bullet, aprile 1964"}
+  - {id: manifesto, tipo: primaria, citazione: "Declaration of Constitutional Principles (Southern Manifesto), 12 marzo 1956"}
+  - {id: leggi, tipo: primaria, citazione: "Civil Rights Act, 1964; Voting Rights Act, 1965"}
+  - {id: shelby, tipo: primaria, citazione: "Corte Suprema degli Stati Uniti, Shelby County v. Holder, 2013"}
+  - {id: gallup, tipo: primaria, citazione: "Gallup, sondaggio dell’agosto 1966: 33% favorevoli, 63% sfavorevoli a M. L. King"}
+  - {id: stanford, tipo: secondaria, citazione: "Stanford University, The Martin Luther King Jr. Research and Education Institute, voce sul boicottaggio di Montgomery"}
+  - {id: branch, tipo: secondaria, citazione: "T. Branch, Parting the Waters, 1988"}
+  - {id: theoharis, tipo: secondaria, citazione: "J. Theoharis, A More Beautiful and Terrible History, 2018"}
+  - {id: dudziak, tipo: secondaria, citazione: "M. L. Dudziak, Cold War Civil Rights, 2000"}
