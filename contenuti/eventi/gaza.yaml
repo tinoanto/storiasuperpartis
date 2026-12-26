@@ -9,10 +9,11 @@ luoghi:
   - {nome: Striscia di Gaza, lat: 31.42, lon: 34.36}
 aree: [vicino-oriente-nord-africa]
 temi: [guerre, diritti]
-inBreve: "Gaza è una terra di profughi dal 1948, occupata dal 1967 e chiusa da un blocco dal 2007. Il 7 ottobre 2023 Hamas e altri gruppi uccidono circa 1.200 persone in Israele e ne rapiscono 251. La risposta israeliana uccide oltre 70.000 palestinesi, sfolla quasi tutta la popolazione e distrugge gran parte di Gaza. Nel 2025 la commissione d’inchiesta dell’ONU ha concluso che è genocidio, come le maggiori organizzazioni per i diritti umani. Israele e Stati Uniti lo negano; la sentenza della Corte dell’Aia deve ancora arrivare."
+inBreve: "Gaza è abitata in gran parte da famiglie cacciate o fuggite nel 1948 dalle terre divenute Israele. È occupata dal 1967 e chiusa da un blocco dal 2007. Il 7 ottobre 2023 Hamas e altri gruppi uccidono circa 1.200 persone in Israele e ne rapiscono 251. La risposta israeliana uccide oltre 70.000 palestinesi, sfolla quasi tutta la popolazione e distrugge gran parte di Gaza. Nel 2025 la commissione d’inchiesta dell’ONU ha concluso che è genocidio, come le maggiori organizzazioni per i diritti umani. Israele e Stati Uniti lo negano; la sentenza della Corte dell’Aia deve ancora arrivare."
 antefatti:
+  - {quando: "1917-1947", testo: "La Gran Bretagna promette un focolare ebraico in Palestina, abitata per circa nove decimi da arabi, senza consultarli. La loro rivolta è repressa.", fonti: [rkhalidi], evento: mandato-palestina}
   - {quando: "1948", testo: "Circa 700.000 palestinesi fuggono o sono espulsi e non possono tornare. Molti arrivano a Gaza: circa due terzi degli abitanti di oggi sono profughi o loro discendenti.", fonti: [morris, pcbs], evento: palestina-1948}
-  - {quando: "1967", testo: "Israele occupa Gaza e la Cisgiordania e vi insedia coloni. Hamas non esiste ancora: nascerà nel 1987.", fonti: [filiu], evento: occupazione-1967}
+  - {quando: "1967", testo: "Israele occupa Gaza e la Cisgiordania e vi insedia coloni, benché l’ONU dichiari inammissibile prendere territori con la guerra. Hamas non esiste ancora: nascerà nel 1987.", fonti: [filiu], evento: occupazione-1967}
   - {quando: "1987-2005", testo: "Due rivolte palestinesi, gli accordi di Oslo e il loro fallimento, attentati suicidi contro civili israeliani, migliaia di palestinesi uccisi.", fonti: [filiu, btselemdati]}
   - {quando: "2005-2007", testo: "Israele ritira soldati e coloni, ma continua a controllare confini, mare, cielo e merci. Hamas vince le elezioni del 2006 e l’anno dopo prende Gaza con la forza. Israele impone il blocco, con la collaborazione dell’Egitto.", fonti: [cig2024, filiu]}
   - {quando: "2008-2023", testo: "Razzi sulle città israeliane e più offensive su Gaza. L’ONU conta circa 6.400 palestinesi e 308 israeliani uccisi in tutto il conflitto, prima del 7 ottobre.", fonti: [ochavittime]}
@@ -27,7 +28,7 @@ fatti:
 potere:
   rapporto: "Israele ha uno degli eserciti più potenti del mondo, il sostegno militare degli Stati Uniti e il controllo di confini, cielo e aiuti. La popolazione di Gaza non può difendersi né uscire. Il 7 ottobre, per alcune ore, uomini armati ebbero lo stesso potere assoluto su civili israeliani, e lo usarono per uccidere e rapire."
   giustificazione: "Israele invoca il 7 ottobre, la difesa e l’uso di scudi umani da parte di Hamas, e attribuisce a Hamas anche la fame. Hamas invoca l’occupazione."
-  riscontro: "Difendersi da Hamas è un motivo reale, ma non spiega il blocco del cibo né la distruzione di gran parte del territorio. Affamare i civili come metodo di guerra è vietato sempre, qualunque cosa abbia fatto il nemico. L’occupazione è reale, ma non spiega l’uccisione di famiglie nelle case. In entrambi i casi un torto subito è diventato la giustificazione per colpire chi non ne aveva colpa, con una scala immensamente maggiore a Gaza. In Consiglio di sicurezza il veto americano ha impedito che la condanna di gran parte degli Stati avesse effetto."
+  riscontro: "Difendersi da Hamas è un motivo reale, ma non spiega il blocco del cibo né la distruzione di gran parte del territorio. Affamare i civili come metodo di guerra è vietato sempre, qualunque cosa abbia fatto il nemico. L’occupazione è reale e opporvisi è legittimo, ma non spiega l’uccisione di famiglie nelle case. In entrambi i casi un torto subito è diventato la giustificazione per colpire chi non ne aveva colpa, con una scala immensamente maggiore a Gaza. In Consiglio di sicurezza il veto americano ha impedito che la condanna di gran parte degli Stati avesse effetto."
   fonti: [coi2024, coi2025, protocollo, ocha, veti, netanyahu, hamas]
 prospettive:
   - parte: Palestinesi di Gaza
@@ -129,6 +130,7 @@ collegati:
   - {id: shoah, nota: "Eventi diversi. Dalla Shoah nacque la Convenzione del 1948, la stessa legge invocata oggi all’Aia."}
   - {id: ruanda, nota: "Che cosa serve, e quanto tempo passa, perché un tribunale riconosca un genocidio."}
 fonti:
+  - {id: rkhalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020"}
   - {id: gallant, tipo: primaria, citazione: "Y. Gallant, dichiarazione video sull’assedio di Gaza, 9 ottobre 2023"}
   - {id: coibambini, tipo: primaria, citazione: "Commissione d’inchiesta dell’ONU, «The essence of childhood has been destroyed», A/HRC/62/CRP.2, 23 giugno 2026", nota: "Consultato attraverso la stampa. Israele lo ha definito diffamatorio."}
   - {id: cig2024, tipo: primaria, citazione: "Corte internazionale di giustizia, parere consultivo sui territori palestinesi occupati, 19 luglio 2024"}

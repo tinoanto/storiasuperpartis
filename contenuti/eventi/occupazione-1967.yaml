@@ -11,11 +11,15 @@ luoghi:
   - {nome: Striscia di Gaza, lat: 31.42, lon: 34.36}
 aree: [vicino-oriente-nord-africa]
 temi: [guerre, colonialismo, diritti]
-inBreve: "Nel giugno 1967 Israele conquista Cisgiordania, Gerusalemme Est e Gaza. Il controllo militare, presentato come temporaneo, dura da quasi sessant’anni. Intanto centinaia di migliaia di israeliani si insediano nei territori. Hamas nasce solo nel 1987, vent’anni dopo l’inizio."
+inBreve: "Nel giugno 1967 Israele conquista Cisgiordania, Gerusalemme Est e Gaza. Vincere una guerra non rende proprie le terre altrui: l’ONU lo ribadisce quello stesso anno. Ma il controllo militare, presentato come temporaneo, dura da quasi sessant’anni. Intanto centinaia di migliaia di israeliani si insediano nei territori. Hamas nasce solo nel 1987, vent’anni dopo l’inizio."
 antefatti:
+  - {quando: "1917-1947", testo: "La Palestina, a grande maggioranza araba, è promessa da Londra a un altro popolo senza consultare chi la abita.", fonti: [khalidi], evento: mandato-palestina}
   - {quando: "1948-1949", testo: "Circa 700.000 palestinesi diventano profughi. Molti finiscono a Gaza, sotto controllo egiziano: circa due terzi degli abitanti di oggi discendono da loro o da altri profughi.", fonti: [morris, pcbs], evento: palestina-1948}
   - {quando: "1956-1957", testo: "Israele occupa Gaza per alcuni mesi durante la crisi di Suez. L’agenzia dell’ONU per i profughi riferì di 275 uccisi a Khan Yunis e 111 a Rafah. Israele parlò di resistenza armata. Prima c’erano state incursioni armate da Gaza e rappresaglie israeliane.", fonti: [unrwa1956, filiu]}
 fatti:
+  - {testo: "Il 5 giugno 1967 Israele attaccò per primo l’Egitto, che aveva chiuso gli stretti di Tiran e schierato truppe nel Sinai. Parlò di difesa preventiva; diversi storici lo contestano. In pochi giorni occupò anche Cisgiordania e Gaza, fino ad allora sotto Giordania ed Egitto. Tra 200.000 e oltre 300.000 palestinesi furono sfollati.", fonti: [laron, morris, pcbs]}
+  - {testo: "Il 22 novembre 1967 il Consiglio di sicurezza dichiarò inammissibile acquisire territori con la guerra. La Corte dell’Aia ha aggiunto nel 2024 che neppure le esigenze di sicurezza possono prevalere su quel divieto.", fonti: [onu242, cig]}
+  - {testo: "Circa il 60% della Cisgiordania, l’area C, resta sotto pieno controllo israeliano, con gran parte di terra, acqua e cave. La Banca mondiale ha stimato in 3,4 miliardi di dollari l’anno ciò che l’economia palestinese potrebbe guadagnarne senza restrizioni.", fonti: [bancamondiale]}
   - {testo: "Nel settembre 1967 Theodor Meron, consulente giuridico del ministero degli Esteri israeliano, avvertì il governo: gli insediamenti civili nei territori occupati violavano la Quarta Convenzione di Ginevra. Il governo procedette comunque.", fonti: [meron, gorenberg]}
   - {testo: "In Cisgiordania i coloni erano circa 1.200 nel 1972 e quasi 23.000 nel 1983, prima che Hamas esistesse. Nel 2024 erano circa 511.000, più 234.000 a Gerusalemme Est.", fonti: [annuario, peacenow]}
   - {testo: "Tra la fine del 1987 e il 2009 furono uccisi circa 7.400 palestinesi da israeliani e circa 1.480 israeliani da palestinesi. Dal 2008 al settembre 2023 l’ONU conta circa 6.400 palestinesi e 308 israeliani. I due conteggi in parte si sovrappongono.", fonti: [btselem, ocha]}
@@ -24,8 +28,8 @@ fatti:
 potere:
   rapporto: "Da una parte uno Stato con esercito, tribunali militari, permessi, confini e risorse. Dall’altra una popolazione senza Stato né voto su chi la governa. I gruppi armati palestinesi hanno ucciso molti civili, ma non hanno mai controllato la vita quotidiana degli israeliani."
   giustificazione: "La sicurezza, dopo guerre e attentati; per una parte dei coloni e dei governi, anche il diritto storico e religioso su Giudea e Samaria."
-  riscontro: "Gli attentati furono reali e feroci. Ma la sicurezza non spiega l’arrivo di famiglie civili in un territorio occupato, che l’esercito deve poi difendere. E non può spiegarlo Hamas, che nacque quando gli insediamenti erano già una politica di Stato. Un’inchiesta del ministero della Giustizia israeliano denunciava già negli anni Ottanta che le violenze dei coloni restavano spesso impunite."
-  fonti: [meron, karp, annuario, gorenberg]
+  riscontro: "La conquista non crea un diritto, e una convinzione religiosa spiega chi la possiede ma non toglie la terra a chi ci vive. Il controllo ha portato anche vantaggi concreti: terra, acqua, cave, case a basso costo. Gli attentati furono reali, ma la sicurezza non spiega l’arrivo di famiglie civili in un territorio occupato, che l’esercito deve poi difendere. E non può spiegarlo Hamas, che nacque quando gli insediamenti erano già una politica di Stato. Un’inchiesta del ministero della Giustizia israeliano denunciava già negli anni Ottanta che le violenze dei coloni restavano spesso impunite."
+  fonti: [onu242, cig, meron, karp, annuario, bancamondiale, gorenberg]
 prospettive:
   - parte: Palestinesi sotto occupazione
     ruolo: vittima
@@ -77,6 +81,7 @@ valutazione:
     - {testo: "Per quasi tutti gli Stati e per la Corte internazionale di giustizia gli insediamenti sono illegali. Israele lo contesta.", fonti: [cig, posizione]}
     - {testo: "In ogni fase dal 1987 i palestinesi uccisi sono molti più degli israeliani.", fonti: [btselem, ocha]}
   contesi:
+    - {testo: "Fin dove arrivi il diritto di resistere. L’Assemblea dell’ONU ha affermato nel 1982 la legittimità della lotta dei popoli contro l’occupazione straniera, anche armata; Israele e diversi Paesi occidentali non hanno accettato quel testo. Il diritto di guerra vieta comunque, a chiunque, di colpire i civili.", fonti: [onu3743, protocollo]}
     - {testo: "Se Gaza fosse occupata tra il 2005 e il 2023. Israele dice di no, perché non aveva soldati all’interno. L’ONU ha continuato a considerarla tale. La Corte parla di obblighi proporzionati al controllo rimasto.", fonti: [cig, posizione]}
     - {testo: "Se il sistema in Cisgiordania sia apartheid. Lo sostengono B’Tselem, Human Rights Watch e Amnesty; Israele e altri respingono il termine.", fonti: [hrw2021, posizione]}
     - {testo: "Perché fallirono i negoziati del 2000. Israele e Clinton incolparono Arafat, altri partecipanti anche le offerte e gli insediamenti.", fonti: [shlaim, khalidi]}
@@ -94,14 +99,19 @@ conseguenze:
     - {testo: "Il blocco di Gaza e guerre ripetute, fino al 7 ottobre 2023 e a ciò che è seguito.", fonti: [filiu, ocha]}
 lettura:
   testo:
-    - "Gli israeliani hanno avuto paura per buone ragioni: gli attentati hanno ucciso bambini, passeggeri, famiglie. Ma la paura spiega un posto di blocco, non un quartiere di villette sulla terra di un altro. Un governo avvertito già nel 1967 dal proprio consulente che stava per violare il diritto, e che continuò, non si stava soltanto difendendo."
-    - "Dire che tutto è colpa di Hamas cancella vent’anni; dire che ogni attentato era resistenza cancella le vittime. Le due violenze si sono nutrite a vicenda, ma non erano uguali: una parte amministrava la vita dell’altra, e i morti lo mostrano. Chi ha più potere ha anche più possibilità di fermarsi."
-  fonti: [meron, karp, shehadeh, gatekeepers, btselem]
+    - "Questa terra non era di Israele prima del 1967 e la vittoria non l’ha resa sua. Chi la abita e si oppone sta difendendo il proprio futuro, come ogni popolo occupato. La paura degli israeliani è vera, ma spiega al più un posto di blocco, non un quartiere di villette sulla terra di un altro. Un governo avvertito già nel 1967 dal proprio consulente che stava per violare il diritto, e che continuò, non si stava soltanto difendendo."
+    - "Resistere è un diritto, uccidere civili no: far esplodere un autobus resta un crimine anche dentro una causa giusta. Ma quel crimine non è l’altro piatto della bilancia. Una parte occupa e l’altra è occupata, e l’occupazione non diventa legittima perché qualcuno l’ha combattuta nel modo sbagliato."
+  fonti: [onu242, cig, meron, karp, shehadeh, gatekeepers]
 collegati:
   - {id: palestina-1948, nota: "Da dove vengono i profughi e la paura."}
   - {id: gaza, nota: "Che cosa è accaduto dopo."}
   - {id: apartheid, nota: "Il termine di paragone usato, e contestato, per la Cisgiordania."}
 fonti:
+  - {id: onu242, tipo: primaria, citazione: "Consiglio di sicurezza dell’ONU, risoluzione 242, 22 novembre 1967", nota: "Se chieda il ritiro da tutti i territori o solo da alcuni è discusso, per una differenza tra testo inglese e francese."}
+  - {id: onu3743, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 37/43, 3 dicembre 1982"}
+  - {id: protocollo, tipo: primaria, citazione: "Primo Protocollo aggiuntivo alle Convenzioni di Ginevra, 1977, articoli 1 e 51"}
+  - {id: bancamondiale, tipo: secondaria, citazione: "Banca mondiale, West Bank and Gaza. Area C and the Future of the Palestinian Economy, 2013", nota: "È un guadagno potenziale stimato, non una perdita misurata."}
+  - {id: laron, tipo: secondaria, citazione: "G. Laron, The Six-Day War. The Breaking of the Middle East, 2017"}
   - {id: meron, tipo: primaria, citazione: "T. Meron, parere al ministero degli Esteri di Israele sugli insediamenti, 18 settembre 1967"}
   - {id: karp, tipo: primaria, citazione: "Ministero della Giustizia di Israele, rapporto Karp sulle violenze contro i palestinesi in Cisgiordania, 1982, pubblicato nel 1984", nota: "Le organizzazioni dei coloni lo definirono falso; il procuratore generale lo difese."}
   - {id: unrwa1956, tipo: primaria, citazione: "UNRWA, rapporto speciale del direttore all’Assemblea generale dell’ONU, dicembre 1956"}

@@ -1,0 +1,98 @@
+id: mandato-palestina
+titolo: La Palestina promessa ad altri
+inizio: 1917
+fine: 1947
+dataTesto: 1917-1947
+periodoLocale: Dalla fine dell’impero ottomano al mandato britannico
+luoghi:
+  - {nome: Gerusalemme, lat: 31.78, lon: 35.23}
+  - {nome: Giaffa, lat: 32.05, lon: 34.75}
+aree: [vicino-oriente-nord-africa]
+temi: [colonialismo, migrazioni, diritti]
+inBreve: "Nel 1917 la Gran Bretagna promette un focolare nazionale ebraico in Palestina, un Paese abitato per circa nove decimi da arabi. Nessuno chiede il loro parere. In trent’anni arrivano centinaia di migliaia di ebrei, molti in fuga dalle persecuzioni europee. I palestinesi si oppongono e la loro rivolta è schiacciata."
+antefatti:
+  - {quando: "Dal 1881", testo: "Violenze antiebraiche nell’impero russo e antisemitismo in Europa. Nasce il sionismo, che cerca uno Stato per gli ebrei; prime immigrazioni in Palestina, allora ottomana, dove una piccola comunità ebraica viveva da secoli.", fonti: [morris, herzl]}
+fatti:
+  - {testo: "La Dichiarazione Balfour, del 2 novembre 1917, parlò di «comunità non ebraiche esistenti», cioè quasi tutta la popolazione. Ne nominò i diritti civili e religiosi, non quelli politici.", fonti: [balfour, censimento]}
+  - {testo: "Nel 1919 il ministro Balfour scrisse che in Palestina non si intendeva nemmeno passare per la forma di consultare gli abitanti. La commissione americana King-Crane li ascoltò e li trovò in grande maggioranza contrari.", fonti: [memorandum, kingcrane]}
+  - {testo: "Nel 1929, in una settimana di violenze, furono uccisi 133 ebrei, 67 dei quali a Hebron, e almeno 110 arabi, la maggior parte dalle forze britanniche.", fonti: [shaw, morris]}
+  - {testo: "La rivolta araba del 1936-1939 fu repressa da oltre 20.000 soldati, con demolizioni ed esecuzioni. Morirono circa 5.000 arabi, alcune centinaia di ebrei e oltre cento britannici.", fonti: [khalidi, morris]}
+  - {testo: "Nel 1947 gli ebrei erano circa un terzo degli abitanti e possedevano circa il 7% della terra. Il piano dell’ONU assegnò allo Stato ebraico circa il 55% del territorio.", fonti: [onu181, khalidi, morris]}
+potere:
+  rapporto: "Decideva un impero lontano, che nel 1917 non governava ancora quella terra: la stava conquistando. Il movimento sionista aveva accesso ai suoi governi. Gli abitanti arabi, la grande maggioranza, non ebbero mai un parlamento né un voto sul proprio futuro."
+  giustificazione: "Dare rifugio a un popolo perseguitato, onorare un legame biblico e portare progresso."
+  riscontro: "La persecuzione era reale, ma avveniva in Europa e l’Europa la fece pagare ad altri, mentre molti Paesi chiudevano le frontiere ai profughi ebrei. Un legame religioso spiega il desiderio di una terra, non dà il diritto di prenderla a chi ci vive. Londra pensava anche al canale di Suez e alla guerra in corso."
+  fonti: [memorandum, segev, khalidi]
+prospettive:
+  - parte: Arabi di Palestina
+    ruolo: sconfitto
+    sintesi: "Il Paese è nostro: chi lo ha promesso non lo possedeva."
+    racconto: "Petizioni, congressi, scioperi e infine la rivolta armata chiesero indipendenza e fine dell’immigrazione. La dirigenza era divisa tra famiglie rivali e una parte delle vittime della rivolta fu uccisa da altri arabi. Il muftì di Gerusalemme si alleò più tardi con la Germania nazista."
+    voce: diretta
+    motivi:
+      obiettivi: "L’indipendenza promessa agli altri popoli arabi e un governo della maggioranza."
+      timori: "Perdere terra e lavoro e diventare minoranza nel proprio Paese."
+      convinzioni: "Un popolo ha diritto di decidere della terra in cui vive."
+    lente: "Il timore che le fonti britanniche chiamavano esagerato si avverò nel 1948."
+    fonti: [congresso, kingcrane, khalidi]
+  - parte: Movimento sionista e immigrati ebrei
+    ruolo: protagonista
+    sintesi: "Altrove ci uccidono: qui possiamo essere un popolo."
+    racconto: "Molti arrivarono senza alternative, soprattutto dopo il 1933. I dirigenti sapevano dell’opposizione araba: Jabotinsky scrisse nel 1923 che nessun popolo indigeno accetta la colonizzazione, e che serviva perciò un «muro di ferro». Una minoranza di intellettuali ebrei propose invece uno Stato comune."
+    voce: diretta
+    motivi:
+      obiettivi: "Un rifugio e una maggioranza ebraica che lo rendesse sicuro."
+      timori: "Le persecuzioni, poi lo sterminio."
+      convinzioni: "Il legame antico con la terra e il bisogno danno un diritto a tornarvi."
+    lente: "Chi fuggiva era una vittima. Il progetto politico, però, richiedeva di diventare maggioranza dove viveva già un altro popolo."
+    fonti: [herzl, jabotinsky, segev]
+  - parte: Governo britannico
+    ruolo: responsabile
+    sintesi: "Abbiamo promesso, e gestiremo le conseguenze."
+    racconto: "Fece promesse in parte incompatibili ad arabi, ebrei e francesi. Aprì, poi limitò l’immigrazione, proprio mentre gli ebrei cercavano scampo. Nel 1937 propose una spartizione con trasferimenti di popolazione."
+    voce: diretta
+    motivi:
+      obiettivi: "Controllare la via per l’India e ottenere appoggio nella guerra."
+      timori: "Perdere la regione ad altre potenze, poi una rivolta generale araba."
+      convinzioni: "Le grandi potenze possono disporre dei territori altrui."
+    fonti: [balfour, memorandum, peel]
+intreccio: "Due popoli deboli furono messi uno contro l’altro da un impero forte. L’uno cercava salvezza, l’altro voleva restare padrone di casa. La guerra del 1948 nacque da qui: non da un odio antico, ma da una decisione presa senza chi doveva subirla."
+vociMancanti: "I contadini allontanati da terre vendute da proprietari assenti, le donne che guidarono comitati e proteste, gli ebrei che vivevano lì da secoli accanto agli arabi e non erano sionisti."
+valutazione:
+  consenso:
+    - {testo: "La maggioranza araba era contraria e non fu consultata.", fonti: [memorandum, kingcrane, segev]}
+    - {testo: "La repressione del 1936-1939 lasciò la società palestinese senza capi e senza armi alla vigilia del 1948.", fonti: [khalidi, morris]}
+  contesi:
+    - {testo: "Se il sionismo vada definito colonialismo. Per Khalidi sì, sostenuto da un impero contro gli abitanti; altri storici lo descrivono soprattutto come movimento nazionale di profughi. Le due cose possono essere entrambe vere.", fonti: [khalidi, morris]}
+  miti:
+    - {mito: "I palestinesi rifiutarono la spartizione per puro odio.", realta: "Rifiutarono di cedere oltre metà del Paese a un terzo della popolazione. L’ostilità antiebraica esisteva, ma non serve per spiegare quel no.", fonti: [onu181, khalidi]}
+    - {mito: "Non esisteva uno Stato palestinese, quindi la terra non era di nessuno.", realta: "Nemmeno gran parte dei popoli colonizzati aveva uno Stato riconosciuto. Il diritto a decidere spetta a chi abita un territorio.", fonti: [kingcrane, khalidi]}
+certezza: {livello: alto, motivazione: "Documenti britannici, sionisti e arabi sono pubblicati. Si discute sull’interpretazione, meno sui fatti."}
+conseguenze:
+  breve:
+    - {testo: "Nel novembre 1947 l’ONU raccomanda la spartizione, contro il parere dei rappresentanti palestinesi.", fonti: [onu181]}
+  lungo:
+    - {testo: "La guerra del 1948, l’espulsione o la fuga di circa 700.000 palestinesi, un conflitto ancora aperto.", fonti: [morris, khalidi]}
+lettura:
+  testo:
+    - "Gli ebrei d’Europa avevano bisogno di un rifugio, e chi li perseguitava o li respingeva porta la prima responsabilità. Ma il bisogno di uno non diventa un diritto sulla casa di un altro. I palestinesi non dovevano nulla per i crimini europei, e difesero ciò che ogni popolo difende."
+    - "Alcuni lo fecero anche uccidendo famiglie che vivevano lì da generazioni, come a Hebron, e questo resta un crimine. Non cambia però la domanda di partenza: chi aveva il diritto di decidere? Non un impero che scriveva di non voler nemmeno chiedere."
+  fonti: [memorandum, kingcrane, segev, khalidi]
+collegati:
+  - {id: palestina-1948, nota: "La guerra in cui il timore dei palestinesi si avverò."}
+  - {id: spartizione-india, nota: "Un’altra divisione decisa in fretta dallo stesso impero."}
+  - {id: shoah, nota: "La persecuzione che rese il rifugio una questione di vita o di morte."}
+fonti:
+  - {id: balfour, tipo: primaria, citazione: "Dichiarazione Balfour, 2 novembre 1917"}
+  - {id: memorandum, tipo: primaria, citazione: "A. J. Balfour, memorandum su Siria, Palestina e Mesopotamia, 11 agosto 1919", nota: "Consultato attraverso citazioni di altri autori."}
+  - {id: kingcrane, tipo: primaria, citazione: "Commissione King-Crane, raccomandazioni su Siria e Palestina, 28 agosto 1919"}
+  - {id: censimento, tipo: primaria, citazione: "Governo della Palestina, censimento del 1922"}
+  - {id: congresso, tipo: primaria, citazione: "Congressi arabo-palestinesi, risoluzioni e petizioni, 1919-1928"}
+  - {id: herzl, tipo: primaria, citazione: "T. Herzl, Lo Stato ebraico, 1896"}
+  - {id: jabotinsky, tipo: primaria, citazione: "V. Jabotinsky, «Il muro di ferro», 1923"}
+  - {id: shaw, tipo: primaria, citazione: "Commissione Shaw, rapporto sui disordini dell’agosto 1929, 1930"}
+  - {id: peel, tipo: primaria, citazione: "Commissione reale per la Palestina (Peel), rapporto, luglio 1937"}
+  - {id: onu181, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 181, 29 novembre 1947"}
+  - {id: khalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020"}
+  - {id: segev, tipo: secondaria, citazione: "T. Segev, One Palestine, Complete, 2000"}
+  - {id: morris, tipo: secondaria, citazione: "B. Morris, Vittime. Storia del conflitto arabo-sionista, ed. or. 1999"}
