@@ -12,7 +12,7 @@ temi: [guerre, diritti]
 inBreve: "Gaza è abitata in gran parte da famiglie cacciate o fuggite nel 1948 dalle terre divenute Israele. È occupata dal 1967 e chiusa da un blocco dal 2007. Il 7 ottobre 2023 Hamas e altri gruppi uccidono circa 1.200 persone in Israele e ne rapiscono 251. La risposta israeliana uccide oltre 70.000 palestinesi, sfolla quasi tutta la popolazione e distrugge gran parte di Gaza. Nel 2025 la commissione d’inchiesta dell’ONU ha concluso che è genocidio, come le maggiori organizzazioni per i diritti umani. Israele e Stati Uniti lo negano; la sentenza della Corte dell’Aia deve ancora arrivare."
 antefatti:
   - {quando: "1917-1947", testo: "La Gran Bretagna promette un focolare ebraico in Palestina, abitata per circa nove decimi da arabi, senza consultarli. La loro rivolta è repressa.", fonti: [rkhalidi], evento: mandato-palestina}
-  - {quando: "1948", testo: "Circa 700.000 palestinesi fuggono o sono espulsi e non possono tornare. Molti arrivano a Gaza: circa due terzi degli abitanti di oggi sono profughi o loro discendenti.", fonti: [morris, pcbs], evento: palestina-1948}
+  - {quando: "1948", testo: "Circa 700.000 palestinesi fuggono o sono espulsi e non possono tornare. Molti arrivano a Gaza: circa due terzi degli abitanti di oggi sono profughi o loro discendenti.", fonti: [morris, pcbs, unrwa], evento: palestina-1948}
   - {quando: "1967", testo: "Israele occupa Gaza e la Cisgiordania e vi insedia coloni, benché l’ONU dichiari inammissibile prendere territori con la guerra. Hamas non esiste ancora: nascerà nel 1987.", fonti: [filiu], evento: occupazione-1967}
   - {quando: "1987-2005", testo: "Due rivolte palestinesi, gli accordi di Oslo e il loro fallimento, attentati suicidi contro civili israeliani, migliaia di palestinesi uccisi.", fonti: [filiu, btselemdati]}
   - {quando: "2005-2007", testo: "Israele ritira soldati e coloni, ma continua a controllare confini, mare, cielo e merci. Hamas vince le elezioni del 2006 e l’anno dopo prende Gaza con la forza. Israele impone il blocco, con la collaborazione dell’Egitto.", fonti: [cig2024, filiu]}
@@ -23,7 +23,7 @@ fatti:
   - {testo: "Tra i morti di Gaza almeno 20.179 sono bambini e ragazzi, secondo la commissione d’inchiesta dell’ONU, fino a marzo 2026. La commissione conclude che molti furono colpiti di proposito; Israele respinge il rapporto. Il 7 ottobre erano stati uccisi 40 minori in Israele.", fonti: [coibambini, coi2024]}
   - {testo: "Secondo le immagini satellitari dell’ONU, a giugno 2026 circa l’82% degli edifici era danneggiato o distrutto.", fonti: [ocha]}
   - {testo: "Il 9 ottobre 2023 il ministro della Difesa Gallant annunciò un assedio completo: «niente elettricità, niente cibo, niente acqua». Israele ha poi più volte limitato gli aiuti e dal 2 marzo 2025 li ha bloccati del tutto per settimane. Nell’agosto 2025 l’organismo IPC ha accertato la carestia nel governatorato di Gaza; a dicembre non era più in corso. Israele contesta quei dati.", fonti: [gallant, hrwaiuti, ipc]}
-  - {testo: "La tregua è in vigore dal 10 ottobre 2025, ma le uccisioni sono continuate: oltre 1.800 palestinesi morti da allora, secondo il ministero di Gaza.", fonti: [ministero]}
+  - {testo: "La tregua è in vigore dal 10 ottobre 2025, ma le uccisioni sono continuate: oltre 1.800 palestinesi morti da allora, secondo il ministero di Gaza. L’ONU ne ha verificati uno per uno 1.076 fino a luglio 2026, tra cui 268 minori.", fonti: [ministero, ohchr]}
   - {testo: "Il 12 giugno 2025 l’Assemblea generale dell’ONU chiese il cessate il fuoco e condannò l’uso della fame come arma di guerra: 149 Stati a favore, 12 contrari, 19 astenuti. In Consiglio di sicurezza gli Stati Uniti hanno bloccato con il veto sei risoluzioni fino al settembre 2025; l’ultima aveva il voto degli altri 14 membri.", fonti: [assemblea, veti]}
 potere:
   rapporto: "Israele ha uno degli eserciti più potenti del mondo, il sostegno militare degli Stati Uniti e il controllo di confini, cielo e aiuti. La popolazione di Gaza non può difendersi né uscire. Il 7 ottobre, per alcune ore, uomini armati ebbero lo stesso potere assoluto su civili israeliani, e lo usarono per uccidere e rapire."
@@ -135,26 +135,26 @@ collegati:
   - {id: shoah, nota: "Eventi diversi. Dalla Shoah nacque la Convenzione del 1948, la stessa legge invocata oggi all’Aia."}
   - {id: ruanda, nota: "Che cosa serve, e quanto tempo passa, perché un tribunale riconosca un genocidio."}
 fonti:
-  - {id: rkhalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020"}
-  - {id: gallant, tipo: primaria, citazione: "Y. Gallant, dichiarazione video sull’assedio di Gaza, 9 ottobre 2023"}
+  - {id: rkhalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020", nota: "Storico palestinese-americano."}
+  - {id: gallant, tipo: primaria, citazione: "Y. Gallant, dichiarazione video sull’assedio di Gaza, 9 ottobre 2023", nota: "Parole del ministro della Difesa israeliano."}
   - {id: coibambini, tipo: primaria, citazione: "Commissione d’inchiesta dell’ONU, «The essence of childhood has been destroyed», A/HRC/62/CRP.2, 23 giugno 2026", nota: "Consultato attraverso la stampa. Israele lo ha definito diffamatorio."}
   - {id: cig2024, tipo: primaria, citazione: "Corte internazionale di giustizia, parere consultivo sui territori palestinesi occupati, 19 luglio 2024"}
   - {id: protocollo, tipo: primaria, citazione: "Primo Protocollo aggiuntivo alle Convenzioni di Ginevra, 1977, articolo 54", nota: "Israele non lo ha ratificato, ma il divieto vale anche come diritto consuetudinario."}
-  - {id: ochavittime, tipo: primaria, citazione: "ONU, OCHA, Data on casualties, 2008-settembre 2023"}
-  - {id: pcbs, tipo: primaria, citazione: "Ufficio centrale di statistica palestinese, dati sui profughi, 2024-2025"}
-  - {id: btselemdati, tipo: secondaria, citazione: "B’Tselem, dati sulle vittime, 1987-2009"}
+  - {id: ochavittime, tipo: primaria, citazione: "ONU, OCHA, Data on casualties, 2008-settembre 2023", nota: "Conteggi dell’ONU su casi verificati."}
+  - {id: pcbs, tipo: primaria, citazione: "Ufficio centrale di statistica palestinese, dati sui profughi, 2024-2025", nota: "Istituto pubblico di una parte."}
+  - {id: btselemdati, tipo: secondaria, citazione: "B’Tselem, dati sulle vittime, 1987-2009", nota: "Organizzazione israeliana per i diritti umani."}
   - {id: filiu, tipo: secondaria, citazione: "J.-P. Filiu, Gaza. A History, 2014"}
-  - {id: morris, tipo: secondaria, citazione: "B. Morris, The Birth of the Palestinian Refugee Problem Revisited, 2004"}
-  - {id: qatar, tipo: secondaria, citazione: "Jerusalem Post e Times of Israel, sulle parole di Netanyahu riguardo ai fondi del Qatar a Gaza, marzo 2019"}
+  - {id: morris, tipo: secondaria, citazione: "B. Morris, The Birth of the Palestinian Refugee Problem Revisited, 2004", nota: "Storico israeliano."}
+  - {id: qatar, tipo: secondaria, citazione: "Jerusalem Post e Times of Israel, sulle parole di Netanyahu riguardo ai fondi del Qatar a Gaza, marzo 2019", nota: "Giornali israeliani."}
   - {id: inss, tipo: secondaria, citazione: "U. Dekel, «The Long-Awaited Victory Over Hamas Was Not Achieved. What Now?», INSS, febbraio 2025", nota: "Centro israeliano di studi strategici."}
   - {id: rsis, tipo: secondaria, citazione: "RSIS, «Why Gaza Remains Israel’s Unfinished War», 14 luglio 2025"}
   - {id: abusaif, tipo: primaria, citazione: "A. Abu Saif, Don’t Look Left. A Diary of Genocide, 2024", nota: "Diario dei primi mesi. L’autore è stato ministro dell’Autorità Palestinese."}
-  - {id: hamas, tipo: primaria, citazione: "Hamas, Our Narrative… Operation Al-Aqsa Flood, 21 gennaio 2024"}
-  - {id: netanyahu, tipo: primaria, citazione: "B. Netanyahu, discorsi all’Assemblea generale dell’ONU, settembre 2025 e settembre 2026"}
+  - {id: hamas, tipo: primaria, citazione: "Hamas, Our Narrative… Operation Al-Aqsa Flood, 21 gennaio 2024", nota: "Documento di una parte."}
+  - {id: netanyahu, tipo: primaria, citazione: "B. Netanyahu, discorsi all’Assemblea generale dell’ONU, settembre 2025 e settembre 2026", nota: "Discorsi di una parte."}
   - {id: coi2024, tipo: primaria, citazione: "Commissione d’inchiesta dell’ONU, rapporto e allegati sul 7 ottobre e su Gaza, giugno 2024", nota: "Accerta crimini sia dei gruppi armati palestinesi sia di Israele."}
   - {id: coi2025, tipo: primaria, citazione: "Commissione d’inchiesta dell’ONU, analisi della condotta di Israele a Gaza secondo la Convenzione sul genocidio, 16 settembre 2025", nota: "Israele ha respinto il rapporto e non ha collaborato."}
   - {id: assemblea, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione sulla protezione dei civili a Gaza, 12 giugno 2025"}
-  - {id: veti, tipo: primaria, citazione: "Consiglio di sicurezza dell’ONU, progetti di risoluzione su Gaza respinti per veto degli Stati Uniti, 2023-2025"}
+  - {id: veti, tipo: primaria, citazione: "Consiglio di sicurezza dell’ONU, progetti di risoluzione su Gaza respinti per veto degli Stati Uniti, 2023-2025", nota: "Gli Stati Uniti sono il principale alleato militare di Israele."}
   - {id: interventi, tipo: primaria, citazione: "Corte internazionale di giustizia, Sudafrica c. Israele, dichiarazioni di intervento degli Stati, 2024-2026", nota: "Più di una dozzina di Stati sostiene il Sudafrica; Stati Uniti, Ungheria e Figi sostengono Israele."}
   - {id: cig, tipo: primaria, citazione: "Corte internazionale di giustizia, Sudafrica c. Israele, ordinanza del 26 gennaio 2024", nota: "La presidente di allora, J. Donoghue, ha poi chiarito che la Corte non dichiarò plausibile il genocidio."}
   - {id: scadenze, tipo: primaria, citazione: "Corte internazionale di giustizia, Sudafrica c. Israele, ordinanza sui termini, 21 maggio 2026"}
@@ -162,18 +162,20 @@ fonti:
   - {id: cpi, tipo: primaria, citazione: "Corte penale internazionale, mandati di arresto per Netanyahu, Gallant e Deif, 21 novembre 2024", nota: "Tra le accuse ai due israeliani c’è l’uso della fame come metodo di guerra. Israele le respinge."}
   - {id: ministero, tipo: primaria, citazione: "Ministero della Sanità di Gaza, conteggi delle vittime, dicembre 2026", nota: "Consultati attraverso agenzie di stampa. Il ministero dipende dal governo di Hamas."}
   - {id: ocha, tipo: primaria, citazione: "ONU, OCHA, rapporto sulla situazione umanitaria, 7 agosto 2026, con dati satellitari UNOSAT"}
-  - {id: ipc, tipo: primaria, citazione: "IPC, analisi sulla sicurezza alimentare a Gaza, agosto e dicembre 2025"}
-  - {id: amnesty2024, tipo: secondaria, citazione: "Amnesty International, «You Feel Like You Are Subhuman», dicembre 2024"}
+  - {id: ipc, tipo: primaria, citazione: "IPC, analisi sulla sicurezza alimentare a Gaza, agosto e dicembre 2025", nota: "Sistema internazionale di analisi, usato da agenzie dell’ONU e organizzazioni umanitarie. Israele ne contesta le conclusioni."}
+  - {id: amnesty2024, tipo: secondaria, citazione: "Amnesty International, «You Feel Like You Are Subhuman», dicembre 2024", nota: "Organizzazione internazionale non governativa. Conclude per il genocidio; Israele respinge il rapporto."}
   - {id: amnesty2025, tipo: secondaria, citazione: "Amnesty International, Targeting Civilians, dicembre 2025", nota: "Sui crimini di Hamas e degli altri gruppi armati palestinesi."}
   - {id: btselem, tipo: secondaria, citazione: "B’Tselem, Our Genocide, luglio 2025", nota: "Organizzazione israeliana per i diritti umani."}
-  - {id: hrwaiuti, tipo: secondaria, citazione: "Human Rights Watch, Israel Again Blocks Gaza Aid, 5 marzo 2025"}
+  - {id: hrwaiuti, tipo: secondaria, citazione: "Human Rights Watch, Israel Again Blocks Gaza Aid, 5 marzo 2025", nota: "Organizzazione internazionale non governativa."}
   - {id: iags, tipo: secondaria, citazione: "International Association of Genocide Scholars, risoluzione su Gaza, 31 agosto 2025", nota: "Approvata dall’86% dei votanti; critici interni ne contestano la procedura."}
   - {id: bartov, tipo: secondaria, citazione: "O. Bartov, «I’m a Genocide Scholar. I Know It When I See It», New York Times, 15 luglio 2025", nota: "Storico israeliano-americano della Shoah. Nel 2023 non riteneva ancora provato il genocidio."}
   - {id: herf, tipo: secondaria, citazione: "J. Herf, «What Went Wrong with Omer Bartov», Commentary, 2026", nota: "Storico della Germania nazista, critico verso l’accusa di genocidio."}
-  - {id: bernstein, tipo: secondaria, citazione: "D. E. Bernstein, «When “Genocide” Loses Its Meaning. Law, War, and the Case of Gaza», George Mason University, 2026"}
+  - {id: bernstein, tipo: secondaria, citazione: "D. E. Bernstein, «When “Genocide” Loses Its Meaning. Law, War, and the Case of Gaza», George Mason University, 2026", nota: "Giurista americano, contrario all’accusa di genocidio."}
   - {id: besa, tipo: secondaria, citazione: "D. Orbach, J. Boxman, Y. Henkin, J. Braverman, Debunking the Genocide Allegations, BESA Center, 2025", nota: "Studio di un centro israeliano di studi strategici."}
   - {id: lancet, tipo: secondaria, citazione: "Studi sulla mortalità a Gaza, The Lancet, 2025, e The Lancet Global Health, 2026", nota: "Stimano le morti violente circa un terzo o più sopra i conteggi ufficiali del periodo studiato."}
   - {id: idf70, tipo: secondaria, citazione: "Stampa israeliana e internazionale sulla stima militare di circa 70.000 morti, gennaio 2026"}
   - {id: dati972, tipo: secondaria, citazione: "+972 Magazine, Local Call e The Guardian, inchiesta sui dati riservati dei servizi militari israeliani, 21 agosto 2025", nota: "Confronta circa 8.900 combattenti registrati come morti o probabilmente morti con circa 53.000 vittime totali."}
   - {id: ostaggi, tipo: secondaria, citazione: "Washington Post, sul ritorno dei resti di Ran Gvili, 26 gennaio 2026"}
-  - {id: pcpsr, tipo: secondaria, citazione: "Palestinian Center for Policy and Survey Research, sondaggi 2025-2026"}
+  - {id: pcpsr, tipo: secondaria, citazione: "Palestinian Center for Policy and Survey Research, sondaggi 2025-2026", nota: "Istituto palestinese di sondaggi."}
+  - {id: ohchr, tipo: primaria, citazione: "ONU, Ufficio per i diritti umani, un anno dall’annuncio del cessate il fuoco a Gaza, ottobre 2026", nota: "Conta solo i casi verificati, quindi è un minimo. Consultato attraverso la stampa."}
+  - {id: unrwa, tipo: primaria, citazione: "UNRWA, dati sulla popolazione, 2009", nota: "Agenzia dell’ONU per i profughi palestinesi. Per il 2007 indica il 67,9% degli abitanti di Gaza."}

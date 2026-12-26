@@ -14,7 +14,7 @@ antefatti:
   - {quando: "1619-1865", testo: "Gli africani deportati e i loro discendenti sono schiavi. Nel 1860 sono circa quattro milioni.", fonti: [eji], evento: tratta-atlantica}
   - {quando: "1865-1877", testo: "Dopo la guerra civile gli ex schiavi hanno cittadinanza e voto. Quando l’esercito lascia il Sud, terrore e leggi glieli tolgono.", fonti: [eji]}
   - {quando: "1896", testo: "La Corte Suprema dichiara legittima la segregazione, con la formula «separati ma uguali».", fonti: [plessy]}
-  - {quando: "1877-1950", testo: "Oltre 4.000 neri sono linciati negli Stati del Sud, spesso in pubblico. Quasi nessuno è punito.", fonti: [eji]}
+  - {quando: "1877-1950", testo: "Migliaia di neri sono linciati negli Stati del Sud, spesso in pubblico. Quasi nessuno è punito. I conteggi cambiano con Stati e anni: oltre 4.000 in dodici Stati, 2.805 vittime, non tutte nere, in dieci Stati tra 1882 e 1930.", fonti: [eji, tolnay]}
 fatti:
   - {testo: "Nel marzo 1955 la quindicenne Claudette Colvin fu arrestata a Montgomery perché non cedette il posto sull’autobus. Nove mesi dopo toccò a Rosa Parks. Il boicottaggio durò oltre un anno e finì con una sentenza della Corte Suprema.", fonti: [stanford, theoharis]}
   - {testo: "Leggi federali vietarono la segregazione nel 1964 e gli ostacoli al voto nel 1965.", fonti: [leggi]}
@@ -110,4 +110,5 @@ fonti:
   - {id: theoharis, tipo: secondaria, citazione: "J. Theoharis, A More Beautiful and Terrible History, 2018"}
   - {id: dudziak, tipo: secondaria, citazione: "M. L. Dudziak, Cold War Civil Rights, 2000"}
   - {id: plessy, tipo: primaria, citazione: "Corte Suprema degli Stati Uniti, Plessy v. Ferguson, 1896"}
-  - {id: eji, tipo: secondaria, citazione: "Equal Justice Initiative, Lynching in America, terza edizione, 2017", nota: "Conta 4.084 linciaggi in dodici Stati del Sud."}
+  - {id: eji, tipo: secondaria, citazione: "Equal Justice Initiative, Lynching in America, terza edizione, 2017", nota: "Associazione americana per i diritti civili. Conta 4.084 linciaggi in dodici Stati del Sud."}
+  - {id: tolnay, tipo: secondaria, citazione: "S. E. Tolnay, E. M. Beck, A Festival of Violence, 1995", nota: "Inventario universitario, verificato caso per caso sui giornali dell’epoca."}

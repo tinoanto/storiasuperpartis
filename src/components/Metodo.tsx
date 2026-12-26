@@ -40,6 +40,7 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
           <ul className="voci">
             <li>Nessuna fonte è neutrale per natura. Contano di più i documenti nati prima della disputa, quelli con cui i responsabili si accusano da soli e gli studi indipendenti che arrivano allo stesso risultato con metodi diversi.</li>
             <li>Un’istituzione legata a una parte può dire il vero, ma da sola non basta: va confrontata con altre.</li>
+            <li>Quando una fonte è di parte, o viene da uno Stato, un’associazione o un protagonista coinvolto, la nota accanto lo dice. Le note indicano da dove parla chi scrive, non che abbia torto.</li>
             <li>Quello che è provato e quello che è stimato vanno distinti. Una cifra incerta non rende incerto il fatto.</li>
             <li>Un fatto e l’uso politico che se ne fa sono due domande diverse. Smascherare il secondo non cancella il primo.</li>
           </ul>

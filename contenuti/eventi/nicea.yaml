@@ -86,9 +86,9 @@ collegati:
   - {id: riforma, nota: "Dodici secoli dopo, un altro imperatore e un’altra divisione."}
 fonti:
   - {id: credo, tipo: primaria, citazione: "Credo e canoni del concilio di Nicea, 325"}
-  - {id: ario, tipo: primaria, citazione: "Ario, lettera a Eusebio di Nicomedia, 318-321 circa"}
-  - {id: eusebio, tipo: primaria, citazione: "Eusebio di Cesarea, Vita di Costantino, 339 circa, con lettere dell’imperatore"}
-  - {id: atanasio, tipo: primaria, citazione: "Atanasio, Sui decreti di Nicea, metà del IV secolo"}
+  - {id: ario, tipo: primaria, citazione: "Ario, lettera a Eusebio di Nicomedia, 318-321 circa", nota: "Voce della parte poi condannata, conservata in opere di autori successivi."}
+  - {id: eusebio, tipo: primaria, citazione: "Eusebio di Cesarea, Vita di Costantino, 339 circa, con lettere dell’imperatore", nota: "Vescovo e ammiratore dell’imperatore."}
+  - {id: atanasio, tipo: primaria, citazione: "Atanasio, Sui decreti di Nicea, metà del IV secolo", nota: "Protagonista di una delle parti."}
   - {id: hanson, tipo: secondaria, citazione: "R. P. C. Hanson, The Search for the Christian Doctrine of God, 1988"}
   - {id: ayres, tipo: secondaria, citazione: "L. Ayres, Nicaea and Its Legacy, 2004"}
   - {id: drake, tipo: secondaria, citazione: "H. A. Drake, Constantine and the Bishops, 2000"}

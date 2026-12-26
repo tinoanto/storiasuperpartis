@@ -89,8 +89,8 @@ collegati:
 fonti:
   - {id: laramie, tipo: primaria, citazione: "Trattato di Fort Laramie, 1868"}
   - {id: legno, tipo: primaria, citazione: "Wooden Leg, in T. B. Marquis, A Warrior Who Fought Custer, 1931", nota: "Testimonianza cheyenne raccolta decenni dopo, soprattutto nella lingua dei segni delle Pianure."}
-  - {id: inchiesta, tipo: primaria, citazione: "Reno Court of Inquiry, atti, 1879"}
-  - {id: corte, tipo: primaria, citazione: "Corte Suprema degli Stati Uniti, United States v. Sioux Nation of Indians, 1980"}
+  - {id: inchiesta, tipo: primaria, citazione: "Reno Court of Inquiry, atti, 1879", nota: "Inchiesta dell’esercito su un proprio ufficiale."}
+  - {id: corte, tipo: primaria, citazione: "Corte Suprema degli Stati Uniti, United States v. Sioux Nation of Indians, 1980", nota: "Il tribunale più alto degli Stati Uniti dà torto agli Stati Uniti."}
   - {id: utley, tipo: secondaria, citazione: "R. M. Utley, The Lance and the Shield. The Life and Times of Sitting Bull, 1993"}
   - {id: ostler, tipo: secondaria, citazione: "J. Ostler, The Plains Sioux and U.S. Colonialism from Lewis and Clark to Wounded Knee, 2004"}
   - {id: fox, tipo: secondaria, citazione: "R. A. Fox, Archaeology, History, and Custer’s Last Battle, 1993"}

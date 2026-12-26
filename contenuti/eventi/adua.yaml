@@ -92,8 +92,8 @@ fonti:
   - {id: proclama, tipo: primaria, citazione: "Menelik II, proclama di mobilitazione, settembre 1895", nota: "Proclama attestato da studi etiopi; il testo circola in versioni e traduzioni diverse, qui non confrontate."}
   - {id: baratieri, tipo: primaria, citazione: "O. Baratieri, Memorie d’Africa (1892-1896), 1898", nota: "Scritto per difendersi dalle accuse."}
   - {id: addis, tipo: primaria, citazione: "Trattato di Addis Abeba, ottobre 1896", nota: "Le opere consultate riportano il 23 o il 26 ottobre."}
-  - {id: jonas, tipo: secondaria, citazione: "R. Jonas, The Battle of Adwa. African Victory in the Age of Empire, 2011"}
+  - {id: jonas, tipo: secondaria, citazione: "R. Jonas, The Battle of Adwa. African Victory in the Age of Empire, 2011", nota: "Storico americano."}
   - {id: giglio, tipo: secondaria, citazione: "C. Giglio, «Article 17 of the Treaty of Uccialli», Journal of African History 6, 1965"}
-  - {id: labanca, tipo: secondaria, citazione: "N. Labanca, In marcia verso Adua, 1993"}
+  - {id: labanca, tipo: secondaria, citazione: "N. Labanca, In marcia verso Adua, 1993", nota: "Storico italiano."}
   - {id: delboca, tipo: secondaria, citazione: "A. Del Boca, Gli italiani in Africa orientale, 1976-1984"}
-  - {id: bahru, tipo: secondaria, citazione: "Bahru Zewde, A History of Modern Ethiopia, 1991"}
+  - {id: bahru, tipo: secondaria, citazione: "Bahru Zewde, A History of Modern Ethiopia, 1991", nota: "Storico etiope."}

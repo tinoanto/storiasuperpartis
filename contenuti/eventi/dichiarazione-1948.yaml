@@ -93,7 +93,7 @@ collegati:
 fonti:
   - {id: testo, tipo: primaria, citazione: "Dichiarazione universale dei diritti umani, risoluzione 217 A (III), 10 dicembre 1948"}
   - {id: voto, tipo: primaria, citazione: "Assemblea generale dell’ONU, verbali e voto della terza sessione, dicembre 1948"}
-  - {id: naacp, tipo: primaria, citazione: "NAACP, An Appeal to the World, a cura di W. E. B. Du Bois, 1947"}
+  - {id: naacp, tipo: primaria, citazione: "NAACP, An Appeal to the World, a cura di W. E. B. Du Bois, 1947", nota: "Associazione degli afroamericani, che denuncia il proprio Stato."}
   - {id: antropologi, tipo: primaria, citazione: "American Anthropological Association, Statement on Human Rights, 1947"}
   - {id: glendon, tipo: secondaria, citazione: "M. A. Glendon, Verso un mondo nuovo, ed. or. 2001"}
   - {id: morsink, tipo: secondaria, citazione: "J. Morsink, The Universal Declaration of Human Rights, 1999"}

@@ -14,10 +14,10 @@ temi: [guerre, colonialismo, diritti]
 inBreve: "Nel giugno 1967 Israele conquista Cisgiordania, Gerusalemme Est e Gaza. Vincere una guerra non rende proprie le terre altrui: l’ONU lo ribadisce quello stesso anno. Ma il controllo militare, presentato come temporaneo, dura da quasi sessant’anni. Intanto centinaia di migliaia di israeliani si insediano nei territori. Hamas nasce solo nel 1987, vent’anni dopo l’inizio."
 antefatti:
   - {quando: "1917-1947", testo: "La Palestina, a grande maggioranza araba, è promessa da Londra a un altro popolo senza consultare chi la abita.", fonti: [khalidi], evento: mandato-palestina}
-  - {quando: "1948-1949", testo: "Circa 700.000 palestinesi diventano profughi. Molti finiscono a Gaza, sotto controllo egiziano: circa due terzi degli abitanti di oggi discendono da loro o da altri profughi.", fonti: [morris, pcbs], evento: palestina-1948}
+  - {quando: "1948-1949", testo: "Circa 700.000 palestinesi diventano profughi. Molti finiscono a Gaza, sotto controllo egiziano: circa due terzi degli abitanti di oggi discendono da loro o da altri profughi.", fonti: [morris, pcbs, unrwa], evento: palestina-1948}
   - {quando: "1956-1957", testo: "Israele occupa Gaza per alcuni mesi durante la crisi di Suez. L’agenzia dell’ONU per i profughi riferì di 275 uccisi a Khan Yunis e 111 a Rafah. Israele parlò di resistenza armata. Prima c’erano state incursioni armate da Gaza e rappresaglie israeliane.", fonti: [unrwa1956, filiu]}
 fatti:
-  - {testo: "Il 5 giugno 1967 Israele attaccò per primo l’Egitto, che aveva chiuso gli stretti di Tiran e schierato truppe nel Sinai. Parlò di difesa preventiva; diversi storici lo contestano. In pochi giorni occupò anche Cisgiordania e Gaza, fino ad allora sotto Giordania ed Egitto. Tra 200.000 e oltre 300.000 palestinesi furono sfollati.", fonti: [laron, morris, pcbs]}
+  - {testo: "Il 5 giugno 1967 Israele attaccò per primo l’Egitto, che aveva chiuso gli stretti di Tiran e schierato truppe nel Sinai. Parlò di difesa preventiva; diversi storici lo contestano. In pochi giorni occupò anche Cisgiordania e Gaza, fino ad allora sotto Giordania ed Egitto. Gli sfollati palestinesi furono tra 200.000, la stima israeliana più bassa, e oltre 300.000, secondo altri studi.", fonti: [laron, morris, sfollati]}
   - {testo: "Il 22 novembre 1967 il Consiglio di sicurezza dichiarò inammissibile acquisire territori con la guerra. La Corte dell’Aia ha aggiunto nel 2024 che neppure le esigenze di sicurezza possono prevalere su quel divieto.", fonti: [onu242, cig]}
   - {testo: "Circa il 60% della Cisgiordania, l’area C, resta sotto pieno controllo israeliano, con gran parte di terra, acqua e cave. La Banca mondiale ha stimato in 3,4 miliardi di dollari l’anno ciò che l’economia palestinese potrebbe guadagnarne senza restrizioni.", fonti: [bancamondiale]}
   - {testo: "Nel settembre 1967 Theodor Meron, consulente giuridico del ministero degli Esteri israeliano, avvertì il governo: gli insediamenti civili nei territori occupati violavano la Quarta Convenzione di Ginevra. Il governo procedette comunque.", fonti: [meron, gorenberg]}
@@ -117,25 +117,27 @@ fonti:
   - {id: protocollo, tipo: primaria, citazione: "Primo Protocollo aggiuntivo alle Convenzioni di Ginevra, 1977, articoli 1 e 51"}
   - {id: bancamondiale, tipo: secondaria, citazione: "Banca mondiale, West Bank and Gaza. Area C and the Future of the Palestinian Economy, 2013", nota: "È un guadagno potenziale stimato, non una perdita misurata."}
   - {id: laron, tipo: secondaria, citazione: "G. Laron, The Six-Day War. The Breaking of the Middle East, 2017"}
-  - {id: meron, tipo: primaria, citazione: "T. Meron, parere al ministero degli Esteri di Israele sugli insediamenti, 18 settembre 1967"}
+  - {id: meron, tipo: primaria, citazione: "T. Meron, parere al ministero degli Esteri di Israele sugli insediamenti, 18 settembre 1967", nota: "Consulente giuridico del governo israeliano: scrisse al proprio ministero che gli insediamenti civili violavano la Convenzione di Ginevra."}
   - {id: karp, tipo: primaria, citazione: "Ministero della Giustizia di Israele, rapporto Karp sulle violenze contro i palestinesi in Cisgiordania, 1982, pubblicato nel 1984", nota: "Le organizzazioni dei coloni lo definirono falso; il procuratore generale lo difese."}
-  - {id: unrwa1956, tipo: primaria, citazione: "UNRWA, rapporto speciale del direttore all’Assemblea generale dell’ONU, dicembre 1956"}
-  - {id: gush, tipo: primaria, citazione: "Gush Emunim, manifesti e scritti del movimento, anni Settanta"}
+  - {id: unrwa1956, tipo: primaria, citazione: "UNRWA, rapporto speciale del direttore all’Assemblea generale dell’ONU, dicembre 1956", nota: "Agenzia dell’ONU presente sul posto; riporta anche la versione israeliana."}
+  - {id: gush, tipo: primaria, citazione: "Gush Emunim, manifesti e scritti del movimento, anni Settanta", nota: "Scritti del movimento dei coloni."}
   - {id: carta, tipo: primaria, citazione: "Hamas, Statuto, 1988, e Documento di principi, 2017", nota: "Lo Statuto contiene passi apertamente antisemiti; il documento del 2017 cambia linguaggio, senza riconoscere Israele."}
-  - {id: shehadeh, tipo: primaria, citazione: "R. Shehadeh, Il pallido Dio delle colline, ed. or. 2007"}
-  - {id: gatekeepers, tipo: primaria, citazione: "Interviste a sei ex capi dello Shin Bet, in D. Moreh, The Gatekeepers, 2012"}
-  - {id: posizione, tipo: primaria, citazione: "Ministero degli Esteri di Israele, documenti sulla posizione giuridica riguardo a insediamenti e Gaza"}
+  - {id: shehadeh, tipo: primaria, citazione: "R. Shehadeh, Il pallido Dio delle colline, ed. or. 2007", nota: "Avvocato e scrittore palestinese."}
+  - {id: gatekeepers, tipo: primaria, citazione: "Interviste a sei ex capi dello Shin Bet, in D. Moreh, The Gatekeepers, 2012", nota: "Parlano, spesso in modo critico, dell’operato proprio e del proprio Stato."}
+  - {id: posizione, tipo: primaria, citazione: "Ministero degli Esteri di Israele, documenti sulla posizione giuridica riguardo a insediamenti e Gaza", nota: "Documento di una parte."}
   - {id: cig, tipo: primaria, citazione: "Corte internazionale di giustizia, parere consultivo sui territori palestinesi occupati, 19 luglio 2024", nota: "È un parere, non una sentenza vincolante tra Stati."}
   - {id: annuario, tipo: primaria, citazione: "Statistical Yearbook of Jerusalem, dati sulla popolazione degli insediamenti, 1972-2005"}
   - {id: ocha, tipo: primaria, citazione: "ONU, OCHA, Data on casualties, dal 2008"}
-  - {id: pcbs, tipo: primaria, citazione: "Ufficio centrale di statistica palestinese, dati sui profughi, 2024-2025"}
-  - {id: btselem, tipo: secondaria, citazione: "B’Tselem, dati sulle vittime, 1987-2009"}
-  - {id: peacenow, tipo: secondaria, citazione: "Peace Now, dati sugli insediamenti, 2024"}
-  - {id: yeshdin, tipo: secondaria, citazione: "Yesh Din, dati sulle indagini per violenze di civili israeliani in Cisgiordania, 2005-2023"}
-  - {id: hrw2021, tipo: secondaria, citazione: "Human Rights Watch, A Threshold Crossed, 2021"}
-  - {id: qatar, tipo: secondaria, citazione: "Jerusalem Post e Times of Israel, sulle parole di Netanyahu riguardo ai fondi del Qatar a Gaza, marzo 2019"}
+  - {id: pcbs, tipo: primaria, citazione: "Ufficio centrale di statistica palestinese, dati sui profughi, 2024-2025", nota: "Istituto pubblico di una parte."}
+  - {id: btselem, tipo: secondaria, citazione: "B’Tselem, dati sulle vittime, 1987-2009", nota: "Organizzazione israeliana per i diritti umani."}
+  - {id: peacenow, tipo: secondaria, citazione: "Peace Now, dati sugli insediamenti, 2024", nota: "Organizzazione israeliana contraria agli insediamenti; parte da dati ufficiali israeliani."}
+  - {id: yeshdin, tipo: secondaria, citazione: "Yesh Din, dati sulle indagini per violenze di civili israeliani in Cisgiordania, 2005-2023", nota: "Organizzazione israeliana per i diritti umani."}
+  - {id: hrw2021, tipo: secondaria, citazione: "Human Rights Watch, A Threshold Crossed, 2021", nota: "Organizzazione internazionale non governativa. Israele ne respinge le conclusioni."}
+  - {id: qatar, tipo: secondaria, citazione: "Jerusalem Post e Times of Israel, sulle parole di Netanyahu riguardo ai fondi del Qatar a Gaza, marzo 2019", nota: "Giornali israeliani."}
   - {id: gorenberg, tipo: secondaria, citazione: "G. Gorenberg, The Accidental Empire, 2006"}
-  - {id: shlaim, tipo: secondaria, citazione: "A. Shlaim, Il muro di ferro, ed. or. 2000"}
-  - {id: khalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020"}
+  - {id: shlaim, tipo: secondaria, citazione: "A. Shlaim, Il muro di ferro, ed. or. 2000", nota: "Storico israeliano-britannico, critico verso la politica israeliana."}
+  - {id: khalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020", nota: "Storico palestinese-americano."}
   - {id: filiu, tipo: secondaria, citazione: "J.-P. Filiu, Gaza. A History, 2014"}
-  - {id: morris, tipo: secondaria, citazione: "B. Morris, Vittime. Storia del conflitto arabo-sionista, ed. or. 1999"}
+  - {id: morris, tipo: secondaria, citazione: "B. Morris, Vittime. Storia del conflitto arabo-sionista, ed. or. 1999", nota: "Storico israeliano."}
+  - {id: unrwa, tipo: primaria, citazione: "UNRWA, dati sulla popolazione, 2009", nota: "Agenzia dell’ONU per i profughi palestinesi. Per il 2007 indica il 67,9% degli abitanti di Gaza."}
+  - {id: sfollati, tipo: secondaria, citazione: "«Demographic Consequences of the Occupation», MERIP, 1983", nota: "Rivista critica verso la politica americana e israeliana. Stima 325.000 sfollati diretti; le fonti ufficiali israeliane indicavano 200.000-250.000."}

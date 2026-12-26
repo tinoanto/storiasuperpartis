@@ -104,8 +104,8 @@ collegati:
 fonti:
   - {id: afonso, tipo: primaria, citazione: "Afonso I del Congo, lettere a Giovanni III di Portogallo, 1526"}
   - {id: equiano, tipo: primaria, citazione: "O. Equiano, The Interesting Narrative, 1789"}
-  - {id: snelgrave, tipo: primaria, citazione: "W. Snelgrave, A New Account of Some Parts of Guinea, 1734"}
-  - {id: voyages, tipo: secondaria, citazione: "SlaveVoyages, Trans-Atlantic Slave Trade Database, stime"}
+  - {id: snelgrave, tipo: primaria, citazione: "W. Snelgrave, A New Account of Some Parts of Guinea, 1734", nota: "Capitano negriero, difende il commercio."}
+  - {id: voyages, tipo: secondaria, citazione: "SlaveVoyages, Trans-Atlantic Slave Trade Database, stime", nota: "Banca dati universitaria internazionale, costruita sui registri di viaggio."}
   - {id: eltis, tipo: secondaria, citazione: "D. Eltis, D. Richardson, Atlas of the Transatlantic Slave Trade, 2010"}
   - {id: thornton, tipo: secondaria, citazione: "J. Thornton, Africa and Africans in the Making of the Atlantic World, 1992"}
   - {id: rediker, tipo: secondaria, citazione: "M. Rediker, La nave negriera, ed. or. 2007"}

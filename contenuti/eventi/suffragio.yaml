@@ -102,6 +102,6 @@ fonti:
   - {id: legge, tipo: primaria, citazione: "Electoral Act, Nuova Zelanda, 19 settembre 1893"}
   - {id: grimshaw, tipo: secondaria, citazione: "P. Grimshaw, Women’s Suffrage in New Zealand, 1972"}
   - {id: rei, tipo: secondaria, citazione: "T. Rei, Māori Women and the Vote, 1993"}
-  - {id: nzhistory, tipo: secondaria, citazione: "NZHistory, Women and the Vote, ministero della Cultura della Nuova Zelanda"}
+  - {id: nzhistory, tipo: secondaria, citazione: "NZHistory, Women and the Vote, ministero della Cultura della Nuova Zelanda", nota: "Sito dello Stato neozelandese."}
   - {id: adams, tipo: secondaria, citazione: "J. Adams, Women and the Vote. A World History, 2014"}
-  - {id: teara, tipo: secondaria, citazione: "R. Boast, «Te tango whenua. Māori land alienation», Te Ara, enciclopedia della Nuova Zelanda"}
+  - {id: teara, tipo: secondaria, citazione: "R. Boast, «Te tango whenua. Māori land alienation», Te Ara, enciclopedia della Nuova Zelanda", nota: "Enciclopedia pubblica dello Stato neozelandese, che qui ne documenta i torti."}

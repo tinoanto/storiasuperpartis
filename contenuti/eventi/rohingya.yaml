@@ -99,11 +99,11 @@ collegati:
   - {id: gaza, nota: "La stessa Convenzione e la stessa Corte. I due casi restano distinti."}
   - {id: srebrenica, nota: "Allora la Corte condannò uno Stato per non aver prevenuto, qui per aver commesso."}
 fonti:
-  - {id: suukyi, tipo: primaria, citazione: "Aung San Suu Kyi, intervento alla Corte internazionale di giustizia, 11 dicembre 2019"}
-  - {id: ffm, tipo: primaria, citazione: "Missione d’inchiesta dell’ONU sul Myanmar, rapporto, 2018"}
+  - {id: suukyi, tipo: primaria, citazione: "Aung San Suu Kyi, intervento alla Corte internazionale di giustizia, 11 dicembre 2019", nota: "Difesa di una parte."}
+  - {id: ffm, tipo: primaria, citazione: "Missione d’inchiesta dell’ONU sul Myanmar, rapporto, 2018", nota: "Il Myanmar le negò l’accesso; lavorò su testimonianze e immagini satellitari."}
   - {id: cig, tipo: primaria, citazione: "Corte internazionale di giustizia, Gambia c. Myanmar, sentenza del 19 novembre 2026"}
-  - {id: msf, tipo: primaria, citazione: "Medici Senza Frontiere, indagini sulla mortalità nei campi del Bangladesh, dicembre 2017"}
-  - {id: amnesty, tipo: secondaria, citazione: "Amnesty International, indagine sulle uccisioni di indù da parte dell’ARSA, maggio 2018"}
+  - {id: msf, tipo: primaria, citazione: "Medici Senza Frontiere, indagini sulla mortalità nei campi del Bangladesh, dicembre 2017", nota: "Organizzazione medica presente nei campi; stima da indagini a campione."}
+  - {id: amnesty, tipo: secondaria, citazione: "Amnesty International, indagine sulle uccisioni di indù da parte dell’ARSA, maggio 2018", nota: "Organizzazione internazionale non governativa."}
   - {id: ibrahim, tipo: secondaria, citazione: "A. Ibrahim, The Rohingyas. Inside Myanmar’s Hidden Genocide, 2016"}
   - {id: wade, tipo: secondaria, citazione: "F. Wade, Myanmar’s Enemy Within, 2017"}
   - {id: commenti, tipo: secondaria, citazione: "Just Security e Lawfare, analisi della sentenza Gambia c. Myanmar, 2026"}

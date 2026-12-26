@@ -97,11 +97,11 @@ collegati:
   - {id: ruanda, nota: "Un anno prima, un’altra protezione dell’ONU venuta meno."}
   - {id: gaza, nota: "Un altro caso in cui si discute di intento e di prevenzione mancata."}
 fonti:
-  - {id: direttiva, tipo: primaria, citazione: "Comando supremo serbo-bosniaco, Direttiva 7, marzo 1995"}
-  - {id: mladic, tipo: primaria, citazione: "R. Mladić, dichiarazione filmata a Srebrenica, 11 luglio 1995"}
-  - {id: nuhanovic, tipo: primaria, citazione: "H. Nuhanović, Under the UN Flag, 2007"}
-  - {id: onu1999, tipo: primaria, citazione: "K. Annan, rapporto del Segretario generale dell’ONU sulla caduta di Srebrenica, 15 novembre 1999"}
-  - {id: krstic, tipo: primaria, citazione: "Tribunale per l’ex Jugoslavia, caso Krstić, sentenze del 2001 e del 2004"}
+  - {id: direttiva, tipo: primaria, citazione: "Comando supremo serbo-bosniaco, Direttiva 7, marzo 1995", nota: "Ordine di una parte, che la accusa."}
+  - {id: mladic, tipo: primaria, citazione: "R. Mladić, dichiarazione filmata a Srebrenica, 11 luglio 1995", nota: "Parole del comandante responsabile."}
+  - {id: nuhanovic, tipo: primaria, citazione: "H. Nuhanović, Under the UN Flag, 2007", nota: "Interprete dell’ONU, perse la famiglia nel massacro."}
+  - {id: onu1999, tipo: primaria, citazione: "K. Annan, rapporto del Segretario generale dell’ONU sulla caduta di Srebrenica, 15 novembre 1999", nota: "L’ONU esamina i propri errori."}
+  - {id: krstic, tipo: primaria, citazione: "Tribunale per l’ex Jugoslavia, caso Krstić, sentenze del 2001 e del 2004", nota: "Tribunale creato dall’ONU; le sentenze poggiano anche su esumazioni e intercettazioni."}
   - {id: cig, tipo: primaria, citazione: "Corte internazionale di giustizia, Bosnia ed Erzegovina c. Serbia e Montenegro, 26 febbraio 2007"}
   - {id: irmct, tipo: secondaria, citazione: "Meccanismo residuale per i tribunali penali internazionali, Srebrenica 1995, dossier"}
-  - {id: niod, tipo: secondaria, citazione: "NIOD, Srebrenica. Rapporto dell’istituto olandese per la documentazione di guerra, 2002"}
+  - {id: niod, tipo: secondaria, citazione: "NIOD, Srebrenica. Rapporto dell’istituto olandese per la documentazione di guerra, 2002", nota: "Incaricato dal governo dei Paesi Bassi, i cui soldati erano a Srebrenica."}

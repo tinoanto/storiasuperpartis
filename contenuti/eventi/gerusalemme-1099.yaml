@@ -100,11 +100,11 @@ collegati:
   - {id: tenochtitlan, nota: "Un’altra conquista raccontata dai vincitori come volontà di Dio."}
   - {id: palestina-1948, nota: "La stessa città, contesa da altri popoli e con altre ragioni."}
 fonti:
-  - {id: gesta, tipo: primaria, citazione: "Gesta Francorum, cronaca anonima, circa 1100"}
-  - {id: raimondo, tipo: primaria, citazione: "Raimondo di Aguilers, Historia Francorum, inizi del XII secolo"}
-  - {id: geniza, tipo: primaria, citazione: "Lettera degli anziani caraiti di Ascalona, estate 1100, Geniza del Cairo"}
-  - {id: sulami, tipo: primaria, citazione: "Al-Sulami, Kitab al-Jihad, circa 1105"}
-  - {id: ibnathir, tipo: primaria, citazione: "Ibn al-Athir, al-Kamil fi al-tarikh, inizi del XIII secolo"}
+  - {id: gesta, tipo: primaria, citazione: "Gesta Francorum, cronaca anonima, circa 1100", nota: "Cronaca di un partecipante alla crociata."}
+  - {id: raimondo, tipo: primaria, citazione: "Raimondo di Aguilers, Historia Francorum, inizi del XII secolo", nota: "Cappellano dei crociati."}
+  - {id: geniza, tipo: primaria, citazione: "Lettera degli anziani caraiti di Ascalona, estate 1100, Geniza del Cairo", nota: "Voce della comunità ebraica colpita."}
+  - {id: sulami, tipo: primaria, citazione: "Al-Sulami, Kitab al-Jihad, circa 1105", nota: "Giurista di Damasco che invita alla resistenza."}
+  - {id: ibnathir, tipo: primaria, citazione: "Ibn al-Athir, al-Kamil fi al-tarikh, inizi del XIII secolo", nota: "Scritta oltre un secolo dopo."}
   - {id: kedar, tipo: secondaria, citazione: "B. Z. Kedar, «The Jerusalem Massacre of July 1099 in the Western Historiography of the Crusades», Crusades 3, 2004"}
   - {id: hirschler, tipo: secondaria, citazione: "K. Hirschler, «The Jerusalem Conquest of 492/1099 in the Medieval Arabic Historiography of the Crusades», Crusades 13, 2014"}
   - {id: asbridge, tipo: secondaria, citazione: "T. Asbridge, The First Crusade. A New History, 2004"}

@@ -98,7 +98,7 @@ collegati:
 fonti:
   - {id: galle, tipo: primaria, citazione: "Stele trilingue di Galle, 1409, Museo nazionale di Colombo"}
   - {id: changle, tipo: primaria, citazione: "Iscrizione di Changle, 1431"}
-  - {id: mahuan, tipo: primaria, citazione: "Ma Huan, Yingya shenglan, metà del XV secolo"}
-  - {id: shilu, tipo: primaria, citazione: "Ming shilu, annali dei regni di Yongle e Xuande"}
+  - {id: mahuan, tipo: primaria, citazione: "Ma Huan, Yingya shenglan, metà del XV secolo", nota: "Interprete della flotta."}
+  - {id: shilu, tipo: primaria, citazione: "Ming shilu, annali dei regni di Yongle e Xuande", nota: "Annali ufficiali della corte Ming."}
   - {id: dreyer, tipo: secondaria, citazione: "E. L. Dreyer, Zheng He. China and the Oceans in the Early Ming Dynasty, 2007"}
   - {id: wade, tipo: secondaria, citazione: "G. Wade, «The Zheng He Voyages: A Reassessment», 2005"}

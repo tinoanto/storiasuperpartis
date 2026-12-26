@@ -94,6 +94,6 @@ fonti:
   - {id: kindi, tipo: primaria, citazione: "Al-Kindi, Sulla filosofia prima, IX secolo"}
   - {id: khwarizmi, tipo: primaria, citazione: "Al-Khwarizmi, trattato di algebra, 820 circa"}
   - {id: nadim, tipo: primaria, citazione: "Ibn al-Nadim, Fihrist (Catalogo), 987"}
-  - {id: hanbal, tipo: primaria, citazione: "Racconti sulla prigionia di Ahmad ibn Hanbal, tramandati dai discepoli, IX secolo"}
+  - {id: hanbal, tipo: primaria, citazione: "Racconti sulla prigionia di Ahmad ibn Hanbal, tramandati dai discepoli, IX secolo", nota: "Racconti di seguaci."}
   - {id: gutas, tipo: secondaria, citazione: "D. Gutas, Greek Thought, Arabic Culture, 1998"}
   - {id: saliba, tipo: secondaria, citazione: "G. Saliba, Islamic Science and the Making of the European Renaissance, 2007"}

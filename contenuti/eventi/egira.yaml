@@ -92,7 +92,7 @@ collegati:
 fonti:
   - {id: corano, tipo: primaria, citazione: "Corano, in particolare sure 8, 9, 33 e 59"}
   - {id: patto, tipo: primaria, citazione: "Costituzione di Medina, tramandata da Ibn Ishaq e Abu ‘Ubayd"}
-  - {id: ibnishaq, tipo: primaria, citazione: "Ibn Ishaq, Vita del Profeta, VIII secolo, nella versione di Ibn Hisham"}
+  - {id: ibnishaq, tipo: primaria, citazione: "Ibn Ishaq, Vita del Profeta, VIII secolo, nella versione di Ibn Hisham", nota: "Scritta oltre un secolo dopo i fatti, dentro la tradizione islamica. Mancano racconti contemporanei delle altre parti."}
   - {id: doctrina, tipo: primaria, citazione: "Doctrina Jacobi, ambientata nel 634", nota: "Alcuni studiosi la datano a decenni più tardi."}
   - {id: watt, tipo: secondaria, citazione: "W. M. Watt, Muhammad at Medina, 1956"}
   - {id: donner, tipo: secondaria, citazione: "F. M. Donner, Maometto e le origini dell’Islam, ed. or. 2010"}

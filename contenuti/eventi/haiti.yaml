@@ -87,7 +87,7 @@ conseguenze:
   breve:
     - {testo: "Fine della schiavitù ad Haiti e isolamento diplomatico del nuovo Stato.", fonti: [dubois]}
   lungo:
-    - {testo: "Nel 1825 la Francia pretese 150 milioni di franchi in cambio del riconoscimento, poi ridotti nel 1838. Il debito pesò a lungo sul Paese.", fonti: [ordinanza]}
+    - {testo: "Nel 1825 la Francia pretese 150 milioni di franchi in cambio del riconoscimento, ridotti a circa 90 nel 1838. Il debito pesò a lungo sul Paese.", fonti: [ordinanza, debito]}
     - {testo: "Ispirò schiavi e abolizionisti e spaventò le società schiaviste, che reagirono con il silenzio o la repressione.", fonti: [trouillot, dubois]}
 lettura:
   testo:
@@ -104,3 +104,4 @@ fonti:
   - {id: dubois, tipo: secondaria, citazione: "L. Dubois, Avengers of the New World, 2004"}
   - {id: james, tipo: secondaria, citazione: "C. L. R. James, The Black Jacobins, 1938"}
   - {id: trouillot, tipo: secondaria, citazione: "M.-R. Trouillot, Silencing the Past, 1995"}
+  - {id: debito, tipo: secondaria, citazione: "K. Oosterlinck, U. Panizza, M. Weidemaier, M. Gulati, studio sul debito d’indipendenza di Haiti, 2021", nota: "Economisti e giuristi. Secondo il New York Times, Haiti versò in tutto circa 112 milioni di franchi."}

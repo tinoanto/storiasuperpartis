@@ -96,7 +96,7 @@ collegati:
   - {id: galileo, nota: "Lo scontro con i protestanti rese Roma più rigida sull’interpretazione della Bibbia."}
 fonti:
   - {id: tesi, tipo: primaria, citazione: "M. Lutero, 95 tesi e lettera ad Alberto di Magonza, 31 ottobre 1517"}
-  - {id: contadini, tipo: primaria, citazione: "M. Lutero, Contro le bande brigantesche e assassine dei contadini, 1525"}
+  - {id: contadini, tipo: primaria, citazione: "M. Lutero, Contro le bande brigantesche e assassine dei contadini, 1525", nota: "Lutero prende posizione contro i contadini."}
   - {id: ebrei, tipo: primaria, citazione: "M. Lutero, Degli ebrei e delle loro menzogne, 1543", nota: "Le Chiese luterane lo hanno ripudiato nel Novecento. Fu usato dalla propaganda nazista."}
   - {id: carlo, tipo: primaria, citazione: "Carlo V, dichiarazione alla dieta di Worms, 19 aprile 1521"}
   - {id: articoli, tipo: primaria, citazione: "Dodici articoli dei contadini di Svevia, 1525"}

@@ -85,7 +85,7 @@ conseguenze:
     - {testo: "Passaggio al Belgio nel 1908. Gli abusi peggiori diminuirono, il lavoro obbligatorio continuò in altre forme.", fonti: [vansina]}
   lungo:
     - {testo: "Una delle prime campagne internazionali per i diritti umani.", fonti: [hochschild]}
-    - {testo: "In Belgio la memoria del re è ancora discussa; molte statue sono state contestate dal 2020.", fonti: [hochschild]}
+    - {testo: "In Belgio la memoria del re è ancora discussa; molte statue sono state contestate dal 2020. Una commissione parlamentare ha lavorato fino al 2022, senza accordo sulle conclusioni.", fonti: [camera]}
 lettura:
   testo:
     - "Leopoldo non si vedeva come un mostro: si raccontava come un benefattore frainteso, e una parte dei belgi gli credette. I suoi critici britannici dicevano la verità sul Congo e meno volentieri sulle proprie colonie. Che un accusatore abbia interessi non rende falsa l’accusa; obbliga però a chiedersi che cosa tace."
@@ -98,9 +98,10 @@ collegati:
 fonti:
   - {id: berlino, tipo: primaria, citazione: "Atto generale della conferenza di Berlino, 26 febbraio 1885"}
   - {id: williams, tipo: primaria, citazione: "G. W. Williams, lettera aperta a Leopoldo II, 18 luglio 1890"}
-  - {id: casement, tipo: primaria, citazione: "R. Casement, rapporto sul Congo, pubblicato nel 1904"}
-  - {id: commissione, tipo: primaria, citazione: "Commissione d’inchiesta sullo Stato Libero del Congo, rapporto, 1905"}
+  - {id: casement, tipo: primaria, citazione: "R. Casement, rapporto sul Congo, pubblicato nel 1904", nota: "Console britannico: il suo governo aveva interessi nella regione."}
+  - {id: commissione, tipo: primaria, citazione: "Commissione d’inchiesta sullo Stato Libero del Congo, rapporto, 1905", nota: "Nominata da Leopoldo stesso, confermò gran parte delle accuse."}
   - {id: deposizioni, tipo: primaria, citazione: "Deposizioni di testimoni congolesi alla commissione, 1904-1905", nota: "Conservate negli archivi belgi, a lungo non consultabili."}
   - {id: verite, tipo: primaria, citazione: "La Vérité sur le Congo, periodico di propaganda dello Stato Libero, dal 1903"}
   - {id: hochschild, tipo: secondaria, citazione: "A. Hochschild, Gli spettri del Congo, ed. or. 1998"}
   - {id: vansina, tipo: secondaria, citazione: "J. Vansina, Being Colonized. The Kuba Experience in Rural Congo, 1880-1960, 2010"}
+  - {id: camera, tipo: primaria, citazione: "Camera dei rappresentanti del Belgio, commissione speciale sul passato coloniale, rapporto degli esperti, 2021", nota: "Istituzione dello Stato che fu potenza coloniale; ogni capitolo impegna chi lo ha scritto. Consultato attraverso la stampa e studi."}

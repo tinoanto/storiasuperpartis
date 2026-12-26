@@ -108,10 +108,10 @@ collegati:
   - {id: cambogia, nota: "Gli stessi anni e la stessa guerra fredda, con carnefici di segno politico opposto."}
 fonti:
   - {id: allende, tipo: primaria, citazione: "S. Allende, ultimo discorso a Radio Magallanes, 11 settembre 1973"}
-  - {id: bando, tipo: primaria, citazione: "Giunta militare, Bando n. 5, 11 settembre 1973"}
-  - {id: church, tipo: primaria, citazione: "Senato degli Stati Uniti, commissione Church, Covert Action in Chile 1963-1973, 1975"}
-  - {id: rettig, tipo: primaria, citazione: "Commissione nazionale per la verità e la riconciliazione (Rettig), rapporto, 1991"}
-  - {id: valech, tipo: primaria, citazione: "Commissione sulla prigionia politica e la tortura (Valech), rapporti, 2004 e 2011"}
-  - {id: kornbluh, tipo: secondaria, citazione: "P. Kornbluh, The Pinochet File, 2003"}
+  - {id: bando, tipo: primaria, citazione: "Giunta militare, Bando n. 5, 11 settembre 1973", nota: "Versione dei golpisti."}
+  - {id: church, tipo: primaria, citazione: "Senato degli Stati Uniti, commissione Church, Covert Action in Chile 1963-1973, 1975", nota: "Il Senato americano indaga su operazioni segrete americane."}
+  - {id: rettig, tipo: primaria, citazione: "Commissione nazionale per la verità e la riconciliazione (Rettig), rapporto, 1991", nota: "Commissione dello Stato cileno sui crimini dello Stato cileno."}
+  - {id: valech, tipo: primaria, citazione: "Commissione sulla prigionia politica e la tortura (Valech), rapporti, 2004 e 2011", nota: "Commissione dello Stato cileno sui crimini dello Stato cileno."}
+  - {id: kornbluh, tipo: secondaria, citazione: "P. Kornbluh, The Pinochet File, 2003", nota: "Basato su documenti americani desecretati."}
   - {id: harmer, tipo: secondaria, citazione: "T. Harmer, Allende’s Chile and the Inter-American Cold War, 2011"}
   - {id: stern, tipo: secondaria, citazione: "S. J. Stern, Remembering Pinochet’s Chile, 2004"}

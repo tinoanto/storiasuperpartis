@@ -15,7 +15,7 @@ antefatti:
   - {quando: "1929-1931", testo: "Lo Stato costringe i contadini nei kolchoz e i pastori kazaki a stabilirsi. Circa 1,8 milioni di persone definite kulaki sono deportate.", fonti: [wheatcroft, cameron]}
   - {quando: "1930", testo: "In tutta l’URSS i contadini protestano in massa, soprattutto in Ucraina. Per Stalin è la prova di un pericolo politico.", fonti: [applebaum, graziosi]}
 fatti:
-  - {testo: "In tutta l’URSS morirono di fame tra circa 5,7 e 8,7 milioni di persone. Per l’Ucraina uno studio demografico stima circa 3,9 milioni di morti.", fonti: [wheatcroft, demografi]}
+  - {testo: "In tutta l’URSS morirono di fame tra circa 5,7 e 8,7 milioni di persone. Per l’Ucraina le stime vanno da 2,6 a 5 milioni; lo studio demografico più dettagliato ne calcola circa 3,9.", fonti: [wheatcroft, demografi, ined]}
   - {testo: "In Kazakistan morirono circa un milione e mezzo di persone, in gran parte kazaki: più di un terzo di quel popolo.", fonti: [cameron]}
   - {testo: "Mentre la gente moriva lo Stato requisiva ed esportava grano. Nel gennaio 1933 fu vietato ai contadini di lasciare l’Ucraina e il Kuban.", fonti: [direttiva, applebaum]}
 potere:
@@ -25,7 +25,7 @@ potere:
   fonti: [stalin, direttiva, wheatcroft, applebaum]
 bilancio:
   vantaggio: "Lo Stato di Stalin, che spezzò i contadini, ebbe grano da esportare e piegò le resistenze nazionali."
-  danno: "I contadini dell’Ucraina, circa 3,9 milioni di morti, e in proporzione ancora di più i kazaki, che persero oltre un terzo del popolo."
+  danno: "I contadini dell’Ucraina, circa 3,9 milioni di morti secondo lo studio più dettagliato, e in proporzione ancora di più i kazaki, che persero oltre un terzo del popolo."
   prevale: "Il regime, che impose i kolchoz e il silenzio: per oltre mezzo secolo negò la carestia."
   fonti: [demografi, cameron, applebaum]
 prospettive:
@@ -98,13 +98,14 @@ collegati:
   - {id: armeni, nota: "Un altro dibattito sulla parola genocidio pesato dalla politica degli Stati."}
   - {id: cambogia, nota: "Un’altra rivoluzione che sacrificò i contadini in nome dei contadini."}
 fonti:
-  - {id: stalin, tipo: primaria, citazione: "I. Stalin, lettera a L. Kaganovič, 11 agosto 1932"}
-  - {id: direttiva, tipo: primaria, citazione: "Partito e governo sovietici, direttiva sul blocco degli spostamenti dei contadini, 22 gennaio 1933"}
+  - {id: stalin, tipo: primaria, citazione: "I. Stalin, lettera a L. Kaganovič, 11 agosto 1932", nota: "Documento interno del responsabile."}
+  - {id: direttiva, tipo: primaria, citazione: "Partito e governo sovietici, direttiva sul blocco degli spostamenti dei contadini, 22 gennaio 1933", nota: "Documento interno, non destinato al pubblico."}
   - {id: jones, tipo: primaria, citazione: "G. Jones, articoli sulla carestia, marzo-aprile 1933"}
-  - {id: gradenigo, tipo: primaria, citazione: "S. Gradenigo, rapporti consolari, in A. Graziosi (a cura di), Lettere da Kharkov, 1991"}
-  - {id: testimoni, tipo: primaria, citazione: "Commissione del Congresso degli Stati Uniti sulla carestia ucraina, testimonianze orali, 1988-1990"}
+  - {id: gradenigo, tipo: primaria, citazione: "S. Gradenigo, rapporti consolari, in A. Graziosi (a cura di), Lettere da Kharkov, 1991", nota: "Console italiano a Kharkiv: rapporti riservati di un governo fascista allora in buoni rapporti con Mosca."}
+  - {id: testimoni, tipo: primaria, citazione: "Commissione del Congresso degli Stati Uniti sulla carestia ucraina, testimonianze orali, 1988-1990", nota: "Raccolte da uno Stato avversario dell’URSS durante la guerra fredda; vanno incrociate con gli archivi sovietici."}
   - {id: demografi, tipo: secondaria, citazione: "O. Rudnytskyi et al., «Demography of a man-made human catastrophe», Canadian Studies in Population, 2015"}
   - {id: applebaum, tipo: secondaria, citazione: "A. Applebaum, La grande carestia, ed. or. 2017"}
   - {id: wheatcroft, tipo: secondaria, citazione: "R. W. Davies, S. G. Wheatcroft, The Years of Hunger, 2004"}
   - {id: cameron, tipo: secondaria, citazione: "S. Cameron, The Hungry Steppe, 2018"}
   - {id: graziosi, tipo: secondaria, citazione: "A. Graziosi, studi sulle carestie sovietiche e l’Holodomor, 2004-2009"}
+  - {id: ined, tipo: secondaria, citazione: "F. Meslé, J. Vallin, Mortalité et causes de décès en Ukraine au XXe siècle, INED, 2003", nota: "Istituto demografico francese: circa 2,6 milioni di morti in eccesso. Consultato attraverso altri studi."}

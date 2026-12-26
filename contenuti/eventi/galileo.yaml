@@ -88,8 +88,8 @@ fonti:
   - {id: cristina, tipo: primaria, citazione: "G. Galilei, lettera a Cristina di Lorena, 1615"}
   - {id: decreto, tipo: primaria, citazione: "Congregazione dell’Indice, decreto del 5 marzo 1616, e verbale del 26 febbraio 1616"}
   - {id: dialogo, tipo: primaria, citazione: "G. Galilei, Dialogo sopra i due massimi sistemi del mondo, 1632"}
-  - {id: sentenza, tipo: primaria, citazione: "Sant’Uffizio, sentenza e abiura, 22 giugno 1633"}
-  - {id: papa, tipo: primaria, citazione: "Giovanni Paolo II, discorso alla Pontificia Accademia delle Scienze, 31 ottobre 1992"}
+  - {id: sentenza, tipo: primaria, citazione: "Sant’Uffizio, sentenza e abiura, 22 giugno 1633", nota: "Documento del tribunale che lo condannò."}
+  - {id: papa, tipo: primaria, citazione: "Giovanni Paolo II, discorso alla Pontificia Accademia delle Scienze, 31 ottobre 1992", nota: "La Chiesa esamina il proprio operato."}
   - {id: finocchiaro, tipo: secondaria, citazione: "M. A. Finocchiaro, Retrying Galileo, 1633-1992, 2005"}
   - {id: heilbron, tipo: secondaria, citazione: "J. L. Heilbron, Galileo, 2010"}
   - {id: graney, tipo: secondaria, citazione: "C. M. Graney, Setting Aside All Authority, 2015"}

@@ -87,10 +87,10 @@ collegati:
   - {id: little-bighorn, nota: "Un’altra resistenza che vinse battaglie e perse la terra."}
 fonti:
   - {id: petizione, tipo: primaria, citazione: "Petizione degli aborigeni dell’isola Flinders alla regina Vittoria, 17 febbraio 1846"}
-  - {id: robinson, tipo: primaria, citazione: "G. A. Robinson, Friendly Mission. Diari 1829-1834, ed. N. J. B. Plomley, 1966"}
-  - {id: arthur, tipo: primaria, citazione: "G. Arthur, proclami e dispacci, 1824-1831"}
-  - {id: stampa, tipo: primaria, citazione: "Colonial Times, Hobart, articoli sulla guerra, 1826-1830"}
+  - {id: robinson, tipo: primaria, citazione: "G. A. Robinson, Friendly Mission. Diari 1829-1834, ed. N. J. B. Plomley, 1966", nota: "Funzionario coloniale incaricato di trasferire gli aborigeni."}
+  - {id: arthur, tipo: primaria, citazione: "G. Arthur, proclami e dispacci, 1824-1831", nota: "Governatore della colonia."}
+  - {id: stampa, tipo: primaria, citazione: "Colonial Times, Hobart, articoli sulla guerra, 1826-1830", nota: "Giornale dei coloni."}
   - {id: ryan, tipo: secondaria, citazione: "L. Ryan, Tasmanian Aborigines. A History since 1803, 2012"}
   - {id: clements, tipo: secondaria, citazione: "N. Clements, The Black War, 2014"}
   - {id: reynolds, tipo: secondaria, citazione: "H. Reynolds, An Indelible Stain?, 2001"}
-  - {id: windschuttle, tipo: secondaria, citazione: "K. Windschuttle, The Fabrication of Aboriginal History, 2002"}
+  - {id: windschuttle, tipo: secondaria, citazione: "K. Windschuttle, The Fabrication of Aboriginal History, 2002", nota: "Riduce molto il numero dei morti; la maggior parte degli specialisti lo contesta."}

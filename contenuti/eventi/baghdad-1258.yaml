@@ -87,10 +87,10 @@ collegati:
   - {id: gerusalemme-1099, nota: "Un’altra città santa o simbolica, con morti contati per simboli."}
   - {id: peste-nera, nota: "I collegamenti creati dall’Impero mongolo unirono l’Eurasia, un secolo prima della peste."}
 fonti:
-  - {id: lettera, tipo: primaria, citazione: "Hülegü, lettera a Luigi IX di Francia, 1262"}
-  - {id: tusi, tipo: primaria, citazione: "Resoconto della presa di Baghdad attribuito a Nasir al-Din al-Tusi, aggiunto all’opera di Juvayni"}
-  - {id: rashid, tipo: primaria, citazione: "Rashid al-Din, Jami‘ al-tawarikh, inizi del XIV secolo"}
-  - {id: ibnkathir, tipo: primaria, citazione: "Ibn Kathir, al-Bidaya wa-l-nihaya, XIV secolo"}
+  - {id: lettera, tipo: primaria, citazione: "Hülegü, lettera a Luigi IX di Francia, 1262", nota: "Il vincitore vanta la strage: la cifra può essere gonfiata."}
+  - {id: tusi, tipo: primaria, citazione: "Resoconto della presa di Baghdad attribuito a Nasir al-Din al-Tusi, aggiunto all’opera di Juvayni", nota: "Consigliere di Hülegü."}
+  - {id: rashid, tipo: primaria, citazione: "Rashid al-Din, Jami‘ al-tawarikh, inizi del XIV secolo", nota: "Ministro dei sovrani mongoli di Persia."}
+  - {id: ibnkathir, tipo: primaria, citazione: "Ibn Kathir, al-Bidaya wa-l-nihaya, XIV secolo", nota: "Scritta un secolo dopo, nella Damasco dei Mamelucchi."}
   - {id: jackson, tipo: secondaria, citazione: "P. Jackson, The Mongols and the Islamic World, 2017"}
   - {id: morgan, tipo: secondaria, citazione: "D. Morgan, The Mongols, 1986"}
   - {id: biran, tipo: secondaria, citazione: "M. Biran, «Libraries, Books, and Transmission of Knowledge in Ilkhanid Baghdad», JESHO, 2019"}

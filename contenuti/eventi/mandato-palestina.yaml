@@ -88,16 +88,16 @@ collegati:
   - {id: spartizione-india, nota: "Un’altra divisione decisa in fretta dallo stesso impero."}
   - {id: shoah, nota: "La persecuzione che rese il rifugio una questione di vita o di morte."}
 fonti:
-  - {id: balfour, tipo: primaria, citazione: "Dichiarazione Balfour, 2 novembre 1917"}
+  - {id: balfour, tipo: primaria, citazione: "Dichiarazione Balfour, 2 novembre 1917", nota: "Impegno di una potenza che non governava ancora il Paese."}
   - {id: memorandum, tipo: primaria, citazione: "A. J. Balfour, memorandum su Siria, Palestina e Mesopotamia, 11 agosto 1919", nota: "Consultato attraverso citazioni di altri autori."}
-  - {id: kingcrane, tipo: primaria, citazione: "Commissione King-Crane, raccomandazioni su Siria e Palestina, 28 agosto 1919"}
-  - {id: censimento, tipo: primaria, citazione: "Governo della Palestina, censimento del 1922"}
+  - {id: kingcrane, tipo: primaria, citazione: "Commissione King-Crane, raccomandazioni su Siria e Palestina, 28 agosto 1919", nota: "Commissione americana. Il rapporto fu tenuto riservato fino al 1922."}
+  - {id: censimento, tipo: primaria, citazione: "Governo della Palestina, censimento del 1922", nota: "Dati della potenza occupante, usati da tutte le parti."}
   - {id: congresso, tipo: primaria, citazione: "Congressi arabo-palestinesi, risoluzioni e petizioni, 1919-1928"}
   - {id: herzl, tipo: primaria, citazione: "T. Herzl, Lo Stato ebraico, 1896"}
   - {id: jabotinsky, tipo: primaria, citazione: "V. Jabotinsky, «Il muro di ferro», 1923"}
-  - {id: shaw, tipo: primaria, citazione: "Commissione Shaw, rapporto sui disordini dell’agosto 1929, 1930"}
-  - {id: peel, tipo: primaria, citazione: "Commissione reale per la Palestina (Peel), rapporto, luglio 1937"}
+  - {id: shaw, tipo: primaria, citazione: "Commissione Shaw, rapporto sui disordini dell’agosto 1929, 1930", nota: "Inchiesta britannica sull’operato di un’amministrazione britannica."}
+  - {id: peel, tipo: primaria, citazione: "Commissione reale per la Palestina (Peel), rapporto, luglio 1937", nota: "Commissione britannica."}
   - {id: onu181, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 181, 29 novembre 1947"}
-  - {id: khalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020"}
-  - {id: segev, tipo: secondaria, citazione: "T. Segev, One Palestine, Complete, 2000"}
-  - {id: morris, tipo: secondaria, citazione: "B. Morris, Vittime. Storia del conflitto arabo-sionista, ed. or. 1999"}
+  - {id: khalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020", nota: "Storico palestinese-americano."}
+  - {id: segev, tipo: secondaria, citazione: "T. Segev, One Palestine, Complete, 2000", nota: "Storico israeliano."}
+  - {id: morris, tipo: secondaria, citazione: "B. Morris, Vittime. Storia del conflitto arabo-sionista, ed. or. 1999", nota: "Storico israeliano."}

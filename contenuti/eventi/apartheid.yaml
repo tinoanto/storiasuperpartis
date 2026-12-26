@@ -98,10 +98,10 @@ collegati:
   - {id: ruanda, nota: "Nella stessa primavera del 1994, due esiti opposti della politica etnica."}
 fonti:
   - {id: carta, tipo: primaria, citazione: "Freedom Charter, Kliptown, 26 giugno 1955"}
-  - {id: mandela, tipo: primaria, citazione: "N. Mandela, dichiarazione al processo di Rivonia, 20 aprile 1964"}
-  - {id: verwoerd, tipo: primaria, citazione: "H. F. Verwoerd, discorsi e dichiarazioni, anni Cinquanta e Sessanta"}
+  - {id: mandela, tipo: primaria, citazione: "N. Mandela, dichiarazione al processo di Rivonia, 20 aprile 1964", nota: "Dichiarazione dell’imputato."}
+  - {id: verwoerd, tipo: primaria, citazione: "H. F. Verwoerd, discorsi e dichiarazioni, anni Cinquanta e Sessanta", nota: "Principale ideologo del regime."}
   - {id: convenzione, tipo: primaria, citazione: "Assemblea generale dell’ONU, Convenzione sul crimine di apartheid, 30 novembre 1973"}
-  - {id: trc, tipo: primaria, citazione: "Truth and Reconciliation Commission, rapporto finale, 1998-2003"}
+  - {id: trc, tipo: primaria, citazione: "Truth and Reconciliation Commission, rapporto finale, 1998-2003", nota: "Commissione dello Stato democratico; documentò anche abusi dei movimenti di liberazione."}
   - {id: surplus, tipo: secondaria, citazione: "L. Platzky, C. Walker, The Surplus People, 1985"}
   - {id: dubow, tipo: secondaria, citazione: "S. Dubow, Apartheid 1948-1994, 2014"}
   - {id: giliomee, tipo: secondaria, citazione: "H. Giliomee, The Afrikaners, 2003"}

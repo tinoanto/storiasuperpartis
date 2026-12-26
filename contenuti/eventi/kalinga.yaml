@@ -79,7 +79,7 @@ lettura:
 collegati:
   - {id: qadesh, nota: "Due re raccontano la propria guerra nella pietra, uno vantandosi e l’altro pentendosi."}
 fonti:
-  - {id: editto13, tipo: primaria, citazione: "Ashoka, Editto maggiore su roccia XIII"}
+  - {id: editto13, tipo: primaria, citazione: "Ashoka, Editto maggiore su roccia XIII", nota: "Unica fonte sulla guerra, ed è la voce del vincitore. Le cifre non si possono verificare."}
   - {id: separati, tipo: primaria, citazione: "Ashoka, Editti separati di Dhauli e Jaugada"}
   - {id: kharavela, tipo: primaria, citazione: "Iscrizione di Hathigumpha del re Kharavela", nota: "Datazione e lettura di vari passi sono discusse."}
   - {id: mahavamsa, tipo: primaria, citazione: "Mahavamsa (cronaca di Sri Lanka) e Ashokavadana", nota: "Testi religiosi composti secoli dopo i fatti."}

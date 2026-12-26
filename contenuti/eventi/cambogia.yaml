@@ -14,7 +14,7 @@ antefatti:
   - {quando: "1969-1973", testo: "Gli Stati Uniti bombardano il Paese con circa 500.000 tonnellate di bombe. Kiernan stima tra 50.000 e 150.000 civili uccisi.", fonti: [owen]}
   - {quando: "1970-1975", testo: "Un colpo di Stato rovescia Sihanouk. Scoppia una guerra civile che coinvolge Vietnam, Stati Uniti e Cina. I Khmer Rossi, prima pochi, diventano un esercito.", fonti: [kiernan, short]}
 fatti:
-  - {testo: "Morirono tra circa 1,5 e 2 milioni di persone, per esecuzioni, fame, lavoro e malattie.", fonti: [kiernan, chandler]}
+  - {testo: "Morirono tra circa 1,5 e 2,2 milioni di persone, per esecuzioni, fame, lavoro e malattie. Chi compì la perizia per il tribunale ritenne più probabile una cifra tra 1,75 e 2,2 milioni.", fonti: [perizia, kiernan, chandler]}
   - {testo: "Nella prigione S-21 di Phnom Penh entrarono almeno 12.000 persone; ne sopravvissero pochissime.", fonti: [vannnath, chandler]}
   - {testo: "Nel 2018 il tribunale sostenuto dall’ONU condannò Nuon Chea per il genocidio dei cham e dei vietnamiti, Khieu Samphan per quello dei vietnamiti.", fonti: [eccc]}
 potere:
@@ -105,11 +105,12 @@ collegati:
   - {id: holodomor, nota: "Requisizioni e fame prodotte da un progetto politico."}
   - {id: ruanda, nota: "Un altro genocidio che le potenze scelsero di non vedere."}
 fonti:
-  - {id: polpot, tipo: primaria, citazione: "Pol Pot, discorso del 27 settembre 1977"}
+  - {id: polpot, tipo: primaria, citazione: "Pol Pot, discorso del 27 settembre 1977", nota: "Parole del principale responsabile."}
   - {id: vannnath, tipo: primaria, citazione: "Vann Nath, A Cambodian Prison Portrait, 1998", nota: "Pittore, uno dei pochi sopravvissuti di S-21."}
   - {id: panh, tipo: primaria, citazione: "R. Panh, C. Bataille, L’eliminazione, ed. or. 2012"}
-  - {id: eccc, tipo: primaria, citazione: "Camere straordinarie nei tribunali della Cambogia, caso 002/02, sentenza del 16 novembre 2018"}
+  - {id: eccc, tipo: primaria, citazione: "Camere straordinarie nei tribunali della Cambogia, caso 002/02, sentenza del 16 novembre 2018", nota: "Tribunale misto, cambogiano e internazionale."}
   - {id: kiernan, tipo: secondaria, citazione: "B. Kiernan, The Pol Pot Regime, 1996"}
   - {id: chandler, tipo: secondaria, citazione: "D. Chandler, Voices from S-21, 1999"}
   - {id: short, tipo: secondaria, citazione: "P. Short, Pol Pot. Anatomia di uno sterminio, ed. or. 2004"}
   - {id: owen, tipo: secondaria, citazione: "B. Kiernan, T. Owen, «Making More Enemies than We Kill?», The Asia-Pacific Journal, 2015", nota: "Corregge al ribasso una precedente stima di 2,7 milioni di tonnellate."}
+  - {id: perizia, tipo: secondaria, citazione: "E. Tabeau, They Kheam, Khmer Rouge Victims in Cambodia, perizia demografica per le Camere straordinarie, 2009", nota: "Confronta le stime precedenti. Uno studio del 2015 di P. Heuveline dà un margine più ampio, da 1,2 a 2,8 milioni. Consultata attraverso la stampa."}

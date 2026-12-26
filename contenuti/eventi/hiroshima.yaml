@@ -11,11 +11,11 @@ aree: [asia-orientale]
 temi: [guerre, scienza]
 inBreve: "Gli Stati Uniti sganciano due bombe atomiche su due città giapponesi. Negli stessi giorni l’Unione Sovietica entra in guerra e il Giappone si arrende. Per alcuni salvarono vite, per altri furono un crimine evitabile."
 antefatti:
-  - {quando: "1910-1941", testo: "Il Giappone annette la Corea, occupa la Manciuria e nel 1937 invade la Cina. A Nanchino i suoi soldati massacrano civili e prigionieri: da decine di migliaia a oltre 200.000, secondo le stime.", fonti: [frank, hasegawa]}
+  - {quando: "1910-1941", testo: "Il Giappone annette la Corea, occupa la Manciuria e nel 1937 invade la Cina. A Nanchino i suoi soldati massacrano civili e prigionieri: da decine di migliaia a oltre 200.000, secondo le stime; la Cina indica 300.000.", fonti: [tokyo, frank, hasegawa]}
   - {quando: "Dal dicembre 1941", testo: "Attacca Pearl Harbor e le colonie europee in Asia. La conquista, chiamata liberazione, costa milioni di vite asiatiche.", fonti: [frank]}
   - {quando: "Marzo 1945", testo: "Bombe incendiarie americane uccidono in una notte circa 100.000 persone a Tokyo. Seguono decine di altre città. Colpire i civili è già diventato un metodo.", fonti: [frank, alperovitz]}
 fatti:
-  - {testo: "Le due bombe uccisero entro la fine del 1945 tra circa 110.000 e 210.000 persone, in grande maggioranza civili. Molti altri si ammalarono negli anni seguenti.", fonti: [comitato, hersey]}
+  - {testo: "Le due bombe uccisero entro la fine del 1945 tra circa 110.000 e 210.000 persone, in grande maggioranza civili. La cifra bassa viene dai conteggi americani degli anni Quaranta, quella alta da studi giapponesi e internazionali degli anni Settanta. Molti altri si ammalarono in seguito.", fonti: [comitato, wellerstein, hersey]}
   - {testo: "L’8 agosto l’Unione Sovietica dichiarò guerra al Giappone e il giorno dopo invase la Manciuria.", fonti: [hasegawa]}
   - {testo: "Il 15 agosto l’imperatore annunciò via radio la fine della guerra, citando una «nuova e crudelissima bomba».", fonti: [rescritto]}
 potere:
@@ -99,11 +99,13 @@ collegati:
   - {id: guerra-oppio, nota: "La superiorità tecnica usata per imporre la resa."}
   - {id: gaza, nota: "Fino a che punto una guerra di difesa può colpire le città? La domanda ritorna."}
 fonti:
-  - {id: rescritto, tipo: primaria, citazione: "Imperatore Hirohito, rescritto sulla fine della guerra, 15 agosto 1945"}
-  - {id: stimson, tipo: primaria, citazione: "H. L. Stimson, «The Decision to Use the Atomic Bomb», Harper’s, febbraio 1947"}
+  - {id: rescritto, tipo: primaria, citazione: "Imperatore Hirohito, rescritto sulla fine della guerra, 15 agosto 1945", nota: "Versione dell’imperatore."}
+  - {id: stimson, tipo: primaria, citazione: "H. L. Stimson, «The Decision to Use the Atomic Bomb», Harper’s, febbraio 1947", nota: "Il ministro della Guerra americano difende la decisione."}
   - {id: hersey, tipo: primaria, citazione: "J. Hersey, Hiroshima, 1946", nota: "Racconto di sei sopravvissuti raccolto da un giornalista americano."}
   - {id: comitato, tipo: secondaria, citazione: "Comitato per i danni delle bombe atomiche, Hiroshima and Nagasaki. The Physical, Medical, and Social Effects, 1979, trad. 1981"}
   - {id: hasegawa, tipo: secondaria, citazione: "T. Hasegawa, Racing the Enemy, 2005"}
   - {id: frank, tipo: secondaria, citazione: "R. B. Frank, Downfall, 1999"}
   - {id: alperovitz, tipo: secondaria, citazione: "G. Alperovitz, The Decision to Use the Atomic Bomb, 1995"}
   - {id: coreani, tipo: secondaria, citazione: "Stime sulle vittime coreane, associazioni delle vittime e storici", nota: "Per Hiroshima vanno da circa 5.000 a 30.000 morti."}
+  - {id: tokyo, tipo: primaria, citazione: "Tribunale militare internazionale per l’Estremo Oriente, sentenza, 1948", nota: "Tribunale istituito dai vincitori. Stimò oltre 200.000 morti a Nanchino; gli storici danno cifre molto diverse, anche secondo l’area e il periodo considerati."}
+  - {id: wellerstein, tipo: secondaria, citazione: "A. Wellerstein, «Counting the Dead at Hiroshima and Nagasaki», Bulletin of the Atomic Scientists, 2020", nota: "Confronta le due famiglie di stime e avverte che il numero esatto non si potrà conoscere."}

@@ -17,7 +17,7 @@ antefatti:
   - {quando: "1912-1913", testo: "Nelle guerre balcaniche l’Impero perde quasi tutte le terre europee. Centinaia di migliaia di musulmani fuggono o sono cacciati. Nel gennaio 1913 l’ala più dura dei Giovani Turchi prende il potere.", fonti: [suny, akcam]}
 fatti:
   - {testo: "Il 24 aprile 1915 furono arrestati a Costantinopoli centinaia di intellettuali e notabili armeni. A fine maggio una legge provvisoria autorizzò le deportazioni.", fonti: [legge, kevorkian]}
-  - {testo: "Uomini uccisi, colonne di donne, vecchi e bambini spinte verso il deserto siriano, conversioni forzate e rapimenti. Le vittime stimate vanno da 600.000 a 1,5 milioni.", fonti: [morgenthau, kevorkian, suny]}
+  - {testo: "Uomini uccisi, colonne di donne, vecchi e bambini spinte verso il deserto siriano, conversioni forzate e rapimenti. Lo riferiva a Berlino, nel luglio 1915, anche l’ambasciatore della Germania, alleata degli ottomani. Le vittime stimate vanno da 600.000 a 1,5 milioni.", fonti: [wangenheim, morgenthau, kevorkian, suny]}
   - {testo: "Nel 1919-1920 tribunali militari ottomani processarono e condannarono alcuni responsabili, molti in contumacia.", fonti: [akcam]}
 potere:
   rapporto: "Lo Stato ottomano aveva esercito, polizia e bande armate. Gli armeni erano una minoranza sparsa; molti uomini, arruolati, erano già stati disarmati."
@@ -99,10 +99,11 @@ collegati:
 fonti:
   - {id: legge, tipo: primaria, citazione: "Legge ottomana provvisoria sulle deportazioni, fine maggio 1915"}
   - {id: morgenthau, tipo: primaria, citazione: "H. Morgenthau, Ambassador Morgenthau’s Story, 1918", nota: "L’autore era ambasciatore di un Paese che nel 1917 era entrato in guerra contro la Germania, alleata degli ottomani."}
-  - {id: talat, tipo: primaria, citazione: "Talat Pascià, memorie postume, 1921"}
-  - {id: balakian, tipo: primaria, citazione: "G. Balakian, Armenian Golgotha, memorie di un sacerdote deportato, 1922"}
-  - {id: ministero, tipo: primaria, citazione: "Ministero degli Affari esteri della Turchia, The Events of 1915 and the Turkish-Armenian Controversy over History"}
+  - {id: talat, tipo: primaria, citazione: "Talat Pascià, memorie postume, 1921", nota: "Uno dei principali responsabili, che si difende."}
+  - {id: balakian, tipo: primaria, citazione: "G. Balakian, Armenian Golgotha, memorie di un sacerdote deportato, 1922", nota: "Testimonianza di una vittima."}
+  - {id: ministero, tipo: primaria, citazione: "Ministero degli Affari esteri della Turchia, The Events of 1915 and the Turkish-Armenian Controversy over History", nota: "Posizione ufficiale di uno Stato parte in causa."}
   - {id: akcam, tipo: secondaria, citazione: "T. Akçam, The Young Turks’ Crime Against Humanity, 2012", nota: "Storico turco che lavora su documenti ottomani."}
   - {id: kevorkian, tipo: secondaria, citazione: "R. Kévorkian, The Armenian Genocide. A Complete History, ed. or. 2006, trad. 2011"}
   - {id: suny, tipo: secondaria, citazione: "R. G. Suny, They Can Live in the Desert but Nowhere Else, 2015"}
   - {id: reynolds, tipo: secondaria, citazione: "M. A. Reynolds, Shattering Empires. The Clash and Collapse of the Ottoman and Russian Empires, 2011"}
+  - {id: wangenheim, tipo: primaria, citazione: "H. von Wangenheim, ambasciatore tedesco a Costantinopoli, rapporto a Berlino, 7 luglio 1915", nota: "Scrisse che il governo voleva annientare gli armeni dell’Impero. Pesa perché viene da un alleato, che non aveva interesse ad accusarlo. Archivio politico del ministero degli Esteri tedesco, R 14086, consultato attraverso trascrizioni."}

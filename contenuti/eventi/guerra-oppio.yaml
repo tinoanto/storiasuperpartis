@@ -88,8 +88,8 @@ collegati:
   - {id: adua, nota: "Trattati diseguali e contese sul loro significato."}
 fonti:
   - {id: lin, tipo: primaria, citazione: "Lin Zexu, lettera alla regina Vittoria, 1839", nota: "Pubblicata, ma probabilmente mai ricevuta dalla regina."}
-  - {id: hansard, tipo: primaria, citazione: "Dibattiti alla Camera dei Comuni sulla guerra con la Cina, aprile 1840 (Hansard)"}
-  - {id: nanchino, tipo: primaria, citazione: "Trattato di Nanchino, 29 agosto 1842"}
+  - {id: hansard, tipo: primaria, citazione: "Dibattiti alla Camera dei Comuni sulla guerra con la Cina, aprile 1840 (Hansard)", nota: "Contiene sia le ragioni del governo sia quelle di chi si opponeva."}
+  - {id: nanchino, tipo: primaria, citazione: "Trattato di Nanchino, 29 agosto 1842", nota: "Testo imposto dal vincitore."}
   - {id: lovell, tipo: secondaria, citazione: "J. Lovell, The Opium War, 2011"}
   - {id: mao, tipo: secondaria, citazione: "Mao Haijian, The Qing Empire and the Opium War, trad. ingl. 2016", nota: "Edizione originale cinese del 1995."}
   - {id: platt, tipo: secondaria, citazione: "S. R. Platt, Imperial Twilight, 2018"}

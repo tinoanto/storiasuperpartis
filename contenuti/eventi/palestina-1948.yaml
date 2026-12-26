@@ -75,7 +75,7 @@ intreccio: "Due popoli volevano la sicurezza di essere maggioranza nello stesso 
 vociMancanti: "Contadini e donne dei villaggi scomparsi, palestinesi rimasti in Israele sotto governo militare, ebrei dei Paesi arabi che negli anni successivi dovettero o vollero lasciare le loro case."
 valutazione:
   consenso:
-    - {testo: "I profughi non partirono per un ordine generale dei leader arabi. Contarono attacchi, paura, crollo della società ed espulsioni in molte località.", fonti: [morris2004]}
+    - {testo: "I profughi non partirono per un ordine generale dei leader arabi. Contarono attacchi, paura, crollo della società ed espulsioni in molte località. Già nel giugno 1948 un rapporto dei servizi ebraici attribuiva circa il 70% delle partenze alle operazioni militari ebraiche.", fonti: [morris2004, shai]}
     - {testo: "Israele impedì il ritorno, che l’Assemblea generale dell’ONU aveva chiesto nel dicembre 1948 per chi volesse vivere in pace.", fonti: [onu194, morris2004]}
   contesi:
     - {testo: "Se ci fosse un piano generale di espulsione. Khalidi e Pappé lo vedono nel Piano Dalet e parlano di pulizia etnica; per Morris il problema nacque dalla guerra, non da un progetto unico; Karsh attribuisce la responsabilità ai leader arabi.", fonti: [khalidi, pappe, morris2004, karsh]}
@@ -102,16 +102,17 @@ collegati:
   - {id: gaza, nota: "Una parte della popolazione di Gaza discende dai profughi del 1948."}
   - {id: spartizione-india, nota: "Negli stessi mesi, un’altra partenza britannica e un’altra divisione con milioni di profughi."}
 fonti:
-  - {id: rkhalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020"}
-  - {id: onu181, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 181, 29 novembre 1947"}
-  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione d’indipendenza dello Stato di Israele, 14 maggio 1948"}
-  - {id: lega, tipo: primaria, citazione: "Lega araba, dichiarazione sull’intervento in Palestina, 15 maggio 1948"}
+  - {id: rkhalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020", nota: "Storico palestinese-americano; la sua famiglia ebbe un ruolo negli eventi."}
+  - {id: onu181, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 181, 29 novembre 1947", nota: "Votata quando gran parte dell’Asia e dell’Africa era ancora sotto dominio coloniale e non votava."}
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione d’indipendenza dello Stato di Israele, 14 maggio 1948", nota: "Documento di una parte."}
+  - {id: lega, tipo: primaria, citazione: "Lega araba, dichiarazione sull’intervento in Palestina, 15 maggio 1948", nota: "Documento di una parte."}
   - {id: onu194, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 194, 11 dicembre 1948"}
   - {id: zureiq, tipo: primaria, citazione: "C. Zureiq, Ma‘na al-Nakba (Il significato della catastrofe), 1948"}
-  - {id: khalidi, tipo: secondaria, citazione: "W. Khalidi (a cura di), All That Remains, 1992"}
-  - {id: morris2004, tipo: secondaria, citazione: "B. Morris, The Birth of the Palestinian Refugee Problem Revisited, 2004"}
-  - {id: morris2008, tipo: secondaria, citazione: "B. Morris, 1948. A History of the First Arab-Israeli War, 2008"}
-  - {id: pappe, tipo: secondaria, citazione: "I. Pappé, La pulizia etnica della Palestina, ed. or. 2006"}
-  - {id: karsh, tipo: secondaria, citazione: "E. Karsh, Palestine Betrayed, 2010"}
+  - {id: khalidi, tipo: secondaria, citazione: "W. Khalidi (a cura di), All That Remains, 1992", nota: "Storico palestinese. Censisce i villaggi distrutti."}
+  - {id: morris2004, tipo: secondaria, citazione: "B. Morris, The Birth of the Palestinian Refugee Problem Revisited, 2004", nota: "Storico israeliano, su archivi israeliani. Documenta le espulsioni, ma nega un piano generale."}
+  - {id: morris2008, tipo: secondaria, citazione: "B. Morris, 1948. A History of the First Arab-Israeli War, 2008", nota: "Storico israeliano, su archivi soprattutto israeliani; quelli arabi restano in gran parte chiusi."}
+  - {id: pappe, tipo: secondaria, citazione: "I. Pappé, La pulizia etnica della Palestina, ed. or. 2006", nota: "Storico israeliano, sostiene la tesi della pulizia etnica pianificata."}
+  - {id: karsh, tipo: secondaria, citazione: "E. Karsh, Palestine Betrayed, 2010", nota: "Storico israeliano, attribuisce la responsabilità soprattutto ai leader arabi."}
   - {id: shlaim, tipo: secondaria, citazione: "A. Shlaim, Collusion Across the Jordan, 1988"}
-  - {id: bpb, tipo: secondaria, citazione: "Bundeszentrale für politische Bildung, dossier su fuga ed espulsione degli ebrei dai Paesi arabi"}
+  - {id: bpb, tipo: secondaria, citazione: "Bundeszentrale für politische Bildung, dossier su fuga ed espulsione degli ebrei dai Paesi arabi", nota: "Ente pubblico tedesco di educazione civica."}
+  - {id: shai, tipo: primaria, citazione: "Servizio informazioni dell’Haganah, sezione araba, rapporto sull’emigrazione degli arabi dal dicembre 1947 al giugno 1948, 30 giugno 1948", nota: "Documento interno della parte che ne sarebbe uscita accusata, quindi di peso particolare. Morris vi trova errori di dettaglio ma lo giudica nel complesso affidabile. Consultato attraverso sintesi."}

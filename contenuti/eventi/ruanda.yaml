@@ -111,11 +111,11 @@ collegati:
 fonti:
   - {id: hatzfeld2000, tipo: primaria, citazione: "J. Hatzfeld, Dans le nu de la vie, 2000", nota: "Testimonianze di sopravvissuti raccolte da un giornalista."}
   - {id: hatzfeld2003, tipo: primaria, citazione: "J. Hatzfeld, Une saison de machettes, 2003", nota: "Racconti di un gruppo di assassini in carcere."}
-  - {id: kangura, tipo: primaria, citazione: "Kangura n. 6, «Appello alla coscienza degli hutu», dicembre 1990"}
+  - {id: kangura, tipo: primaria, citazione: "Kangura n. 6, «Appello alla coscienza degli hutu», dicembre 1990", nota: "Giornale estremista hutu."}
   - {id: onu912, tipo: primaria, citazione: "Consiglio di sicurezza dell’ONU, risoluzione 912, 21 aprile 1994"}
   - {id: tpir, tipo: primaria, citazione: "Tribunale penale internazionale per il Ruanda, sentenza Nahimana e altri, 2003", nota: "Il cosiddetto processo ai media."}
-  - {id: desforges, tipo: secondaria, citazione: "A. Des Forges, Leave None to Tell the Story, Human Rights Watch, 1999"}
+  - {id: desforges, tipo: secondaria, citazione: "A. Des Forges, Leave None to Tell the Story, Human Rights Watch, 1999", nota: "Storica, per un’organizzazione non governativa. Documenta anche le uccisioni compiute dal Fronte patriottico."}
   - {id: straus, tipo: secondaria, citazione: "S. Straus, The Order of Genocide, 2006"}
   - {id: mamdani, tipo: secondaria, citazione: "M. Mamdani, When Victims Become Killers, 2001"}
   - {id: verpoorten, tipo: secondaria, citazione: "M. Verpoorten, studi demografici sul numero delle vittime tutsi, KU Leuven e Anversa"}
-  - {id: duclert, tipo: secondaria, citazione: "Commissione Duclert, La France, le Rwanda et le génocide des Tutsi (1990-1994), 2021"}
+  - {id: duclert, tipo: secondaria, citazione: "Commissione Duclert, La France, le Rwanda et le génocide des Tutsi (1990-1994), 2021", nota: "Commissione voluta dallo Stato francese, che giudica la Francia: vi trova responsabilità pesanti, ma non complicità."}

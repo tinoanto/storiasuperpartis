@@ -88,10 +88,10 @@ collegati:
   - {id: tratta-atlantica, nota: "Le rotte dell’oro cercate dagli europei diventarono rotte di schiavi."}
   - {id: zheng-he, nota: "Un altro viaggio in cui i doni erano politica."}
 fonti:
-  - {id: umari, tipo: primaria, citazione: "Al-‘Umari, Masalik al-absar, 1337-1338 circa"}
+  - {id: umari, tipo: primaria, citazione: "Al-‘Umari, Masalik al-absar, 1337-1338 circa", nota: "Funzionario della corte mamelucca, raccolse testimoni."}
   - {id: battuta, tipo: primaria, citazione: "Ibn Battuta, Rihla, viaggio in Mali del 1352-1353"}
   - {id: atlante, tipo: primaria, citazione: "Atlante catalano, attribuito a Cresques Abraham, 1375"}
-  - {id: griot, tipo: primaria, citazione: "Tradizioni orali mande dei griot, raccolte in epoca moderna"}
+  - {id: griot, tipo: primaria, citazione: "Tradizioni orali mande dei griot, raccolte in epoca moderna", nota: "Tramandate a voce per secoli."}
   - {id: levtzion, tipo: secondaria, citazione: "N. Levtzion, Ancient Ghana and Mali, 1973"}
   - {id: gomez, tipo: secondaria, citazione: "M. A. Gomez, African Dominion, 2018"}
   - {id: schultz, tipo: secondaria, citazione: "W. C. Schultz, «Mansa Mūsā’s Gold in Mamluk Cairo», 2006"}

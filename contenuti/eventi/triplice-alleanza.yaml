@@ -96,10 +96,10 @@ lettura:
 collegati:
   - {id: haiti, nota: "Schiavitù e servizio militare nelle Americhe dell’Ottocento."}
 fonti:
-  - {id: trattato, tipo: primaria, citazione: "Trattato della Triplice Alleanza, 1° maggio 1865"}
+  - {id: trattato, tipo: primaria, citazione: "Trattato della Triplice Alleanza, 1° maggio 1865", nota: "Le clausole segrete furono rese pubbliche nel 1866."}
   - {id: centurion, tipo: primaria, citazione: "J. C. Centurión, Memorias, o reminiscencias históricas sobre la guerra del Paraguay, dal 1894", nota: "Memorie di un ufficiale paraguaiano. I repertori divergono: tre volumi fino al 1897 o quattro fino al 1901."}
   - {id: alberdi, tipo: primaria, citazione: "J. B. Alberdi, El crimen de la guerra, scritto nel 1869-1870, pubblicato postumo nel 1895", nota: "Opera generale contro la guerra; il conflitto con il Paraguay vi compare come esempio."}
-  - {id: doratioto, tipo: secondaria, citazione: "F. Doratioto, Maldita guerra. Nova história da Guerra do Paraguai, 2002"}
+  - {id: doratioto, tipo: secondaria, citazione: "F. Doratioto, Maldita guerra. Nova história da Guerra do Paraguai, 2002", nota: "Storico brasiliano."}
   - {id: whigham, tipo: secondaria, citazione: "T. L. Whigham, The Paraguayan War, 2002, e The Road to Armageddon, 2017"}
   - {id: stele, tipo: secondaria, citazione: "T. L. Whigham, B. Potthast, «The Paraguayan Rosetta Stone», Latin American Research Review 34, 1999"}
   - {id: reber, tipo: secondaria, citazione: "V. B. Reber, «The Demographics of Paraguay: A Reinterpretation of the Great War, 1864-70», Hispanic American Historical Review 68, 1988"}
