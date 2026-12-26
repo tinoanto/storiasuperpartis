@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { geoEqualEarth, geoGraticule10, geoPath } from 'd3-geo'
 import { select } from 'd3-selection'
 import { zoom, zoomIdentity, type ZoomBehavior } from 'd3-zoom'
@@ -6,6 +6,7 @@ import { feature } from 'topojson-client'
 import type { GeometryCollection, Topology } from 'topojson-specification'
 import terre from 'world-atlas/land-110m.json'
 import type { Evento } from '../lib/schema'
+import { raggruppa } from '../lib/gruppi'
 
 // Proiezione ad aree equivalenti: non ingrandisce le regioni lontane dall'equatore.
 // Nessun confine: quelli odierni sarebbero fuorvianti per il passato.
@@ -18,6 +19,10 @@ const TERRE = disegna(feature(topologia, topologia.objects.land)) ?? ''
 const SFERA = disegna({ type: 'Sphere' }) ?? ''
 const GRIGLIA = disegna(geoGraticule10()) ?? ''
 
+const posizione = (l: { lon: number; lat: number }) => proiezione([l.lon, l.lat])!
+// Pixel sullo schermo tra due segni: sotto questa distanza si coprirebbero.
+const DISTANZA = 28
+
 interface Props { eventi: Evento[]; attivo: string | null; setAttivo: (id: string | null) => void }
 
 export function Mappa({ eventi, attivo, setAttivo }: Props) {
@@ -25,6 +30,8 @@ export function Mappa({ eventi, attivo, setAttivo }: Props) {
   const comando = useRef<ZoomBehavior<SVGSVGElement, unknown>>(null)
   const [vista, setVista] = useState(zoomIdentity)
   const [scala, setScala] = useState(1)
+  const [aperto, setAperto] = useState<string[]>([])
+  const titolo = useRef<HTMLParagraphElement>(null)
 
   useEffect(() => {
     const nodo = svg.current!
@@ -55,6 +62,18 @@ export function Mappa({ eventi, attivo, setAttivo }: Props) {
     select(svg.current!).call(comando.current!.scaleBy, k, fuoco)
   }
   const s = scala / vista.k
+  // I segni troppo vicini per essere toccati uno a uno diventano un cerchio con il numero.
+  const gruppi = useMemo(() => raggruppa(eventi, (e) => posizione(e.luoghi[0]), DISTANZA * s), [eventi, s])
+  const elenco = eventi.filter((e) => aperto.includes(e.id))
+  const apri = (g: Evento[]) => { setAperto(g.map((e) => e.id)); requestAnimationFrame(() => titolo.current?.focus()) }
+  const avvicina = () => {
+    const p = elenco.map((e) => posizione(e.luoghi[0]))
+    const centro: [number, number] = [p.reduce((t, q) => t + q[0], 0) / p.length, p.reduce((t, q) => t + q[1], 0) / p.length]
+    const z = comando.current!
+    const nodo = select(svg.current!)
+    nodo.call(z.scaleBy, 2.5).call(z.translateTo, ...centro)
+    setAperto([])
+  }
   const scelto = eventi.find((e) => e.id === attivo)
 
   return (
@@ -64,23 +83,48 @@ export function Mappa({ eventi, attivo, setAttivo }: Props) {
           <path d={SFERA} className="mare" />
           <path d={GRIGLIA} className="griglia" strokeWidth={0.6 * s} />
           <path d={TERRE} className="terre" />
-          {eventi.map((e) => {
-            const punti = e.luoghi.map((l) => proiezione([l.lon, l.lat])!)
-            return (
-              <a key={e.id} href={`#evento-${e.id}`} aria-label={`${e.titolo}, ${e.dataTesto}`} className={`segno ${attivo === e.id ? 'attivo' : ''}`}
+          {gruppi.map(({ centro, voci }) => {
+            const forma = `translate(${centro}) scale(${s})`
+            const [e] = voci
+            if (voci.length === 1) return (
+              <a key={e.id} href={`#evento-${e.id}`} aria-label={`${e.titolo}, ${e.dataTesto}`} className="segno"
                 onMouseEnter={() => setAttivo(e.id)} onMouseLeave={() => setAttivo(null)} onFocus={() => setAttivo(e.id)} onBlur={() => setAttivo(null)}>
-                {punti.slice(1).map((p, i) => <line key={i} x1={punti[0][0]} y1={punti[0][1]} x2={p[0]} y2={p[1]} strokeWidth={1.2 * s} strokeDasharray={`${3 * s}`} />)}
-                {punti.map((p, i) => (
-                  <g key={i} transform={`translate(${p}) scale(${s})`}>
-                    <circle r="16" className="bersaglio" />
-                    <circle r={i ? 4 : 7} className="punto" />
-                  </g>
-                ))}
+                <g transform={forma}>
+                  <circle r="14" className="bersaglio" />
+                  <circle r="7" className="punto" />
+                </g>
               </a>
             )
+            return (
+              <g key={e.id} role="button" tabIndex={0} aria-label={`${voci.length} eventi vicini: apri l’elenco`} className="segno gruppo" transform={forma}
+                onClick={() => apri(voci)} onKeyDown={(k) => { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); apri(voci) } }}>
+                <circle r="14" className="bersaglio" />
+                <circle r="12" className="punto" />
+                <text dy="0.35em">{voci.length}</text>
+              </g>
+            )
           })}
+          {scelto && (() => {
+            const punti = scelto.luoghi.map(posizione)
+            return (
+              <g className="segno attivo" pointerEvents="none">
+                {punti.slice(1).map((p, i) => <line key={i} x1={punti[0][0]} y1={punti[0][1]} x2={p[0]} y2={p[1]} strokeWidth={1.2 * s} strokeDasharray={`${3 * s}`} />)}
+                {punti.map((p, i) => <circle key={i} transform={`translate(${p}) scale(${s})`} r={i ? 4 : 7} className="punto" />)}
+              </g>
+            )
+          })()}
         </g>
       </svg>
+      {elenco.length > 0 && (
+        <div className="vicini">
+          <p ref={titolo} tabIndex={-1}><b>{elenco.length} eventi in quest’area</b></p>
+          <ul>{elenco.map((e) => (
+            <li key={e.id}><a href={`#evento-${e.id}`} onMouseEnter={() => setAttivo(e.id)} onMouseLeave={() => setAttivo(null)} onFocus={() => setAttivo(e.id)} onBlur={() => setAttivo(null)}>{e.titolo}</a> <span>{e.dataTesto}</span></li>
+          ))}</ul>
+          <button type="button" onClick={avvicina} disabled={vista.k >= 12}>Avvicina la mappa</button>
+          <button type="button" onClick={() => setAperto([])}>Chiudi</button>
+        </div>
+      )}
       <p className="didascalia" aria-hidden="true">
         {scelto ? <><b>{scelto.titolo}</b> {scelto.luoghi.map((l) => l.nome).join(' · ')}</> : 'Coste attuali, senza confini. Aree in proporzione reale.'}
       </p>

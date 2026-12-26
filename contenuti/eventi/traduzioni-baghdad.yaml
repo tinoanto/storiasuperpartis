@@ -89,6 +89,7 @@ collegati:
   - {id: baghdad-1258, nota: "La fine politica della città in cui tutto questo avvenne."}
   - {id: galileo, nota: "L’astronomia greca e araba era ancora il punto di partenza."}
   - {id: stampa, nota: "Un altro modo di moltiplicare i testi."}
+  - {id: zanj, nota: "Gli schiavi nelle paludi dello stesso califfato."}
 fonti:
   - {id: hunayn, tipo: primaria, citazione: "Hunayn ibn Ishaq, Epistola sulle traduzioni di Galeno, metà del IX secolo"}
   - {id: kindi, tipo: primaria, citazione: "Al-Kindi, Sulla filosofia prima, IX secolo"}

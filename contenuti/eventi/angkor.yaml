@@ -1,0 +1,117 @@
+id: angkor
+titolo: Angkor
+inizio: 802
+fine: 1431
+dataTesto: 802-1431
+periodoLocale: impero khmer
+luoghi:
+  - {nome: Angkor (Cambogia), lat: 13.41, lon: 103.87}
+  - {nome: "Mỹ Sơn, nel regno Champa (Vietnam)", lat: 15.76, lon: 108.12}
+  - {nome: Ayutthaya (Thailandia), lat: 14.35, lon: 100.56}
+aree: [asia-sudorientale]
+temi: [religioni, economia, guerre]
+inBreve: "Nella Cambogia medievale cresce una città-giardino di canali, risaie e templi, tra le più estese mai esistite prima dell’industria. La abitano forse 700.000-900.000 persone. Le iscrizioni celebrano re divini e ospedali. Elencano anche migliaia di servitori donati ai templi come campi e buoi."
+antefatti:
+  - {quando: "I-VIII secolo", testo: "Nel basso Mekong nascono regni in contatto con India e Cina. Adottano divinità indiane, sanscrito e scrittura, mescolandoli a culti locali.", fonti: [coe]}
+fatti:
+  - {testo: "Secondo un’iscrizione del 1052, nell’802 Jayavarman II si proclamò sovrano universale.", fonti: [sdok]}
+  - {testo: "I rilievi laser dall’aereo mostrano una vasta rete urbana di strade, bacini e quartieri attorno ai templi. Una stima del 2021 parla di 700.000-900.000 abitanti.", fonti: [klassen]}
+  - {testo: "La stele di Ta Prohm, del 1186, elenca 12.640 persone legate al tempio e molte altre nei villaggi che lo rifornivano. Ricorda anche 102 ospedali.", fonti: [taprohm]}
+  - {testo: "Khmer e Cham si combatterono per secoli. I rilievi del Bayon mostrano battaglie navali e mercati.", fonti: [bayon, coe]}
+  - {testo: "Tra XIV e XV secolo siccità e piogge estreme danneggiarono i canali. Il centro si svuotò gradualmente, e la corte si spostò verso sud.", fonti: [buckley, penny]}
+potere:
+  rapporto: "Re e sacerdoti in cima, contadini obbligati a lavoro e riso, schiavi in fondo."
+  giustificazione: "Il re mantiene l’ordine del cosmo, porta l’acqua e soffre per i mali dei sudditi."
+  riscontro: "Acqua e ospedali furono reali. I templi richiesero però un lavoro enorme, e gli schiavi non potevano lasciare i padroni."
+  fonti: [taprohm, zhou, coe]
+bilancio:
+  vantaggio: "Re, famiglie sacerdotali, templi. In parte anche i contadini, con raccolti sicuri per secoli."
+  danno: "Gli schiavi, molti presi tra i popoli delle montagne. Le terre cham devastate, e quelle khmer devastate dai cham."
+  prevale: "I regni thai e vietnamita nei secoli successivi. La lingua e la fede dei khmer restarono."
+  fonti: [zhou, coe]
+prospettive:
+  - parte: Re di Angkor
+    ruolo: protagonista
+    sintesi: È il dolore del popolo a fare il dolore del re.
+    racconto: "Lo fece scrivere Jayavarman VII negli editti degli ospedali. Buddhista, riempì il regno di templi e strade, combatté i cham e li sottomise."
+    voce: diretta
+    motivi:
+      obiettivi: "Merito religioso, prestigio, controllo dell’acqua e delle vie."
+      timori: "Usurpatori e vicini."
+      convinzioni: "Il sovrano partecipa del divino."
+    lente: "Le iscrizioni sono lodi commissionate."
+    fonti: [ospedali, sdok]
+  - parte: Schiavi e servitori dei templi
+    ruolo: vittima
+    sintesi: Nominati in lista, come il riso e i buoi.
+    racconto: "Alcuni avevano nomi sprezzanti come Cane o Puzzolente. Zhou Daguan dice che chi ne aveva molti ne possedeva più di cento, e che i fuggitivi ripresi erano marchiati sul volto."
+    voce: altrui
+    motivi:
+      obiettivi: "Fuggire, avere una famiglia, compiere i turni."
+      timori: "Il marchio, la vendita."
+      convinzioni: "Non le conosciamo."
+    lente: "Non tutti gli addetti ai templi erano schiavi. Alcuni servivano a turno."
+    fonti: [liste, zhou]
+  - parte: Champa
+    ruolo: terzo
+    sintesi: A volte ci saccheggiarono, a volte saccheggiammo.
+    racconto: "Le iscrizioni cham ricordano templi derubati e idoli ripresi. Nel 1177, secondo testi cinesi, i cham presero Angkor. Alcuni principi cham combatterono invece per i khmer."
+    voce: diretta
+    motivi:
+      obiettivi: "Bottino, porti, indipendenza."
+      timori: "L’occupazione khmer, durata dal 1203 al 1220."
+      convinzioni: "Shiva protegge il proprio santuario."
+    fonti: [cham, coe]
+  - parte: Zhou Daguan
+    ruolo: osservatore
+    sintesi: Le donne sanno commerciare, e il re esce su un elefante d’oro.
+    racconto: "Inviato cinese, visse ad Angkor nel 1296-97. Descrive mercati tenuti da donne, processi, feste e guerre recenti con i siamesi. Considera i locali barbari, pur ammirandone la ricchezza."
+    voce: diretta
+    interessi: "Riferiva a una corte mongola che voleva l’omaggio dei khmer."
+    fonti: [zhou]
+  - parte: Colonizzatori francesi
+    ruolo: osservatore
+    sintesi: Abbiamo ritrovato una città perduta.
+    racconto: "Dal 1863 il protettorato presentò le rovine come una gloria morta da salvare. Angkor Wat non era mai stata abbandonata: monaci e pellegrini vi vivevano. Molte sculture finirono a Parigi."
+    voce: diretta
+    interessi: "La grandezza passata serviva a mostrare i cambogiani come decaduti e bisognosi di guida."
+    fonti: [mouhot, coe]
+intreccio: "L’acqua permise la città, la città chiese sempre più lavoro e controllo. Quando il clima cambiò e i vicini si rafforzarono, la rete che aveva dato forza divenne troppo grande da riparare. La gente si spostò, non scomparve."
+vociMancanti: "I libri su foglie di palma sono perduti. Restano pietre volute dai potenti. Dei popoli delle montagne, razziati per secoli, nessuna voce."
+valutazione:
+  consenso:
+    - {testo: "Angkor fu un grande centro urbano a bassa densità, non solo un gruppo di templi.", fonti: [klassen, coe]}
+    - {testo: "Clima estremo e crisi dei canali contribuirono al declino.", fonti: [buckley, penny]}
+  contesi:
+    - {testo: "Quanto pesò la conquista di Ayutthaya nel 1431, nota da cronache tarde. Gli studi del suolo indicano uno spopolamento precedente e graduale.", fonti: [penny, coe]}
+    - {testo: "Quanti degli addetti ai templi fossero schiavi.", fonti: [coe, liste]}
+  miti:
+    - {mito: "Fu scoperta da un esploratore francese nella giungla.", realta: "I cambogiani non l’avevano mai dimenticata, e viaggiatori portoghesi la descrissero già nel Cinquecento.", fonti: [coe, mouhot]}
+certezza: {livello: medio, motivazione: "Templi, iscrizioni e rilievi sono solidi. Società quotidiana e fine della capitale sono ricostruite in parte."}
+conseguenze:
+  breve:
+    - {testo: "La corte khmer si sposta verso Phnom Penh, più vicina ai commerci marittimi.", fonti: [coe]}
+  lungo:
+    - {testo: "Il profilo di Angkor Wat è sulla bandiera cambogiana. I khmer rossi ne usarono il mito per giustificare il lavoro forzato.", fonti: [coe]}
+lettura:
+  testo:
+    - "Il re che scrisse di soffrire per il dolore dei sudditi fece anche incidere le liste dei servi. Forse era sincero in entrambe. Il potere spesso non vede chi lo regge."
+    - "Angkor è un’opera di re, di ingegneri e soprattutto di chi scavò i bacini. Chi la chiamò perduta non aveva chiesto a chi vi pregava ancora."
+  fonti: [ospedali, liste, zhou, coe]
+collegati:
+  - {id: buddha, nota: "Una delle fedi della città."}
+  - {id: maya, nota: "Un’altra rete urbana colpita dalla siccità."}
+  - {id: cambogia, nota: "Quando il passato di Angkor servì a un regime di morte."}
+fonti:
+  - {id: sdok, tipo: primaria, citazione: "Iscrizione di Sdok Kak Thom (K. 235), 1052"}
+  - {id: taprohm, tipo: primaria, citazione: "Stele di Ta Prohm (K. 273), 1186"}
+  - {id: ospedali, tipo: primaria, citazione: "Stele degli ospedali di Jayavarman VII, tra cui Say Fong (K. 368), 1186"}
+  - {id: liste, tipo: primaria, citazione: "Iscrizioni khmer con liste di servitori, VII-XIII secolo"}
+  - {id: cham, tipo: primaria, citazione: "Iscrizioni cham di Mỹ Sơn e Po Nagar, XII-XIII secolo", nota: "Voce del regno rivale."}
+  - {id: bayon, tipo: primaria, citazione: "Rilievi del Bayon, circa 1200"}
+  - {id: zhou, tipo: primaria, citazione: "Zhou Daguan, Memorie sui costumi della Cambogia, circa 1297", nota: "Testimone straniero."}
+  - {id: mouhot, tipo: primaria, citazione: "H. Mouhot, Voyage dans les royaumes de Siam, de Cambodge, de Laos, 1863-1868"}
+  - {id: klassen, tipo: secondaria, citazione: "S. Klassen et al., «Diachronic modeling of the population within the medieval Greater Angkor Region settlement complex», Science Advances 7, 2021"}
+  - {id: buckley, tipo: secondaria, citazione: "B. M. Buckley et al., «Climate as a contributing factor in the demise of Angkor, Cambodia», PNAS 107, 2010"}
+  - {id: penny, tipo: secondaria, citazione: "D. Penny et al., «Geoarchaeological evidence from Angkor, Cambodia, reveals a gradual decline rather than a catastrophic 15th-century collapse», PNAS 116, 2019"}
+  - {id: coe, tipo: secondaria, citazione: "M. D. Coe, D. Evans, Angkor and the Khmer Civilization, 2ª ed. 2018"}

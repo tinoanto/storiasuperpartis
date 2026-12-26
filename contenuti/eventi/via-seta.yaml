@@ -102,6 +102,7 @@ collegati:
   - {id: stampa, nota: "Una tecnica che più tardi circolò tra Asia ed Europa."}
   - {id: zungari, nota: "Le stesse regioni, conquistate dai Qing."}
   - {id: peste-nera, nota: "Sulle vie degli scambi viaggiarono anche le epidemie."}
+  - {id: tang-an-lushan, nota: "La città cosmopolita all’estremo orientale della via."}
 fonti:
   - {id: shiji, tipo: primaria, citazione: "Sima Qian, Memorie di uno storico (Shiji), circa 100 a.C., capp. 110 e 123", nota: "Contemporaneo dei fatti e critico verso l’imperatore. Il rapporto tra il cap. 123 e il più tardo Hanshu è discusso."}
   - {id: saleferro, tipo: primaria, citazione: "Discorsi sul sale e sul ferro (Yantie lun), I secolo a.C.", nota: "Dibattito di corte tra sostenitori e critici dell’espansione."}

@@ -96,6 +96,7 @@ collegati:
   - {id: guerre-puniche, nota: "Le conquiste che riempirono l’Italia di schiavi."}
   - {id: haiti, nota: "La rivolta di schiavi che vinse."}
   - {id: tratta-atlantica, nota: "Un altro sistema fondato su persone vendute."}
+  - {id: zanj, nota: "Una rivolta servile nel mondo islamico."}
 fonti:
   - {id: plutarco, tipo: primaria, citazione: "Plutarco, Vita di Crasso, 8-11, circa 100", nota: "Mostra simpatia per la persona di Spartaco."}
   - {id: appiano, tipo: primaria, citazione: "Appiano, Guerre civili I, 116-121, II secolo"}

@@ -87,6 +87,7 @@ lettura:
 collegati:
   - {id: tratta-atlantica, nota: "Le rotte dell’oro cercate dagli europei diventarono rotte di schiavi."}
   - {id: zheng-he, nota: "Un altro viaggio in cui i doni erano politica."}
+  - {id: tratta-transahariana, nota: "Il commercio di persone lungo le stesse piste dell’oro."}
 fonti:
   - {id: umari, tipo: primaria, citazione: "Al-‘Umari, Masalik al-absar, 1337-1338 circa", nota: "Funzionario della corte mamelucca, raccolse testimoni."}
   - {id: battuta, tipo: primaria, citazione: "Ibn Battuta, Rihla, viaggio in Mali del 1352-1353"}

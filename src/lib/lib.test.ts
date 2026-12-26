@@ -5,13 +5,14 @@ import { copertura, EPOCHE } from './copertura'
 import { filtra, SENZA_FILTRI } from './filtri'
 import { schemaEvento } from './schema.ts'
 import { formattaAnno, posizione, sposta, tacche, TUTTO, zoom } from './tempo'
+import { raggruppa } from './gruppi'
 
 const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi'))
 const copia = () => structuredClone(eventi[0])
 
 describe('contenuti', () => {
-  it('ha 97 schede valide in tutti i continenti abitati', () => {
-    expect(eventi).toHaveLength(97)
+  it('ha 109 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(109)
     const aree = new Set(eventi.flatMap((e) => e.aree))
     for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
       expect(aree.has(a), a).toBe(true)
@@ -101,12 +102,19 @@ describe('tempo', () => {
 describe('filtri', () => {
   const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
   it('combina i gruppi', () => {
-    expect(ids({})).toHaveLength(97)
-    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['strumenti-pietra', 'fuoco', 'homo-sapiens', 'prime-immagini', 'uscita-africa', 'egitto-unificazione', 'bantu', 'kush', 'aksum', 'mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'herero-nama', 'apartheid', 'ruanda'])
-    expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['steppe', 'peste-nera', 'vaiolo', 'bengala-1943'])
-    expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['zhou', 'qin', 'via-seta', 'zungari', 'guerra-oppio', 'triplice-alleanza', 'hiroshima'])
+    expect(ids({})).toHaveLength(109)
+    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['strumenti-pietra', 'fuoco', 'homo-sapiens', 'prime-immagini', 'uscita-africa', 'egitto-unificazione', 'bantu', 'kush', 'aksum', 'tratta-transahariana', 'zanj', 'mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'herero-nama', 'apartheid', 'ruanda'])
+    expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['steppe', 'peste-giustiniano', 'peste-nera', 'vaiolo', 'bengala-1943'])
+    expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['zhou', 'qin', 'via-seta', 'tang-an-lushan', 'zungari', 'guerra-oppio', 'triplice-alleanza', 'hiroshima'])
   })
   it('include gli eventi che toccano il periodo', () => {
-    expect(ids({ periodo: { da: 1350, a: 1500 } })).toEqual(['stampa', 'cahokia', 'peste-nera', 'zheng-he'])
+    expect(ids({ periodo: { da: 1350, a: 1500 } })).toEqual(['tratta-transahariana', 'angkor', 'stampa', 'cahokia', 'peste-nera', 'zheng-he'])
+  })
+})
+
+describe('gruppi sulla mappa', () => {
+  it('riunisce i punti vicini e non perde nessuna voce', () => {
+    const g = raggruppa<[number, number]>([[0, 0], [5, 0], [40, 0], [0, 0]], (p) => p, 10)
+    expect(g.map((x) => x.voci.length)).toEqual([3, 1])
   })
 })

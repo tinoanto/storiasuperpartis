@@ -1,0 +1,112 @@
+id: zanj
+titolo: La rivolta degli Zanj
+inizio: 869
+fine: 883
+dataTesto: 869-883
+periodoLocale: califfato abbaside
+luoghi:
+  - {nome: "Paludi presso Bassora (Iraq)", lat: 30.5, lon: 47.8}
+  - {nome: "Al-Mukhtara, città dei ribelli", lat: 30.35, lon: 48}
+  - {nome: Samarra, lat: 34.2, lon: 43.87}
+aree: [vicino-oriente-nord-africa, africa-subsahariana]
+temi: [diritti, guerre, economia]
+inBreve: "Nel sud dell’Iraq schiavi africani tolgono a mano la crosta salata dai campi dei ricchi di Bassora. Nell’869 si ribellano, costruiscono una capitale e battono per anni gli eserciti del califfo. Compiono anche stragi, e i loro capi prendono schiavi. È una delle più grandi rivolte servili della storia, e quasi nessuno la conosce."
+antefatti:
+  - {quando: "VIII-IX secolo", testo: "La tratta porta africani, soprattutto dall’est del continente, nei porti del golfo Persico. Altre rivolte erano fallite nel 689-690 e nel 694.", fonti: [popovic], evento: tratta-transahariana}
+  - {quando: "861-870", testo: "I soldati turchi uccidono e depongono i califfi. Il governo è paralizzato.", fonti: [tabari, popovic]}
+fatti:
+  - {testo: "Squadre di 500 e più lavoratori ripulivano il terreno dal sale, nutriti con farina, semola e datteri.", fonti: [tabari]}
+  - {testo: "Ali ibn Muhammad, un uomo libero che si diceva discendente di Ali, promise loro libertà, case e denaro.", fonti: [tabari]}
+  - {testo: "Nell’871 i ribelli presero Bassora e la saccheggiarono. Gli autori dell’epoca parlano di massacri con numeri molto diversi e non verificabili.", fonti: [tabari, masudi]}
+  - {testo: "Il reggente al-Muwaffaq li assediò con navi e catapulte, offrendo perdono e paga a chi si arrendeva. La capitale cadde nell’883.", fonti: [tabari]}
+  - {testo: "Migliaia di terrapieni ancora visibili presso Bassora sono stati datati nel 2025 al IX secolo e ai secoli seguenti.", fonti: [brown]}
+potere:
+  rapporto: "All’inizio schiavi con pale e bastoni. Poi uno Stato ribelle con monete, flotta e fortezze contro un califfato in crisi."
+  giustificazione: "Il califfo parlava di un eretico, nemico di Dio. I ribelli di giustizia contro padroni crudeli."
+  riscontro: "Il lavoro nelle saline era davvero spietato. La giustizia dei capi ribelli si fermò alle persone degli altri: ridussero in schiavitù donne e bambini delle città prese."
+  fonti: [tabari, popovic]
+bilancio:
+  vantaggio: "Al-Muwaffaq, che ne uscì padrone dello Stato. Per alcuni anni i ribelli, liberi."
+  danno: "Gli schiavi prima della rivolta e i vinti dopo. Gli abitanti di Bassora e delle città saccheggiate."
+  prevale: "Il califfato. La schiavitù continuò, ma non risulta un ritorno a squadre così grandi."
+  fonti: [tabari, popovic, brown]
+prospettive:
+  - parte: Lavoratori schiavi
+    ruolo: vittima
+    sintesi: Dateci le verghe con cui ci battevano.
+    racconto: "All’inizio, racconta al-Tabari, Ali fece frustare i padroni dai loro stessi schiavi. I padroni offrirono denaro per riaverli e lui rifiutò. Combatterono per quattordici anni."
+    voce: altrui
+    motivi:
+      obiettivi: "Libertà, cibo, beni, vendetta."
+      timori: "Essere riconsegnati."
+      convinzioni: "Seguivano un capo che parlava di Dio e di uguaglianza. Spesso serviva un interprete."
+    lente: "Nessuna parola scritta da loro. Il termine Zanj indicava gente di origini diverse."
+    fonti: [tabari, brown]
+  - parte: Ali ibn Muhammad
+    ruolo: responsabile
+    sintesi: Dio ha comprato dai credenti le loro vite.
+    racconto: "Mise questo versetto coranico sulle monete e sullo stendardo. Poeta fallito a corte secondo i nemici, si disse guidato da Dio. Distribuì prigioniere ai seguaci."
+    voce: diretta
+    motivi:
+      obiettivi: "Il potere, con un esercito che nessuno aveva saputo vedere."
+      timori: "Tradimenti e offerte di perdono."
+      convinzioni: "Il più degno governi, anche se schiavo. È un’idea vicina ai kharigiti."
+    fonti: [monete, tabari]
+  - parte: Abitanti di Bassora
+    ruolo: vittima
+    sintesi: Fummo ingannati con la promessa di salvezza, poi uccisi.
+    racconto: "Al-Tabari dice che molti si radunarono confidando in una garanzia, e furono massacrati. Il poeta Ibn al-Rumi pianse la moschea bruciata e le donne trascinate via."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvarsi."
+      timori: "La fame dell’assedio e la strage."
+      convinzioni: "Pochi nei testi si chiedono come vivessero prima quegli schiavi."
+    fonti: [ibnrumi, tabari]
+  - parte: Corte abbaside
+    ruolo: vincitore
+    sintesi: L’infame è caduto, lode a Dio.
+    racconto: "Al-Muwaffaq unì forza e amnistia, e arruolò molti ribelli arresi. La testa di Ali fu portata a Baghdad."
+    voce: diretta
+    motivi:
+      obiettivi: "Riaprire i commerci del Golfo, salvare l’impero."
+      timori: "Che altre province seguissero."
+      convinzioni: "Il califfo rappresenta l’ordine di Dio."
+    lente: "Al-Tabari visse a Baghdad in quegli anni. Chiama il capo ribelle nemico di Dio."
+    fonti: [tabari]
+intreccio: "Ricchi proprietari avevano concentrato migliaia di uomini disperati lontano da ogni controllo. Lo Stato era debole e un avventuriero ne approfittò. Lo usarono, e furono usati."
+vociMancanti: "I ribelli non hanno lasciato memorie. Non sappiamo quanti fossero africani, quanti contadini locali o beduini, né che cosa accadde alle donne prese da entrambe le parti."
+valutazione:
+  consenso:
+    - {testo: "Fu una rivolta enorme e lunga, nata anche dalle condizioni di lavoro.", fonti: [popovic, tabari]}
+  contesi:
+    - {testo: "Se fu soprattutto una rivolta di schiavi o una guerra politica con molti partecipanti.", fonti: [popovic, shaban]}
+    - {testo: "I morti. Si va da decine di migliaia a cifre leggendarie di oltre un milione.", fonti: [masudi, popovic]}
+    - {testo: "Se mise fine al lavoro di massa nelle paludi. La datazione dei campi suggerisce che l’agricoltura vi continuò.", fonti: [brown, popovic]}
+  miti:
+    - {mito: "Volevano abolire la schiavitù.", realta: "Volevano la propria libertà. I capi presero schiavi, comprese donne libere.", fonti: [tabari, popovic]}
+    - {mito: "Gli schiavi nel mondo islamico servivano solo in casa.", realta: "Qui lavoravano la terra in grandi squadre, in condizioni durissime.", fonti: [tabari, brown]}
+certezza: {livello: medio, motivazione: "Il racconto è dettagliato e contemporaneo, ma tutto dalla parte del califfo. L’archeologia comincia a completarlo."}
+conseguenze:
+  breve:
+    - {testo: "Mentre combatte gli Zanj, il califfato perde controllo su Egitto e Persia.", fonti: [popovic]}
+  lungo:
+    - {testo: "Bassora non recupera del tutto il suo splendore.", fonti: [popovic]}
+    - {testo: "Oggi gli iracheni neri, forse discendenti anche di quegli schiavi, chiedono riconoscimento e parità.", fonti: [brown]}
+lettura:
+  testo:
+    - "Chi grattava sale fino a morire aveva ragione di ribellarsi. Le donne di Bassora vendute dai ribelli avevano ragione di maledirli. Nessuna delle due verità cancella l’altra."
+    - "I padroni non comparvero mai in giudizio. Al-Tabari registra le razioni di farina e semola quasi di passaggio, senza commento. Forse è il passo più importante di tutto il racconto."
+  fonti: [tabari, ibnrumi, popovic]
+collegati:
+  - {id: tratta-transahariana, nota: "Il traffico che li portò in Iraq."}
+  - {id: spartaco, nota: "Un’altra rivolta raccontata solo dai vincitori."}
+  - {id: haiti, nota: "Schiavi delle piantagioni che riuscirono a vincere."}
+  - {id: traduzioni-baghdad, nota: "Lo stesso califfato, negli stessi decenni."}
+fonti:
+  - {id: tabari, tipo: primaria, citazione: "Al-Tabari, Storia dei profeti e dei re, anni 255-270 dell’egira (volumi XXXVI-XXXVII della traduzione inglese)", nota: "Contemporaneo, raccolse testimonianze di ex ribelli. Ostile al loro capo."}
+  - {id: masudi, tipo: primaria, citazione: "Al-Mas‘udi, Le praterie d’oro, X secolo"}
+  - {id: ibnrumi, tipo: primaria, citazione: "Ibn al-Rumi, elegia per Bassora, circa 871"}
+  - {id: monete, tipo: primaria, citazione: "Monete di Ali ibn Muhammad, al-Mukhtara, anni 870", nota: "L’unica voce diretta della rivolta."}
+  - {id: popovic, tipo: secondaria, citazione: "A. Popovic, The Revolt of African Slaves in Iraq in the 3rd/9th Century, 1999"}
+  - {id: shaban, tipo: secondaria, citazione: "M. A. Shaban, Islamic History: A New Interpretation, vol. 2, 1976", nota: "Contesta che fosse una rivolta di schiavi."}
+  - {id: brown, tipo: secondaria, citazione: "P. J. Brown et al., «The landscape of the Zanj Rebellion? Dating the remains of a large-scale agricultural system in southern Iraq», Antiquity, 2025"}

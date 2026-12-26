@@ -1,0 +1,118 @@
+id: fine-roma-occidente
+titolo: La fine dell’impero romano d’Occidente
+inizio: 376
+fine: 476
+dataTesto: 376-476
+periodoLocale: tarda antichità
+luoghi:
+  - {nome: "Basso Danubio, presso Durostorum (Silistra)", lat: 44.1, lon: 27.3}
+  - {nome: Adrianopoli (Edirne), lat: 41.7, lon: 26.6}
+  - {nome: Roma, lat: 41.9, lon: 12.5}
+  - {nome: Cartagine (Tunisia), lat: 36.85, lon: 10.33}
+  - {nome: Ravenna, lat: 44.4, lon: 12.2}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, migrazioni, economia]
+inBreve: "Migliaia di Goti in fuga chiedono asilo sul Danubio. Funzionari romani li affamano e ne comprano i figli. Cento anni dopo l’Occidente non ha più un imperatore. I libri hanno parlato a lungo di invasioni barbariche. Fu anche una storia di profughi, soldati non pagati, guerre civili e tasse insopportabili."
+antefatti:
+  - {quando: "III-IV secolo", testo: "L’impero arruola sempre più soldati da oltre confine e ne attacca regolarmente i territori. Roma e Costantinopoli hanno spesso imperatori diversi.", fonti: [heather, halsall]}
+  - {quando: "circa 370-376", testo: "Gli Unni avanzano a nord del mar Nero. I Goti perdono le proprie terre.", fonti: [ammiano]}
+fatti:
+  - {testo: "Nel 376 l’imperatore Valente ammise i Goti Tervingi. Per Ammiano, i comandanti romani scambiarono cani da mangiare con esseri umani ridotti in schiavitù.", fonti: [ammiano]}
+  - {testo: "I Goti si ribellarono. Nel 378 ad Adrianopoli uccisero Valente e circa due terzi del suo esercito.", fonti: [ammiano]}
+  - {testo: "Tra il 405 e il 407 Vandali, Alani e Svevi passarono il Reno. Nel 410 i Goti di Alarico saccheggiarono Roma, nel 455 i Vandali.", fonti: [zosimo, idazio, heather]}
+  - {testo: "Nel 439 i Vandali presero Cartagine, togliendo all’Occidente la provincia più ricca.", fonti: [vittore, heather]}
+  - {testo: "Nel 476 Odoacre, ufficiale dell’esercito d’Italia, depose Romolo Augustolo. L’impero d’Oriente continuò per quasi mille anni.", fonti: [malco, halsall]}
+potere:
+  rapporto: "All’inizio un impero contro profughi affamati. Alla fine governi senza denaro davanti a eserciti che ormai erano i loro."
+  giustificazione: "Roma parlava di civiltà contro barbari. I capi goti e vandali di patti violati e paghe dovute."
+  riscontro: "Molti patti furono davvero violati dai Romani. I nuovi arrivati, una volta forti, saccheggiarono e presero terre a contadini che non avevano colpe."
+  fonti: [ammiano, zosimo, vittore]
+bilancio:
+  vantaggio: "I capi dei nuovi regni. Alcuni grandi proprietari romani, che si accordarono con loro."
+  danno: "I profughi venduti sul Danubio, i civili delle province attraversate dagli eserciti, i contadini schiacciati dalle tasse."
+  prevale: "Una pluralità di regni in Occidente, l’impero in Oriente."
+  fonti: [ammiano, salviano, wardperkins]
+prospettive:
+  - parte: Goti
+    ruolo: vittima
+    sintesi: Abbiamo chiesto terra e pace, ci hanno venduto carne di cane.
+    racconto: "Volevano coltivare la Tracia e servire nell’esercito. Dopo gli abusi presero ciò che era stato promesso, e molto di più. Nel 408 nelle città italiane furono uccise le famiglie dei soldati di origine barbara. I sopravvissuti passarono ad Alarico."
+    voce: altrui
+    motivi:
+      obiettivi: "Una terra sicura, cibo, un posto riconosciuto nell’impero."
+      timori: "Gli Unni alle spalle, il tradimento romano davanti."
+      convinzioni: "Un giuramento va rispettato da entrambe le parti."
+    lente: "Nessun racconto goto contemporaneo. Giordane, di famiglia gota, scrive nel 551."
+    fonti: [ammiano, zosimo, giordane]
+  - parte: Corte e aristocrazia romana
+    ruolo: sconfitto
+    sintesi: Servono i loro soldati, non la loro presenza.
+    racconto: "Valente accolse i Goti perché gli davano reclute. Generali come Stilicone, figlio di un vandalo, difesero l’Italia e furono uccisi dai rivali. Le guerre civili consumarono più di un esercito."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere il trono, le rendite e le frontiere."
+      timori: "Usurpatori, prima ancora dei barbari."
+      convinzioni: "Roma è eterna."
+    fonti: [ammiano, zosimo, heather]
+  - parte: Contadini e poveri delle province
+    ruolo: vittima
+    sintesi: Meglio liberi tra i barbari che schiavi sotto il nome di Romani.
+    racconto: "Lo riferisce il prete Salviano, forse esagerando per scuotere i suoi. In Gallia e in Spagna bande di ribelli, i bagaudi, sfuggirono agli esattori."
+    voce: altrui
+    motivi:
+      obiettivi: "Tenere il campo e i figli."
+      timori: "L’esattore, il saccheggio, la vendita."
+      convinzioni: "Per molti contava poco chi comandasse."
+    lente: "Salviano è un moralista: i barbari gli servono da specchio."
+    fonti: [salviano, idazio]
+  - parte: Vandali
+    ruolo: vincitore
+    sintesi: Un regno in Africa, con il grano di Roma.
+    racconto: "Genserico conquistò Cartagine e costruì una flotta. Confiscò terre e perseguitò il clero niceno, perché i Vandali erano cristiani ariani. Nel 455 saccheggiò Roma per due settimane e portò via migliaia di prigionieri."
+    voce: altrui
+    motivi:
+      obiettivi: "Terra, sicurezza, pari dignità con gli imperatori."
+      timori: "Le spedizioni di riconquista, che infatti arrivarono."
+      convinzioni: "La vera fede è quella ariana."
+    lente: "Ne scrive soprattutto un vescovo perseguitato."
+    fonti: [vittore, heather]
+intreccio: "Un’accoglienza trasformata in ricatto creò un esercito nemico dentro i confini. Per batterlo servivano altri soldati stranieri, per pagarli altre tasse. Ogni provincia persa riduceva il denaro per difendere le altre."
+vociMancanti: "I Goti che scrivevano, come i traduttori della Bibbia gotica, non raccontarono la propria migrazione. Degli Unni parlano solo i nemici. Mancano le donne prigioniere, per le quali Agostino dovette scrivere che lo stupro subito non era una colpa."
+valutazione:
+  consenso:
+    - {testo: "La fine fu un processo di circa un secolo, con cause interne ed esterne.", fonti: [heather, halsall, wardperkins]}
+    - {testo: "Nel V secolo in molte regioni occidentali diminuirono scambi, edifici e benessere materiale.", fonti: [wardperkins]}
+  contesi:
+    - {testo: "Se fu una rottura violenta o una trasformazione in parte concordata. Heather e Ward-Perkins insistono sulla violenza, Goffart sugli accordi.", fonti: [heather, wardperkins, goffart]}
+    - {testo: "Se contarono di più gli Unni e le migrazioni o le lotte interne romane.", fonti: [heather, halsall]}
+  miti:
+    - {mito: "I barbari distrussero la civiltà romana.", realta: "Molti erano cristiani, soldati romani da generazioni, e conservarono leggi e amministrazione.", fonti: [goffart, halsall]}
+    - {mito: "Roma cadde per colpa degli immigrati.", realta: "L’impero aveva assorbito popoli per secoli. Nel 376 a scatenare la rivolta furono fame e corruzione.", fonti: [ammiano, halsall]}
+certezza: {livello: medio, motivazione: "Gli eventi principali sono sicuri. Numeri, identità dei popoli e peso delle cause sono molto discussi."}
+conseguenze:
+  breve:
+    - {testo: "Goti in Italia e Spagna, Vandali in Africa, Franchi in Gallia fondano regni.", fonti: [halsall]}
+  lungo:
+    - {testo: "Nel VI secolo Giustiniano riconquista Africa e Italia con guerre devastanti.", fonti: [heather]}
+    - {testo: "La «caduta di Roma» viene usata in ogni epoca per parlare d’altro, dalla decadenza morale alle migrazioni.", fonti: [halsall, wardperkins]}
+lettura:
+  testo:
+    - "Tutto cominciò con persone che chiedevano di essere accolte e con altre che fecero affari sulla loro fame. Lo scrive un ufficiale romano, non un nemico di Roma."
+    - "Il torto subito dai Goti non assolve i saccheggi che seguirono, pagati da gente che non li aveva traditi. Per un servo di campagna, il 476 forse non significò nulla. Per una città presa d’assalto significò tutto."
+  fonti: [ammiano, salviano, wardperkins, halsall]
+collegati:
+  - {id: augusto, nota: "L’inizio del sistema che qui finisce."}
+  - {id: nicea, nota: "La disputa religiosa che divideva Romani, Goti e Vandali."}
+  - {id: peste-giustiniano, nota: "L’impero d’Oriente un secolo dopo."}
+fonti:
+  - {id: ammiano, tipo: primaria, citazione: "Ammiano Marcellino, Storie XXXI, circa 390", nota: "Ex ufficiale romano, critico verso i comandanti."}
+  - {id: zosimo, tipo: primaria, citazione: "Zosimo, Storia nuova V-VI, circa 500", nota: "Pagano, accusa i cristiani. Riprende Olimpiodoro, contemporaneo dei fatti."}
+  - {id: salviano, tipo: primaria, citazione: "Salviano, Il governo di Dio V, circa 440"}
+  - {id: idazio, tipo: primaria, citazione: "Idazio, Cronaca, circa 468", nota: "Vescovo in Galizia, prigioniero degli Svevi per alcuni mesi."}
+  - {id: vittore, tipo: primaria, citazione: "Vittore di Vita, Storia della persecuzione vandalica, circa 484", nota: "Voce del clero perseguitato."}
+  - {id: malco, tipo: primaria, citazione: "Malco di Filadelfia, frammenti, fine V secolo"}
+  - {id: giordane, tipo: primaria, citazione: "Giordane, Getica, 551"}
+  - {id: heather, tipo: secondaria, citazione: "P. Heather, The Fall of the Roman Empire, 2005"}
+  - {id: wardperkins, tipo: secondaria, citazione: "B. Ward-Perkins, The Fall of Rome and the End of Civilization, 2005"}
+  - {id: goffart, tipo: secondaria, citazione: "W. Goffart, Barbarian Tides, 2006"}
+  - {id: halsall, tipo: secondaria, citazione: "G. Halsall, Barbarian Migrations and the Roman West, 376-568, 2007"}

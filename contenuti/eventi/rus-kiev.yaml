@@ -1,0 +1,116 @@
+id: rus-kiev
+titolo: Il battesimo della Rus’ di Kiev
+inizio: 988
+fine: 989
+dataTesto: circa 988-989
+periodoLocale: Rus’ di Kiev
+luoghi:
+  - {nome: Kiev, lat: 50.45, lon: 30.52}
+  - {nome: Chersoneso (Crimea), lat: 44.61, lon: 33.49}
+  - {nome: Novgorod, lat: 58.52, lon: 31.28}
+  - {nome: Costantinopoli (Istanbul), lat: 41.01, lon: 28.97}
+aree: [europa]
+temi: [religioni]
+inBreve: "Un principe che ha preso il potere uccidendo il fratello sposa la sorella dell’imperatore di Costantinopoli e fa battezzare il suo popolo nel fiume. Nasce così il cristianesimo di Ucraina, Bielorussia e Russia. Mille anni dopo quella scena viene usata per negare l’esistenza di una nazione."
+antefatti:
+  - {quando: "IX-X secolo", testo: "Mercanti e guerrieri scandinavi e popolazioni slave formano uno Stato lungo i fiumi tra Baltico e mar Nero. Vendono pellicce, cera e schiavi.", fonti: [cronaca, franklin], evento: vichinghi}
+  - {quando: "circa 957", testo: "La principessa Olga si fa battezzare. Il figlio Sviatoslav rifiuta.", fonti: [cronaca]}
+  - {quando: "978-980", testo: "Volodymyr elimina il fratello Yaropolk e innalza a Kiev statue di divinità.", fonti: [cronaca]}
+fatti:
+  - {testo: "Nel 988 circa l’imperatore Basilio II, minacciato da una rivolta, ottenne migliaia di guerrieri della Rus’ e promise in sposa la sorella Anna. In cambio il principe si fece cristiano.", fonti: [yahya, franklin]}
+  - {testo: "Volodymyr prese Chersoneso, città bizantina. Per ragioni e data le fonti non concordano.", fonti: [cronaca, yahya]}
+  - {testo: "A Kiev la statua del dio Perun fu trascinata e gettata nel Dnipro. Gli abitanti furono chiamati al battesimo nel fiume.", fonti: [cronaca]}
+  - {testo: "Culti precedenti restarono a lungo. Nel 1024 e intorno al 1071 sacerdoti pagani guidarono proteste durante carestie.", fonti: [cronaca]}
+potere:
+  rapporto: "Un principe con la sua guardia armata e sudditi senza voce sulla scelta."
+  giustificazione: "Aver trovato la fede vera, dopo averle confrontate tutte."
+  riscontro: "La nuova fede portava un matrimonio imperiale, alleati e prestigio. Chi non fosse sceso al fiume, dice la cronaca, sarebbe stato nemico del principe."
+  fonti: [cronaca, yahya, franklin]
+bilancio:
+  vantaggio: "Volodymyr e la sua dinastia, l’impero bizantino, il clero."
+  danno: "Chi seguiva i culti antichi. Prima ancora, gli slavi venduti nei mercati del sud."
+  prevale: "La Chiesa di rito bizantino, tuttora maggioritaria nella regione."
+  fonti: [cronaca, franklin]
+prospettive:
+  - parte: Volodymyr e la sua corte
+    ruolo: vincitore
+    sintesi: Non sapevamo se eravamo in cielo o in terra.
+    racconto: "Così gli inviati avrebbero descritto Santa Sofia. La cronaca narra che il principe ascoltò musulmani, ebrei, latini e greci, e che scartò l’islam perché vietava il vino. È quasi certamente un racconto costruito."
+    voce: diretta
+    motivi:
+      obiettivi: "Parità con i grandi sovrani, una religione comune per tribù diverse."
+      timori: "Rivali in famiglia e nomadi peceneghi."
+      convinzioni: "La cronaca parla di conversione sincera e di aiuti ai poveri."
+    lente: "Testo di monaci di oltre un secolo dopo."
+    fonti: [cronaca, ilarione]
+  - parte: Impero bizantino
+    ruolo: terzo
+    sintesi: Una principessa in cambio di seimila soldati.
+    racconto: "Dare in sposa una figlia di imperatori a un barbaro era ritenuto indegno. Basilio II ne aveva bisogno per salvare il trono. Anna, dice la cronaca, partì come verso la prigionia."
+    voce: altrui
+    motivi:
+      obiettivi: "Vincere la guerra civile, avere un vicino amico."
+      timori: "Flotte della Rus’ sotto le mura, come in passato."
+      convinzioni: "Chi riceve la fede da Costantinopoli ne riconosce il primato."
+    fonti: [yahya, cronaca]
+  - parte: Fedeli degli antichi dèi
+    ruolo: sconfitto
+    sintesi: Piangevano mentre l’idolo scendeva nel fiume.
+    racconto: "La cronaca ammette il pianto. Racconta anche delle madri che piangevano come morti i figli presi per la scuola. Un testo noto solo da uno storico del Settecento parla di Novgorod battezzata col ferro e col fuoco. Molti studiosi ne dubitano."
+    voce: altrui
+    motivi:
+      obiettivi: "Continuare riti di famiglia, raccolto e antenati."
+      timori: "L’ira degli dèi e quella del principe."
+      convinzioni: "Per molti le due fedi convissero a lungo."
+    fonti: [cronaca, tatishchev, franklin]
+  - parte: Memoria ucraina
+    ruolo: osservatore
+    sintesi: Kiev era una capitale quando Mosca era un bosco.
+    racconto: "Volodymyr è santo, sulle banconote e nel tridente dello stemma nazionale. Lo Stato ucraino vede nella Rus’ la propria prima statualità."
+    voce: diretta
+    interessi: "Affermare una storia propria davanti a chi la nega."
+    fonti: [hrushevsky, plokhy]
+  - parte: Memoria russa ufficiale
+    ruolo: osservatore
+    sintesi: Un solo popolo nato da un solo battesimo.
+    racconto: "Dal Cinquecento Mosca si disse erede di Kiev. Nel 2014 Putin giustificò l’annessione della Crimea anche con il battesimo di Chersoneso, e nel 2021 scrisse che russi e ucraini sono un popolo solo."
+    voce: diretta
+    interessi: "Dare un fondamento sacro a un dominio. La fede comune è reale, e non cancella la volontà di chi oggi si sente ucraino."
+    fonti: [putin, plokhy]
+intreccio: "Un imperatore in pericolo e un principe in cerca di rango si trovarono utili a vicenda. La gente comune ricevette una religione nuova come decisione altrui, e nei secoli la fece propria."
+vociMancanti: "Nessun pagano della Rus’ ha scritto la propria versione. Anna non ha lasciato parole. Le fonti bizantine, stranamente, quasi tacciono del battesimo."
+valutazione:
+  consenso:
+    - {testo: "Volodymyr adottò il cristianesimo bizantino verso il 988, insieme a un’alleanza militare e a un matrimonio.", fonti: [franklin, yahya]}
+    - {testo: "La diffusione effettiva nelle campagne richiese secoli.", fonti: [franklin, cronaca]}
+  contesi:
+    - {testo: "Date e luogo del battesimo del principe.", fonti: [ostrowski, franklin]}
+    - {testo: "Se prese Chersoneso contro Bisanzio o per aiutarla.", fonti: [ostrowski, franklin]}
+  miti:
+    - {mito: "La Rus’ di Kiev era la Russia.", realta: "Era uno Stato medievale di molti popoli. Ne discendono in modi diversi Ucraina, Bielorussia e Russia, che allora non esistevano.", fonti: [plokhy, franklin]}
+certezza: {livello: medio, motivazione: "Conversione, matrimonio e alleanza sono confermati da più parti. I dettagli vengono da una cronaca tarda ed edificante."}
+conseguenze:
+  breve:
+    - {testo: "Arrivano clero, scrittura slava, chiese in pietra e leggi scritte.", fonti: [franklin, ilarione]}
+  lungo:
+    - {testo: "Dopo lo scisma del 1054 la regione resta nel mondo ortodosso.", fonti: [franklin]}
+    - {testo: "La contesa sull’eredità di Kiev accompagna l’invasione russa dell’Ucraina.", fonti: [plokhy, putin]}
+lettura:
+  testo:
+    - "Un accordo tra due sovrani in difficoltà diventò la fede sincera di milioni di persone. Le origini politiche non rendono falsa quella fede. La fede non rende sante le origini politiche."
+    - "Un battesimo di mille anni fa può unire credenti di Paesi diversi. Non può dire a nessuno a quale Stato appartiene, né dare diritto alla terra di un altro."
+  fonti: [cronaca, yahya, plokhy]
+collegati:
+  - {id: vichinghi, nota: "I fondatori scandinavi della dinastia."}
+  - {id: nicea, nota: "La fede definita dagli imperatori romani."}
+  - {id: holodomor, nota: "Un’altra pagina del rapporto tra Mosca e l’Ucraina."}
+fonti:
+  - {id: cronaca, tipo: primaria, citazione: "Racconto degli anni passati (Cronaca di Nestore), circa 1110", nota: "Scritta da monaci di Kiev."}
+  - {id: yahya, tipo: primaria, citazione: "Yahya di Antiochia, Storia, XI secolo", nota: "Cristiano arabo. Fonte indipendente da Kiev e da Costantinopoli."}
+  - {id: ilarione, tipo: primaria, citazione: "Ilarione di Kiev, Sermone sulla legge e la grazia, circa 1050"}
+  - {id: tatishchev, tipo: primaria, citazione: "«Cronaca di Gioacchino», in V. Tatiščev, Storia russa, XVIII secolo", nota: "Originale mai trovato, autenticità discussa."}
+  - {id: hrushevsky, tipo: primaria, citazione: "M. Hrushevsky, Storia dell’Ucraina-Rus’, dal 1898", nota: "Fondatore della storiografia nazionale ucraina."}
+  - {id: putin, tipo: primaria, citazione: "V. Putin, discorso del 18 marzo 2014 e «Sull’unità storica di russi e ucraini», 12 luglio 2021", nota: "Testo politico di parte."}
+  - {id: franklin, tipo: secondaria, citazione: "S. Franklin, J. Shepard, The Emergence of Rus 750-1200, 1996"}
+  - {id: ostrowski, tipo: secondaria, citazione: "D. Ostrowski, «The Account of Volodimer’s Conversion in the Povest’ vremennykh let», Harvard Ukrainian Studies 28, 2006"}
+  - {id: plokhy, tipo: secondaria, citazione: "S. Plokhy, The Gates of Europe: A History of Ukraine, 2015", nota: "Storico ucraino-americano."}

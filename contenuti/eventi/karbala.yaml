@@ -1,0 +1,115 @@
+id: karbala
+titolo: Karbala, sunniti e sciiti
+inizio: 680
+fine: 680
+dataTesto: 10 ottobre 680
+periodoLocale: califfato omayyade, 10 muharram 61
+luoghi:
+  - {nome: Karbala, lat: 32.6, lon: 44.03}
+  - {nome: Kufa, lat: 32.03, lon: 44.4}
+  - {nome: Damasco, lat: 33.5, lon: 36.3}
+  - {nome: Medina, lat: 24.47, lon: 39.6}
+aree: [vicino-oriente-nord-africa]
+temi: [religioni, guerre]
+inBreve: "Husayn, nipote di Muhammad, rifiuta di riconoscere un califfo per eredità. Con pochi familiari e compagni viene circondato, lasciato senz’acqua e ucciso da un esercito musulmano. Sciiti e sunniti lo piangono entrambi. Per gli sciiti quel giorno è il cuore stesso della fede."
+antefatti:
+  - {quando: "632", testo: "Muhammad muore. Parte dei credenti ritiene che abbia designato il cugino Ali. La maggioranza segue Abu Bakr.", fonti: [tabari, madelung], evento: egira}
+  - {quando: "656-661", testo: "Ali diventa califfo dopo l’uccisione di Uthman. Guerre civili, poi Ali è assassinato. Il potere passa a Mu‘awiya, degli Omayyadi.", fonti: [tabari, madelung]}
+  - {quando: "680", testo: "Mu‘awiya muore dopo aver fatto riconoscere erede il figlio Yazid. È una novità contestata.", fonti: [tabari, hawting]}
+fatti:
+  - {testo: "Notabili di Kufa invitarono Husayn a guidarli. Il governatore Ibn Ziyad fece uccidere il suo inviato e intimorì la città.", fonti: [abumikhnaf, tabari]}
+  - {testo: "Circa 4.000 soldati bloccarono Husayn a Karbala e gli impedirono di raggiungere l’Eufrate.", fonti: [abumikhnaf]}
+  - {testo: "Il 10 muharram fu ucciso con i suoi. La tradizione conta 72 combattenti. Tra i morti c’erano ragazzi e un bambino piccolo.", fonti: [abumikhnaf, tabari]}
+  - {testo: "Donne e bambini, tra cui la sorella Zaynab, furono portati prigionieri a Kufa e a Damasco, con le teste degli uccisi.", fonti: [tabari, mufid]}
+potere:
+  rapporto: "Uno Stato con migliaia di soldati contro alcune decine di uomini e le loro famiglie."
+  giustificazione: "Husayn spezzava l’unità dei musulmani rifiutando il giuramento."
+  riscontro: "Molte fonti dicono che Husayn offrì di andarsene. Gli fu chiesta la resa senza condizioni. La disparità rende difficile parlare di battaglia."
+  fonti: [abumikhnaf, tabari, madelung]
+bilancio:
+  vantaggio: "Yazid e il governatore, per pochissimo tempo."
+  danno: "La famiglia di Husayn. Nei secoli gli sciiti perseguitati, e tutti i musulmani uccisi in guerre tra confessioni."
+  prevale: "Gli Omayyadi sul campo, fino al 750. Husayn nella memoria."
+  fonti: [tabari, hawting, madelung]
+prospettive:
+  - parte: Husayn e la sua famiglia
+    ruolo: vittima
+    sintesi: Uno come me non giura fedeltà a uno come lui.
+    racconto: "Parole riferite dalla tradizione. Zaynab, davanti a Yazid, lo rimproverò in pubblico: puoi tramare quanto vuoi, non cancellerai la nostra memoria."
+    voce: altrui
+    motivi:
+      obiettivi: "Guidare la comunità con giustizia, o almeno non legittimare Yazid."
+      timori: "Essere ucciso anche se avesse taciuto."
+      convinzioni: "Il diritto della famiglia del Profeta e il dovere di opporsi all’ingiustizia."
+    lente: "I discorsi sono messi per iscritto decenni o secoli dopo."
+    fonti: [abumikhnaf, mufid, tabari]
+  - parte: Yazid e il governatore
+    ruolo: responsabile
+    sintesi: Un solo capo, o torna la guerra civile.
+    racconto: "Alcune fonti dicono che Yazid pianse e incolpò Ibn Ziyad. Non lo punì, però. Tre anni dopo il suo esercito saccheggiò Medina ribelle."
+    voce: altrui
+    motivi:
+      obiettivi: "Il giuramento di tutti."
+      timori: "Una rivolta in Iraq guidata dal nipote del Profeta."
+      convinzioni: "Chi divide la comunità va fermato."
+    lente: "Le storie furono scritte soprattutto sotto gli Abbasidi, nemici degli Omayyadi."
+    fonti: [tabari, hawting]
+  - parte: Abitanti di Kufa
+    ruolo: terzo
+    sintesi: I loro cuori sono con te, le spade contro di te.
+    racconto: "Avevano scritto lettere di sostegno, poi molti marciarono contro di lui per paura o denaro. Un ufficiale, al-Hurr, passò dalla sua parte e morì. Nel 685 altri Kufani, detti i Penitenti, andarono a farsi uccidere per espiare."
+    voce: diretta
+    motivi:
+      obiettivi: "Liberarsi dal dominio siriano."
+      timori: "Perdere paga e vita."
+      convinzioni: "Il rimorso diventò fede."
+    fonti: [abumikhnaf, tabari]
+  - parte: Memoria sciita
+    ruolo: osservatore
+    sintesi: Ogni giorno è Ashura, ogni terra è Karbala.
+    racconto: "Il lutto annuale, i pellegrinaggi e i drammi sacri tengono vivo il martirio. Per secoli furono anche una protesta contro sovrani ingiusti."
+    voce: diretta
+    interessi: "Fonda l’identità degli sciiti e la guida degli imam. Governi e movimenti moderni l’hanno usata per mobilitare."
+    fonti: [mufid, ayoub]
+  - parte: Memoria sunnita
+    ruolo: osservatore
+    sintesi: Una sciagura per tutti i musulmani.
+    racconto: "I sunniti onorano Husayn come signore dei giovani del paradiso. Su Yazid i dotti si divisero: alcuni lo maledicevano, altri invitavano a non farlo. Ibn Taymiyya condannò l’uccisione, ma anche i riti di lutto."
+    voce: diretta
+    interessi: "Conservare l’unità della comunità e il rispetto per i primi compagni del Profeta."
+    fonti: [ibntaymiyya, tabari]
+intreccio: "Una successione mai chiarita, conquiste che avevano reso il potere enorme, e una città divisa tra paura e speranza. Husayn non volle giurare e i suoi avversari non vollero lasciarlo partire. Così una crisi politica diventò sacra."
+vociMancanti: "Nessun testimone ha scritto di propria mano. Abu Mikhnaf, di Kufa, raccolse racconti due generazioni dopo, e ci è noto da citazioni. I soldati obbligati a marciare parlano poco."
+valutazione:
+  consenso:
+    - {testo: "L’uccisione e la disparità di forze sono accettate da storici musulmani di ogni scuola e non musulmani.", fonti: [madelung, hawting, tabari]}
+  contesi:
+    - {testo: "Quanto fu diretta la responsabilità di Yazid.", fonti: [tabari, madelung, hawting]}
+    - {testo: "Il numero dei morti, 72 o più.", fonti: [abumikhnaf, madelung]}
+  miti:
+    - {mito: "Sunniti e sciiti si combattono da 1.400 anni.", realta: "Per lunghi periodi hanno convissuto e si sono sposati tra loro. Le guerre ebbero quasi sempre cause politiche precise.", fonti: [hawting, ayoub]}
+    - {mito: "I sunniti stanno dalla parte di chi uccise Husayn.", realta: "Lo considerano un martire. Il dissenso riguarda la guida della comunità e il lutto rituale.", fonti: [ibntaymiyya, ayoub]}
+certezza: {livello: medio, motivazione: "Il fatto è sicuro. Parole e dettagli vengono da racconti raccolti più tardi, con forte carica religiosa."}
+conseguenze:
+  breve:
+    - {testo: "Scoppia una seconda guerra civile. A Kufa al-Mukhtar uccide molti dei responsabili.", fonti: [tabari, hawting]}
+  lungo:
+    - {testo: "Nel 750 una rivolta in nome della famiglia del Profeta abbatte gli Omayyadi. Gli Abbasidi poi perseguitano a loro volta i discendenti di Ali.", fonti: [hawting]}
+    - {testo: "Karbala diventa meta di uno dei più grandi pellegrinaggi del mondo, e bersaglio di attentati.", fonti: [ayoub]}
+lettura:
+  testo:
+    - "Si può discutere chi avesse titolo a guidare i musulmani nel 680. Non c’è scuola che difenda la sete imposta ai bambini. Su questo le due memorie si incontrano."
+    - "La storia di un uomo ucciso per non aver giurato a un potere ingiusto parla anche a chi non è musulmano. Usarla per odiare i vicini di oggi, che di quella morte non hanno colpa, la capovolge."
+  fonti: [tabari, mufid, ibntaymiyya, madelung]
+collegati:
+  - {id: egira, nota: "La comunità fondata dal nonno di Husayn."}
+  - {id: conquiste-arabe, nota: "L’impero che rese il califfato una posta enorme."}
+  - {id: baghdad-1258, nota: "La fine del califfato abbaside."}
+fonti:
+  - {id: abumikhnaf, tipo: primaria, citazione: "Abu Mikhnaf (morto nel 774), racconto dell’uccisione di Husayn, conservato in al-Tabari", nota: "Kufano, con simpatie per gli Alidi."}
+  - {id: tabari, tipo: primaria, citazione: "Al-Tabari, Storia dei profeti e dei re, anni 60-66 dell’egira, circa 915", nota: "Sunnita. Riporta versioni diverse."}
+  - {id: mufid, tipo: primaria, citazione: "Al-Shaykh al-Mufid, Kitab al-irshad, circa 1000", nota: "Voce sciita."}
+  - {id: ibntaymiyya, tipo: primaria, citazione: "Ibn Taymiyya, Minhaj al-sunna, XIV secolo", nota: "Voce sunnita, polemica verso gli sciiti."}
+  - {id: madelung, tipo: secondaria, citazione: "W. Madelung, «Ḥosayn b. ‘Ali», Encyclopædia Iranica, 2004; The Succession to Muḥammad, 1997"}
+  - {id: hawting, tipo: secondaria, citazione: "G. R. Hawting, The First Dynasty of Islam, 2ª ed. 2000"}
+  - {id: ayoub, tipo: secondaria, citazione: "M. Ayoub, Redemptive Suffering in Islam, 1978"}

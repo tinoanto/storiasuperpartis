@@ -1,0 +1,118 @@
+id: mahmud-ghazna
+titolo: Mahmud di Ghazna e le incursioni in India
+inizio: 1000
+fine: 1027
+dataTesto: 1000-1027
+periodoLocale: sultanato ghaznavide
+luoghi:
+  - {nome: Ghazna (Afghanistan), lat: 33.55, lon: 68.42}
+  - {nome: Mathura, lat: 27.5, lon: 77.67}
+  - {nome: Somnath, lat: 20.89, lon: 70.4}
+  - {nome: Multan, lat: 30.2, lon: 71.47}
+  - {nome: Rayy, lat: 35.6, lon: 51.45}
+aree: [asia-meridionale, asia-centrale]
+temi: [guerre, religioni, economia]
+inBreve: "Un sultano dell’attuale Afghanistan saccheggia più volte il nord dell’India, i suoi templi e la sua gente. Con quell’oro fa di Ghazna una capitale di poeti e scienziati. Colpisce anche altri musulmani. Otto secoli dopo i colonizzatori inglesi fanno di lui la prova di un odio eterno tra due religioni."
+antefatti:
+  - {quando: "977-997", testo: "Sebuktigin, ex schiavo soldato turco, fonda un regno a Ghazna. Combatte i re Shahi del Punjab, che cercano a loro volta di fermarlo.", fonti: [utbi, bosworth]}
+  - {quando: "999", testo: "Il califfo di Baghdad riconosce Mahmud, che promette campagne annuali in India.", fonti: [utbi, bosworth]}
+fatti:
+  - {testo: "Mahmud guidò forse diciassette spedizioni verso l’India. Sconfisse i re Shahi e annesse il Punjab.", fonti: [utbi, nazim]}
+  - {testo: "Nel 1018 prese Mathura e Kannauj. Il suo storico al-‘Utbi dice che i templi di Mathura furono bruciati e che 53.000 prigionieri fecero crollare il prezzo degli schiavi.", fonti: [utbi]}
+  - {testo: "Nel 1026 saccheggiò il tempio di Somnath e ne spezzò il simbolo di Shiva. La cifra di 50.000 morti compare in cronache islamiche che volevano esaltarlo.", fonti: [gardizi, birunifonte, thapar]}
+  - {testo: "Fece strage di musulmani ismailiti a Multan. Nel 1029 a Rayy impiccò sciiti e bruciò biblioteche.", fonti: [gardizi, bosworth]}
+potere:
+  rapporto: "Cavalleria professionale e mobile contro regni ricchi, divisi e spesso in guerra tra loro."
+  giustificazione: "La guerra contro gli idolatri, approvata dal califfo."
+  riscontro: "Colpiva i templi più ricchi, non i più vicini. Aveva soldati e ufficiali indù, e coniò anche monete con scritte in sanscrito."
+  fonti: [bosworth, thapar, monete]
+bilancio:
+  vantaggio: "Mahmud, il suo esercito, i dotti e gli artisti mantenuti a Ghazna."
+  danno: "Le persone uccise o vendute in India, i sacerdoti e i fedeli dei templi. Gli ismailiti e gli sciiti."
+  prevale: "Mahmud finché visse. Il suo impero si ridusse in pochi decenni, e Ghazna fu incendiata da altri musulmani nel 1150-51."
+  fonti: [utbi, birunifonte, bosworth]
+prospettive:
+  - parte: Mahmud e la sua corte
+    ruolo: vincitore
+    sintesi: Distruttore di idoli, non venditore di idoli.
+    racconto: "Rispose così a chi gli offriva un riscatto per la statua, narra un poeta persiano due secoli dopo. Poeti contemporanei come Farrukhi lodavano insieme pietà e bottino."
+    voce: diretta
+    motivi:
+      obiettivi: "Oro, elefanti, schiavi, prestigio."
+      timori: "Rivali turchi in Asia centrale e un esercito da pagare."
+      convinzioni: "Combattere gli idoli è un merito."
+    fonti: [utbi, farrukhi, thapar]
+  - parte: Popolazioni e regni dell’India del nord
+    ruolo: vittima
+    sintesi: Le loro ricchezze sparse come polvere, e il rancore è rimasto.
+    racconto: "Lo osserva al-Biruni, non un indiano. Poemi e iscrizioni del Gujarat del secolo seguente parlano di pellegrinaggi e di restauri a Somnath, e quasi tacciono del saccheggio. Perché, è discusso."
+    voce: altrui
+    motivi:
+      obiettivi: "Difendere città, santuari, famiglie. I re, anche il proprio primato sui vicini."
+      timori: "Una nuova stagione secca, quando la cavalleria tornava."
+      convinzioni: "Il dio può lasciare la sua immagine e tornarvi."
+    fonti: [birunifonte, veraval, thapar]
+  - parte: Al-Biruni
+    ruolo: osservatore
+    sintesi: Ha rovinato la prosperità del paese.
+    racconto: "Scienziato portato a Ghazna dopo la conquista della sua patria, imparò il sanscrito e studiò con maestri indiani. Scrisse un’opera sull’India cercando di riferire, non di attaccare. Diede ai saccheggi la colpa dell’odio verso i musulmani."
+    voce: diretta
+    interessi: "Dipendeva dal sultano, e lo scrisse quando era già morto."
+    fonti: [birunifonte]
+  - parte: Ismailiti e sciiti
+    ruolo: vittima
+    sintesi: Musulmani, uccisi da chi diceva di combattere gli infedeli.
+    racconto: "Erano legati ai califfi fatimidi, rivali di Baghdad. Per Mahmud erano eretici e agenti nemici."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare fede, città, libri."
+      timori: "La forca, l’accusa di eresia."
+      convinzioni: "La guida spetta agli imam discendenti di Ali."
+    fonti: [gardizi, bosworth]
+  - parte: Impero britannico e politica moderna
+    ruolo: osservatore
+    sintesi: Abbiamo vendicato un insulto di ottocento anni.
+    racconto: "Nel 1842 il governatore Ellenborough fece portare da Ghazni presunte porte di Somnath. Non venivano da lì. Nel 1990 da Somnath partì una marcia nazionalista che precedette la distruzione della moschea di Ayodhya."
+    voce: diretta
+    interessi: "Agli inglesi conveniva apparire protettori degli indù. Ai nazionalisti, un torto antico da riparare su vicini di oggi."
+    fonti: [ellenborough, thapar]
+intreccio: "Un esercito di schiavi soldati andava pagato ogni anno, i templi custodivano oro e i regni vicini non si aiutavano. La religione diede al saccheggio un linguaggio nobile. La credevano davvero, e ne vivevano."
+vociMancanti: "Dei prigionieri marciati attraverso i passi non resta un nome. Manca un racconto indiano contemporaneo delle spedizioni."
+valutazione:
+  consenso:
+    - {testo: "Le incursioni causarono morti, riduzioni in schiavitù e distruzioni di templi su larga scala.", fonti: [nazim, bosworth, birunifonte]}
+    - {testo: "Bottino e finanze dello Stato ebbero un ruolo centrale.", fonti: [bosworth, nazim]}
+  contesi:
+    - {testo: "Le cifre dei morti, scritte per celebrare.", fonti: [thapar, bosworth]}
+    - {testo: "Quanto contasse la fede. Nazim la riduce a poco, altri storici la ritengono un motivo autentico.", fonti: [nazim, bosworth]}
+    - {testo: "Che cosa significhi il silenzio dei testi indiani su Somnath. Per Thapar il fatto non fu vissuto come trauma collettivo. I critici le rispondono che il dolore può non essere stato scritto.", fonti: [thapar]}
+  miti:
+    - {mito: "Provò che indù e musulmani sono nemici da sempre.", realta: "Nel 1264 a Somnath un mercante musulmano ebbe terra per una moschea, con l’accordo dei notabili indù.", fonti: [veraval, thapar]}
+    - {mito: "Fu solo un ladro, la religione non c’entrava.", realta: "Le sue lettere e i suoi poeti la mettono al centro, e i templi furono profanati di proposito.", fonti: [utbi, farrukhi]}
+certezza: {livello: medio, motivazione: "Le spedizioni sono sicure e confermate da al-Biruni. Cifre e dettagli vengono da lodatori del sultano."}
+conseguenze:
+  breve:
+    - {testo: "Il Punjab passa ai Ghaznavidi, e Lahore diventa un centro di cultura persiana.", fonti: [bosworth]}
+  lungo:
+    - {testo: "Alla fine del XII secolo altri sovrani dell’Afghanistan aprono la strada al sultanato di Delhi.", fonti: [bosworth]}
+    - {testo: "Mahmud resta un eroe per alcuni e un mostro per altri. Il Pakistan ha dato il suo nome a un missile, l’India ha ricostruito Somnath nel 1951.", fonti: [thapar]}
+lettura:
+  testo:
+    - "Non serve sapere quanto Mahmud credesse per giudicare ciò che fece a Mathura. Per chi fu venduto, un predatore sincero e uno cinico sono la stessa cosa."
+    - "Il testimone più prezioso è un musulmano al suo servizio, che studiò la lingua dei vinti e scrisse che erano stati rovinati. Dopo Mahmud vennero secoli di guerre e anche di vita comune. Chi racconta solo una delle due cose sta parlando del presente."
+  fonti: [birunifonte, utbi, veraval, thapar]
+collegati:
+  - {id: conquiste-arabe, nota: "Le prime spedizioni arabe nel Sind."}
+  - {id: karbala, nota: "La frattura tra musulmani, riaperta a Multan e Rayy."}
+  - {id: spartizione-india, nota: "Dove portò l’idea di due popoli inconciliabili."}
+fonti:
+  - {id: birunifonte, tipo: primaria, citazione: "Al-Biruni, Libro sull’India, circa 1030, capitoli 1 e 58", nota: "Contemporaneo, critico verso il proprio sovrano."}
+  - {id: utbi, tipo: primaria, citazione: "Al-‘Utbi, Kitab al-Yamini, circa 1021", nota: "Segretario del sultano, celebrativo."}
+  - {id: gardizi, tipo: primaria, citazione: "Gardizi, Zayn al-akhbar, circa 1050"}
+  - {id: farrukhi, tipo: primaria, citazione: "Farrukhi Sistani, ode su Somnath, circa 1026", nota: "Poeta di corte."}
+  - {id: monete, tipo: primaria, citazione: "Monete bilingui arabo-sanscrito di Mahmudpur (Lahore), 1027-1028"}
+  - {id: veraval, tipo: primaria, citazione: "Iscrizione di Veraval in sanscrito e arabo, 1264"}
+  - {id: ellenborough, tipo: primaria, citazione: "Lord Ellenborough, proclama ai principi e ai popoli dell’India, 16 novembre 1842"}
+  - {id: nazim, tipo: secondaria, citazione: "M. Nazim, The Life and Times of Sulṭān Maḥmūd of Ghazna, 1931"}
+  - {id: bosworth, tipo: secondaria, citazione: "C. E. Bosworth, The Ghaznavids: Their Empire in Afghanistan and Eastern Iran, 1963"}
+  - {id: thapar, tipo: secondaria, citazione: "R. Thapar, Somanatha: The Many Voices of a History, 2004", nota: "Storica indiana, critica verso il nazionalismo religioso. La sua lettura è contestata."}

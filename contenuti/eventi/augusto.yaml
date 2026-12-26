@@ -110,6 +110,7 @@ collegati:
   - {id: gallia, nota: "La conquista che diede a Cesare il suo esercito."}
   - {id: kush, nota: "Il regno nubiano che trattò alla pari."}
   - {id: gesu, nota: "Un suddito nato sotto il suo regno."}
+  - {id: fine-roma-occidente, nota: "La fine del sistema in Occidente, cinque secoli dopo."}
 fonti:
   - {id: resgestae, tipo: primaria, citazione: "Augusto, Res Gestae, 14 d.C.", nota: "Autocelebrazione."}
   - {id: tacito, tipo: primaria, citazione: "Tacito, Annali I, 1-10 e I, 59-61; II, 88, circa 116"}

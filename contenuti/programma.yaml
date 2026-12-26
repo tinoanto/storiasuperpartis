@@ -53,23 +53,23 @@
     - teotihuacan
     - aksum
     - nicea
-    - {quando: "376-476", titolo: "La fine dell’impero romano d’Occidente"}
+    - fine-roma-occidente
 - epoca: 500 – 1500
   eventi:
-    - {quando: "541-549", titolo: "La peste di Giustiniano"}
+    - peste-giustiniano
     - egira
-    - {quando: "618-907", titolo: "La Cina dei Tang e la rivolta di An Lushan"}
-    - {quando: "632-750", titolo: "Le conquiste arabe"}
-    - {quando: "680", titolo: "Karbala, sunniti e sciiti"}
-    - {quando: "circa 700-1500", titolo: "La tratta transahariana e dell’oceano Indiano"}
-    - {quando: "772-804", titolo: "Carlo Magno e la conversione forzata dei sassoni"}
+    - tang-an-lushan
+    - conquiste-arabe
+    - karbala
+    - tratta-transahariana
+    - carlo-magno-sassoni
     - maya
-    - {quando: "793-1066", titolo: "I vichinghi, mercanti e razziatori"}
+    - vichinghi
     - traduzioni-baghdad
-    - {quando: "802-1431", titolo: "Angkor"}
-    - {quando: "869-883", titolo: "La rivolta degli Zanj"}
-    - {quando: "988", titolo: "Il battesimo della Rus’ di Kiev"}
-    - {quando: "1000-1027", titolo: "Mahmud di Ghazna e le incursioni in India"}
+    - angkor
+    - zanj
+    - rus-kiev
+    - mahmud-ghazna
     - polinesia
     - stampa
     - cahokia

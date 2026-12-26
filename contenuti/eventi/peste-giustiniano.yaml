@@ -1,0 +1,104 @@
+id: peste-giustiniano
+titolo: La peste di Giustiniano
+inizio: 541
+fine: 549
+dataTesto: 541-549, con ritorni fino al 750 circa
+periodoLocale: impero romano d’Oriente; Persia sasanide
+luoghi:
+  - {nome: Pelusio (Egitto), lat: 31.04, lon: 32.55}
+  - {nome: Costantinopoli (Istanbul), lat: 41.01, lon: 28.97}
+  - {nome: Ctesifonte, lat: 33.1, lon: 44.6}
+  - {nome: Aschheim (Baviera), lat: 48.17, lon: 11.72}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [epidemie, economia]
+inBreve: "La prima grande epidemia di peste documentata arriva dai porti d’Egitto a Costantinopoli e viaggia con il grano e gli eserciti. I testimoni parlano della fine del mondo. Gli storici di oggi discutono se abbia ucciso metà della popolazione o molto meno. L’imperatore continua intanto a chiedere le tasse dei morti."
+antefatti:
+  - {quando: "533-540", testo: "Giustiniano conquista l’Africa dei Vandali e invade l’Italia dei Goti, con tasse pesanti e molte stragi.", fonti: [procopio], evento: fine-roma-occidente}
+  - {quando: "536-540", testo: "Eruzioni vulcaniche oscurano il sole. Seguono anni freddi e raccolti scarsi.", fonti: [procopio, harper]}
+fatti:
+  - {testo: "La malattia comparve a Pelusio nel 541 e raggiunse Costantinopoli nella primavera del 542.", fonti: [procopio]}
+  - {testo: "Era peste bubbonica. Il DNA del batterio Yersinia pestis è stato trovato in sepolture dell’epoca in Germania, Inghilterra, Francia e Spagna.", fonti: [keller]}
+  - {testo: "Procopio parla di 10.000 morti al giorno nella capitale, Giovanni di Efeso di 230.000 corpi contati. Sono cifre di testimoni, non verificabili.", fonti: [procopio, giovanni]}
+  - {testo: "Un editto del 544 vietò a lavoratori e artigiani di chiedere paghe più alte.", fonti: [novelle]}
+potere:
+  rapporto: "Il batterio non sceglieva. Chi doveva seppellire, coltivare e pagare per tutti, invece, era scelto."
+  giustificazione: "La malattia era un castigo divino, e lo Stato doveva continuare a vivere."
+  riscontro: "Secondo Procopio, ai proprietari superstiti si chiedevano anche le imposte dei vicini morti. Una legge collegò le pestilenze ai rapporti tra uomini e minacciò punizioni."
+  fonti: [procopio, novelle]
+bilancio:
+  vantaggio: "Quasi nessuno. Alcuni lavoratori superstiti, che poterono chiedere di più, finché la legge lo impedì."
+  danno: "Le città affollate, i villaggi lungo le rotte del grano, i poveri sepolti in fosse comuni."
+  prevale: "La malattia, che tornò a ondate per due secoli."
+  fonti: [procopio, giovanni, sarris]
+prospettive:
+  - parte: Giustiniano e il governo
+    ruolo: responsabile
+    sintesi: La guerra e le entrate non possono fermarsi.
+    racconto: "Pagò sepolture e aiuti nella capitale, dove si ammalò lui stesso. Non fermò le guerre in Italia e contro la Persia, né la riscossione."
+    voce: diretta
+    motivi:
+      obiettivi: "Ricomporre l’impero romano, tenere i conti."
+      timori: "Eserciti vuoti, prezzi e paghe in salita."
+      convinzioni: "Dio punisce i peccati dei sudditi."
+    lente: "Procopio nella Storia segreta lo odia. La sua accusa va presa con cautela."
+    fonti: [novelle, procopio]
+  - parte: Abitanti di Costantinopoli e dell’Egitto
+    ruolo: vittima
+    sintesi: Nessuno usciva senza un’etichetta con il proprio nome.
+    racconto: "Giovanni di Efeso racconta che la gente portava un nome addosso per essere sepolta dai suoi. Le torri delle mura furono riempite di corpi. Medici e parenti si consumavano nell’assistenza."
+    voce: diretta
+    motivi:
+      obiettivi: "Curare, seppellire con dignità, mangiare."
+      timori: "Morire soli, il giudizio di Dio."
+      convinzioni: "Demoni, castigo, santi protettori."
+    fonti: [giovanni, procopio]
+  - parte: Popoli in guerra con Costantinopoli
+    ruolo: terzo
+    sintesi: La morte passò il fronte insieme ai soldati.
+    racconto: "La peste colpì anche la Persia, e Cosroe ritirò le truppe dall’Azerbaigian. Nell’Italia già devastata dalla guerra gotica è difficile separare i morti di peste da quelli di fame e di spada."
+    voce: altrui
+    motivi:
+      obiettivi: "Difendersi dall’impero, o approfittarne."
+      timori: "Il contagio nell’accampamento."
+      convinzioni: "Poco note da loro stessi."
+    fonti: [procopio]
+  - parte: Storici e genetisti di oggi
+    ruolo: osservatore
+    sintesi: Fu una catastrofe, o ce l’hanno raccontata così?
+    racconto: "Harper pensa a perdite fino alla metà della popolazione. Mordechai e altri, nel 2019, non trovano segni di un crollo in papiri, monete e pollini. Sarris risponde che leggi e finanze mostrano una crisi vera."
+    voce: diretta
+    interessi: "Ognuno pesa di più le prove della propria disciplina. Le epidemie recenti hanno acceso il dibattito."
+    fonti: [harper, mordechai, sarris]
+intreccio: "Le navi del grano che sfamavano la capitale portarono anche ratti e pulci. Guerre e tasse avevano già indebolito i villaggi. Un impero così collegato era forte, e proprio per questo vulnerabile."
+vociMancanti: "I villaggi egiziani e siriani lasciano ricevute, non racconti. Dell’Africa a sud del Sahara e dell’Asia centrale, da cui il batterio forse proviene, non sappiamo quasi nulla."
+valutazione:
+  consenso:
+    - {testo: "La malattia fu peste e raggiunse anche l’Europa del nord.", fonti: [keller, mordechai]}
+  contesi:
+    - {testo: "Quante persone morirono. Le stime vanno da una frazione modesta a metà della popolazione del Mediterraneo.", fonti: [harper, mordechai, sarris]}
+    - {testo: "Se aprì la strada alle conquiste arabe un secolo dopo.", fonti: [harper, mordechai]}
+  miti:
+    - {mito: "Uccise 50 o 100 milioni di persone.", realta: "Sono calcoli moderni fatti su poche cifre letterarie. Nessun documento li conferma.", fonti: [mordechai]}
+certezza: {livello: conteso, motivazione: "Malattia e diffusione sono provate. La scala delle morti è oggetto di un disaccordo aperto."}
+conseguenze:
+  breve:
+    - {testo: "Lo Stato perde entrate e conia monete d’oro più leggere.", fonti: [sarris]}
+  lungo:
+    - {testo: "La peste torna a ondate fino all’VIII secolo, poi scompare per seicento anni.", fonti: [harper, keller]}
+lettura:
+  testo:
+    - "Non conosciamo il numero dei morti e forse non lo conosceremo. Sappiamo che chi li vide pensò di non avere parole, e che questo conta anche senza una statistica."
+    - "Il batterio fu una disgrazia. Chiedere ai vivi le tasse dei morti, bloccare le paghe e cercare un gruppo da incolpare furono scelte. Sono le stesse che ritroveremo nel Trecento."
+  fonti: [giovanni, procopio, novelle, mordechai]
+collegati:
+  - {id: fine-roma-occidente, nota: "I regni che Giustiniano volle riconquistare."}
+  - {id: peste-nera, nota: "Lo stesso batterio, ottocento anni dopo."}
+  - {id: conquiste-arabe, nota: "Il secolo seguente nelle stesse terre."}
+fonti:
+  - {id: procopio, tipo: primaria, citazione: "Procopio, Guerre II, 22-24 e IV, 14; Storia segreta, 23", nota: "Testimone. Celebrativo nelle Guerre, feroce nella Storia segreta."}
+  - {id: giovanni, tipo: primaria, citazione: "Giovanni di Efeso, Storia ecclesiastica, brani conservati nella Cronaca di Zuqnin", nota: "Testimone siriaco, di una Chiesa in contrasto con l’imperatore."}
+  - {id: novelle, tipo: primaria, citazione: "Giustiniano, Novelle 77, 122 (544) e 141 (559)"}
+  - {id: harper, tipo: secondaria, citazione: "K. Harper, The Fate of Rome, 2017"}
+  - {id: mordechai, tipo: secondaria, citazione: "L. Mordechai et al., «The Justinianic Plague: An inconsequential pandemic?», PNAS 116, 2019"}
+  - {id: sarris, tipo: secondaria, citazione: "P. Sarris, «New Approaches to the “Plague of Justinian”», Past & Present 254, 2022"}
+  - {id: keller, tipo: secondaria, citazione: "M. Keller et al., «Ancient Yersinia pestis genomes from across Western Europe», PNAS 116, 2019"}

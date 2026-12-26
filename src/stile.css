@@ -76,12 +76,19 @@ progress::-moz-progress-bar { background: var(--accento); }
 .segno { outline: none; }
 .segno .bersaglio { fill: transparent; }
 .segno .punto { fill: var(--segno); stroke: var(--foglio); stroke-width: 2; }
-.segno line { stroke: var(--segno); opacity: 0; }
-.segno.attivo line { opacity: 1; }
+.segno line { stroke: var(--inchiostro); }
+.gruppo { cursor: pointer; }
+.gruppo text { fill: var(--foglio); font: 600 11px var(--ui); text-anchor: middle; pointer-events: none; }
 .segno.attivo .punto { fill: var(--inchiostro); stroke-width: 3; }
 .segno:focus-visible .bersaglio { stroke: var(--accento); stroke-width: 2; }
 .didascalia { font-size: 0.85rem; color: var(--tenue); padding-right: 5.5rem; min-height: 2.6rem; }
 .didascalia b { color: var(--inchiostro); }
+.vicini { border-top: 1px solid var(--linea); padding: 0.75rem 0; font-size: 0.9rem; }
+.vicini p { margin: 0; outline: none; }
+.vicini ul { margin: 0.4rem 0 0.75rem; padding: 0; list-style: none; max-height: 16rem; overflow-y: auto; }
+.vicini li { padding: 0.3rem 0; }
+.vicini li span { color: var(--tenue); }
+.vicini button { margin-right: 0.4rem; }
 .comandi { display: flex; gap: 0.3rem; }
 .comandi button { width: 2.25rem; padding: 0; background: var(--foglio); }
 .mappa .comandi { position: absolute; right: 0.75rem; bottom: 0.9rem; }

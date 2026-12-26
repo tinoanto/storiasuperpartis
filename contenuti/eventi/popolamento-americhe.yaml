@@ -80,6 +80,7 @@ collegati:
   - {id: sahul, nota: "Un altro continente popolato per la prima volta."}
   - {id: caral, nota: "Una delle prime società complesse nate dai loro discendenti."}
   - {id: little-bighorn, nota: "Che cosa accadde quando altri pretesero quella terra."}
+  - {id: vichinghi, nota: "I primi europei documentati nel continente."}
 fonti:
   - {id: deloria, tipo: primaria, citazione: "V. Deloria Jr., Red Earth, White Lies: Native Americans and the Myth of Scientific Fact, 1995", nota: "Voce nativa e militante, usata per il punto di vista e non per le date."}
   - {id: bennett, tipo: primaria, citazione: "M. R. Bennett et al., «Evidence of humans in North America during the Last Glacial Maximum», Science 373, 2021", nota: "Pubblica le impronte. Autori della scoperta."}

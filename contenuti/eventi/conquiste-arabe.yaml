@@ -1,0 +1,119 @@
+id: conquiste-arabe
+titolo: Le conquiste arabe
+inizio: 632
+fine: 750
+dataTesto: 632-750
+periodoLocale: califfi di Medina e califfato omayyade
+luoghi:
+  - {nome: Medina, lat: 24.47, lon: 39.6}
+  - {nome: Fiume Yarmuk, lat: 32.8, lon: 35.95}
+  - {nome: Ctesifonte, lat: 33.1, lon: 44.6}
+  - {nome: Alessandria d’Egitto, lat: 31.2, lon: 29.9}
+  - {nome: "Istakhr, in Persia", lat: 29.98, lon: 52.9}
+  - {nome: Cartagine (Tunisia), lat: 36.85, lon: 10.33}
+  - {nome: Toledo, lat: 39.86, lon: -4.03}
+aree: [vicino-oriente-nord-africa, asia-centrale, europa, asia-meridionale]
+temi: [guerre, religioni]
+inBreve: "In un secolo eserciti partiti dall’Arabia conquistano terre dalla Spagna all’Indo. Cade l’impero persiano, quello romano d’Oriente perde le province più ricche. Molte città si arrendono e conservano il proprio culto pagando un tributo. Altre vengono prese con stragi e schiavitù. La conversione in massa arriverà solo nei secoli seguenti."
+antefatti:
+  - {quando: "602-628", testo: "Romani d’Oriente e Persiani si combattono fino a sfinirsi. Gerusalemme è saccheggiata dai Persiani nel 614.", fonti: [sebeos, hoyland]}
+  - {quando: "622-632", testo: "Muhammad riunisce gran parte dell’Arabia attorno alla nuova fede. Alla sua morte alcune tribù si staccano e sono sottomesse con le armi.", fonti: [baladhuri, kennedy], evento: egira}
+fatti:
+  - {testo: "Tra il 634 e il 642 gli eserciti arabi sconfissero Romani e Persiani e presero Siria, Palestina, Iraq ed Egitto.", fonti: [sebeos, baladhuri, giovanni]}
+  - {testo: "Gerusalemme si arrese intorno al 637-638 con garanzie per abitanti e chiese. Il testo dell’accordo ci è giunto in versioni tarde.", fonti: [tabari, hoyland]}
+  - {testo: "In Egitto Giovanni di Nikiu racconta il massacro degli abitanti della città di Nikiu.", fonti: [giovanni]}
+  - {testo: "Nel 711 un esercito in gran parte berbero sbarcò in Spagna. Nello stesso periodo altri raggiunsero il Sind e l’Asia centrale.", fonti: [cronaca754, baladhuri]}
+potere:
+  rapporto: "All’inizio eserciti piccoli contro due imperi esausti. In seguito un califfato ricco contro regni e tribù divise."
+  giustificazione: "Dio ci ha mandati a liberare gli uomini dal servizio di altri uomini."
+  riscontro: "I nuovi signori ridussero spesso le persecuzioni tra cristiani. Presero anche terre, tributi e schiavi, e per decenni trattarono i nuovi musulmani non arabi come inferiori."
+  fonti: [tabari, baladhuri, kennedy]
+bilancio:
+  vantaggio: "Le élite arabe e chi amministrava per loro. Alcune minoranze prima perseguitate."
+  danno: "Le città prese d’assalto, i Berberi ridotti in schiavitù, i contadini che cambiarono solo esattore."
+  prevale: "Il califfato, e nel tempo l’islam e la lingua araba."
+  fonti: [baladhuri, giovanni, kennedy]
+prospettive:
+  - parte: Conquistatori arabi musulmani
+    ruolo: vincitore
+    sintesi: Eravamo poveri e divisi, Dio ci ha dato questa terra.
+    racconto: "Le storie musulmane celebrano la fede e la sobrietà, e ammettono l’attrazione del bottino. Regole attribuite ad Abu Bakr vietavano di uccidere bambini, donne e vecchi. Non furono sempre rispettate."
+    voce: diretta
+    motivi:
+      obiettivi: "Diffondere il dominio dei credenti, dividere terre e paghe."
+      timori: "Il ritorno delle guerre tra tribù."
+      convinzioni: "La vittoria è un segno di Dio."
+    lente: "Testi scritti da uno a due secoli dopo."
+    fonti: [baladhuri, tabari]
+  - parte: Cristiani ed ebrei del Vicino Oriente
+    ruolo: terzo
+    sintesi: Per alcuni una punizione, per altri un sollievo.
+    racconto: "Il patriarca Sofronio pianse campagne devastate. Il vescovo siriaco Isho’yahb scrisse che gli arabi onoravano chiese e monaci. Gli ebrei poterono tornare a vivere a Gerusalemme."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare culto, case, monasteri."
+      timori: "Saccheggio, tributo in aumento, conversioni."
+      convinzioni: "Dio ci castiga per i nostri peccati, o per quelli degli eretici."
+    fonti: [sofronio, ishoyahb, giovanni]
+  - parte: Persiani
+    ruolo: sconfitto
+    sintesi: Il fuoco dei nostri templi si spegne.
+    racconto: "L’ultimo re Yazdgard fu ucciso in fuga nel 651. Istakhr si ribellò e fu presa con una strage. Lo zoroastrismo resistette per secoli, poi divenne una minoranza. La lingua e la cultura persiane rinacquero dentro l’islam."
+    voce: altrui
+    motivi:
+      obiettivi: "Salvare regno, terre e fede."
+      timori: "La fine dei tempi, annunciata nei loro testi."
+      convinzioni: "Ahura Mazda alla fine vincerà."
+    fonti: [baladhuri, bundahishn, hoyland]
+  - parte: Berberi
+    ruolo: vittima
+    sintesi: Musulmani anche noi, ma ci prendono le figlie come tributo.
+    racconto: "Resistettero a lungo, secondo la tradizione anche con una donna, la Kahina. Molti si convertirono e conquistarono la Spagna. Nel 740 si ribellarono al califfo in nome dell’uguaglianza tra musulmani."
+    voce: altrui
+    motivi:
+      obiettivi: "Autonomia, poi parità."
+      timori: "Razzie di schiavi, tasse da infedeli pur essendo credenti."
+      convinzioni: "Il più degno guidi, da qualunque popolo venga."
+    fonti: [tabari, kennedy]
+intreccio: "Due imperi si erano distrutti a vicenda e avevano alienato i propri sudditi. Una fede nuova diede a tribù rivali un nemico e un premio comuni. Ogni vittoria pagò la successiva, finché i vinti convertiti chiesero di contare quanto i vincitori."
+vociMancanti: "I contadini d’Egitto parlano nei papiri delle tasse, non dei sentimenti. Mancano racconti berberi e sogdiani dell’epoca, e la voce di chi fu venduto."
+valutazione:
+  consenso:
+    - {testo: "La conquista fu rapida, la conversione della maggioranza lenta, spesso di secoli.", fonti: [kennedy, hoyland]}
+    - {testo: "Le condizioni variarono molto da luogo a luogo, dalla resa pattuita al massacro.", fonti: [kennedy, baladhuri]}
+  contesi:
+    - {testo: "Quanto contarono la fede e quanto il bottino e la politica.", fonti: [hoyland, donner]}
+    - {testo: "Se all’inizio il movimento fosse già una religione distinta o comprendesse anche ebrei e cristiani.", fonti: [donner, hoyland]}
+  miti:
+    - {mito: "L’islam si diffuse solo con la spada.", realta: "La spada portò il dominio. La conversione avvenne per lo più in seguito, per fede, convenienza e pressioni sociali e fiscali.", fonti: [kennedy]}
+    - {mito: "I conquistatori furono accolti ovunque come liberatori.", realta: "Alcuni gruppi li preferirono ai vecchi padroni. Molti altri si difesero e furono uccisi o ridotti in schiavitù.", fonti: [giovanni, sofronio, kennedy]}
+    - {mito: "Omar fece bruciare la biblioteca di Alessandria.", realta: "Il racconto compare circa sei secoli dopo ed è ritenuto una leggenda.", fonti: [kennedy]}
+certezza: {livello: medio, motivazione: "Il quadro è confermato da autori di fedi diverse e da papiri. Battaglie, numeri e accordi sono spesso ricostruzioni posteriori."}
+conseguenze:
+  breve:
+    - {testo: "Le lotte per la guida della comunità portano a guerre civili tra musulmani.", fonti: [tabari, kennedy]}
+  lungo:
+    - {testo: "Dalla Spagna all’Asia centrale si forma uno spazio di scambi, scienza e lingua araba.", fonti: [kennedy]}
+    - {testo: "Cristiani, ebrei e zoroastriani vivono come protetti e subordinati, con periodi di convivenza e altri di persecuzione.", fonti: [hoyland, kennedy]}
+lettura:
+  testo:
+    - "Che un dominio fosse meno duro del precedente è un fatto da riconoscere. Non dà a nessuno il diritto di imporsi con un esercito in terre altrui, qualunque Dio invochi."
+    - "Sofronio e Isho’yahb scrivono negli stessi anni e sembrano parlare di due conquiste diverse. Erano due luoghi diversi della stessa. Tenere insieme le due lettere è più onesto che sceglierne una."
+  fonti: [sofronio, ishoyahb, baladhuri, giovanni]
+collegati:
+  - {id: egira, nota: "La nascita della comunità dei credenti."}
+  - {id: karbala, nota: "La frattura interna ai vincitori."}
+  - {id: gerusalemme-1099, nota: "Un’altra conquista in nome di Dio, nella stessa città."}
+  - {id: traduzioni-baghdad, nota: "Il mondo colto che ne nacque."}
+fonti:
+  - {id: sofronio, tipo: primaria, citazione: "Sofronio di Gerusalemme, omelie di Natale (634) e dell’Epifania", nota: "Contemporaneo, voce dei cristiani assediati."}
+  - {id: ishoyahb, tipo: primaria, citazione: "Isho’yahb III, Lettera 14C, metà del VII secolo", nota: "Contemporaneo, vescovo della Chiesa d’Oriente."}
+  - {id: sebeos, tipo: primaria, citazione: "Storia attribuita a Sebeos, circa 660", nota: "Autore armeno."}
+  - {id: giovanni, tipo: primaria, citazione: "Giovanni di Nikiu, Cronaca, capitoli 111-121, fine VII secolo", nota: "Vescovo egiziano. Ci resta solo una versione etiopica tarda."}
+  - {id: cronaca754, tipo: primaria, citazione: "Cronaca mozarabica del 754", nota: "Autore cristiano di Spagna."}
+  - {id: baladhuri, tipo: primaria, citazione: "Al-Baladhuri, Le conquiste dei paesi, IX secolo"}
+  - {id: tabari, tipo: primaria, citazione: "Al-Tabari, Storia dei profeti e dei re, circa 915"}
+  - {id: bundahishn, tipo: primaria, citazione: "Bundahishn, capitolo 33, IX secolo", nota: "Memoria zoroastriana."}
+  - {id: kennedy, tipo: secondaria, citazione: "H. Kennedy, The Great Arab Conquests, 2007"}
+  - {id: hoyland, tipo: secondaria, citazione: "R. G. Hoyland, In God’s Path, 2015"}
+  - {id: donner, tipo: secondaria, citazione: "F. M. Donner, Maometto e le origini dell’Islam, ed. or. 2010"}

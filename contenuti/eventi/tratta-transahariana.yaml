@@ -1,0 +1,122 @@
+id: tratta-transahariana
+titolo: La tratta transahariana e dell’oceano Indiano
+inizio: 700
+fine: 1500
+dataTesto: circa 700-1500, proseguita fino al XX secolo
+periodoLocale: Africa e mondo islamico medievale
+luoghi:
+  - {nome: Zawila (Libia), lat: 26.2, lon: 15.1}
+  - {nome: Takedda (Niger), lat: 17.4, lon: 6.6}
+  - {nome: "Njimi, nel Kanem", lat: 14, lon: 15.5}
+  - {nome: Kilwa (Tanzania), lat: -8.96, lon: 39.5}
+  - {nome: Il Cairo, lat: 30.05, lon: 31.25}
+aree: [africa-subsahariana, vicino-oriente-nord-africa, asia-meridionale]
+temi: [economia, diritti, religioni]
+inBreve: "Molti secoli prima delle navi negriere atlantiche, carovane e velieri portano via dall’Africa milioni di persone. Vanno verso il Nord Africa, l’Arabia, la Persia e l’India. Le comprano mercanti musulmani, spesso le vendono re africani. Se ne parla poco, e quando se ne parla è spesso per scusare qualcun altro."
+antefatti:
+  - {quando: "antichità", testo: "Egizi, Romani, Persiani e società africane praticano già la schiavitù. Il traffico attraverso il deserto è però limitato.", fonti: [lovejoy, wright]}
+  - {quando: "652", testo: "Dopo due campagne fallite l’Egitto arabo stringe un patto con la Nubia. Nelle versioni tramandate la Nubia consegna circa 360 schiavi all’anno.", fonti: [maqrizi], evento: conquiste-arabe}
+fatti:
+  - {testo: "Dal IX secolo geografi arabi descrivono mercati di schiavi neri a Zawila e altrove nel Sahara.", fonti: [yaqubi]}
+  - {testo: "Nel 1353 Ibn Battuta tornò da Takedda con una carovana che portava circa 600 donne schiave.", fonti: [battuta]}
+  - {testo: "Le stime moderne per la sola via del Sahara, tra il 650 e il 1900, si aggirano spesso su 6-7 milioni di persone. Si basano su dati scarsi e hanno margini d’errore enormi.", fonti: [lovejoy, austen]}
+  - {testo: "Due terzi o più erano probabilmente donne e bambine, destinate alle case e allo sfruttamento sessuale. Molti ragazzi furono castrati, con altissima mortalità.", fonti: [lovejoy, wright]}
+potere:
+  rapporto: "Regni con cavalli e armi contro villaggi vicini. Poi mercanti e padroni contro persone sradicate, a mesi di cammino da casa."
+  giustificazione: "I giuristi ammettevano la schiavitù dei non musulmani catturati in guerra."
+  riscontro: "Si razziavano anche musulmani. L’origine nera bastò spesso come prova di schiavitù, contro la stessa legge."
+  fonti: [bornu, baba, gomez]
+bilancio:
+  vantaggio: "Mercanti e padroni dal Marocco all’India. Sovrani saheliani e città costiere, che ne ebbero cavalli, tessuti e armi."
+  danno: "Le persone catturate e i villaggi senza Stato, razziati per generazioni."
+  prevale: "Il traffico, abolito per legge in gran parte solo tra Ottocento e Novecento."
+  fonti: [lovejoy, wright, gomez]
+prospettive:
+  - parte: Persone ridotte in schiavitù
+    ruolo: vittima
+    sintesi: Mi hanno chiesto il prezzo, non il nome.
+    racconto: "Attraversavano il deserto a piedi, e i pozzi erano segnati da ossa, raccontano viaggiatori più tardi. Alcune ottennero la libertà, altre diedero figli liberi ai padroni. Alcuni soldati ed eunuchi arrivarono al potere, come Kafur in Egitto."
+    voce: altrui
+    motivi:
+      obiettivi: "Sopravvivere, essere liberati, ritrovare qualcuno."
+      timori: "Il deserto, la castrazione, la violenza del padrone."
+      convinzioni: "Portarono riti e musiche che vivono ancora, come quelle gnawa in Marocco."
+    lente: "Per il Medioevo mancano loro testi autobiografici."
+    fonti: [wright, battuta]
+  - parte: Mercanti e padroni musulmani
+    ruolo: responsabile
+    sintesi: Liberare uno schiavo è un merito, comprarlo è lecito.
+    racconto: "Il Corano raccomanda la liberazione e il buon trattamento, senza abolire la schiavitù. Manuali per compratori elencavano i popoli per difetti e pregi, come merci. Ibn Khaldun scrisse dei neri con disprezzo."
+    voce: diretta
+    motivi:
+      obiettivi: "Guadagno, servitù, concubine, soldati."
+      timori: "Rivolte, perdite nel viaggio."
+      convinzioni: "La schiavitù fa parte dell’ordine del mondo."
+    fonti: [ibnkhaldun, yaqubi]
+  - parte: Sovrani e razziatori africani
+    ruolo: responsabile
+    sintesi: Per un cavallo servono molti prigionieri.
+    racconto: "Kanem, Mali e altri Stati vendevano prigionieri presi tra popoli più deboli. Il cavallo serviva a catturarne altri."
+    voce: altrui
+    motivi:
+      obiettivi: "Cavalli, tessuti, prestigio, esercito."
+      timori: "Diventare a loro volta preda."
+      convinzioni: "I vicini non credenti, o senza Stato, si potevano prendere."
+    fonti: [yaqubi, gomez, leone]
+  - parte: Re di Bornu
+    ruolo: vittima
+    sintesi: Vendono i nostri, liberi e musulmani, ai mercanti d’Egitto.
+    racconto: "Intorno al 1391 il sovrano scrisse al sultano del Cairo. Accusava tribù arabe di aver rapito la sua gente, parenti compresi. Chiedeva di cercarli sui mercati e di liberarli."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere i suoi sudditi."
+      timori: "Che il regno si svuoti."
+      convinzioni: "Un musulmano non può essere schiavo. Anche il suo regno, però, razziava altri."
+    fonti: [bornu]
+  - parte: Giuristi critici
+    ruolo: osservatore
+    sintesi: È l’incredulità, non il colore, la causa della schiavitù.
+    racconto: "Ahmad Baba di Timbuctù, deportato lui stesso in Marocco, lo scrisse nel 1615 respingendo la maledizione di Cam. Chiese di provare l’origine di ogni prigioniero. Non condannò però la schiavitù dei non musulmani."
+    voce: diretta
+    interessi: "Difendeva i musulmani neri e la legge. Il suo principio lasciava indifesi tutti gli altri."
+    fonti: [baba]
+intreccio: "Un mercato lontano chiedeva persone, i regni vicini avevano bisogno di cavalli. Ogni razzia rendeva più forte chi razziava. La legge religiosa pose limiti e insieme offrì un permesso."
+vociMancanti: "Quasi nessun nome di donna, benché le donne fossero la maggioranza. I popoli del lago Ciad e dell’Africa centrale compaiono solo come territori di caccia. Sulla rotta dell’oceano Indiano i dati medievali sono ancora più scarsi."
+valutazione:
+  consenso:
+    - {testo: "Fu un traffico di grande scala e di lunghissima durata, con forte presenza di donne.", fonti: [lovejoy, wright, austen]}
+  contesi:
+    - {testo: "I numeri. Gli stessi autori delle stime le considerano provvisorie.", fonti: [austen, lovejoy]}
+    - {testo: "Quanto l’idea di razza vi contasse prima del contatto con l’Europa moderna.", fonti: [gomez, baba]}
+  miti:
+    - {mito: "Fu una schiavitù mite.", realta: "Ci furono liberazioni e ascese sociali. Ci furono anche marce mortali, castrazioni e stupri legali.", fonti: [wright, lovejoy]}
+    - {mito: "Dimostra che la tratta atlantica fu normale.", realta: "Un crimine non scusa l’altro. La tratta atlantica ebbe intensità, piantagioni e razzismo ereditario propri.", fonti: [lovejoy]}
+certezza: {livello: medio, motivazione: "Il traffico è documentato da molti testi. Volume e mortalità restano stime molto fragili."}
+conseguenze:
+  breve:
+    - {testo: "Nel IX secolo schiavi africani e altri lavoratori si ribellano nel sud dell’Iraq.", fonti: [wright]}
+  lungo:
+    - {testo: "Dal Quattrocento i Portoghesi si inseriscono in reti di vendita già esistenti e le portano verso l’Atlantico.", fonti: [lovejoy]}
+    - {testo: "In diversi Paesi restano discriminazioni verso i discendenti degli schiavi. In Mauritania l’abolizione è del 1981.", fonti: [wright]}
+lettura:
+  testo:
+    - "Per le persone in catena non c’era differenza tra un compratore musulmano, uno cristiano o un re della propria terra. Ognuno aveva una spiegazione, e nessuna spiegazione restituì una figlia a casa."
+    - "Il re di Bornu riconobbe il crimine quando toccò ai suoi. Ahmad Baba ne vide metà. La storia del diritto a non essere venduti è fatta anche di questi passi incompleti."
+  fonti: [bornu, baba, lovejoy]
+collegati:
+  - {id: zanj, nota: "La grande rivolta nelle paludi dell’Iraq."}
+  - {id: mansa-musa, nota: "Un sovrano che viaggiò con migliaia di schiavi."}
+  - {id: tratta-atlantica, nota: "Il traffico europeo che seguì."}
+  - {id: bantu, nota: "I popoli della costa orientale africana."}
+fonti:
+  - {id: bornu, tipo: primaria, citazione: "Lettera del re di Bornu al sultano mamelucco, circa 1391, in al-Qalqashandi, Subh al-a‘sha", nota: "Rara voce africana diretta."}
+  - {id: yaqubi, tipo: primaria, citazione: "Al-Ya‘qubi, Libro dei paesi, circa 890"}
+  - {id: battuta, tipo: primaria, citazione: "Ibn Battuta, Viaggi, 1355", nota: "Compratore di schiavi lui stesso."}
+  - {id: ibnkhaldun, tipo: primaria, citazione: "Ibn Khaldun, Muqaddima, 1377"}
+  - {id: maqrizi, tipo: primaria, citazione: "Al-Maqrizi, Khitat, XV secolo, sul patto con la Nubia", nota: "Versione tarda di un accordo del VII secolo."}
+  - {id: baba, tipo: primaria, citazione: "Ahmad Baba, Mi‘raj al-su‘ud, 1615"}
+  - {id: leone, tipo: primaria, citazione: "Leone Africano, Descrizione dell’Africa, 1550, parte VII"}
+  - {id: lovejoy, tipo: secondaria, citazione: "P. E. Lovejoy, Transformations in Slavery, 3ª ed. 2012"}
+  - {id: austen, tipo: secondaria, citazione: "R. A. Austen, «The Mediterranean Islamic Slave Trade out of Africa: A Tentative Census», Slavery & Abolition 13, 1992"}
+  - {id: wright, tipo: secondaria, citazione: "J. Wright, The Trans-Saharan Slave Trade, 2007"}
+  - {id: gomez, tipo: secondaria, citazione: "M. A. Gomez, African Dominion, 2018"}

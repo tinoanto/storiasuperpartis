@@ -1,0 +1,109 @@
+id: carlo-magno-sassoni
+titolo: Carlo Magno e la conversione forzata dei sassoni
+inizio: 772
+fine: 804
+dataTesto: 772-804
+periodoLocale: regno dei Franchi, dall’800 impero
+luoghi:
+  - {nome: "Eresburg, presso l’Irminsul", lat: 51.45, lon: 8.86}
+  - {nome: Verden, lat: 52.92, lon: 9.23}
+  - {nome: Paderborn, lat: 51.72, lon: 8.75}
+  - {nome: Aquisgrana, lat: 50.78, lon: 6.08}
+aree: [europa]
+temi: [guerre, religioni]
+inBreve: "Il re che molti chiamano padre dell’Europa combatte per trent’anni contro i sassoni. Abbatte il loro santuario, ne fa uccidere migliaia, ne deporta altri. Una sua legge punisce con la morte chi rifiuta il battesimo. Persino un suo consigliere gli scrive che la fede non si impone."
+antefatti:
+  - {quando: "VII-VIII secolo", testo: "Franchi e sassoni si razziano a vicenda lungo un confine incerto. I Franchi riscuotono a tratti un tributo. Missionari anglosassoni predicano tra i sassoni.", fonti: [eginardo, springer]}
+  - {quando: "751-771", testo: "I Carolingi prendono il trono con l’appoggio del papa. Carlo resta unico re dei Franchi.", fonti: [annali, nelson]}
+fatti:
+  - {testo: "Nel 772 Carlo distrusse l’Irminsul, luogo sacro dei sassoni, e ne prese oro e argento.", fonti: [annali]}
+  - {testo: "Nel 782, dopo una sconfitta franca, fece decapitare a Verden 4.500 sassoni consegnati dai loro stessi capi, secondo gli annali del regno.", fonti: [annali]}
+  - {testo: "Un capitolare minacciò la morte a chi rifiutava il battesimo, bruciava i defunti o mangiava carne in Quaresima per disprezzo.", fonti: [capitolare]}
+  - {testo: "Il capo Viduchindo si fece battezzare nel 785. Le rivolte continuarono fino all’804, quando Eginardo parla di 10.000 deportati con donne e bambini.", fonti: [annali, eginardo]}
+potere:
+  rapporto: "Il regno più forte dell’Occidente contro distretti senza un re comune."
+  giustificazione: "Fermare le razzie e salvare le anime dei pagani."
+  riscontro: "Le razzie erano reciproche. Fortezze, decime e contee nelle terre sassoni mostrano una conquista."
+  fonti: [eginardo, capitolare, springer]
+bilancio:
+  vantaggio: "Carlo, la nobiltà franca, vescovi e abbazie. I nobili sassoni passati con lui."
+  danno: "Gli uccisi di Verden, i deportati, i contadini sassoni sottoposti a decima e servitù."
+  prevale: "Il regno franco e il cristianesimo. Un secolo e mezzo dopo, principi sassoni ebbero la corona imperiale."
+  fonti: [annali, eginardo, nelson]
+prospettive:
+  - parte: Carlo e la corte franca
+    ruolo: vincitore
+    sintesi: Vinti o cristiani, oppure sterminati.
+    racconto: "Così, in una versione riveduta degli annali, è riassunto il proposito del re nel 775. Eginardo descrive i sassoni come perfidi e la guerra come la più lunga e crudele."
+    voce: diretta
+    motivi:
+      obiettivi: "Frontiera sicura, bottino, un regno cristiano unito."
+      timori: "Rivolte alle spalle mentre combatteva altrove."
+      convinzioni: "Come i re della Bibbia, risponde a Dio della fede dei sudditi."
+    fonti: [annali, eginardo, capitolare]
+  - parte: Sassoni in lotta
+    ruolo: vittima
+    sintesi: Battezzati al mattino, ribelli appena l’esercito parte.
+    racconto: "Così li vedevano i Franchi. Difendevano assemblee, dèi e terre. A ogni resa consegnavano ostaggi, spesso ragazzi, allevati nei monasteri."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare liberi e senza decime."
+      timori: "Deportazione, perdita dei figli, vendetta degli antenati abbandonati."
+      convinzioni: "Bruciare i morti e onorare i luoghi sacri era giusto."
+    lente: "Non esiste un racconto pagano sassone di quegli anni."
+    fonti: [annali, eginardo, springer]
+  - parte: Nobili sassoni alleati
+    ruolo: terzo
+    sintesi: Chi si converte conserva terre e rango.
+    racconto: "Molti accettarono presto il battesimo e consegnarono i ribelli. I loro discendenti fondarono monasteri e raccontarono la conversione come una grazia."
+    voce: diretta
+    motivi:
+      obiettivi: "Cariche, terre, protezione."
+      timori: "I propri contadini, oltre ai Franchi."
+      convinzioni: "Per alcuni una fede sincera, per altri un calcolo. Non possiamo distinguerli."
+    fonti: [liborio, annali]
+  - parte: Alcuino
+    ruolo: osservatore
+    sintesi: Un uomo può essere attirato alla fede, non costretto.
+    racconto: "Consigliere del re, nel 796 scrisse che le decime avevano distrutto la fede dei sassoni e che un battesimo senza convinzione non serve. Lodava però le conquiste, purché seguite da buoni predicatori."
+    voce: diretta
+    interessi: "Voleva una missione più efficace, non rinunciare all’impero cristiano."
+    fonti: [alcuino]
+intreccio: "Una guerra di frontiera diventò una guerra santa. Ogni rivolta era letta come tradimento a Dio e al re insieme, e punita due volte. La durezza produsse nuove rivolte, finché fu portato via il popolo."
+vociMancanti: "Tutti i testi sono franchi o scritti da sassoni già cristiani. Di donne e bambini deportati restano forse alcuni nomi di villaggi in Germania e Francia."
+valutazione:
+  consenso:
+    - {testo: "La cristianizzazione dei sassoni avvenne insieme a conquista, leggi di morte e deportazioni.", fonti: [springer, nelson, barbero]}
+  contesi:
+    - {testo: "Se i morti di Verden furono davvero 4.500. C’è una sola fonte. Alcuni pensano a un numero gonfiato, altri lo ritengono credibile.", fonti: [springer, nelson, barbero]}
+    - {testo: "La data del capitolare, tra il 782 e il 795 circa.", fonti: [hen, springer]}
+  miti:
+    - {mito: "Carlo Magno unì pacificamente l’Europa cristiana.", realta: "Combatté quasi ogni anno, contro longobardi, sassoni, avari e altri.", fonti: [eginardo, nelson]}
+    - {mito: "I sassoni erano eroi della razza germanica contro la Chiesa.", realta: "È una lettura nazionalista e poi nazista. Anche i Franchi parlavano una lingua germanica.", fonti: [springer]}
+certezza: {livello: medio, motivazione: "Campagne e leggi sono documentate dai vincitori. Numeri e motivi dei sassoni restano incerti."}
+conseguenze:
+  breve:
+    - {testo: "Nell’800 il papa incorona Carlo imperatore. Nascono vescovadi in Sassonia.", fonti: [annali, eginardo]}
+    - {testo: "Tra l’841 e l’845 contadini sassoni, gli Stellinga, si ribellano per riavere le antiche usanze.", fonti: [nitardo]}
+  lungo:
+    - {testo: "Conversioni e conquista vanno insieme anche nelle crociate del Baltico.", fonti: [barbero]}
+lettura:
+  testo:
+    - "Le scuole, i codici copiati e le leggi scritte di Carlo sono un lascito vero. Lo è anche Verden. Un premio europeo porta il suo nome, e chi lo riceve può ricordare entrambe le cose."
+    - "Alcuino aveva capito l’essenziale vivendo a corte: una fede imposta non è fede. Le razzie sassoni chiedevano una difesa. Non chiedevano di uccidere prigionieri né di cancellare un popolo in nome di un Dio di misericordia."
+  fonti: [alcuino, annali, capitolare]
+collegati:
+  - {id: vichinghi, nota: "I vicini danesi, che videro avanzare l’impero franco."}
+  - {id: fine-roma-occidente, nota: "Il vuoto in cui nacque il regno dei Franchi."}
+  - {id: gerusalemme-1099, nota: "Un’altra guerra benedetta."}
+fonti:
+  - {id: annali, tipo: primaria, citazione: "Annales regni Francorum e loro versione riveduta, anni 772-804", nota: "Storia ufficiale della corte franca."}
+  - {id: eginardo, tipo: primaria, citazione: "Eginardo, Vita di Carlo Magno, 7, circa 830", nota: "Cortigiano e ammiratore."}
+  - {id: capitolare, tipo: primaria, citazione: "Capitulatio de partibus Saxoniae"}
+  - {id: alcuino, tipo: primaria, citazione: "Alcuino, Lettere 107, 110 e 111, 796", nota: "Critica dall’interno della corte."}
+  - {id: liborio, tipo: primaria, citazione: "Translatio sancti Liborii, circa 890", nota: "Autore sassone cristiano. Dice che Carlo predicò con lingua di ferro."}
+  - {id: nitardo, tipo: primaria, citazione: "Nitardo, Storie IV, 2, circa 843"}
+  - {id: springer, tipo: secondaria, citazione: "M. Springer, Die Sachsen, 2004"}
+  - {id: hen, tipo: secondaria, citazione: "Y. Hen, «Charlemagne’s Jihad», Viator 37, 2006"}
+  - {id: nelson, tipo: secondaria, citazione: "J. L. Nelson, King and Emperor: A New Life of Charlemagne, 2019"}
+  - {id: barbero, tipo: secondaria, citazione: "A. Barbero, Carlo Magno. Un padre dell’Europa, 2000"}

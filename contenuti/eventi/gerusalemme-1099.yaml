@@ -99,6 +99,7 @@ lettura:
 collegati:
   - {id: tenochtitlan, nota: "Un’altra conquista raccontata dai vincitori come volontà di Dio."}
   - {id: palestina-1948, nota: "La stessa città, contesa da altri popoli e con altre ragioni."}
+  - {id: conquiste-arabe, nota: "La resa della città quattro secoli prima."}
 fonti:
   - {id: gesta, tipo: primaria, citazione: "Gesta Francorum, cronaca anonima, circa 1100", nota: "Cronaca di un partecipante alla crociata."}
   - {id: raimondo, tipo: primaria, citazione: "Raimondo di Aguilers, Historia Francorum, inizi del XII secolo", nota: "Cappellano dei crociati."}

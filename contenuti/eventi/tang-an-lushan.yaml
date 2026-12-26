@@ -1,0 +1,124 @@
+id: tang-an-lushan
+titolo: La Cina dei Tang e la rivolta di An Lushan
+inizio: 618
+fine: 907
+dataTesto: 618-907; rivolta 755-763
+periodoLocale: dinastia Tang
+luoghi:
+  - {nome: Chang’an (Xi’an), lat: 34.3, lon: 108.9}
+  - {nome: Luoyang, lat: 34.6, lon: 112.4}
+  - {nome: Fanyang (Pechino), lat: 39.9, lon: 116.4}
+  - {nome: Suiyang (Shangqiu), lat: 34.4, lon: 115.6}
+  - {nome: Yangzhou, lat: 32.4, lon: 119.4}
+aree: [asia-orientale, asia-centrale]
+temi: [guerre, economia, religioni]
+inBreve: "Per un secolo Chang’an è forse la città più grande e cosmopolita del mondo. La stessa dinastia conquista popoli fino all’Asia centrale e affida i confini a generali quasi indipendenti. Nel 755 uno di loro si ribella. Otto anni di guerra svuotano il nord della Cina, e gli stranieri diventano colpevoli."
+antefatti:
+  - {quando: "581-618", testo: "I Sui riunificano la Cina dopo secoli di divisioni. Grandi lavori forzati e guerre fallite in Corea provocano rivolte.", fonti: [lewis]}
+  - {quando: "630-751", testo: "I Tang sottomettono i Turchi orientali e regni dell’Asia centrale. Nel 751 perdono contro gli arabi a Talas e contro il regno di Nanzhao nel sud-ovest.", fonti: [jiutangshu, lewis]}
+fatti:
+  - {testo: "A Chang’an vivevano mercanti sogdiani, persiani, turchi e coreani, con templi buddhisti, zoroastriani, manichei e cristiani.", fonti: [stele, lewis]}
+  - {testo: "Nel 755 An Lushan, generale di origine sogdiana e turca, marciò sulle capitali e si proclamò imperatore.", fonti: [jiutangshu, pulleyblank]}
+  - {testo: "L’imperatore Xuanzong fuggì. I suoi soldati pretesero la morte della favorita Yang Guifei.", fonti: [jiutangshu, zizhi]}
+  - {testo: "I registri contavano quasi 53 milioni di abitanti prima della guerra e circa 17 nel 764. La differenza misura soprattutto il crollo dell’amministrazione, non i morti.", fonti: [tongdian, lewis]}
+  - {testo: "Nel 760 truppe imperiali saccheggiarono Yangzhou e uccisero migliaia di mercanti arabi e persiani.", fonti: [jiutangshu]}
+potere:
+  rapporto: "Una corte ricca ma lontana, generali con i soldati migliori. In mezzo, contadini arruolati e tassati da entrambi."
+  giustificazione: "An Lushan disse di voler eliminare il ministro Yang Guozhong. I Tang di difendere il mandato del Cielo."
+  riscontro: "Il ribelle voleva il trono. I Tang vinsero lasciando agli alleati uiguri il saccheggio di Luoyang, città propria."
+  fonti: [jiutangshu, zizhi, pulleyblank]
+bilancio:
+  vantaggio: "I governatori militari, che restarono padroni di intere province. Uiguri e Tibetani."
+  danno: "I contadini della Cina del nord, con molti morti e profughi. I mercanti stranieri, presi come capri espiatori."
+  prevale: "I Tang, per altri 150 anni ma molto più deboli."
+  fonti: [zizhi, dufu, lewis]
+prospettive:
+  - parte: Corte Tang
+    ruolo: vincitore
+    sintesi: Abbiamo allevato una tigre.
+    racconto: "Xuanzong aveva colmato An Lushan di onori e gli affidò tre comandi. Le storie ufficiali danno la colpa a una donna e a un ministro. Così risparmiano l’imperatore."
+    voce: diretta
+    motivi:
+      obiettivi: "Confini sicuri a costo ridotto, poi salvare la dinastia."
+      timori: "Nobili rivali. Per questo si preferirono generali stranieri senza famiglia a corte."
+      convinzioni: "Il Figlio del Cielo regna su tutti i popoli."
+    lente: "Le storie furono compilate da funzionari di dinastie successive."
+    fonti: [jiutangshu, zizhi]
+  - parte: An Lushan e i soldati del nord-est
+    ruolo: sconfitto
+    sintesi: Noi combattiamo, loro banchettano.
+    racconto: "Guidava truppe miste, cinesi, khitan, turche. Rischiava di essere eliminato dal ministro rivale. Fu ucciso dal proprio figlio nel 757."
+    voce: altrui
+    motivi:
+      obiettivi: "Salvarsi, poi regnare."
+      timori: "Una condanna a corte."
+      convinzioni: "Si sarebbe presentato anche come incarnazione di luce, secondo tradizioni sogdiane. È un’ipotesi moderna."
+    lente: "I testi che lo descrivono grasso, falso e barbaro sono dei vincitori."
+    fonti: [zizhi, pulleyblank]
+  - parte: Contadini e profughi
+    ruolo: vittima
+    sintesi: Lo Stato è a pezzi, restano monti e fiumi.
+    racconto: "È Du Fu, poeta e profugo. Racconta di una vecchia che di notte si offre ai reclutatori al posto del marito, dopo aver perso due figli. A Suiyang i difensori assediati, dicono le storie, mangiarono i civili."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare vivi e insieme."
+      timori: "Il reclutatore, il ribelle, il liberatore."
+      convinzioni: "L’imperatore dovrebbe proteggere il popolo."
+    lente: "Du Fu era un funzionario povero, non un contadino."
+    fonti: [dufu, zizhi]
+  - parte: Uiguri, Tibetani e popoli di confine
+    ruolo: terzo
+    sintesi: Ci avete conquistati, ora ci chiamate in aiuto.
+    racconto: "Gli Uiguri combatterono per i Tang in cambio di bottino e seta. I Tibetani, privati prima di territori, occuparono Chang’an per due settimane nel 763. Il loro re ricordò l’impresa su un pilastro a Lhasa."
+    voce: diretta
+    motivi:
+      obiettivi: "Seta, cavalli, controllo delle oasi."
+      timori: "Il ritorno degli eserciti Tang."
+      convinzioni: "Il proprio sovrano vale quello cinese."
+    fonti: [pilastro, jiutangshu]
+  - parte: Mercanti stranieri
+    ruolo: vittima
+    sintesi: Fino a ieri ci compravano la seta e ballavano le nostre musiche.
+    racconto: "Dopo la rivolta crebbe l’ostilità verso chi aveva tratti sogdiani. Molti cambiarono cognome. Un secolo dopo, nell’845, furono colpiti monasteri buddhisti, manichei e cristiani."
+    voce: altrui
+    motivi:
+      obiettivi: "Commerciare, integrarsi."
+      timori: "Essere scambiati per ribelli."
+      convinzioni: "Diverse, praticate a lungo in pace."
+    fonti: [jiutangshu, lewis]
+intreccio: "Per difendere un impero troppo grande la corte affidò gli eserciti a uomini di frontiera. Quando uno di loro si ribellò, l’odio cadde su tutti gli stranieri. L’apertura e la conquista erano nate insieme, e insieme finirono."
+vociMancanti: "Del campo ribelle restano soprattutto epitaffi. Yang Guifei non ha voce propria. Dei soldati di leva conosciamo solo i versi altrui."
+valutazione:
+  consenso:
+    - {testo: "La rivolta spezzò il controllo centrale su terra, tasse ed esercito.", fonti: [pulleyblank, lewis]}
+  contesi:
+    - {testo: "Quante persone morirono. Milioni è possibile, ma nessun numero è dimostrato.", fonti: [lewis, tongdian]}
+    - {testo: "Quanto il cannibalismo a Suiyang sia stato ampliato per celebrare l’eroismo dei difensori.", fonti: [zizhi, lewis]}
+  miti:
+    - {mito: "Fece 36 milioni di morti, un sesto dell’umanità.", realta: "È la differenza tra due censimenti, uno dei quali copriva solo una parte del Paese.", fonti: [tongdian, lewis]}
+    - {mito: "La colpa fu della bellezza di Yang Guifei.", realta: "È un racconto comodo. Contarono comandi militari, tasse e rivalità di corte.", fonti: [pulleyblank]}
+certezza: {livello: medio, motivazione: "La cronologia è solida. Motivi del ribelle e numero dei morti sono incerti."}
+conseguenze:
+  breve:
+    - {testo: "Lo Stato abbandona la distribuzione delle terre e nel 780 introduce una nuova imposta sui beni.", fonti: [lewis]}
+  lungo:
+    - {testo: "Il centro economico della Cina si sposta verso il sud.", fonti: [lewis]}
+    - {testo: "I Tang perdono l’Asia centrale, che nei secoli seguenti diventa in gran parte musulmana.", fonti: [lewis]}
+lettura:
+  testo:
+    - "L’età d’oro dei Tang fu vera per poeti, mercanti e monaci. Fu vera anche la fatica di chi la pagava, molto prima della rivolta."
+    - "An Lushan scatenò una guerra per il proprio trono. I vincitori uccisero a Yangzhou persone che vendevano merci. Du Fu, che era dalla parte dei Tang, mise nei versi una vecchia portata via dai Tang."
+  fonti: [dufu, jiutangshu, lewis]
+collegati:
+  - {id: via-seta, nota: "Le vie che resero Chang’an cosmopolita."}
+  - {id: conquiste-arabe, nota: "L’altro impero arrivato in Asia centrale."}
+  - {id: buddha, nota: "Una religione accolta e poi perseguitata."}
+fonti:
+  - {id: jiutangshu, tipo: primaria, citazione: "Vecchio libro dei Tang (Jiu Tangshu), 945, capitoli 9-11, 124 e 200", nota: "Storia ufficiale basata su archivi Tang."}
+  - {id: zizhi, tipo: primaria, citazione: "Sima Guang, Zizhi tongjian, capitoli 217-222, 1084", nota: "Scritto tre secoli dopo, con documenti in parte perduti."}
+  - {id: tongdian, tipo: primaria, citazione: "Du You, Tongdian, 801, dati sui registri della popolazione"}
+  - {id: dufu, tipo: primaria, citazione: "Du Fu, «Vista di primavera» (757) e «Il reclutatore di Shihao» (759)"}
+  - {id: stele, tipo: primaria, citazione: "Stele cristiana di Xi’an, 781"}
+  - {id: pilastro, tipo: primaria, citazione: "Iscrizione tibetana del pilastro di Zhol, Lhasa, circa 764", nota: "Voce diretta della corte tibetana."}
+  - {id: pulleyblank, tipo: secondaria, citazione: "E. G. Pulleyblank, The Background of the Rebellion of An Lu-shan, 1955"}
+  - {id: lewis, tipo: secondaria, citazione: "M. E. Lewis, China’s Cosmopolitan Empire: The Tang Dynasty, 2009"}

@@ -1,0 +1,130 @@
+id: vichinghi
+titolo: I vichinghi, mercanti e razziatori
+inizio: 793
+fine: 1066
+dataTesto: 793-1066
+periodoLocale: età vichinga
+luoghi:
+  - {nome: Lindisfarne, lat: 55.67, lon: -1.8}
+  - {nome: Dublino, lat: 53.34, lon: -6.27}
+  - {nome: Hedeby, lat: 54.49, lon: 9.57}
+  - {nome: Birka, lat: 59.34, lon: 17.54}
+  - {nome: L’Anse aux Meadows (Canada), lat: 51.6, lon: -55.53}
+  - {nome: Medio Volga, lat: 54.98, lon: 49.03}
+aree: [europa, nord-america, vicino-oriente-nord-africa]
+temi: [migrazioni, economia, guerre]
+inBreve: "Dalla Scandinavia navi agili arrivano da Terranova al Volga. Portano pellicce, argento, poesia e coloni. Portano via anche persone: la merce più preziosa sono spesso gli schiavi. I monaci li descrivono come una punizione divina, i romantici dell’Ottocento come eroi liberi."
+antefatti:
+  - {quando: "772-804", testo: "Carlo Magno conquista la Sassonia e arriva al confine dei danesi, che rafforzano la barriera del Danevirke.", fonti: [annali], evento: carlo-magno-sassoni}
+  - {quando: "VIII secolo", testo: "I commerci nel mare del Nord e nel Baltico crescono. In Scandinavia piccoli re si contendono uomini e ricchezza.", fonti: [price]}
+fatti:
+  - {testo: "Nel 793 il monastero di Lindisfarne fu saccheggiato. Alcuni monaci furono uccisi, altri portati via.", fonti: [alcuino, price]}
+  - {testo: "Dublino, fondata come base nel IX secolo, divenne un grande mercato di schiavi.", fonti: [ulster, raffield]}
+  - {testo: "Centinaia di migliaia di monete d’argento islamiche raggiunsero il nord. Molti studiosi le collegano anche alla vendita di schiavi verso il mondo islamico.", fonti: [raffield, price]}
+  - {testo: "Coloni scandinavi si stabilirono in Islanda e Groenlandia. Tagliarono alberi a Terranova nel 1021, come mostra il legno datato.", fonti: [kuitems]}
+  - {testo: "Nel 1002 re Etelredo ordinò di uccidere i danesi in Inghilterra. A Oxford molti morirono nella chiesa in cui si erano rifugiati.", fonti: [etelredo]}
+potere:
+  rapporto: "Poche decine di navi veloci contro coste indifese. Più tardi eserciti capaci di conquistare interi regni."
+  giustificazione: "Onore, fame di argento, vendetta. Nei testi antichi quasi nessuno sente il bisogno di giustificarsi."
+  riscontro: "Molti scandinavi non razziarono mai. Chi lo fece colpì soprattutto persone disarmate, e contadini scandinavi compresi."
+  fonti: [price, raffield, alcuino]
+bilancio:
+  vantaggio: "Capi, mercanti e coloni che ebbero terra. Città come Dublino e York, cresciute con i commerci."
+  danno: "Irlandesi, slavi, inglesi e franchi venduti schiavi. Le donne ne pagarono il prezzo più alto."
+  prevale: "Nessun impero durevole. I nuovi arrivati si fusero con gli abitanti, e i regni del nord diventarono cristiani."
+  fonti: [price, raffield, margaryan]
+prospettive:
+  - parte: Capi e guerrieri scandinavi
+    ruolo: responsabile
+    sintesi: Muore il bestiame, muoiono i parenti, non muore la fama.
+    racconto: "È un verso dell’Hávamál. Pietre runiche ricordano figli caduti in Inghilterra o in Oriente, e quanto argento ne riportarono. Partire permetteva a un figlio minore di diventare qualcuno."
+    voce: diretta
+    motivi:
+      obiettivi: "Argento, seguito, terre, una moglie."
+      timori: "Una vita povera e senza nome."
+      convinzioni: "Il destino è fissato, il coraggio si sceglie."
+    lente: "I poemi e le saghe furono scritti da cristiani, secoli dopo."
+    fonti: [havamal, rune]
+  - parte: Monaci e popolazioni colpite
+    ruolo: vittima
+    sintesi: Mai si era visto un simile terrore.
+    racconto: "Alcuino si chiede perché san Cutberto non abbia difeso i suoi. Gli annali irlandesi contano i prigionieri a centinaia. Ricordano anche re irlandesi che razziavano monasteri rivali."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare persone, reliquie, raccolti."
+      timori: "Una vela all’orizzonte."
+      convinzioni: "Dio punisce i nostri peccati."
+    fonti: [alcuino, ulster]
+  - parte: Schiavi e schiave
+    ruolo: vittima
+    sintesi: La ragazza cantò a lungo, sembrava smarrita.
+    racconto: "Ibn Fadlan assistette nel 922, sul Volga, al funerale di un capo dei Rus. Una giovane schiava fu violentata, strangolata e pugnalata per seguirlo. Lui scrive che si era offerta."
+    voce: altrui
+    motivi:
+      obiettivi: "Vivere, essere riscattati."
+      timori: "La nave, il mercato, il rogo del padrone."
+      convinzioni: "Quale fosse la sua volontà non lo sapremo."
+    fonti: [ibnfadlan, raffield]
+  - parte: Danesi d’Inghilterra e coloni
+    ruolo: terzo
+    sintesi: Abitavamo qui da generazioni.
+    racconto: "Nell’Inghilterra dell’est contadini di origine danese aravano accanto agli inglesi. L’ordine del 1002 li colpì come nemici. L’anno dopo re Sven attaccò, forse anche per vendetta."
+    voce: altrui
+    motivi:
+      obiettivi: "Terra e pace."
+      timori: "Pagare per le razzie di altri."
+      convinzioni: "Molti erano già cristiani."
+    lente: "Il massacro lo conosciamo da un atto del re che lo giustifica."
+    fonti: [etelredo]
+  - parte: Popoli nativi del Nord America
+    ruolo: vittima
+    sintesi: Dormivano sotto le barche quando arrivarono gli stranieri.
+    racconto: "La saga dei Groenlandesi racconta che i norreni uccisero otto uomini su nove nel primo incontro, senza motivo. Dopo scambi e scontri, i coloni se ne andarono."
+    voce: altrui
+    motivi:
+      obiettivi: "Difendere le proprie coste, scambiare pelli."
+      timori: "Uomini armati di ferro."
+      convinzioni: "Ignote. Erano probabilmente antenati dei Beothuk o di popoli vicini."
+    lente: "Lo racconta la parte che uccise, due secoli dopo."
+    fonti: [groenlandesi, kuitems]
+intreccio: "Navi migliori, regni vicini divisi da guerre civili e un mercato affamato di schiavi resero la razzia conveniente. Pagare un riscatto per essere lasciati in pace ne attirava altre. Con il tempo stabilirsi rese più che saccheggiare."
+vociMancanti: "La maggioranza degli scandinavi, che coltivava e tesseva le vele, compare poco. Il popolo sami, vicino e a volte tributario, quasi mai. Nessuno schiavo ha lasciato un racconto lungo, salvo casi come Findan, irlandese fuggito e poi monaco."
+valutazione:
+  consenso:
+    - {testo: "Commercio, colonizzazione, razzia e schiavitù furono parti della stessa espansione.", fonti: [price, raffield]}
+    - {testo: "Non erano una popolazione unica. Il DNA mostra origini miste, anche dal sud Europa e dalle isole britanniche.", fonti: [margaryan]}
+  contesi:
+    - {testo: "Che cosa la mise in moto: scarsità di mogli, ricerca di argento, pressione franca, politica interna.", fonti: [price]}
+    - {testo: "Quanti furono gli schiavi. L’archeologia ne trova poche tracce dirette.", fonti: [raffield]}
+  miti:
+    - {mito: "Portavano elmi con le corna.", realta: "Nessuno è stato trovato. L’immagine viene dal teatro dell’Ottocento.", fonti: [price]}
+    - {mito: "Erano una pura razza nordica.", realta: "Lo sostennero nazionalisti e nazisti. I resti dicono il contrario.", fonti: [margaryan, price]}
+certezza: {livello: alto, motivazione: "Testi di più popoli e molta archeologia concordano. Numeri e motivi iniziali restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Nascono la Normandia e i centri della Rus’ di Kiev. In Inghilterra regna il danese Canuto.", fonti: [price]}
+  lungo:
+    - {testo: "Nel 1066 l’Inghilterra è conquistata dai Normanni, discendenti in parte di vichinghi.", fonti: [price]}
+lettura:
+  testo:
+    - "Furono navigatori straordinari, e per chi stava sulla spiaggia furono il giorno peggiore della vita. Le due frasi non si annullano."
+    - "I cristiani che li chiamavano pagani crudeli compravano e vendevano schiavi anche loro, e nel 1002 bruciarono una chiesa con i vicini dentro. La crudeltà non aveva un solo accento."
+  fonti: [alcuino, ibnfadlan, etelredo, raffield]
+collegati:
+  - {id: carlo-magno-sassoni, nota: "L’impero cresciuto ai confini della Danimarca."}
+  - {id: rus-kiev, nota: "Lo Stato nato sulle vie dei fiumi orientali."}
+  - {id: tratta-transahariana, nota: "Un altro traffico di schiavi verso il mondo islamico."}
+  - {id: popolamento-americhe, nota: "Chi abitava l’America da millenni."}
+fonti:
+  - {id: alcuino, tipo: primaria, citazione: "Alcuino, lettere sul sacco di Lindisfarne, 793"}
+  - {id: annali, tipo: primaria, citazione: "Annales regni Francorum, anni 782-810", nota: "Voce della corte franca."}
+  - {id: ulster, tipo: primaria, citazione: "Annali dell’Ulster, IX-X secolo"}
+  - {id: ibnfadlan, tipo: primaria, citazione: "Ibn Fadlan, Relazione di viaggio, 922", nota: "Diplomatico di Baghdad, testimone. Prova disgusto e curiosità."}
+  - {id: rune, tipo: primaria, citazione: "Pietre runiche svedesi, tra cui U 344 (Yttergärde) e Sö 179 (Gripsholm), XI secolo", nota: "Voce diretta delle famiglie."}
+  - {id: havamal, tipo: primaria, citazione: "Hávamál, 76-77, nell’Edda poetica, manoscritto del XIII secolo"}
+  - {id: groenlandesi, tipo: primaria, citazione: "Saga dei Groenlandesi, XIII secolo"}
+  - {id: etelredo, tipo: primaria, citazione: "Diploma di re Etelredo per St Frideswide, Oxford, 1004", nota: "Chi ordinò la strage la definisce giustissima."}
+  - {id: price, tipo: secondaria, citazione: "N. Price, Children of Ash and Elm: A History of the Vikings, 2020"}
+  - {id: raffield, tipo: secondaria, citazione: "B. Raffield, «The slave markets of the Viking world», Slavery & Abolition 40, 2019"}
+  - {id: margaryan, tipo: secondaria, citazione: "A. Margaryan et al., «Population genomics of the Viking world», Nature 585, 2020"}
+  - {id: kuitems, tipo: secondaria, citazione: "M. Kuitems et al., «Evidence for European presence in the Americas in AD 1021», Nature 601, 2022"}
