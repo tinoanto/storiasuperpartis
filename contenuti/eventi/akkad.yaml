@@ -1,0 +1,99 @@
+id: akkad
+titolo: Sargon di Akkad e il primo impero
+inizio: -2334
+fine: -2154
+dataTesto: circa 2334-2154 a.C.
+periodoLocale: periodo accadico, Mesopotamia
+luoghi:
+  - {nome: Regione di Akkad (sito non trovato), lat: 33.1, lon: 44.1}
+  - {nome: Ur, lat: 30.96, lon: 46.1}
+  - {nome: Tell Leilan (Siria), lat: 36.96, lon: 41.5}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, religioni, economia]
+inBreve: Sargon sottomette le città sumere e porta i suoi soldati fino alla Siria. È spesso chiamato il primo impero della storia. I suoi successori rispondono alle rivolte con stragi che contano e fanno incidere sulla pietra. Dopo meno di due secoli tutto crolla.
+antefatti:
+  - {quando: "dal 3100 a.C.", testo: "Dopo la rete di Uruk, la pianura si divide in città-Stato con re, templi e mura.", fonti: [vandemieroop], evento: uruk}
+  - {quando: "circa 2450-2350 a.C.", testo: "Lagash e Umma combattono per generazioni per acqua e campi di confine. Lugalzagesi di Umma e Uruk unisce il sud con la forza poco prima di Sargon.", fonti: [vandemieroop]}
+fatti:
+  - {testo: "Sargon sconfisse Lugalzagesi e dichiarò di averlo portato in ceppi al santuario di Nippur.", fonti: [iscrizioni]}
+  - {testo: "Le iscrizioni del figlio Rimush contano migliaia di uccisi e prigionieri nelle città sumere ribelli, tra cui Ur, Umma e Lagash.", fonti: [iscrizioni, foster]}
+  - {testo: "Il nipote Naram-Sin affrontò una rivolta generale e poi si fece riconoscere come dio.", fonti: [iscrizioni, foster]}
+  - {testo: "Verso il 2200 a.C. centri del nord come Tell Leilan furono in gran parte abbandonati.", fonti: [weiss]}
+potere:
+  rapporto: "Un esercito stabile e governatori di fiducia contro città divise. Terre dei vinti passarono a ufficiali e fedeli del re."
+  giustificazione: "Il dio Enlil aveva dato a Sargon il paese intero, dal mare di sopra al mare di sotto."
+  riscontro: "Le rivolte a ogni cambio di re mostrano che le città non riconoscevano quel mandato."
+  fonti: [iscrizioni, foster]
+bilancio:
+  vantaggio: "La famiglia reale, gli ufficiali che ricevettero terre, i mercanti protetti sulle lunghe distanze."
+  danno: "Le città ribelli, con morti e prigionieri a migliaia, e i contadini che persero la terra."
+  prevale: "Akkad per meno di due secoli. Il modello dell’impero molto più a lungo."
+  fonti: [foster, iscrizioni]
+prospettive:
+  - parte: Sargon e i suoi eredi
+    ruolo: vincitore
+    sintesi: Enlil non mi ha dato rivali.
+    racconto: Una leggenda successiva lo dice figlio di una sacerdotessa, abbandonato in un cesto sul fiume. Il re si presentava come uomo salito dal nulla per volere degli dèi.
+    voce: diretta
+    motivi:
+      obiettivi: "Controllare raccolti, rame, legname e vie commerciali."
+      timori: "Rivolte a ogni successione. Più di un re morì forse per congiura."
+      convinzioni: "Chi vince è scelto dagli dèi."
+    lente: "Le iscrizioni celebrano i re e possono gonfiare i numeri."
+    fonti: [iscrizioni, leggenda, foster]
+  - parte: Città sumere
+    ruolo: vittima
+    sintesi: Ogni città ha il suo dio e il suo re.
+    racconto: Si ribellarono più volte. Secoli dopo un poema sumero, la Maledizione di Akkad, raccontò con soddisfazione e dolore la rovina della capitale.
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere autonomia, terre e templi."
+      timori: "Mura abbattute, uomini portati via."
+      convinzioni: "Un re che offende Enlil porta la carestia a tutti."
+    lente: "Il poema è posteriore e attribuisce a Naram-Sin una colpa che altre fonti non confermano."
+    fonti: [maledizione, iscrizioni]
+  - parte: Enheduanna
+    ruolo: terzo
+    sintesi: Sono la sacerdotessa di Ur. Mi hanno cacciata, e chiamo Inanna.
+    racconto: Figlia di Sargon, fu posta a capo del tempio della luna a Ur. Inni a suo nome raccontano l’espulsione durante una rivolta. È la prima autrice conosciuta per nome.
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare nel tempio e unire culti sumeri e accadici."
+      timori: "L’esilio e il silenzio della dea."
+      convinzioni: "Inanna è più forte degli altri dèi."
+    lente: "Per gli abitanti di Ur poteva essere anche il volto dell’occupante. Le copie sono più tarde e l’attribuzione è discussa."
+    fonti: [enheduanna, foster]
+intreccio: "Il re voleva una pianura sola, le città volevano restare molte. Ogni rivolta portava una repressione, e ogni repressione la rivolta seguente."
+vociMancanti: Capitale mai trovata, archivi reali perduti. Dei prigionieri restano numeri e figure nude legate sulle stele. Dei Gutei, accusati della fine, parlano solo i nemici, che li descrivono come bestie.
+valutazione:
+  consenso:
+    - {testo: "Akkad unì con la guerra gran parte della Mesopotamia e affrontò rivolte ripetute.", fonti: [foster, vandemieroop]}
+  contesi:
+    - {testo: "Se si possa parlare di impero o di supremazia instabile.", fonti: [foster, vandemieroop]}
+    - {testo: "Se a farlo cadere fu una grande siccità intorno al 2200 a.C. Alcuni la ritengono decisiva, altri giudicano le prove poco precise.", fonti: [weiss, vandemieroop]}
+    - {testo: "Se i numeri di uccisi e prigionieri siano reali.", fonti: [foster]}
+  miti:
+    - {mito: "Sargon portò l’unità a popoli in attesa di un capo.", realta: "Le città si ribellarono a lui, ai figli e al nipote.", fonti: [iscrizioni, foster]}
+certezza: {livello: medio, motivazione: "Conquista e rivolte sono documentate, ma quasi solo dai vincitori o da poemi più tardi."}
+conseguenze:
+  breve:
+    - {testo: "L’accadico diventa lingua dell’amministrazione accanto al sumero.", fonti: [foster]}
+  lungo:
+    - {testo: "Per duemila anni i re mesopotamici prendono Sargon e Naram-Sin a modello o ad avvertimento.", fonti: [leggenda, maledizione, vandemieroop]}
+lettura:
+  testo:
+    - "Per la corte fu ordine voluto dal cielo. Per Ur e Umma fu una guerra perduta più volte. L’impero contò con cura i propri morti nemici perché quel numero era un vanto."
+    - "I poeti spiegarono la caduta con un peccato, gli studiosi con siccità, rivolte e invasioni. Un dominio che doveva riconquistare i sudditi a ogni nuovo re era comunque fragile dall’inizio."
+  fonti: [iscrizioni, maledizione, foster, weiss]
+collegati:
+  - {id: uruk, nota: "Le città da cui nacque tutto."}
+  - {id: hammurabi, nota: "Un altro unificatore, cinque secoli dopo."}
+  - {id: indo, nota: "Le navi di Meluhha di cui Sargon si vantava."}
+fonti:
+  - {id: iscrizioni, tipo: primaria, citazione: "Iscrizioni reali di Sargon, Rimush e Naram-Sin, in D. Frayne, Royal Inscriptions of Mesopotamia, Early Periods 2, 1993", nota: "Testi celebrativi, in parte noti da copie successive."}
+  - {id: enheduanna, tipo: primaria, citazione: "Enheduanna, Esaltazione di Inanna", nota: "Conservata in copie di circa cinque secoli dopo."}
+  - {id: maledizione, tipo: primaria, citazione: "Maledizione di Akkad, poema sumero, circa 2100-2000 a.C."}
+  - {id: leggenda, tipo: primaria, citazione: "Leggenda della nascita di Sargon, copie del I millennio a.C."}
+  - {id: foster, tipo: secondaria, citazione: "B. R. Foster, The Age of Agade: Inventing Empire in Ancient Mesopotamia, 2016"}
+  - {id: weiss, tipo: secondaria, citazione: "H. Weiss et al., «The Genesis and Collapse of Third Millennium North Mesopotamian Civilization», Science 261, 1993", nota: "Principale sostenitore della tesi della siccità."}
+  - {id: vandemieroop, tipo: secondaria, citazione: "M. Van De Mieroop, A History of the Ancient Near East, 3ª ed., 2015"}

@@ -1,0 +1,117 @@
+id: buddha
+titolo: Il Buddha e Mahavira
+inizio: -550
+fine: -400
+dataTesto: VI-V secolo a.C., con date molto discusse
+periodoLocale: età dei Mahajanapada, regni della pianura del Gange
+luoghi:
+  - {nome: Bodh Gaya, lat: 24.7, lon: 85}
+  - {nome: Vaishali, lat: 26, lon: 85.1}
+  - {nome: Sarnath, lat: 25.4, lon: 83}
+  - {nome: Lumbini (Nepal), lat: 27.5, lon: 83.3}
+aree: [asia-meridionale]
+temi: [religioni, diritti]
+inBreve: Nella valle del Gange crescono città, denaro ed eserciti. Molti lasciano la casa e cercano una via d’uscita dal dolore. Tra loro ci sono Siddhartha Gautama e Mahavira. Dicono che la dignità dipende dalle azioni e non dalla nascita. Le loro comunità, però, non aboliscono caste e schiavitù.
+antefatti:
+  - {quando: "VI secolo a.C. circa", testo: "Regni come Kosala e Magadha inghiottono le piccole repubbliche di clan.", fonti: [thapar]}
+  - {quando: "prima del 500 a.C.", testo: "I sacerdoti vedici rivendicano il primo posto. Nell’est della pianura circolano idee proprie su rinascita e karma.", fonti: [bronkhorst], evento: veda-caste}
+fatti:
+  - {testo: "Asceti erranti di scuole diverse discutevano tra loro: buddhisti, giaina, ajivika, materialisti.", fonti: [canone, thapar]}
+  - {testo: "Il Buddha insegnò che il dolore nasce dal desiderio e può cessare. Fondò una comunità di monaci, poi anche di monache.", fonti: [canone]}
+  - {testo: "Mahavira insegnò la non violenza verso ogni essere vivente e una rinuncia estrema. I giaina lo considerano il ventiquattresimo maestro, non il fondatore.", fonti: [giaina, dundas]}
+  - {testo: "Le regole buddhiste vietavano di ordinare schiavi, debitori e soldati del re, se non liberati prima.", fonti: [vinaya, schopen]}
+potere:
+  rapporto: "Asceti senza armi né beni, ma protetti da re e mercanti. Attorno, regni in guerra e una gerarchia che si irrigidiva."
+  giustificazione: "I brahmani si dicevano superiori per nascita. I nuovi maestri rispondevano che brahmano è chi agisce bene."
+  riscontro: "La critica fu reale. Per non scontrarsi con re e padroni la comunità accettò però molti limiti sociali."
+  fonti: [canone, vinaya, chakravarti]
+bilancio:
+  vantaggio: "Chi trovò nelle comunità una via aperta anche a barbieri, cortigiane e poveri. E i re, che ne ebbero prestigio."
+  danno: "Schiavi e indebitati, a cui la porta restò chiusa. Le monache, sottoposte ai monaci. Le repubbliche distrutte dai regni che onoravano il Buddha."
+  prevale: "Buddhismo e giainismo durano ancora. Gli ajivika sono scomparsi."
+  fonti: [canone, vinaya, chakravarti, dundas]
+prospettive:
+  - parte: Il Buddha e i suoi discepoli
+    ruolo: protagonista
+    sintesi: Non per nascita si è brahmani, ma per le azioni.
+    racconto: Dopo anni di digiuni scelse una via di mezzo. Accettò tra i suoi il barbiere Upali e lo mise davanti ai nobili. Ai re non chiese di rinunciare alla guerra, ma ne indicò le conseguenze.
+    voce: diretta
+    motivi:
+      obiettivi: "Liberare dal dolore, far durare la comunità."
+      timori: "Divisioni, dispute, ostilità dei potenti."
+      convinzioni: "Tutto cambia, nulla è un io permanente."
+    lente: "Messi per iscritto secoli dopo. Non sappiamo quali parole siano sue."
+    fonti: [canone, vinaya]
+  - parte: Mahavira e i giaina
+    ruolo: protagonista
+    sintesi: Tutti gli esseri amano la vita.
+    racconto: Rinunciò a tutto, secondo una tradizione anche alle vesti. Una corrente giaina ammette che le donne raggiungano la liberazione, un’altra lo nega.
+    voce: diretta
+    motivi:
+      obiettivi: "Fermare il karma con la non violenza e l’ascesi."
+      timori: "Nuocere, anche senza volerlo."
+      convinzioni: "Ogni cosa ha più lati, e nessuno li vede tutti insieme."
+    fonti: [giaina, dundas]
+  - parte: Brahmani
+    ruolo: terzo
+    sintesi: Chi lascia i riti e la famiglia rompe l’ordine.
+    racconto: Difendevano sacrificio, figli e doveri del proprio gruppo. Molti però discussero con gli asceti, e tra i primi discepoli del Buddha c’erano numerosi brahmani.
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare rito, prestigio e mantenimento."
+      timori: "Case senza figli, antenati senza offerte."
+      convinzioni: "Il Veda è eterno, e la società si regge su doveri diversi."
+    fonti: [dharmasutra, bronkhorst]
+  - parte: Donne della comunità
+    ruolo: terzo
+    sintesi: Che importa essere donna, quando la mente è salda?
+    racconto: Lo dice la monaca Soma. Secondo la tradizione Mahapajapati, che allevò il Buddha, dovette insistere per essere ammessa. Ebbe in cambio regole che subordinavano ogni monaca a qualsiasi monaco. I versi delle Therigatha sono tra le più antiche raccolte di voci femminili.
+    voce: diretta
+    motivi:
+      obiettivi: "Una vita propria, lontano da matrimoni e lutti."
+      timori: "Essere respinte o rimandate a casa."
+      convinzioni: "Il risveglio è possibile anche per loro."
+    lente: "Storici discutono se quelle regole siano state aggiunte dopo."
+    fonti: [therigatha, vinaya]
+intreccio: "Città e guerre creavano ricchezza e angoscia insieme. Gli asceti offrivano senso, i re e i mercanti cibo e protezione. Il patto fece vivere le comunità, e ne smorzò la critica."
+vociMancanti: Degli ajivika parlano solo gli avversari. Degli schiavi respinti resta la norma che li escludeva. Secondo la tradizione il popolo del Buddha, gli Shakya, fu massacrato dal re di Kosala, ma non ne abbiamo prove indipendenti.
+valutazione:
+  consenso:
+    - {testo: "Entrambi sono considerati personaggi storici, attivi nella pianura orientale del Gange in anni vicini.", fonti: [bechert, dundas, bronkhorst]}
+  contesi:
+    - {testo: "Le date. La morte del Buddha è collocata tra circa 486 e 368 a.C., e da alcuni anche fuori da questi limiti.", fonti: [bechert]}
+    - {testo: "Se fossero una reazione ai Veda o una cultura indipendente dell’est.", fonti: [bronkhorst, thapar]}
+    - {testo: "Quanto fosse sociale la loro critica.", fonti: [chakravarti, ambedkar]}
+  miti:
+    - {mito: "Il Buddha abolì le caste.", realta: "Ne negò il valore spirituale e accolse persone di ogni gruppo. Non propose di abolirle nella società.", fonti: [canone, chakravarti]}
+    - {mito: "Il buddhismo non è mai stato coinvolto in violenze.", realta: "L’insegnamento le condanna. Stati e monaci buddhisti le hanno a volte sostenute, anche di recente.", fonti: [jerryson]}
+certezza: {livello: medio, motivazione: "Esistenza e insegnamenti di fondo sono accettati. Biografie, parole esatte e date sono tardive o discusse."}
+conseguenze:
+  breve:
+    - {testo: "Le comunità si diffondono lungo le strade dei mercanti.", fonti: [thapar]}
+  lungo:
+    - {testo: "Con Ashoka e i suoi successori il buddhismo raggiunge gran parte dell’Asia.", fonti: [thapar]}
+    - {testo: "Nel 1956 Ambedkar si converte al buddhismo con centinaia di migliaia di dalit, contro le caste.", fonti: [ambedkar]}
+lettura:
+  testo:
+    - "Mentre i regni si combattevano, alcuni dissero che la vittoria genera odio, e che nessuno vale di più per la famiglia in cui nasce. Fu detto a re che continuarono le loro guerre."
+    - "La loro non violenza ha ispirato milioni di persone. La porta chiusa agli schiavi ricorda che anche chi cerca la liberazione può venire a patti con i padroni. Dirlo non toglie forza al messaggio: lo prende sul serio."
+  fonti: [canone, vinaya, schopen, ambedkar]
+collegati:
+  - {id: veda-caste, nota: "L’ordine che questi maestri misero in discussione."}
+  - {id: kalinga, nota: "Il re che portò il buddhismo in un impero."}
+  - {id: rohingya, nota: "Violenze recenti in un Paese a maggioranza buddhista."}
+fonti:
+  - {id: canone, tipo: primaria, citazione: "Canone pali, tra cui Vasettha Sutta, Samaññaphala Sutta e Dhammapada", nota: "Voce della comunità, scritta secondo la tradizione nel I secolo a.C."}
+  - {id: vinaya, tipo: primaria, citazione: "Vinaya, Mahavagga I e Cullavagga X"}
+  - {id: therigatha, tipo: primaria, citazione: "Therigatha; per Soma, Samyutta Nikaya 5, 2", nota: "Versi attribuiti alle prime monache."}
+  - {id: giaina, tipo: primaria, citazione: "Acaranga Sutra", nota: "Riconosciuto da una sola delle due correnti giaina."}
+  - {id: dharmasutra, tipo: primaria, citazione: "Dharmasutra di Baudhayana e Gautama", nota: "Voce brahmanica, successiva di alcuni secoli."}
+  - {id: ambedkar, tipo: primaria, citazione: "B. R. Ambedkar, The Buddha and His Dhamma, 1957", nota: "Lettura militante, dal punto di vista dei dalit."}
+  - {id: bechert, tipo: secondaria, citazione: "H. Bechert (a cura di), When Did the Buddha Live?, 1995"}
+  - {id: bronkhorst, tipo: secondaria, citazione: "J. Bronkhorst, Greater Magadha, 2007"}
+  - {id: chakravarti, tipo: secondaria, citazione: "U. Chakravarti, The Social Dimensions of Early Buddhism, 1987"}
+  - {id: schopen, tipo: secondaria, citazione: "G. Schopen, «On Some Who Are Not Allowed to Become Buddhist Monks or Nuns: An Old List of Types of Slaves or Unfree Laborers», Journal of the American Oriental Society 130, 2010"}
+  - {id: dundas, tipo: secondaria, citazione: "P. Dundas, The Jains, 2ª ed., 2002"}
+  - {id: thapar, tipo: secondaria, citazione: "R. Thapar, Early India: From the Origins to AD 1300, 2002"}
+  - {id: jerryson, tipo: secondaria, citazione: "M. K. Jerryson, M. Juergensmeyer (a cura di), Buddhist Warfare, 2010"}

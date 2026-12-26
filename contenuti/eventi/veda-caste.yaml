@@ -1,0 +1,111 @@
+id: veda-caste
+titolo: L’età dei Veda e le origini delle caste
+inizio: -1500
+fine: -500
+dataTesto: circa 1500-500 a.C.
+periodoLocale: periodo vedico
+luoghi:
+  - {nome: Punjab, lat: 31, lon: 73}
+  - {nome: Regione di Kuru (alto Gange), lat: 29.9, lon: 76.8}
+  - {nome: Videha (Bihar), lat: 26.4, lon: 85.6}
+aree: [asia-meridionale]
+temi: [religioni, diritti, migrazioni]
+inBreve: "Tra il Punjab e il Gange si compongono gli inni più antichi dell’induismo, tramandati a voce con precisione straordinaria. In uno dei più tardi, quattro gruppi umani nascono dal corpo di un gigante: i sacerdoti dalla bocca, i servitori dai piedi. Da idee come questa si sviluppa, nei secoli, il sistema delle caste."
+antefatti:
+  - {quando: "dopo il 1900 a.C.", testo: "Le città dell’Indo si svuotano, e la gente vive in villaggi.", fonti: [thapar], evento: indo}
+  - {quando: "II millennio a.C.", testo: "Arrivano nel nord-ovest gruppi di lingua indoaria con antenati delle steppe. Si mescolano con chi già ci vive.", fonti: [narasimhan, thapar], evento: steppe}
+fatti:
+  - {testo: "Il Rigveda parla di clan di allevatori, carri, razzie di bestiame e nemici chiamati Dasa. I suoi inni si datano tra circa 1500 e 1000 a.C.", fonti: [rigveda, jamison]}
+  - {testo: "Un inno tardo, il Purusha Sukta, nomina per la prima volta insieme brahmani, guerrieri, produttori e shudra.", fonti: [rigveda, jamison]}
+  - {testo: "Testi successivi vietano agli shudra i riti e lo studio dei Veda.", fonti: [dharmasutra]}
+  - {testo: "Secondo studi genetici i gruppi indiani si mescolarono molto fino a circa 1900 anni fa, poi sempre meno.", fonti: [moorjani]}
+potere:
+  rapporto: "Capi e sacerdoti si sostenevano a vicenda: gli uni donavano, gli altri legittimavano. Sotto stavano chi lavorava e chi era dichiarato impuro."
+  giustificazione: "L’ordine sociale nasce dal sacrificio che ha creato il mondo. Più tardi si aggiunge l’idea che la nascita dipenda dalle azioni di vite passate."
+  riscontro: "I quattro gruppi furono all’inizio un ideale dei sacerdoti, non una descrizione della società. Diventarono realtà per gradi, con leggi, matrimoni chiusi e violenza."
+  fonti: [jamison, thapar, ambedkar]
+bilancio:
+  vantaggio: "I brahmani e le famiglie dei capi."
+  danno: "Shudra, e poi i gruppi detti intoccabili, oggi dalit, esclusi per nascita da templi, terra e istruzione. Anche le donne, con libertà via via più strette."
+  prevale: "Il sistema delle caste, mai privo di oppositori. Vietata l’intoccabilità nel 1950, la discriminazione continua."
+  fonti: [ambedkar, thapar, costituzione]
+prospettive:
+  - parte: Sacerdoti vedici
+    ruolo: vincitore
+    sintesi: Il sacrificio tiene in piedi il mondo, e noi sappiamo le parole.
+    racconto: Memorizzarono migliaia di versi sillaba per sillaba. Un inno sulla creazione arriva a chiedersi se perfino il dio supremo sappia da dove tutto è nato.
+    voce: diretta
+    motivi:
+      obiettivi: "Preservare il rito e vivere delle offerte dei capi."
+      timori: "Errori nel canto, impurità, protettori infedeli."
+      convinzioni: "Il suono esatto ha potere, e ogni gruppo ha un posto."
+    lente: "Tutti i testi dell’epoca vengono da loro."
+    fonti: [rigveda, jamison]
+  - parte: Shudra ed esclusi
+    ruolo: vittima
+    sintesi: Ci dissero che eravamo nati dai piedi.
+    racconto: I testi antichi non registrano la loro risposta. Secoli dopo la diedero poeti come Ravidas, e nel Novecento Ambedkar, nato in una famiglia considerata intoccabile e padre della Costituzione indiana. Per lui l’inno serviva a rendere sacra una disuguaglianza.
+    voce: diretta
+    motivi:
+      obiettivi: "Dignità, istruzione, terra e tempio."
+      timori: "Punizioni per chi supera il proprio posto."
+      convinzioni: "Nessuno nasce impuro."
+    lente: "Le loro voci dirette sono molto posteriori ai fatti."
+    fonti: [ambedkar, dharmasutra]
+  - parte: Popoli chiamati Dasa e abitanti delle foreste
+    ruolo: sconfitto
+    sintesi: Nei loro inni siamo nemici senza riti.
+    racconto: La parola Dasa indicava avversari e finì per significare schiavo. Alcuni capi con nomi non indoari compaiono però come alleati e donatori.
+    voce: altrui
+    motivi:
+      obiettivi: "Tenere bestiame, acque e foreste."
+      timori: "Razzie, incendi per aprire campi, servitù."
+      convinzioni: "Culti che gli inni deridono e che in parte entrarono poi nell’induismo."
+    lente: "Li vediamo solo attraverso i loro avversari."
+    fonti: [rigveda, thapar]
+  - parte: Amministrazione coloniale e studiosi moderni
+    ruolo: osservatore
+    sintesi: Un sistema immutabile da tremila anni?
+    racconto: I censimenti britannici classificarono e irrigidirono le caste. Alcuni storici danno molto peso a questo passaggio. Altri ricordano che l’oppressione esisteva ben prima.
+    voce: diretta
+    interessi: "Ai britannici serviva una società ordinabile. Oggi il peso dato a colonia o tradizione ha un significato politico."
+    fonti: [dirks, thapar]
+intreccio: "Il capo voleva essere consacrato, il sacerdote voleva essere mantenuto. L’accordo tra i due produsse un ordine in cui il lavoro degli altri appariva come natura."
+vociMancanti: Nessun testo di donne comuni, contadini o servitori. Di alcune donne la tradizione ricorda inni e dispute filosofiche, come Gargi, ma sempre trasmesse da uomini.
+valutazione:
+  consenso:
+    - {testo: "I Veda furono composti nel subcontinente da comunità di lingua indoaria nate da incontri tra popoli diversi.", fonti: [jamison, thapar, narasimhan]}
+    - {testo: "Le caste chiuse si formarono per gradi, molto dopo gli inni più antichi.", fonti: [thapar, moorjani, jamison]}
+  contesi:
+    - {testo: "Se la strofa sui quattro gruppi sia un’aggiunta successiva. Lo pensano in molti, tra cui Ambedkar.", fonti: [ambedkar, jamison]}
+    - {testo: "Quanto si possano collegare i dati genetici alle caste. La storica Thapar invita alla prudenza.", fonti: [moorjani, thapar2014]}
+  miti:
+    - {mito: "Le caste nacquero quando invasori ariani di pelle chiara sottomisero nativi scuri.", realta: "Ci furono migrazioni e conflitti, ma nessuna conquista razziale unica. Le caste nacquero da processi lunghi, interni a una società già mescolata.", fonti: [thapar, moorjani]}
+    - {mito: "La casta è solo un’invenzione britannica.", realta: "Gli inglesi la irrigidirono. Esclusione e impurità sono attestate da testi di oltre duemila anni fa.", fonti: [dharmasutra, dirks]}
+certezza: {livello: medio, motivazione: "I testi sono conservati benissimo, ma riflettono i sacerdoti. Le date sono approssimate e la società è ricostruita."}
+conseguenze:
+  breve:
+    - {testo: "Nella pianura del Gange nascono regni, e con loro critici del sacrificio e della nascita.", fonti: [thapar]}
+  lungo:
+    - {testo: "I Veda restano sacri per centinaia di milioni di persone.", fonti: [jamison]}
+    - {testo: "L’India indipendente abolisce l’intoccabilità con la Costituzione. Violenze e discriminazioni contro i dalit continuano.", fonti: [costituzione, ambedkar]}
+lettura:
+  testo:
+    - "Gli stessi autori che si chiesero con umiltà da dove venga il mondo affermarono con sicurezza chi dovesse servire chi. La bellezza degli inni non rende giusto quell’ordine. L’ingiustizia dell’ordine non cancella gli inni."
+    - "Un sistema che dice «sei nato così» si difende presentandosi come eterno. Le prove mostrano che ebbe un inizio, e che qualcuno ne traeva vantaggio."
+  fonti: [rigveda, ambedkar, jamison, thapar]
+collegati:
+  - {id: steppe, nota: "Da dove veniva una parte degli antenati."}
+  - {id: indo, nota: "Le città che c’erano prima."}
+  - {id: buddha, nota: "Chi contestò il primato della nascita."}
+fonti:
+  - {id: rigveda, tipo: primaria, citazione: "Rigveda, in particolare X, 90 e X, 129", nota: "Voce dei sacerdoti, tramandata a memoria."}
+  - {id: dharmasutra, tipo: primaria, citazione: "Dharmasutra di Gautama e altri, circa III-II secolo a.C.", nota: "Testi normativi: dicono che cosa i brahmani volevano, non sempre ciò che accadeva."}
+  - {id: ambedkar, tipo: primaria, citazione: "B. R. Ambedkar, Who Were the Shudras?, 1946, e Annihilation of Caste, 1936", nota: "Voce dalit diretta, impegnata contro le caste."}
+  - {id: costituzione, tipo: primaria, citazione: "Costituzione dell’India, articolo 17, 1950"}
+  - {id: jamison, tipo: secondaria, citazione: "S. W. Jamison, J. P. Brereton, The Rigveda, 2014"}
+  - {id: thapar, tipo: secondaria, citazione: "R. Thapar, Early India: From the Origins to AD 1300, 2002"}
+  - {id: thapar2014, tipo: secondaria, citazione: "R. Thapar, «Can Genetics Help Us Understand Indian Social History?», Cold Spring Harbor Perspectives in Biology 6, 2014"}
+  - {id: moorjani, tipo: secondaria, citazione: "P. Moorjani et al., «Genetic Evidence for Recent Population Mixture in India», American Journal of Human Genetics 93, 2013"}
+  - {id: narasimhan, tipo: secondaria, citazione: "V. M. Narasimhan et al., «The formation of human populations in South and Central Asia», Science 365, 2019"}
+  - {id: dirks, tipo: secondaria, citazione: "N. B. Dirks, Castes of Mind: Colonialism and the Making of Modern India, 2001"}

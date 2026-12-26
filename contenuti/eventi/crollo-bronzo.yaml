@@ -1,0 +1,114 @@
+id: crollo-bronzo
+titolo: Il crollo dell’età del bronzo
+inizio: -1220
+fine: -1100
+dataTesto: circa 1220-1100 a.C.
+periodoLocale: fine del Tardo Bronzo nel Mediterraneo orientale
+luoghi:
+  - {nome: Ugarit (Siria), lat: 35.6, lon: 35.8}
+  - {nome: Hattusa (Turchia), lat: 40, lon: 34.6}
+  - {nome: Micene (Grecia), lat: 37.7, lon: 22.8}
+  - {nome: Ashkelon, lat: 31.7, lon: 34.5}
+  - {nome: Medinet Habu (Egitto), lat: 25.7, lon: 32.6}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [guerre, migrazioni, economia]
+inBreve: In poche generazioni cadono l’impero ittita, i palazzi micenei e la città di Ugarit. Re abituati a scriversi come fratelli smettono di scrivere. L’Egitto dà la colpa ai «Popoli del mare». Oggi si pensa a un intreccio di siccità, guerre, commerci interrotti e rivolte.
+antefatti:
+  - {quando: "XIV-XIII secolo a.C.", testo: "Egitto, Ittiti, Babilonia, Assiria e Micenei sono legati da doni, matrimoni e carichi di rame e stagno.", fonti: [cline]}
+  - {quando: "circa 1274-1259 a.C.", testo: "Egitto e Ittiti si combattono a Qadesh, poi firmano la pace.", fonti: [cline], evento: qadesh}
+fatti:
+  - {testo: "Lettere di Ugarit parlano di navi nemiche che incendiano villaggi. Altre parlano di carestia in terra ittita.", fonti: [ugarit]}
+  - {testo: "Ramses III fece scolpire a Medinet Habu la sua vittoria su popoli venuti con navi, carri e famiglie, verso il 1177 a.C.", fonti: [medinet]}
+  - {testo: "Pollini e sedimenti indicano una lunga siccità nel Mediterraneo orientale.", fonti: [kaniewski]}
+  - {testo: "Ad Ashkelon, all’arrivo dei filistei, il DNA mostra antenati di origine europea. Il segnale si diluisce in circa due secoli.", fonti: [feldman]}
+  - {testo: "Sotto lo stesso Ramses III gli operai delle tombe reali si fermarono perché non ricevevano grano. È il primo sciopero documentato.", fonti: [sciopero]}
+potere:
+  rapporto: "Palazzi che concentravano grano, bronzo e soldati. Attorno contadini tassati, schiavi, mercenari, gente senza terra."
+  giustificazione: "I re dicevano di proteggere l’ordine. Ramses III presentò chi arrivava come una massa di distruttori."
+  riscontro: "Nei rilievi egizi si vedono anche carri con donne e bambini. Erano insieme aggressori e persone in fuga."
+  fonti: [medinet, cline]
+bilancio:
+  vantaggio: "Nel breve periodo pochi. Più tardi città fenicie, comunità di altura e nuovi regni, liberi dai grandi imperi."
+  danno: "Gli abitanti delle città bruciate o affamate, e chi fu catturato e marchiato come schiavo."
+  prevale: "Nessuna grande potenza. L’Egitto respinse gli attacchi, ma si indebolì."
+  fonti: [cline, millek, medinet]
+prospettive:
+  - parte: Palazzi e re
+    ruolo: sconfitto
+    sintesi: Le navi del nemico sono arrivate, e il mio esercito è lontano.
+    racconto: Così scrive il re di Ugarit a quello di Cipro. I suoi soldati erano presso gli Ittiti, le navi in Licia. La città fu distrutta e mai ricostruita.
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare città, scambi e alleanze."
+      timori: "Fame, incursioni, vassalli che non obbediscono."
+      convinzioni: "Gli dèi puniscono i giuramenti infranti."
+    fonti: [ugarit, cline]
+  - parte: Popoli del mare
+    ruolo: terzo
+    sintesi: Altri ci hanno dato il nome. Noi cercavamo una terra.
+    racconto: Gli egizi elencano Peleset, Sherden, Shekelesh e altri. Alcuni avevano già servito come mercenari in Egitto. Una parte dei Peleset, i filistei, si stabilì sulla costa di Canaan.
+    voce: altrui
+    motivi:
+      obiettivi: "Bottino per alcuni, una nuova casa per altri."
+      timori: "La fame e la guerra che si lasciavano alle spalle. È un’ipotesi."
+      convinzioni: "Ignote."
+    lente: "Non hanno lasciato un racconto. Ne parla chi si vantò di averli sterminati."
+    fonti: [medinet, feldman, cline]
+  - parte: Egitto di Ramses III
+    ruolo: vincitore
+    sintesi: Nessun paese resistette alle loro armi, tranne noi.
+    racconto: Il faraone si mostra gigantesco mentre abbatte i nemici. Dice di averne sistemati molti nelle sue fortezze, vestiti e nutriti dal tesoro.
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere il Delta e la fama di re invincibile."
+      timori: "Invasioni, magazzini vuoti, congiure di palazzo. Una lo uccise."
+      convinzioni: "Il re tiene lontano il caos."
+    lente: "Riprende formule e scene di predecessori."
+    fonti: [medinet, cline]
+  - parte: Contadini, operai e schiavi dei palazzi
+    ruolo: vittima
+    sintesi: Siamo venuti per fame e per sete.
+    racconto: Sono parole degli operai egizi in sciopero. Le tavolette di Pilo elencano gruppi di donne con provenienza straniera, al lavoro per il palazzo. Per alcuni la fine dei palazzi fu una rovina, per altri forse un sollievo.
+    voce: diretta
+    motivi:
+      obiettivi: "Mangiare, non pagare più di quanto si raccoglie."
+      timori: "Carestia, cattura, vendita."
+      convinzioni: "Il re deve nutrire chi lavora per lui."
+    fonti: [sciopero, pilo]
+intreccio: "Ogni regno dipendeva dagli altri per stagno, grano e soldati. Quando uno cedette, tolse un appoggio al successivo. Chi perdeva la terra andava a cercarla dove c’era ancora."
+vociMancanti: I vinti con archivi ci hanno lasciato lettere, i migranti nulla. Per secoli in Grecia si smise di scrivere, e per questo si parlò di epoca buia.
+valutazione:
+  consenso:
+    - {testo: "Non ci fu una causa unica.", fonti: [cline, kaniewski]}
+    - {testo: "I palazzi caddero, la vita continuò in altre forme.", fonti: [cline, millek]}
+  contesi:
+    - {testo: "Quanto fu estesa la distruzione. Una revisione recente toglie molti siti dall’elenco delle città distrutte in quegli anni.", fonti: [millek]}
+    - {testo: "Quanto pesò la siccità.", fonti: [kaniewski, cline]}
+    - {testo: "Chi fossero e da dove venissero i Popoli del mare.", fonti: [cline, feldman]}
+  miti:
+    - {mito: "I Popoli del mare distrussero la civiltà.", realta: "È il racconto di Ramses III. Furono una parte di una crisi già in corso, e forse anche un suo effetto.", fonti: [medinet, cline]}
+certezza: {livello: medio, motivazione: "La caduta dei palazzi è certa. Ordine degli eventi, cause ed estensione sono in revisione."}
+conseguenze:
+  breve:
+    - {testo: "Scompare l’impero ittita. Commerci e scrittura si riducono.", fonti: [cline]}
+  lungo:
+    - {testo: "Nello spazio lasciato dagli imperi crescono fenici, filistei, aramei, Israele e Giuda.", fonti: [cline]}
+    - {testo: "Si diffondono il ferro e l’alfabeto.", fonti: [cline]}
+lettura:
+  testo:
+    - "Per il re di Ugarit fu la fine del mondo. Per Ramses una vittoria da scolpire. Per chi stava sui carri fu un viaggio con i figli. Per chi non riceveva più grano era solo l’ultima di molte ingiustizie."
+    - "Dare la colpa agli stranieri venuti dal mare era comodo anche allora. Le stesse iscrizioni mostrano che erano in parte gente che cercava dove vivere."
+  fonti: [ugarit, medinet, sciopero, cline]
+collegati:
+  - {id: qadesh, nota: "Le due potenze al loro apice."}
+  - {id: assiri, nota: "Chi crebbe dopo il crollo."}
+  - {id: metalli, nota: "Il bronzo richiedeva rame e stagno da terre lontane."}
+fonti:
+  - {id: ugarit, tipo: primaria, citazione: "Lettere di Ugarit, tra cui RS 20.238, inizio XII secolo a.C."}
+  - {id: medinet, tipo: primaria, citazione: "Iscrizioni e rilievi di Ramses III, Medinet Habu, circa 1175 a.C.", nota: "Propaganda del vincitore."}
+  - {id: sciopero, tipo: primaria, citazione: "Papiro dello sciopero di Deir el-Medina, circa 1157 a.C., Museo Egizio di Torino"}
+  - {id: pilo, tipo: primaria, citazione: "Tavolette in lineare B di Pilo, serie A, circa 1200 a.C."}
+  - {id: cline, tipo: secondaria, citazione: "E. H. Cline, 1177 B.C.: The Year Civilization Collapsed, 2ª ed., 2021"}
+  - {id: millek, tipo: secondaria, citazione: "J. M. Millek, Destruction and Its Impact on Ancient Societies at the End of the Bronze Age, 2023"}
+  - {id: kaniewski, tipo: secondaria, citazione: "D. Kaniewski et al., «Environmental Roots of the Late Bronze Age Crisis», PLOS One 8, 2013"}
+  - {id: feldman, tipo: secondaria, citazione: "M. Feldman et al., «Ancient DNA sheds light on the genetic origins of early Iron Age Philistines», Science Advances 5, 2019", nota: "Dieci individui utilizzabili."}

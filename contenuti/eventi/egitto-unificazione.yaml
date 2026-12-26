@@ -71,7 +71,7 @@ valutazione:
   contesi:
     - {testo: "Se la tavolozza di Narmer ricordi una battaglia vera.", fonti: [narmer, wengrow]}
     - {testo: "Quanto pesò la guerra rispetto a scambi e alleanze.", fonti: [wengrow, wilkinson]}
-    - {testo: "Se i simboli dei faraoni nacquero prima in Nubia. La tesi, proposta da Williams, oggi è sostenuta da pochi.", fonti: [williams, wengrow]}
+    - {testo: "Se i simboli dei faraoni nacquero prima in Nubia. L’ipotesi, nata dagli scavi di Williams a Qustul, oggi è sostenuta da pochi.", fonti: [williams, wengrow]}
   miti:
     - {mito: "L’Egitto fu fondato da invasori venuti da fuori.", realta: "Era un’idea di studiosi coloniali. I resti mostrano uno sviluppo locale, africano, con contatti esterni.", fonti: [wengrow]}
 certezza: {livello: medio, motivazione: "Esito e cronologia sono solidi. Battaglie e modi dell’unificazione sono incerti."}
@@ -90,10 +90,11 @@ collegati:
   - {id: piramidi, nota: "Il potere dei re cinque secoli dopo."}
   - {id: scrittura, nota: "I primi segni egizi vengono dalle stesse tombe."}
   - {id: qadesh, nota: "Lo stesso gesto del re che colpisce, quasi duemila anni dopo."}
+  - {id: kush, nota: "Il regno nubiano che l’Egitto combatté per secoli."}
 fonti:
   - {id: narmer, tipo: primaria, citazione: "Tavolozza di Narmer, Ieracompoli, circa 3100 a.C.", nota: "Oggetto cerimoniale del vincitore."}
   - {id: campbell, tipo: primaria, citazione: "R. Campbell, studio dei crani di Umm el-Qa’ab, Frontiers in Environmental Archaeology, 2026", nota: "Pubblica l’esame dei resti scavati da Petrie. Consultato attraverso sintesi."}
   - {id: dee, tipo: secondaria, citazione: "M. Dee et al., «An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling», Proceedings of the Royal Society A 469, 2013"}
   - {id: wengrow, tipo: secondaria, citazione: "D. Wengrow, The Archaeology of Early Egypt, 2006"}
   - {id: wilkinson, tipo: secondaria, citazione: "T. A. H. Wilkinson, Early Dynastic Egypt, 1999"}
-  - {id: williams, tipo: secondaria, citazione: "B. B. Williams, The A-Group Royal Cemetery at Qustul: Cemetery L, 1986", nota: "Scavatore e sostenitore dell’origine nubiana di alcuni simboli regali."}
+  - {id: williams, tipo: secondaria, citazione: "B. B. Williams, The A-Group Royal Cemetery at Qustul: Cemetery L, 1986", nota: "Pubblica lo scavo e propone un ruolo della Nubia nella nascita della regalità. Precisò in seguito di non voler attribuire ai nubiani l’origine della monarchia egizia."}

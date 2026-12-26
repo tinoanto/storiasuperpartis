@@ -97,6 +97,7 @@ collegati:
   - {id: scrittura, nota: "Lo strumento nato nei suoi magazzini."}
   - {id: indo, nota: "Città quasi contemporanee, con un potere molto meno visibile."}
   - {id: caral, nota: "Grandi centri nati altrove, senza segni di guerra."}
+  - {id: akkad, nota: "Chi unì con la forza le città della pianura."}
 fonti:
   - {id: tavolette, tipo: primaria, citazione: "Tavolette protocuneiformi di Uruk IV-III, circa 3300-3000 a.C.", nota: "Registri di chi amministrava. La lettura di alcuni segni è incerta."}
   - {id: vaso, tipo: primaria, citazione: "Vaso di Warka e sigilli con scene di offerte e prigionieri, fine IV millennio a.C.", nota: "Immagini del potere."}

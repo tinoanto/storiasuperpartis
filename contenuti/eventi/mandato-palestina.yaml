@@ -87,6 +87,7 @@ collegati:
   - {id: palestina-1948, nota: "La guerra in cui il timore dei palestinesi si avverò."}
   - {id: spartizione-india, nota: "Un’altra divisione decisa in fretta dallo stesso impero."}
   - {id: shoah, nota: "La persecuzione che rese il rifugio una questione di vita o di morte."}
+  - {id: esilio-babilonia, nota: "L’esilio antico, a cui il sionismo si richiamò."}
 fonti:
   - {id: balfour, tipo: primaria, citazione: "Dichiarazione Balfour, 2 novembre 1917", nota: "Impegno di una potenza che non governava ancora il Paese."}
   - {id: memorandum, tipo: primaria, citazione: "A. J. Balfour, memorandum su Siria, Palestina e Mesopotamia, 11 agosto 1919", nota: "Consultato attraverso citazioni di altri autori."}

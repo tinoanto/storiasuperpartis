@@ -1,0 +1,113 @@
+id: zhou
+titolo: Gli Zhou e il mandato del Cielo
+inizio: -1046
+fine: -1000
+dataTesto: circa 1046-1000 a.C.
+periodoLocale: fine degli Shang, inizio degli Zhou occidentali
+luoghi:
+  - {nome: "Anyang, capitale Shang", lat: 36.1, lon: 114.3}
+  - {nome: Muye (Henan), lat: 35.4, lon: 114.1}
+  - {nome: Zhouyuan (Shaanxi), lat: 34.5, lon: 107.9}
+aree: [asia-orientale]
+temi: [guerre, religioni, diritti]
+inBreve: Un vassallo dell’ovest abbatte la dinastia più potente della Cina e spiega perché. Il Cielo, dice, toglie il potere a chi governa male. È una giustificazione della conquista e insieme un’arma contro ogni re futuro. Sui sacrifici umani degli Shang i vincitori tacciono quasi del tutto.
+antefatti:
+  - {quando: "circa 1250-1050 a.C.", testo: "Ad Anyang gli Shang sacrificano agli antenati oltre 13.000 persone, secondo le stime. Le ossa oracolari indicano spesso prigionieri chiamati Qiang.", fonti: [oracolari, cheung]}
+  - {quando: "XI secolo a.C.", testo: "Gli Zhou, vassalli e a volte nemici degli Shang, raccolgono alleati a ovest.", fonti: [lifeng]}
+fatti:
+  - {testo: "Intorno al 1046 a.C. re Wu sconfisse gli Shang a Muye. Un vaso di bronzo fuso pochi giorni dopo ricorda la vittoria.", fonti: [ligui, lifeng]}
+  - {testo: "L’ultimo re Shang, Di Xin, morì. Secondo la tradizione si diede fuoco nel suo palazzo.", fonti: [shiji]}
+  - {testo: "Pochi anni dopo una rivolta di Shang e parenti dello stesso re fu schiacciata dal duca di Zhou.", fonti: [shujing, lifeng]}
+  - {testo: "Isotopi nelle ossa dei sacrificati indicano che molti venivano da fuori e vissero ad Anyang alcuni anni prima di essere uccisi.", fonti: [cheung]}
+potere:
+  rapporto: "Un regno centrale ricco ma forse logorato, contro una coalizione di esclusi e vassalli. Dopo la vittoria, clan Zhou insediati come signori sulle terre altrui."
+  giustificazione: "Il Cielo ha ritirato il mandato a un re crudele e lo ha affidato a uno virtuoso."
+  riscontro: "La crudeltà personale di Di Xin crebbe di secolo in secolo nei racconti. Un testo antico conta invece decine di migliaia di uccisi e prigionieri fatti dagli Zhou."
+  fonti: [shujing, shifu, lifeng]
+bilancio:
+  vantaggio: "Il clan reale Zhou e i suoi alleati, con feudi in tutta la pianura."
+  danno: "Le comunità Shang sconfitte e trasferite con la forza. Prima di loro, le migliaia di prigionieri sacrificati."
+  prevale: "Gli Zhou, almeno di nome, per quasi otto secoli. L’idea del mandato fino al Novecento."
+  fonti: [lifeng, shujing, cheung]
+prospettive:
+  - parte: Re Wu e il duca di Zhou
+    ruolo: vincitore
+    sintesi: Non siamo stati noi, è stato il Cielo.
+    racconto: Nei discorsi agli Shang vinti il duca ricorda che anche i loro antenati avevano rovesciato una dinastia corrotta. Avverte i propri che il mandato non è per sempre.
+    voce: diretta
+    motivi:
+      obiettivi: "Prendere la pianura centrale e farsi obbedire da popoli più numerosi."
+      timori: "Rivolte, e la fine riservata agli Shang."
+      convinzioni: "Il Cielo guarda la condotta, non solo i sacrifici."
+    lente: "Testi composti o rivisti da eredi e ammiratori."
+    fonti: [shujing, ligui]
+  - parte: Shang sconfitti
+    ruolo: sconfitto
+    sintesi: Il nostro destino non è forse nel Cielo?
+    racconto: La tradizione mette parole simili in bocca all’ultimo re. Le ossa oracolari mostrano sovrani in dialogo continuo con gli antenati su guerre, raccolti e mal di denti. Dopo la sconfitta molte famiglie furono trasferite vicino a Luoyang.
+    voce: diretta
+    motivi:
+      obiettivi: "Mantenere il favore degli antenati, i tributi e le terre."
+      timori: "Antenati scontenti, nemici ai confini."
+      convinzioni: "Il sangue offerto agli antenati regge il regno."
+    lente: "Gli oracoli sono documenti autentici, ma non parlano della caduta. Quella la racconta il vincitore."
+    fonti: [oracolari, shujing]
+  - parte: Qiang e altri prigionieri
+    ruolo: vittima
+    sintesi: Per loro eravamo un numero da offrire.
+    racconto: Gli oracoli chiedono quanti Qiang uccidere, insieme a buoi e cani. Qiang significava forse solo «pastori dell’ovest». Alcuni gruppi con quel nome combatterono poi a fianco degli Zhou.
+    voce: altrui
+    motivi:
+      obiettivi: "Tornare liberi, forse vendicarsi."
+      timori: "Le cacce all’uomo ordinate dal re."
+      convinzioni: "Ignote."
+    fonti: [oracolari, cheung, shujing]
+  - parte: Boyi e Shuqi, gli obiettori
+    ruolo: terzo
+    sintesi: Sostituire la violenza con la violenza, senza vederne l’errore.
+    racconto: Secondo la tradizione due fratelli cercarono di fermare re Wu. Dopo la vittoria rifiutarono il grano degli Zhou e morirono di fame. Il filosofo Mencio, al contrario, difese l’uccisione del tiranno.
+    voce: altrui
+    motivi:
+      obiettivi: "Restare fedeli a un principio."
+      timori: "Che ogni conquista trovi una scusa."
+      convinzioni: "La giusta causa non rende giusto ogni mezzo."
+    lente: "Racconto morale, forse leggendario, noto da testi molto posteriori."
+    fonti: [shiji, mencio]
+intreccio: "Gli Shang cercavano sicurezza negli antenati e pagavano con vite altrui. Quelle razzie crearono i nemici che si unirono agli Zhou. Il vincitore diede un senso morale a una guerra per il potere."
+vociMancanti: Gli Zhou parlano di vino, lusso e concubine, ma quasi mai dei sacrifici umani. Li conosciamo da scavi e ossa, riemersi solo nel Novecento. Contadini e donne sono quasi assenti, a parte figure come Fu Hao, regina e generale.
+valutazione:
+  consenso:
+    - {testo: "Gli Zhou conquistarono gli Shang nell’XI secolo a.C. e giustificarono la vittoria con il volere del Cielo.", fonti: [ligui, shujing, lifeng]}
+    - {testo: "Gli Shang praticarono sacrifici umani su larga scala.", fonti: [oracolari, cheung, campbell]}
+  contesi:
+    - {testo: "La data esatta. Il 1046 è la più usata, ma ne esistono decine di altre.", fonti: [lifeng]}
+    - {testo: "Se i sacrificati fossero anche usati come schiavi.", fonti: [cheung, campbell]}
+    - {testo: "Quanto sangue fu versato a Muye.", fonti: [shifu, mencio]}
+  miti:
+    - {mito: "Fu una vittoria quasi senza sangue, tanto il popolo odiava il tiranno.", realta: "È la versione di Mencio, che rifiutava i testi contrari. Altre fonti antiche parlano di stragi, con cifre forse gonfiate.", fonti: [mencio, shifu]}
+certezza: {livello: medio, motivazione: "Conquista e sacrifici sono sicuri. Il carattere dell’ultimo Shang e i dettagli della guerra vengono da chi vinse."}
+conseguenze:
+  breve:
+    - {testo: "Parenti e alleati Zhou fondano signorie. I sacrifici umani calano, senza sparire.", fonti: [lifeng, campbell]}
+  lungo:
+    - {testo: "Ogni dinastia e molte rivolte cinesi si richiameranno al mandato del Cielo.", fonti: [lifeng, mencio]}
+    - {testo: "I signori si rendono autonomi, fino agli Stati combattenti e ai Qin.", fonti: [lifeng]}
+lettura:
+  testo:
+    - "Il mandato del Cielo servì a chi aveva vinto. Ma disse anche che il potere si può perdere per colpa propria, e questo servì a chi, dopo, dovette difendersi dai re."
+    - "Gli Zhou avevano davanti la prova più grave contro gli Shang, le fosse dei sacrificati, e non la usarono. Forse perché non sembrava loro uno scandalo. A volte le vittime mancano sia nella storia dei vinti sia in quella dei vincitori."
+  fonti: [shujing, cheung, campbell, shiji]
+collegati:
+  - {id: qin, nota: "Chi mise fine all’epoca Zhou."}
+  - {id: scrittura, nota: "Le ossa oracolari Shang, primi testi cinesi sicuri."}
+  - {id: egitto-unificazione, nota: "Altri re accompagnati da persone uccise."}
+fonti:
+  - {id: oracolari, tipo: primaria, citazione: "Ossa oracolari di Anyang, circa 1250-1046 a.C.", nota: "Voce diretta della corte Shang."}
+  - {id: ligui, tipo: primaria, citazione: "Iscrizione del vaso Li gui, circa 1046 a.C."}
+  - {id: shujing, tipo: primaria, citazione: "Shujing (Classico dei documenti), «Annuncio di Shao», «Molti funzionari» e altri discorsi", nota: "Voce Zhou. Alcuni capitoli sono antichi, altri molto più tardi."}
+  - {id: shifu, tipo: primaria, citazione: "Yi Zhou shu, capitolo «Shi fu»", nota: "Elenca cifre enormi di uccisi e catturati, difficili da credere alla lettera."}
+  - {id: mencio, tipo: primaria, citazione: "Mencio, 1B8 e 7B3, IV secolo a.C."}
+  - {id: shiji, tipo: primaria, citazione: "Sima Qian, Memorie storiche, capitoli 3, 4 e 61, circa 100 a.C.", nota: "Scritto quasi mille anni dopo."}
+  - {id: lifeng, tipo: secondaria, citazione: "Li Feng, Early China: A Social and Cultural History, 2013"}
+  - {id: cheung, tipo: secondaria, citazione: "C. Cheung et al., «Diets, social roles, and geographical origins of sacrificial victims at the royal cemetery at Yinxu», Journal of Anthropological Archaeology 48, 2017", nota: "68 vittime esaminate."}
+  - {id: campbell, tipo: secondaria, citazione: "R. Campbell, Violence, Kinship and the Early Chinese State, 2018"}

@@ -98,6 +98,7 @@ collegati:
   - {id: tenochtitlan, nota: "La conquista spagnola in un’altra parte della Mesoamerica."}
   - {id: agricoltura, nota: "Il mais, domesticato in questa regione."}
   - {id: cahokia, nota: "Un’altra grande città americana abbandonata."}
+  - {id: olmechi, nota: "La società più antica della stessa regione."}
 fonti:
   - {id: stele, tipo: primaria, citazione: "Iscrizioni di Tikal, Calakmul e altre città maya, secoli IV-X", nota: "Testi ufficiali dei sovrani: attendibili sulle date, di parte sui fatti."}
   - {id: accordi, tipo: primaria, citazione: "Accordo sull’identità e i diritti dei popoli indigeni, Guatemala, 31 marzo 1995", nota: "Usato per la presenza dei maya di oggi."}

@@ -1,0 +1,89 @@
+id: poverty-point
+titolo: Poverty Point, i terrapieni del Mississippi
+inizio: -1700
+fine: -1100
+dataTesto: circa 1700-1100 a.C.
+periodoLocale: tardo Arcaico del Nord America
+luoghi:
+  - {nome: Poverty Point (Louisiana), lat: 32.6, lon: -91.4}
+aree: [nord-america]
+temi: [religioni, economia]
+inBreve: Nella valle del Mississippi persone che vivevano di pesca, caccia e raccolta spostano quasi un milione di metri cubi di terra, a mano e con le ceste. Ne fanno sei archi concentrici e grandi tumuli. Non si trovano né re né campi. Per molto tempo si è pensato che senza capi non si potesse fare.
+antefatti:
+  - {quando: "circa 3500 a.C.", testo: "A Watson Brake, sempre in Louisiana, cacciatori-raccoglitori costruiscono già un cerchio di tumuli.", fonti: [saunders]}
+fatti:
+  - {testo: "Il sito ha sei creste di terra a semicerchio e diversi tumuli. Il maggiore, il tumulo A, è alto circa 22 metri.", fonti: [sito, unesco]}
+  - {testo: "Secondo uno studio del 2013 il tumulo A fu costruito in meno di 90 giorni. Nel terreno non ci sono segni di pioggia o pause.", fonti: [ortmann]}
+  - {testo: "Pietre e rame arrivavano da centinaia di chilometri, fino alla regione dei Grandi Laghi.", fonti: [unesco, sassaman]}
+  - {testo: "Non sono state trovate sepolture né case di lunga durata.", fonti: [kidder]}
+potere:
+  rapporto: "Nessun segno chiaro di capi, tributi o costrizione."
+  giustificazione: "Ignota. Gli scavatori recenti pensano a un dovere rituale verso un mondo instabile, segnato da piene e clima difficile."
+  riscontro: "Tremila persone, forse, lavorarono insieme per un tempo breve. L’ipotesi della cooperazione spiega bene i dati, ma non è l’unica proposta."
+  fonti: [kidder, ortmann, sassaman]
+bilancio:
+  vantaggio: "Chi partecipava alle riunioni, tra scambi, matrimoni e riti."
+  danno: "Nell’evento nessun gruppo riconoscibile. I discendenti dei costruttori di tumuli subirono poi espulsioni, e fu negato che i loro antenati ne fossero gli autori."
+  prevale: "Nessuno. Il luogo fu lasciato intorno al 1100 a.C."
+  fonti: [kidder, silverberg]
+prospettive:
+  - parte: Costruttori
+    ruolo: protagonista
+    sintesi: Ognuno porta la sua cesta, e la terra sale.
+    racconto: Mescolavano terre di colori diversi e cuocevano con palline d’argilla. Lasciarono piccole figure femminili e gufi di pietra rossa.
+    voce: diretta
+    motivi:
+      obiettivi: "Riunirsi, scambiare, compiere un atto sacro comune. È dedotto dai resti."
+      timori: "Piene e squilibri del mondo, secondo gli studiosi."
+      convinzioni: "Ignote. Un collegamento con miti successivi della terra emersa dall’acqua è solo proposto."
+    fonti: [sito, kidder, ortmann]
+  - parte: Archeologi
+    ruolo: osservatore
+    sintesi: Servivano dei capi, o no?
+    racconto: A lungo si pensò a una società con gerarchie e lavoro protratto per generazioni. Dal 2013 al 2025 Kidder e colleghi hanno proposto riunioni temporanee di gruppi alla pari.
+    voce: diretta
+    interessi: "Entrambe le letture risentono dell’idea che ogni epoca ha del potere."
+    fonti: [kidder, ortmann, sassaman]
+  - parte: Coloni e studiosi dell’Ottocento
+    ruolo: osservatore
+    sintesi: Queste opere non possono essere degli indiani.
+    racconto: Attribuirono i tumuli nordamericani a una razza scomparsa di «Mound Builders», a israeliti o fenici. Nel 1894 Cyrus Thomas dimostrò che erano opera degli antenati dei nativi.
+    voce: diretta
+    interessi: "Se i nativi avevano distrutto un popolo civile, cacciarli sembrava meno ingiusto."
+    fonti: [silverberg, thomas]
+intreccio: "Chi costruì si riuniva senza lasciare un capo in vista. Chi arrivò dopo cercò un capo o una razza perduta, perché non sapeva immaginare altro."
+vociMancanti: Non conosciamo la lingua dei costruttori. Le fonti che ho potuto consultare non riportano come nazioni quali Choctaw, Chitimacha e Tunica-Biloxi considerino il luogo. Il nome «Punto della povertà» viene da una piantagione dell’Ottocento.
+valutazione:
+  consenso:
+    - {testo: "Lo costruirono popolazioni native senza agricoltura intensiva.", fonti: [unesco, kidder, sassaman]}
+  contesi:
+    - {testo: "Se fosse un villaggio stabile o un luogo di riunioni periodiche.", fonti: [kidder, sassaman]}
+    - {testo: "Quanto durarono i lavori nel loro insieme.", fonti: [ortmann, kidder]}
+  miti:
+    - {mito: "I tumuli furono opera di un popolo scomparso.", realta: "Li costruirono antenati dei nativi americani.", fonti: [thomas, silverberg]}
+    - {mito: "Senza Stato e agricoltura non esistono grandi opere.", realta: "Poverty Point, come Göbekli Tepe, mostra il contrario.", fonti: [kidder, ortmann]}
+certezza: {livello: medio, motivazione: "Autori ed epoca sono sicuri. Scopo e organizzazione sono in piena discussione."}
+conseguenze:
+  breve:
+    - {testo: "La rete di scambi si riduce dopo l’abbandono.", fonti: [sassaman]}
+  lungo:
+    - {testo: "La tradizione dei tumuli riprende con altre culture, fino a Cahokia.", fonti: [silverberg]}
+    - {testo: "Dal 2014 è patrimonio dell’umanità.", fonti: [unesco]}
+lettura:
+  testo:
+    - "Il primo racconto diceva che i nativi non potevano averlo fatto. Il secondo, che non potevano averlo fatto senza capi. I dati hanno smentito il primo, e mettono in dubbio il secondo."
+    - "Non sappiamo perché portassero quelle ceste. Sappiamo che lo fecero insieme, e che chi prese quelle terre ebbe interesse a dimenticarlo."
+  fonti: [kidder, thomas, silverberg]
+collegati:
+  - {id: gobekli-tepe, nota: "Altri monumenti di cacciatori-raccoglitori."}
+  - {id: cahokia, nota: "La grande città dei tumuli, oltre duemila anni dopo."}
+  - {id: popolamento-americhe, nota: "Gli antenati di questi costruttori."}
+fonti:
+  - {id: sito, tipo: primaria, citazione: "Poverty Point: terrapieni, manufatti e materiali da scavo"}
+  - {id: ortmann, tipo: primaria, citazione: "A. L. Ortmann, T. R. Kidder, «Building Mound A at Poverty Point, Louisiana», Geoarchaeology 28, 2013", nota: "Pubblica i dati di scavo. Consultato attraverso sintesi."}
+  - {id: thomas, tipo: primaria, citazione: "C. Thomas, Report on the Mound Explorations of the Bureau of Ethnology, 1894"}
+  - {id: unesco, tipo: primaria, citazione: "UNESCO, Monumental Earthworks of Poverty Point, 2014"}
+  - {id: kidder, tipo: secondaria, citazione: "T. R. Kidder, S. Grooms e O. Baumgartel, studi su Poverty Point, Southeastern Archaeology, 2025", nota: "Consultati attraverso sintesi dell’università degli autori."}
+  - {id: sassaman, tipo: secondaria, citazione: "K. E. Sassaman, «Poverty Point as Structure, Event, Process», Journal of Archaeological Method and Theory 12, 2005"}
+  - {id: saunders, tipo: secondaria, citazione: "J. W. Saunders et al., «A Mound Complex in Louisiana at 5400-5000 Years Before the Present», Science 277, 1997"}
+  - {id: silverberg, tipo: secondaria, citazione: "R. Silverberg, Mound Builders of Ancient America: The Archaeology of a Myth, 1968"}

@@ -1,0 +1,114 @@
+id: assiri
+titolo: L’impero assiro e le deportazioni
+inizio: -911
+fine: -609
+dataTesto: 911-609 a.C.
+periodoLocale: impero neoassiro
+luoghi:
+  - {nome: Ninive (Iraq), lat: 36.4, lon: 43.2}
+  - {nome: Assur (Iraq), lat: 35.5, lon: 43.3}
+  - {nome: Lachish, lat: 31.6, lon: 34.8}
+  - {nome: Samaria, lat: 32.3, lon: 35.2}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, migrazioni, religioni]
+inBreve: Per tre secoli l’Assiria domina dal golfo Persico all’Egitto. Spostare popolazioni intere è un suo strumento ordinario di governo, forse milioni di persone. I suoi re fanno incidere torture e massacri come un avviso ai ribelli. Alla fine Ninive viene distrutta, e i vicini esultano.
+antefatti:
+  - {quando: "dopo il 1100 a.C.", testo: "Crollati i grandi regni del bronzo, l’Assiria perde terre a favore degli aramei.", fonti: [radner], evento: crollo-bronzo}
+  - {quando: "dal 911 a.C.", testo: "I re assiri riconquistano ciò che considerano proprio, poi vanno molto oltre.", fonti: [radner]}
+fatti:
+  - {testo: "Assurnasirpal II scrisse di aver scorticato, impalato e bruciato ribelli e prigionieri, compresi ragazzi e ragazze.", fonti: [annali]}
+  - {testo: "Nel 722 circa cadde Samaria, capitale del regno di Israele. Sargon II disse di averne deportato oltre 27.000 abitanti.", fonti: [annali, radner2018]}
+  - {testo: "Nel 701 Sennacherib prese Lachish. I rilievi del suo palazzo mostrano famiglie portate via e uomini scorticati. Gli scavi hanno trovato la rampa d’assedio.", fonti: [lachish]}
+  - {testo: "Una stima del 1979, ricavata dai testi reali, arriva a circa 4,4 milioni di deportati in oltre due secoli. Non è un conteggio.", fonti: [oded]}
+potere:
+  rapporto: "Il più grande esercito dell’epoca, con strade, spie e province, contro regni piccoli e spesso divisi."
+  giustificazione: "Il dio Assur ordinava al re di estendere la terra. Chi rompeva un giuramento di vassallaggio offendeva gli dèi."
+  riscontro: "I giuramenti erano imposti con la minaccia. Tributi, legname, metalli e braccia andavano al centro dell’impero."
+  fonti: [annali, giuramenti, radner]
+bilancio:
+  vantaggio: "La corte, i governatori, le capitali. Alcuni deportati con un mestiere ottennero terre o incarichi."
+  danno: "Popoli uccisi, affamati negli assedi, sradicati a centinaia di chilometri. Tra loro babilonesi, aramei, israeliti, elamiti."
+  prevale: "L’Assiria per tre secoli. Poi Babilonesi e Medi, che la distrussero con metodi simili."
+  fonti: [oded, radner, cronaca]
+prospettive:
+  - parte: Re assiri
+    ruolo: vincitore
+    sintesi: Li contai tra gli abitanti dell’Assiria.
+    racconto: La formula presenta i deportati come nuovi sudditi. Assurbanipal si vantò sia di aver raccolto una grande biblioteca sia di aver raso al suolo Susa e sparso le ossa dei suoi re.
+    voce: diretta
+    motivi:
+      obiettivi: "Tributi, manodopera, terre da ripopolare, fine delle rivolte."
+      timori: "Coalizioni, congiure in famiglia, presagi."
+      convinzioni: "Assur è re, e il sovrano è il suo vicario."
+    lente: "Esageravano per spaventare. Mostravano però ciò di cui erano fieri."
+    fonti: [annali, giuramenti]
+  - parte: Popoli deportati
+    ruolo: vittima
+    sintesi: Ci tolsero la terra e ci diedero un altro nome.
+    racconto: I rilievi mostrano file di carri con donne, bambini e sacchi. Si viaggiava in famiglia perché si lavorasse e non si fuggisse. Lettere amministrative ordinano cibo e scarpe, altre segnalano fughe e malati.
+    voce: altrui
+    motivi:
+      obiettivi: "Restare uniti, conservare dèi e lingua, tornare."
+      timori: "Morire per strada, vedere la terra data ad altri."
+      convinzioni: "Il proprio dio li aveva puniti, o abbandonati."
+    lente: "Quasi nulla di scritto da loro. Li raccontano i funzionari."
+    fonti: [lettere, lachish, oded]
+  - parte: Regni di Israele e Giuda
+    ruolo: sconfitto
+    sintesi: Assur è la verga della mia ira.
+    racconto: Così il profeta Isaia spiega la sconfitta. Il libro di Naum festeggia invece la rovina di Ninive, «città sanguinaria». Giuda si salvò pagando un forte tributo, e il racconto biblico parla di miracolo.
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere tra Assiria ed Egitto."
+      timori: "La sorte di Samaria."
+      convinzioni: "La storia è guidata dal loro Dio, che usa anche i nemici."
+    fonti: [bibbia, radner2018]
+  - parte: Babilonesi e Medi
+    ruolo: vincitore
+    sintesi: Abbiamo vendicato la terra di Akkad.
+    racconto: Babilonia era stata distrutta da Sennacherib nel 689. Nel 612 i suoi eserciti con i Medi presero Ninive e la saccheggiarono. Vicino a una porta gli archeologi hanno trovato i corpi di difensori, anche giovanissimi.
+    voce: diretta
+    motivi:
+      obiettivi: "Liberarsi, vendicarsi, prendere il posto dell’impero."
+      timori: "Il ritorno assiro."
+      convinzioni: "Marduk punisce chi ha offeso la sua città."
+    fonti: [cronaca, stronach]
+intreccio: "La paura doveva evitare le guerre e invece le moltiplicava. Ogni deportazione risolveva una rivolta e portava nuovo odio. I successori ereditarono strade, metodi e province."
+vociMancanti: Le vittime parlano poco, tranne quelle il cui testo è diventato Bibbia. Elamiti, urartei, arabi e molti altri sono meno ricordati. Gli assiri cristiani di oggi, che si dicono loro eredi, hanno subito a loro volta massacri nel 1915 e persecuzioni dal 2014 per mano dello Stato islamico. Nel 2015 lo stesso gruppo fece esplodere parte di Nimrud.
+valutazione:
+  consenso:
+    - {testo: "Le deportazioni furono una politica sistematica e di enorme portata.", fonti: [oded, radner, lettere]}
+  contesi:
+    - {testo: "Il totale. Le cifre dei re possono essere gonfiate, e la stima di 4,4 milioni ha un margine molto ampio.", fonti: [oded, radner2018]}
+    - {testo: "Come chiamarle. Radner nota che «deportazione» richiama il Novecento, e che i trasferiti erano spesso considerati una risorsa da proteggere. Restava uno spostamento imposto.", fonti: [radner2018]}
+  miti:
+    - {mito: "Le dieci tribù di Israele sparirono misteriosamente.", realta: "Molti rimasero, altri fuggirono a sud, i deportati si fusero con le popolazioni in cui vivevano.", fonti: [radner2018]}
+    - {mito: "Gli assiri furono i soli crudeli del loro tempo.", realta: "Altri usarono gli stessi mezzi, compresi i loro vincitori. Gli assiri li esibirono più di tutti.", fonti: [annali, cronaca, stronach]}
+certezza: {livello: alto, motivazione: "Annali, lettere, rilievi, scavi e testi dei vinti concordano sull’essenziale. I numeri restano stime."}
+conseguenze:
+  breve:
+    - {testo: "Tra 614 e 609 a.C. l’impero scompare, e le sue capitali sono abbandonate o ridotte.", fonti: [cronaca, radner]}
+  lungo:
+    - {testo: "L’aramaico, portato anche dai deportati, diventa la lingua comune del Vicino Oriente.", fonti: [radner]}
+    - {testo: "Babilonesi e Persiani riprendono province, strade e trasferimenti di popoli.", fonti: [radner, oded]}
+lettura:
+  testo:
+    - "L’Assiria chiamava ordine ciò che per gli altri era perdere la casa. Che i deportati ricevessero razioni e scarpe è vero. Non cambia chi aveva deciso del loro viaggio."
+    - "Naum chiede chi non abbia subito la crudeltà di Ninive. La gioia per la sua caduta si capisce. Anche i ragazzi morti alla porta Halzi pagarono però le scelte dei loro re."
+  fonti: [annali, lettere, bibbia, stronach]
+collegati:
+  - {id: crollo-bronzo, nota: "Il vuoto in cui crebbe."}
+  - {id: esilio-babilonia, nota: "Lo stesso metodo, usato da Babilonia."}
+  - {id: kush, nota: "I re nubiani cacciati dall’Egitto."}
+  - {id: circassi, nota: "Un altro popolo allontanato in massa da un impero."}
+fonti:
+  - {id: annali, tipo: primaria, citazione: "Annali e iscrizioni di Assurnasirpal II, Sargon II, Sennacherib e Assurbanipal", nota: "Vanto dei vincitori, con cifre spesso arrotondate."}
+  - {id: giuramenti, tipo: primaria, citazione: "Trattati di successione di Esarhaddon, 672 a.C."}
+  - {id: lettere, tipo: primaria, citazione: "Corrispondenza di Stato assira, VIII-VII secolo a.C., State Archives of Assyria", nota: "Documenti interni, non destinati al pubblico."}
+  - {id: lachish, tipo: primaria, citazione: "Rilievi di Lachish, British Museum, e scavi della città"}
+  - {id: bibbia, tipo: primaria, citazione: "2 Re 17-19; Isaia 10; Naum 3", nota: "Voce religiosa dei vinti."}
+  - {id: cronaca, tipo: primaria, citazione: "Cronaca babilonese della caduta di Ninive"}
+  - {id: oded, tipo: secondaria, citazione: "B. Oded, Mass Deportations and Deportees in the Neo-Assyrian Empire, 1979"}
+  - {id: radner, tipo: secondaria, citazione: "K. Radner, Ancient Assyria: A Very Short Introduction, 2015"}
+  - {id: radner2018, tipo: secondaria, citazione: "K. Radner, «The “Lost Tribes of Israel” in the Context of the Resettlement Programme of the Assyrian Empire», in BZAW 511, 2018"}
+  - {id: stronach, tipo: secondaria, citazione: "D. Stronach, «Notes on the Fall of Nineveh», in Assyria 1995, 1997"}

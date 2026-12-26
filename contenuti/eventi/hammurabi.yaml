@@ -1,0 +1,104 @@
+id: hammurabi
+titolo: Le leggi di Hammurabi
+inizio: -1792
+fine: -1750
+dataTesto: circa 1792-1750 a.C.
+periodoLocale: periodo paleobabilonese
+luoghi:
+  - {nome: Babilonia, lat: 32.5, lon: 44.4}
+  - {nome: Mari (Siria), lat: 34.5, lon: 40.9}
+  - {nome: Susa (Iran), lat: 32.2, lon: 48.3}
+aree: [vicino-oriente-nord-africa]
+temi: [diritti, guerre]
+inBreve: Su una pietra nera il re di Babilonia scrive che ha fatto le leggi perché il forte non opprima il debole. Nelle stesse righe un occhio vale un occhio solo tra uomini liberi e di rango. Quello di uno schiavo vale metà del suo prezzo. La stele celebra anche chi aveva appena distrutto la città di un alleato.
+antefatti:
+  - {quando: "circa 2100-1930 a.C.", testo: "Raccolte di leggi più antiche, come quella di Ur-Nammu, prevedono spesso il pagamento invece della vendetta.", fonti: [roth]}
+  - {quando: "XIX-XVIII secolo a.C.", testo: "Regni rivali si contendono la pianura. Babilonia è uno tra molti.", fonti: [vandemieroop]}
+fatti:
+  - {testo: "Tra il 1764 e il 1757 circa Hammurabi sconfisse Elam, Larsa, Mari ed Eshnunna.", fonti: [vandemieroop, charpin]}
+  - {testo: "Mari, il cui re Zimri-Lim era stato suo alleato, fu occupata e poi distrutta. Che fine abbia fatto Zimri-Lim non si sa.", fonti: [lettere, charpin]}
+  - {testo: "Negli ultimi anni di regno fece incidere circa 280 norme su prezzi, famiglia, debiti, danni e schiavi.", fonti: [stele, roth]}
+  - {testo: "Le pene cambiano secondo il rango della vittima: uomo libero di rango, persona comune o dipendente, schiavo.", fonti: [stele]}
+potere:
+  rapporto: "Un re vincitore, giudici e notabili da una parte. Dall’altra indebitati, donne sottoposte al capofamiglia e persone ridotte in schiavitù."
+  giustificazione: "Il dio Shamash, custode della giustizia, consegna al re il potere di giudicare."
+  riscontro: "Alcune norme proteggevano davvero, per esempio limitando a tre anni la servitù dei familiari ceduti per debito. Altre punivano con la morte chi aiutava uno schiavo a fuggire."
+  fonti: [stele, roth]
+bilancio:
+  vantaggio: "Il re, i proprietari, chi poteva far valere un contratto."
+  danno: "Gli abitanti di Mari e delle città vinte. E gli schiavi, protetti dalla legge come beni di altri."
+  prevale: "Il regno si sfaldò già con il figlio. Il testo invece fu copiato per oltre mille anni."
+  fonti: [vandemieroop, roth, charpin]
+prospettive:
+  - parte: Hammurabi
+    ruolo: vincitore
+    sintesi: Perché il forte non opprima il debole.
+    racconto: Si definisce pastore dei popoli e invita chi ha subito un torto a farsi leggere la stele. Le sue lettere lo mostrano attento a canali, terre e abusi dei funzionari.
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere insieme città appena conquistate e lasciare un nome di re giusto."
+      timori: "Rivolte, debiti che rovinavano contadini e soldati."
+      convinzioni: "La giustizia viene dagli dèi attraverso il re."
+    lente: "Prologo ed epilogo sono un autoritratto."
+    fonti: [stele, charpin]
+  - parte: Zimri-Lim e Mari
+    ruolo: sconfitto
+    sintesi: Combattemmo al suo fianco, poi venne per noi.
+    racconto: Le migliaia di lettere del palazzo raccontano anni di alleanze, spie e sospetti. Informatori avvertivano di non fidarsi. L’archivio si ferma con l’arrivo dei babilonesi.
+    voce: diretta
+    motivi:
+      obiettivi: "Restare indipendenti tra potenze più grandi."
+      timori: "Elam, Eshnunna, e infine l’alleato."
+      convinzioni: "Un giuramento davanti agli dèi lega i re."
+    fonti: [lettere, charpin]
+  - parte: Persone schiavizzate
+    ruolo: vittima
+    sintesi: Se mi rompono un occhio, pagano il mio padrone.
+    racconto: Erano prigionieri, comprati o nati in schiavitù. Potevano a volte sposare persone libere e avere figli liberi. L’ultima norma punisce con il taglio dell’orecchio lo schiavo che dice al padrone «non sei il mio padrone».
+    voce: altrui
+    motivi:
+      obiettivi: "Libertà, riscatto, figli liberi."
+      timori: "Vendita, mutilazione, separazione."
+      convinzioni: "Quella frase vietata lascia capire che qualcuno la pronunciava."
+    lente: "Li conosciamo da leggi e contratti scritti da altri."
+    fonti: [stele, roth]
+  - parte: Studiosi
+    ruolo: osservatore
+    sintesi: Codice, monumento o esercizio di scribi?
+    racconto: Quasi nessuna sentenza dell’epoca cita la stele. Molti la considerano un’opera di prestigio e di dottrina più che un codice applicato.
+    voce: diretta
+    interessi: "Chi la scoprì a Susa nel 1901 la presentò come l’inizio del diritto. Leggi più antiche furono trovate dopo."
+    fonti: [roth, bottero]
+intreccio: "Il re aveva bisogno di sembrare giusto a popoli che aveva vinto. I sudditi avevano bisogno di regole, anche imperfette. La stele rispose a entrambi, senza toccare le gerarchie."
+vociMancanti: Le lettere dicono molto dei funzionari e poco di chi li subiva. La stele stessa fu bottino, portata a Susa dagli elamiti e poi a Parigi dagli archeologi francesi. L’Iraq ne ha solo copie.
+valutazione:
+  consenso:
+    - {testo: "Non fu il primo testo di leggi conosciuto e non copriva ogni materia.", fonti: [roth, vandemieroop]}
+  contesi:
+    - {testo: "Quanto le norme fossero applicate dai giudici.", fonti: [roth, bottero]}
+    - {testo: "Perché Mari fu distrutta: rivolta, calcolo o entrambi.", fonti: [charpin]}
+  miti:
+    - {mito: "«Occhio per occhio» valeva per tutti.", realta: "Valeva tra uomini liberi di rango. Per gli altri si pagava, e per lo schiavo si pagava il padrone.", fonti: [stele, roth]}
+certezza: {livello: alto, motivazione: "Il testo è conservato e le lettere abbondano. L’applicazione delle norme resta discussa."}
+conseguenze:
+  breve:
+    - {testo: "Sotto il figlio Samsu-iluna il sud si ribella e il regno si riduce.", fonti: [vandemieroop]}
+  lungo:
+    - {testo: "Leggi con formule simili compaiono secoli dopo nella Bibbia ebraica.", fonti: [roth]}
+    - {testo: "L’idea che il potere debba rispondere di giustizia resta, anche quando non è rispettata.", fonti: [bottero]}
+lettura:
+  testo:
+    - "La stele dice due verità insieme. Un re riconosce che il potere deve difendere il debole. E un re stabilisce chi è debole per legge."
+    - "Zimri-Lim aveva scritto lettere, non stele, e sappiamo della sua fine meno di quanto vorremmo. La giustizia celebrata a Babilonia non riguardava gli alleati diventati scomodi."
+  fonti: [stele, lettere, roth, charpin]
+collegati:
+  - {id: akkad, nota: "Il modello di re che univa la pianura."}
+  - {id: scrittura, nota: "Senza scribi non ci sarebbe la legge scritta."}
+  - {id: dichiarazione-1948, nota: "Diritti pensati, molto dopo, uguali per ogni persona."}
+fonti:
+  - {id: stele, tipo: primaria, citazione: "Stele di Hammurabi, circa 1755 a.C., Museo del Louvre", nota: "Testo voluto dal re."}
+  - {id: lettere, tipo: primaria, citazione: "Archivi reali di Mari, XVIII secolo a.C.", nota: "Voce della corte sconfitta. Fu selezionata dai babilonesi prima della distruzione."}
+  - {id: roth, tipo: secondaria, citazione: "M. T. Roth, Law Collections from Mesopotamia and Asia Minor, 2ª ed., 1997"}
+  - {id: charpin, tipo: secondaria, citazione: "D. Charpin, Hammurabi of Babylon, 2012"}
+  - {id: bottero, tipo: secondaria, citazione: "J. Bottéro, «Il “codice” di Hammurabi», in Mesopotamia. La scrittura, la mentalità e gli dèi, 1991"}
+  - {id: vandemieroop, tipo: secondaria, citazione: "M. Van De Mieroop, King Hammurabi of Babylon, 2005"}

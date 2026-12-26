@@ -24,19 +24,19 @@
     - bantu
     - indo
     - piramidi
-    - {quando: "circa 2334 a.C.", titolo: "Sargon di Akkad e il primo impero"}
-    - {quando: "circa 1750 a.C.", titolo: "Le leggi di Hammurabi"}
-    - {quando: "circa 1700-1100 a.C.", titolo: "Poverty Point, i terrapieni del Mississippi"}
-    - {quando: "circa 1500 a.C.", titolo: "Kush e l’Egitto, vicini e rivali"}
-    - {quando: "circa 1500-500 a.C.", titolo: "L’età dei Veda e le origini delle caste"}
-    - {quando: "circa 1200 a.C.", titolo: "Gli olmechi"}
+    - akkad
+    - kush
+    - hammurabi
+    - poverty-point
+    - veda-caste
+    - olmechi
     - qadesh
-    - {quando: "circa 1200 a.C.", titolo: "Il crollo dell’età del bronzo"}
-    - {quando: "circa 1046 a.C.", titolo: "Gli Zhou e il mandato del Cielo"}
-    - {quando: "911-609 a.C.", titolo: "L’impero assiro e le deportazioni"}
-    - {quando: "586 a.C.", titolo: "La distruzione di Gerusalemme e l’esilio a Babilonia"}
-    - {quando: "550-330 a.C.", titolo: "L’impero persiano di Ciro e Dario"}
-    - {quando: "VI-V secolo a.C.", titolo: "Il Buddha e Mahavira"}
+    - crollo-bronzo
+    - zhou
+    - assiri
+    - esilio-babilonia
+    - persiani
+    - buddha
     - {quando: "circa 500 a.C.", titolo: "Confucio, Laozi e le cento scuole"}
     - {quando: "508-404 a.C.", titolo: "La democrazia ateniese e chi ne era escluso"}
     - {quando: "499-449 a.C.", titolo: "Le guerre persiane, viste anche dalla Persia"}

@@ -1,0 +1,121 @@
+id: persiani
+titolo: L’impero persiano di Ciro e Dario
+inizio: -550
+fine: -330
+dataTesto: 550-330 a.C.
+periodoLocale: impero achemenide
+luoghi:
+  - {nome: Pasargade, lat: 30.2, lon: 53.2}
+  - {nome: Persepoli, lat: 29.9, lon: 52.9}
+  - {nome: Bisotun, lat: 34.4, lon: 47.4}
+  - {nome: Babilonia, lat: 32.5, lon: 44.4}
+  - {nome: Sardi, lat: 38.5, lon: 28}
+aree: [vicino-oriente-nord-africa, asia-centrale]
+temi: [guerre, economia, diritti]
+inBreve: In vent’anni Ciro unisce territori dall’Anatolia all’Asia centrale. Dario li ordina con province, strade e tributi. Rispetta culti e lingue diverse più di molti predecessori, e punisce con ferocia chi si ribella. I greci ne fecero il ritratto del dispotismo, lo scià del Novecento quello dei diritti umani.
+antefatti:
+  - {quando: "612-550 a.C.", testo: "Medi, Babilonesi, Lidi ed Egizi si dividono il Vicino Oriente dopo la fine dell’Assiria.", fonti: [briant], evento: assiri}
+  - {quando: "550 a.C.", testo: "Ciro, re di un piccolo regno persiano, sconfigge i Medi.", fonti: [cronaca, briant]}
+fatti:
+  - {testo: "Nel 539 a.C. l’esercito di Ciro vinse a Opis, dove una cronaca babilonese ricorda un massacro. Poi entrò a Babilonia senza battaglia.", fonti: [cronaca]}
+  - {testo: "Il Cilindro di Ciro dice che il dio Marduk lo scelse, e che restaurò templi e fece tornare popoli della Mesopotamia.", fonti: [cilindro]}
+  - {testo: "Dario prese il potere nel 522 a.C. A Bisotun racconta di aver ucciso un impostore e vinto diciannove battaglie contro i ribelli.", fonti: [bisotun]}
+  - {testo: "Gli archivi di Persepoli registrano razioni per viaggiatori e per lavoratori di molti popoli, donne e bambini compresi.", fonti: [persepoli]}
+potere:
+  rapporto: "Un re dei re e un’aristocrazia in gran parte persiana sopra decine di popoli tributari."
+  giustificazione: "Ahura Mazda ha dato la terra al re perché vi regni la verità e non la menzogna."
+  riscontro: "Culti e capi locali erano spesso rispettati, purché si pagasse. Dario stesso descrive ribelli mutilati, esposti e impalati."
+  fonti: [bisotun, briant, kuhrt]
+bilancio:
+  vantaggio: "La casa reale e i nobili persiani, le élite locali che collaborarono, i mercanti sulle strade protette."
+  danno: "I popoli che si ribellarono, in Babilonia, Egitto, Ionia ed Elam. Lavoratori trasferiti da lontano e contadini tassati."
+  prevale: "I Persiani per due secoli, fino ad Alessandro."
+  fonti: [briant, persepoli, bisotun]
+prospettive:
+  - parte: Ciro e Dario
+    ruolo: vincitore
+    sintesi: Per la grazia di Ahura Mazda sono re di molti popoli.
+    racconto: Ciro si presentò a ogni popolo con il linguaggio del suo dio. Dario fece scolpire delegazioni che portano doni tenendosi per mano. Molti storici sospettano che l’impostore da lui ucciso fosse davvero il fratello del re Cambise.
+    voce: diretta
+    motivi:
+      obiettivi: "Tributi, sicurezza delle strade, gloria della dinastia."
+      timori: "Usurpatori, rivolte simultanee, nomadi alle frontiere."
+      convinzioni: "Il mondo è lotta tra verità e menzogna, e chi si ribella mente."
+    lente: "Le iscrizioni sono la versione del vincitore, diffusa in più lingue."
+    fonti: [cilindro, bisotun, kuhrt]
+  - parte: Popoli sottomessi e ribelli
+    ruolo: sconfitto
+    sintesi: Lui li chiama bugiardi. Noi li chiamavamo re.
+    racconto: Nel 522 si sollevarono Babilonia, Elam, Media e la stessa Persia. L’Egitto si liberò per circa sessant’anni nel IV secolo. Alcuni funzionari locali, come l’egizio Udjahorresnet, scelsero di collaborare e ottennero la cura dei templi.
+    voce: diretta
+    motivi:
+      obiettivi: "Un re proprio, meno tributi, o almeno il rispetto dei culti."
+      timori: "Repressione, templi privati delle rendite."
+      convinzioni: "Il potere legittimo è quello della propria terra."
+    fonti: [bisotun, udjahorresnet, briant]
+  - parte: Comunità giudaica
+    ruolo: terzo
+    sintesi: Ciro è l’unto del Signore.
+    racconto: Il libro di Isaia dà a un re straniero il titolo di messia. Esdra gli attribuisce l’ordine di ricostruire il tempio. Il Cilindro non nomina i giudei, ma quella politica è compatibile con il testo.
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare, ricostruire il tempio."
+      timori: "L’ostilità dei vicini e dei governatori."
+      convinzioni: "Il loro Dio guida anche i re altrui."
+    fonti: [isaia, cilindro]
+  - parte: Autori greci
+    ruolo: osservatore
+    sintesi: Noi liberi, loro sudditi di uno solo.
+    racconto: Eschilo ed Erodoto combatterono o vissero le guerre persiane. Erodoto ammira però molte usanze persiane. Senofonte fece di Ciro il modello del buon re.
+    voce: diretta
+    interessi: "Definivano sé stessi per contrasto, mentre le loro città avevano schiavi. Greci d’Asia combatterono per la Persia."
+    fonti: [erodoto, briant]
+  - parte: Lavoratori di Persepoli
+    ruolo: vittima
+    sintesi: Una razione d’orzo, lontano da casa.
+    racconto: Le tavolette chiamano kurtash gruppi di egizi, traci, ionici, lici e altri. Le madri ricevevano una razione in più dopo il parto, maggiore se il figlio era maschio. Se fossero schiavi, coscritti o salariati è discusso.
+    voce: altrui
+    motivi:
+      obiettivi: "Mangiare, restare con i propri, forse tornare."
+      timori: "Trasferimenti e separazioni."
+      convinzioni: "Ignote. Alcuni testi registrano offerte ai loro dèi."
+    lente: "Parlano solo i conti."
+    fonti: [persepoli, briant]
+intreccio: "Governare tanti popoli costava meno se ognuno poteva riconoscere il re nel proprio dio. La tolleranza fu insieme convinzione e calcolo, e finiva dove cominciava la rivolta."
+vociMancanti: I Persiani non scrissero storie, o non ci sono arrivate. Alessandro bruciò Persepoli. Per questo a lungo l’Europa li ha conosciuti solo dai nemici greci.
+valutazione:
+  consenso:
+    - {testo: "L’impero durò grazie a un governo flessibile, che si serviva di élite e culti locali.", fonti: [briant, kuhrt]}
+    - {testo: "Il Cilindro di Ciro segue una tradizione babilonese di iscrizioni reali.", fonti: [kuhrt, cilindro]}
+  contesi:
+    - {testo: "Se Dario uccise un impostore o il re legittimo.", fonti: [bisotun, briant]}
+    - {testo: "La condizione dei kurtash.", fonti: [persepoli, briant]}
+  miti:
+    - {mito: "Il Cilindro di Ciro è la prima carta dei diritti umani e abolì la schiavitù.", realta: "Non parla di diritti universali né vieta la schiavitù, che continuò. L’idea fu diffusa dallo scià nel 1971.", fonti: [cilindro, kuhrt]}
+    - {mito: "La Persia era solo dispotismo e lusso.", realta: "È un’immagine greca. Gli archivi mostrano un’amministrazione accurata e molte autonomie locali.", fonti: [persepoli, briant]}
+certezza: {livello: medio, motivazione: "Struttura e vicende sono ben note. Le fonti sono sbilanciate tra iscrizioni reali e autori greci."}
+conseguenze:
+  breve:
+    - {testo: "Una sola rete di strade, monete e lingua aramaica unisce territori lontanissimi.", fonti: [briant]}
+  lungo:
+    - {testo: "Le guerre con i greci e poi la conquista di Alessandro cambiano il Mediterraneo e l’Asia.", fonti: [briant, erodoto]}
+    - {testo: "Imperi successivi riprendono province, poste e titoli persiani.", fonti: [briant]}
+lettura:
+  testo:
+    - "Per i giudei Ciro fu un liberatore, per i morti di Opis un conquistatore, per i greci il fondatore di un nemico. Sono tutte parti della stessa figura."
+    - "Governare con più rispetto di altri fu un merito vero. Non rende quella conquista voluta da chi la subì. La montagna di Bisotun, con i ribelli legati per il collo, lo dice con le parole del vincitore."
+  fonti: [cilindro, cronaca, bisotun, isaia]
+collegati:
+  - {id: esilio-babilonia, nota: "Il popolo che attendeva la fine di Babilonia."}
+  - {id: assiri, nota: "L’impero di cui i Persiani ereditarono i metodi."}
+  - {id: kalinga, nota: "Un altro re che parlò a molti popoli incidendo la roccia."}
+fonti:
+  - {id: cilindro, tipo: primaria, citazione: "Cilindro di Ciro, 539-538 a.C., British Museum", nota: "Testo di legittimazione, scritto secondo l’uso babilonese."}
+  - {id: cronaca, tipo: primaria, citazione: "Cronaca di Nabonedo", nota: "Fonte babilonese, ostile all’ultimo re di Babilonia."}
+  - {id: bisotun, tipo: primaria, citazione: "Iscrizione di Dario a Bisotun, circa 520 a.C.", nota: "Autodifesa di chi prese il trono."}
+  - {id: persepoli, tipo: primaria, citazione: "Tavolette delle Fortificazioni di Persepoli, 509-493 a.C."}
+  - {id: udjahorresnet, tipo: primaria, citazione: "Statua iscritta di Udjahorresnet, circa 519 a.C., Musei Vaticani", nota: "Voce di un egizio che collaborò."}
+  - {id: isaia, tipo: primaria, citazione: "Isaia 45; Esdra 1"}
+  - {id: erodoto, tipo: primaria, citazione: "Erodoto, Storie I e III, V secolo a.C."}
+  - {id: briant, tipo: secondaria, citazione: "P. Briant, From Cyrus to Alexander: A History of the Persian Empire, 2002"}
+  - {id: kuhrt, tipo: secondaria, citazione: "A. Kuhrt, «The Cyrus Cylinder and Achaemenid Imperial Policy», Journal for the Study of the Old Testament 25, 1983"}

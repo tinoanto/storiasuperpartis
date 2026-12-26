@@ -1,0 +1,94 @@
+id: olmechi
+titolo: Gli olmechi
+inizio: -1400
+fine: -400
+dataTesto: circa 1400-400 a.C.
+periodoLocale: periodo formativo o preclassico della Mesoamerica
+luoghi:
+  - {nome: San Lorenzo (Veracruz), lat: 17.75, lon: -94.76}
+  - {nome: La Venta (Tabasco), lat: 18.1, lon: -94.03}
+  - {nome: Valle di Oaxaca, lat: 17.1, lon: -96.75}
+aree: [mesoamerica-caraibi]
+temi: [religioni, economia]
+inBreve: Sulla costa del golfo del Messico qualcuno trascina massi di molte tonnellate e ne ricava volti giganteschi. Non sappiamo come si chiamasse quel popolo. «Olmechi» è una parola azteca usata duemila anni dopo per gli abitanti della zona. Si discute se siano stati la madre delle civiltà mesoamericane o una sorella tra tante.
+antefatti:
+  - {quando: "dal 2000 a.C. circa", testo: "Villaggi di pescatori e coltivatori di mais crescono lungo i fiumi della costa.", fonti: [pool]}
+fatti:
+  - {testo: "San Lorenzo fu il centro maggiore tra circa 1400 e 1000 a.C., La Venta dopo il 900.", fonti: [pool, cyphers]}
+  - {testo: "Si conoscono 17 teste colossali, alte fino a 3,4 metri. Il basalto veniva da montagne distanti decine di chilometri.", fonti: [monumenti, pool]}
+  - {testo: "Molti monumenti furono mutilati, rilavorati o sepolti.", fonti: [monumenti, grove]}
+  - {testo: "Nella sorgente sacra di El Manatí furono deposti palle di gomma, busti di legno e ossa di neonati.", fonti: [manati]}
+potere:
+  rapporto: "Capi che potevano far muovere migliaia di braccia. Gli altri vivevano in case di terra intorno a una residenza con colonne di basalto."
+  giustificazione: "Troni e sculture mostrano capi che escono da una grotta, legati alla pioggia e agli antenati."
+  riscontro: "La pietra prova la capacità di mobilitare, non dice con quali mezzi. Costrizione, fede e festa restano ipotesi."
+  fonti: [monumenti, cyphers, pool]
+bilancio:
+  vantaggio: "Le famiglie dei capi e chi controllava giada, ossidiana e ceramiche di prestigio."
+  danno: "Chi trasportò i massi, e forse i neonati di El Manatí, se furono sacrificati come molti ritengono."
+  prevale: "Nessun conquistatore noto. Molte loro forme sopravvissero presso altri popoli."
+  fonti: [pool, manati]
+prospettive:
+  - parte: Capi e scultori
+    ruolo: protagonista
+    sintesi: Questo volto resterà quando io non ci sarò.
+    racconto: Ogni testa ha tratti e copricapo propri, e forse ritrae un sovrano. Alcune furono ricavate da vecchi troni.
+    voce: diretta
+    motivi:
+      obiettivi: "Rendere visibile il potere e il legame con gli antenati."
+      timori: "Un fiume che cambia corso, una successione contestata."
+      convinzioni: "Montagna, grotta e acqua sono porte verso l’altro mondo. È dedotto dalle immagini."
+    fonti: [monumenti, cyphers]
+  - parte: Popoli vicini, come quelli di Oaxaca
+    ruolo: terzo
+    sintesi: Scambiavamo con loro, non eravamo i loro allievi.
+    racconto: Producevano specchi di magnetite, avevano capi e templi propri. Un’analisi del 2005 mostrò vasi di San Lorenzo giunti nelle altre regioni e non il contrario. Altri studiosi contestarono metodo e conclusioni.
+    voce: diretta
+    motivi:
+      obiettivi: "Ottenere beni e simboli di prestigio."
+      timori: "Rivali vicini, più che gli olmechi lontani."
+      convinzioni: "Simboli comuni con significati locali."
+    fonti: [flannery, blomster]
+  - parte: Studiosi e Stato messicano
+    ruolo: osservatore
+    sintesi: Ecco la cultura madre.
+    racconto: Alfonso Caso lanciò l’idea nel 1942, quando il Messico cercava radici native di cui andare fiero. Pool propone una via di mezzo, con San Lorenzo precoce e influente ma non unica origine.
+    voce: diretta
+    interessi: "L’orgoglio nazionale spinge verso una sola origine, la carriera di chi scava altrove verso molte."
+    fonti: [caso, pool, flannery]
+intreccio: "Le regioni avevano bisogno le une delle altre per pietre, conchiglie e prestigio. Le idee viaggiarono con le merci, e ognuno le adattò."
+vociMancanti: Nessun testo che sappiamo leggere, e il suolo umido ha distrutto quasi tutte le ossa. I popoli mixe e zoque, forse eredi della lingua, sono poco presenti nel dibattito.
+valutazione:
+  consenso:
+    - {testo: "Furono tra le prime società mesoamericane con grandi centri e arte monumentale, e di origine locale.", fonti: [pool, cyphers]}
+  contesi:
+    - {testo: "Cultura madre o culture sorelle.", fonti: [flannery, blomster, pool]}
+    - {testo: "Perché i monumenti furono mutilati: morte di un capo, riti periodici, rivolta o riuso.", fonti: [grove]}
+    - {testo: "Perché San Lorenzo decadde. Si parla di fiumi, ambiente e concorrenza.", fonti: [cyphers, pool]}
+  miti:
+    - {mito: "Le teste ritraggono africani arrivati per mare.", realta: "Non c’è alcun reperto africano negli scavi. I tratti si ritrovano nelle popolazioni locali. La tesi toglie ai nativi la loro opera.", fonti: [haslip]}
+certezza: {livello: medio, motivazione: "Centri e opere sono ben datati. Nome, lingua, governo e fine restano incerti."}
+conseguenze:
+  breve:
+    - {testo: "Dopo San Lorenzo cresce La Venta, con una grande piramide di terra.", fonti: [pool]}
+  lungo:
+    - {testo: "Gioco della palla, calendari e simboli del potere si ritrovano presso maya, zapotechi e aztechi. Non si sa quanto venga dagli olmechi.", fonti: [pool, flannery]}
+lettura:
+  testo:
+    - "Cercare una madre significa voler dare a una storia intrecciata un solo inizio. I dati mostrano San Lorenzo in anticipo su molti, e vicini che non aspettavano lezioni."
+    - "I volti di pietra sono ritratti di potenti. Chi trascinò i massi per chilometri non ne ha uno."
+  fonti: [pool, flannery, blomster, monumenti]
+collegati:
+  - {id: maya, nota: "Una civiltà successiva della stessa regione."}
+  - {id: scrittura, nota: "La scrittura nacque in Mesoamerica in modo indipendente."}
+  - {id: tenochtitlan, nota: "Il popolo che chiamò olmechi gli abitanti della costa."}
+fonti:
+  - {id: monumenti, tipo: primaria, citazione: "Teste colossali, troni e sculture di San Lorenzo e La Venta"}
+  - {id: manati, tipo: primaria, citazione: "Scavi di El Manatí, P. Ortiz e M. del C. Rodríguez, dal 1987", nota: "Gli scavatori interpretano i neonati come sacrifici."}
+  - {id: caso, tipo: primaria, citazione: "A. Caso, intervento alla tavola rotonda su maya e olmechi, 1942", nota: "Documento dell’idea di «cultura madre»."}
+  - {id: pool, tipo: secondaria, citazione: "C. A. Pool, Olmec Archaeology and Early Mesoamerica, 2007"}
+  - {id: cyphers, tipo: secondaria, citazione: "A. Cyphers, «Olmec (1800-400 BCE)», in The Cambridge World Prehistory, 2014"}
+  - {id: grove, tipo: secondaria, citazione: "D. C. Grove, «Olmec Monuments: Mutilation as a Clue to Meaning», in The Olmec and Their Neighbors, 1981"}
+  - {id: flannery, tipo: secondaria, citazione: "K. V. Flannery, J. Marcus, «Formative Mexican Chiefdoms and the Myth of the “Mother Culture”», Journal of Anthropological Archaeology 19, 2000"}
+  - {id: blomster, tipo: secondaria, citazione: "J. P. Blomster, H. Neff, M. D. Glascock, «Olmec Pottery Production and Export in Ancient Mexico», Science 307, 2005"}
+  - {id: haslip, tipo: secondaria, citazione: "G. Haslip-Viera, B. Ortiz de Montellano, W. Barbour, «Robbing Native American Cultures», Current Anthropology 38, 1997"}

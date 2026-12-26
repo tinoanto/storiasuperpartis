@@ -96,6 +96,7 @@ collegati:
   - {id: uruk, nota: "Città vicine nel tempo, con un potere più esibito."}
   - {id: steppe, nota: "Le genti arrivate dopo la fine di queste città."}
   - {id: spartizione-india, nota: "Il confine che nel 1947 divise anche questi siti."}
+  - {id: veda-caste, nota: "La società che si formò dopo la fine delle città."}
 fonti:
   - {id: sito, tipo: primaria, citazione: "Mohenjo-daro, Harappa e Dholavira: strutture, pesi, sigilli e iscrizioni"}
   - {id: meluhha, tipo: primaria, citazione: "Testi mesopotamici su Meluhha, tra cui iscrizioni di Sargon di Akkad, XXIII-XXI secolo a.C.", nota: "Vantano la grandezza dei re. L’identificazione con l’Indo è accolta dalla maggior parte degli studiosi."}

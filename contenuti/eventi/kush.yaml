@@ -1,0 +1,107 @@
+id: kush
+titolo: Kush e l’Egitto, vicini e rivali
+inizio: -1900
+fine: -656
+dataTesto: circa 1900-656 a.C.
+periodoLocale: regno di Kerma, Nuovo Regno egizio, regno di Napata
+luoghi:
+  - {nome: Kerma (Sudan), lat: 19.6, lon: 30.4}
+  - {nome: Napata e Gebel Barkal (Sudan), lat: 18.5, lon: 31.8}
+  - {nome: Elkab (Egitto), lat: 25.1, lon: 32.8}
+  - {nome: Tebe, lat: 25.7, lon: 32.6}
+aree: [africa-subsahariana, vicino-oriente-nord-africa]
+temi: [guerre, colonialismo, economia]
+inBreve: A sud dell’Egitto c’è un regno africano ricco d’oro, con una delle più antiche grandi città del continente. L’Egitto lo teme, lo insulta, poi lo occupa per quattro secoli. Più tardi i re di Kush conquistano a loro volta l’Egitto. Per molto tempo questa storia è stata letta solo in egiziano.
+antefatti:
+  - {quando: "circa 3000 a.C.", testo: "Spedizioni egizie colpiscono la Bassa Nubia, dove le comunità locali spariscono dai resti.", fonti: [edwards], evento: egitto-unificazione}
+  - {quando: "dal 2500 a.C. circa", testo: "Cresce Kerma, con mura, palazzi e un grande tempio di mattoni.", fonti: [bonnet]}
+fatti:
+  - {testo: "Tra il 1950 e il 1850 a.C. circa l’Egitto costruì una catena di fortezze in Nubia. Sesostri III vi incise una stele che umilia i nubiani.", fonti: [semna, edwards]}
+  - {testo: "Nel XVI secolo a.C. Kush, con alleati, attaccò a fondo l’Alto Egitto. Lo ricorda un’iscrizione nella tomba di Sobeknakht a Elkab.", fonti: [elkab]}
+  - {testo: "Intorno al 1500 a.C. Thutmose I sconfisse Kush. Secondo un suo ufficiale appese il corpo di un capo nubiano alla prua della nave.", fonti: [ahmose]}
+  - {testo: "Verso il 730 a.C. il re kushita Piye conquistò l’Egitto. I suoi successori vi regnarono fino all’invasione assira.", fonti: [piye, edwards]}
+potere:
+  rapporto: "Prima l’Egitto più forte, poi Kerma alla pari, poi quattro secoli di dominio coloniale egizio, infine Kush sul trono dei faraoni."
+  giustificazione: "Per i faraoni il «vile Kush» era il caos da sottomettere. Piye disse di agire per il dio Amon contro capi impuri."
+  riscontro: "Gli uni volevano soprattutto oro, avorio e persone. L’altro prese città e tesori come ogni conquistatore, anche se vantò moderazione."
+  fonti: [semna, piye, smith]
+bilancio:
+  vantaggio: "Le corti che di volta in volta controllavano l’oro e il Nilo. Per il periodo più lungo, quella egizia."
+  danno: "I nubiani deportati, tassati e messi al lavoro nelle miniere. In misura minore gli egizi colpiti dalle razzie e dagli assedi di Kush."
+  prevale: "Nessuno per sempre. Kush, lasciato l’Egitto, durò ancora circa mille anni."
+  fonti: [edwards, smith]
+prospettive:
+  - parte: Faraoni e funzionari egizi
+    ruolo: responsabile
+    sintesi: Se li affronti, voltano le spalle.
+    racconto: La stele di Sesostri III si vanta di donne catturate, pozzi avvelenati e grano bruciato. Nel Nuovo Regno un «figlio del re di Kush» governava la Nubia e ne spediva l’oro.
+    voce: diretta
+    motivi:
+      obiettivi: "Oro, avorio, ebano, bestiame, soldati e schiavi."
+      timori: "Un nemico a sud alleato con gli Hyksos a nord."
+      convinzioni: "Fuori dall’Egitto comincia il disordine."
+    lente: "Le lettere private mostrano rispetto e paura che le stele nascondono."
+    fonti: [semna, ahmose, smith]
+  - parte: Regno di Kerma
+    ruolo: sconfitto
+    sintesi: Il fiume passa prima da noi.
+    racconto: I suoi re furono sepolti sotto grandi tumuli con mandrie intere e, in alcuni casi, centinaia di persone sacrificate. I primi scavatori attribuirono la città a governatori egizi.
+    voce: diretta
+    motivi:
+      obiettivi: "Controllare gli scambi tra l’Africa interna e l’Egitto."
+      timori: "Il ritorno delle fortezze e delle razzie."
+      convinzioni: "Bestiame e antenati al centro del potere. È dedotto dalle tombe."
+    lente: "Non aveva una scrittura propria. La sua vittoria su Elkab la conosciamo da un egizio."
+    fonti: [bonnet, elkab]
+  - parte: Re kushiti in Egitto
+    ruolo: vincitore
+    sintesi: Vengo a restaurare Amon, non a distruggere.
+    racconto: Piye fece incidere che si sdegnò più per i cavalli affamati nelle stalle di Ermopoli che per altro. Taharqa costruì da Tebe a Napata.
+    voce: diretta
+    motivi:
+      obiettivi: "Unire la valle del Nilo sotto Amon e controllare i tributi."
+      timori: "I principi del Delta e l’avanzata assira."
+      convinzioni: "Erano più fedeli agli dèi egizi degli egizi stessi."
+    fonti: [piye, edwards]
+  - parte: Archeologia coloniale
+    ruolo: osservatore
+    sintesi: Una civiltà così non può essere stata nera.
+    racconto: George Reisner scavò Kerma dal 1913 e vi vide una colonia egizia. Attribuì i re di Napata a dominatori di pelle chiara. Gli scavi di Charles Bonnet hanno mostrato una città africana costruita e governata da nubiani.
+    voce: diretta
+    interessi: "Lavorava in un Sudan sotto controllo britannico, con le idee razziali del suo tempo."
+    fonti: [bonnet, reisner]
+intreccio: "Ognuno dei due regni temeva di essere chiuso dall’altro. L’oro rendeva la pace meno conveniente. Si combatterono, si sposarono, si copiarono gli dèi."
+vociMancanti: Di chi scavava l’oro non resta parola. Gran parte della Bassa Nubia è sotto il lago Nasser, che negli anni Sessanta costrinse anche oltre centomila nubiani a lasciare le case. La guerra scoppiata in Sudan nel 2023 ha portato al saccheggio di musei e minaccia i siti.
+valutazione:
+  consenso:
+    - {testo: "Kerma fu un potente Stato africano autonomo, non una colonia egizia.", fonti: [bonnet, edwards]}
+  contesi:
+    - {testo: "Quanto l’occupazione egizia trasformò la vita dei nubiani. A Tombos egizi e nubiani sembrano essersi mescolati anche senza violenza evidente.", fonti: [smith]}
+    - {testo: "Come nacque il regno di Napata, dopo secoli poco documentati.", fonti: [edwards]}
+  miti:
+    - {mito: "La Nubia fu solo un’imitazione dell’Egitto.", realta: "Aveva città, arte e regalità proprie, e scambiò idee nei due sensi.", fonti: [bonnet, edwards]}
+certezza: {livello: medio, motivazione: "La sequenza dei poteri è solida. Il punto di vista di Kerma è ricostruito quasi solo dagli scavi."}
+conseguenze:
+  breve:
+    - {testo: "Dopo il 1500 a.C. la Nubia diventa una provincia, con templi egizi fino a Gebel Barkal.", fonti: [smith, edwards]}
+  lungo:
+    - {testo: "Cacciato dall’Egitto dagli assiri, Kush sposta il centro a Meroe e crea una propria scrittura.", fonti: [edwards]}
+    - {testo: "Le sue regine, le kandake, combattono più tardi contro Roma.", fonti: [edwards]}
+lettura:
+  testo:
+    - "L’Egitto scrisse che Kush era vile, proprio mentre costruiva muri alti dieci metri per tenerlo lontano. Quando Kush vinse, usò le parole e gli dèi del vecchio nemico."
+    - "Occupare la Nubia per l’oro non fu diverso da altre conquiste, e la vittoria di Piye non fu una liberazione per tutti. Diverso fu il destino dei racconti: uno dei due regni venne quasi cancellato, anche da studiosi moderni."
+  fonti: [semna, piye, bonnet, edwards]
+collegati:
+  - {id: egitto-unificazione, nota: "I primi attacchi alla Nubia."}
+  - {id: assiri, nota: "Chi scacciò Kush dall’Egitto."}
+  - {id: adua, nota: "Un’altra potenza africana raccontata a lungo dai suoi nemici."}
+fonti:
+  - {id: semna, tipo: primaria, citazione: "Stele di Sesostri III a Semna, circa 1860 a.C.", nota: "Propaganda di frontiera."}
+  - {id: elkab, tipo: primaria, citazione: "Iscrizione della tomba di Sobeknakht, Elkab, ed. W. V. Davies, Egyptian Archaeology 23, 2003", nota: "Voce egizia su una vittoria nubiana. Consultata attraverso sintesi."}
+  - {id: ahmose, tipo: primaria, citazione: "Autobiografia di Ahmose figlio di Ebana, Elkab, circa 1500 a.C.", nota: "Un ufficiale che racconta le proprie imprese."}
+  - {id: piye, tipo: primaria, citazione: "Stele della vittoria di Piye, Gebel Barkal, circa 727 a.C.", nota: "Voce kushita diretta, celebrativa."}
+  - {id: reisner, tipo: primaria, citazione: "G. A. Reisner, Excavations at Kerma, 1923", nota: "Scavi importanti e interpretazioni razziste, citate come documento."}
+  - {id: bonnet, tipo: secondaria, citazione: "C. Bonnet, The Black Kingdom of the Nile, 2019"}
+  - {id: edwards, tipo: secondaria, citazione: "D. N. Edwards, The Nubian Past: An Archaeology of the Sudan, 2004"}
+  - {id: smith, tipo: secondaria, citazione: "S. T. Smith, Wretched Kush: Ethnic Identities and Boundaries in Egypt’s Nubian Empire, 2003"}

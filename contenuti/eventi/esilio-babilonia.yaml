@@ -1,0 +1,114 @@
+id: esilio-babilonia
+titolo: La distruzione di Gerusalemme e l’esilio a Babilonia
+inizio: -597
+fine: -538
+dataTesto: 597-538 a.C.
+periodoLocale: impero neobabilonese
+luoghi:
+  - {nome: Gerusalemme, lat: 31.78, lon: 35.23}
+  - {nome: Babilonia, lat: 32.5, lon: 44.4}
+  - {nome: Mizpa (Tell en-Nasbeh), lat: 31.9, lon: 35.2}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, migrazioni, religioni]
+inBreve: Nabucodonosor II assedia due volte Gerusalemme. La seconda brucia il tempio e il palazzo e deporta parte degli abitanti. In quell’esilio prende forma molto dell’ebraismo che conosciamo. Molti però non partirono, e di loro la storia ha parlato poco.
+antefatti:
+  - {quando: "722-701 a.C.", testo: "L’Assiria cancella il regno di Israele e rende Giuda suo tributario.", fonti: [lipschits], evento: assiri}
+  - {quando: "609-605 a.C.", testo: "Caduta l’Assiria, Egitto e Babilonia si contendono la regione. Giuda cambia padrone più volte.", fonti: [lipschits, cronaca]}
+fatti:
+  - {testo: "Nel 597 a.C. Nabucodonosor prese la città, deportò il re Ioiachin e nominò Sedecia. Lo conferma una cronaca babilonese.", fonti: [cronaca, re]}
+  - {testo: "Sedecia si ribellò. Dopo un lungo assedio, nel 587 o 586 a.C., la città fu incendiata. Gli scavi hanno trovato cenere, case crollate e punte di freccia.", fonti: [re, scavi]}
+  - {testo: "I testi biblici non concordano sul numero dei deportati: 4.600 persone in tutto secondo Geremia, oltre 10.000 nella sola prima deportazione secondo i Re.", fonti: [geremia, re]}
+  - {testo: "Tavolette babilonesi registrano razioni d’olio per Ioiachin. Altre documentano per quasi un secolo famiglie giudee nel villaggio di Al-Yahudu.", fonti: [razioni, yahudu]}
+potere:
+  rapporto: "Un impero contro un piccolo regno di confine, che contava sull’aiuto egizio."
+  giustificazione: "Il re di Giuda aveva rotto il giuramento di fedeltà."
+  riscontro: "Il giuramento era stato imposto con le armi. La punizione colpì il tempio e la popolazione, non solo la corte."
+  fonti: [cronaca, re, lipschits]
+bilancio:
+  vantaggio: "Babilonia, che eliminò un vassallo ribelle e ottenne contadini e artigiani. In parte chi restò ed ebbe i campi degli assenti."
+  danno: "Gli abitanti di Gerusalemme, tra fame, uccisioni e deportazione. Uno studioso stima che la popolazione di Giuda calò di circa il 60-70 per cento, soprattutto per morte e fuga."
+  prevale: "Babilonia per mezzo secolo. Nel tempo, la memoria e la fede dei vinti."
+  fonti: [lipschits, geremia]
+prospettive:
+  - parte: Nabucodonosor
+    ruolo: vincitore
+    sintesi: Presi la città e vi misi un re di mio gradimento.
+    racconto: La cronaca dedica al 597 poche righe. Per il re contavano soprattutto i palazzi e i templi di Babilonia, costruiti con tributi e braccia di molte province.
+    voce: diretta
+    motivi:
+      obiettivi: "Una frontiera sicura con l’Egitto, tributi, lavoratori."
+      timori: "Vassalli che chiamano il faraone."
+      convinzioni: "Marduk gli ha affidato i popoli."
+    lente: "Sulla distruzione del 587 non abbiamo un racconto babilonese."
+    fonti: [cronaca, razioni]
+  - parte: Deportati
+    ruolo: vittima
+    sintesi: Come cantare i canti del Signore in terra straniera?
+    racconto: Il salmo 137 finisce invocando la morte dei bambini di Babilonia. È un grido di dolore e di vendetta. Geremia scrisse invece di costruire case e cercare il bene della città. Le tavolette mostrano contadini, debitori e qualcuno diventato benestante.
+    voce: diretta
+    motivi:
+      obiettivi: "Restare un popolo, e per molti tornare."
+      timori: "Confondersi tra gli altri, essere dimenticati da Dio."
+      convinzioni: "La sconfitta è punizione per le colpe, non debolezza del loro Dio."
+    fonti: [salmi, geremia, yahudu]
+  - parte: Chi rimase
+    ruolo: terzo
+    sintesi: Noi siamo qui, la terra è data a noi.
+    racconto: Ezechiele riporta questa frase per condannarla. Contadini poveri ebbero vigne e campi. Il centro si spostò a Mizpa, dove il governatore Godolia fu ucciso da altri giudei. A nord la vita continuò quasi come prima.
+    voce: altrui
+    motivi:
+      obiettivi: "Coltivare e sopravvivere sotto il nuovo potere."
+      timori: "Rappresaglie, e il ritorno di chi reclamava i campi."
+      convinzioni: "Anche loro erano popolo di Giuda."
+    lente: "Chi scrisse i testi veniva soprattutto dagli esiliati, che si consideravano il vero Israele."
+    fonti: [ezechiele, lipschits]
+  - parte: Popoli vicini
+    ruolo: terzo
+    sintesi: Anche noi fummo vinti, o ne approfittammo.
+    racconto: I profeti accusano gli edomiti di aver gioito e preso terre. Filistei di Ashkelon e Gaza furono deportati negli stessi anni e vissero anch’essi in villaggi con il nome della patria. Di loro quasi nessuno ha scritto.
+    voce: altrui
+    motivi:
+      obiettivi: "Salvarsi o allargarsi."
+      timori: "Essere i prossimi."
+      convinzioni: "Ognuno aveva i propri dèi e la propria terra."
+    fonti: [abdia, yahudu]
+intreccio: "Giuda cercò margine tra due potenze e scommise su quella sbagliata. Babilonia volle un esempio. Dentro Giuda qualcuno, come Geremia, aveva chiesto di arrendersi e fu trattato da traditore."
+vociMancanti: Donne e poveri compaiono nelle Lamentazioni, ma non sappiamo chi le scrisse. Al-Yahudu è emersa dal mercato antiquario e non da scavi, quindi il luogo preciso è perduto.
+valutazione:
+  consenso:
+    - {testo: "Le due conquiste, la distruzione e la deportazione avvennero. Lo indicano fonti di entrambe le parti e gli scavi.", fonti: [cronaca, scavi, yahudu, lipschits]}
+    - {testo: "Il Paese non rimase vuoto.", fonti: [lipschits]}
+  contesi:
+    - {testo: "Quanti furono i deportati e quanti i morti.", fonti: [geremia, re, lipschits]}
+    - {testo: "Se la città cadde nel 587 o nel 586.", fonti: [lipschits]}
+  miti:
+    - {mito: "Tutti gli ebrei furono deportati e la terra restò deserta.", realta: "È l’immagine delle Cronache. Partirono soprattutto élite e artigiani, e in alcune zone la vita continuò.", fonti: [lipschits, re]}
+    - {mito: "Con Ciro tutti tornarono.", realta: "Molti restarono in Babilonia, dove una grande comunità ebraica visse fino al Novecento.", fonti: [yahudu, lipschits]}
+certezza: {livello: alto, motivazione: "Testi biblici, cronache, tavolette e scavi si confermano. I numeri sono incerti."}
+conseguenze:
+  breve:
+    - {testo: "Dopo il 539 a.C. i Persiani permettono ad alcuni di tornare. Nascono contrasti con chi era rimasto.", fonti: [esdra, lipschits]}
+  lungo:
+    - {testo: "Senza tempio né re, crescono il peso dei testi, del sabato e della preghiera. In esilio si raccolgono e rielaborano molti libri biblici.", fonti: [ezechiele, lipschits]}
+    - {testo: "Esilio e ritorno diventano immagini potenti per ebrei, afroamericani, rastafariani, palestinesi e altri popoli dispersi.", fonti: [salmi]}
+lettura:
+  testo:
+    - "Per Babilonia fu una riga di cronaca, per i giudei la ferita che li definì. Chi perse la città trovò le parole per non scomparire. Chi rimase trovò un campo, e quasi nessuno che ne scrivesse."
+    - "Questa memoria è stata usata più volte per dire a chi appartiene quella terra. La storia può testimoniare un legame antico e profondo. Mostra anche che lì vissero sempre più popoli, e non assegna a nessuno il diritto di cacciarne un altro. L’esilio insegna proprio quanto costa esserne vittime."
+  fonti: [cronaca, salmi, ezechiele, lipschits]
+collegati:
+  - {id: assiri, nota: "Le deportazioni che fecero da modello."}
+  - {id: persiani, nota: "Chi conquistò Babilonia e permise il ritorno."}
+  - {id: mandato-palestina, nota: "Un tempo in cui quella memoria tornò argomento politico."}
+fonti:
+  - {id: cronaca, tipo: primaria, citazione: "Cronaca babilonese degli anni 605-594 a.C., British Museum 21946", nota: "Voce del vincitore, sobria."}
+  - {id: razioni, tipo: primaria, citazione: "Tavolette delle razioni per Ioiachin, Babilonia, circa 592 a.C."}
+  - {id: yahudu, tipo: primaria, citazione: "Tavolette di Al-Yahudu, circa 572-477 a.C., ed. L. Pearce e C. Wunsch, 2014", nota: "Contratti amministrativi. Provenienza dal mercato, non da scavo."}
+  - {id: scavi, tipo: primaria, citazione: "Livelli di distruzione del 587-586 a.C. a Gerusalemme, Città di Davide e monte Sion"}
+  - {id: re, tipo: primaria, citazione: "2 Re 24-25"}
+  - {id: geremia, tipo: primaria, citazione: "Geremia 29 e 52"}
+  - {id: ezechiele, tipo: primaria, citazione: "Ezechiele 11 e 33", nota: "Voce degli esiliati, ostile a chi rimase."}
+  - {id: salmi, tipo: primaria, citazione: "Salmo 137"}
+  - {id: abdia, tipo: primaria, citazione: "Abdia", nota: "Accusa giudaica contro Edom. Manca la voce edomita."}
+  - {id: esdra, tipo: primaria, citazione: "Esdra 1-4"}
+  - {id: lipschits, tipo: secondaria, citazione: "O. Lipschits, The Fall and Rise of Jerusalem, 2005", nota: "Archeologo israeliano. Le stime demografiche si basano su ricognizioni e sono discusse."}

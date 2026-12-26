@@ -18,7 +18,7 @@ antefatti:
 fatti:
   - {testo: "In Germania, dopo il 2900 a.C., gran parte degli antenati delle persone della ceramica cordata veniva dalla steppa.", fonti: [haak]}
   - {testo: "Uno studio del 2025 colloca gli antenati degli Yamnaya tra Dnipro, Don, Volga e Caucaso.", fonti: [lazaridis]}
-  - {testo: "A Eulau, in Germania, intorno al 2600 a.C. tredici persone, soprattutto donne e bambini, furono uccise e poi sepolte con cura.", fonti: [eulau]}
+  - {testo: "A Eulau, in Germania, intorno al 2600 a.C. una comunità della ceramica cordata seppellì con cura tredici persone, in gran parte donne e bambini. Almeno cinque portavano ferite di un attacco. Non si sa chi le uccise.", fonti: [eulau]}
   - {testo: "Tracce genetiche della steppa arrivano in Asia meridionale nel II millennio a.C., dopo il declino delle città dell’Indo.", fonti: [narasimhan]}
 potere:
   rapporto: "Gruppi mobili con carri, animali e latte contro villaggi forse già indeboliti. Non un esercito né un impero."
@@ -51,7 +51,7 @@ prospettive:
       timori: "Malattie, razzie, raccolti scarsi."
       convinzioni: "I morti raccolti in tombe comuni fanno pensare a comunità fondate sugli antenati."
     lente: "Di quelle donne non sappiamo se sposate per accordo o rapite."
-    fonti: [seersholm, eulau, haak]
+    fonti: [seersholm, haak]
   - parte: Popoli dell’Asia meridionale
     ruolo: terzo
     sintesi: Una parte di quegli antenati è anche nostra. Non tutta la storia comincia con loro.
@@ -91,7 +91,7 @@ conseguenze:
     - {testo: "Il mito ariano contribuisce all’ideologia del nazismo.", fonti: [kossinna, heyd]}
 lettura:
   testo:
-    - "Per secoli questa storia è stata raccontata per dire chi viene prima e chi vale di più. I dati raccontano gente mescolata che si mescolò ancora. In qualche villaggio arrivò con un matrimonio, a Eulau con le asce."
+    - "Per secoli questa storia è stata raccontata per dire chi viene prima e chi vale di più. I dati raccontano gente mescolata che si mescolò ancora. Ci furono matrimoni e anche violenze. A Eulau le vittime erano proprio discendenti di quei nuovi arrivati."
     - "Riconoscere la migrazione non dà ragione a chi vi costruì un mito. Negarla per paura di quel mito non aiuta. Nessun popolo europeo o indiano di oggi discende da un solo antenato puro."
   fonti: [haak, eulau, heyd, narasimhan]
 collegati:
@@ -99,6 +99,7 @@ collegati:
   - {id: indo, nota: "Le città finite prima dell’arrivo di queste genti."}
   - {id: shoah, nota: "Dove portò il mito della razza ariana."}
   - {id: metalli, nota: "Le società balcaniche dell’età del rame."}
+  - {id: veda-caste, nota: "I testi nati dall’incontro tra nuovi arrivati e abitanti."}
 fonti:
   - {id: kurgan, tipo: primaria, citazione: "Tumuli e sepolture Yamnaya tra Ucraina, Russia meridionale e bacino del Danubio, circa 3300-2600 a.C."}
   - {id: veda, tipo: primaria, citazione: "Rigveda, circa 1500-1000 a.C.", nota: "Testo religioso tramandato a voce. Usato per il significato di arya, non come cronaca."}
