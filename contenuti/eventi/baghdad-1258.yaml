@@ -10,7 +10,7 @@ aree: [vicino-oriente-nord-africa, asia-centrale]
 temi: [guerre, religioni]
 inBreve: "L’esercito mongolo di Hülegü assedia Baghdad, uccide il califfo e fa strage degli abitanti. Finisce un’istituzione vecchia di cinque secoli. Il numero dei morti e la distruzione delle biblioteche sono tra i racconti più ripetuti e meno sicuri."
 antefatti:
-  - {quando: "1219-1221", testo: "Gengis Khan invade la Persia orientale e l’Asia centrale. Città come Merv e Nishapur sono devastate.", fonti: [jackson]}
+  - {quando: "1219-1221", testo: "Gengis Khan invade la Persia orientale e l’Asia centrale. Città come Merv e Nishapur sono devastate.", fonti: [jackson], evento: gengis-khan}
   - {quando: "1253-1256", testo: "Il Gran Khan Möngke manda il fratello Hülegü a sottomettere l’Asia occidentale. Cadono le fortezze degli ismailiti.", fonti: [rashid, jackson]}
 fatti:
   - {testo: "Dopo il rifiuto di sottomettersi la città fu assediata e si arrese in circa due settimane. Seguirono giorni di saccheggio e uccisioni.", fonti: [rashid, tusi]}
@@ -86,6 +86,8 @@ collegati:
   - {id: traduzioni-baghdad, nota: "La stagione di studi che aveva reso famosa la città."}
   - {id: gerusalemme-1099, nota: "Un’altra città santa o simbolica, con morti contati per simboli."}
   - {id: peste-nera, nota: "I collegamenti creati dall’Impero mongolo unirono l’Eurasia, un secolo prima della peste."}
+  - {id: gengis-khan, nota: "Le origini dell’impero mongolo."}
+  - {id: tamerlano, nota: "La seconda distruzione della città, nel 1401."}
 fonti:
   - {id: lettera, tipo: primaria, citazione: "Hülegü, lettera a Luigi IX di Francia, 1262", nota: "Il vincitore vanta la strage: la cifra può essere gonfiata."}
   - {id: tusi, tipo: primaria, citazione: "Resoconto della presa di Baghdad attribuito a Nasir al-Din al-Tusi, aggiunto all’opera di Juvayni", nota: "Consigliere di Hülegü."}

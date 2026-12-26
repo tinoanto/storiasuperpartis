@@ -88,6 +88,7 @@ collegati:
   - {id: congo, nota: "La stessa regione, conquistata molto dopo da un re europeo."}
   - {id: apartheid, nota: "Un governo che usò questa storia per dividere."}
   - {id: tratta-transahariana, nota: "La tratta che colpì l’Africa orientale."}
+  - {id: grande-zimbabwe, nota: "Una città degli eredi di quelle migrazioni."}
 fonti:
   - {id: achpr, tipo: primaria, citazione: "Commissione africana dei diritti dell’uomo e dei popoli, Rapporto del gruppo di lavoro sulle popolazioni indigene, 2005", nota: "Raccoglie testimonianze di oggi. Alcuni Stati africani ne contestano l’uso della parola indigeni."}
   - {id: fortes, tipo: secondaria, citazione: "C. A. Fortes-Lima et al., «The genetic legacy of the expansion of Bantu-speaking peoples in Africa», Nature 625, 2024"}

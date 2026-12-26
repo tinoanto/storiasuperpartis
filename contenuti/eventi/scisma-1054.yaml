@@ -1,0 +1,111 @@
+id: scisma-1054
+titolo: Lo scisma tra Roma e Costantinopoli
+inizio: 1054
+fine: 1054
+dataTesto: 16 luglio 1054, dentro una separazione di secoli
+periodoLocale: impero bizantino; riforma della Chiesa latina
+luoghi:
+  - {nome: Costantinopoli (Istanbul), lat: 41.01, lon: 28.97}
+  - {nome: Roma, lat: 41.9, lon: 12.5}
+  - {nome: "Civitate, in Puglia", lat: 41.74, lon: 15.26}
+  - {nome: Antiochia, lat: 36.2, lon: 36.16}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [religioni]
+inBreve: "Un cardinale posa una scomunica sull’altare di Santa Sofia, e il patriarca risponde con un’altra. I manuali fanno cominciare lì la divisione tra cattolici e ortodossi. Quasi nessuno, allora, se ne accorse. La vera rottura crebbe in secoli di lingue, poteri e offese diverse."
+antefatti:
+  - {quando: "dal IV secolo", testo: "Roma rivendica un primato su tutte le Chiese. L’Oriente riconosce al papa un posto d’onore, non il comando.", fonti: [chadwick, louth], evento: nicea}
+  - {quando: "VI-XI secolo", testo: "In Occidente si aggiunge al Credo che lo Spirito procede anche dal Figlio, il Filioque. A Roma entra nella messa forse nel 1014.", fonti: [siecienski]}
+  - {quando: "1053", testo: "I Normanni occupano il sud Italia bizantino e catturano papa Leone IX. Papa e imperatore avrebbero bisogno l’uno dell’altro.", fonti: [chadwick]}
+fatti:
+  - {testo: "Il patriarca Michele Cerulario fu accusato di aver chiuso le chiese di rito latino a Costantinopoli. Un vescovo della sua parte criticò il pane azzimo dei latini.", fonti: [umberto, leoneocrida]}
+  - {testo: "Il 16 luglio 1054 il cardinale Umberto lasciò in Santa Sofia la scomunica contro Cerulario e i suoi sostenitori. Papa Leone era morto da tre mesi, e la validità dell’atto è dubbia.", fonti: [umberto, chadwick]}
+  - {testo: "Il sinodo di Costantinopoli scomunicò gli autori del testo, non il papa né la Chiesa latina.", fonti: [sinodo]}
+  - {testo: "Le due scomuniche furono cancellate dalla memoria delle Chiese nel 1965. La piena comunione non è tornata.", fonti: [dichiarazione]}
+potere:
+  rapporto: "Due autorità di forza simile, ognuna con un sovrano da convincere e un’altra da non riconoscere."
+  giustificazione: "Ognuna difendeva la vera fede e l’antico uso della Chiesa."
+  riscontro: "Umberto accusò i greci di aver tolto il Filioque dal Credo, mentre erano stati i latini ad aggiungerlo. Cerulario voleva anche affermare il patriarcato davanti all’imperatore."
+  fonti: [umberto, siecienski, psello]
+bilancio:
+  vantaggio: "Chi, a Roma e a Costantinopoli, voleva una Chiesa senza rivali."
+  danno: "I cristiani dei territori misti, come il sud Italia. Nei secoli seguenti i greci sotto dominio latino e i fedeli costretti a cambiare obbedienza."
+  prevale: "Nessuno. L’unione tentata nel 1274 e nel 1439 fallì."
+  fonti: [chadwick, louth]
+prospettive:
+  - parte: Umberto e i riformatori romani
+    ruolo: responsabile
+    sintesi: Veda Dio e giudichi.
+    racconto: "Così avrebbe detto uscendo da Santa Sofia. Per i riformatori la Chiesa andava liberata da imperatori e abusi, e solo un papa forte poteva farlo."
+    voce: diretta
+    motivi:
+      obiettivi: "Far riconoscere il primato di Roma, avere un’alleanza contro i Normanni."
+      timori: "Una Chiesa sottomessa ai sovrani."
+      convinzioni: "Pietro ha ricevuto le chiavi per tutti."
+    lente: "Il resoconto principale è quello di Umberto stesso."
+    fonti: [umberto]
+  - parte: Cerulario e il clero di Costantinopoli
+    ruolo: responsabile
+    sintesi: Uomini venuti dalle tenebre dell’Occidente.
+    racconto: "Il sinodo descrisse così gli inviati. Il patriarca sospettava persino che le lettere del papa fossero false. Pochi anni dopo si scontrò con l’imperatore e morì in esilio."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere usi e autonomia della propria sede."
+      timori: "Un accordo politico a spese della sua Chiesa."
+      convinzioni: "Le grandi questioni si decidono in concilio, non da un solo vescovo."
+    fonti: [sinodo, psello]
+  - parte: Pietro di Antiochia
+    ruolo: terzo
+    sintesi: Sono nostri fratelli, anche se sbagliano per ignoranza.
+    racconto: "Il patriarca d’Antiochia scrisse a Cerulario di non rompere per barbe, digiuni e pane. Solo il Filioque gli sembrava grave. Chiese pazienza."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare la pace tra le Chiese."
+      timori: "Che una lite di pochi dividesse tutti."
+      convinzioni: "L’essenziale conta più dell’usanza."
+    fonti: [pietro]
+  - parte: Fedeli e viandanti
+    ruolo: terzo
+    sintesi: Pregavamo ancora nelle stesse chiese.
+    racconto: "Pellegrini, mercanti e principesse continuarono per decenni a passare da un rito all’altro. L’odio popolare crebbe con le crociate, e soprattutto con il saccheggio del 1204."
+    voce: altrui
+    motivi:
+      obiettivi: "Vivere, viaggiare e sposarsi oltre i confini delle Chiese."
+      timori: "Essere trattati da eretici in casa d’altri."
+      convinzioni: "Per la maggioranza la Chiesa era una."
+    fonti: [chadwick, louth]
+intreccio: "Un’alleanza utile a entrambi fallì per il carattere di due uomini e per abitudini che nessuno spiegava all’altro. Pochi leggevano ormai greco e latino insieme. Più tardi la violenza diede un nome e una data a quella distanza."
+vociMancanti: "I cristiani armeni, copti e siriaci, già separati da secoli, sono dimenticati dal racconto di un solo «grande scisma». Le comunità greche d’Italia hanno lasciato poche parole sulla lite."
+valutazione:
+  consenso:
+    - {testo: "Il 1054 non separò le Chiese in un giorno. I cronisti greci del tempo quasi non ne parlano.", fonti: [chadwick, louth, psello]}
+  contesi:
+    - {testo: "Quando la rottura divenne definitiva. Molti indicano il 1204 e i decenni seguenti.", fonti: [chadwick, louth]}
+    - {testo: "Se pesarono di più teologia, politica o distanza culturale.", fonti: [siecienski, chadwick]}
+  miti:
+    - {mito: "Nel 1054 papa e patriarca scomunicarono le rispettive Chiese.", realta: "Le condanne colpirono singole persone e chi le sosteneva.", fonti: [umberto, sinodo]}
+certezza: {livello: alto, motivazione: "Restano i testi di entrambe le parti. Si discute il peso dell’episodio, non lo svolgimento."}
+conseguenze:
+  breve:
+    - {testo: "Fallisce l’alleanza contro i Normanni, che cinque anni dopo diventano vassalli del papa.", fonti: [chadwick]}
+  lungo:
+    - {testo: "Due tradizioni cristiane si sviluppano separate, da cui dipende ancora parte dei confini culturali d’Europa.", fonti: [louth]}
+lettura:
+  testo:
+    - "I due protagonisti erano certi di difendere l’unità, e la ferirono entrambi. Pietro d’Antiochia, che aveva visto giusto, è rimasto il meno conosciuto."
+    - "Una divisione non nasce sempre da un grande dissenso. Può bastare che nessuno abbia interesse a capire la lingua dell’altro, finché arriva qualcuno con un esercito."
+  fonti: [umberto, sinodo, pietro, chadwick]
+collegati:
+  - {id: nicea, nota: "Il Credo comune a cui fu aggiunto il Filioque."}
+  - {id: rus-kiev, nota: "I cristiani dell’est slavo, rimasti con Costantinopoli."}
+  - {id: costantinopoli-1204, nota: "La violenza che rese profonda la separazione."}
+  - {id: riforma, nota: "L’altra grande divisione dei cristiani d’Occidente."}
+fonti:
+  - {id: umberto, tipo: primaria, citazione: "Umberto di Silva Candida, Brevis et succincta commemoratio e testo della scomunica, 1054", nota: "Versione di parte romana."}
+  - {id: sinodo, tipo: primaria, citazione: "Editto sinodale di Michele Cerulario, luglio 1054", nota: "Versione di parte costantinopolitana."}
+  - {id: leoneocrida, tipo: primaria, citazione: "Leone di Ocrida, lettera a Giovanni di Trani, circa 1053"}
+  - {id: pietro, tipo: primaria, citazione: "Pietro III di Antiochia, lettera a Michele Cerulario, 1054"}
+  - {id: psello, tipo: primaria, citazione: "Michele Psello, Cronografia VI, e scritti su Cerulario", nota: "Cortigiano, avversario del patriarca."}
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione comune di Paolo VI e Atenagora I, 7 dicembre 1965"}
+  - {id: chadwick, tipo: secondaria, citazione: "H. Chadwick, East and West: The Making of a Rift in the Church, 2003", nota: "Storico anglicano."}
+  - {id: louth, tipo: secondaria, citazione: "A. Louth, Greek East and Latin West: The Church AD 681-1071, 2007", nota: "Storico ortodosso."}
+  - {id: siecienski, tipo: secondaria, citazione: "A. E. Siecienski, The Filioque: History of a Doctrinal Controversy, 2010"}

@@ -1,0 +1,111 @@
+id: grande-zimbabwe
+titolo: Grande Zimbabwe
+inizio: 1100
+fine: 1450
+dataTesto: circa 1100-1450
+periodoLocale: età del ferro dell’Africa australe
+luoghi:
+  - {nome: Grande Zimbabwe, lat: -20.27, lon: 30.93}
+  - {nome: Mapungubwe (Sudafrica), lat: -22.19, lon: 29.24}
+  - {nome: Sofala (Mozambico), lat: -20.15, lon: 34.72}
+  - {nome: Kilwa (Tanzania), lat: -8.96, lon: 39.5}
+aree: [africa-subsahariana]
+temi: [economia, colonialismo]
+inBreve: "Nell’altopiano dell’Africa australe una città alza muri di pietra senza malta, alti fino a undici metri. Vive di bestiame, campi e oro venduto verso l’oceano Indiano. Quando gli europei la vedono si rifiutano di credere che l’abbiano costruita degli africani. Per settant’anni un governo coloniale prova a farlo dimenticare."
+antefatti:
+  - {quando: "I millennio", testo: "Agricoltori e allevatori di lingue bantu abitano l’altopiano e lavorano il ferro.", fonti: [garlake, pikirayi], evento: bantu}
+  - {quando: "circa 1220-1290", testo: "A Mapungubwe, più a sud, una società con capi e oro commercia con la costa.", fonti: [pikirayi]}
+fatti:
+  - {testo: "Tra il XII e il XV secolo antenati degli odierni shona costruirono recinti di granito a secco. Il muro del Grande Recinto è lungo circa 250 metri.", fonti: [sito, garlake]}
+  - {testo: "Nel sito sono stati trovati ceramica cinese e persiana, perle di vetro e una moneta di Kilwa.", fonti: [sito, garlake]}
+  - {testo: "Le vecchie stime parlavano di circa 20.000 abitanti. Uno studio del 2017 propone numeri molto minori, non oltre 10.000.", fonti: [chirikure]}
+  - {testo: "Scavi del 1905 e del 1929 dimostrarono l’origine africana e medievale. La propaganda rhodesiana continuò a negarla fino agli anni Settanta.", fonti: [maciver, caton, garlake]}
+potere:
+  rapporto: "Un’élite con bestiame e pietra sopra una popolazione di contadini. Secoli dopo, coloni armati sopra i discendenti di entrambi."
+  giustificazione: "I coloni dicevano di riportare la civiltà in una terra dove era arrivata dal Mediterraneo."
+  riscontro: "Le prove contrarie erano note dal 1905. Il mito della città straniera serviva a rendere accettabile la presa delle terre."
+  fonti: [maciver, hall, fontein]
+bilancio:
+  vantaggio: "I capi della città e i mercanti della costa. Nell’età coloniale, i cercatori d’oro che frugarono le rovine."
+  danno: "Per l’epoca della città non lo sappiamo bene. In età coloniale gli shona, privati di terra, luogo sacro e storia."
+  prevale: "La città per circa tre secoli. Oggi dà il nome allo Stato indipendente."
+  fonti: [garlake, fontein, pikirayi]
+prospettive:
+  - parte: Abitanti e sovrani
+    ruolo: protagonista
+    sintesi: Dzimba dzemabwe, case di pietra.
+    racconto: "Nessun testo loro. Otto uccelli di pietra saponaria, forse legati agli antenati regali, stavano sulla collina. I muri non servivano a difendersi, ma a separare e a mostrare."
+    voce: diretta
+    motivi:
+      obiettivi: "Prestigio, pioggia, controllo di bestiame e scambi. È dedotto dai resti."
+      timori: "Siccità e divisioni."
+      convinzioni: "Gli antenati proteggono la terra attraverso il sovrano, come nelle tradizioni shona più recenti."
+    fonti: [sito, pikirayi]
+  - parte: Mercanti swahili
+    ruolo: terzo
+    sintesi: L’oro viene dall’interno, noi portiamo stoffe e perle.
+    racconto: "Ibn Battuta, a Kilwa nel 1331, seppe che l’oro di Sofala arrivava da un paese dell’interno lontano un mese di cammino."
+    voce: altrui
+    motivi:
+      obiettivi: "Oro e avorio."
+      timori: "Rivali sulla costa."
+      convinzioni: "Musulmani, commerciavano con chiunque."
+    fonti: [battuta]
+  - parte: Coloni della Rhodesia
+    ruolo: responsabile
+    sintesi: L’hanno fatta i fenici, o la regina di Saba.
+    racconto: "Cecil Rhodes finanziò ricerche per provarlo. Il curatore R. N. Hall tolse strati interi di terra chiamandoli rifiuti di cafri, e con essi gran parte delle prove. Negli anni Sessanta e Settanta le guide ufficiali evitavano di dire chi l’avesse costruita."
+    voce: diretta
+    motivi:
+      obiettivi: "Oro, terre, un passato bianco."
+      timori: "Che gli africani reclamassero il paese con la propria storia."
+      convinzioni: "Gli africani sono incapaci di architettura."
+    lente: "Gli scavi scientifici li smentirono già allora."
+    fonti: [hall, garlake]
+  - parte: Comunità shona vicine
+    ruolo: vittima
+    sintesi: Le voci della collina hanno smesso di parlare.
+    racconto: "I clan Nemanwa, Mugabe e Charumbira vi compivano riti. Furono allontanati dai coloni. Anche dopo l’indipendenza del 1980 lo Stato e i musei hanno ascoltato poco le loro richieste."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare a onorare gli antenati."
+      timori: "Che il luogo diventi solo un museo."
+      convinzioni: "Il sito è vivo, non una rovina."
+    fonti: [fontein]
+intreccio: "La città fece da cerniera tra miniere, mandrie e oceano. Quando gli scambi si spostarono a nord e forse la terra si impoverì, il potere si trasferì. Il silenzio delle pietre fu poi riempito da chi aveva interesse a mentire."
+vociMancanti: "Non sappiamo il nome di un solo sovrano o muratore. Le case d’argilla della maggioranza sono state studiate molto meno dei muri. Gli scavi coloniali distrussero ciò che avrebbe potuto parlarne."
+valutazione:
+  consenso:
+    - {testo: "Fu costruita da popolazioni africane locali, antenate degli shona.", fonti: [garlake, caton, pikirayi]}
+  contesi:
+    - {testo: "Il numero degli abitanti.", fonti: [chirikure, garlake]}
+    - {testo: "Perché fu abbandonata. Il numero ridotto di abitanti indebolisce l’idea di un disastro ecologico.", fonti: [chirikure, pikirayi]}
+    - {testo: "A che cosa servisse il Grande Recinto.", fonti: [garlake, pikirayi]}
+  miti:
+    - {mito: "La costruirono fenici, arabi o la regina di Saba.", realta: "Nessuno scavo lo sostiene. L’idea nacque da pregiudizio e interesse.", fonti: [maciver, caton, garlake]}
+certezza: {livello: medio, motivazione: "Origine e datazione sono sicure. Politica, religione e abbandono si ricostruiscono con fatica."}
+conseguenze:
+  breve:
+    - {testo: "Dal Quattrocento il potere passa ad altri centri, come Khami e lo Stato dei Mutapa.", fonti: [pikirayi]}
+  lungo:
+    - {testo: "Nel 1980 la Rhodesia diventa Zimbabwe. Uno degli uccelli di pietra è sulla bandiera.", fonti: [fontein]}
+lettura:
+  testo:
+    - "Per i muri bastarono granito, mani esperte e tempo. Per negarli servirono governi, guide turistiche e archeologi costretti a tacere o a partire."
+    - "Togliere a un popolo il proprio passato è un modo per prendergli la terra senza sentirsi ladri. Restituirlo non significa inventare un’età dell’oro: anche qui c’era chi viveva dentro i muri e chi fuori."
+  fonti: [hall, maciver, garlake, fontein]
+collegati:
+  - {id: bantu, nota: "Le lunghe migrazioni degli antenati."}
+  - {id: zheng-he, nota: "Lo stesso oceano, con le navi cinesi sulla costa africana."}
+  - {id: apartheid, nota: "Un altro regime che riscrisse il passato dell’Africa australe."}
+  - {id: cahokia, nota: "Un’altra città negata ai suoi costruttori."}
+fonti:
+  - {id: sito, tipo: primaria, citazione: "Grande Zimbabwe: muri, uccelli di pietra, ceramiche e perle, Museo del sito e collezioni"}
+  - {id: battuta, tipo: primaria, citazione: "Ibn Battuta, Viaggi, tappa di Kilwa, 1331"}
+  - {id: hall, tipo: primaria, citazione: "R. N. Hall, Great Zimbabwe, 1905", nota: "Voce dei coloni. Documento del pregiudizio."}
+  - {id: maciver, tipo: secondaria, citazione: "D. Randall-MacIver, Mediaeval Rhodesia, 1906"}
+  - {id: caton, tipo: secondaria, citazione: "G. Caton-Thompson, The Zimbabwe Culture, 1931"}
+  - {id: garlake, tipo: secondaria, citazione: "P. S. Garlake, Great Zimbabwe, 1973", nota: "Ispettore dei monumenti, lasciò la Rhodesia nel 1970 per contrasti con il governo."}
+  - {id: chirikure, tipo: secondaria, citazione: "S. Chirikure et al., «What was the population of Great Zimbabwe (CE1000-1800)?», PLOS ONE 12, 2017"}
+  - {id: pikirayi, tipo: secondaria, citazione: "I. Pikirayi, The Zimbabwe Culture: Origins and Decline of Southern Zambezian States, 2001", nota: "Archeologo zimbabwano."}
+  - {id: fontein, tipo: secondaria, citazione: "J. Fontein, The Silence of Great Zimbabwe, 2006", nota: "Raccoglie testimonianze delle comunità vicine."}

@@ -79,6 +79,7 @@ collegati:
   - {id: popolamento-americhe, nota: "Gli antenati di chi costruì questi centri."}
   - {id: agricoltura, nota: "Le Ande come centro indipendente di domesticazione."}
   - {id: piramidi, nota: "Le grandi opere egizie degli stessi secoli."}
+  - {id: inca, nota: "L’ultimo grande Stato andino prima degli europei."}
 fonti:
   - {id: sito, tipo: primaria, citazione: "Città sacra di Caral-Supe: edifici, flauti, corde annodate e resti alimentari; dossier UNESCO, 2009", nota: "Il dossier è preparato dal Perù, che ha interesse a valorizzare il sito."}
   - {id: shady, tipo: secondaria, citazione: "R. Shady Solis, J. Haas, W. Creamer, «Dating Caral, a Preceramic Site in the Supe Valley on the Central Coast of Peru», Science 292, 2001"}

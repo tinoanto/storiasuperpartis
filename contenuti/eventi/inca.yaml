@@ -1,0 +1,116 @@
+id: inca
+titolo: L’impero inca e i popoli sottomessi
+inizio: 1438
+fine: 1532
+dataTesto: circa 1438-1532
+periodoLocale: Tawantinsuyu
+luoghi:
+  - {nome: Cusco, lat: -13.52, lon: -71.98}
+  - {nome: Machu Picchu, lat: -13.16, lon: -72.55}
+  - {nome: "Chan Chan, capitale dei chimú", lat: -8.1, lon: -79.07}
+  - {nome: Yahuarcocha (Ecuador), lat: 0.37, lon: -78.1}
+  - {nome: Vulcano Llullaillaco, lat: -24.72, lon: -68.53}
+aree: [sud-america]
+temi: [guerre, economia, religioni]
+inBreve: "In un secolo o poco più un popolo degli altopiani governa forse dieci milioni di persone, senza ruote né scrittura alfabetica. Costruisce strade, terrazze e granai che nutrono intere province. Deporta anche comunità intere e sacrifica bambini sulle vette. Molti popoli sottomessi si allearono con gli spagnoli per liberarsene."
+antefatti:
+  - {quando: "circa 500-1100", testo: "Gli Stati di Wari e Tiwanaku costruiscono strade e colonie nelle Ande, poi si disgregano.", fonti: [daltroy]}
+  - {quando: "circa 1000-1400", testo: "Signorie rivali si combattono. Sulla costa cresce il regno chimú. Gli inca di Cusco sono una tra molte.", fonti: [daltroy]}
+fatti:
+  - {testo: "La tradizione attribuisce l’espansione a Pachacuti, dal 1438. Le datazioni al radiocarbonio la fanno cominciare prima.", fonti: [betanzos, burger]}
+  - {testo: "Le famiglie dovevano turni di lavoro nei campi, nelle miniere, nelle strade e in guerra. Lo Stato immagazzinava cibo e tessuti.", fonti: [cieza, daltroy]}
+  - {testo: "Comunità intere furono trasferite lontano, come coloni fedeli o come punizione. In alcune zone riguardò fino a un terzo della popolazione, secondo stime moderne.", fonti: [cieza, daltroy]}
+  - {testo: "A Yahuarcocha, il lago di sangue, Huayna Capac fece uccidere i vinti caranqui. Le cronache parlano di migliaia.", fonti: [cieza]}
+  - {testo: "Nel 1999 sul Llullaillaco furono trovati i corpi congelati di tre bambini sacrificati. Avevano ricevuto coca e alcol per mesi.", fonti: [llullaillaco, wilson]}
+potere:
+  rapporto: "Uno Stato con eserciti, strade e granai contro signorie isolate. Resa premiata, resistenza punita."
+  giustificazione: "I figli del Sole portavano ordine a popoli selvaggi."
+  riscontro: "Quei popoli avevano già città, canali e dèi propri. I granai sfamarono davvero molti, e servirono anche a nutrire gli eserciti."
+  fonti: [garcilaso, cieza, daltroy]
+bilancio:
+  vantaggio: "La nobiltà di Cusco e i capi locali fedeli. In parte le comunità protette dalle carestie."
+  danno: "Popoli ribelli massacrati o deportati, donne e servitori presi per sempre dallo Stato, i bambini offerti."
+  prevale: "Gli inca fino al 1532. Poi gli spagnoli, molto peggiori per numero di morti e distruzione."
+  fonti: [cieza, guaman, covey]
+prospettive:
+  - parte: Sovrani inca
+    ruolo: vincitore
+    sintesi: Abbiamo dato leggi, mais e lana a chi viveva come le fiere.
+    racconto: "Offrivano doni e matrimoni prima dell’attacco. Portavano a Cusco gli idoli dei vinti, onorati e in ostaggio. Garcilaso, figlio di una principessa inca, ne scrisse il ritratto più dolce."
+    voce: diretta
+    motivi:
+      obiettivi: "Terre per la propria discendenza, gloria, ordine."
+      timori: "Rivolte e fratelli rivali."
+      convinzioni: "Il Sole è nostro padre."
+    lente: "Racconti raccolti dopo la conquista spagnola, spesso da famiglie nobili di Cusco."
+    fonti: [betanzos, garcilaso]
+  - parte: Popoli sottomessi
+    ruolo: vittima
+    sintesi: Ci tolsero la terra degli avi e ci chiamarono coloni.
+    racconto: "Cañari, chachapoya, huanca e altri si ribellarono più volte. Interrogati dagli spagnoli, molti anziani raccontarono come i loro padri erano stati vinti. Quando arrivò Pizarro gli diedero uomini e viveri."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare ai propri campi e ai propri capi."
+      timori: "Rappresaglie, un altro trasferimento."
+      convinzioni: "Le montagne e gli antenati sono qui."
+    lente: "Il viceré Toledo raccolse quelle voci per dimostrare che gli inca erano tiranni e che la Spagna aveva diritto al Perù."
+    fonti: [toledo, cieza, covey]
+  - parte: Contadini delle comunità andine
+    ruolo: terzo
+    sintesi: Oggi lavoro per te, domani tu per me.
+    racconto: "Lo Stato usò questa regola antica tra vicini, l’ayni, a proprio vantaggio. Offriva birra di mais e feste in cambio dei turni. Dopo la conquista molti ricordarono quel tempo come migliore del successivo."
+    voce: altrui
+    motivi:
+      obiettivi: "Tenere i campi e l’aiuto reciproco."
+      timori: "Gelo, siccità, turni lontani."
+      convinzioni: "La terra è una madre che va nutrita."
+    fonti: [guaman, daltroy]
+  - parte: Bambini e donne scelte
+    ruolo: vittima
+    sintesi: Per tutti un onore, per noi non sappiamo.
+    racconto: "Le famiglie dovevano mostrarsi liete, scrive un cronista. Le acllakuna tessevano e servivano per lo Stato, o erano date in moglie. La ragazza del Llullaillaco aveva circa tredici anni."
+    voce: altrui
+    motivi:
+      obiettivi: "Nessuno li chiese."
+      timori: "Il freddo, la solitudine. Le analisi mostrano dosi crescenti di coca verso la fine."
+      convinzioni: "Per la comunità diventavano divini."
+    fonti: [wilson, llullaillaco, cobo]
+intreccio: "Ogni nuovo Inca ereditava il titolo ma non le terre del padre, che restavano alla sua mummia e al suo gruppo. Doveva conquistarne altre. L’abbondanza dei granai e la paura delle deportazioni tennero insieme l’impero, finché due fratelli se lo contesero."
+vociMancanti: "I quipu, corde annodate, conservavano conti e forse storie. Pochi si sanno leggere. Quasi tutto passa dallo spagnolo, dopo il 1532."
+valutazione:
+  consenso:
+    - {testo: "L’impero fu creato con diplomazia, conquista e trasferimenti di massa.", fonti: [daltroy, covey, cieza]}
+  contesi:
+    - {testo: "Quando iniziò l’espansione. Date di laboratorio la anticipano di alcuni decenni.", fonti: [burger, daltroy]}
+    - {testo: "Quanti fossero gli abitanti, da 6 a 14 milioni.", fonti: [daltroy]}
+  miti:
+    - {mito: "Fu uno Stato socialista dove nessuno era povero.", realta: "I granai aiutavano anche il popolo, ma la società era rigidamente divisa e il lavoro obbligatorio.", fonti: [daltroy]}
+    - {mito: "Pizarro vinse con 168 uomini.", realta: "Vinse con decine di migliaia di alleati andini, dopo una guerra civile e forse un’epidemia.", fonti: [covey]}
+certezza: {livello: medio, motivazione: "Strade, siti e corpi sono prove dirette. Storia politica e motivi vengono da testi coloniali con interessi opposti."}
+conseguenze:
+  breve:
+    - {testo: "Tra il 1529 e il 1532 Atahualpa sconfigge il fratello Huáscar, con stragi della sua famiglia.", fonti: [betanzos, covey]}
+  lungo:
+    - {testo: "La Spagna riusa i turni di lavoro inca nella mita delle miniere, svuotandoli di ogni reciprocità.", fonti: [covey, guaman]}
+    - {testo: "Il ricordo dell’Inca guida rivolte andine fino al Settecento.", fonti: [covey]}
+lettura:
+  testo:
+    - "Che gli spagnoli abbiano fatto di peggio non rende gli inca innocenti. Che gli inca avessero conquistato altri non dava alla Spagna alcun titolo. Toledo cercò di usare la prima verità per nascondere la seconda."
+    - "Le stesse strade portavano mais agli affamati, soldati ai ribelli e bambini alle montagne. Chi le percorse in catene o in festa ha diritto allo stesso posto nel racconto."
+  fonti: [toledo, cieza, guaman, daltroy]
+collegati:
+  - {id: caral, nota: "Le prime città delle Ande."}
+  - {id: tenochtitlan, nota: "Un altro impero abbattuto con l’aiuto dei popoli sottomessi."}
+  - {id: assiri, nota: "Un’altra potenza che governò con le deportazioni."}
+fonti:
+  - {id: cieza, tipo: primaria, citazione: "Pedro de Cieza de León, Crónica del Perú, 1553", nota: "Spagnolo, raccolse testimonianze andine."}
+  - {id: betanzos, tipo: primaria, citazione: "Juan de Betanzos, Suma y narración de los Incas, 1551", nota: "Marito di una nobile inca, voce della famiglia di Atahualpa."}
+  - {id: garcilaso, tipo: primaria, citazione: "Garcilaso de la Vega el Inca, Commentari reali degli Incas, 1609", nota: "Di madre inca, idealizza."}
+  - {id: guaman, tipo: primaria, citazione: "Felipe Guaman Poma de Ayala, Nueva corónica y buen gobierno, circa 1615", nota: "Autore andino non inca, denuncia gli spagnoli."}
+  - {id: toledo, tipo: primaria, citazione: "Informaciones del viceré Francisco de Toledo, 1570-1572", nota: "Testimonianze andine raccolte per uno scopo politico."}
+  - {id: cobo, tipo: primaria, citazione: "Bernabé Cobo, Historia del Nuevo Mundo, 1653", nota: "Gesuita."}
+  - {id: llullaillaco, tipo: primaria, citazione: "Sepolture del Llullaillaco, scoperte nel 1999, Museo de Arqueología de Alta Montaña, Salta"}
+  - {id: wilson, tipo: secondaria, citazione: "A. S. Wilson et al., «Archaeological, radiological, and biological evidence offer insight into Inca child sacrifice», PNAS 110, 2013"}
+  - {id: burger, tipo: secondaria, citazione: "R. L. Burger et al., «New AMS dates for Machu Picchu», Antiquity 95, 2021"}
+  - {id: daltroy, tipo: secondaria, citazione: "T. N. D’Altroy, The Incas, 2ª ed. 2014"}
+  - {id: covey, tipo: secondaria, citazione: "R. A. Covey, Inca Apocalypse, 2020"}

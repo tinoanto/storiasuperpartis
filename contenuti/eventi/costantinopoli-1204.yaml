@@ -1,0 +1,112 @@
+id: costantinopoli-1204
+titolo: Il saccheggio di Costantinopoli
+inizio: 1202
+fine: 1204
+dataTesto: 1202 - aprile 1204
+periodoLocale: quarta crociata; impero bizantino
+luoghi:
+  - {nome: Costantinopoli (Istanbul), lat: 41.01, lon: 28.97}
+  - {nome: Venezia, lat: 45.44, lon: 12.33}
+  - {nome: Zara (Zadar), lat: 44.12, lon: 15.23}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, religioni, economia]
+inBreve: "Una crociata partita per l’Egitto finisce per assalire la più grande città cristiana del mondo. Pesano un debito con Venezia, le promesse di un principe bizantino e decenni di rancori. Per tre giorni si uccide, si stupra e si ruba anche nelle chiese. I cavalli di bronzo sono ancora a Venezia."
+antefatti:
+  - {quando: "1054", testo: "Roma e Costantinopoli litigano su autorità e riti.", fonti: [angold], evento: scisma-1054}
+  - {quando: "1082-1171", testo: "Venezia ottiene enormi privilegi commerciali nell’impero. Nel 1171 l’imperatore fa arrestare i veneziani e ne confisca i beni.", fonti: [coniata, angold]}
+  - {quando: "1182-1185", testo: "A Costantinopoli una folla massacra i latini della città, migliaia di persone. Tre anni dopo i Normanni di Sicilia saccheggiano Tessalonica.", fonti: [eustazio, tiro]}
+fatti:
+  - {testo: "I crociati avevano ordinato a Venezia navi per 33.500 uomini. Ne arrivò circa un terzo, e non bastò il denaro.", fonti: [villehardouin]}
+  - {testo: "Per rinviare il debito presero Zara, città cristiana, nel novembre 1202. Papa Innocenzo III lo aveva proibito e li scomunicò.", fonti: [villehardouin, innocenzo]}
+  - {testo: "Il principe Alessio promise 200.000 marchi e l’obbedienza a Roma se lo avessero messo sul trono. Lo ottenne, non riuscì a pagare e fu ucciso.", fonti: [villehardouin, coniata]}
+  - {testo: "Il 12-13 aprile 1204 la città fu presa. Seguirono tre giorni di uccisioni, stupri e saccheggio di case, chiese e tombe.", fonti: [coniata, clari]}
+potere:
+  rapporto: "Un esercito piccolo ma deciso contro una città immensa, divisa e governata male."
+  giustificazione: "I greci erano traditori, assassini del loro signore e disobbedienti a Roma."
+  riscontro: "I crociati avevano fatto un patto con un pretendente senza chiedere nulla agli abitanti. Prima dell’assalto si erano già accordati su come dividere l’impero."
+  fonti: [clari, villehardouin, patto]
+bilancio:
+  vantaggio: "Venezia, con isole, porti e tesori. I baroni che ebbero un impero latino."
+  danno: "Gli abitanti di Costantinopoli e di Zara. L’impero bizantino, che non tornò più quello di prima."
+  prevale: "I Latini, fino al 1261."
+  fonti: [patto, coniata, angold]
+prospettive:
+  - parte: Capi crociati
+    ruolo: responsabile
+    sintesi: Meglio qui che disperdersi senza aver fatto nulla.
+    racconto: "Villehardouin, uno di loro, presenta ogni scelta come necessaria e chiama traditori quelli che lasciarono l’esercito. Tra questi c’era chi non voleva combattere contro cristiani."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere unito l’esercito, pagare i debiti, poi proseguire. E ricchezza."
+      timori: "La vergogna di tornare a mani vuote."
+      convinzioni: "I vescovi dissero loro che la guerra era giusta."
+    fonti: [villehardouin, clari]
+  - parte: Venezia e il doge Dandolo
+    ruolo: responsabile
+    sintesi: Abbiamo costruito la flotta, qualcuno deve pagarla.
+    racconto: "La città aveva fermato i propri commerci per un anno. Dandolo, vecchissimo e cieco, prese la croce e guidò l’assalto. Che avesse voluto fin dall’inizio Costantinopoli non è dimostrato."
+    voce: altrui
+    motivi:
+      obiettivi: "Recuperare il denaro, basi e privilegi sicuri."
+      timori: "La rovina finanziaria, e i rivali genovesi e pisani."
+      convinzioni: "L’onore e l’utile della città coincidono."
+    fonti: [villehardouin, patto, phillips]
+  - parte: Abitanti di Costantinopoli
+    ruolo: vittima
+    sintesi: Persino i saraceni sono più umani.
+    racconto: "Niceta Coniata, alto funzionario, fuggì con la famiglia tra i soldati. Racconta di una donna messa sul seggio del patriarca a cantare, e delle statue antiche fuse per farne monete. Critica con forza anche gli imperatori greci."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare figlie, case, reliquie."
+      timori: "Stupro e strage."
+      convinzioni: "Dio punisce i peccati dei nostri capi."
+    fonti: [coniata]
+  - parte: Papa Innocenzo III
+    ruolo: terzo
+    sintesi: Vi odieranno come cani, e avranno ragione.
+    racconto: "Così scrisse, in sostanza, quando seppe delle violenze. Prima, però, aveva accolto la notizia della conquista come un’opera di Dio. Accettò poi un patriarca latino."
+    voce: diretta
+    motivi:
+      obiettivi: "Gerusalemme, e l’unione delle Chiese sotto Roma."
+      timori: "Di aver perso i greci per sempre."
+      convinzioni: "Il fine era santo, i mezzi no."
+    fonti: [innocenzo]
+intreccio: "Ogni passo sembrava rimediare al precedente: Zara per il debito, Alessio per il denaro, l’assalto per la promessa non mantenuta. Rancori antichi resero facile chiamare nemico un altro cristiano. A ogni passo qualcuno poté fermarsi, e alcuni lo fecero."
+vociMancanti: "I poveri della città, che secondo Coniata si rallegrarono in parte della rovina dei ricchi. Gli abitanti di Zara. Le donne violentate, di cui altri scrissero."
+valutazione:
+  consenso:
+    - {testo: "La deviazione nacque da debiti, promesse e scelte successive più che da un unico piano.", fonti: [phillips, angold]}
+  contesi:
+    - {testo: "Quanto Venezia abbia spinto intenzionalmente verso Costantinopoli.", fonti: [phillips, angold]}
+    - {testo: "Il numero dei morti. Una fonte latina parla di 2.000, ed è incerta.", fonti: [phillips]}
+  miti:
+    - {mito: "Fu tutto un complotto del doge.", realta: "Non ci sono prove di un piano iniziale. Venezia seppe però trarne il massimo.", fonti: [phillips, patto]}
+    - {mito: "Le crociate opposero cristiani e musulmani.", realta: "Questa colpì solo cristiani.", fonti: [villehardouin, coniata]}
+certezza: {livello: alto, motivazione: "Ci sono testimoni di entrambe le parti e documenti. Restano dubbi sulle intenzioni."}
+conseguenze:
+  breve:
+    - {testo: "Nasce un impero latino, mentre a Nicea e altrove resistono Stati greci.", fonti: [angold]}
+  lungo:
+    - {testo: "La separazione tra cattolici e ortodossi diventa odio popolare.", fonti: [angold]}
+    - {testo: "Bisanzio torna nel 1261, impoverita. Nel 1453 cade davanti agli Ottomani.", fonti: [angold]}
+    - {testo: "Nel 2001 Giovanni Paolo II chiede perdono per il saccheggio.", fonti: [perdono]}
+lettura:
+  testo:
+    - "Il massacro dei latini nel 1182 spiega una parte dell’odio. Non dà alcun diritto su chi, ventidue anni dopo, viveva in quella città."
+    - "Nessuno era partito per saccheggiare Costantinopoli. È la parte più istruttiva: con un debito, una promessa e un vescovo pronto ad assolvere, uomini convinti di servire Dio arrivarono fin lì un passo alla volta."
+  fonti: [villehardouin, coniata, eustazio, phillips]
+collegati:
+  - {id: scisma-1054, nota: "La lite che questa violenza rese profonda."}
+  - {id: gerusalemme-1099, nota: "La prima crociata, un secolo prima."}
+  - {id: catari, nota: "Pochi anni dopo, una crociata contro altri cristiani."}
+fonti:
+  - {id: villehardouin, tipo: primaria, citazione: "Goffredo di Villehardouin, La conquista di Costantinopoli, circa 1209", nota: "Capo crociato, si difende."}
+  - {id: clari, tipo: primaria, citazione: "Roberto di Clari, La conquista di Costantinopoli, circa 1216", nota: "Cavaliere povero, critico verso i ricchi."}
+  - {id: coniata, tipo: primaria, citazione: "Niceta Coniata, Storia, circa 1207-1215", nota: "Testimone greco."}
+  - {id: innocenzo, tipo: primaria, citazione: "Innocenzo III, Lettere, registri VI-VIII, 1203-1205"}
+  - {id: patto, tipo: primaria, citazione: "Patto di marzo tra Venezia e i crociati, 1204"}
+  - {id: eustazio, tipo: primaria, citazione: "Eustazio di Tessalonica, La presa di Tessalonica, 1186", nota: "Vescovo greco. Condanna anche la strage dei latini."}
+  - {id: tiro, tipo: primaria, citazione: "Guglielmo di Tiro, Cronaca XXII, 1184", nota: "Voce latina."}
+  - {id: perdono, tipo: primaria, citazione: "Giovanni Paolo II, discorso all’arcivescovo Christodoulos, Atene, 4 maggio 2001"}
+  - {id: phillips, tipo: secondaria, citazione: "J. Phillips, The Fourth Crusade and the Sack of Constantinople, 2004"}
+  - {id: angold, tipo: secondaria, citazione: "M. Angold, The Fourth Crusade: Event and Context, 2003"}

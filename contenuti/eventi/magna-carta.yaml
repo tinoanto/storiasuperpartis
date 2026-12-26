@@ -1,0 +1,113 @@
+id: magna-carta
+titolo: La Magna Carta
+inizio: 1215
+fine: 1225
+dataTesto: giugno 1215; versione definitiva 1225
+periodoLocale: Inghilterra dei Plantageneti
+luoghi:
+  - {nome: Runnymede, lat: 51.44, lon: -0.56}
+  - {nome: Londra, lat: 51.51, lon: -0.13}
+  - {nome: Roma, lat: 41.9, lon: 12.5}
+aree: [europa]
+temi: [diritti]
+inBreve: "Baroni in armi costringono un re odiato a promettere che non imprigionerà un uomo libero senza legge. Dura dieci settimane, poi il papa l’annulla. Metà degli inglesi, i servi, resta quasi fuori dalle promesse. Eppure quella frase diventerà uno strumento per chi, allora, nessuno aveva pensato di includere."
+antefatti:
+  - {quando: "1066", testo: "I Normanni conquistano l’Inghilterra. Terre e potere passano a poche famiglie legate al re.", fonti: [carpenter]}
+  - {quando: "1199-1214", testo: "Re Giovanni perde la Normandia, litiga con il papa e tassa senza misura per riprendersela. Tiene in ostaggio figli di nobili e lascia morire di fame Matilda de Briouze e suo figlio.", fonti: [wendover, holt]}
+fatti:
+  - {testo: "Nel maggio 1215 i baroni ribelli presero Londra. A metà giugno, a Runnymede, Giovanni mise il sigillo sul testo.", fonti: [carta, holt]}
+  - {testo: "La clausola 39 dice che nessun uomo libero sarà arrestato o spogliato dei beni se non per giudizio legale dei suoi pari o per la legge del paese.", fonti: [carta]}
+  - {testo: "Le clausole 10 e 11 limitavano i debiti verso gli ebrei. La 54 permetteva di arrestare qualcuno per l’accusa di una donna solo se riguardava la morte del marito.", fonti: [carta]}
+  - {testo: "In agosto Innocenzo III dichiarò la carta vergognosa, illegale e ingiusta. Tornò la guerra civile.", fonti: [bolla]}
+  - {testo: "Fu ripubblicata ridotta nel 1216, 1217 e 1225. Una Carta della foresta restituì a molti l’uso dei boschi.", fonti: [foresta, carpenter]}
+potere:
+  rapporto: "Un re contro i suoi uomini più ricchi. I contadini servi stavano sotto entrambi."
+  giustificazione: "I baroni parlavano di antiche libertà e di tutto il regno. Il re di patto estorto con la forza."
+  riscontro: "Era estorto, ed era meritato. Molte clausole proteggevano interessi di famiglie nobili, alcune anche mercanti e contadini."
+  fonti: [carta, bolla, holt]
+bilancio:
+  vantaggio: "Baroni, Chiesa, città, uomini liberi. Molto più tardi, un numero crescente di persone."
+  danno: "Gli ebrei, additati nel testo e sempre più tassati fino all’espulsione del 1290. I villaggi devastati dalla guerra."
+  prevale: "Nell’immediato nessuno. La carta, dopo la morte del re nel 1216."
+  fonti: [carta, carpenter]
+prospettive:
+  - parte: Baroni ribelli
+    ruolo: protagonista
+    sintesi: Anche il re sta sotto la legge.
+    racconto: "Si chiamarono esercito di Dio e della santa Chiesa. Molti avevano debiti con la corona o parenti uccisi. Prevedevano 25 di loro con il diritto di fare guerra al re inadempiente."
+    voce: diretta
+    motivi:
+      obiettivi: "Fermare tasse e confische arbitrarie, riavere castelli e ostaggi."
+      timori: "La vendetta di Giovanni."
+      convinzioni: "Un re governa con il consiglio dei suoi grandi."
+    fonti: [carta, articoli]
+  - parte: Re Giovanni
+    ruolo: sconfitto
+    sintesi: Mi avete dato venticinque sovrani.
+    racconto: "La frase è di un cronista ostile. Amministratore instancabile, viaggiava e giudicava di persona. Mandò subito a chiedere aiuto al papa, suo signore feudale dal 1213."
+    voce: altrui
+    motivi:
+      obiettivi: "Riavere la Normandia e l’autorità dei padri."
+      timori: "Tradimento ovunque."
+      convinzioni: "Il re risponde a Dio."
+    lente: "I monaci che ne scrissero lo detestavano."
+    fonti: [paris, bolla]
+  - parte: Contadini non liberi
+    ruolo: terzo
+    sintesi: La libertà di chi ci possiede.
+    racconto: "Erano forse metà della popolazione. La carta tutela i loro attrezzi dalle multe del re, non dal padrone. Vi fecero comunque appello: nel 1381 e dopo, comunità rurali citarono carte antiche contro i signori."
+    voce: altrui
+    motivi:
+      obiettivi: "Meno servizi, accesso a boschi e tribunali del re."
+      timori: "Signore, sceriffo e fame."
+      convinzioni: "La parola libertà vale anche per noi."
+    fonti: [carta, carpenter]
+  - parte: Ebrei d’Inghilterra
+    ruolo: vittima
+    sintesi: Il re ci prende il denaro, i baroni ce ne danno la colpa.
+    racconto: "Considerati proprietà della corona, potevano far poco altro che prestare denaro, e i crediti finivano spesso al re. Nel 1210 Giovanni li aveva imprigionati e torturati per averne. Nel maggio 1215 i ribelli saccheggiarono le loro case a Londra."
+    voce: altrui
+    motivi:
+      obiettivi: "Vivere e lavorare protetti."
+      timori: "Tasse rovinose, folle, espulsione."
+      convinzioni: "La legge del re era insieme rifugio e catena."
+    fonti: [coggeshall, carta, carpenter]
+intreccio: "Una guerra persa in Francia rese insopportabile un re già temuto. I baroni scrissero in termini generali per avere alleati. Così difesero i propri interessi con parole più larghe dei propri interessi."
+vociMancanti: "Non sappiamo che cosa ne pensassero i servi o le donne. Gallesi e scozzesi compaiono in poche clausole, ed erano parti in guerra."
+valutazione:
+  consenso:
+    - {testo: "Nacque come trattato di pace tra re e baroni, non come dichiarazione dei diritti di tutti.", fonti: [holt, carpenter]}
+    - {testo: "Affermò che anche il sovrano è vincolato dalla legge.", fonti: [holt, carpenter]}
+  contesi:
+    - {testo: "Quanto i baroni pensassero davvero al regno intero.", fonti: [holt, carpenter]}
+  miti:
+    - {mito: "È la nascita della democrazia.", realta: "Non prevede elezioni né uguaglianza. Quel significato le fu dato soprattutto dal Seicento.", fonti: [holt, linebaugh]}
+    - {mito: "Fu un caso unico.", realta: "Concessioni simili esistono nella stessa epoca in León, Ungheria e altrove.", fonti: [holt]}
+certezza: {livello: alto, motivazione: "Il testo si conserva in quattro copie originali del 1215. Si discutono le intenzioni."}
+conseguenze:
+  breve:
+    - {testo: "Dal 1225 la carta è confermata molte volte in cambio di tasse, e favorisce le prime riunioni del parlamento.", fonti: [carpenter]}
+  lungo:
+    - {testo: "Nel Seicento giuristi inglesi la usano contro i re Stuart, poi i coloni americani contro Londra.", fonti: [holt, linebaugh]}
+    - {testo: "Nel 1948 Eleanor Roosevelt chiama la Dichiarazione universale una Magna Carta per tutta l’umanità. Nel 1964 la cita Mandela al suo processo.", fonti: [roosevelt, linebaugh]}
+lettura:
+  testo:
+    - "Chi la scrisse pensava a sé. Lasciò però una frase aperta, uomo libero, e per ottocento anni altri hanno chiesto di entrarci."
+    - "Anche l’impero britannico la celebrava, mentre incarcerava senza processo nelle colonie. Una legge vale per ciò che promette e per il coraggio di chi pretende che sia applicata anche a sé."
+  fonti: [carta, holt, linebaugh]
+collegati:
+  - {id: hammurabi, nota: "Leggi scritte da un re, non contro un re."}
+  - {id: atene, nota: "Un’altra libertà che escludeva molti."}
+  - {id: dichiarazione-1948, nota: "Il principio esteso a tutti."}
+fonti:
+  - {id: carta, tipo: primaria, citazione: "Magna Carta, 15 giugno 1215, in particolare clausole 10, 11, 20, 39, 40, 54, 61"}
+  - {id: articoli, tipo: primaria, citazione: "Articoli dei baroni, giugno 1215"}
+  - {id: bolla, tipo: primaria, citazione: "Innocenzo III, bolla Etsi carissimus, 24 agosto 1215"}
+  - {id: foresta, tipo: primaria, citazione: "Carta della foresta, 6 novembre 1217"}
+  - {id: wendover, tipo: primaria, citazione: "Ruggero di Wendover, Flores historiarum, circa 1235", nota: "Monaco ostile a Giovanni, spesso fantasioso."}
+  - {id: paris, tipo: primaria, citazione: "Matteo Paris, Chronica maiora, circa 1250", nota: "Ostile al re."}
+  - {id: coggeshall, tipo: primaria, citazione: "Ralph di Coggeshall, Chronicon Anglicanum, circa 1220", nota: "Contemporaneo."}
+  - {id: roosevelt, tipo: primaria, citazione: "Eleanor Roosevelt, discorso all’Assemblea generale dell’ONU, 9 dicembre 1948"}
+  - {id: holt, tipo: secondaria, citazione: "J. C. Holt, Magna Carta, 3ª ed. 2015"}
+  - {id: carpenter, tipo: secondaria, citazione: "D. Carpenter, Magna Carta, 2015"}
+  - {id: linebaugh, tipo: secondaria, citazione: "P. Linebaugh, The Magna Carta Manifesto, 2008"}

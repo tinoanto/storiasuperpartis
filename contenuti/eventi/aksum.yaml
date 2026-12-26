@@ -106,6 +106,7 @@ collegati:
   - {id: egira, nota: "I primi musulmani e il rifugio in Abissinia."}
   - {id: nicea, nota: "Il cristianesimo dell’impero romano nello stesso secolo di Ezana."}
   - {id: adua, nota: "L’Etiopia che sconfisse l’Italia."}
+  - {id: lalibela, nota: "Il cristianesimo etiope dopo Aksum."}
 fonti:
   - {id: periplo, tipo: primaria, citazione: "Periplo del mare Eritreo, 4-6, I secolo", nota: "Guida di un mercante greco d’Egitto."}
   - {id: ezana, tipo: primaria, citazione: "Iscrizioni di Ezana, Aksum, IV secolo", nota: "Voce diretta del re."}

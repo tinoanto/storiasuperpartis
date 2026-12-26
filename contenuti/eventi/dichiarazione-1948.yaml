@@ -90,6 +90,7 @@ collegati:
   - {id: shoah, nota: "L’orrore da cui nacque l’urgenza di scriverla."}
   - {id: palestina-1948, nota: "Gli stessi mesi, la stessa ONU."}
   - {id: apartheid, nota: "Uno degli Stati che si astennero, e il perché."}
+  - {id: magna-carta, nota: "La carta medievale a cui fu paragonata."}
 fonti:
   - {id: testo, tipo: primaria, citazione: "Dichiarazione universale dei diritti umani, risoluzione 217 A (III), 10 dicembre 1948"}
   - {id: voto, tipo: primaria, citazione: "Assemblea generale dell’ONU, verbali e voto della terza sessione, dicembre 1948"}

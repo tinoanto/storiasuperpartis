@@ -73,23 +73,23 @@
     - polinesia
     - stampa
     - cahokia
-    - {quando: "1054", titolo: "Lo scisma tra Roma e Costantinopoli"}
+    - scisma-1054
     - gerusalemme-1099
-    - {quando: "circa 1100-1450", titolo: "Grande Zimbabwe"}
-    - {quando: "1181-1220", titolo: "Le chiese scavate di Lalibela"}
-    - {quando: "1192", titolo: "Il Giappone dei samurai"}
-    - {quando: "1204", titolo: "Il saccheggio di Costantinopoli"}
-    - {quando: "1206-1227", titolo: "Gengis Khan"}
-    - {quando: "1209-1229", titolo: "La crociata contro i catari"}
-    - {quando: "1215", titolo: "La Magna Carta"}
-    - {quando: "1235", titolo: "Sundiata e la fondazione del Mali"}
+    - grande-zimbabwe
+    - lalibela
+    - samurai
+    - costantinopoli-1204
+    - gengis-khan
+    - catari
+    - magna-carta
+    - sundiata
     - baghdad-1258
     - mansa-musa
-    - {quando: "1337-1453", titolo: "La guerra dei Cent’anni"}
+    - cento-anni
     - peste-nera
-    - {quando: "1370-1405", titolo: "Le conquiste di Tamerlano"}
+    - tamerlano
     - zheng-he
-    - {quando: "1438-1532", titolo: "L’impero inca e i popoli sottomessi"}
+    - inca
     - {quando: "1453", titolo: "La presa di Costantinopoli"}
     - {quando: "1492", titolo: "La fine di Granada e l’espulsione degli ebrei"}
     - {quando: "1492", titolo: "Colombo e la distruzione dei taino"}

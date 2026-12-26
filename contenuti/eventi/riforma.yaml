@@ -94,6 +94,8 @@ collegati:
   - {id: stampa, nota: "Senza la stampa la protesta sarebbe forse rimasta locale."}
   - {id: nicea, nota: "Un altro momento in cui un imperatore volle l’unità della fede."}
   - {id: galileo, nota: "Lo scontro con i protestanti rese Roma più rigida sull’interpretazione della Bibbia."}
+  - {id: scisma-1054, nota: "La divisione precedente tra cristiani."}
+  - {id: catari, nota: "I dissidenti repressi tre secoli prima."}
 fonti:
   - {id: tesi, tipo: primaria, citazione: "M. Lutero, 95 tesi e lettera ad Alberto di Magonza, 31 ottobre 1517"}
   - {id: contadini, tipo: primaria, citazione: "M. Lutero, Contro le bande brigantesche e assassine dei contadini, 1525", nota: "Lutero prende posizione contro i contadini."}

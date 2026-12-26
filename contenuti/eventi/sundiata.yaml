@@ -1,0 +1,109 @@
+id: sundiata
+titolo: Sundiata e la fondazione del Mali
+inizio: 1235
+fine: 1255
+dataTesto: circa 1235-1255
+periodoLocale: Manden, impero del Mali
+luoghi:
+  - {nome: Kirina (Mali), lat: 12.3, lon: -8.3}
+  - {nome: Kangaba (Mali), lat: 11.93, lon: -8.42}
+  - {nome: Kumbi Saleh (Mauritania), lat: 15.77, lon: -7.97}
+aree: [africa-subsahariana]
+temi: [guerre, diritti]
+inBreve: "Un principe che da bambino non camminava torna dall’esilio, riunisce i clan e sconfigge un re fabbro e stregone. Così lo cantano da secoli i griot dell’Africa occidentale. Ne nasce uno degli Stati più ricchi del medioevo. Una carta di diritti che gli si attribuisce è oggi al centro di una discussione accesa."
+antefatti:
+  - {quando: "fino all’XI-XII secolo", testo: "L’impero del Ghana, o Wagadu, controlla l’oro verso il Sahara e poi si indebolisce.", fonti: [gomez, khaldun]}
+  - {quando: "circa 1200-1235", testo: "Il regno soso di Sumanguru Kanté domina i vicini, tra cui i clan del Manden.", fonti: [khaldun, epopea]}
+fatti:
+  - {testo: "Ibn Khaldun, un secolo e mezzo dopo, scrive che Mari Jata sconfisse i soso e fondò la potenza del Mali. È la conferma scritta più importante.", fonti: [khaldun]}
+  - {testo: "La battaglia di Kirina è collocata intorno al 1235. La data è un calcolo moderno.", fonti: [canos, gomez]}
+  - {testo: "La tradizione orale racconta un’assemblea a Kurukan Fuga, dove furono fissati ruoli dei clan e regole comuni.", fonti: [epopea, carta]}
+  - {testo: "Il Mali controllò zone aurifere e città carovaniere. Vi si praticavano schiavitù e vendita di prigionieri.", fonti: [battuta, gomez]}
+potere:
+  rapporto: "Un’alleanza di clan contro un regno dominante, che divenne poi dominante a sua volta."
+  giustificazione: "Liberare il Manden da un tiranno."
+  riscontro: "Le guerre continuarono oltre la liberazione, contro popoli che non avevano oppresso nessuno, fino all’Atlantico."
+  fonti: [epopea, gomez]
+bilancio:
+  vantaggio: "Il clan dei Keita, i clan alleati, i mercanti."
+  danno: "I soso e gli altri popoli sottomessi, i prigionieri ridotti in schiavitù."
+  prevale: "Il Mali, per circa due secoli."
+  fonti: [khaldun, gomez]
+prospettive:
+  - parte: Sundiata e i clan del Manden
+    ruolo: vincitore
+    sintesi: Il leone si alza e cammina.
+    racconto: "Il bambino deriso si solleva piegando una sbarra di ferro. Esule con la madre Sogolon, torna quando il suo popolo lo chiama. La sorella scopre il segreto del nemico e rende possibile la vittoria."
+    voce: diretta
+    motivi:
+      obiettivi: "Liberare la terra, compiere un destino."
+      timori: "Umiliazione e magia di Sumanguru."
+      convinzioni: "Il potere richiede forza sacra e patti tra clan."
+    lente: "Versioni raccolte nel Novecento, spesso presso famiglie legate ai vincitori."
+    fonti: [epopea]
+  - parte: Sumanguru e i soso
+    ruolo: sconfitto
+    sintesi: Anch’io volevo un regno senza mercanti di uomini.
+    racconto: "L’epopea lo dipinge come un mostro. Un griot, Wa Kamissoko, racconta invece che voleva fermare la vendita di schiavi e che i nobili del Manden gli risero in faccia, perché era un fabbro. Tradizioni di fabbri lo onorano come antenato."
+    voce: altrui
+    motivi:
+      obiettivi: "Ordine e dominio nella regione."
+      timori: "Le alleanze dei nobili."
+      convinzioni: "Il ferro e i suoi segreti danno diritto a comandare."
+    lente: "Anche questa versione è moderna, e non verificabile."
+    fonti: [kamissoko]
+  - parte: Griot
+    ruolo: osservatore
+    sintesi: Noi siamo i sacchi delle parole.
+    racconto: "Custodi di memoria per professione, adattano il racconto a chi ascolta. Ogni famiglia ha la propria versione. Ogni sette anni a Kangaba se ne recita una in segreto."
+    voce: diretta
+    interessi: "Conservare la storia, e anche il prestigio delle famiglie che li ospitano."
+    fonti: [epopea, jansen]
+  - parte: Popoli sottomessi e schiavi
+    ruolo: vittima
+    sintesi: Nell’epopea siamo il bottino.
+    racconto: "Il canto parla di villaggi distrutti e di clan ridotti a servizio. Ibn Battuta, un secolo dopo, vide molti schiavi a corte e donne schiave costrette a presentarsi nude."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare terre e libertà."
+      timori: "La razzia."
+      convinzioni: "Quasi mai registrate."
+    fonti: [battuta, epopea, gomez]
+intreccio: "Con il declino del Ghana si aprì una lotta per l’oro. Clan rivali ebbero bisogno di regole per stare insieme, e di un eroe che le garantisse. La parola dei griot tenne insieme lo Stato quanto la cavalleria."
+vociMancanti: "Nessun documento scritto del Mali del Duecento. Mancano la voce dei soso e quella dei minatori d’oro, che secondo gli autori arabi tenevano segreto il loro paese."
+valutazione:
+  consenso:
+    - {testo: "Un fondatore di nome Mari Jata, o Sundiata, esistette e guidò l’ascesa del Mali.", fonti: [khaldun, gomez, canos]}
+  contesi:
+    - {testo: "Se la Carta di Kurukan Fuga risalga al Duecento. Il testo noto fu composto da griot e studiosi nel 1998. Molti storici lo ritengono una rielaborazione moderna.", fonti: [carta, canos, jansen]}
+    - {testo: "Se il giuramento dei cacciatori contro la schiavitù sia davvero antico.", fonti: [cisse, jansen]}
+  miti:
+    - {mito: "Il Mali abolì la schiavitù nel 1222.", realta: "Testi scritti e tradizioni mostrano che la schiavitù continuò. L’ideale contenuto in quei testi resta importante, ma la data non è provata.", fonti: [battuta, gomez, canos]}
+    - {mito: "Senza scrittura non c’è storia.", realta: "La tradizione orale conserva fatti confermati da Ibn Khaldun, e va letta con metodo come ogni fonte.", fonti: [khaldun, jansen]}
+certezza: {livello: medio, motivazione: "L’ascesa del Mali è sicura. Date, battaglia e assemblea si basano su tradizioni messe per iscritto molto più tardi."}
+conseguenze:
+  breve:
+    - {testo: "Il Mali assorbe ciò che resta del Ghana e i centri dell’oro.", fonti: [khaldun, gomez]}
+  lungo:
+    - {testo: "Nel 1324 il suo discendente Mansa Musa stupisce il Cairo.", fonti: [gomez]}
+    - {testo: "Nel 2009 l’UNESCO iscrive la Carta del Manden nel patrimonio immateriale. È un riconoscimento alla tradizione viva, non una datazione.", fonti: [unesco]}
+lettura:
+  testo:
+    - "L’epopea dice che cosa un popolo vuole ricordare di sé: un bambino disabile che diventa re, una sorella coraggiosa, clan che si accordano. Non dice tutto ciò che fecero quei re."
+    - "Discutere l’età di una carta non è disprezzarla. Se fu composta anche nel nostro tempo per affermare che ogni vita è una vita, è una buona frase da qualunque secolo venga."
+  fonti: [epopea, carta, canos, khaldun]
+collegati:
+  - {id: mansa-musa, nota: "Il sovrano più celebre dello stesso impero."}
+  - {id: tratta-transahariana, nota: "Il traffico a cui il Mali partecipò."}
+  - {id: magna-carta, nota: "Un patto degli stessi decenni, anch’esso caricato di significati successivi."}
+fonti:
+  - {id: epopea, tipo: primaria, citazione: "Epopea di Sundiata, nelle versioni di Mamadou Kouyaté (D. T. Niane, 1960) e di altri griot", nota: "Tradizione orale mandinga."}
+  - {id: kamissoko, tipo: primaria, citazione: "Wa Kamissoko, in Y. T. Cissé, La grande geste du Mali, 1988", nota: "Versione dissidente."}
+  - {id: carta, tipo: primaria, citazione: "Carta di Kurukan Fuga, testo redatto a Kankan, 1998"}
+  - {id: khaldun, tipo: primaria, citazione: "Ibn Khaldun, Libro degli esempi, sezione sui re del Mali, circa 1393", nota: "Indipendente dalla tradizione dei griot."}
+  - {id: battuta, tipo: primaria, citazione: "Ibn Battuta, Viaggi, soggiorno in Mali, 1352-1353"}
+  - {id: unesco, tipo: primaria, citazione: "UNESCO, «Manden Charter, proclaimed in Kurukan Fuga», iscrizione del 2009"}
+  - {id: cisse, tipo: secondaria, citazione: "Y. T. Cissé, J.-L. Sagot-Duvauroux, La Charte du Mandé et autres traditions du Mali, 2003", nota: "Sostiene l’antichità del giuramento dei cacciatori."}
+  - {id: jansen, tipo: secondaria, citazione: "J. Jansen, The Griot’s Craft, 2000"}
+  - {id: gomez, tipo: secondaria, citazione: "M. A. Gomez, African Dominion, 2018"}
+  - {id: canos, tipo: secondaria, citazione: "S. Canós-Donnay, «The Empire of Mali», Oxford Research Encyclopedia of African History, 2019"}

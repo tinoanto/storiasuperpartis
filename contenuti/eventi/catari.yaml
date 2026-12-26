@@ -1,0 +1,116 @@
+id: catari
+titolo: La crociata contro i catari
+inizio: 1209
+fine: 1229
+dataTesto: 1209-1229; Montségur 1244
+periodoLocale: Linguadoca medievale
+luoghi:
+  - {nome: Béziers, lat: 43.34, lon: 3.21}
+  - {nome: Carcassonne, lat: 43.21, lon: 2.36}
+  - {nome: Tolosa, lat: 43.6, lon: 1.44}
+  - {nome: Montségur, lat: 42.88, lon: 1.83}
+aree: [europa]
+temi: [religioni, guerre, diritti]
+inBreve: "Il papa promette ai cavalieri del nord indulgenze e terre per una crociata nel sud della Francia. L’obiettivo sono cristiani giudicati eretici. A Béziers muore quasi un’intera città, cattolici compresi. Vent’anni dopo la regione passa al re, e per inseguire i superstiti nasce l’inquisizione."
+antefatti:
+  - {quando: "XII secolo", testo: "In Linguadoca predicatori detti buoni uomini e buone donne vivono in povertà e criticano la Chiesa. Nobili e contadini li rispettano.", fonti: [inchieste, pegg]}
+  - {quando: "1208", testo: "Il legato papale Pietro di Castelnau è assassinato. Innocenzo III accusa il conte di Tolosa e bandisce la crociata.", fonti: [cernay, marvin]}
+fatti:
+  - {testo: "Il 22 luglio 1209 Béziers rifiutò di consegnare gli eretici e fu presa. I legati scrissero al papa di quasi ventimila uccisi, senza riguardo per età e sesso.", fonti: [legati]}
+  - {testo: "A Minerve, Lavaur e altrove centinaia di persone furono bruciate vive per non aver rinnegato la fede.", fonti: [cernay, tudela]}
+  - {testo: "Simone di Montfort ebbe le terre dei vinti. Morì nel 1218 sotto Tolosa, colpito da una pietra lanciata, dice il poema, da donne.", fonti: [anonimo]}
+  - {testo: "Nel 1229 il conte di Tolosa si sottomise al re di Francia. Nel 1244 a Montségur circa 200 persone furono bruciate.", fonti: [puylaurens]}
+potere:
+  rapporto: "Eserciti dal nord, con il sostegno del papa e poi del re, contro signorie locali divise."
+  giustificazione: "L’eresia è peggiore dell’infedeltà dei saraceni, e chi la protegge perde i suoi diritti."
+  riscontro: "La crociata tolse terre anche a signori cattolici. Il re di Aragona, campione della cristianità contro i musulmani, morì a Muret combattendo i crociati."
+  fonti: [cernay, tudela, marvin]
+bilancio:
+  vantaggio: "La monarchia francese, la famiglia Montfort per qualche anno, l’autorità papale."
+  danno: "Gli abitanti di Béziers e delle città assediate, i buoni uomini e i loro credenti, l’autonomia della regione."
+  prevale: "Il re di Francia e la Chiesa di Roma."
+  fonti: [legati, puylaurens, marvin]
+prospettive:
+  - parte: Buoni uomini e credenti
+    ruolo: vittima
+    sintesi: Non mentiamo, non giuriamo, non uccidiamo.
+    racconto: "Non si chiamavano catari. Rifiutavano carne, ricchezza e violenza. Secondo gli inquisitori credevano che il mondo materiale fosse opera del male. Quanto di questa dottrina fosse davvero loro è discusso."
+    voce: altrui
+    motivi:
+      obiettivi: "Vivere come gli apostoli, morire in modo santo."
+      timori: "Il rogo, e più ancora rinnegare."
+      convinzioni: "La vera Chiesa fugge e perdona, l’altra possiede e scortica."
+    lente: "Li ascoltiamo soprattutto nei verbali di chi li interrogava."
+    fonti: [inchieste, pegg]
+  - parte: Papa, legati e crociati
+    ruolo: responsabile
+    sintesi: La vendetta divina ha infierito in modo meraviglioso.
+    racconto: "Così i legati raccontarono al papa la strage di Béziers. Il monaco Pietro di Vaux-de-Cernay scrive che i crociati bruciavano gli eretici con gioia."
+    voce: diretta
+    motivi:
+      obiettivi: "Estirpare l’eresia. Per molti cavalieri, terre e perdono dei peccati."
+      timori: "Che il contagio si estendesse a tutta la cristianità."
+      convinzioni: "Punire il corpo può salvare le anime."
+    fonti: [legati, cernay]
+  - parte: Signori e città del sud
+    ruolo: sconfitto
+    sintesi: Se per uccidere e bruciare si va in cielo, Montfort è santo.
+    racconto: "Lo scrive con amara ironia il poeta anonimo di Tolosa, cattolico. Un cavaliere spiegò al vescovo perché non cacciavano gli eretici: siamo cresciuti con loro, abbiamo parenti tra loro, e vediamo che vivono bene."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere eredità, città e parenti."
+      timori: "Perdere tutto per una fede che spesso non condividevano."
+      convinzioni: "Onore, cortesia e diritto valgono anche contro un legato."
+    fonti: [anonimo, puylaurens]
+  - parte: Corona di Francia
+    ruolo: vincitore
+    sintesi: Una terra affidata a noi dalla provvidenza.
+    racconto: "Filippo Augusto prima si tenne fuori. Suo figlio intervenne quando la conquista era a buon punto. Un matrimonio imposto portò Tolosa ai Capetingi."
+    voce: altrui
+    motivi:
+      obiettivi: "Arrivare al Mediterraneo."
+      timori: "Aragona e Inghilterra nel sud."
+      convinzioni: "Il re è il braccio della Chiesa."
+    fonti: [puylaurens, marvin]
+intreccio: "Una Chiesa criticata per la sua ricchezza temeva di perdere le anime. Un nord affamato di terre trovò un sud accusato di eresia. La paura del papa aprì la strada, l’avidità la percorse, e il re arrivò in fondo."
+vociMancanti: "Dei testi dei dissidenti resta pochissimo. I morti cattolici di Béziers, probabilmente la maggioranza, furono dimenticati da entrambe le memorie."
+valutazione:
+  consenso:
+    - {testo: "La crociata colpì popolazioni intere e trasformò gli equilibri politici della regione.", fonti: [marvin, pegg, moore]}
+  contesi:
+    - {testo: "Se sia esistita una Chiesa catara organizzata o se l’abbiano in gran parte costruita i persecutori. Moore e Pegg lo sostengono per il XII secolo, Biller e altri rispondono che le prove ci sono.", fonti: [moore, pegg, sennis]}
+    - {testo: "Se si tratti di genocidio. Raphael Lemkin, che creò la parola, incluse gli albigesi tra i suoi esempi. Molti storici sono cauti.", fonti: [lemkin, pegg]}
+    - {testo: "I morti di Béziers. Ventimila è più di quanti probabilmente vi abitassero.", fonti: [marvin]}
+  miti:
+    - {mito: "Il legato disse: uccideteli tutti, Dio riconoscerà i suoi.", realta: "Lo riferisce, come voce, un monaco tedesco circa dieci o vent’anni dopo. Forse non fu mai detto. La strage invece è ammessa dai legati stessi.", fonti: [cesario, legati]}
+    - {mito: "I catari custodivano il Santo Graal.", realta: "È una fantasia dell’Ottocento e del Novecento, buona per i turisti.", fonti: [sennis]}
+certezza: {livello: medio, motivazione: "La guerra è narrata da entrambe le parti. Le credenze degli accusati ci giungono deformate."}
+conseguenze:
+  breve:
+    - {testo: "Dal 1233 inquisitori domenicani interrogano migliaia di persone, villaggio per villaggio.", fonti: [inchieste]}
+  lungo:
+    - {testo: "Il modello dell’inquisizione si estende in Europa.", fonti: [moore]}
+    - {testo: "La cultura occitana declina. Nel Novecento la regione fa dei catari un simbolo.", fonti: [pegg]}
+lettura:
+  testo:
+    - "Non occorre stabilire che cosa credessero per dire che bruciarli fu un crimine. E non occorre farne dei santi: basta ascoltare il cavaliere che li difendeva perché li conosceva."
+    - "Il papa temeva davvero per le anime. Proprio questo rende la vicenda più grave. A Béziers la certezza di possedere la verità non si fermò nemmeno davanti ai propri fedeli in chiesa."
+  fonti: [legati, puylaurens, inchieste, anonimo]
+collegati:
+  - {id: costantinopoli-1204, nota: "La crociata precedente contro cristiani, con lo stesso papa."}
+  - {id: gerusalemme-1099, nota: "L’inizio delle guerre con indulgenza."}
+  - {id: riforma, nota: "Quando la critica alla Chiesa trovò principi e stampa."}
+  - {id: galileo, nota: "L’inquisizione quattro secoli dopo."}
+fonti:
+  - {id: legati, tipo: primaria, citazione: "Lettera di Arnaldo Amalrico e Milone a Innocenzo III, agosto 1209", nota: "Ammissione dei responsabili."}
+  - {id: cernay, tipo: primaria, citazione: "Pietro di Vaux-de-Cernay, Hystoria albigensis, circa 1218", nota: "Monaco, sostenitore entusiasta della crociata."}
+  - {id: tudela, tipo: primaria, citazione: "Guglielmo di Tudela, Canzone della crociata, prima parte, circa 1213", nota: "Favorevole alla crociata, colpito dalle stragi."}
+  - {id: anonimo, tipo: primaria, citazione: "Canzone della crociata, seconda parte, anonimo tolosano, circa 1228", nota: "Voce del sud."}
+  - {id: puylaurens, tipo: primaria, citazione: "Guglielmo di Puylaurens, Cronaca, circa 1275", nota: "Chierico locale."}
+  - {id: inchieste, tipo: primaria, citazione: "Verbali dell’inchiesta di Tolosa, 1245-1246, ms. 609"}
+  - {id: cesario, tipo: primaria, citazione: "Cesario di Heisterbach, Dialogus miraculorum V, 21, circa 1220-1230", nota: "Racconto di seconda mano."}
+  - {id: moore, tipo: secondaria, citazione: "R. I. Moore, The War on Heresy, 2012"}
+  - {id: pegg, tipo: secondaria, citazione: "M. G. Pegg, A Most Holy War, 2008"}
+  - {id: marvin, tipo: secondaria, citazione: "L. W. Marvin, The Occitan War, 2008"}
+  - {id: sennis, tipo: secondaria, citazione: "A. Sennis (a cura di), Cathars in Question, 2016", nota: "Raccoglie le posizioni opposte."}
+  - {id: lemkin, tipo: secondaria, citazione: "R. Lemkin, manoscritti sulla storia del genocidio, in Lemkin on Genocide, a cura di S. L. Jacobs, 2012"}

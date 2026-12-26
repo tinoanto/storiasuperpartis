@@ -1,0 +1,111 @@
+id: gengis-khan
+titolo: Gengis Khan
+inizio: 1206
+fine: 1227
+dataTesto: 1206-1227
+periodoLocale: nascita dell’impero mongolo
+luoghi:
+  - {nome: "Fiume Onon (Mongolia)", lat: 48.6, lon: 110.5}
+  - {nome: Zhongdu (Pechino), lat: 39.9, lon: 116.4}
+  - {nome: Otrar (Kazakistan), lat: 42.85, lon: 68.3}
+  - {nome: Merv (Turkmenistan), lat: 37.66, lon: 62.19}
+  - {nome: "Yinchuan, capitale dei Tangut", lat: 38.47, lon: 106.27}
+aree: [asia-centrale, asia-orientale, vicino-oriente-nord-africa]
+temi: [guerre, economia]
+inBreve: "Un orfano della steppa riunisce tribù nemiche e in vent’anni crea il nucleo del più vasto impero contiguo della storia. Protegge mercanti e religioni. Cancella intere città e un regno quasi per intero. In Mongolia è il padre della patria, in Iran il nome di una catastrofe."
+antefatti:
+  - {quando: "1115-1206", testo: "Gli imperatori Jin della Cina del nord tengono divise le tribù della steppa mettendole l’una contro l’altra.", fonti: [segreta, biran]}
+  - {quando: "circa 1171-1206", testo: "Temujin perde il padre, avvelenato. La moglie Börte è rapita e ripresa. Sconfigge i rivali uno a uno e fa uccidere gran parte dei tatari adulti.", fonti: [segreta]}
+fatti:
+  - {testo: "Nel 1206 un’assemblea lo proclamò Gengis Khan. Riorganizzò le tribù in unità di mille uomini, sotto capi scelti per fedeltà.", fonti: [segreta]}
+  - {testo: "Attaccò il regno tangut e i Jin. Zhongdu fu presa e saccheggiata nel 1215.", fonti: [segreta, biran]}
+  - {testo: "Nel 1218 il governatore di Otrar uccise centinaia di mercanti inviati da Gengis, accusandoli di spionaggio. Lo scià di Corasmia fece poi uccidere un ambasciatore.", fonti: [juvayni, nasawi]}
+  - {testo: "Tra il 1219 e il 1221 Bukhara, Samarcanda, Merv, Nishapur e altre città furono devastate. Le cifre delle cronache, oltre un milione per una sola città, non sono credibili.", fonti: [juvayni, ibnathir, jackson]}
+  - {testo: "Nel 1227 morì durante la campagna che distrusse lo Stato tangut.", fonti: [segreta, biran]}
+potere:
+  rapporto: "Cavalieri disciplinati e mobili contro regni ricchi ma divisi, e città chiuse nelle mura."
+  giustificazione: "Il Cielo eterno ha dato ai mongoli il mondo. Chi resiste è un ribelle."
+  riscontro: "L’uccisione dei mercanti fu un’offesa vera. La risposta si abbatté su popolazioni che non c’entravano, e le conquiste erano già cominciate altrove."
+  fonti: [segreta, juvayni, jackson]
+bilancio:
+  vantaggio: "La famiglia di Gengis e i suoi fedeli. In seguito i mercanti di lunga distanza."
+  danno: "Le città dell’Asia centrale e della Persia orientale, i contadini della Cina del nord, i tangut."
+  prevale: "L’impero mongolo, che i figli estesero dalla Corea all’Ungheria."
+  fonti: [segreta, ibnathir, jackson]
+prospettive:
+  - parte: Gengis e i mongoli
+    ruolo: vincitore
+    sintesi: Avevo solo l’ombra per amica, ora ho un popolo.
+    racconto: "La Storia segreta racconta fame, rapimenti e vendette senza abbellirli. Ricorda anche che da ragazzo uccise un fratellastro. Le donne amministravano campi e beni durante le campagne."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, vendetta, bottino da dividere, obbedienza di tutti."
+      timori: "Il ritorno della divisione tra tribù."
+      convinzioni: "Il Cielo lo ha scelto."
+    fonti: [segreta, broadbridge]
+  - parte: Musulmani di Corasmia e Persia
+    ruolo: vittima
+    sintesi: Vennero, scavarono, bruciarono, uccisero, saccheggiarono e partirono.
+    racconto: "Lo disse un fuggitivo di Bukhara, riferisce Juvayni. Ibn al-Athir esitò anni prima di scriverne: avrei voluto che mia madre non mi avesse generato."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere le città, o arrendersi in tempo."
+      timori: "La strage e la schiavitù degli artigiani."
+      convinzioni: "È il castigo di Dio, o la fine del mondo."
+    lente: "Molti accusarono anche lo scià, che fuggì."
+    fonti: [ibnathir, juvayni, nasawi]
+  - parte: Tangut e popoli della Cina del nord
+    ruolo: vittima
+    sintesi: Di noi restano tombe e libri che pochi sanno leggere.
+    racconto: "Il regno tangut aveva una propria scrittura e un grande buddhismo. La Storia segreta dice che andava ricordato solo per dire che non c’è più. Alcuni tangut sopravvissero e servirono poi i mongoli."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare indipendenti, pagando tributo se serviva."
+      timori: "Lo sterminio, che arrivò."
+      convinzioni: "Il Buddha protegge il regno."
+    fonti: [segreta, biran]
+  - parte: Il saggio taoista Qiu Chuji
+    ruolo: osservatore
+    sintesi: Non ho medicine per vivere in eterno. Uccidi di meno.
+    racconto: "Convocato dal conquistatore che cercava l’immortalità, attraversò mezza Asia. Il diario del discepolo descrive campi pieni di ossa. Ottenne esenzioni dalle tasse per i suoi monaci."
+    voce: diretta
+    interessi: "Salvare vite e favorire la propria scuola."
+    fonti: [qiu]
+intreccio: "Nella steppa un capo durava finché distribuiva ricchezze. Unite le tribù, bisognava cercarle fuori. L’arroganza di un governatore accese una guerra che nessuno in Persia aveva immaginato, e il terrore divenne un metodo per vincere senza combattere."
+vociMancanti: "Artigiani e donne deportati verso la Mongolia non hanno lasciato racconti. Dei tatari sterminati resta il nome, passato per errore a tutti i mongoli in Europa."
+valutazione:
+  consenso:
+    - {testo: "Le campagne del 1219-1221 causarono una devastazione reale e molto grave.", fonti: [jackson, biran, ibnathir]}
+    - {testo: "Dopo la conquista i mongoli favorirono scambi e lasciarono libertà ai culti che pregavano per loro.", fonti: [biran, jackson]}
+  contesi:
+    - {testo: "Quanti morirono. Si ripete 40 milioni per tutto l’impero, ma è un calcolo su censimenti e cronache poco affidabili.", fonti: [jackson]}
+    - {testo: "Quanto durò il danno all’agricoltura persiana.", fonti: [jackson]}
+  miti:
+    - {mito: "I mongoli furono solo distruttori.", realta: "Ebbero amministrazione, posta, diplomazia. Questo non riduce ciò che fecero alle città.", fonti: [biran, jackson]}
+    - {mito: "Fu un liberatore tollerante.", realta: "La tolleranza valeva per chi si sottometteva.", fonti: [segreta, juvayni]}
+certezza: {livello: medio, motivazione: "Vicende confermate da fonti mongole, persiane, arabe e cinesi. Le cifre dei morti non sono affidabili."}
+conseguenze:
+  breve:
+    - {testo: "I successori conquistano Rus’, Persia e Cina. Nel 1258 cade Baghdad.", fonti: [jackson]}
+  lungo:
+    - {testo: "L’Eurasia è attraversata da merci, idee e ambasciate. Un secolo dopo anche dalla peste.", fonti: [jackson]}
+    - {testo: "Vietato quasi come tema in epoca sovietica, dal 1990 è il simbolo della Mongolia.", fonti: [biran]}
+lettura:
+  testo:
+    - "Le strade sicure dei mongoli passavano accanto a città vuote. Chi le percorse per commercio e chi vi fu ucciso appartengono alla stessa storia, e il secondo non è il prezzo giusto del primo."
+    - "Per un mongolo Gengis è chi diede un nome a un popolo disperso. Si può capirlo, e capire insieme perché altrove quel nome fa ancora paura."
+  fonti: [segreta, ibnathir, jackson, biran]
+collegati:
+  - {id: baghdad-1258, nota: "La conquista proseguita dai nipoti."}
+  - {id: samurai, nota: "Il Paese che respinse i mongoli."}
+  - {id: tamerlano, nota: "Chi volle imitarlo un secolo e mezzo dopo."}
+  - {id: peste-nera, nota: "L’epidemia nell’Eurasia collegata dai mongoli."}
+fonti:
+  - {id: segreta, tipo: primaria, citazione: "Storia segreta dei mongoli, XIII secolo", nota: "Voce mongola, scritta per la famiglia regnante."}
+  - {id: juvayni, tipo: primaria, citazione: "Juvayni, Storia del conquistatore del mondo, circa 1260", nota: "Persiano al servizio dei mongoli."}
+  - {id: ibnathir, tipo: primaria, citazione: "Ibn al-Athir, La storia completa, anno 617 dell’egira", nota: "Contemporaneo, da Mosul."}
+  - {id: nasawi, tipo: primaria, citazione: "Al-Nasawi, Vita del sultano Jalal al-Din, 1241", nota: "Segretario della dinastia sconfitta."}
+  - {id: qiu, tipo: primaria, citazione: "Li Zhichang, Viaggio in Occidente del maestro Changchun, 1228"}
+  - {id: biran, tipo: secondaria, citazione: "M. Biran, Chinggis Khan, 2007"}
+  - {id: jackson, tipo: secondaria, citazione: "P. Jackson, The Mongols and the Islamic World, 2017"}
+  - {id: broadbridge, tipo: secondaria, citazione: "A. F. Broadbridge, Women and the Making of the Mongol Empire, 2018"}

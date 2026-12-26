@@ -1,0 +1,109 @@
+id: samurai
+titolo: Il Giappone dei samurai
+inizio: 1180
+fine: 1333
+dataTesto: 1180-1333; shogunato dal 1192
+periodoLocale: periodo Kamakura
+luoghi:
+  - {nome: Kamakura, lat: 35.32, lon: 139.55}
+  - {nome: Kyoto, lat: 35.01, lon: 135.77}
+  - {nome: Dan-no-ura (Shimonoseki), lat: 33.96, lon: 130.95}
+  - {nome: Baia di Hakata (Fukuoka), lat: 33.6, lon: 130.38}
+aree: [asia-orientale]
+temi: [guerre, diritti]
+inBreve: "Una guerra tra grandi famiglie porta al governo del Giappone gli uomini d’arme. L’imperatore resta, ma chi decide su terre e processi sta a Kamakura. La lealtà assoluta che oggi associamo ai samurai è in gran parte un’invenzione di secoli dopo. I contadini che lavoravano per loro hanno lasciato una denuncia scritta."
+antefatti:
+  - {quando: "VIII-XII secolo", testo: "La corte affida a guerrieri di provincia l’ordine, le tasse e le guerre contro gli emishi del nord, sottomessi o cacciati.", fonti: [friday]}
+  - {quando: "1156-1179", testo: "Le famiglie guerriere entrano nelle lotte di palazzo. I Taira dominano la corte.", fonti: [heike, mass]}
+fatti:
+  - {testo: "Tra il 1180 e il 1185 i Minamoto sconfissero i Taira. A Dan-no-ura annegò anche l’imperatore Antoku, un bambino.", fonti: [heike, azuma]}
+  - {testo: "Minamoto no Yoritomo fece eliminare anche il fratello Yoshitsune, vincitore della guerra. Nel 1192 fu nominato shogun.", fonti: [azuma]}
+  - {testo: "Dopo la sua morte governò la famiglia Hojo. La vedova Masako ebbe un ruolo decisivo, anche nella guerra contro l’ex imperatore Go-Toba nel 1221.", fonti: [azuma, mass]}
+  - {testo: "Nel 1232 un codice regolò le liti sulle terre. Riconosceva alle donne dei guerrieri diritti di eredità.", fonti: [codice]}
+  - {testo: "Nel 1274 e nel 1281 furono respinte due invasioni mongole, con combattimenti, muri difensivi e tempeste.", fonti: [takezaki]}
+potere:
+  rapporto: "Guerrieri a cavallo con incarichi ufficiali sopra contadini legati ai campi."
+  giustificazione: "Proteggere le terre e mantenere la pace in nome dell’imperatore."
+  riscontro: "La pace interna migliorò, e i tribunali di Kamakura diedero a volte torto ai guerrieri. Molti intendenti abusarono comunque dei contadini."
+  fonti: [codice, ategawa, mass]
+bilancio:
+  vantaggio: "I vassalli di Kamakura e gli Hojo."
+  danno: "I vinti Taira, sterminati anche nei figli. I contadini sotto gli intendenti violenti."
+  prevale: "Il governo militare, in forme diverse fino al 1868."
+  fonti: [heike, ategawa, mass]
+prospettive:
+  - parte: Yoritomo e i suoi vassalli
+    ruolo: vincitore
+    sintesi: Combatto, e chiedo la terra che mi spetta.
+    racconto: "Takezaki Suenaga, reduce contro i mongoli, andò fino a Kamakura a pretendere la ricompensa e fece dipingere le proprie imprese. La fedeltà era un contratto: servizio in cambio di terre."
+    voce: diretta
+    motivi:
+      obiettivi: "Terre sicure, riconoscimento, onore del nome."
+      timori: "Perdere i campi in una causa, o il favore del signore."
+      convinzioni: "Chi rischia la vita va premiato."
+    fonti: [takezaki, azuma]
+  - parte: Corte di Kyoto e Taira
+    ruolo: sconfitto
+    sintesi: I superbi non durano, sono come il sogno di una notte di primavera.
+    racconto: "Così si apre lo Heike monogatari, cantato da monaci ciechi. Compiange i vinti, e in parte li giudica puniti per l’arroganza."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare rango e rendite."
+      timori: "Rozzi guerrieri padroni del Paese."
+      convinzioni: "Tutto è impermanente."
+    fonti: [heike]
+  - parte: Contadini
+    ruolo: vittima
+    sintesi: Vi taglieremo le orecchie, vi raderemo il naso.
+    racconto: "Così li minacciava l’intendente, scrissero nel 1275 gli abitanti di Ategawa in una denuncia dalla grafia incerta. Le donne prese in ostaggio, dicono, sarebbero state legate e rasate come monache. Chiedevano di non dover lavorare per due padroni."
+    voce: diretta
+    motivi:
+      obiettivi: "Consegnare il legname dovuto senza essere rovinati."
+      timori: "Mutilazioni e fame."
+      convinzioni: "Il proprietario lontano può ascoltarci."
+    fonti: [ategawa]
+  - parte: Riformatori buddhisti
+    ruolo: osservatore
+    sintesi: Se si salva il buono, tanto più il malvagio.
+    racconto: "La frase è attribuita a Shinran. In anni di guerra e carestia monaci come lui, Honen e Nichiren portarono la salvezza a pescatori, donne e guerrieri, cioè a chi uccideva per mestiere. Più di uno fu esiliato."
+    voce: diretta
+    interessi: "Aprire a tutti una religione fino ad allora vicina a nobili e grandi templi."
+    fonti: [shinran]
+intreccio: "La corte aveva affidato la forza ad altri per non sporcarsi le mani, e la forza finì per governare. Kamakura si reggeva dando terre ai vincitori. Contro i mongoli si vinse senza conquistare nulla, e non ci fu più niente da dividere."
+vociMancanti: "Gli emishi, da cui era partita la guerra di frontiera, non parlano nelle fonti. Neppure i fuoricasta che seppellivano i morti e conciavano le armature."
+valutazione:
+  consenso:
+    - {testo: "Kamakura non sostituì di colpo la corte. Per decenni due governi convissero.", fonti: [mass, friday]}
+  contesi:
+    - {testo: "Quando nacque lo shogunato. Una volta si insegnava il 1192, oggi molti storici preferiscono il 1185 o altre date.", fonti: [mass]}
+    - {testo: "Quanto contarono le tempeste contro i mongoli rispetto alla difesa.", fonti: [conlan]}
+  miti:
+    - {mito: "I samurai seguivano da sempre il bushido, una lealtà fino alla morte.", realta: "I guerrieri medievali cambiavano spesso parte. Il codice celebre deve molto a scritti del 1900 e alla propaganda militare.", fonti: [friday, benesch]}
+    - {mito: "Combattevano soprattutto con la spada.", realta: "In quest’epoca erano prima di tutto arcieri a cavallo.", fonti: [friday, takezaki]}
+certezza: {livello: alto, motivazione: "Atti, processi e dipinti sono numerosi. Cronache e poemi epici vanno letti come opere di parte."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1333 l’imperatore Go-Daigo e vassalli scontenti distruggono Kamakura.", fonti: [conlan]}
+  lungo:
+    - {testo: "Guerre tra signori segnano i secoli seguenti, fino al 1600.", fonti: [friday]}
+    - {testo: "Nel Novecento l’immagine del samurai è usata per chiedere ai soldati di morire.", fonti: [benesch]}
+lettura:
+  testo:
+    - "Togliendo la leggenda restano uomini d’arme che difendevano terre e carriera, capaci di coraggio e di ferocia. Non è un’immagine peggiore di quella eroica: è umana."
+    - "La lettera di Ategawa è scritta male e si legge benissimo. Dice che cosa costava tutto quell’onore a chi portava la legna."
+  fonti: [takezaki, ategawa, friday]
+collegati:
+  - {id: gengis-khan, nota: "L’impero che tentò di invadere il Giappone."}
+  - {id: buddha, nota: "La fede che i monaci portarono al popolo."}
+  - {id: tang-an-lushan, nota: "Quando la forza militare sfugge alla corte."}
+fonti:
+  - {id: azuma, tipo: primaria, citazione: "Azuma kagami, circa 1300", nota: "Cronaca di Kamakura, favorevole agli Hojo."}
+  - {id: heike, tipo: primaria, citazione: "Heike monogatari, versione del 1371", nota: "Epica recitata, non cronaca."}
+  - {id: codice, tipo: primaria, citazione: "Goseibai shikimoku, 1232"}
+  - {id: takezaki, tipo: primaria, citazione: "Rotoli illustrati delle invasioni mongole di Takezaki Suenaga, circa 1293", nota: "Voce diretta di un combattente."}
+  - {id: ategawa, tipo: primaria, citazione: "Petizione dei contadini della tenuta di Ategawa, 1275", nota: "Rara voce contadina diretta."}
+  - {id: shinran, tipo: primaria, citazione: "Tannisho, detti attribuiti a Shinran, fine XIII secolo"}
+  - {id: mass, tipo: secondaria, citazione: "J. P. Mass, Yoritomo and the Founding of the First Bakufu, 1999"}
+  - {id: friday, tipo: secondaria, citazione: "K. F. Friday, Samurai, Warfare and the State in Early Medieval Japan, 2004"}
+  - {id: conlan, tipo: secondaria, citazione: "T. D. Conlan, In Little Need of Divine Intervention, 2001"}
+  - {id: benesch, tipo: secondaria, citazione: "O. Benesch, Inventing the Way of the Samurai, 2014"}

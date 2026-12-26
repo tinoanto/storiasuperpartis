@@ -1,0 +1,113 @@
+id: tamerlano
+titolo: Le conquiste di Tamerlano
+inizio: 1370
+fine: 1405
+dataTesto: 1370-1405
+periodoLocale: impero timuride
+luoghi:
+  - {nome: Samarcanda (Uzbekistan), lat: 39.65, lon: 66.98}
+  - {nome: Isfahan, lat: 32.65, lon: 51.67}
+  - {nome: Delhi, lat: 28.65, lon: 77.23}
+  - {nome: Baghdad, lat: 33.3, lon: 44.4}
+  - {nome: Damasco, lat: 33.5, lon: 36.3}
+  - {nome: Ankara, lat: 39.93, lon: 32.86}
+aree: [asia-centrale, vicino-oriente-nord-africa, asia-meridionale]
+temi: [guerre]
+inBreve: "Un capo turco-mongolo zoppo da una gamba combatte per trentacinque anni da Delhi a Smirne. Fa costruire torri con le teste degli uccisi e cupole turchesi con gli artigiani deportati. Musulmano, stermina soprattutto altri musulmani. L’Europa lo ammirò da lontano, l’Uzbekistan ne ha fatto un padre della patria."
+antefatti:
+  - {quando: "1206-1258", testo: "Gengis Khan e i suoi discendenti conquistano l’Asia centrale e la Persia. Solo un loro discendente può essere khan.", fonti: [manz], evento: gengis-khan}
+  - {quando: "1335-1370", testo: "I regni mongoli di Persia e Asia centrale si spezzano. La peste e le guerre indeboliscono la regione.", fonti: [manz]}
+fatti:
+  - {testo: "Nel 1370 Timur prese il potere a Balkh e Samarcanda. Governò in nome di khan fantoccio, perché non discendeva da Gengis.", fonti: [yazdi, manz]}
+  - {testo: "Nel 1387 Isfahan uccise i suoi esattori. Per punizione ordinò una strage. Le fonti parlano di 70.000 teste, e un testimone contò torri fatte di crani.", fonti: [abru, yazdi]}
+  - {testo: "Nel dicembre 1398, davanti a Delhi, fece uccidere i prigionieri indù, 100.000 secondo i suoi storici. Poi la città fu saccheggiata.", fonti: [yazdi, sirhindi]}
+  - {testo: "Nel 1401 saccheggiò Damasco e Baghdad. Nel 1402 ad Ankara catturò il sultano ottomano Bayezid.", fonti: [arabshah, khaldun]}
+  - {testo: "Artigiani, dotti e tessitori furono deportati a Samarcanda da tutte le città conquistate.", fonti: [clavijo, arabshah]}
+potere:
+  rapporto: "Un esercito mobile, veterano e ben pagato con il bottino, contro Stati divisi."
+  giustificazione: "Restaurare l’ordine di Gengis e la vera fede, punire tiranni ed eretici."
+  riscontro: "Usò accuse opposte a seconda del nemico. Molte campagne non lasciarono alcun governo stabile, solo rovine."
+  fonti: [yazdi, arabshah, manz]
+bilancio:
+  vantaggio: "Timur, la sua famiglia, i capi dell’esercito, la città di Samarcanda."
+  danno: "Le popolazioni di Isfahan, Delhi, Baghdad, Georgia e molte altre. I cristiani della Chiesa d’Oriente, quasi scomparsi."
+  prevale: "Timur finché visse. Il suo impero si divise poco dopo."
+  fonti: [abru, sirhindi, arabshah, manz]
+prospettive:
+  - parte: Timur e i suoi storici
+    ruolo: vincitore
+    sintesi: Come c’è un solo Dio, così un solo re.
+    racconto: "Le cronache di corte lo presentano strumento della volontà divina. Raccontano le stragi senza nasconderle, come colpa dei ribelli. Giocava a scacchi e discuteva con i dotti."
+    voce: diretta
+    motivi:
+      obiettivi: "Gloria pari a Gengis, bottino, controllo dei commerci."
+      timori: "Che i capi, senza guerre, si rivoltassero contro di lui."
+      convinzioni: "Le stelle e Dio lo favoriscono."
+    lente: "Testi voluti da lui e dai suoi eredi."
+    fonti: [yazdi]
+  - parte: Popolazioni delle città conquistate
+    ruolo: vittima
+    sintesi: Pagammo il riscatto, e fummo presi lo stesso.
+    racconto: "Ibn Arabshah fu portato via bambino da Damasco con la madre e i fratelli. Da adulto scrisse una vita di Timur piena d’odio, e ne riconobbe comunque l’intelligenza. A Delhi, dice una cronaca, per due mesi non si mosse un uccello."
+    voce: diretta
+    motivi:
+      obiettivi: "Comprare la vita."
+      timori: "La torre di teste, la catena verso Samarcanda."
+      convinzioni: "Questo è il flagello promesso ai peccatori."
+    fonti: [arabshah, sirhindi]
+  - parte: Ibn Khaldun
+    ruolo: osservatore
+    sintesi: Fui calato dalle mura con una corda per incontrarlo.
+    racconto: "Il grande storico passò settimane nella tenda di Timur sotto Damasco. Vi riconobbe la forza dei nomadi di cui aveva scritto. Lo adulò, ottenne salvacondotti, e non poté salvare la città."
+    voce: diretta
+    interessi: "Salvarsi, e capire. Temeva anche il giudizio del proprio sultano."
+    fonti: [khaldun]
+  - parte: Europei
+    ruolo: osservatore
+    sintesi: Il nemico dei Turchi è un amico.
+    racconto: "Castiglia, Genova e Bisanzio cercarono un’alleanza contro gli Ottomani. L’ambasciatore Clavijo descrisse giardini, feste e lavoratori costretti a edificare giorno e notte. Vicino a Damghan vide due torri di crani."
+    voce: diretta
+    interessi: "Guadagnare tempo e commerci. Le stragi di musulmani lontani non li turbarono molto."
+    fonti: [clavijo]
+  - parte: Uzbekistan indipendente
+    ruolo: osservatore
+    sintesi: La forza è nella giustizia.
+    racconto: "È il motto attribuito a Timur, inciso sotto la sua statua a Tashkent, dove prima c’era Marx. Dal 1991 lo Stato celebra il costruttore e parla poco delle stragi."
+    voce: diretta
+    interessi: "Dare un fondatore grandioso a un Paese nuovo. In epoca sovietica era descritto solo come un tiranno."
+    fonti: [statua, manz]
+intreccio: "Non potendo essere khan per nascita, Timur doveva esserlo per vittorie. Le vittorie nutrivano capi che altrimenti avrebbero tradito. La paura fece aprire molte porte, e richiese ogni volta un esempio più atroce."
+vociMancanti: "I prigionieri indù di Delhi, i georgiani e i cristiani d’Oriente parlano poco o nulla. Degli artigiani che fecero bella Samarcanda resta qualche firma sulle piastrelle."
+valutazione:
+  consenso:
+    - {testo: "Le stragi furono sistematiche e usate come mezzo di terrore. Lo ammettono gli stessi storici di corte.", fonti: [yazdi, abru, manz]}
+  contesi:
+    - {testo: "Quanti morirono. La cifra di 17 milioni che circola non ha un conteggio alla base. Anche i numeri delle cronache sono probabilmente simbolici.", fonti: [manz]}
+    - {testo: "Quanto credesse alla guerra santa che proclamava.", fonti: [manz, arabshah]}
+  miti:
+    - {mito: "Combatteva per l’islam contro gli infedeli.", realta: "La maggior parte dei suoi avversari e delle sue vittime era musulmana.", fonti: [arabshah, manz]}
+certezza: {livello: medio, motivazione: "Campagne e stragi sono confermate da amici e nemici. I numeri non sono verificabili."}
+conseguenze:
+  breve:
+    - {testo: "La sconfitta ottomana ritarda di mezzo secolo la caduta di Costantinopoli.", fonti: [manz]}
+    - {testo: "Muore nel 1405 mentre marcia contro la Cina.", fonti: [yazdi]}
+  lungo:
+    - {testo: "Sotto i discendenti fioriscono Herat e l’osservatorio di Ulugh Beg. Un altro, Babur, fonda l’impero moghul in India.", fonti: [manz]}
+lettura:
+  testo:
+    - "Le cupole di Samarcanda sono tra le cose più belle fatte da mani umane. Quelle mani erano state portate lì a forza, da città dove altri avevano ammucchiato teste."
+    - "Ogni nazione ha bisogno di ricordi, e può amare quelle cupole senza mentire sul resto. Ibn Arabshah, che aveva tutte le ragioni per odiare, riuscì a scrivere anche le qualità del nemico. Chi oggi lo celebra può fare lo sforzo inverso."
+  fonti: [arabshah, clavijo, yazdi, manz]
+collegati:
+  - {id: gengis-khan, nota: "Il modello che voleva eguagliare."}
+  - {id: baghdad-1258, nota: "La stessa città, distrutta un’altra volta."}
+  - {id: mahmud-ghazna, nota: "Un altro conquistatore dell’India diventato simbolo."}
+fonti:
+  - {id: yazdi, tipo: primaria, citazione: "Sharaf al-Din Yazdi, Zafarnama, 1425, e Nizam al-Din Shami, Zafarnama, 1404", nota: "Storie di corte."}
+  - {id: abru, tipo: primaria, citazione: "Hafiz-i Abru, cronaca, inizio XV secolo", nota: "Testimone a Isfahan, al servizio dei Timuridi."}
+  - {id: arabshah, tipo: primaria, citazione: "Ibn Arabshah, Le meraviglie del destino, 1435", nota: "Vittima e nemico."}
+  - {id: sirhindi, tipo: primaria, citazione: "Yahya Sirhindi, Tarikh-i Mubarak Shahi, circa 1434, e Badauni, XVI secolo", nota: "Cronache del sultanato di Delhi e successive."}
+  - {id: khaldun, tipo: primaria, citazione: "Ibn Khaldun, Autobiografia, incontro del 1401"}
+  - {id: clavijo, tipo: primaria, citazione: "Ruy González de Clavijo, Ambasciata a Tamerlano, 1403-1406"}
+  - {id: statua, tipo: primaria, citazione: "Monumento ad Amir Temur, Tashkent, 1993"}
+  - {id: manz, tipo: secondaria, citazione: "B. F. Manz, The Rise and Rule of Tamerlane, 1989; «Tamerlane’s Career and Its Uses», Journal of World History 13, 2002"}

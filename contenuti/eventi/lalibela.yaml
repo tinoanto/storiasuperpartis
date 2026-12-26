@@ -1,0 +1,107 @@
+id: lalibela
+titolo: Le chiese scavate di Lalibela
+inizio: 1181
+fine: 1221
+dataTesto: circa 1181-1221, con parti forse più antiche
+periodoLocale: dinastia Zagwe
+luoghi:
+  - {nome: Lalibela (Etiopia), lat: 12.03, lon: 39.04}
+  - {nome: Aksum (Etiopia), lat: 14.13, lon: 38.72}
+  - {nome: Il Cairo, lat: 30.05, lon: 31.25}
+aree: [africa-subsahariana]
+temi: [religioni, scienza]
+inBreve: "Sugli altopiani etiopi undici chiese vengono scavate nella roccia dall’alto verso il basso, invece che costruite. La tradizione le attribuisce a un re santo, aiutato dagli angeli. La dinastia che le volle fu poi definita usurpatrice da quella che la rovesciò. Vi si prega ancora oggi."
+antefatti:
+  - {quando: "IV-VII secolo", testo: "Il regno di Aksum diventa cristiano, poi perde le rotte del mar Rosso.", fonti: [phillipson], evento: aksum}
+  - {quando: "XI-XII secolo", testo: "Il potere passa verso sud, alla dinastia Zagwe, di origine agaw secondo la tradizione.", fonti: [derat]}
+fatti:
+  - {testo: "Le undici chiese sono collegate da trincee e gallerie. Bete Giyorgis, a forma di croce, è un blocco unico alto circa 12 metri.", fonti: [sito, phillipson]}
+  - {testo: "Lo studio degli scavi mostra più fasi. Alcuni ambienti erano forse sale o fortificazioni, trasformate poi in chiese.", fonti: [fauvelle, phillipson]}
+  - {testo: "Atti di donazione di terre confermano l’esistenza di re Lalibela e della moglie Masqal Kebra, e il loro sostegno alle chiese.", fonti: [atti, derat]}
+  - {testo: "Nel 1270 Yekuno Amlak abbatté gli Zagwe e si presentò come erede di Salomone.", fonti: [kebra, derat]}
+potere:
+  rapporto: "Un re e il suo clero sopra contadini e scalpellini di cui non conosciamo la condizione."
+  giustificazione: "Dio ordinò a Lalibela di fare in terra ciò che aveva visto in cielo."
+  riscontro: "L’opera dava prestigio a una dinastia che ne aveva bisogno. Se il lavoro fosse pagato, dovuto o forzato non lo dice nessun testo."
+  fonti: [gadla, atti, derat]
+bilancio:
+  vantaggio: "La dinastia, il clero che ebbe terre, i pellegrini."
+  danno: "Non è documentato. Chi scavò per generazioni non è nominato."
+  prevale: "La dinastia salomonica, fino al 1974. Le chiese più a lungo di entrambe."
+  fonti: [atti, derat]
+prospettive:
+  - parte: Re Lalibela e gli Zagwe
+    ruolo: protagonista
+    sintesi: Una Gerusalemme sulle nostre montagne.
+    racconto: "Il fiume in mezzo alle chiese si chiama Giordano. Gli atti lo mostrano generoso con i monasteri. Una cronaca egiziana lo descrive in rapporti con il patriarca d’Alessandria."
+    voce: diretta
+    motivi:
+      obiettivi: "Onorare Dio, unire il regno, essere riconosciuto."
+      timori: "Rivali anche in famiglia, narra la sua vita."
+      convinzioni: "Il re è anche servo della Chiesa."
+    lente: "La sua vita fu scritta circa due secoli dopo."
+    fonti: [atti, gadla, patriarchi]
+  - parte: Dinastia salomonica
+    ruolo: vincitore
+    sintesi: Il trono spetta ai figli di Salomone.
+    racconto: "Il Kebra Nagast racconta del figlio di Salomone e della regina di Saba. Fece degli Zagwe degli intrusi. Eppure la stessa Chiesa venera Lalibela come santo."
+    voce: diretta
+    motivi:
+      obiettivi: "Rendere sacro un cambio di potere."
+      timori: "Che altri facessero lo stesso."
+      convinzioni: "L’Etiopia ha ereditato l’alleanza di Israele."
+    fonti: [kebra, derat]
+  - parte: Scalpellini e contadini
+    ruolo: terzo
+    sintesi: Di giorno noi, di notte gli angeli.
+    racconto: "La leggenda dice che gli angeli continuavano il lavoro. Era un onore, e intanto cancellava le mani umane. I segni degli scalpelli sono ancora sulla roccia."
+    voce: altrui
+    motivi:
+      obiettivi: "Compiere l’opera, vivere, forse guadagnare il cielo."
+      timori: "Fame e crolli. È un’ipotesi."
+      convinzioni: "Una fede condivisa, a giudicare dalla cura dei dettagli."
+    fonti: [gadla, sito]
+  - parte: Clero e abitanti di oggi
+    ruolo: osservatore
+    sintesi: Non è un museo, è la nostra chiesa.
+    racconto: "Decine di migliaia di pellegrini arrivano a Natale. Famiglie che vivevano accanto alle chiese sono state spostate per tutelare il sito. Tra il 2021 e il 2023 la città è stata coinvolta nelle guerre etiopi."
+    voce: altrui
+    interessi: "Chiedono restauri e turismo che non li escludano, e sicurezza."
+    fonti: [unesco]
+intreccio: "Una fede antica, isolata tra regni musulmani ma mai chiusa, e una dinastia in cerca di legittimità produssero insieme un’opera unica. Chi venne dopo ne contestò il trono e ne conservò le preghiere."
+vociMancanti: "Nessun nome di scalpellino. Dei popoli non cristiani della regione, in parte sottomessi in quegli anni, sappiamo da testi di chi li convertiva."
+valutazione:
+  consenso:
+    - {testo: "Le chiese sono opera di etiopi medievali, in continuità con l’arte aksumita.", fonti: [phillipson, fauvelle]}
+  contesi:
+    - {testo: "Quando cominciarono gli scavi. Phillipson propone fasi dal VII-VIII secolo, altri date più tarde.", fonti: [phillipson, fauvelle]}
+    - {testo: "Se il luogo volesse sostituire Gerusalemme dopo la conquista di Saladino nel 1187.", fonti: [derat, phillipson]}
+  miti:
+    - {mito: "Le costruirono i Templari.", realta: "Non c’è alcuna prova. È un altro caso di architettura africana attribuita a europei.", fonti: [phillipson]}
+    - {mito: "Gli Zagwe furono usurpatori.", realta: "È l’accusa dei loro vincitori, scritta dopo.", fonti: [derat]}
+certezza: {livello: medio, motivazione: "Il re e l’opera sono certi. Date precise, tecniche e lavoro restano poco noti."}
+conseguenze:
+  breve:
+    - {testo: "Il nome del re sostituisce quello antico della città, Roha.", fonti: [derat, gadla]}
+  lungo:
+    - {testo: "Il sito è tra i primi iscritti nel Patrimonio mondiale, nel 1978.", fonti: [unesco]}
+lettura:
+  testo:
+    - "Costruire togliendo pietra invece di aggiungerla richiede di non sbagliare mai. Dietro la leggenda degli angeli ci sono persone che sapevano farlo."
+    - "Una dinastia perse il trono e il diritto di raccontarsi. Le rimase la roccia. Oggi il modo migliore di rispettarla è credere che l’abbia scavata chi viveva lì, e chiedersi a quale prezzo."
+  fonti: [gadla, derat, phillipson]
+collegati:
+  - {id: aksum, nota: "Il regno di cui Lalibela riprese le forme."}
+  - {id: grande-zimbabwe, nota: "Un’altra opera africana attribuita a stranieri."}
+  - {id: gerusalemme-1099, nota: "La città santa contesa negli stessi decenni."}
+  - {id: adua, nota: "L’Etiopia indipendente, sette secoli dopo."}
+fonti:
+  - {id: sito, tipo: primaria, citazione: "Lalibela: chiese, trincee e tracce di scavo"}
+  - {id: atti, tipo: primaria, citazione: "Atti di donazione di re Lalibela, copiati nei Vangeli d’oro di Dabra Libanos di Ham, inizio XIII secolo", nota: "Documenti vicini ai fatti."}
+  - {id: gadla, tipo: primaria, citazione: "Gadla Lalibela (Vita di Lalibela), XV secolo", nota: "Agiografia."}
+  - {id: kebra, tipo: primaria, citazione: "Kebra Nagast, XIV secolo", nota: "Testo che legittima la dinastia salomonica."}
+  - {id: patriarchi, tipo: primaria, citazione: "Storia dei patriarchi di Alessandria, sezione sul XIII secolo", nota: "Fonte copta indipendente."}
+  - {id: unesco, tipo: primaria, citazione: "UNESCO, documentazione sul sito «Rock-Hewn Churches, Lalibela», dal 1978"}
+  - {id: phillipson, tipo: secondaria, citazione: "D. W. Phillipson, Ancient Churches of Ethiopia, 2009"}
+  - {id: fauvelle, tipo: secondaria, citazione: "F.-X. Fauvelle-Aymar et al., «Rock-cut stratigraphy: sequencing the Lalibela churches», Antiquity 84, 2010"}
+  - {id: derat, tipo: secondaria, citazione: "M.-L. Derat, L’énigme d’une dynastie sainte et usurpatrice dans le royaume chrétien d’Éthiopie, 2018"}

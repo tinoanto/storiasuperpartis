@@ -105,6 +105,7 @@ collegati:
   - {id: conquiste-arabe, nota: "Le prime spedizioni arabe nel Sind."}
   - {id: karbala, nota: "La frattura tra musulmani, riaperta a Multan e Rayy."}
   - {id: spartizione-india, nota: "Dove portò l’idea di due popoli inconciliabili."}
+  - {id: tamerlano, nota: "Il saccheggio di Delhi, quattro secoli dopo."}
 fonti:
   - {id: birunifonte, tipo: primaria, citazione: "Al-Biruni, Libro sull’India, circa 1030, capitoli 1 e 58", nota: "Contemporaneo, critico verso il proprio sovrano."}
   - {id: utbi, tipo: primaria, citazione: "Al-‘Utbi, Kitab al-Yamini, circa 1021", nota: "Segretario del sultano, celebrativo."}

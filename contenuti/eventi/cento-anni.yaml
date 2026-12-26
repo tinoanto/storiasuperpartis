@@ -1,0 +1,122 @@
+id: cento-anni
+titolo: La guerra dei Cent’anni
+inizio: 1337
+fine: 1453
+dataTesto: 1337-1453
+periodoLocale: basso Medioevo
+luoghi:
+  - {nome: Crécy, lat: 50.25, lon: 1.88}
+  - {nome: Limoges, lat: 45.83, lon: 1.26}
+  - {nome: Azincourt, lat: 50.46, lon: 2.13}
+  - {nome: Orléans, lat: 47.9, lon: 1.91}
+  - {nome: Rouen, lat: 49.44, lon: 1.1}
+  - {nome: Bordeaux, lat: 44.84, lon: -0.58}
+aree: [europa]
+temi: [guerre, economia]
+inBreve: "Due famiglie imparentate si contendono la corona di Francia per più di un secolo. Ricordiamo arcieri, cavalieri e Giovanna d’Arco. La strategia più usata fu però bruciare villaggi, perché il nemico non potesse più pagare le tasse. Lo sapevano bene i contadini, saccheggiati anche dai propri soldati durante le tregue."
+antefatti:
+  - {quando: "1066-1259", testo: "I re d’Inghilterra sono anche signori di terre in Francia. Ne perdono gran parte, tranne la Guascogna.", fonti: [curry]}
+  - {quando: "1328-1337", testo: "Muore l’ultimo re capetingio diretto. Edoardo III d’Inghilterra, nipote per parte di madre, è escluso in favore di Filippo VI. Nel 1337 Filippo confisca la Guascogna.", fonti: [curry, froissart]}
+fatti:
+  - {testo: "Gli inglesi vinsero a Crécy nel 1346, a Poitiers nel 1356 e ad Azincourt nel 1415. Qui Enrico V fece uccidere molti prigionieri.", fonti: [froissart, curry]}
+  - {testo: "Le chevauchées erano marce di saccheggio. Nel 1355 il Principe Nero attraversò la Linguadoca bruciando centinaia di borghi.", fonti: [lettera, barber]}
+  - {testo: "A Limoges, nel 1370, Froissart parla di oltre 3.000 civili uccisi. Un testo locale ne indica circa 300.", fonti: [froissart, barber]}
+  - {testo: "Nel 1429 Giovanna d’Arco contribuì a liberare Orléans. Catturata dai Borgognoni e venduta agli inglesi, fu bruciata a Rouen nel 1431.", fonti: [processo]}
+  - {testo: "Nel 1453 i francesi presero Bordeaux. Agli inglesi restò solo Calais.", fonti: [curry]}
+potere:
+  rapporto: "Regni in grado di vincersi battaglie a vicenda, e nessuno in grado di difendere chi li manteneva."
+  giustificazione: "Il diritto ereditario alla corona, per entrambi."
+  riscontro: "La pretesa inglese serviva anche a difendere la Guascogna e a trattare. Le devastazioni colpivano di proposito chi non combatteva."
+  fonti: [lettera, froissart, curry]
+bilancio:
+  vantaggio: "Capitani e nobili arricchiti da riscatti e bottino. Alla lunga la monarchia francese, con tasse ed esercito permanenti."
+  danno: "I contadini di Francia, e quelli del nord dell’Inghilterra attaccati dagli scozzesi. Le donne violentate dalle compagnie."
+  prevale: "I Valois."
+  fonti: [venette, borghese, curry]
+prospettive:
+  - parte: Corona e soldati d’Inghilterra
+    ruolo: sconfitto
+    sintesi: Reclamo ciò che è mio per sangue.
+    racconto: "Per un arciere la guerra era paga e possibilità di fortuna. Un consigliere del Principe Nero scrisse con soddisfazione che i borghi bruciati rendevano al re di Francia più di metà del regno."
+    voce: diretta
+    motivi:
+      obiettivi: "Corona, Guascogna, vino, riscatti."
+      timori: "L’alleanza della Francia con la Scozia."
+      convinzioni: "Le vittorie mostrano il favore di Dio."
+    fonti: [lettera, froissart]
+  - parte: Corona di Francia
+    ruolo: vincitore
+    sintesi: Nessuna donna può trasmettere il trono.
+    racconto: "Fu la ragione invocata per escludere Edoardo. Il regno attraversò sconfitte, un re malato di mente e una guerra civile tra Borgognoni e Armagnacchi. Carlo VII non fece nulla di noto per salvare Giovanna, e la riabilitò quando gli convenne."
+    voce: altrui
+    motivi:
+      obiettivi: "Un regno intero sotto un solo re."
+      timori: "Principi troppo potenti in casa."
+      convinzioni: "Il re di Francia è unto da Dio."
+    fonti: [processo, curry]
+  - parte: Contadini
+    ruolo: vittima
+    sintesi: I nobili ci divorano e non ci difendono.
+    racconto: "Il frate Jean de Venette, di origine contadina, descrive campi incolti e campane mute per paura. Nel 1358 la rivolta detta Jacquerie uccise nobili e bruciò castelli. La repressione uccise molte più persone."
+    voce: altrui
+    motivi:
+      obiettivi: "Seminare, vivere, essere protetti in cambio delle tasse."
+      timori: "Soldati di ogni bandiera."
+      convinzioni: "Il patto con i signori è stato tradito."
+    fonti: [venette]
+  - parte: Giovanna d’Arco
+    ruolo: vittima
+    sintesi: Se non sono in grazia, Dio mi ci metta. Se ci sono, mi ci tenga.
+    racconto: "Aveva circa diciannove anni e rispondeva così a decine di teologi. Il tribunale era di francesi legati agli inglesi. La condannarono anche per gli abiti da uomo."
+    voce: diretta
+    motivi:
+      obiettivi: "Far incoronare il re, mandare a casa gli inglesi."
+      timori: "Il fuoco. Preferirei essere decapitata sette volte, disse."
+      convinzioni: "Le voci vengono da Dio."
+    fonti: [processo]
+  - parte: Guasconi
+    ruolo: terzo
+    sintesi: Meglio un re lontano, che compra il nostro vino.
+    racconto: "Sudditi dei re d’Inghilterra da tre secoli, molti non si sentivano occupati. Bordeaux nel 1452 richiamò gli inglesi. I nuovi padroni francesi imposero tasse e fortezze."
+    voce: altrui
+    motivi:
+      obiettivi: "Privilegi e commercio."
+      timori: "I funzionari di Parigi."
+      convinzioni: "Fedeltà al signore, non a una nazione."
+    fonti: [curry, froissart]
+intreccio: "Un vassallo che era anche re, una successione incerta e la lana delle Fiandre bastarono a cominciare. Continuare conveniva a chi viveva di riscatti. La tregua lasciava i soldati senza paga, e i contadini scoprivano che la pace poteva essere peggiore."
+vociMancanti: "I contadini non hanno scritto la propria versione della Jacquerie. Le donne dei villaggi compaiono nelle suppliche di grazia dei soldati, come episodi."
+valutazione:
+  consenso:
+    - {testo: "La devastazione dei civili fu una strategia, non un effetto secondario.", fonti: [barber, curry, lettera]}
+  contesi:
+    - {testo: "Se Edoardo III volesse davvero il trono o usasse la pretesa per trattare.", fonti: [curry]}
+    - {testo: "Quanti morirono a Limoges.", fonti: [barber, froissart]}
+    - {testo: "Quanto del calo della popolazione francese sia dovuto alla guerra e quanto alla peste, che pesò di più.", fonti: [curry]}
+  miti:
+    - {mito: "Fu una guerra tra due nazioni.", realta: "Molti francesi combatterono per il re inglese. Il sentimento nazionale crebbe durante la guerra, e più ancora nei racconti successivi.", fonti: [curry]}
+    - {mito: "Giovanna fu bruciata dagli inglesi.", realta: "Gli inglesi la vollero morta. La consegnarono e la giudicarono dei francesi.", fonti: [processo]}
+certezza: {livello: alto, motivazione: "Cronache, conti e processi sono abbondanti. Le cifre delle stragi restano dubbie."}
+conseguenze:
+  breve:
+    - {testo: "In Inghilterra tasse di guerra contribuiscono alla rivolta contadina del 1381. Dopo la sconfitta scoppia la guerra delle Due Rose.", fonti: [curry]}
+  lungo:
+    - {testo: "Francia e Inghilterra diventano Stati più accentrati e distinti.", fonti: [curry]}
+    - {testo: "Giovanna, santa dal 1920, è invocata da repubblicani, cattolici, femministe ed estrema destra.", fonti: [curry]}
+lettura:
+  testo:
+    - "I cronisti amavano i duelli e contavano i cavalieri morti. Il frate Venette contava i campi non seminati. È lui che ci dice che cosa fu la guerra per la maggior parte delle persone."
+    - "Entrambi i re avevano qualche ragione sulle carte. Nessuno dei due ne aveva per bruciare Carcassonne bassa o Limoges. Chi vinse costruì uno Stato, e ci volle molto perché quello Stato cominciasse a proteggere chi lo pagava."
+  fonti: [venette, lettera, froissart, curry]
+collegati:
+  - {id: peste-nera, nota: "L’epidemia che attraversò la guerra."}
+  - {id: magna-carta, nota: "I baroni inglesi e le terre perse in Francia."}
+  - {id: catari, nota: "Come la Linguadoca era passata alla corona francese."}
+fonti:
+  - {id: froissart, tipo: primaria, citazione: "Jean Froissart, Chroniques, circa 1370-1400", nota: "Ama la cavalleria. Le cifre sono spesso gonfiate."}
+  - {id: lettera, tipo: primaria, citazione: "Lettera di John Wingfield sulla spedizione del 1355, in Robert di Avesbury", nota: "Voce di chi organizzò i saccheggi."}
+  - {id: venette, tipo: primaria, citazione: "Cronaca detta di Jean de Venette, anni 1340-1368", nota: "Vicina ai contadini."}
+  - {id: borghese, tipo: primaria, citazione: "Diario di un borghese di Parigi, 1405-1449", nota: "Di parte borgognona."}
+  - {id: processo, tipo: primaria, citazione: "Atti del processo di condanna di Giovanna d’Arco, 1431, e del processo di annullamento, 1456"}
+  - {id: curry, tipo: secondaria, citazione: "A. Curry, The Hundred Years War, 2ª ed. 2003", nota: "Storica britannica."}
+  - {id: barber, tipo: secondaria, citazione: "R. Barber, Edward, Prince of Wales and Aquitaine, 1978"}
