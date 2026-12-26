@@ -1,0 +1,104 @@
+id: pueblo-1680
+titolo: "La rivolta dei pueblo"
+inizio: 1680
+fine: 1692
+dataTesto: "1680-1692"
+periodoLocale: "Nuovo Messico spagnolo"
+luoghi:
+  - {nome: "Santa Fe", lat: 35.69, lon: -105.94}
+  - {nome: "Taos Pueblo", lat: 36.44, lon: -105.55}
+  - {nome: "El Paso", lat: 31.76, lon: -106.49}
+aree: [nord-america]
+temi: [diritti, religioni, colonialismo]
+inBreve: "Corridori portano di villaggio in villaggio corde annodate: ogni giorno se ne scioglie un nodo. All’ultimo, decine di comunità pueblo che parlano lingue diverse insorgono insieme e cacciano gli spagnoli. Per dodici anni sono liberi. È la rivolta indigena più riuscita dell’America del Nord."
+antefatti:
+  - {quando: "1598-1599", testo: "Juan de Oñate occupa il Nuovo Messico. Ad Acoma, dopo l’uccisione di alcuni soldati, fa morire centinaia di persone e condanna gli uomini al taglio di un piede.", fonti: [onate]}
+  - {quando: "1630-1675", testo: "Missionari e governatori si disputano il lavoro indigeno. Siccità, fame, malattie e razzie apache dimezzano la popolazione. Nel 1675 quarantasette capi religiosi sono frustati e alcuni impiccati.", fonti: [hackett, liebmann]}
+fatti:
+  - {testo: "Il 10 agosto 1680 i pueblo attaccarono missioni e fattorie. Uccisero circa 400 spagnoli, tra cui 21 frati su 33.", fonti: [hackett]}
+  - {testo: "Assediarono Santa Fe e tolsero l’acqua. Circa 2.000 spagnoli e alleati furono lasciati ritirare verso El Paso.", fonti: [hackett]}
+  - {testo: "Popé, religioso di Ohkay Owingeh, frustato nel 1675, ordinò di distruggere le croci e lavarsi via il battesimo nel fiume.", fonti: [testimoni]}
+  - {testo: "Nel 1692 Diego de Vargas rientrò quasi senza combattere. L’anno dopo prese Santa Fe con la forza e fece fucilare settanta uomini. Nel 1696 represse un’altra rivolta.", fonti: [vargas]}
+potere:
+  rapporto: "Circa 17.000 pueblo sotto 2.500 coloni con cavalli, armi e tribunali."
+  giustificazione: "Salvare le anime e punire la stregoneria."
+  riscontro: "I frati distruggevano maschere e luoghi sacri. L’encomienda prendeva mais e coperte anche negli anni di fame."
+  fonti: [hackett, liebmann]
+bilancio:
+  vantaggio: "Le comunità pueblo, per dodici anni e in parte per sempre. I popoli delle pianure, che ottennero cavalli."
+  danno: "I coloni uccisi, famiglie comprese. I pueblo, prima e durante la riconquista."
+  prevale: "Gli spagnoli tornarono, ma senza encomienda e con più rispetto per i riti."
+  fonti: [vargas, liebmann, knaut]
+prospettive:
+  - parte: "Pueblo insorti"
+    ruolo: protagonista
+    sintesi: "Vivremo secondo la legge degli antenati, e il mais sarà abbondante."
+    racconto: "Pedro Naranjo, ottantenne catturato nel 1681, spiegò agli spagnoli i motivi: ci avevano vietato le danze. Altri testimoni dissero che le fatiche erano insopportabili e che non restava tempo per i campi."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare alla propria vita e ai propri riti."
+      timori: "Altra fame, altri roghi di maschere."
+      convinzioni: "Senza danze la pioggia non viene."
+    lente: "Risposte date in prigionia."
+    fonti: [testimoni]
+  - parte: "Frati e coloni"
+    ruolo: sconfitto
+    sintesi: "Il demonio li ha ingannati."
+    racconto: "Il governatore Otermín cercò colpevoli e riti diabolici. Qualche frate ammise che gli abusi dei governatori avevano rovinato tutto. I governatori accusavano i frati."
+    voce: diretta
+    motivi:
+      obiettivi: "Convertire, vivere di lavoro altrui."
+      timori: "Essere uccisi in una terra lontana."
+      convinzioni: "La vera fede dà diritto a governare."
+    fonti: [hackett]
+  - parte: "Pueblo rimasti con gli spagnoli"
+    ruolo: terzo
+    sintesi: "La mia famiglia è divisa tra due mondi."
+    racconto: "Isleta e altri villaggi del sud non si unirono. Alcuni seguirono gli spagnoli a El Paso e i loro discendenti vivono ancora lì."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza."
+      timori: "La vendetta degli uni e degli altri."
+      convinzioni: "Si può essere pueblo e cristiani."
+    fonti: [testimoni, knaut]
+  - parte: "Pueblo di oggi"
+    ruolo: osservatore
+    sintesi: "Fu la prima rivoluzione americana."
+    racconto: "Nel 2005 una statua di Popé, scolpita da un artista di Jemez, è entrata nel Campidoglio di Washington. La memoria orale ricorda i corridori Catua e Omtua, catturati e giustiziati il giorno prima."
+    voce: diretta
+    interessi: "Riconoscimento e difesa della cultura."
+    fonti: [statua, liebmann]
+intreccio: "Finché pioveva, molti accettarono battesimo e danze insieme. Con la siccità, gli dèi vietati sembrarono l’unica salvezza. Le frustate del 1675 diedero alla rabbia dei capi. Scacciati gli spagnoli, tornarono anche le divisioni tra i villaggi."
+vociMancanti: "Le donne pueblo, che costruivano e possedevano le case. Gli apache e i navajo, visti sempre come minaccia. Gli africani e i meticci della colonia."
+valutazione:
+  consenso:
+    - {testo: "Abusi di lavoro, repressione religiosa e crisi ambientale agirono insieme.", fonti: [knaut, liebmann]}
+  contesi:
+    - {testo: "Quanto contasse Popé rispetto agli altri capi, e se fosse diventato autoritario.", fonti: [testimoni, liebmann]}
+    - {testo: "Quanti abitanti avessero i pueblo prima del contatto. Le stime vanno da 60.000 a oltre 80.000.", fonti: [liebmann, knaut]}
+  miti:
+    - {mito: "La riconquista del 1692 fu senza sangue.", realta: "Il primo ingresso lo fu quasi. Seguirono anni di combattimenti e esecuzioni.", fonti: [vargas]}
+    - {mito: "I pueblo cancellarono tutto ciò che era spagnolo.", realta: "Tennero pecore, cavalli, alcune colture e in certi luoghi anche oggetti cristiani.", fonti: [liebmann]}
+certezza: {livello: alto, motivazione: "Gli interrogatori conservano motivi indigeni in modo raro. Gli scavi li confermano."}
+conseguenze:
+  breve:
+    - {testo: "Le mandrie lasciate dagli spagnoli diffondono il cavallo tra i popoli delle pianure.", fonti: [knaut]}
+  lungo:
+    - {testo: "Diciannove comunità pueblo vivono ancora nel Nuovo Messico, con lingue e riti propri.", fonti: [liebmann]}
+lettura:
+  testo:
+    - "Gli insorti uccisero anche famiglie. Lasciarono però uscire vivi i duemila rimasti a Santa Fe. Oñate, ottant’anni prima, ad Acoma non lo aveva fatto."
+    - "Gli spagnoli chiesero ai prigionieri perché si fossero ribellati, e scrissero le risposte senza capirle. Tre secoli dopo quelle carte dicono con chiarezza ciò che volevano: danzare, seminare, essere lasciati in pace."
+  fonti: [testimoni, hackett, vargas, liebmann]
+collegati:
+  - {id: conquista-inca, nota: "La conquista spagnola nelle Ande."}
+  - {id: re-filippo, nota: "La rivolta algonchina di cinque anni prima."}
+  - {id: tenochtitlan, nota: "L’inizio del dominio spagnolo più a sud."}
+fonti:
+  - {id: testimoni, tipo: primaria, citazione: "Interrogatori di Pedro Naranjo, Juan e altri pueblo, dicembre 1681", nota: "Voci indigene raccolte da spagnoli."}
+  - {id: hackett, tipo: primaria, citazione: "Lettere e atti di Antonio de Otermín, 1680-1682, editi da C. W. Hackett, 1942"}
+  - {id: onate, tipo: primaria, citazione: "Atti del processo contro Acoma, 1599"}
+  - {id: vargas, tipo: primaria, citazione: "Diego de Vargas, diari, 1691-1696"}
+  - {id: statua, tipo: primaria, citazione: "Statua di Popé di Cliff Fragua, National Statuary Hall, 2005"}
+  - {id: knaut, tipo: secondaria, citazione: "A. L. Knaut, The Pueblo Revolt of 1680, 1995"}
+  - {id: liebmann, tipo: secondaria, citazione: "M. Liebmann, Revolt: An Archaeological History of Pueblo Resistance, 2012", nota: "Lavoro svolto con la comunità di Jemez."}

@@ -1,0 +1,116 @@
+id: corea-1592
+titolo: "L’invasione giapponese della Corea"
+inizio: 1592
+fine: 1598
+dataTesto: "1592-1598"
+periodoLocale: "guerra Imjin; epoca Sengoku-Azuchi, dinastia Joseon"
+luoghi:
+  - {nome: "Busan", lat: 35.1, lon: 129.04}
+  - {nome: "Seul", lat: 37.57, lon: 126.98}
+  - {nome: "Kyoto", lat: 35.01, lon: 135.77}
+  - {nome: "Myeongnyang", lat: 34.57, lon: 126.31}
+aree: [asia-orientale]
+temi: [guerre, economia]
+inBreve: "Appena unificato il Giappone, Toyotomi Hideyoshi vuole conquistare la Cina e chiede alla Corea di lasciarlo passare. Al rifiuto manda oltre 150.000 uomini. In sette anni la penisola è devastata, decine di migliaia di persone sono deportate e i soldati spediscono in patria nasi sotto sale come prova delle uccisioni."
+antefatti:
+  - {quando: "1467-1590", testo: "Un secolo di guerre civili lascia in Giappone centinaia di migliaia di uomini addestrati a combattere. Hideyoshi li riunisce sotto di sé.", fonti: [turnbull]}
+  - {quando: "1392-1592", testo: "La Corea di Joseon vive in pace e riconosce la Cina dei Ming come potenza superiore. L’esercito è trascurato e la corte divisa in fazioni.", fonti: [ryu, swope]}
+fatti:
+  - {testo: "Nel maggio 1592 i giapponesi sbarcarono a Busan e in tre settimane presero Seul. Il re fuggì verso nord e una folla bruciò i registri degli schiavi.", fonti: [ryu]}
+  - {testo: "L’ammiraglio Yi Sun-sin tagliò i rifornimenti via mare. Bande di volontari e monaci buddhisti combatterono nelle campagne. Dal 1593 intervenne la Cina.", fonti: [yi, swope]}
+  - {testo: "Nella seconda invasione, del 1597, i comandanti rilasciavano ricevute per i nasi tagliati. Il tumulo di Kyoto ne conterrebbe circa 38.000, secondo la tradizione.", fonti: [keinen, ricevute]}
+  - {testo: "Decine di migliaia di coreani furono portati in Giappone. Tra loro ceramisti e studiosi. Molti furono venduti, anche ai portoghesi.", fonti: [kanghang, kitajima]}
+potere:
+  rapporto: "Il più grande esercito dell’epoca, veterano e armato di archibugi, contro un paese impreparato."
+  giustificazione: "Unire il mondo sotto un solo governo. Punire la Corea che negava il passaggio."
+  riscontro: "La Corea non aveva minacciato nessuno. Hideyoshi aveva già distribuito sulla carta le terre da conquistare."
+  fonti: [hideyoshi, ryu, swope]
+bilancio:
+  vantaggio: "Mercanti di schiavi, signori che ottennero ceramisti. Tokugawa Ieyasu, che non partecipò e prese poi il potere. I manciù, mentre la Cina si indeboliva."
+  danno: "Il popolo coreano, tra stragi, fame ed epidemie. I contadini giapponesi arruolati come portatori."
+  prevale: "Nessuno. Alla morte di Hideyoshi le truppe tornarono a casa."
+  fonti: [ryu, keinen, swope]
+prospettive:
+  - parte: "Hideyoshi e i suoi generali"
+    ruolo: responsabile
+    sintesi: "Farò della Cina una mia provincia."
+    racconto: "Nelle lettere si dice nato dal sole e promette al nipote un palazzo a Pechino. Alcuni suoi comandanti, come Konishi, cercavano in segreto un accordo."
+    voce: diretta
+    motivi:
+      obiettivi: "Gloria, terre per i guerrieri, commercio con la Cina."
+      timori: "Che i signori armati, senza guerre, si rivoltassero."
+      convinzioni: "Chi ha unito il Giappone può unire tutto."
+    fonti: [hideyoshi, turnbull]
+  - parte: "Corte e popolo di Corea"
+    ruolo: vittima
+    sintesi: "Guardo indietro perché non accada di nuovo."
+    racconto: "Il ministro Ryu Seong-ryong scrisse un libro per correggere gli errori, compresi i propri. Descrive gente che mangia erba e bambini accanto a madri morte."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere e scacciare l’invasore."
+      timori: "La fame, e anche i soldati alleati che saccheggiavano."
+      convinzioni: "Il governo deve rispondere al popolo delle proprie colpe."
+    fonti: [ryu]
+  - parte: "Yi Sun-sin"
+    ruolo: protagonista
+    sintesi: "La spada misura il cielo, e io non dormo."
+    racconto: "Il suo diario alterna battaglie, malattia, incubi, il dolore per la madre. Fu incarcerato e torturato per ordine del re, poi richiamato. Nel 1597 fermò oltre cento navi con tredici."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere il mare."
+      timori: "Gli intrighi di corte."
+      convinzioni: "Fedeltà al paese anche quando il re sbaglia."
+    fonti: [yi]
+  - parte: "Il monaco Keinen"
+    ruolo: osservatore
+    sintesi: "Ho visto l’inferno in questa vita."
+    racconto: "Medico buddhista al seguito delle truppe giapponesi, annotò in versi mercanti che legavano coreani per il collo e li spingevano con i bastoni."
+    voce: diretta
+    interessi: "Testimoniare e pregare. Restava però nell’esercito che faceva questo."
+    fonti: [keinen]
+  - parte: "La Cina dei Ming"
+    ruolo: terzo
+    sintesi: "Se cadono le labbra, i denti sentono freddo."
+    racconto: "L’imperatore Wanli mandò truppe per proteggere un vassallo e il proprio confine. I suoi soldati salvarono Pyongyang e presero viveri ai contadini."
+    voce: altrui
+    motivi:
+      obiettivi: "Tenere il Giappone lontano da Pechino."
+      timori: "Un’altra guerra oltre a quelle in Mongolia e nel sudovest."
+      convinzioni: "L’ordine del mondo ha un centro."
+    fonti: [swope]
+intreccio: "Un esercito cresciuto nella guerra civile aveva bisogno di altra terra. Un re lontano dalla realtà militare rispose tardi. La Cina intervenne per sé e pagò un prezzo che non aveva previsto. Tutti finirono la guerra più deboli."
+vociMancanti: "I coreani che non tornarono dal Giappone. Gli schiavi che a Seul bruciarono i registri, ricordati solo come rivoltosi. Le donne violentate, poi spesso respinte dalle famiglie."
+valutazione:
+  consenso:
+    - {testo: "La guerra fu un’aggressione, e le forze navali coreane e l’intervento cinese impedirono la conquista.", fonti: [swope, turnbull]}
+  contesi:
+    - {testo: "Quanti morirono. Si leggono cifre fino a due milioni, senza conteggi affidabili.", fonti: [turnbull, swope]}
+    - {testo: "Quanti furono deportati, da 50.000 a oltre 100.000 secondo gli autori.", fonti: [kitajima]}
+  miti:
+    - {mito: "Le navi tartaruga erano interamente corazzate di ferro.", realta: "Il tetto aveva punte e forse piastre. Le fonti coreane del tempo non parlano di corazza di ferro.", fonti: [yi, turnbull]}
+certezza: {livello: alto, motivazione: "Ci sono diari e documenti di coreani, giapponesi e cinesi. Le cifre complessive sono stime."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1607 Corea e Giappone riprendono i rapporti e alcuni prigionieri tornano.", fonti: [kanghang]}
+  lungo:
+    - {testo: "La memoria della guerra pesa sui rapporti tra i due paesi, e si somma a quella del Novecento.", fonti: [turnbull]}
+    - {testo: "I ceramisti deportati fondano tradizioni giapponesi celebri, come quella di Arita.", fonti: [kitajima]}
+lettura:
+  testo:
+    - "Hideyoshi unificò il proprio paese e ne approfittò per distruggerne un altro. Le due cose nacquero dalla stessa forza, e la prima non dà nessun titolo alla seconda."
+    - "Un ministro coreano scrisse i propri errori e un monaco giapponese ciò che vedeva fare ai suoi. Se la memoria di quella guerra cominciasse da loro due, dividerebbe meno."
+  fonti: [ryu, keinen, hideyoshi, swope]
+collegati:
+  - {id: samurai, nota: "I guerrieri di cui Hideyoshi aveva ereditato il mondo."}
+  - {id: banda, nota: "Mercenari giapponesi al servizio degli olandesi, pochi anni dopo."}
+  - {id: hiroshima, nota: "L’altra grande guerra d’espansione giapponese e la sua fine."}
+fonti:
+  - {id: ryu, tipo: primaria, citazione: "Ryu Seong-ryong, Jingbirok (Libro delle correzioni), circa 1604", nota: "Ministro coreano, riconosce i propri errori."}
+  - {id: yi, tipo: primaria, citazione: "Yi Sun-sin, Nanjung ilgi (Diario di guerra), 1592-1598"}
+  - {id: keinen, tipo: primaria, citazione: "Keinen, Chosen nichinichiki (Diario di Corea), 1597-1598", nota: "Testimone giapponese critico."}
+  - {id: hideyoshi, tipo: primaria, citazione: "Toyotomi Hideyoshi, lettere al re di Corea e al nipote Hidetsugu, 1590-1592"}
+  - {id: ricevute, tipo: primaria, citazione: "Ricevute per i nasi rilasciate alle famiglie Kikkawa e Nabeshima, 1597", nota: "Ammissione dei responsabili."}
+  - {id: kanghang, tipo: primaria, citazione: "Kang Hang, Kanyangnok, circa 1600", nota: "Studioso coreano prigioniero in Giappone."}
+  - {id: turnbull, tipo: secondaria, citazione: "S. Turnbull, Samurai Invasion: Japan’s Korean War, 2002"}
+  - {id: swope, tipo: secondaria, citazione: "K. M. Swope, A Dragon’s Head and a Serpent’s Tail, 2009", nota: "Usa soprattutto fonti cinesi."}
+  - {id: kitajima, tipo: secondaria, citazione: "Kitajima Manji, Hideyoshi no Chosen shinryaku, 2002", nota: "Storico giapponese critico dell’invasione."}

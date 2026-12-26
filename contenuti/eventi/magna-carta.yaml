@@ -99,6 +99,7 @@ collegati:
   - {id: hammurabi, nota: "Leggi scritte da un re, non contro un re."}
   - {id: atene, nota: "Un’altra libertà che escludeva molti."}
   - {id: dichiarazione-1948, nota: "Il principio esteso a tutti."}
+  - {id: rivoluzione-inglese, nota: "Il parlamento che la usò contro gli Stuart."}
 fonti:
   - {id: carta, tipo: primaria, citazione: "Magna Carta, 15 giugno 1215, in particolare clausole 10, 11, 20, 39, 40, 54, 61"}
   - {id: articoli, tipo: primaria, citazione: "Articoli dei baroni, giugno 1215"}

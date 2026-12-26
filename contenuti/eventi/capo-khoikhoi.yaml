@@ -1,0 +1,109 @@
+id: capo-khoikhoi
+titolo: "Il Capo: olandesi e khoikhoi"
+inizio: 1652
+fine: 1713
+dataTesto: "1652-1713"
+periodoLocale: "Compagnia olandese delle Indie orientali"
+luoghi:
+  - {nome: "Città del Capo", lat: -33.92, lon: 18.42}
+  - {nome: "Saldanha", lat: -33.01, lon: 17.94}
+  - {nome: "Stellenbosch", lat: -33.93, lon: 18.86}
+aree: [africa-subsahariana]
+temi: [colonialismo, epidemie, economia]
+inBreve: "La Compagnia olandese vuole solo un orto e acqua per le navi dirette in Asia. In sessant’anni i pastori khoikhoi perdono pascoli, bestiame e indipendenza. Un’epidemia di vaiolo ne uccide poi un numero enorme. Da quell’orto nasce il Sudafrica, con schiavi portati da due oceani."
+antefatti:
+  - {quando: "da circa 2.000 anni fa", testo: "Pastori khoikhoi portano pecore e bovini nel sud dell’Africa, dove i san vivono di caccia e raccolta da tempi antichissimi.", fonti: [elphick]}
+  - {quando: "1488-1647", testo: "Navi europee si fermano al Capo e barattano ferro e rame con bestiame. Nel 1510 i khoikhoi uccidono il viceré portoghese Almeida dopo una razzia dei suoi.", fonti: [elphick], evento: vasco-da-gama}
+fatti:
+  - {testo: "Jan van Riebeeck sbarcò nell’aprile 1652. Nel 1657 la Compagnia diede campi a uomini liberi, sui pascoli dei khoikhoi.", fonti: [riebeeck]}
+  - {testo: "Nel 1659-1660 il capo Doman guidò una guerra. Alle trattative i khoikhoi chiesero se in Olanda avrebbero potuto fare lo stesso. Van Riebeeck rispose che la terra era stata persa in guerra.", fonti: [riebeeck]}
+  - {testo: "Dal 1658 arrivarono schiavi da Angola, Madagascar, India e Indonesia.", fonti: [schiavi, elphick]}
+  - {testo: "Una seconda guerra, dal 1673 al 1677, tolse ai cochoqua circa 14.000 capi di bestiame, secondo i registri.", fonti: [giornale, elphick]}
+  - {testo: "Nel 1713 il vaiolo, arrivato con la biancheria di una nave, uccise gran parte dei khoikhoi del Capo. I contemporanei dissero che ne restava uno su dieci.", fonti: [valentyn, elphick]}
+potere:
+  rapporto: "Una compagnia privata con fucili, forti e navi, contro gruppi di pastori rivali tra loro."
+  giustificazione: "Terra non coltivata, dunque libera. Poi, diritto di conquista."
+  riscontro: "Van Riebeeck annotò di suo pugno che i khoikhoi avevano rivendicato la proprietà con buone ragioni."
+  fonti: [riebeeck]
+bilancio:
+  vantaggio: "La Compagnia, i coloni."
+  danno: "I khoikhoi e i san, le persone schiavizzate."
+  prevale: "I coloni, i cui discendenti governarono fino al 1994."
+  fonti: [elphick, schiavi]
+prospettive:
+  - parte: "Compagnia olandese"
+    ruolo: responsabile
+    sintesi: "Il bestiame è molto e le loro parole sono troppe."
+    racconto: "Il diario di Van Riebeeck mescola prudenza e tentazione. Più volte propose di catturare tutti e prendere le mandrie. I direttori ad Amsterdam rifiutarono, per evitare spese."
+    voce: diretta
+    motivi:
+      obiettivi: "Carne fresca e verdure per le navi."
+      timori: "Costi, attacchi, scorbuto."
+      convinzioni: "Ciò che non è coltivato non ha padrone."
+    fonti: [riebeeck]
+  - parte: "Khoikhoi"
+    ruolo: vittima
+    sintesi: "Chi deve cedere, il padrone antico o lo straniero?"
+    racconto: "Queste parole sono riportate dal diario olandese del 1660. Autshumao, imprigionato a Robben Island, fuggì in barca a remi. Molti finirono pastori del proprio bestiame presso i coloni."
+    voce: altrui
+    motivi:
+      obiettivi: "Riavere pascoli e acqua."
+      timori: "Perdere le mandrie, cioè tutto."
+      convinzioni: "La terra si usa insieme e non si vende."
+    lente: "Parole tradotte e scritte dal nemico."
+    fonti: [riebeeck, elphick]
+  - parte: "Krotoa, detta Eva"
+    ruolo: terzo
+    sintesi: "Traducevo per tutti e non appartenevo a nessuno."
+    racconto: "Nipote di Autshumao, cresciuta in casa Van Riebeeck, fu interprete tra i due mondi. Sposò un chirurgo. Rimasta vedova, le tolsero i figli e morì a Robben Island nel 1674."
+    voce: altrui
+    motivi:
+      obiettivi: "Fare da ponte e vivere con dignità."
+      timori: "Il sospetto di entrambe le parti."
+      convinzioni: "Due lingue e due modi di pregare."
+    fonti: [riebeeck, giornale]
+  - parte: "Schiavi del Capo"
+    ruolo: vittima
+    sintesi: "Il mio nome vero non è quello che mi hanno dato."
+    racconto: "Venivano da popoli lontanissimi tra loro. Verbali di tribunali conservano le loro parole. Dalle cucine e dalle moschee clandestine nacquero la comunità malese del Capo e parte della lingua afrikaans."
+    voce: diretta
+    motivi:
+      obiettivi: "Fuggire, tornare, tenere i figli."
+      timori: "Frusta e supplizi."
+      convinzioni: "L’islam, per molti, come casa."
+    fonti: [schiavi]
+intreccio: "La Compagnia cercava di spendere poco, e i coloni di guadagnare. Ogni capo di bestiame comprato indeboliva chi lo vendeva. Quando i khoikhoi capirono che gli ospiti non sarebbero ripartiti, i pascoli migliori erano già recintati."
+vociMancanti: "I san, trattati dai coloni come animali da cacciare nel secolo successivo. Nessun testo khoikhoi di quell’epoca. Molte delle loro lingue sono scomparse."
+valutazione:
+  consenso:
+    - {testo: "I khoikhoi persero l’indipendenza per la perdita di terre e bestiame, prima ancora del vaiolo.", fonti: [elphick]}
+    - {testo: "La colonia dipese presto dal lavoro degli schiavi importati.", fonti: [giliomee, schiavi]}
+  contesi:
+    - {testo: "Quanti fossero. Le stime per il Capo occidentale nel 1652 vanno da 50.000 a 100.000.", fonti: [elphick]}
+    - {testo: "Quanti morirono nel 1713. Il nove su dieci dei contemporanei è probabilmente esagerato.", fonti: [valentyn, elphick]}
+  miti:
+    - {mito: "I coloni bianchi arrivarono in una terra vuota.", realta: "Fu un argomento dell’apartheid. Il diario del fondatore descrive ogni giorno chi vi abitava.", fonti: [riebeeck, elphick]}
+certezza: {livello: alto, motivazione: "La Compagnia registrò quasi tutto. Le voci khoikhoi sono indirette."}
+conseguenze:
+  breve:
+    - {testo: "I superstiti diventano servi delle fattorie.", fonti: [elphick]}
+  lungo:
+    - {testo: "La frontiera si allarga verso est, fino a un secolo di guerre con gli xhosa.", fonti: [elphick]}
+    - {testo: "Dal 1994 comunità khoisan chiedono terre e riconoscimento.", fonti: [elphick]}
+lettura:
+  testo:
+    - "Van Riebeeck scrisse gli argomenti dei khoikhoi, ammise che erano forti e tenne la terra. Pochi documenti mostrano così bene che non si trattava di un malinteso."
+    - "Un orto sembra una cosa innocente. Lo era, finché ci fu bisogno di un campo, di un pascolo, di uno schiavo. Nessuno al principio aveva deciso il Sudafrica, e ognuno ne decise un pezzo."
+  fonti: [riebeeck, valentyn, elphick, schiavi]
+collegati:
+  - {id: vasco-da-gama, nota: "Le prime navi europee su queste coste."}
+  - {id: banda, nota: "La stessa Compagnia in Indonesia."}
+  - {id: apartheid, nota: "Il regime che nacque da questa colonia."}
+  - {id: vaiolo, nota: "La malattia che la accompagnò."}
+fonti:
+  - {id: riebeeck, tipo: primaria, citazione: "Jan van Riebeeck, Journal, 1651-1662, in particolare 5-6 aprile 1660", nota: "Voce della Compagnia, riporta parole khoikhoi."}
+  - {id: giornale, tipo: primaria, citazione: "Daghregister del Capo, 1662-1713"}
+  - {id: schiavi, tipo: primaria, citazione: "Atti del tribunale del Capo, editi da N. Worden e G. Groenewald, Trials of Slavery, 2005", nota: "Testimonianze di schiavi, soprattutto del Settecento."}
+  - {id: valentyn, tipo: primaria, citazione: "François Valentyn, Descrizione del Capo di Buona Speranza, 1726", nota: "Pastore protestante, vide il Capo prima e dopo il 1713."}
+  - {id: elphick, tipo: secondaria, citazione: "R. Elphick, Kraal and Castle: Khoikhoi and the Founding of White South Africa, 1977"}
+  - {id: giliomee, tipo: secondaria, citazione: "R. Elphick, H. Giliomee (a cura di), The Shaping of South African Society, 1652-1840, 1989"}

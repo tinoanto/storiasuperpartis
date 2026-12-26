@@ -1,0 +1,114 @@
+id: rivoluzione-inglese
+titolo: "La rivoluzione inglese"
+inizio: 1640
+fine: 1689
+dataTesto: "1640-1660 e 1688-1689"
+periodoLocale: "Inghilterra degli Stuart"
+luoghi:
+  - {nome: "Londra", lat: 51.51, lon: -0.13}
+  - {nome: "Naseby", lat: 52.4, lon: -0.99}
+  - {nome: "Putney", lat: 51.47, lon: -0.22}
+  - {nome: "Boyne", lat: 53.72, lon: -6.42}
+aree: [europa]
+temi: [diritti, guerre, religioni]
+inBreve: "Un parlamento processa e decapita un re, prova la repubblica, richiama la monarchia e infine sceglie un altro sovrano a patto che rispetti i suoi diritti. Nei campi dei soldati qualcuno chiede il voto anche per i poveri. Vincono i proprietari. Gli stessi che scrivono la libertà possono comprare schiavi più facilmente di prima."
+antefatti:
+  - {quando: "1215", testo: "La Magna Carta afferma che anche il re è soggetto alla legge.", fonti: [hill], evento: magna-carta}
+  - {quando: "1625-1640", testo: "Carlo I governa undici anni senza parlamento, impone tasse e una liturgia che offende molti protestanti. La Scozia si ribella.", fonti: [hill, harris]}
+fatti:
+  - {testo: "Tra il 1642 e il 1651 re e parlamento combatterono. In proporzione agli abitanti, morirono in Inghilterra quanti nella prima guerra mondiale o più, circa 200.000 contando le malattie.", fonti: [carlton]}
+  - {testo: "Nel 1647, a Putney, soldati e ufficiali discussero se il più povero avesse diritto di voto quanto il più ricco.", fonti: [putney]}
+  - {testo: "Il 30 gennaio 1649 Carlo I fu decapitato. Seguì la repubblica, poi il governo di Cromwell. Nel 1660 tornò Carlo II.", fonti: [processo, hill]}
+  - {testo: "Nel 1688 Guglielmo d’Orange sbarcò con una flotta di circa 460 navi, chiamato da alcuni nobili. Giacomo II, cattolico, fuggì.", fonti: [guglielmo, harris]}
+  - {testo: "Il Bill of Rights del 1689 vietò al re di sospendere le leggi, tassare e tenere un esercito senza il parlamento.", fonti: [bill]}
+potere:
+  rapporto: "Una classe di proprietari e mercanti contro un re che voleva comandare da solo. Entrambi sopra la maggioranza senza voto."
+  giustificazione: "Le antiche libertà degli inglesi, oppure il diritto divino dei re."
+  riscontro: "Il parlamento difendeva una libertà vera e la riservava a sé. Ai cattolici restarono vietati cariche e voto."
+  fonti: [putney, bill, hill]
+bilancio:
+  vantaggio: "Proprietari terrieri, mercanti, Chiesa anglicana. I dissidenti protestanti ottennero una tolleranza parziale."
+  danno: "I soldati e i civili delle guerre, l’Irlanda, i radicali incarcerati. Gli africani venduti da mercanti ormai senza monopolio reale."
+  prevale: "Il parlamento sulla Corona."
+  fonti: [bill, pettigrew, hill]
+prospettive:
+  - parte: "Re Carlo I"
+    ruolo: sconfitto
+    sintesi: "Un suddito e un sovrano sono cose diverse."
+    racconto: "Lo disse sul patibolo. Al processo chiese con quale autorità legale lo si giudicasse. Nessuno gli rispose davvero."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare corona e Chiesa ai figli."
+      timori: "Il popolaccio e i puritani."
+      convinzioni: "Il re risponde solo a Dio."
+    fonti: [processo]
+  - parte: "Proprietari e parlamento"
+    ruolo: vincitore
+    sintesi: "La libertà è la mia terra al sicuro dalle mani del re."
+    racconto: "Ireton rispose ai soldati che vota chi ha un interesse stabile nel paese. Nel 1689 i vincitori chiamarono Gloriosa la rivoluzione, perché da loro si era sparso poco sangue."
+    voce: diretta
+    motivi:
+      obiettivi: "Proprietà, controllo delle tasse, religione protestante."
+      timori: "Un re come quello di Francia, e i poveri."
+      convinzioni: "Il governo nasce da un patto."
+    fonti: [putney, bill, locke]
+  - parte: "Radicali: levellers, diggers, donne petizionarie"
+    ruolo: sconfitto
+    sintesi: "Il più povero ha una vita da vivere quanto il più grande."
+    racconto: "Lo disse il colonnello Rainsborough a Putney. Winstanley occupò terre comuni per coltivarle insieme. Migliaia di donne firmarono petizioni e il parlamento le mandò a lavare i piatti."
+    voce: diretta
+    motivi:
+      obiettivi: "Voto, terra, giustizia comprensibile."
+      timori: "Che la guerra cambiasse solo padrone."
+      convinzioni: "La terra è un tesoro comune."
+    fonti: [putney, winstanley, donne]
+  - parte: "Irlandesi, scozzesi, cattolici"
+    ruolo: vittima
+    sintesi: "La vostra gloria la combatteste da noi."
+    racconto: "Nel 1690 Guglielmo vinse Giacomo al Boyne, in Irlanda. Seguirono leggi che toglievano ai cattolici terre, scuole e armi. In Scozia, nel 1692, soldati uccisero i MacDonald di Glencoe che li ospitavano."
+    voce: altrui
+    motivi:
+      obiettivi: "Fede e terre."
+      timori: "Nuove confische."
+      convinzioni: "Il re legittimo è Giacomo."
+    fonti: [glencoe, harris]
+intreccio: "Il re temeva il parlamento, e il parlamento temeva il re e il popolo insieme. Per battere il primo chiamò il secondo alle armi. Poi passò quarant’anni a farlo tornare al suo posto. La scelta di un sovrano straniero chiuse la partita tra ricchi."
+vociMancanti: "La gran parte della popolazione, che non sapeva scrivere. I club degli uomini armati di bastoni, contadini che volevano fuori dai campi entrambi gli eserciti."
+valutazione:
+  consenso:
+    - {testo: "Dopo il 1689 nessun re inglese governò più senza il parlamento.", fonti: [harris, hill]}
+  contesi:
+    - {testo: "Se fu una rivoluzione sociale, religiosa o uno scontro interno alle élite.", fonti: [hill, harris]}
+    - {testo: "Se il 1688 fu una liberazione o un’invasione olandese riuscita.", fonti: [harris, guglielmo]}
+  miti:
+    - {mito: "La Gloriosa rivoluzione fu senza sangue.", realta: "In Irlanda e Scozia costò decine di migliaia di vite.", fonti: [harris, glencoe]}
+certezza: {livello: alto, motivazione: "Atti, verbali e pamphlet sono abbondantissimi. Le interpretazioni divergono."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1698 la tratta degli schiavi è aperta a tutti i mercanti inglesi, in nome della libertà di commercio.", fonti: [pettigrew]}
+  lungo:
+    - {testo: "I suoi testi ispirano le dichiarazioni americana e francese.", fonti: [bill, locke]}
+    - {testo: "Il voto per tutti gli uomini e le donne arriva solo nel 1928.", fonti: [hill]}
+lettura:
+  testo:
+    - "Libertà fu la parola di tutti. Per Carlo era obbedire alle leggi del re, per Ireton la proprietà, per Rainsborough il voto, per Winstanley la terra. Vinse il secondo significato, e gli altri due dovettero aspettare."
+    - "Nessuno di loro pensò agli africani. Trent’anni dopo Putney, il filosofo della libertà Locke investiva nella compagnia che li vendeva. Un principio può essere giusto e chi lo scrive non vedere fin dove arriva."
+  fonti: [putney, bill, winstanley, pettigrew]
+collegati:
+  - {id: magna-carta, nota: "Il testo richiamato dal parlamento."}
+  - {id: cromwell-irlanda, nota: "L’altra faccia della repubblica inglese."}
+  - {id: tratta-atlantica, nota: "Il commercio che crebbe con la nuova libertà."}
+  - {id: suffragio, nota: "Il voto, due secoli dopo."}
+fonti:
+  - {id: putney, tipo: primaria, citazione: "Verbali dei dibattiti di Putney, trascritti da William Clarke, ottobre-novembre 1647"}
+  - {id: processo, tipo: primaria, citazione: "Atti del processo e ultime parole di Carlo I, gennaio 1649"}
+  - {id: winstanley, tipo: primaria, citazione: "Gerrard Winstanley, The True Levellers Standard Advanced, 1649"}
+  - {id: donne, tipo: primaria, citazione: "Petizione delle donne al parlamento, maggio 1649"}
+  - {id: guglielmo, tipo: primaria, citazione: "Dichiarazione di Guglielmo d’Orange, 10 ottobre 1688", nota: "Propaganda stampata in decine di migliaia di copie."}
+  - {id: bill, tipo: primaria, citazione: "Bill of Rights, 1689, e Toleration Act, 1689"}
+  - {id: locke, tipo: primaria, citazione: "John Locke, Due trattati sul governo, 1689"}
+  - {id: glencoe, tipo: primaria, citazione: "Rapporto della commissione d’inchiesta sul massacro di Glencoe, 1695"}
+  - {id: hill, tipo: secondaria, citazione: "C. Hill, The World Turned Upside Down, 1972", nota: "Storico marxista."}
+  - {id: harris, tipo: secondaria, citazione: "T. Harris, Revolution: The Great Crisis of the British Monarchy, 2006"}
+  - {id: carlton, tipo: secondaria, citazione: "C. Carlton, Going to the Wars, 1992"}
+  - {id: pettigrew, tipo: secondaria, citazione: "W. A. Pettigrew, Freedom’s Debt: The Royal African Company and the Politics of the Atlantic Slave Trade, 2013"}

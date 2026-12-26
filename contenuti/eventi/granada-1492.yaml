@@ -101,6 +101,7 @@ collegati:
   - {id: taino, nota: "La conquista cominciata nello stesso anno."}
   - {id: solimano, nota: "L’impero che accolse molti degli espulsi."}
   - {id: catari, nota: "Le origini medievali dell’inquisizione."}
+  - {id: moriscos, nota: "L’espulsione dei discendenti, un secolo dopo."}
 fonti:
   - {id: capitolazioni, tipo: primaria, citazione: "Capitolazioni di Granada, 25 novembre 1491"}
   - {id: decreto, tipo: primaria, citazione: "Decreto dell’Alhambra, 31 marzo 1492"}

@@ -105,6 +105,7 @@ collegati:
   - {id: tratta-transahariana, nota: "I traffici più antichi attraverso il deserto e l’oceano Indiano."}
   - {id: taino, nota: "Il popolo distrutto che gli africani furono costretti a sostituire."}
   - {id: potosi, nota: "L’argento e il lavoro forzato delle Ande."}
+  - {id: palmares, nota: "La libertà conquistata sulle montagne del Brasile."}
 fonti:
   - {id: afonso, tipo: primaria, citazione: "Afonso I del Congo, lettere a Giovanni III di Portogallo, 1526"}
   - {id: equiano, tipo: primaria, citazione: "O. Equiano, The Interesting Narrative, 1789"}

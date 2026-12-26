@@ -1,0 +1,109 @@
+id: cosacchi-1648
+titolo: "La rivolta cosacca e le stragi di ebrei"
+inizio: 1648
+fine: 1657
+dataTesto: "1648-1657"
+periodoLocale: "Confederazione polacco-lituana; Etmanato cosacco"
+luoghi:
+  - {nome: "Čyhyryn", lat: 49.08, lon: 32.66}
+  - {nome: "Nemyriv", lat: 48.97, lon: 28.84}
+  - {nome: "Berestečko", lat: 50.35, lon: 25.11}
+  - {nome: "Perejaslav", lat: 50.07, lon: 31.45}
+aree: [europa]
+temi: [guerre, religioni, diritti]
+inBreve: "I cosacchi e i contadini ortodossi dell’Ucraina si ribellano ai signori polacchi. Per molti ucraini è l’inizio di uno Stato. Per gli ebrei è il massacro più grave prima del Novecento: vivevano lì come amministratori, artigiani e osti, e metà di loro morì. Anche i polacchi risposero con stragi."
+antefatti:
+  - {quando: "1569-1596", testo: "L’Ucraina passa al regno di Polonia. Grandi nobili ottengono terre immense e legano i contadini. L’unione della Chiesa locale con Roma divide gli ortodossi.", fonti: [plokhy]}
+  - {quando: "1590-1638", testo: "I nobili affittano mulini, dazi e taverne a ebrei, che riscuotono per loro. Rivolte cosacche sono represse con durezza.", fonti: [hannover, plokhy]}
+fatti:
+  - {testo: "Nel 1648 Bohdan Chmel’nyc’kyj, a cui un funzionario polacco aveva tolto casa e famiglia, si alleò con i tatari di Crimea e sconfisse l’esercito polacco.", fonti: [chmelnyckyj, plokhy]}
+  - {testo: "Cosacchi e contadini uccisero nobili, preti cattolici ed ebrei. A Nemyriv e Tul’čyn furono sterminate intere comunità.", fonti: [hannover, kunakiv]}
+  - {testo: "Shaul Stampfer stima 18-20.000 ebrei uccisi o morti, circa la metà di quelli della regione. Le cronache parlano di centinaia di migliaia.", fonti: [stampfer, hannover]}
+  - {testo: "Il principe Wiśniowiecki fece impalare ribelli e devastare villaggi. I tatari portarono via migliaia di prigionieri, anche ucraini.", fonti: [kunakiv, plokhy]}
+  - {testo: "Nel 1654 a Perejaslav i cosacchi giurarono allo zar di Mosca.", fonti: [marzo1654]}
+potere:
+  rapporto: "Contadini e cosacchi oppressi contro una nobiltà potente. Poi masse armate contro minoranze senza difesa."
+  giustificazione: "Liberare la fede ortodossa e il popolo dai signori."
+  riscontro: "L’oppressione era vera. Gli ebrei ne erano spesso l’esattore visibile, mai i padroni, e furono uccisi anche artigiani, donne e bambini."
+  fonti: [hannover, chmelnyckyj, plokhy]
+bilancio:
+  vantaggio: "Gli ufficiali cosacchi, divenuti nuovi proprietari. La Crimea, con i prigionieri. Mosca."
+  danno: "Le comunità ebraiche. I contadini ucraini, tra rappresaglie e schiavisti. I cattolici della regione."
+  prevale: "Nel lungo periodo la Russia."
+  fonti: [plokhy, stampfer]
+prospettive:
+  - parte: "Cosacchi e contadini ortodossi"
+    ruolo: protagonista
+    sintesi: "Dio ci ha dato la forza di uscire dalla servitù."
+    racconto: "Chmel’nyc’kyj entrò a Kiev accolto come un Mosè. Dichiarò di voler liberare tutto il popolo della Rus’. Lasciò ai suoi alleati tatari il diritto di prendere prigionieri tra lo stesso popolo."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, libertà personale, la propria Chiesa."
+      timori: "Il ritorno dei signori."
+      convinzioni: "Polacchi, uniati ed ebrei formano un unico giogo."
+    fonti: [chmelnyckyj, plokhy]
+  - parte: "Ebrei"
+    ruolo: vittima
+    sintesi: "Come posso scrivere, se la mano trema."
+    racconto: "Nathan Hannover fuggì di città in città e perse il padre. Descrive torture e conversioni forzate, ma anche l’avidità di alcuni esattori ebrei e la miseria dei contadini. A Tul’čyn i nobili consegnarono gli ebrei per salvarsi."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere e tornare alle comunità."
+      timori: "Morte, battesimo, vendita a Istanbul."
+      convinzioni: "Morire per la santità del Nome."
+    fonti: [hannover]
+  - parte: "Nobili e governo polacco"
+    ruolo: sconfitto
+    sintesi: "Servi che levano la mano sul padrone."
+    racconto: "Alcuni, come Adam Kysil, ortodosso e senatore, provarono a mediare e furono detestati da tutti. Altri vollero solo punire."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere terre e obbedienza."
+      timori: "La fine della Confederazione."
+      convinzioni: "La libertà è cosa della nobiltà."
+    fonti: [kysil, plokhy]
+  - parte: "Mosca"
+    ruolo: terzo
+    sintesi: "Prendiamo sotto la nostra mano alta un popolo della stessa fede."
+    racconto: "Lo zar esitò sei anni. Per i cosacchi era un’alleanza con condizioni. Per Mosca una sottomissione."
+    voce: diretta
+    motivi:
+      obiettivi: "Terre e una rivincita sulla Polonia."
+      timori: "Una guerra lunga, che venne."
+      convinzioni: "Lo zar protegge gli ortodossi."
+    fonti: [marzo1654, plokhy]
+intreccio: "I nobili comandavano da lontano attraverso esattori che i contadini vedevano ogni giorno. La rabbia colpì chi era più vicino e meno difeso. I cosacchi cercarono alleati, e ogni alleato chiese in pagamento una parte della libertà."
+vociMancanti: "I contadini non hanno lasciato scritti. Le donne rapite e convertite compaiono in decisioni dei rabbini, che dovevano stabilire se potessero risposarsi."
+valutazione:
+  consenso:
+    - {testo: "Fu insieme una rivolta sociale, religiosa e politica, accompagnata da massacri di ebrei.", fonti: [plokhy, stampfer]}
+  contesi:
+    - {testo: "Quanti ebrei morirono. Da circa 20.000 a oltre 100.000 negli studi. Le cifre delle cronache non reggono al confronto con la popolazione.", fonti: [stampfer, hannover]}
+    - {testo: "Che cosa fu l’accordo del 1654. Russi e ucraini lo leggono in modo opposto.", fonti: [marzo1654, plokhy]}
+  miti:
+    - {mito: "Gli ebrei furono colpiti solo per ciò che facevano i loro esattori.", realta: "Furono uccise comunità intere, e il battesimo salvava. Contava la religione.", fonti: [hannover, stampfer]}
+    - {mito: "Fu la riunificazione voluta di due popoli fratelli.", realta: "È la versione sovietica e poi russa. I cosacchi cambiarono alleanza più volte.", fonti: [plokhy]}
+certezza: {livello: medio, motivazione: "Le stragi sono confermate da fonti ebraiche, polacche e ortodosse. I numeri si basano su calcoli moderni."}
+conseguenze:
+  breve:
+    - {testo: "La Polonia è invasa anche da svedesi e russi e perde forse un quarto della popolazione.", fonti: [plokhy]}
+  lungo:
+    - {testo: "L’Ucraina è divisa lungo il Dnepr tra Polonia e Russia.", fonti: [plokhy]}
+    - {testo: "Tra gli ebrei il trauma alimenta l’attesa del falso messia Sabbatai Zevi.", fonti: [stampfer]}
+lettura:
+  testo:
+    - "A Kiev c’è una statua di Chmel’nyc’kyj a cavallo. Per una parte di chi la guarda è la libertà, per un’altra è Nemyriv. Nessuna delle due memorie è falsa."
+    - "Essere oppressi spiega una rivolta e non assolve dalle stragi. Hannover, che aveva perso il padre, seppe scrivere anche della fame dei contadini. È un esempio che pochi, da una parte o dall’altra, hanno seguito."
+  fonti: [hannover, chmelnyckyj, stampfer, plokhy]
+collegati:
+  - {id: rus-kiev, nota: "Le origini contese della regione."}
+  - {id: shoah, nota: "Gli stessi luoghi, tre secoli dopo."}
+  - {id: holodomor, nota: "Un’altra tragedia della stessa terra."}
+fonti:
+  - {id: hannover, tipo: primaria, citazione: "Nathan Hannover, Yeven Metzulah (L’abisso della disperazione), 1653", nota: "Testimone ebreo."}
+  - {id: chmelnyckyj, tipo: primaria, citazione: "Documenti e lettere di Bohdan Chmel’nyc’kyj, 1648-1657"}
+  - {id: kysil, tipo: primaria, citazione: "Diario della missione di Adam Kysil a Perejaslav, febbraio 1649", nota: "Voce polacca di parte moderata."}
+  - {id: kunakiv, tipo: primaria, citazione: "Grigorij Kunakov, relazioni a Mosca sulla guerra, 1649-1650", nota: "Inviato russo, osservatore esterno."}
+  - {id: marzo1654, tipo: primaria, citazione: "Articoli di marzo tra i cosacchi e lo zar, 1654"}
+  - {id: stampfer, tipo: secondaria, citazione: "S. Stampfer, «What Actually Happened to the Jews of Ukraine in 1648?», Jewish History 17, 2003"}
+  - {id: plokhy, tipo: secondaria, citazione: "S. Plokhy, The Cossacks and Religion in Early Modern Ukraine, 2001; The Gates of Europe, 2015", nota: "Storico ucraino."}

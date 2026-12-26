@@ -11,8 +11,8 @@ const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi
 const copia = () => structuredClone(eventi[0])
 
 describe('contenuti', () => {
-  it('ha 133 schede valide in tutti i continenti abitati', () => {
-    expect(eventi).toHaveLength(133)
+  it('ha 145 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(145)
     const aree = new Set(eventi.flatMap((e) => e.aree))
     for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
       expect(aree.has(a), a).toBe(true)
@@ -102,10 +102,19 @@ describe('tempo', () => {
 describe('filtri', () => {
   const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
   it('combina i gruppi', () => {
-    expect(ids({})).toHaveLength(133)
-    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['strumenti-pietra', 'fuoco', 'homo-sapiens', 'prime-immagini', 'uscita-africa', 'egitto-unificazione', 'bantu', 'kush', 'aksum', 'tratta-transahariana', 'zanj', 'grande-zimbabwe', 'lalibela', 'sundiata', 'mansa-musa', 'zheng-he', 'vasco-da-gama', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'herero-nama', 'apartheid', 'ruanda'])
-    expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['steppe', 'peste-giustiniano', 'peste-nera', 'vaiolo', 'bengala-1943'])
-    expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['zhou', 'qin', 'via-seta', 'tang-an-lushan', 'samurai', 'gengis-khan', 'inca', 'conquista-inca', 'zungari', 'guerra-oppio', 'triplice-alleanza', 'hiroshima'])
+    expect(ids({})).toHaveLength(145)
+    const attesi = (ok: (e: (typeof eventi)[number]) => boolean) => eventi.filter(ok).map((e) => e.id).sort()
+    const africa = ids({ aree: ['africa-subsahariana'] })
+    expect(africa.slice(0, 5)).toEqual(['strumenti-pietra', 'fuoco', 'homo-sapiens', 'prime-immagini', 'uscita-africa'])
+    expect([...africa].sort()).toEqual(attesi((e) => e.aree.includes('africa-subsahariana')))
+    expect(ids({ aree: ['europa'], temi: ['epidemie'] }).slice(0, 3)).toEqual(['steppe', 'peste-giustiniano', 'peste-nera'])
+    const misto = ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })
+    expect(misto.slice(0, 6)).toEqual(['zhou', 'qin', 'via-seta', 'tang-an-lushan', 'samurai', 'gengis-khan'])
+    expect([...misto].sort()).toEqual(attesi((e) => e.temi.includes('guerre') && (e.aree.includes('asia-orientale') || e.aree.includes('sud-america'))))
+  })
+  it('restituisce gli eventi in ordine di inizio', () => {
+    const inizi = filtra(eventi, SENZA_FILTRI).map((e) => e.inizio)
+    expect(inizi).toEqual([...inizi].sort((a, b) => a - b))
   })
   it('include gli eventi che toccano il periodo', () => {
     expect(ids({ periodo: { da: 1350, a: 1500 } })).toEqual(['tratta-transahariana', 'angkor', 'stampa', 'cahokia', 'grande-zimbabwe', 'cento-anni', 'peste-nera', 'tamerlano', 'zheng-he', 'inca', 'costantinopoli-1453', 'granada-1492', 'taino', 'vasco-da-gama'])

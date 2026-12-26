@@ -1,0 +1,111 @@
+id: trent-anni
+titolo: "La guerra dei Trent’anni"
+inizio: 1618
+fine: 1648
+dataTesto: "1618-1648"
+periodoLocale: "Sacro Romano Impero"
+luoghi:
+  - {nome: "Praga", lat: 50.09, lon: 14.42}
+  - {nome: "Magdeburgo", lat: 52.13, lon: 11.64}
+  - {nome: "Münster", lat: 51.96, lon: 7.63}
+  - {nome: "Lützen", lat: 51.26, lon: 12.14}
+aree: [europa]
+temi: [guerre, religioni, epidemie]
+inBreve: "Comincia con due governatori gettati da una finestra a Praga. Diventa una guerra dove cattolici e protestanti si alleano secondo l’interesse. L’impero perde forse un quinto degli abitanti, soprattutto per fame e malattie. La pace che la chiude lascia ai principi la religione e ai contadini le macerie."
+antefatti:
+  - {quando: "1555-1618", testo: "La pace di Augusta permette ai principi luterani e cattolici di scegliere la fede dei sudditi. I calvinisti ne sono esclusi.", fonti: [wilson], evento: riforma}
+  - {quando: "1609-1617", testo: "I nobili boemi ottengono libertà religiosa. Il nuovo sovrano Ferdinando d’Asburgo la riduce.", fonti: [wilson]}
+fatti:
+  - {testo: "Nel 1618 i boemi si ribellarono. Nel 1620 furono sconfitti alla Montagna Bianca, i capi giustiziati e le terre confiscate.", fonti: [wilson]}
+  - {testo: "Danimarca, Svezia e Francia entrarono una dopo l’altra. La Francia cattolica, guidata da un cardinale, pagò gli svedesi luterani contro l’imperatore cattolico.", fonti: [barwalde, wilson]}
+  - {testo: "Il 20 maggio 1631 l’esercito imperiale prese Magdeburgo. Morirono circa 20.000 persone, in gran parte civili.", fonti: [guericke, wilson]}
+  - {testo: "Nel 1648 le paci di Vestfalia riconobbero i calvinisti, l’indipendenza olandese e svizzera, e terre a Francia e Svezia.", fonti: [vestfalia]}
+potere:
+  rapporto: "Eserciti di mercenari grandi come città, mantenuti da chi incontravano. I contadini non avevano dove andare."
+  giustificazione: "Difendere la vera fede, le libertà tedesche o l’autorità dell’imperatore."
+  riscontro: "Le alleanze attraversarono le religioni. Molti colonnelli combattevano per contratto e prolungare la guerra conveniva."
+  fonti: [barwalde, wilson, hagendorf]
+bilancio:
+  vantaggio: "Francia e Svezia, i Paesi Bassi, alcuni principi, imprenditori della guerra come Wallenstein."
+  danno: "I civili di Germania e Boemia. I soldati, che morivano più di malattia che in battaglia."
+  prevale: "I principi sull’imperatore, la Francia sulla Spagna."
+  fonti: [vestfalia, wilson, medick]
+prospettive:
+  - parte: "Ferdinando II e i cattolici imperiali"
+    ruolo: responsabile
+    sintesi: "Meglio un deserto che un paese di eretici."
+    racconto: "La frase gli è attribuita e riassume la sua fama. Vedeva i ribelli boemi come traditori. Nel 1629 ordinò di restituire i beni presi alla Chiesa e spaventò anche gli alleati."
+    voce: altrui
+    motivi:
+      obiettivi: "Restaurare fede e autorità."
+      timori: "La dissoluzione dell’impero."
+      convinzioni: "Dio benedice la sua casa."
+    fonti: [restituzione, wilson]
+  - parte: "Protestanti, Svezia e principi"
+    ruolo: terzo
+    sintesi: "La nostra libertà è la vostra."
+    racconto: "Gustavo Adolfo si presentò come salvatore. I suoi consigli parlavano anche di porti sul Baltico. Dopo la sua morte le truppe svedesi furono temute quanto le altre."
+    voce: diretta
+    motivi:
+      obiettivi: "Libertà religiosa, territori, sicurezza."
+      timori: "Un impero asburgico assoluto."
+      convinzioni: "Resistere al sovrano ingiusto è lecito."
+    fonti: [gustavo, wilson]
+  - parte: "Contadini e cittadini"
+    ruolo: vittima
+    sintesi: "Siamo fuggiti trenta volte."
+    racconto: "Il calzolaio Hans Heberle contò così le fuoriuscite dal suo villaggio presso Ulma. Perse figli, fratelli e genitori per la peste e la fame. Una suora di Bamberga annotò le trattative per non far bruciare il convento."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere, seminare."
+      timori: "Ogni soldato, di qualunque bandiera."
+      convinzioni: "Dio ci castiga, e poi avrà pietà."
+    fonti: [heberle, haidenhofer]
+  - parte: "Un soldato"
+    ruolo: terzo
+    sintesi: "Ho marciato per 22.000 chilometri, e sepolto otto figli."
+    racconto: "Peter Hagendorf tenne un diario trovato solo nel 1988. Combatté per entrambi i campi. A Magdeburgo fu ferito, e la moglie entrò nella città in fiamme a cercare vino e lenzuola."
+    voce: diretta
+    motivi:
+      obiettivi: "Paga, bottino, la famiglia al seguito."
+      timori: "Fame e ferite."
+      convinzioni: "Nessuna causa dichiarata."
+    fonti: [hagendorf]
+intreccio: "Una questione boema mise in dubbio chi comandava nell’impero. Ogni vicino intervenne per impedire la vittoria altrui. Nessuno poteva pagare gli eserciti, e gli eserciti si pagarono da soli. Finché durava la guerra, chi la faceva mangiava."
+vociMancanti: "Le donne al seguito delle truppe, forse numerose quanto i soldati. I contadini che in certe zone si armarono contro tutti e furono massacrati."
+valutazione:
+  consenso:
+    - {testo: "La maggior parte dei morti fu causata da epidemie e fame legate alla guerra, non dalle armi.", fonti: [wilson, medick]}
+  contesi:
+    - {testo: "Quanti morirono. Le vecchie stime arrivavano a un terzo o più degli abitanti. Peter Wilson pensa a un calo del 15-20 per cento, circa cinque milioni di morti.", fonti: [wilson, franz]}
+    - {testo: "Se fosse prima di tutto una guerra di religione.", fonti: [wilson, medick]}
+  miti:
+    - {mito: "La pace di Vestfalia creò gli Stati sovrani moderni.", realta: "Il testo riguarda soprattutto l’impero e non proclama quel principio. L’idea è successiva.", fonti: [vestfalia, wilson]}
+certezza: {livello: alto, motivazione: "Diari, registri e trattati sono abbondanti. Il totale dei morti resta una stima molto discussa."}
+conseguenze:
+  breve:
+    - {testo: "La Boemia perde la nobiltà protestante e un’ampia parte degli abitanti.", fonti: [wilson]}
+  lungo:
+    - {testo: "L’idea di trattare in un congresso generale entra nella diplomazia europea.", fonti: [vestfalia]}
+    - {testo: "Nell’Ottocento i tedeschi ne fanno il ricordo di una nazione vittima degli stranieri.", fonti: [medick]}
+lettura:
+  testo:
+    - "Tutti i sovrani scrissero di volere la pace, e a condizione di vincere la fecero aspettare trent’anni. Quella firmata nel 1648 era in buona parte possibile molto prima."
+    - "Il diario di Hagendorf non cita mai la religione come motivo. Conta i chilometri e i figli. È forse il giudizio più severo, e l’autore non lo sapeva."
+  fonti: [hagendorf, heberle, vestfalia, wilson]
+collegati:
+  - {id: riforma, nota: "La divisione religiosa dell’impero."}
+  - {id: guerre-religione-francia, nota: "Il conflitto simile, finito vent’anni prima."}
+  - {id: streghe, nota: "Il culmine dei processi negli stessi anni e negli stessi luoghi."}
+fonti:
+  - {id: hagendorf, tipo: primaria, citazione: "Peter Hagendorf, diario, 1625-1649, Staatsbibliothek Berlin", nota: "Voce di un mercenario."}
+  - {id: heberle, tipo: primaria, citazione: "Hans Heberle, Zeytregister, 1618-1672", nota: "Artigiano luterano."}
+  - {id: haidenhofer, tipo: primaria, citazione: "Maria Anna Junius, cronaca del convento di Bamberga, 1622-1634", nota: "Suora domenicana, figlia di Johannes Junius."}
+  - {id: guericke, tipo: primaria, citazione: "Otto von Guericke, relazione sulla distruzione di Magdeburgo, circa 1660", nota: "Testimone, stima 20.000 morti."}
+  - {id: gustavo, tipo: primaria, citazione: "Manifesto di Gustavo Adolfo sull’ingresso in guerra, 1630"}
+  - {id: barwalde, tipo: primaria, citazione: "Trattato di Bärwalde tra Francia e Svezia, 23 gennaio 1631"}
+  - {id: restituzione, tipo: primaria, citazione: "Ferdinando II, Editto di restituzione, 6 marzo 1629"}
+  - {id: vestfalia, tipo: primaria, citazione: "Trattati di Osnabrück e Münster, 24 ottobre 1648"}
+  - {id: wilson, tipo: secondaria, citazione: "P. H. Wilson, Europe’s Tragedy, 2009"}
+  - {id: medick, tipo: secondaria, citazione: "H. Medick, Der Dreißigjährige Krieg. Zeugnisse vom Leben mit Gewalt, 2018"}
+  - {id: franz, tipo: secondaria, citazione: "G. Franz, Der Dreißigjährige Krieg und das deutsche Volk, 1940", nota: "Stime alte, di uno storico compromesso con il nazismo. Citato per la discussione."}

@@ -101,6 +101,7 @@ collegati:
   - {id: galileo, nota: "Un altro processo della stessa epoca."}
   - {id: guerre-religione-francia, nota: "La violenza religiosa degli stessi decenni."}
   - {id: suffragio, nota: "Il lungo cammino delle donne verso i diritti."}
+  - {id: trent-anni, nota: "La guerra negli anni peggiori dei processi."}
 fonti:
   - {id: junius, tipo: primaria, citazione: "Johannes Junius, lettera alla figlia Veronica, 24 luglio 1628, Staatsbibliothek Bamberg"}
   - {id: spee, tipo: primaria, citazione: "Friedrich Spee, Cautio criminalis, 1631"}

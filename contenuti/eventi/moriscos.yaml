@@ -1,0 +1,109 @@
+id: moriscos
+titolo: "La cacciata dei moriscos"
+inizio: 1609
+fine: 1614
+dataTesto: "1609-1614"
+periodoLocale: "Spagna di Filippo III"
+luoghi:
+  - {nome: "Valencia", lat: 39.47, lon: -0.38}
+  - {nome: "Granada", lat: 37.18, lon: -3.6}
+  - {nome: "Orano", lat: 35.7, lon: -0.63}
+  - {nome: "Tunisi", lat: 36.8, lon: 10.18}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [religioni, migrazioni, diritti]
+inBreve: "I discendenti dei musulmani di Spagna sono battezzati da un secolo. Parlano spagnolo o valenciano, coltivano, pagano le tasse. Il re decide che non saranno mai abbastanza cristiani e ne caccia circa 300.000. È una delle prime espulsioni di massa organizzate da uno Stato moderno, con navi, elenchi e scadenze."
+antefatti:
+  - {quando: "1499-1526", testo: "I musulmani di Castiglia e poi di Aragona devono scegliere tra battesimo ed esilio. I convertiti sono chiamati moriscos.", fonti: [harvey], evento: granada-1492}
+  - {quando: "1568-1571", testo: "A Granada un divieto di lingua, abiti e bagni provoca una rivolta. Stragi da entrambe le parti, poi 80.000 moriscos deportati in Castiglia.", fonti: [marmol, harvey]}
+fatti:
+  - {testo: "Il 22 settembre 1609 il bando di Valencia diede tre giorni per presentarsi agli imbarchi, con ciò che si poteva portare addosso.", fonti: [bando]}
+  - {testo: "Lo studio dei registri di Henri Lapeyre arriva a circa 275.000 espulsi. Altri storici indicano 300.000.", fonti: [lapeyre, harvey]}
+  - {testo: "Chi si rifugiò sui monti di Valencia fu massacrato o ridotto in schiavitù. All’arrivo in Africa molti furono derubati o uccisi.", fonti: [bleda, harvey]}
+  - {testo: "Molti bambini piccoli furono trattenuti e affidati a famiglie cristiane. Quanti non si sa con certezza.", fonti: [bando, dadson]}
+potere:
+  rapporto: "Una monarchia con esercito e flotta contro una minoranza disarmata da anni."
+  giustificazione: "Sono traditori ed eretici, pronti ad aiutare turchi e pirati."
+  riscontro: "Alcuni moriscos avevano cercato aiuti all’estero. Lo Stato punì tutti, compresi neonati e cristiani sinceri. Il re annunciò la decisione nel giorno della tregua con gli olandesi, che gli pesava come una sconfitta."
+  fonti: [bando, ribera, dadson]
+bilancio:
+  vantaggio: "Il duca di Lerma e i nobili risarciti con le terre. I porti che noleggiarono le navi."
+  danno: "I moriscos, privati di case, figli e paese. I villaggi vuoti e i contadini indebitati di Valencia."
+  prevale: "La Corona, che la presentò come una vittoria della fede."
+  fonti: [bleda, dadson, harvey]
+prospettive:
+  - parte: "Corona e arcivescovo Ribera"
+    ruolo: responsabile
+    sintesi: "Un secolo di prediche, e sono ancora mori."
+    racconto: "Juan de Ribera passò da missionario a sostenitore dell’espulsione. Propose anche di usarli come schiavi. Il re volle una grande impresa cattolica."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità di fede, prestigio, sicurezza delle coste."
+      timori: "Una rivolta unita a uno sbarco ottomano."
+      convinzioni: "L’eresia passa con il sangue."
+    fonti: [ribera, bleda]
+  - parte: "Moriscos"
+    ruolo: vittima
+    sintesi: "Ovunque siamo, piangiamo la Spagna. Lì siamo nati."
+    racconto: "La frase è del morisco Ricote nel Don Chisciotte, scritto da un cristiano. Ahmad al-Hajari racconta invece da musulmano la propria fuga. In Tunisia un esule anonimo ringrazia Dio e recita a memoria versi di Lope de Vega."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare, o partire con i figli."
+      timori: "Schiavitù, rapina, perdita dei bambini."
+      convinzioni: "Per alcuni Cristo, per altri Maometto, per molti la pace."
+    fonti: [cervantes, hajari, tunisi]
+  - parte: "Signori di Valencia e Aragona"
+    ruolo: terzo
+    sintesi: "Chi lavorerà le nostre terre?"
+    racconto: "Protestarono, perché i moriscos erano i loro coltivatori. Poi accettarono risarcimenti. Qualcuno accompagnò i propri contadini fino al porto per proteggerli."
+    voce: altrui
+    motivi:
+      obiettivi: "Rendite."
+      timori: "La rovina dei campi."
+      convinzioni: "L’utile prima della fede."
+    fonti: [bleda, harvey]
+  - parte: "Vicini che li nascosero"
+    ruolo: osservatore
+    sintesi: "Quel villaggio è pieno di buoni cristiani, scrivevano."
+    racconto: "A Villarrubia de los Ojos la popolazione e le autorità locali protessero i moriscos, che tornarono più volte. Lo mostrano gli archivi studiati da Trevor Dadson."
+    voce: altrui
+    interessi: "Difendere amici, parenti, lavoro."
+    fonti: [dadson]
+intreccio: "Il battesimo imposto con la forza creò cristiani a cui non si credeva. Ogni sospetto portava divieti, e ogni divieto portava segreti o rivolte. Alla fine il re punì il fallimento della propria politica su chi l’aveva subita."
+vociMancanti: "I bambini trattenuti crebbero con altri nomi. Le donne moriscas, che trasmettevano la fede in casa, parlano solo nei processi dell’inquisizione."
+valutazione:
+  consenso:
+    - {testo: "Fu un’espulsione decisa per religione e origine, di sudditi battezzati e in gran parte pacifici.", fonti: [harvey, dadson, lapeyre]}
+  contesi:
+    - {testo: "Quanti restarono o tornarono. Dadson pensa a molte migliaia, altri a pochi.", fonti: [dadson, harvey]}
+    - {testo: "Quanti morirono. Non esiste un conteggio.", fonti: [harvey, lapeyre]}
+  miti:
+    - {mito: "Erano tutti musulmani in segreto.", realta: "Alcuni lo erano, altri no, molti stavano nel mezzo.", fonti: [dadson, harvey]}
+    - {mito: "L’espulsione rovinò da sola l’economia spagnola.", realta: "Colpì duramente Valencia e l’Aragona. Il declino della Spagna aveva anche altre cause.", fonti: [harvey]}
+certezza: {livello: alto, motivazione: "Bandi e registri si conservano. Incerti sono i morti, i bambini e i ritorni."}
+conseguenze:
+  breve:
+    - {testo: "Interi villaggi di Valencia restano vuoti per anni.", fonti: [lapeyre]}
+  lungo:
+    - {testo: "In Tunisia e Marocco gli esuli portano tecniche, musica e città nuove.", fonti: [tunisi, harvey]}
+    - {testo: "Nel 2015 la Spagna offre la cittadinanza ai discendenti degli ebrei espulsi, non a quelli dei moriscos.", fonti: [legge]}
+lettura:
+  testo:
+    - "La domanda se fossero cristiani sinceri è quella posta dai loro giudici. Riproporla oggi significa accettare che la risposta potesse giustificare l’espulsione."
+    - "Uno Stato può sbagliare per paura e continuare per orgoglio. A Villarrubia bastò che i vicini si conoscessero perché l’ordine del re non funzionasse."
+  fonti: [ribera, cervantes, dadson, harvey]
+collegati:
+  - {id: granada-1492, nota: "Il patto violato da cui tutto cominciò."}
+  - {id: conquiste-arabe, nota: "L’arrivo dei loro antenati."}
+  - {id: circassi, nota: "Un’altra popolazione musulmana cacciata in massa."}
+fonti:
+  - {id: bando, tipo: primaria, citazione: "Bando di espulsione di Valencia, 22 settembre 1609"}
+  - {id: ribera, tipo: primaria, citazione: "Juan de Ribera, memoriali a Filippo III, 1601-1602", nota: "Voce dei promotori."}
+  - {id: bleda, tipo: primaria, citazione: "Jaime Bleda, Corónica de los moros de España, 1618", nota: "Domenicano, entusiasta dell’espulsione. Ne racconta anche le violenze."}
+  - {id: marmol, tipo: primaria, citazione: "Luis del Mármol Carvajal, Rebelión y castigo de los moriscos, 1600"}
+  - {id: cervantes, tipo: primaria, citazione: "Miguel de Cervantes, Don Chisciotte, parte II, capitolo 54, 1615", nota: "Opera letteraria."}
+  - {id: hajari, tipo: primaria, citazione: "Ahmad ibn Qasim al-Hajari, Kitab nasir al-din, 1637", nota: "Morisco fuggito in Marocco."}
+  - {id: tunisi, tipo: primaria, citazione: "Trattato anonimo di un morisco esule a Tunisi, ms. S 2, circa 1630"}
+  - {id: legge, tipo: primaria, citazione: "Spagna, Legge 12/2015 sulla cittadinanza ai sefarditi"}
+  - {id: lapeyre, tipo: secondaria, citazione: "H. Lapeyre, Géographie de l’Espagne morisque, 1959"}
+  - {id: harvey, tipo: secondaria, citazione: "L. P. Harvey, Muslims in Spain, 1500 to 1614, 2005"}
+  - {id: dadson, tipo: secondaria, citazione: "T. J. Dadson, Tolerance and Coexistence in Early Modern Spain, 2014"}

@@ -98,6 +98,7 @@ collegati:
   - {id: catari, nota: "I dissidenti repressi tre secoli prima."}
   - {id: solimano, nota: "La pressione ottomana che costrinse Carlo V a trattare con i protestanti."}
   - {id: guerre-religione-francia, nota: "La divisione diventata guerra civile."}
+  - {id: trent-anni, nota: "La guerra europea nata anche da quella divisione."}
 fonti:
   - {id: tesi, tipo: primaria, citazione: "M. Lutero, 95 tesi e lettera ad Alberto di Magonza, 31 ottobre 1517"}
   - {id: contadini, tipo: primaria, citazione: "M. Lutero, Contro le bande brigantesche e assassine dei contadini, 1525", nota: "Lutero prende posizione contro i contadini."}

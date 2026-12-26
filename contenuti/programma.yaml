@@ -107,20 +107,20 @@
     - kazan-siberia
     - guerre-religione-francia
     - streghe
-    - {quando: "1592-1598", titolo: "L’invasione giapponese della Corea"}
-    - {quando: "1609-1614", titolo: "La cacciata dei moriscos"}
+    - corea-1592
+    - moriscos
     - banda
     - galileo
-    - {quando: "1605-1694", titolo: "Palmares, la repubblica dei fuggitivi"}
-    - {quando: "1618-1648", titolo: "La guerra dei Trent’anni"}
-    - {quando: "1637-1638", titolo: "Shimabara e la chiusura del Giappone"}
-    - {quando: "1644", titolo: "La caduta dei Ming"}
-    - {quando: "1649-1653", titolo: "Cromwell in Irlanda"}
-    - {quando: "1648-1657", titolo: "La rivolta cosacca e le stragi di ebrei"}
-    - {quando: "1652", titolo: "Il Capo: olandesi e khoikhoi"}
-    - {quando: "1675-1676", titolo: "La guerra di re Filippo"}
-    - {quando: "1680", titolo: "La rivolta dei pueblo"}
-    - {quando: "1688-1689", titolo: "La rivoluzione inglese"}
+    - palmares
+    - trent-anni
+    - shimabara
+    - caduta-ming
+    - cromwell-irlanda
+    - cosacchi-1648
+    - capo-khoikhoi
+    - re-filippo
+    - pueblo-1680
+    - rivoluzione-inglese
     - {quando: "1701-1896", titolo: "L’impero ashanti"}
     - {quando: "1739", titolo: "Nadir Shah a Delhi"}
     - zungari

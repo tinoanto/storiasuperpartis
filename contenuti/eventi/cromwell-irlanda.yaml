@@ -1,0 +1,112 @@
+id: cromwell-irlanda
+titolo: "Cromwell in Irlanda"
+inizio: 1649
+fine: 1653
+dataTesto: "1649-1653"
+periodoLocale: "guerre dei Tre regni"
+luoghi:
+  - {nome: "Drogheda", lat: 53.72, lon: -6.35}
+  - {nome: "Wexford", lat: 52.34, lon: -6.46}
+  - {nome: "Limerick", lat: 52.66, lon: -8.63}
+  - {nome: "Connacht", lat: 53.75, lon: -8.9}
+aree: [europa]
+temi: [guerre, colonialismo, religioni]
+inBreve: "Il parlamento inglese ha giustiziato il re e manda Cromwell a riprendere l’Irlanda cattolica. A Drogheda e Wexford i vinti sono uccisi in massa. Fame e peste fanno il resto. Poi una legge toglie ai cattolici la maggior parte delle terre, promesse in anticipo a chi aveva finanziato la guerra."
+antefatti:
+  - {quando: "1550-1640", testo: "La Corona inglese insedia coloni protestanti su terre confiscate agli irlandesi, soprattutto nell’Ulster.", fonti: [canny]}
+  - {quando: "1641", testo: "I cattolici dell’Ulster si ribellano. Migliaia di coloni protestanti sono uccisi o muoiono di freddo dopo l’espulsione. A Londra si parla di centinaia di migliaia. Seguono rappresaglie sui cattolici.", fonti: [deposizioni, osiochru]}
+  - {quando: "1642", testo: "Il parlamento vende in anticipo due milioni e mezzo di acri irlandesi a chi presta denaro.", fonti: [adventurers]}
+fatti:
+  - {testo: "L’11 settembre 1649 fu presa Drogheda. Cromwell ordinò di non risparmiare chi portava armi. Morirono circa 3.000 soldati, i religiosi e un numero discusso di civili.", fonti: [cromwell, osiochru]}
+  - {testo: "In ottobre a Wexford furono uccise circa 2.000 persone, tra soldati e abitanti, mentre si trattava la resa.", fonti: [cromwell, osiochru]}
+  - {testo: "Contro la guerriglia i comandanti bruciarono i raccolti e dichiararono zone dove chiunque poteva essere ucciso. Seguirono carestia e peste.", fonti: [gookin, osiochru]}
+  - {testo: "Le leggi del 1652-1653 confiscarono le terre. Il catasto di Petty le misurò. I proprietari cattolici passarono da circa il 60 a circa il 20 per cento del suolo. Migliaia di persone furono mandate nelle Indie occidentali.", fonti: [atto1652, petty]}
+potere:
+  rapporto: "Il migliore esercito d’Europa, con cannoni e flotta, contro alleati cattolici e realisti divisi."
+  giustificazione: "Il giusto giudizio di Dio su barbari colpevoli di sangue innocente."
+  riscontro: "La guarnigione di Drogheda era in parte inglese e nulla provava che avesse partecipato ai fatti del 1641. Le terre erano vendute prima di stabilire le colpe."
+  fonti: [cromwell, adventurers, osiochru]
+bilancio:
+  vantaggio: "Creditori e soldati del parlamento, grandi proprietari protestanti."
+  danno: "La popolazione cattolica irlandese, soprattutto i poveri."
+  prevale: "L’Inghilterra e i proprietari protestanti, per oltre due secoli."
+  fonti: [petty, atto1652, canny]
+prospettive:
+  - parte: "Cromwell e il parlamento"
+    ruolo: responsabile
+    sintesi: "Questo servirà a impedire altro sangue in futuro."
+    racconto: "Lo scrisse dopo Drogheda. Nella dichiarazione del 1650 chiese agli irlandesi quando mai avesse massacrato innocenti disarmati. In Inghilterra chiedeva tolleranza per molte Chiese, mai per la messa."
+    voce: diretta
+    motivi:
+      obiettivi: "Chiudere la guerra, pagare i debiti, evitare un’invasione realista."
+      timori: "Un re Stuart sbarcato dall’Irlanda."
+      convinzioni: "Dio ci guida e punisce per mano nostra."
+    fonti: [cromwell]
+  - parte: "Irlandesi cattolici"
+    ruolo: vittima
+    sintesi: "All’inferno o nel Connacht."
+    racconto: "La frase è posteriore, ma i poeti in gaelico descrivono la stessa cosa: nobili ridotti a servire, preti cacciati, terre in mano a gente che storpia i nomi dei luoghi."
+    voce: diretta
+    motivi:
+      obiettivi: "Fede, terre, fedeltà a un re che li tollerasse."
+      timori: "Espropriazione e deportazione."
+      convinzioni: "La nostra colpa è essere irlandesi e cattolici."
+    fonti: [poemi, atto1652]
+  - parte: "Coloni protestanti del 1641"
+    ruolo: vittima
+    sintesi: "Ci spogliarono e ci mandarono nudi nella neve."
+    racconto: "Circa ottomila deposizioni raccontano annegamenti al ponte di Portadown, furti, vicini diventati assassini, e anche vicini che nascosero."
+    voce: diretta
+    motivi:
+      obiettivi: "Giustizia e ritorno alle fattorie."
+      timori: "Un nuovo massacro."
+      convinzioni: "I papisti obbediscono a Roma."
+    lente: "Molte voci riportate per sentito dire. La propaganda moltiplicò i morti."
+    fonti: [deposizioni]
+  - parte: "Inglesi contrari"
+    ruolo: osservatore
+    sintesi: "Chi coltiverà, se li cacciamo tutti?"
+    racconto: "Vincent Gookin, colono egli stesso, scrisse contro il trasferimento in massa. Alcuni soldati radicali chiesero con quale diritto si andasse a prendere la libertà altrui."
+    voce: diretta
+    interessi: "Evitare un’ingiustizia, o conservare manodopera."
+    fonti: [gookin, levellers]
+intreccio: "Una colonizzazione violenta produsse una rivolta violenta. Le voci esagerate su quella rivolta prepararono una vendetta su chiunque. Il debito già contratto rendeva la confisca necessaria prima ancora della vittoria."
+vociMancanti: "I morti di fame, la grande maggioranza, non hanno un elenco. Poco si sa di chi fu spedito a Barbados."
+valutazione:
+  consenso:
+    - {testo: "La conquista produsse un trasferimento di terre enorme e una grave crisi demografica.", fonti: [osiochru, canny]}
+  contesi:
+    - {testo: "Quanti morirono. William Petty calcolò 618.000 morti su un milione e mezzo tra il 1641 e il 1652, tra guerra, fame e peste. Molti storici indicano cifre minori, tra il 15 e il 25 per cento.", fonti: [petty, osiochru]}
+    - {testo: "Quanti civili fossero uccisi a Drogheda. Tom Reilly sostiene che non ci siano prove di una strage di civili. La maggior parte degli storici non è d’accordo.", fonti: [reilly, osiochru]}
+  miti:
+    - {mito: "Nel 1641 furono uccisi 200.000 protestanti.", realta: "Erano più di quanti vivessero nell’isola. Oggi si parla di circa 4.000 uccisi e forse altrettanti morti per stenti.", fonti: [deposizioni, canny]}
+    - {mito: "Gli irlandesi a Barbados furono schiavi come gli africani.", realta: "Furono servi forzati a tempo, spesso trattati con crudeltà. La schiavitù africana era ereditaria e a vita.", fonti: [handler]}
+certezza: {livello: medio, motivazione: "Lettere, leggi e catasto sono certi. Vittime civili e totale dei morti restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Il Connacht è riservato ai proprietari cattolici trapiantati.", fonti: [atto1652]}
+  lungo:
+    - {testo: "La concentrazione delle terre prepara la miseria contadina dell’Ottocento.", fonti: [canny]}
+    - {testo: "Il ricordo di Cromwell divide ancora cattolici e protestanti.", fonti: [reilly, osiochru]}
+lettura:
+  testo:
+    - "Cromwell credeva di vendicare innocenti. Gli innocenti del 1641 c’erano stati. A Drogheda però morirono altre persone, e la terra tolta a chi non aveva fatto nulla era stata venduta sette anni prima."
+    - "Ognuna delle due comunità ha conservato i propri morti e discusso quelli dell’altra. Le deposizioni e i poemi in gaelico stanno bene sullo stesso scaffale."
+  fonti: [cromwell, deposizioni, poemi, osiochru]
+collegati:
+  - {id: moriscos, nota: "Un’altra popolazione punita per la propria religione."}
+  - {id: trent-anni, nota: "La guerra europea appena finita."}
+  - {id: tasmania, nota: "Una colonizzazione britannica successiva."}
+fonti:
+  - {id: cromwell, tipo: primaria, citazione: "Oliver Cromwell, lettere al parlamento, settembre-ottobre 1649, e dichiarazione del gennaio 1650"}
+  - {id: deposizioni, tipo: primaria, citazione: "Deposizioni del 1641, Trinity College Dublin", nota: "Testimonianze di protestanti raccolte dalle autorità."}
+  - {id: adventurers, tipo: primaria, citazione: "Adventurers’ Act, 1642"}
+  - {id: atto1652, tipo: primaria, citazione: "Act for the Settlement of Ireland, 1652, e Act of Satisfaction, 1653"}
+  - {id: poemi, tipo: primaria, citazione: "Poemi politici in gaelico, 1640-1660, editi da C. O’Rahilly, 1952"}
+  - {id: gookin, tipo: primaria, citazione: "Vincent Gookin, The Great Case of Transplantation in Ireland Discussed, 1655"}
+  - {id: levellers, tipo: primaria, citazione: "The English Souldiers Standard e altri scritti levellers contro la spedizione, 1649"}
+  - {id: petty, tipo: primaria, citazione: "William Petty, The Political Anatomy of Ireland, 1672, e Down Survey, 1655-1656", nota: "Autore interessato: ottenne egli stesso terre."}
+  - {id: osiochru, tipo: secondaria, citazione: "M. Ó Siochrú, God’s Executioner, 2008"}
+  - {id: canny, tipo: secondaria, citazione: "N. Canny, Making Ireland British, 1580-1650, 2001"}
+  - {id: reilly, tipo: secondaria, citazione: "T. Reilly, Cromwell: An Honourable Enemy, 1999", nota: "Posizione minoritaria."}
+  - {id: handler, tipo: secondaria, citazione: "J. S. Handler, M. C. Reilly, «Contesting “White Slavery” in the Caribbean», New West Indian Guide 91, 2017"}

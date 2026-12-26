@@ -1,0 +1,112 @@
+id: caduta-ming
+titolo: "La caduta dei Ming"
+inizio: 1644
+fine: 1662
+dataTesto: "1644, con guerra fino al 1662"
+periodoLocale: "transizione Ming-Qing"
+luoghi:
+  - {nome: "Pechino", lat: 39.9, lon: 116.4}
+  - {nome: "Shenyang (Mukden)", lat: 41.8, lon: 123.43}
+  - {nome: "Yangzhou", lat: 32.39, lon: 119.42}
+  - {nome: "Chengdu", lat: 30.66, lon: 104.07}
+aree: [asia-orientale]
+temi: [guerre, epidemie, economia]
+inBreve: "Freddo, siccità, peste e tasse spingono la Cina alla rivolta. Un ex addetto alle poste entra a Pechino e l’imperatore si impicca. Sei settimane dopo arrivano i manciù, chiamati da un generale cinese. Per completare la conquista massacrano città intere e obbligano gli uomini a radersi la fronte. I capelli o la testa."
+antefatti:
+  - {quando: "1592-1598", testo: "La Cina spende enormi somme per difendere la Corea.", fonti: [swope], evento: corea-1592}
+  - {quando: "1616-1636", testo: "Nurhaci e il figlio Hong Taiji uniscono i jurchen, prendono la Manciuria e assumono il nome di Qing. I cinesi della regione subiscono stragi e deportazioni.", fonti: [wakeman]}
+  - {quando: "1627-1643", testo: "Una delle fasi più fredde da secoli, con siccità e cavallette. Lo Stato taglia le stazioni postali e aumenta le tasse. Si diffonde un’epidemia.", fonti: [parker]}
+fatti:
+  - {testo: "Il 25 aprile 1644 Li Zicheng prese Pechino. L’imperatore Chongzhen si impiccò su una collina dietro il palazzo.", fonti: [jiliu]}
+  - {testo: "Il generale Wu Sangui aprì ai manciù il passo di Shanhai. A giugno i Qing entrarono nella capitale come vendicatori dei Ming.", fonti: [dorgon, wakeman]}
+  - {testo: "Nel maggio 1645 la presa di Yangzhou fu seguita da giorni di strage. La cifra di 800.000 morti è ritenuta impossibile.", fonti: [wang, struve]}
+  - {testo: "L’ordine di radersi e portare la treccia provocò rivolte. A Jiading e Jiangyin le città furono sterminate.", fonti: [editto, struve]}
+  - {testo: "In Sichuan il ribelle Zhang Xianzhong fece massacri di massa. Carestia e guerra tra tutti gli eserciti svuotarono la provincia.", fonti: [magalhaes, parker]}
+potere:
+  rapporto: "Uno Stato enorme e senza soldi, tra eserciti di affamati e una nuova potenza militare al confine."
+  giustificazione: "Per i ribelli, dividere le terre. Per i Qing, il Cielo ha tolto il mandato ai Ming."
+  riscontro: "I manciù si dissero vendicatori dell’imperatore e ne presero il trono."
+  fonti: [dorgon, jiliu, wakeman]
+bilancio:
+  vantaggio: "Il clan manciù, i cinesi che si arresero in tempo, gli ufficiali diventati nobili."
+  danno: "I contadini di molte province. Le donne di Yangzhou e di altre città, rapite o suicide."
+  prevale: "I Qing, fino al 1912."
+  fonti: [wang, wakeman, parker]
+prospettive:
+  - parte: "Ribelli contadini"
+    ruolo: terzo
+    sintesi: "Apriamo le porte a Li, e non pagheremo più grano."
+    racconto: "Era una canzone. Li Zicheng aveva perso il posto alle poste e poi tutto. A Pechino i suoi torturarono i funzionari per farsi dare l’argento e persero in un mese il favore del popolo."
+    voce: altrui
+    motivi:
+      obiettivi: "Cibo, fine delle tasse, un nuovo imperatore."
+      timori: "La fame e la vendetta dell’esercito."
+      convinzioni: "Il Cielo ha abbandonato chi non sfama."
+    fonti: [jiliu, parker]
+  - parte: "Corte e letterati Ming"
+    ruolo: sconfitto
+    sintesi: "I ministri mi hanno ingannato. Fate a pezzi me, non il mio popolo."
+    racconto: "Lo avrebbe scritto l’imperatore prima di morire. Molti letterati si uccisero, altri si fecero monaci. Alcuni servirono i nuovi padroni con vergogna."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la dinastia."
+      timori: "I barbari e il disordine."
+      convinzioni: "Un ministro fedele non serve due signori."
+    fonti: [jiliu, struve]
+  - parte: "Manciù"
+    ruolo: vincitore
+    sintesi: "Non abbiamo preso l’impero ai Ming, ma ai banditi."
+    racconto: "Così il reggente Dorgon. Mantennero esami e funzionari cinesi. Assegnarono ai propri soldati le case e i campi di molti abitanti del nord."
+    voce: diretta
+    motivi:
+      obiettivi: "Un impero, terre per il proprio popolo."
+      timori: "Essere assorbiti da cento volte più cinesi."
+      convinzioni: "Il Cielo sceglie i virtuosi."
+    fonti: [dorgon, editto, wakeman]
+  - parte: "Abitanti di Yangzhou"
+    ruolo: vittima
+    sintesi: "Le donne erano legate con una corda come perle."
+    racconto: "Wang Xiuchu si nascose con la moglie incinta e il figlio. Vide morire i fratelli. Racconta anche i soldati cinesi al servizio dei Qing e i vicini che derubavano."
+    voce: diretta
+    motivi:
+      obiettivi: "Che la famiglia arrivasse a sera."
+      timori: "La lama, l’incendio."
+      convinzioni: "Chi avrà la fortuna di vivere in pace rilegga queste pagine."
+    fonti: [wang]
+intreccio: "Una crisi del clima colpì uno Stato già indebolito. I tagli crearono i ribelli e i ribelli crearono il vuoto. Un generale preferì lo straniero al bandito. Il popolo passò da un esercito affamato a uno vittorioso."
+vociMancanti: "I milioni di morti di fame e malattia che nessun letterato descrisse. Gli abitanti cinesi della Manciuria uccisi prima del 1644. I popoli del Sichuan."
+valutazione:
+  consenso:
+    - {testo: "Crisi climatica, finanziaria e militare concorsero alla caduta.", fonti: [parker, wakeman, swope]}
+  contesi:
+    - {testo: "Quanti morirono. Si parla spesso di 25 milioni, ma i registri fiscali non permettono di contarli.", fonti: [parker, struve]}
+    - {testo: "Se la peste fosse la stessa malattia che colpì l’Europa.", fonti: [parker]}
+  miti:
+    - {mito: "A Yangzhou morirono 800.000 persone.", realta: "Il numero supera gli abitanti possibili. La strage è però confermata, con vittime probabilmente nell’ordine delle decine di migliaia o più.", fonti: [wang, struve]}
+certezza: {livello: medio, motivazione: "Gli eventi sono narrati da testimoni di varie parti. Le cifre sono molto incerte."}
+conseguenze:
+  breve:
+    - {testo: "Ultimi lealisti resistono al sud e a Taiwan, tolta agli olandesi nel 1662.", fonti: [struve]}
+  lungo:
+    - {testo: "I Qing raddoppiano il territorio, con la conquista di Mongolia, Tibet e Xinjiang.", fonti: [wakeman]}
+    - {testo: "Il ricordo di Yangzhou torna nel 1911 tra i rivoluzionari contro i manciù.", fonti: [struve]}
+lettura:
+  testo:
+    - "I manciù portarono un ordine che molti accolsero con sollievo. Lo portarono passando per Yangzhou. Il sollievo di chi arrivò dopo non parla per chi stava legato a quella corda."
+    - "Chi licenziò gli addetti alle poste per risparmiare non poteva immaginare Li Zicheng. Poteva però chiedersi dove sarebbero andati uomini senza lavoro in un anno senza raccolto."
+  fonti: [wang, dorgon, jiliu, parker]
+collegati:
+  - {id: corea-1592, nota: "La guerra che logorò le finanze dei Ming."}
+  - {id: zungari, nota: "La conquista Qing del secolo dopo."}
+  - {id: qin, nota: "Le origini dell’impero."}
+  - {id: gengis-khan, nota: "Un’altra conquista dalla steppa."}
+fonti:
+  - {id: wang, tipo: primaria, citazione: "Wang Xiuchu, Diario di dieci giorni a Yangzhou, circa 1645", nota: "Sopravvissuto. Il testo circolò clandestino."}
+  - {id: dorgon, tipo: primaria, citazione: "Dorgon, lettera a Shi Kefa, 1644"}
+  - {id: editto, tipo: primaria, citazione: "Editto sul taglio dei capelli, luglio 1645"}
+  - {id: jiliu, tipo: primaria, citazione: "Ji Liuqi, Mingji beilüe, circa 1671", nota: "Raccoglie testimonianze."}
+  - {id: magalhaes, tipo: primaria, citazione: "Gabriel de Magalhães, relazione su Zhang Xianzhong, anni 1640", nota: "Gesuita prigioniero del ribelle."}
+  - {id: wakeman, tipo: secondaria, citazione: "F. Wakeman, The Great Enterprise, 1985"}
+  - {id: struve, tipo: secondaria, citazione: "L. A. Struve, Voices from the Ming-Qing Cataclysm, 1993"}
+  - {id: swope, tipo: secondaria, citazione: "K. M. Swope, The Military Collapse of China’s Ming Dynasty, 2014"}
+  - {id: parker, tipo: secondaria, citazione: "G. Parker, Global Crisis: War, Climate Change and Catastrophe, 2013"}

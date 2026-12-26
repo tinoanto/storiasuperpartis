@@ -88,6 +88,7 @@ collegati:
   - {id: sahul, nota: "Terra, diritto e popoli originari."}
   - {id: circassi, nota: "Negli stessi anni l’Impero russo svuota il Caucaso."}
   - {id: cahokia, nota: "Una grande città nativa di cui i coloni negarono gli autori."}
+  - {id: re-filippo, nota: "Una guerra per la terra due secoli prima."}
 fonti:
   - {id: laramie, tipo: primaria, citazione: "Trattato di Fort Laramie, 1868"}
   - {id: legno, tipo: primaria, citazione: "Wooden Leg, in T. B. Marquis, A Warrior Who Fought Custer, 1931", nota: "Testimonianza cheyenne raccolta decenni dopo, soprattutto nella lingua dei segni delle Pianure."}

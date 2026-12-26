@@ -99,6 +99,7 @@ collegati:
   - {id: circassi, nota: "Un altro impero che svuota una frontiera, un secolo dopo."}
   - {id: vaiolo, nota: "La malattia che accompagnò la strage."}
   - {id: guerra-oppio, nota: "Gli stessi Qing, poi sconfitti da un impero più forte."}
+  - {id: caduta-ming, nota: "Come i Qing presero la Cina."}
 fonti:
   - {id: editti, tipo: primaria, citazione: "Editti di Qianlong sulla campagna zungara, 1755-1758 (Pingding Zhunga’er fanglüe, 1770)", nota: "Raccolta ufficiale del vincitore. Consultata attraverso le traduzioni riportate da Perdue."}
   - {id: stele, tipo: primaria, citazione: "Stele di Qianlong per la pacificazione degli zungari, 1755 e 1758", nota: "Propaganda imperiale."}

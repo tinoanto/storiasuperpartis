@@ -1,0 +1,112 @@
+id: re-filippo
+titolo: "La guerra di re Filippo"
+inizio: 1675
+fine: 1678
+dataTesto: "1675-1678"
+periodoLocale: "Nuova Inghilterra coloniale"
+luoghi:
+  - {nome: "Mount Hope (Bristol, Rhode Island)", lat: 41.68, lon: -71.25}
+  - {nome: "Great Swamp", lat: 41.47, lon: -71.6}
+  - {nome: "Deer Island (Boston)", lat: 42.35, lon: -70.96}
+aree: [nord-america]
+temi: [guerre, colonialismo, diritti]
+inBreve: "Cinquant’anni dopo il primo raccolto condiviso con i Padri pellegrini, i wampanoag e altri popoli algonchini combattono i coloni inglesi per la terra che resta. In proporzione agli abitanti è una delle guerre più mortali della storia nordamericana. Finisce con la testa del capo Metacom su un palo e centinaia di prigionieri venduti ai Caraibi."
+antefatti:
+  - {quando: "1616-1621", testo: "Un’epidemia portata da navi europee uccide gran parte dei wampanoag. Il capo Massasoit si allea con i coloni di Plymouth.", fonti: [bradford, brooks]}
+  - {quando: "1637", testo: "I coloni inglesi e i loro alleati bruciano un villaggio pequot con centinaia di abitanti.", fonti: [brooks]}
+  - {quando: "1660-1675", testo: "I coloni raddoppiano. Mandano il bestiame nei campi altrui, accumulano debiti da ripagare in terra, impongono ai wampanoag di consegnare i fucili.", fonti: [easton, brooks]}
+fatti:
+  - {testo: "Nel giugno 1675, dopo l’impiccagione di tre wampanoag, i guerrieri di Metacom, che gli inglesi chiamavano re Filippo, attaccarono Swansea.", fonti: [easton]}
+  - {testo: "Nel dicembre 1675 le colonie assalirono il forte dei narragansett, fino ad allora neutrali. Morirono centinaia di persone, in gran parte donne, anziani e bambini.", fonti: [church, brooks]}
+  - {testo: "Circa metà delle novanta cittadine coloniali fu attaccata e una dozzina distrutta. Morirono tra 600 e 1.000 coloni o più.", fonti: [mather, lepore]}
+  - {testo: "Metacom fu ucciso il 12 agosto 1676. Sua moglie e il figlio di nove anni furono presi, e il bambino venduto schiavo.", fonti: [mather, church]}
+  - {testo: "Tra i popoli algonchini della zona morirono in migliaia, forse tra un quarto e metà. Chi si arrese fu spesso reso schiavo come chi aveva combattuto.", fonti: [fisher, lepore]}
+potere:
+  rapporto: "Comunità indebolite dalle epidemie contro colonie in crescita, sostenute da alleati nativi come i mohegan."
+  giustificazione: "Punire la perfidia di selvaggi ingrati."
+  riscontro: "Il vicegovernatore quacchero Easton annotò le lamentele prima della guerra: frodi sulle terre, bestiame, giurie di soli inglesi. Le trovò in buona parte fondate."
+  fonti: [easton, mather]
+bilancio:
+  vantaggio: "Coloni e speculatori di terre. In parte mohegan e pequot alleati."
+  danno: "Wampanoag, narragansett, nipmuc. I nativi cristiani, internati su un’isola."
+  prevale: "Le colonie inglesi."
+  fonti: [gookin, fisher, brooks]
+prospettive:
+  - parte: "Metacom, Weetamoo e gli alleati"
+    ruolo: sconfitto
+    sintesi: "Mio padre fu un padre per voi, quando eravate un bambino."
+    racconto: "Così disse a Easton: gli inglesi erano deboli e furono aiutati. Ora hanno cento volte la nostra terra. Weetamoo, capo donna dei pocasset, guidava centinaia di persone e morì annegata in fuga."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare terre e autonomia."
+      timori: "Restare senza un posto dove stare."
+      convinzioni: "Gli accordi sulla terra erano per usarla insieme."
+    fonti: [easton, brooks]
+  - parte: "Coloni puritani"
+    ruolo: vincitore
+    sintesi: "Dio ci ha castigati, poi ha castigato loro."
+    racconto: "Mary Rowlandson fu prigioniera undici settimane e perse una figlia. Il suo libro definisce i nativi lupi. Racconta anche che le diedero cibo e una Bibbia, e che nessuno abusò di lei."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, sicurezza, una società santa."
+      timori: "L’annientamento, diventato credibile."
+      convinzioni: "La terra è data a chi la coltiva."
+    fonti: [rowlandson, mather]
+  - parte: "Nativi cristiani"
+    ruolo: vittima
+    sintesi: "Ci avete insegnato a pregare, e ci avete chiuso su un’isola."
+    racconto: "Centinaia furono deportati a Deer Island d’inverno, senza cibo né riparo. Molti morirono. James Printer, tipografo della Bibbia in algonchino, fu accusato ingiustamente e poi negoziò il riscatto della Rowlandson."
+    voce: diretta
+    motivi:
+      obiettivi: "Essere creduti."
+      timori: "Entrambi gli eserciti."
+      convinzioni: "Lo stesso Dio dei coloni."
+    fonti: [gookin, brooks]
+  - parte: "Mohegan e altri alleati degli inglesi"
+    ruolo: terzo
+    sintesi: "Scegliamo chi vincerà."
+    racconto: "Uncas e i mohegan combatterono con i coloni, contro vecchi rivali. I mohawk attaccarono Metacom. Senza di loro la guerra sarebbe durata molto di più."
+    voce: altrui
+    motivi:
+      obiettivi: "Sicurezza e vantaggio sui vicini."
+      timori: "Finire come i pequot."
+      convinzioni: "L’alleanza protegge."
+    fonti: [church, lepore]
+intreccio: "L’alleanza tra Massasoit e i pellegrini funzionò finché servì a entrambi. Quando i coloni furono abbastanza numerosi, un campo di mais calpestato da una mucca valeva quanto un trattato. La paura della schiavitù spinse molti a combattere fino alla fine."
+vociMancanti: "Nessun racconto della guerra scritto da un combattente nativo. Il figlio di Metacom, venduto forse alle Bermuda, sparisce dai documenti."
+valutazione:
+  consenso:
+    - {testo: "La guerra spezzò il potere indigeno nel sud della Nuova Inghilterra.", fonti: [lepore, brooks]}
+  contesi:
+    - {testo: "Se Metacom avesse preparato una rivolta generale o fosse trascinato dagli eventi.", fonti: [lepore, easton]}
+    - {testo: "Quanti morirono. I numeri per i nativi sono stime.", fonti: [lepore, fisher]}
+  miti:
+    - {mito: "I popoli nativi del New England scomparvero.", realta: "Wampanoag, narragansett e nipmuc vivono ancora lì, e hanno governi propri.", fonti: [brooks]}
+    - {mito: "La guerra finì con la morte di Metacom.", realta: "A nord, con gli abenaki, durò fino al 1678 e i coloni accettarono di pagare un tributo.", fonti: [brooks]}
+certezza: {livello: medio, motivazione: "Molti testi inglesi, pochi nativi. Le cause sono documentate da Easton, vicino ai fatti e meno di parte."}
+conseguenze:
+  breve:
+    - {testo: "Boston e Plymouth vendono prigionieri per pagare i debiti di guerra.", fonti: [fisher]}
+  lungo:
+    - {testo: "Il libro di Rowlandson fonda un genere che diffonde l’immagine del selvaggio.", fonti: [rowlandson, lepore]}
+    - {testo: "Dal 1970 il giorno del Ringraziamento è per molti nativi una giornata di lutto a Plymouth.", fonti: [lutto]}
+lettura:
+  testo:
+    - "Easton scrisse le ragioni dei wampanoag una settimana prima degli spari. Propose un arbitrato con un giudice nativo e uno inglese. Era possibile, e nessuno dei governi lo volle."
+    - "I coloni piansero i propri morti, ed erano tanti. Poi vendettero un bambino di nove anni. I pastori discussero a lungo se ucciderlo, citando la Bibbia, e gli parve un atto di clemenza."
+  fonti: [easton, rowlandson, gookin, brooks]
+collegati:
+  - {id: taino, nota: "L’inizio della colonizzazione europea."}
+  - {id: cromwell-irlanda, nota: "Coloni inglesi e terre altrui, negli stessi decenni."}
+  - {id: little-bighorn, nota: "L’ultima fase della stessa espansione."}
+fonti:
+  - {id: easton, tipo: primaria, citazione: "John Easton, A Relation of the Indian War, 1675", nota: "Vicegovernatore quacchero, cerca di ascoltare entrambi."}
+  - {id: mather, tipo: primaria, citazione: "Increase Mather, A Brief History of the War with the Indians, 1676, e carte sul figlio di Metacom", nota: "Voce puritana."}
+  - {id: rowlandson, tipo: primaria, citazione: "Mary Rowlandson, The Sovereignty and Goodness of God, 1682"}
+  - {id: gookin, tipo: primaria, citazione: "Daniel Gookin, An Historical Account of the Doings and Sufferings of the Christian Indians, 1677", nota: "Coloniale, difese i nativi cristiani."}
+  - {id: church, tipo: primaria, citazione: "Benjamin Church, Entertaining Passages Relating to Philip’s War, 1716", nota: "Comandante inglese."}
+  - {id: bradford, tipo: primaria, citazione: "William Bradford, Of Plymouth Plantation, circa 1650"}
+  - {id: lutto, tipo: primaria, citazione: "Wamsutta Frank James, discorso soppresso di Plymouth, 1970"}
+  - {id: lepore, tipo: secondaria, citazione: "J. Lepore, The Name of War, 1998"}
+  - {id: fisher, tipo: secondaria, citazione: "L. D. Fisher, «“Why shall wee have peace to bee made slaves”», Ethnohistory 64, 2017"}
+  - {id: brooks, tipo: secondaria, citazione: "L. Brooks, Our Beloved Kin, 2018", nota: "Storica abenaki."}

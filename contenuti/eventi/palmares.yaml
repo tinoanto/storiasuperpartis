@@ -1,0 +1,110 @@
+id: palmares
+titolo: "Palmares, la repubblica dei fuggitivi"
+inizio: 1605
+fine: 1695
+dataTesto: "circa 1605-1695"
+periodoLocale: "Brasile coloniale"
+luoghi:
+  - {nome: "Serra da Barriga (Alagoas)", lat: -9.17, lon: -36.08}
+  - {nome: "Recife", lat: -8.05, lon: -34.9}
+  - {nome: "Luanda", lat: -8.84, lon: 13.23}
+aree: [sud-america, africa-subsahariana]
+temi: [diritti, colonialismo, guerre]
+inBreve: "Sulle montagne dietro le piantagioni di zucchero, persone fuggite dalla schiavitù fondano villaggi, campi e un governo. Resistono per quasi un secolo a decine di spedizioni portoghesi e olandesi. L’ultimo capo, Zumbi, è tradito e decapitato nel 1695. Oggi il giorno della sua morte è festa nazionale in Brasile."
+antefatti:
+  - {quando: "XVI secolo", testo: "Il Portogallo porta in Brasile centinaia di migliaia di africani, soprattutto dall’Angola, per lo zucchero.", fonti: [schwartz], evento: tratta-atlantica}
+  - {quando: "1630-1654", testo: "Gli olandesi occupano Pernambuco. Nella guerra molti schiavi fuggono verso l’interno.", fonti: [barleus, schwartz]}
+fatti:
+  - {testo: "Palmares era un insieme di villaggi, detti mocambos, con campi di mais, palme, fucine e artigiani.", fonti: [barleus, relazione1678]}
+  - {testo: "Le stime sugli abitanti vanno da 11.000 a 30.000. Vengono quasi tutte da funzionari che chiedevano denaro per combatterli.", fonti: [relazione1678, lara, schwartz]}
+  - {testo: "Nel 1678 il capo Ganga Zumba accettò una pace. Chi era nato a Palmares sarebbe stato libero, i nuovi fuggitivi restituiti. Fu ucciso poco dopo, forse avvelenato, e molti dei suoi tornarono schiavi.", fonti: [relazione1678, lara]}
+  - {testo: "Nel 1694 un esercito di bandeirantes di San Paolo con cannoni prese la capitale, Macaco. Zumbi fu ucciso il 20 novembre 1695 e la testa esposta a Recife.", fonti: [ennes]}
+potere:
+  rapporto: "Comunità con poche armi contro una colonia intera, che però temeva la foresta."
+  giustificazione: "I fuggitivi sono beni rubati e ladri di bestiame."
+  riscontro: "Le razzie ci furono. La colpa originaria era tenere esseri umani come proprietà. Un consigliere del re, il gesuita Vieira, scrisse che liberarli avrebbe distrutto il Brasile, cioè la schiavitù."
+  fonti: [vieira, ennes, schwartz]
+bilancio:
+  vantaggio: "I padroni delle piantagioni, i bandeirantes pagati con terre e prigionieri."
+  danno: "Gli abitanti di Palmares, uccisi o rivenduti lontano."
+  prevale: "La colonia. La schiavitù in Brasile durò fino al 1888."
+  fonti: [ennes, schwartz]
+prospettive:
+  - parte: "Gli abitanti di Palmares"
+    ruolo: protagonista
+    sintesi: "Meglio la montagna che la canna."
+    racconto: "Non abbiamo testi loro. Le relazioni parlano di re, consigli, una cappella con immagini cristiane, usi centroafricani. Chi veniva preso in una razzia restava in servitù finché ne portava un altro, dicono fonti nemiche."
+    voce: altrui
+    motivi:
+      obiettivi: "Vivere liberi, coltivare, commerciare."
+      timori: "La cattura, le spie."
+      convinzioni: "Il re e i capi proteggono la comunità."
+    lente: "Tutto ci arriva dai loro avversari."
+    fonti: [relazione1678, barleus]
+  - parte: "Zumbi"
+    ruolo: sconfitto
+    sintesi: "Nessuna pace se altri restano in catene."
+    racconto: "Rifiutò l’accordo dello zio Ganga Zumba, che lasciava schiavi i nuovi fuggitivi. Combatté altri quindici anni."
+    voce: altrui
+    motivi:
+      obiettivi: "Autonomia completa."
+      timori: "Il tradimento degli accordi, già accaduto."
+      convinzioni: "La parola dei bianchi non vale."
+    lente: "La storia della sua infanzia presso un prete non ha documenti solidi."
+    fonti: [ennes, lara]
+  - parte: "Coloni e governatori"
+    ruolo: responsabile
+    sintesi: "Finché esistono, nessuno schiavo è sicuro."
+    racconto: "Scrivevano al re di una nuova Olanda interna, peggiore di quella vera. Alcuni coloni vicini commerciavano con Palmares di nascosto."
+    voce: diretta
+    motivi:
+      obiettivi: "Schiavi obbedienti, strade sicure, terre fertili."
+      timori: "Una rivolta generale."
+      convinzioni: "La schiavitù è necessaria e lecita."
+    fonti: [relazione1678, ennes]
+  - parte: "Bandeirantes"
+    ruolo: responsabile
+    sintesi: "Conquistatori di selvaggi, a pagamento."
+    racconto: "Domingos Jorge Velho, che parlava soprattutto una lingua indigena, chiese in cambio terre, titoli e una parte dei prigionieri. Molti dei suoi uomini erano indigeni."
+    voce: diretta
+    motivi:
+      obiettivi: "Compensi."
+      timori: "Essere ingannati dai governatori."
+      convinzioni: "La guerra è un mestiere."
+    fonti: [ennes]
+intreccio: "Più la canna rendeva, più persone venivano portate, e più ne fuggivano. Palmares cresceva insieme alle piantagioni. Una pace che liberava alcuni a danno di altri divise chi doveva difendersi."
+vociMancanti: "Nessuna voce diretta. Le donne, poche e decisive per la vita dei villaggi, e gli indigeni che vi abitavano, sono appena nominati."
+valutazione:
+  consenso:
+    - {testo: "Palmares fu la più grande e duratura comunità di fuggitivi delle Americhe portoghesi.", fonti: [schwartz, lara]}
+  contesi:
+    - {testo: "Quanti fossero gli abitanti, e quanto fosse unito il governo.", fonti: [lara, schwartz]}
+    - {testo: "Se all’interno ci fosse schiavitù e di che tipo.", fonti: [schwartz, relazione1678]}
+  miti:
+    - {mito: "Era una società perfetta e uguale.", realta: "Aveva capi, gerarchie e forse forme di servitù. Offriva comunque più libertà della piantagione.", fonti: [schwartz, lara]}
+    - {mito: "Zumbi si gettò da una rupe.", realta: "Lo racconta una leggenda. I documenti dicono che fu ucciso in un’imboscata.", fonti: [ennes]}
+certezza: {livello: medio, motivazione: "L’esistenza e la distruzione sono documentate. La vita interna si conosce solo dai nemici."}
+conseguenze:
+  breve:
+    - {testo: "Le terre sono divise tra gli assalitori.", fonti: [ennes]}
+  lungo:
+    - {testo: "Dal 2023 il 20 novembre è festa nazionale della coscienza nera.", fonti: [legge]}
+    - {testo: "Migliaia di comunità dette quilombolas chiedono oggi il riconoscimento delle terre.", fonti: [legge, schwartz]}
+lettura:
+  testo:
+    - "Che a Palmares ci fossero capi e forse servi non dà ragione a chi la distrusse. Chi la distrusse non portava libertà, portava catene."
+    - "La montagna non fu un’eccezione strana. Era la risposta più normale a una condizione che nessuno avrebbe scelto. Strano, semmai, è che per secoli si sia chiamata ribellione quella e ordine l’altra."
+  fonti: [ennes, relazione1678, lara, schwartz]
+collegati:
+  - {id: tratta-atlantica, nota: "Il traffico da cui fuggivano."}
+  - {id: zanj, nota: "Un’altra grande rivolta di africani schiavizzati."}
+  - {id: spartaco, nota: "Schiavi in armi contro Roma."}
+  - {id: haiti, nota: "La rivolta che vinse, un secolo dopo."}
+fonti:
+  - {id: barleus, tipo: primaria, citazione: "Caspar Barlaeus, Rerum per octennium in Brasilia gestarum historia, 1647", nota: "Voce olandese."}
+  - {id: relazione1678, tipo: primaria, citazione: "Relazione delle guerre fatte a Palmares al tempo del governatore Pedro de Almeida, 1678", nota: "Voce coloniale."}
+  - {id: ennes, tipo: primaria, citazione: "Documenti dell’Arquivo Histórico Ultramarino, 1684-1697, editi da E. Ennes, As guerras nos Palmares, 1938"}
+  - {id: vieira, tipo: primaria, citazione: "António Vieira, lettera a Roque Monteiro Paim, 2 luglio 1691"}
+  - {id: legge, tipo: primaria, citazione: "Brasile, Legge 14.759/2023 e Costituzione del 1988, disposizione 68"}
+  - {id: schwartz, tipo: secondaria, citazione: "S. B. Schwartz, Slaves, Peasants, and Rebels, 1992"}
+  - {id: lara, tipo: secondaria, citazione: "S. H. Lara, Palmares e Cucaú, 2021", nota: "Storica brasiliana, rilegge gli archivi."}

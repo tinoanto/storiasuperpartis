@@ -1,0 +1,106 @@
+id: shimabara
+titolo: "Shimabara e la chiusura del Giappone"
+inizio: 1637
+fine: 1639
+dataTesto: "1637-1639"
+periodoLocale: "inizio dell’epoca Edo"
+luoghi:
+  - {nome: "Castello di Hara (Shimabara)", lat: 32.63, lon: 130.26}
+  - {nome: "Isole Amakusa", lat: 32.45, lon: 130.19}
+  - {nome: "Nagasaki", lat: 32.75, lon: 129.88}
+aree: [asia-orientale]
+temi: [religioni, guerre, economia]
+inBreve: "Contadini affamati e samurai senza padrone, molti dei quali cristiani, si chiudono in un castello abbandonato. Li guida un ragazzo di sedici anni. Dopo quattro mesi l’esercito dello shogun li uccide quasi tutti. Il governo dà la colpa alla religione straniera, e il Giappone si chiude per due secoli a quasi tutti gli europei."
+antefatti:
+  - {quando: "1549-1614", testo: "I missionari portano il cristianesimo, che raccoglie forse 300.000 fedeli. Hideyoshi e i Tokugawa vi vedono l’avanguardia di una conquista. Nel 1614 è vietato.", fonti: [elison]}
+  - {quando: "1614-1637", testo: "Il signore di Shimabara, Matsukura, tassa il doppio del possibile per costruirsi un castello. Chi non paga è avvolto in un mantello di paglia e bruciato.", fonti: [couckebacker, elison]}
+fatti:
+  - {testo: "Nel dicembre 1637 i contadini uccisero un funzionario e si unirono a quelli di Amakusa. Li guidava il giovane Amakusa Shiro.", fonti: [couckebacker, lettere]}
+  - {testo: "Nel castello di Hara si chiusero circa 37.000 persone, donne e bambini compresi, secondo la cifra tradizionale.", fonti: [elison, keith]}
+  - {testo: "Lo shogunato mandò oltre 120.000 uomini. Una nave olandese, su richiesta, bombardò i cristiani cattolici per due settimane.", fonti: [couckebacker]}
+  - {testo: "Il castello cadde nell’aprile 1638 per fame. Quasi tutti furono decapitati. Anche Matsukura fu giustiziato per malgoverno.", fonti: [elison, keith]}
+potere:
+  rapporto: "Contadini con attrezzi e qualche archibugio contro l’esercito più grande del Giappone."
+  giustificazione: "È una rivolta cristiana, comandata dagli stranieri."
+  riscontro: "Tasse e fame ne erano la causa immediata. Lo riconobbe lo stesso governo quando punì il signore."
+  fonti: [couckebacker, lettere, keith]
+bilancio:
+  vantaggio: "Lo shogunato, che consolidò il controllo. Gli olandesi, unici europei ammessi."
+  danno: "Gli abitanti di Shimabara e Amakusa, quasi annientati. I cristiani giapponesi."
+  prevale: "I Tokugawa, fino al 1868."
+  fonti: [couckebacker, elison, toby]
+prospettive:
+  - parte: "Gli insorti"
+    ruolo: vittima
+    sintesi: "Non abbiamo più cibo né modo di vivere. Moriamo per la nostra fede."
+    racconto: "Le lettere lanciate con le frecce dal castello parlano soprattutto di fede e di salvezza. In altre dichiarazioni raccontano le tasse. Le bandiere portavano croci e angeli."
+    voce: diretta
+    motivi:
+      obiettivi: "Fermare le violenze, morire in grazia."
+      timori: "Fame, tortura, rinnegare Cristo."
+      convinzioni: "Siamo uguali nell’altra vita."
+    fonti: [lettere, elison]
+  - parte: "Lo shogunato Tokugawa"
+    ruolo: vincitore
+    sintesi: "Una setta che insegna a disobbedire non può restare."
+    racconto: "Con l’editto del 1639 vietò le navi portoghesi. Ogni famiglia dovette iscriversi a un tempio. I sospetti calpestavano immagini sacre."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine dopo un secolo di guerre."
+      timori: "Un’alleanza tra signori ribelli e Spagna, come nelle Filippine."
+      convinzioni: "La religione serve lo Stato."
+    fonti: [editto, elison]
+  - parte: "Olandesi"
+    ruolo: terzo
+    sintesi: "Non è affare di fede, è affare di seta."
+    racconto: "Couckebacker, capo della base di Hirado, scrisse che i contadini si erano ribellati per la miseria. Mandò comunque la nave. In Europa furono accusati di aver sparato su cristiani."
+    voce: diretta
+    motivi:
+      obiettivi: "Il monopolio del commercio."
+      timori: "L’espulsione, come i portoghesi."
+      convinzioni: "I cattolici sono nemici."
+    fonti: [couckebacker]
+  - parte: "Cristiani nascosti"
+    ruolo: vittima
+    sintesi: "Preghiamo Maria con il volto di Kannon."
+    racconto: "Per due secoli e mezzo comunità di villaggio trasmisero preghiere in latino storpiato senza preti. Nel 1865 alcune donne si rivelarono a un sacerdote francese a Nagasaki."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare la fede dei padri."
+      timori: "Denuncia e tortura."
+      convinzioni: "Un giorno torneranno i confessori."
+    fonti: [nagasaki, elison]
+intreccio: "Un signore avido spinse alla fame persone già perseguitate. La fede comune diede alla protesta un’unità e una disperazione senza ritorno. Al governo conveniva dire che il problema veniva dal mare."
+vociMancanti: "Dei 37.000 quasi nessuno sopravvisse. Il principale superstite è Yamada Emosaku, un pittore che aveva tradito. Le ossa trovate negli scavi, con croci di piombo in bocca, dicono qualcosa degli altri."
+valutazione:
+  consenso:
+    - {testo: "Tasse, carestia e persecuzione religiosa agirono insieme.", fonti: [keith, elison]}
+  contesi:
+    - {testo: "Quanto fosse una rivolta cristiana e quanto contadina.", fonti: [keith, elison]}
+    - {testo: "Quante persone fossero nel castello.", fonti: [keith]}
+  miti:
+    - {mito: "Il Giappone si isolò completamente dal mondo.", realta: "Commerciava con Cina, Corea, Ryukyu, Ainu e olandesi, e controllava questi scambi.", fonti: [toby]}
+certezza: {livello: alto, motivazione: "Ci sono testi degli assediati, del governo e degli olandesi. Le cifre degli insorti sono tradizionali."}
+conseguenze:
+  breve:
+    - {testo: "Le terre vuote sono ripopolate con coloni di altre province.", fonti: [elison]}
+  lungo:
+    - {testo: "Pace interna per oltre due secoli, a prezzo di un controllo stretto.", fonti: [toby]}
+    - {testo: "Nel 2018 l’UNESCO riconosce i luoghi dei cristiani nascosti, tra cui il castello di Hara.", fonti: [nagasaki]}
+lettura:
+  testo:
+    - "Il timore dei Tokugawa non era inventato. Altrove missionari e conquistatori erano arrivati sulle stesse navi. Ma nel castello di Hara non c’era nessuno spagnolo. C’erano contadini che non avevano più riso."
+    - "Il governo fece decapitare il signore colpevole e massacrare le sue vittime. Riconobbe dunque di sapere chi avesse ragione, e scelse l’ordine."
+  fonti: [lettere, couckebacker, editto, keith]
+collegati:
+  - {id: corea-1592, nota: "La guerra finita quarant’anni prima."}
+  - {id: samurai, nota: "Le origini del potere militare."}
+  - {id: riforma, nota: "La divisione tra cristiani che spinse gli olandesi a sparare."}
+fonti:
+  - {id: lettere, tipo: primaria, citazione: "Lettere degli assediati del castello di Hara, gennaio-febbraio 1638"}
+  - {id: couckebacker, tipo: primaria, citazione: "Nicolaes Couckebacker, diario e lettere della base olandese di Hirado, 1637-1638", nota: "Osservatore esterno, poi parte in causa."}
+  - {id: editto, tipo: primaria, citazione: "Editto di esclusione delle navi portoghesi, 1639"}
+  - {id: nagasaki, tipo: primaria, citazione: "UNESCO, dossier «Hidden Christian Sites in the Nagasaki Region», 2018"}
+  - {id: elison, tipo: secondaria, citazione: "G. Elison, Deus Destroyed: The Image of Christianity in Early Modern Japan, 1973"}
+  - {id: keith, tipo: secondaria, citazione: "M. E. Keith, The Logistics of Power: Tokugawa Response to the Shimabara Rebellion, 2006"}
+  - {id: toby, tipo: secondaria, citazione: "R. P. Toby, State and Diplomacy in Early Modern Japan, 1984"}
