@@ -7,7 +7,7 @@ export function Epoche({ eventi }: { eventi: Evento[] }) {
     <article className="scheda epoche">
       <header>
         <h1>La storia, epoca per epoca</h1>
-        <p className="attacco">I principali eventi dalle origini a oggi. Quelli con un collegamento sono già raccontati, gli altri sono in programma.</p>
+        <p className="attacco">I principali eventi dalle origini a oggi. Tocca un titolo per aprire la scheda.</p>
         <p className="meta">L’elenco è una scelta redazionale e può crescere. Comprende anche eventi poco conosciuti, di ogni parte del mondo.</p>
       </header>
       {programma.map((p) => {
