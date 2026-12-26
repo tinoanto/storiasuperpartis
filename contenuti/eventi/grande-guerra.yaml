@@ -1,0 +1,131 @@
+id: grande-guerra
+titolo: "La prima guerra mondiale"
+inizio: 1914
+fine: 1918
+dataTesto: "1914-1918"
+periodoLocale: "tutti i continenti"
+luoghi:
+  - {nome: "Verdun", lat: 49.16, lon: 5.38}
+  - {nome: "Ypres", lat: 50.85, lon: 2.89}
+  - {nome: "Gallipoli", lat: 40.24, lon: 26.28}
+  - {nome: "Caporetto (Kobarid)", lat: 46.25, lon: 13.58}
+  - {nome: "Bagamoyo (Africa orientale)", lat: -6.44, lon: 38.9}
+aree: [europa, vicino-oriente-nord-africa, africa-subsahariana, asia-meridionale]
+temi: [guerre, colonialismo, economia]
+inBreve: "Doveva finire a Natale. Dura quattro anni e uccide circa dieci milioni di soldati e milioni di civili. Fabbriche, scienza e colonie sono messe al servizio della distruzione. Combattono senegalesi nelle Fiandre, indiani in Iraq, portatori africani contro altri africani. Quattro imperi crollano. Chi torna fatica a dire per che cosa era partito."
+antefatti:
+  - {quando: "1890-1914", testo: "Rivalità tra imperi, corsa agli armamenti e alleanze preparano il terreno. A luglio 1914 le potenze scelgono il rischio.", fonti: [strachan], evento: cause-grande-guerra}
+fatti:
+  - {testo: "Nell’agosto 1914 la Germania invase il Belgio neutrale. Le sue truppe uccisero circa 6.500 civili tra Belgio e Francia.", fonti: [horne]}
+  - {testo: "A Verdun, nel 1916, caddero circa 300.000 uomini, sulla Somme oltre un milione tra morti e feriti.", fonti: [strachan]}
+  - {testo: "La Germania usò il cloro a Ypres nel 1915. Poi tutti usarono i gas.", fonti: [strachan]}
+  - {testo: "Il blocco navale britannico contribuì alla morte per fame e malattia di centinaia di migliaia di civili tedeschi. I sottomarini tedeschi affondarono navi passeggeri.", fonti: [blocco]}
+  - {testo: "Nel 1915 il governo ottomano sterminò gli armeni.", fonti: [morgenthau]}
+  - {testo: "Oltre due milioni di africani furono mobilitati, più di un milione come portatori. Ne morirono almeno 100.000, forse molti di più.", fonti: [portatori, strachan]}
+  - {testo: "Nel 1917 gli Stati Uniti entrarono in guerra e la Russia ne uscì con la rivoluzione. L’11 novembre 1918 si firmò l’armistizio.", fonti: [strachan]}
+potere:
+  rapporto: "Stati industriali tra loro, con forze simili. Tutti sopra i propri soldati e i sudditi coloniali."
+  giustificazione: "Civiltà contro barbarie, da ogni lato."
+  riscontro: "I trattati segreti, resi noti dai bolscevichi nel 1917, mostravano la spartizione delle terre nemiche."
+  fonti: [trattati, strachan]
+bilancio:
+  vantaggio: "Gli Stati Uniti, diventati creditori del mondo. Il Giappone. Le industrie di guerra. Alcuni popoli che ottennero uno Stato."
+  danno: "I soldati di fanteria, gli armeni, i serbi, che persero un abitante su sei o più. I portatori africani."
+  prevale: "L’Intesa, esausta."
+  fonti: [trattati, portatori, strachan]
+prospettive:
+  - parte: "Soldati"
+    ruolo: vittima
+    sintesi: "Il mio argomento è la guerra, e la pietà della guerra."
+    racconto: "Lo scrisse Wilfred Owen, ucciso una settimana prima dell’armistizio. A Natale del 1914 inglesi e tedeschi cantarono insieme. Nel 1917 metà delle divisioni francesi si ammutinò. In Italia circa 750 soldati furono fucilati dopo un processo, altri senza."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Il fango, la mitraglia, il tribunale militare."
+      convinzioni: "Gli uomini di fronte sono come noi."
+    fonti: [owen, plotone]
+  - parte: "Governi e comandi"
+    ruolo: responsabile
+    sintesi: "Vinceremo perché resisteremo un quarto d’ora di più."
+    racconto: "I generali cercavano una breccia che non veniva. Cadorna attribuì Caporetto alla viltà dei soldati. Molti ministri persero figli al fronte."
+    voce: diretta
+    motivi:
+      obiettivi: "Vittoria totale, che ripagasse i morti."
+      timori: "Una pace che facesse sembrare tutto inutile."
+      convinzioni: "Fermarsi ora è tradire i caduti."
+    fonti: [cadorna, trattati]
+  - parte: "Popoli delle colonie"
+    ruolo: terzo
+    sintesi: "Il mondo intero sta combattendo, e noi non sappiamo perché."
+    racconto: "Lettere di soldati indiani parlano di campi di sangue e di donne francesi gentili. Più di un milione di indiani servì all’estero. Il deputato senegalese Diagne reclutò in cambio di cittadinanza. In Nyasaland John Chilembwe insorse: ci chiamano a morire per una causa non nostra."
+    voce: diretta
+    motivi:
+      obiettivi: "Diritti, paga, rispetto."
+      timori: "Il freddo, morire senza riti."
+      convinzioni: "Un debito di sangue va saldato."
+    fonti: [indiani, chilembwe]
+  - parte: "Civili e donne"
+    ruolo: vittima
+    sintesi: "Metà del pane è segatura."
+    racconto: "In Germania l’inverno del 1917 fu quello delle rape. Milioni di donne entrarono in fabbrica. A Torino, nell’agosto 1917, una protesta per il pane finì con circa cinquanta morti."
+    voce: diretta
+    motivi:
+      obiettivi: "Cibo, notizie, fine."
+      timori: "Il telegramma."
+      convinzioni: "Chi guadagna con la guerra non la combatte."
+    fonti: [blocco, kollwitz]
+  - parte: "Chi disse no"
+    ruolo: osservatore
+    sintesi: "L’inutile strage."
+    racconto: "Così Benedetto XV ai governi nel 1917. Nessuno accettò la sua proposta. A Zimmerwald pochi socialisti di paesi nemici firmarono insieme. Migliaia di obiettori furono incarcerati."
+    voce: diretta
+    interessi: "Una pace senza annessioni. Furono accusati di aiutare il nemico."
+    fonti: [papa, zimmerwald]
+intreccio: "Una guerra di movimento si fermò davanti alle mitragliatrici. Più morti si accumulavano, più diventava impossibile ammettere un pareggio. Ogni governo promise terre per trovare alleati, e si legò a una vittoria completa."
+vociMancanti: "I portatori di cui i registri scrivono solo un numero. I mutilati al volto, tenuti lontani dalle fotografie. Le donne violentate in Belgio, Serbia, Galizia. I cinesi che scavarono le trincee, 140.000."
+valutazione:
+  consenso:
+    - {testo: "Fu la prima guerra industriale di massa, combattuta anche con uomini e risorse coloniali.", fonti: [strachan]}
+  contesi:
+    - {testo: "Quanti morirono. Circa 9-11 milioni di soldati e tra 6 e 13 milioni di civili, secondo che cosa si include.", fonti: [strachan, blocco]}
+    - {testo: "Se i generali furono incompetenti o prigionieri di un problema senza soluzione tecnica.", fonti: [strachan]}
+    - {testo: "Quante vittime fece il blocco. Una stima tedesca del tempo dice 763.000, studi successivi circa 424.000.", fonti: [blocco]}
+  miti:
+    - {mito: "Tutti partirono felici.", realta: "Folle esultanti ci furono nelle grandi città. Altrove prevalsero ansia e rassegnazione.", fonti: [strachan, kollwitz]}
+    - {mito: "La Germania fu pugnalata alle spalle dai civili.", realta: "L’esercito era sconfitto, e lo stato maggiore chiese l’armistizio. La leggenda servirà ai nazisti.", fonti: [ludendorff]}
+certezza: {livello: alto, motivazione: "Documentazione immensa. Incerti i morti civili e coloniali."}
+conseguenze:
+  breve:
+    - {testo: "Cadono gli imperi tedesco, austro-ungarico, russo e ottomano.", fonti: [strachan]}
+  lungo:
+    - {testo: "Reduci armati e debiti segnano il dopoguerra di mezzo mondo.", fonti: [strachan]}
+    - {testo: "Nelle colonie cresce la richiesta di indipendenza.", fonti: [chilembwe, indiani]}
+lettura:
+  testo:
+    - "Ognuno combatteva per difendersi, lo dicevano tutti, e molti ci credevano. Il soldato indiano che chiedeva perché fece una domanda a cui i suoi ufficiali non avevano risposta migliore dei nemici."
+    - "L’espressione inutile strage è di un papa che scontentò tutti. La strage non fu inutile per chi si divise le terre. Lo fu per quasi tutti quelli che le bagnarono."
+  fonti: [owen, indiani, chilembwe, papa, strachan]
+collegati:
+  - {id: cause-grande-guerra, nota: "Come ci si arrivò."}
+  - {id: armeni, nota: "Il genocidio durante la guerra."}
+  - {id: congo, nota: "Una colonia già devastata, coinvolta nel conflitto."}
+  - {id: libia-balcani, nota: "Le guerre che la precedettero."}
+  - {id: rivoluzione-russa, nota: "La rivoluzione nata dalla guerra."}
+  - {id: influenza-1918, nota: "L’epidemia che viaggiò con le truppe."}
+  - {id: trattati-1919, nota: "La pace che seguì."}
+fonti:
+  - {id: owen, tipo: primaria, citazione: "Wilfred Owen, Poesie, 1917-1918"}
+  - {id: indiani, tipo: primaria, citazione: "Lettere di soldati indiani, 1914-1918, edite da D. Omissi, Indian Voices of the Great War, 1999", nota: "Conservate dalla censura militare."}
+  - {id: chilembwe, tipo: primaria, citazione: "John Chilembwe, lettera al Nyasaland Times, 26 novembre 1914", nota: "Voce africana, censurata."}
+  - {id: kollwitz, tipo: primaria, citazione: "Käthe Kollwitz, diari, 1914-1918", nota: "Artista tedesca, perse un figlio."}
+  - {id: papa, tipo: primaria, citazione: "Benedetto XV, nota ai capi dei popoli belligeranti, 1 agosto 1917"}
+  - {id: zimmerwald, tipo: primaria, citazione: "Manifesto di Zimmerwald, 8 settembre 1915"}
+  - {id: cadorna, tipo: primaria, citazione: "Bollettino del Comando supremo italiano, 28 ottobre 1917"}
+  - {id: trattati, tipo: primaria, citazione: "Trattati segreti dell’Intesa, 1915-1917, pubblicati da Izvestija, novembre 1917"}
+  - {id: ludendorff, tipo: primaria, citazione: "Erich Ludendorff, comunicazioni al governo, 29 settembre - 1 ottobre 1918"}
+  - {id: morgenthau, tipo: primaria, citazione: "Henry Morgenthau, dispacci da Costantinopoli, 1915"}
+  - {id: strachan, tipo: secondaria, citazione: "H. Strachan, The First World War, 2003"}
+  - {id: horne, tipo: secondaria, citazione: "J. Horne, A. Kramer, German Atrocities, 1914, 2001"}
+  - {id: blocco, tipo: secondaria, citazione: "C. P. Vincent, The Politics of Hunger, 1985; J. Winter, The Great War and the British People, 1986"}
+  - {id: portatori, tipo: secondaria, citazione: "E. Paice, Tip and Run: The Untold Tragedy of the Great War in Africa, 2007"}
+  - {id: plotone, tipo: secondaria, citazione: "M. Pluviano, I. Guerrini, Le fucilazioni sommarie nella prima guerra mondiale, 2004"}

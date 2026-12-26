@@ -101,6 +101,7 @@ collegati:
   - {id: via-seta, nota: "Le vie degli scambi, molti secoli prima."}
   - {id: peste-giustiniano, nota: "La prima pandemia documentata dello stesso batterio."}
   - {id: cento-anni, nota: "La guerra interrotta e aggravata dall’epidemia."}
+  - {id: influenza-1918, nota: "L’altra pandemia che cambiò il mondo."}
 fonti:
   - {id: boccaccio, tipo: primaria, citazione: "G. Boccaccio, Decameron, introduzione alla Prima giornata", nota: "Testimonianza letteraria, debitrice in particolare di Paolo Diacono."}
   - {id: alwardi, tipo: primaria, citazione: "Ibn al-Wardi, Risalat al-naba’ ‘an al-waba’, 1348-1349", nota: "Testo letterario in prosa rimata (maqama), non una cronaca. Trad. inglese di M. W. Dols, 1974."}

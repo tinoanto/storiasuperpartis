@@ -1,0 +1,124 @@
+id: libia-balcani
+titolo: "La guerra di Libia e le guerre balcaniche"
+inizio: 1911
+fine: 1913
+dataTesto: "1911-1913"
+periodoLocale: "impero ottomano, Italia, Stati balcanici"
+luoghi:
+  - {nome: "Tripoli", lat: 32.89, lon: 13.19}
+  - {nome: "Salonicco", lat: 40.64, lon: 22.94}
+  - {nome: "Edirne", lat: 41.68, lon: 26.56}
+  - {nome: "Skopje", lat: 42, lon: 21.43}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [guerre, colonialismo, migrazioni]
+inBreve: "L’Italia attacca la Libia ottomana con un ultimatum di ventiquattro ore e lancia la prima bomba da un aereo. Vedendo l’impero in difficoltà, quattro Stati balcanici lo assalgono. Poi si combattono tra loro. In due anni un milione di civili fugge o muore. Una commissione internazionale racconta tutto, nel 1914. Il libro esce mentre comincia la guerra seguente."
+antefatti:
+  - {quando: "1882-1911", testo: "Francia e Gran Bretagna prendono Tunisia ed Egitto. L’Italia, sconfitta ad Adua, ottiene dalle potenze via libera su Tripoli. Il Banco di Roma vi investe.", fonti: [labanca], evento: adua}
+  - {quando: "1878-1908", testo: "I Balcani si liberano in parte dal dominio ottomano. Bulgari, greci, serbi si contendono la Macedonia con scuole, preti e bande armate. Nel 1908 i Giovani Turchi promettono uguaglianza.", fonti: [carnegie, hall]}
+fatti:
+  - {testo: "Il 29 settembre 1911 l’Italia dichiarò guerra. Il 23 ottobre a Sciara Sciat circa 500 bersaglieri furono uccisi, molti dopo la resa.", fonti: [labanca, mccullagh]}
+  - {testo: "Nei giorni seguenti le truppe italiane uccisero a Tripoli e nell’oasi un gran numero di arabi. Del Boca parla di almeno 4.000. Oltre 3.000 furono deportati nelle isole italiane.", fonti: [mccullagh, delboca]}
+  - {testo: "Il 1° novembre 1911 il tenente Gavotti lanciò a mano quattro bombe su un campo arabo e turco.", fonti: [gavotti]}
+  - {testo: "Nell’ottobre 1912 Bulgaria, Serbia, Grecia e Montenegro attaccarono gli ottomani, che persero quasi tutta l’Europa.", fonti: [hall]}
+  - {testo: "Nel giugno 1913 la Bulgaria attaccò gli ex alleati e perse.", fonti: [hall]}
+  - {testo: "La commissione Carnegie documentò villaggi bruciati e stragi da parte di tutti gli eserciti. Centinaia di migliaia di musulmani fuggirono. Le stime dei morti civili musulmani sono molto discusse.", fonti: [carnegie, mccarthy]}
+potere:
+  rapporto: "L’Italia industriale contro una provincia povera. Quattro eserciti contro un impero già in guerra. Ovunque, soldati contro contadini di un’altra fede."
+  giustificazione: "L’Italia: civiltà e terra per gli emigranti. Gli Stati balcanici: liberare i fratelli."
+  riscontro: "In Libia vivevano pochissimi italiani. In Macedonia ogni liberatore perseguitò le minoranze degli altri."
+  fonti: [ultimatum, carnegie, labanca]
+bilancio:
+  vantaggio: "I governi di Italia, Serbia, Grecia. Il Banco di Roma ebbe perdite, i fornitori guadagni."
+  danno: "I libici, i musulmani dei Balcani, gli albanesi del Kosovo, i contadini bulgari, greci e serbi delle zone miste."
+  prevale: "Serbia e Grecia. In Libia l’Italia controllò solo la costa fino agli anni 1930."
+  fonti: [labanca, carnegie, trockij]
+prospettive:
+  - parte: "Governo italiano e nazionalisti"
+    ruolo: responsabile
+    sintesi: "La grande proletaria si è mossa."
+    racconto: "Lo disse il poeta Pascoli. Giolitti ammise poi di avere agito per una fatalità storica. I giornali promettevano oro e palme. Salvemini, contrario, la chiamò uno scatolone di sabbia."
+    voce: diretta
+    motivi:
+      obiettivi: "Prestigio, equilibrio nel Mediterraneo."
+      timori: "Che arrivassero i francesi."
+      convinzioni: "Anche l’Italia ha diritto a un impero."
+    fonti: [ultimatum, pascoli, salvemini]
+  - parte: "Libici e ottomani"
+    ruolo: vittima
+    sintesi: "Combatteremo finché resta un uomo."
+    racconto: "Notabili come Farhat al-Zawi raccolsero volontari accanto a pochi ufficiali turchi, tra cui Mustafa Kemal. I capi senussi continuarono quando Istanbul firmò la pace."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare in una comunità musulmana."
+      timori: "La sorte di Algeria e Tunisia."
+      convinzioni: "Difendere la terra è un dovere di fede."
+    fonti: [mccullagh, delboca]
+  - parte: "Stati balcanici"
+    ruolo: vincitore
+    sintesi: "Dopo cinque secoli, vendetta per il Kosovo."
+    racconto: "I soldati serbi si inginocchiarono sulla piana della battaglia del 1389. Il re di Grecia entrò a Salonicco poche ore prima dei bulgari. Gli stessi soldati scrivevano a casa di villaggi arsi. Quelle lettere furono intercettate e pubblicate dai nemici."
+    voce: diretta
+    motivi:
+      obiettivi: "Unire i connazionali."
+      timori: "Che il vicino prendesse di più."
+      convinzioni: "La nazione è una e la terra è sua."
+    fonti: [carnegie, hall]
+  - parte: "Civili musulmani, ebrei e delle minoranze"
+    ruolo: vittima
+    sintesi: "Ieri eravamo di Salonicco. Oggi ci chiedono da dove veniamo."
+    racconto: "Treni e carri portarono i profughi verso Istanbul. Gli ebrei di Salonicco persero la città più ebraica d’Europa. Gli albanesi furono uccisi in massa in Kosovo, scrisse il giornalista Trockij."
+    voce: altrui
+    motivi:
+      obiettivi: "Un posto dove fermarsi."
+      timori: "Conversione forzata, incendio."
+      convinzioni: "L’impero ci proteggeva, e non c’è più."
+    fonti: [trockij, carnegie]
+  - parte: "Osservatori indipendenti"
+    ruolo: osservatore
+    sintesi: "I veri colpevoli sono coloro che ingannano l’opinione pubblica."
+    racconto: "La commissione Carnegie aveva membri di sei paesi. Francis McCullagh, irlandese, restituì il tesserino all’esercito italiano per protesta e raccontò Tripoli."
+    voce: diretta
+    interessi: "Far conoscere i fatti senza parteggiare."
+    fonti: [carnegie, mccullagh]
+intreccio: "L’attacco italiano mostrò che l’impero ottomano non poteva difendersi. La Lega balcanica si formò mentre si combatteva in Libia. Serbia ingrandita, Austria spaventata, Bulgaria offesa: due anni dopo erano tutte in guerra."
+vociMancanti: "I deportati libici morti a Ustica e alle Tremiti. Le donne dei villaggi macedoni, citate nei rapporti senza nome. I soldati italiani analfabeti, che non sapevano dove fosse la Libia."
+valutazione:
+  consenso:
+    - {testo: "Le guerre balcaniche comportarono pulizie etniche reciproche, documentate da osservatori neutrali.", fonti: [carnegie, hall]}
+  contesi:
+    - {testo: "Quanti arabi furono uccisi a Tripoli. Le fonti italiane del tempo ammettevano poche centinaia.", fonti: [delboca, labanca]}
+    - {testo: "Quanti musulmani morirono nei Balcani. McCarthy indica oltre 600.000. Molti studiosi giudicano la cifra troppo alta e l’autore vicino alle tesi turche.", fonti: [mccarthy, hall]}
+  miti:
+    - {mito: "Gli arabi di Tripoli tradirono i liberatori.", realta: "Non avevano mai accettato gli italiani. Difendevano la città occupata.", fonti: [mccullagh, labanca]}
+    - {mito: "Odi antichi divisero i Balcani.", realta: "I villaggi misti avevano convissuto a lungo. L’odio fu organizzato da Stati e giornali.", fonti: [carnegie]}
+certezza: {livello: alto, motivazione: "Rapporti neutrali, stampa e archivi. Il numero dei civili morti è incerto."}
+conseguenze:
+  breve:
+    - {testo: "Nasce l’Albania, con metà degli albanesi fuori dai confini.", fonti: [hall]}
+  lungo:
+    - {testo: "I profughi musulmani, umiliati, e il trauma della sconfitta radicalizzano i Giovani Turchi. Gli armeni ne pagheranno il prezzo.", fonti: [hall, mccarthy]}
+    - {testo: "In Libia la riconquista fascista porterà campi di concentramento.", fonti: [delboca]}
+lettura:
+  testo:
+    - "Un poeta mite, amico dei contadini, celebrò la guerra come lavoro per i poveri. I contadini dell’oasi avevano le stesse mani. Non lo vide, perché nessuno glielo raccontò, e quando McCullagh lo fece lo chiamarono bugiardo."
+    - "La commissione Carnegie non assolse e non condannò un popolo. Accusò chi aveva insegnato a odiare. Ristampato nel 1993, per le guerre jugoslave, il rapporto aveva bisogno di poche note."
+  fonti: [carnegie, mccullagh, salvemini, labanca]
+collegati:
+  - {id: libia, nota: "La riconquista fascista della stessa terra."}
+  - {id: adua, nota: "La sconfitta che l’Italia voleva vendicare."}
+  - {id: armeni, nota: "Che cosa seguì nell’impero sconfitto."}
+  - {id: circassi, nota: "Altri profughi musulmani, cinquant’anni prima."}
+  - {id: cause-grande-guerra, nota: "La crisi che portò al 1914."}
+  - {id: greco-turca, nota: "Le espulsioni che continuarono."}
+fonti:
+  - {id: ultimatum, tipo: primaria, citazione: "Ultimatum italiano all’impero ottomano, 26-28 settembre 1911"}
+  - {id: pascoli, tipo: primaria, citazione: "Giovanni Pascoli, La grande proletaria si è mossa, 26 novembre 1911"}
+  - {id: salvemini, tipo: primaria, citazione: "Gaetano Salvemini, articoli in La Voce e L’Unità, 1911-1912", nota: "Italiano contrario."}
+  - {id: mccullagh, tipo: primaria, citazione: "Francis McCullagh, Italy’s War for a Desert, 1912", nota: "Corrispondente irlandese, testimone."}
+  - {id: gavotti, tipo: primaria, citazione: "Giulio Gavotti, lettera al padre, novembre 1911"}
+  - {id: carnegie, tipo: primaria, citazione: "Carnegie Endowment, Report of the International Commission on the Balkan Wars, 1914", nota: "Inchiesta internazionale indipendente."}
+  - {id: trockij, tipo: primaria, citazione: "Lev Trockij, corrispondenze dai Balcani per Kievskaja Mysl, 1912-1913"}
+  - {id: labanca, tipo: secondaria, citazione: "N. Labanca, La guerra italiana per la Libia, 1911-1931, 2012"}
+  - {id: delboca, tipo: secondaria, citazione: "A. Del Boca, Gli italiani in Libia, 1986; A un passo dalla forca, 2007"}
+  - {id: hall, tipo: secondaria, citazione: "R. C. Hall, The Balkan Wars 1912-1913, 2000"}
+  - {id: mccarthy, tipo: secondaria, citazione: "J. McCarthy, Death and Exile, 1995", nota: "Vicino alle posizioni ufficiali turche, cifre contestate."}

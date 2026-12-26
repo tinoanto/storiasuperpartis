@@ -140,6 +140,7 @@ collegati:
   - {id: adua, nota: "L’espansione coloniale del nuovo Stato."}
   - {id: libia, nota: "Un’altra occupazione raccontata a lungo come benefica."}
   - {id: unita-tedesca, nota: "L’altra unificazione, che portò Venezia e Roma all’Italia."}
+  - {id: cause-grande-guerra, nota: "Il nuovo Stato tra le alleanze."}
 fonti:
   - {id: plombieres, tipo: primaria, citazione: "Camillo di Cavour, lettera a Vittorio Emanuele II, 24 luglio 1858", nota: "Voce del protagonista, segreta allora."}
   - {id: russell, tipo: primaria, citazione: "John Russell, dispacci a James Hudson, 31 agosto e 27 ottobre 1860"}

@@ -108,6 +108,7 @@ collegati:
   - {id: sette-anni, nota: "La Prussia di Federico II."}
   - {id: unita-italia, nota: "Un’unificazione parallela e alleata."}
   - {id: comune-parigi, nota: "La rivolta dopo l’assedio."}
+  - {id: cause-grande-guerra, nota: "Dove portarono quella vittoria e quell’umiliazione."}
 fonti:
   - {id: sangue, tipo: primaria, citazione: "Otto von Bismarck, discorso alla commissione bilancio, 30 settembre 1862"}
   - {id: ems, tipo: primaria, citazione: "Dispaccio di Ems, 13 luglio 1870, e Bismarck, Pensieri e ricordi, 1898", nota: "Ammissione del protagonista."}

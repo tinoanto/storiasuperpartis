@@ -1,0 +1,123 @@
+id: cina-1911
+titolo: "La fine dell’impero cinese"
+inizio: 1911
+fine: 1912
+dataTesto: "1911-1912"
+periodoLocale: "rivoluzione Xinhai"
+luoghi:
+  - {nome: "Wuchang (Wuhan)", lat: 30.54, lon: 114.3}
+  - {nome: "Nanchino", lat: 32.06, lon: 118.8}
+  - {nome: "Pechino", lat: 39.9, lon: 116.4}
+  - {nome: "Lhasa", lat: 29.65, lon: 91.13}
+aree: [asia-orientale, asia-centrale]
+temi: [diritti, guerre]
+inBreve: "Una bomba esplode per sbaglio in un covo di rivoluzionari, e cade un impero di duemila anni. In quattro mesi quindici province si staccano dai manciù. L’ultimo imperatore ha sei anni e piange sul trono. La repubblica nasce piena di speranze e finisce subito in mano a un generale. Le donne che hanno combattuto chiedono il voto e vengono messe alla porta."
+antefatti:
+  - {quando: "1901-1908", testo: "Dopo i Boxer la corte abolisce gli esami, manda studenti in Giappone e promette una costituzione.", fonti: [zarrow], evento: boxer}
+  - {quando: "1905-1911", testo: "Sun Yat-sen fonda a Tokyo una lega rivoluzionaria. Il governo nazionalizza ferrovie finanziate dagli abitanti per darle in garanzia a banche straniere.", fonti: [sun, esherick]}
+fatti:
+  - {testo: "Il 10 ottobre 1911 i soldati di Wuchang si ammutinarono. Le province dichiararono una dopo l’altra l’indipendenza.", fonti: [esherick]}
+  - {testo: "A Xi’an e in altre città furono massacrate le guarnigioni manciù con le famiglie. I morti furono migliaia, forse oltre 10.000 solo a Xi’an.", fonti: [keyte, rhoads]}
+  - {testo: "Il 1° gennaio 1912 Sun Yat-sen divenne presidente a Nanchino.", fonti: [sun]}
+  - {testo: "Il 12 febbraio l’imperatrice vedova firmò l’abdicazione di Puyi. In cambio il generale Yuan Shikai ebbe la presidenza.", fonti: [abdicazione, esherick]}
+  - {testo: "Mongolia e Tibet si dichiararono indipendenti.", fonti: [tibet]}
+potere:
+  rapporto: "Una dinastia screditata contro ufficiali, notabili e studenti. Poi un esercito contro un parlamento senza soldati."
+  giustificazione: "Per i rivoluzionari, scacciare i manciù e salvare la Cina."
+  riscontro: "I manciù comuni vivevano spesso in miseria. La carestia e i trattati ineguali non dipendevano da loro."
+  fonti: [rhoads, zourong, esherick]
+bilancio:
+  vantaggio: "I militari e i notabili delle province. Le banche straniere, i cui prestiti furono confermati."
+  danno: "I manciù delle guarnigioni, i contadini senza alcuna riforma, le donne escluse."
+  prevale: "Yuan Shikai, poi i signori della guerra."
+  fonti: [esherick, rhoads, tang]
+prospettive:
+  - parte: "Rivoluzionari"
+    ruolo: vincitore
+    sintesi: "Scacciare i tartari, ridare vita alla Cina, fondare una repubblica, distribuire la terra."
+    racconto: "Era il giuramento della lega. Qiu Jin, poetessa, vestita da uomo, fu decapitata nel 1907. Sun era in un ristorante di Denver quando seppe della rivolta dal giornale."
+    voce: diretta
+    motivi:
+      obiettivi: "Una nazione forte e moderna."
+      timori: "La spartizione tra le potenze."
+      convinzioni: "Il popolo è fondamento."
+    fonti: [sun, qiujin]
+  - parte: "Corte e manciù"
+    ruolo: sconfitto
+    sintesi: "Come potrei opporre l’onore di una sola famiglia al desiderio di milioni?"
+    racconto: "Il testo dell’abdicazione fu scritto da un letterato cinese. Nelle guarnigioni molti manciù cambiarono nome e nascosero gli abiti per generazioni."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la vita, il rito."
+      timori: "La vendetta di tre secoli."
+      convinzioni: "Il Cielo si è espresso."
+    fonti: [abdicazione, rhoads]
+  - parte: "Notabili e generali"
+    ruolo: vincitore
+    sintesi: "Meglio una repubblica ordinata che una rivoluzione vera."
+    racconto: "Le assemblee provinciali avevano già esperienza di governo. Yuan Shikai trattò con entrambe le parti. Nel 1915 tentò di farsi imperatore."
+    voce: altrui
+    motivi:
+      obiettivi: "Autonomia, ferrovie, potere."
+      timori: "Contadini armati."
+      convinzioni: "La Cina ha bisogno di un uomo forte."
+    fonti: [esherick]
+  - parte: "Donne"
+    ruolo: sconfitto
+    sintesi: "Abbiamo versato lo stesso sangue. Vogliamo gli stessi diritti."
+    racconto: "Tang Qunying aveva guidato un battaglione. Nel marzo 1912 con le compagne ruppe i vetri del senato di Nanchino. In agosto schiaffeggiò il segretario del partito."
+    voce: diretta
+    motivi:
+      obiettivi: "Voto e istruzione."
+      timori: "Essere rimandate a casa."
+      convinzioni: "Uomini e donne sono la repubblica."
+    fonti: [tang, qiujin]
+  - parte: "Mongoli e tibetani"
+    ruolo: terzo
+    sintesi: "Il nostro legame era con l’imperatore, non con la Cina."
+    racconto: "Lo sostenne il tredicesimo Dalai Lama nel proclama del 1913. La repubblica dichiarò invece uniti cinque popoli in un solo Stato."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza."
+      timori: "Coloni e soldati cinesi."
+      convinzioni: "Un patto tra maestro e protettore finisce con il protettore."
+    fonti: [tibet]
+intreccio: "Le riforme formarono gli ufficiali e gli studenti che abbatterono chi le aveva concesse. Bastò un incidente perché ognuno facesse ciò che già pensava. Mancava un accordo su che cosa fare dopo."
+vociMancanti: "I contadini, a cui fu tagliata la treccia e nient’altro. Le donne e i bambini manciù di Xi’an. Le minoranze del nordovest."
+valutazione:
+  consenso:
+    - {testo: "Finì il sistema imperiale, senza una rivoluzione sociale nelle campagne.", fonti: [esherick, zarrow]}
+  contesi:
+    - {testo: "Se contarono di più i rivoluzionari o le élite provinciali.", fonti: [esherick, zarrow]}
+    - {testo: "Quanti manciù furono uccisi.", fonti: [rhoads, keyte]}
+    - {testo: "Se il Tibet fosse indipendente tra il 1912 e il 1951. La Cina lo nega, molti giuristi e storici indicano un’indipendenza di fatto non riconosciuta.", fonti: [tibet]}
+  miti:
+    - {mito: "Sun Yat-sen guidò la rivoluzione.", realta: "Ne fu il simbolo e il raccoglitore di fondi. L’ammutinamento scoppiò senza di lui.", fonti: [esherick, sun]}
+certezza: {livello: alto, motivazione: "Documenti e testimoni sono molti. I massacri dei manciù sono stati a lungo taciuti."}
+conseguenze:
+  breve:
+    - {testo: "Dopo il 1916 i generali si dividono il paese.", fonti: [zarrow]}
+  lungo:
+    - {testo: "Nel 1919 studenti e operai protestano contro Versailles. Nel 1921 nasce il partito comunista.", fonti: [zarrow]}
+    - {testo: "Il 10 ottobre è ancora la festa nazionale di Taiwan.", fonti: [sun]}
+lettura:
+  testo:
+    - "Tre secoli prima i manciù avevano preso Yangzhou. Nel 1911 si ristampò il diario di quella strage, e a Xi’an fu compiuta un’altra strage. Le vittime della seconda non erano gli autori della prima."
+    - "Tang Qunying ruppe i vetri del parlamento che aveva contribuito a creare. Il voto alle donne cinesi arrivò nel 1947. Nel frattempo in quel paese il voto non serviva quasi più a nessuno."
+  fonti: [abdicazione, qiujin, tang, rhoads]
+collegati:
+  - {id: boxer, nota: "La crisi che indebolì la corte."}
+  - {id: caduta-ming, nota: "Come i manciù avevano preso il potere."}
+  - {id: taiping, nota: "La prima rivolta contro di loro."}
+  - {id: meiji, nota: "Il modello che molti rivoluzionari avevano studiato."}
+fonti:
+  - {id: sun, tipo: primaria, citazione: "Sun Yat-sen, giuramento della Tongmenghui, 1905, e proclama del 1 gennaio 1912"}
+  - {id: zourong, tipo: primaria, citazione: "Zou Rong, L’esercito rivoluzionario, 1903", nota: "Contiene odio antimanciù esplicito."}
+  - {id: qiujin, tipo: primaria, citazione: "Qiu Jin, Pietre dell’uccello Jingwei e poesie, 1905-1907"}
+  - {id: abdicazione, tipo: primaria, citazione: "Editto di abdicazione dell’imperatore Xuantong, 12 febbraio 1912"}
+  - {id: tang, tipo: primaria, citazione: "Petizioni dell’Alleanza per il suffragio femminile, febbraio-agosto 1912"}
+  - {id: keyte, tipo: primaria, citazione: "J. C. Keyte, The Passing of the Dragon, 1913", nota: "Missionario a Xi’an."}
+  - {id: tibet, tipo: primaria, citazione: "Tredicesimo Dalai Lama, proclama, febbraio 1913, e Costituzione provvisoria della Repubblica di Cina, marzo 1912"}
+  - {id: esherick, tipo: secondaria, citazione: "J. W. Esherick, Reform and Revolution in China, 1976"}
+  - {id: rhoads, tipo: secondaria, citazione: "E. J. M. Rhoads, Manchus and Han, 2000"}
+  - {id: zarrow, tipo: secondaria, citazione: "P. Zarrow, China in War and Revolution, 1895-1949, 2005"}

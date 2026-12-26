@@ -98,6 +98,7 @@ collegati:
   - {id: unita-tedesca, nota: "La guerra da cui nacque."}
   - {id: rivoluzioni-1848, nota: "Le giornate di giugno, a Parigi."}
   - {id: rivoluzione-francese, nota: "Il ricordo che divideva le due parti."}
+  - {id: rivoluzione-russa, nota: "Chi se ne considerò erede."}
 fonti:
   - {id: decreti, tipo: primaria, citazione: "Journal officiel de la Commune, marzo-maggio 1871"}
   - {id: michel, tipo: primaria, citazione: "Louise Michel, Mémoires, 1886, e atti del processo, dicembre 1871"}

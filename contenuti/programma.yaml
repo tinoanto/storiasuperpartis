@@ -177,18 +177,18 @@
     - boxer
     - herero-nama
     - maji-maji
-    - {quando: "1910-1920", titolo: "La rivoluzione messicana"}
-    - {quando: "1910-1945", titolo: "La Corea sotto il Giappone"}
-    - {quando: "1911-1912", titolo: "La fine dell’impero cinese"}
-    - {quando: "1890-1914", titolo: "Le strade verso la prima guerra mondiale: imperi, alleanze, industrie"}
-    - {quando: "1911-1913", titolo: "La guerra di Libia e le guerre balcaniche"}
-    - {quando: "1914-1918", titolo: "La prima guerra mondiale"}
+    - rivoluzione-messicana
+    - corea-giappone
+    - cina-1911
+    - cause-grande-guerra
+    - libia-balcani
+    - grande-guerra
     - armeni
-    - {quando: "1917-1922", titolo: "La rivoluzione russa e la guerra civile"}
+    - rivoluzione-russa
     - mandato-palestina
-    - {quando: "1918-1920", titolo: "L’influenza del 1918"}
-    - {quando: "1919-1923", titolo: "I trattati di pace e le loro conseguenze"}
-    - {quando: "1919-1923", titolo: "La guerra greco-turca e lo scambio delle popolazioni"}
+    - influenza-1918
+    - trattati-1919
+    - greco-turca
     - {quando: "1922-1943", titolo: "Il fascismo italiano"}
     - {quando: "1919-1947", titolo: "Gandhi e la disobbedienza civile"}
     - libia

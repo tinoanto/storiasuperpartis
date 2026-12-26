@@ -1,0 +1,123 @@
+id: corea-giappone
+titolo: "La Corea sotto il Giappone"
+inizio: 1910
+fine: 1945
+dataTesto: "1910-1945"
+periodoLocale: "impero coreano, poi governatorato di Chōsen"
+luoghi:
+  - {nome: "Seul", lat: 37.57, lon: 126.98}
+  - {nome: "Jeam-ri (Hwaseong)", lat: 37.13, lon: 126.91}
+  - {nome: "Tokyo", lat: 35.68, lon: 139.76}
+aree: [asia-orientale]
+temi: [colonialismo, diritti, economia]
+inBreve: "Il Giappone annette un paese che aveva promesso di proteggere. Costruisce ferrovie e scuole, e in quelle scuole vieta la lingua dei bambini. Milioni di coreani manifestano a mani alzate nel 1919 e sono fucilati. Durante la guerra centinaia di migliaia finiscono nelle miniere, e molte donne nei bordelli dell’esercito. La liberazione arriva da fuori, e divide il paese in due."
+antefatti:
+  - {quando: "1876-1905", testo: "Il Giappone impone alla Corea un trattato ineguale. Nel 1895 suoi agenti uccidono la regina Min. Nel 1905, sconfitta la Russia, ne fa un protettorato. Washington e Londra approvano.", fonti: [gojong, dudden], evento: meiji}
+  - {quando: "1905-1910", testo: "Volontari insorgono. I rapporti giapponesi contano oltre 17.000 insorti uccisi.", fonti: [uchida, caprio]}
+fatti:
+  - {testo: "Il trattato di annessione è del 22 agosto 1910. L’ultimo imperatore non lo firmò di sua mano, secondo molti studiosi coreani.", fonti: [annessione, dudden]}
+  - {testo: "Dal 1° marzo 1919 oltre un milione di persone manifestò per l’indipendenza. Le autorità ammisero circa 550 morti. Lo storico Bak Eun-sik ne contò 7.509.", fonti: [dichiarazione, bak]}
+  - {testo: "Nel settembre 1923, dopo il terremoto di Tokyo, folle e soldati uccisero migliaia di coreani accusati di avvelenare i pozzi.", fonti: [kanto]}
+  - {testo: "Dal 1938 l’insegnamento del coreano sparì quasi del tutto. Dal 1940 si fece pressione perché tutti prendessero un nome giapponese.", fonti: [caprio]}
+  - {testo: "Tra il 1939 e il 1945 oltre 700.000 coreani furono portati al lavoro in Giappone. Decine di migliaia morirono a Hiroshima e Nagasaki, nelle miniere, al fronte.", fonti: [mobilitazione, caprio]}
+potere:
+  rapporto: "Un impero industriale contro un regno riformato a metà e abbandonato dagli alleati."
+  giustificazione: "Pace in Asia, progresso, due popoli in uno."
+  riscontro: "La parità promessa non arrivò. I coreani non votavano ed erano pagati la metà."
+  fonti: [annessione, caprio, eckert]
+bilancio:
+  vantaggio: "Coloni e imprese giapponesi, grandi proprietari coreani."
+  danno: "Contadini, operai forzati, donne costrette alla prostituzione."
+  prevale: "Il Giappone fino al 1945. Poi Stati Uniti e Unione Sovietica, che divisero il paese."
+  fonti: [eckert, mobilitazione, kono]
+prospettive:
+  - parte: "Indipendentisti coreani"
+    ruolo: vittima
+    sintesi: "Dichiariamo che la Corea è uno Stato indipendente e i coreani un popolo libero."
+    racconto: "Il testo del 1919 non chiede vendetta e offre amicizia al Giappone. La studentessa Yu Gwan-sun morì in carcere a diciassette anni. Altri scelsero le bombe, l’esilio, la guerriglia in Manciuria."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza."
+      timori: "Che il mondo non ascoltasse, come a Parigi."
+      convinzioni: "Ogni nazione ha diritto a decidere di sé."
+    fonti: [dichiarazione, bak]
+  - parte: "Governo giapponese"
+    ruolo: responsabile
+    sintesi: "Impartialità e uguale benevolenza."
+    racconto: "Era la formula imperiale. Molti funzionari credevano davvero di portare igiene e istruzione. Il governatore Terauchi faceva portare la spada anche ai maestri."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza contro la Russia, riso, manodopera."
+      timori: "Una Corea in mano ad altri."
+      convinzioni: "Popoli affini devono fondersi sotto il più avanzato."
+    fonti: [annessione, caprio]
+  - parte: "Coreani che collaborarono"
+    ruolo: terzo
+    sintesi: "Pensavo che il mio popolo si salvasse diventando altro."
+    racconto: "Lo scrittore Yi Kwang-su aveva scritto la prima dichiarazione d’indipendenza a Tokyo. Vent’anni dopo invitava i giovani ad arruolarsi. Nel 1949 si disse colpevole per amore della nazione."
+    voce: diretta
+    motivi:
+      obiettivi: "Istruzione, carriera, sopravvivenza."
+      timori: "Essere spazzati via."
+      convinzioni: "Bisogna rafforzarsi prima di liberarsi."
+    fonti: [yi]
+  - parte: "Lavoratori e donne forzate"
+    ruolo: vittima
+    sintesi: "Volevo che qualcuno sapesse che cosa ci hanno fatto."
+    racconto: "Kim Hak-sun parlò nel 1991, prima tra le donne coreane a farlo in pubblico. Altri raccontarono l’isola miniera di Hashima, da cui non si poteva scappare."
+    voce: diretta
+    motivi:
+      obiettivi: "Riconoscimento e scuse."
+      timori: "Morire senza essere creduti."
+      convinzioni: "La verità non scade."
+    fonti: [kim, mobilitazione]
+  - parte: "Giapponesi critici"
+    ruolo: osservatore
+    sintesi: "Siamo noi ad aver fatto infelici i coreani."
+    racconto: "Yanagi Muneyoshi, studioso d’arte, scrisse in loro difesa nel 1919 e salvò una porta del palazzo di Seul. L’avvocato Fuse Tatsuji difese gli indipendentisti in tribunale."
+    voce: diretta
+    interessi: "Rispetto e giustizia."
+    fonti: [yanagi]
+intreccio: "Il Giappone temeva di essere colonizzato, e colonizzò il vicino per difendersi. Le potenze che predicavano l’autodeterminazione avevano firmato accordi per lasciarlo fare. Una modernità imposta divise i coreani, e la guerra di altri divise la Corea."
+vociMancanti: "I coreani restati in Giappone, senza cittadinanza. Quelli deportati da Stalin in Asia centrale nel 1937. I soldati coreani dell’esercito giapponese, condannati come criminali e dimenticati da entrambi i paesi."
+valutazione:
+  consenso:
+    - {testo: "Fu un dominio coloniale con sviluppo economico, discriminazione e tentativo di cancellare un’identità.", fonti: [caprio, eckert]}
+  contesi:
+    - {testo: "Quanto lo sviluppo coloniale giovò ai coreani. Il tema divide anche gli storici coreani.", fonti: [eckert, caprio]}
+    - {testo: "Quante donne furono costrette alla prostituzione per l’esercito. Le stime, per tutta l’Asia, vanno da 20.000 a 200.000 o più. Discussi sono i modi del reclutamento, non la coercizione.", fonti: [kono, yoshimi]}
+  miti:
+    - {mito: "L’annessione fu un accordo tra Stati.", realta: "Avvenne con le truppe a Seul e dopo cinque anni di protettorato.", fonti: [annessione, dudden]}
+certezza: {livello: alto, motivazione: "Archivi coloniali e testimonianze concordano sui fatti. Molte cifre sono discusse e politiche."}
+conseguenze:
+  breve:
+    - {testo: "Nell’agosto 1945 due ufficiali americani dividono la Corea al 38° parallelo in mezz’ora.", fonti: [eckert]}
+  lungo:
+    - {testo: "Nel 1965 i due paesi firmano un trattato. Nel 1993 il governo giapponese riconosce la coercizione delle donne. Le controversie continuano.", fonti: [kono]}
+    - {testo: "La questione dei collaborazionisti pesa ancora sulla politica coreana.", fonti: [eckert]}
+lettura:
+  testo:
+    - "Le ferrovie furono costruite, e portavano il riso al porto. Entrambe le frasi sono vere. Chi ne cita una sola di solito ha un motivo."
+    - "I manifestanti del 1919 avevano letto Wilson e gli credettero. Yanagi, giapponese, aveva letto i coreani. Fu ascoltato poco quanto loro, ed è ricordato oggi in entrambi i paesi."
+  fonti: [dichiarazione, kim, yanagi, caprio]
+collegati:
+  - {id: meiji, nota: "La nascita della potenza che annesse la Corea."}
+  - {id: corea-1592, nota: "L’invasione di tre secoli prima."}
+  - {id: hiroshima, nota: "Le bombe che uccisero anche decine di migliaia di coreani."}
+  - {id: trattati-1919, nota: "La delusione di Parigi."}
+fonti:
+  - {id: gojong, tipo: primaria, citazione: "Appelli dell’imperatore Gojong contro il trattato del 1905, 1905-1907"}
+  - {id: annessione, tipo: primaria, citazione: "Trattato di annessione della Corea, 22 agosto 1910, e rescritto imperiale"}
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione d’indipendenza della Corea, 1 marzo 1919"}
+  - {id: bak, tipo: primaria, citazione: "Bak Eun-sik, Storia sanguinosa del movimento d’indipendenza coreano, 1920", nota: "Esule coreano."}
+  - {id: yi, tipo: primaria, citazione: "Yi Kwang-su, articoli 1919-1944 e La mia confessione, 1948"}
+  - {id: kim, tipo: primaria, citazione: "Kim Hak-sun, testimonianza pubblica, 14 agosto 1991"}
+  - {id: kono, tipo: primaria, citazione: "Dichiarazione del segretario di gabinetto Kōno Yōhei, 4 agosto 1993", nota: "Ammissione del governo giapponese."}
+  - {id: yanagi, tipo: primaria, citazione: "Yanagi Muneyoshi, Pensando ai coreani, maggio 1919", nota: "Giapponese critico."}
+  - {id: mobilitazione, tipo: primaria, citazione: "Rapporti sulla mobilitazione del lavoro, 1939-1945, e testimonianze raccolte dalla commissione coreana, 2004-2015"}
+  - {id: kanto, tipo: secondaria, citazione: "Governo del Giappone, Consiglio centrale per la prevenzione dei disastri, rapporto sul terremoto del Kantō del 1923, parte II, 2008", nota: "Commissione di storici nominata dal governo."}
+  - {id: caprio, tipo: secondaria, citazione: "M. E. Caprio, Japanese Assimilation Policies in Colonial Korea, 2009"}
+  - {id: eckert, tipo: secondaria, citazione: "C. J. Eckert, Offspring of Empire, 1991"}
+  - {id: dudden, tipo: secondaria, citazione: "A. Dudden, Japan’s Colonization of Korea, 2005"}
+  - {id: uchida, tipo: secondaria, citazione: "J. Uchida, Brokers of Empire, 2011"}
+  - {id: yoshimi, tipo: secondaria, citazione: "Yoshimi Yoshiaki, Comfort Women, 1995", nota: "Storico giapponese che trovò i documenti militari."}

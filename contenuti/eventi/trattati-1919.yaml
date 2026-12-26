@@ -1,0 +1,133 @@
+id: trattati-1919
+titolo: "I trattati di pace e le loro conseguenze"
+inizio: 1919
+fine: 1923
+dataTesto: "1919-1923"
+periodoLocale: "conferenza di Parigi, Società delle Nazioni"
+luoghi:
+  - {nome: "Versailles", lat: 48.8, lon: 2.13}
+  - {nome: "Sèvres", lat: 48.82, lon: 2.21}
+  - {nome: "Il Cairo", lat: 30.04, lon: 31.24}
+  - {nome: "Damasco", lat: 33.51, lon: 36.29}
+  - {nome: "Amritsar", lat: 31.62, lon: 74.88}
+aree: [europa, vicino-oriente-nord-africa, asia-orientale]
+temi: [diritti, colonialismo, economia]
+inBreve: "Si promette una pace fondata sul diritto dei popoli a decidere di sé. Lo si applica ai vinti in Europa, e nemmeno sempre. Arabi, coreani, indiani, egiziani arrivano a Parigi con le petizioni e trovano la porta chiusa. Il Giappone chiede di scrivere che le razze sono uguali, ed è respinto. La pace dura vent’anni. Alcuni dei conflitti che lascia durano ancora."
+antefatti:
+  - {quando: "1915-1917", testo: "Gli alleati promettono agli arabi l’indipendenza, si spartiscono in segreto il Medio Oriente e promettono agli ebrei un focolare nazionale in Palestina.", fonti: [sykespicot, fromkin], evento: mandato-palestina}
+  - {quando: "1918", testo: "Il presidente americano Wilson annuncia quattordici punti. La Germania chiede l’armistizio su quella base.", fonti: [wilson14, macmillan], evento: grande-guerra}
+fatti:
+  - {testo: "La conferenza si aprì a Parigi nel gennaio 1919. I vinti non parteciparono alle trattative.", fonti: [macmillan]}
+  - {testo: "Il trattato di Versailles, del 28 giugno 1919, tolse alla Germania il 13 per cento del territorio e le colonie. L’articolo 231 le attribuì la responsabilità dei danni.", fonti: [versailles]}
+  - {testo: "Le riparazioni furono fissate nel 1921 in 132 miliardi di marchi oro. La somma realmente esigibile era circa 50.", fonti: [londra1921, marks]}
+  - {testo: "Undici Stati su diciassette votarono la proposta giapponese sull’uguaglianza. Wilson la dichiarò respinta, perché mancava l’unanimità.", fonti: [uguaglianza]}
+  - {testo: "Colonie tedesche e province arabe diventarono mandati, soprattutto britannici e francesi. Nel 1920 i francesi presero Damasco con le armi.", fonti: [mandati, kingcrane]}
+  - {testo: "In Europa circa 25-30 milioni di persone si trovarono minoranza in un altro Stato.", fonti: [weitz]}
+potere:
+  rapporto: "I vincitori decidevano. Gli Stati Uniti avevano il denaro, Francia e Gran Bretagna le truppe sul posto."
+  giustificazione: "Rendere il mondo sicuro per la democrazia."
+  riscontro: "Tre dei quattro capi governavano imperi o Stati segregati. Il principio fu applicato quando coincideva con un interesse."
+  fonti: [uguaglianza, mandati, manela]
+bilancio:
+  vantaggio: "Gran Bretagna, Francia, Giappone. Polacchi, cechi, jugoslavi, baltici, che ebbero uno Stato."
+  danno: "Popoli coloniali, armeni e curdi, a cui fu promesso e poi tolto uno Stato, le nuove minoranze. I civili tedeschi e austriaci affamati."
+  prevale: "Le potenze dell’Intesa, per poco."
+  fonti: [mandati, weitz, macmillan]
+prospettive:
+  - parte: "I quattro grandi"
+    ruolo: vincitore
+    sintesi: "Wilson mi annoia con i suoi quattordici punti. Dio ne ha solo dieci."
+    racconto: "La battuta è attribuita a Clemenceau. La Francia aveva perso quasi un milione e mezzo di uomini e aveva il nord distrutto. Voleva garanzie. Lloyd George temeva una vendetta futura, e aveva promesso di spremere il limone."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, riparazioni, colonie, una Società delle Nazioni."
+      timori: "Una Germania che ricominci."
+      convinzioni: "Chi ha rotto paga."
+    fonti: [wilson14, clemenceau]
+  - parte: "Germania e altri vinti"
+    ruolo: sconfitto
+    sintesi: "Ci si chiede di confessarci unici colpevoli. In bocca mia sarebbe una menzogna."
+    racconto: "Così il ministro Brockdorff-Rantzau. La Germania aveva imposto alla Russia, un anno prima, una pace più dura. L’Ungheria perse due terzi del territorio. Lì quasi un terzo degli ungheresi finì all’estero."
+    voce: diretta
+    motivi:
+      obiettivi: "Una pace secondo i quattordici punti."
+      timori: "Fame e umiliazione."
+      convinzioni: "La democrazia ci è stata data insieme alla sconfitta."
+    fonti: [brockdorff, versailles, marks]
+  - parte: "Arabi, egiziani, indiani, cinesi, coreani"
+    ruolo: vittima
+    sintesi: "Chiediamo l’indipendenza che ci avete promesso."
+    racconto: "Il congresso siriano di Damasco lo scrisse nel luglio 1919. Una commissione americana confermò che gli abitanti non volevano i mandati, e il rapporto fu nascosto tre anni. In Egitto l’arresto dei delegati provocò una rivoluzione. Ad Amritsar truppe britanniche uccisero centinaia di manifestanti."
+    voce: diretta
+    motivi:
+      obiettivi: "Autodeterminazione."
+      timori: "Un nuovo padrone con un altro nome."
+      convinzioni: "Se è un principio, vale per tutti."
+    fonti: [kingcrane, zaghlul, manela]
+  - parte: "Giappone e delegati neri"
+    ruolo: terzo
+    sintesi: "Uguale e giusto trattamento, senza distinzione di razza o nazionalità."
+    racconto: "La proposta giapponese aveva di mira l’emigrazione, e intanto Tokyo reprimeva i coreani. Il congresso panafricano di Du Bois, negli stessi giorni, chiese tutela per gli africani. L’Australia fu la più ostile."
+    voce: diretta
+    motivi:
+      obiettivi: "Parità tra le potenze, o tra le persone."
+      timori: "Essere sempre in fondo alla lista."
+      convinzioni: "Le razze sono uguali."
+    fonti: [uguaglianza, dubois]
+  - parte: "Keynes e i critici"
+    ruolo: osservatore
+    sintesi: "La vendetta, oso predirlo, non zoppicherà."
+    racconto: "L’economista lasciò la delegazione britannica e scrisse un libro contro le riparazioni. Studi successivi ritengono che la Germania avrebbe potuto pagare di più di quanto disse. Il libro convinse molti che la pace fosse solo un’ingiustizia."
+    voce: diretta
+    interessi: "Un’economia europea comune."
+    fonti: [keynes, marks]
+intreccio: "I vincitori dovevano ripagare i debiti, calmare gli elettori, tenere lontano il bolscevismo e dividersi un impero. In sei mesi e in una stanza. Una parola, autodeterminazione, fece il giro del mondo più in fretta dei suoi limiti."
+vociMancanti: "I curdi, citati nel trattato di Sèvres e spariti da quello di Losanna. Gli armeni sopravvissuti. I tedeschi dei Sudeti e gli altri gruppi, di cui si parlò solo come problema. Le donne, ammesse a parlare per un’ora."
+valutazione:
+  consenso:
+    - {testo: "La pace creò Stati nuovi e molte minoranze scontente, e non applicò il proprio principio ai popoli coloniali.", fonti: [macmillan, manela, weitz]}
+    - {testo: "Il trattato non rese inevitabile il nazismo. Contribuì al risentimento di cui il nazismo si servì.", fonti: [macmillan, marks]}
+  contesi:
+    - {testo: "Se la pace fu troppo dura o troppo debole.", fonti: [keynes, marks, macmillan]}
+    - {testo: "Quanto i confini di allora causino i conflitti di oggi nel Medio Oriente.", fonti: [fromkin, weitz]}
+  miti:
+    - {mito: "L’articolo 231 dichiarò la Germania unica colpevole della guerra.", realta: "Parlava di responsabilità per i danni, come base delle riparazioni. Fu tradotto e vissuto come una condanna morale.", fonti: [versailles, brockdorff, marks]}
+    - {mito: "Le riparazioni causarono l’iperinflazione del 1923.", realta: "Contarono, insieme ai debiti di guerra interni e alla scelta di stampare moneta.", fonti: [marks]}
+    - {mito: "Sykes e Picot disegnarono le frontiere attuali.", realta: "Il loro accordo del 1916 le ispirò in parte. I confini furono decisi tra il 1920 e il 1926.", fonti: [sykespicot, fromkin]}
+certezza: {livello: alto, motivazione: "Verbali, trattati e petizioni sono pubblici. Discussi sono gli effetti."}
+conseguenze:
+  breve:
+    - {testo: "Il senato americano rifiuta il trattato, e gli Stati Uniti restano fuori dalla Società delle Nazioni.", fonti: [macmillan]}
+    - {testo: "In Italia si parla di vittoria mutilata per la Dalmazia. D’Annunzio occupa Fiume.", fonti: [macmillan]}
+  lungo:
+    - {testo: "In Cina la cessione dello Shandong al Giappone fa nascere il movimento del 4 maggio.", fonti: [manela]}
+    - {testo: "Il risentimento tedesco, ungherese e italiano pesa sulle scelte che portano al 1939.", fonti: [macmillan, weitz]}
+lettura:
+  testo:
+    - "Wilson raccontò che la parola autodeterminazione gli fu rimproverata da milioni di persone deluse, e ne fu tormentato. Non aveva pensato che l’avrebbero letta anche al Cairo e a Seul."
+    - "I vinti dissero che la pace era ingiusta perché aveva colpito loro. I popoli coloniali dissero che era ingiusta perché non era una regola. La seconda obiezione era più seria. Si ascoltò la prima, vent’anni dopo, con i risultati che si sanno."
+  fonti: [kingcrane, brockdorff, uguaglianza, manela, macmillan]
+collegati:
+  - {id: grande-guerra, nota: "La guerra che i trattati chiusero."}
+  - {id: mandato-palestina, nota: "Le promesse fatte su una terra abitata."}
+  - {id: corea-giappone, nota: "Un popolo che bussò a Parigi."}
+  - {id: armeni, nota: "Uno Stato promesso e abbandonato."}
+  - {id: greco-turca, nota: "Il trattato che fu combattuto e riscritto."}
+fonti:
+  - {id: wilson14, tipo: primaria, citazione: "Woodrow Wilson, Quattordici punti, 8 gennaio 1918"}
+  - {id: clemenceau, tipo: primaria, citazione: "Verbali del Consiglio dei Quattro, marzo-giugno 1919, editi da P. Mantoux, 1955"}
+  - {id: versailles, tipo: primaria, citazione: "Trattato di Versailles, 28 giugno 1919, e trattato del Trianon, 4 giugno 1920"}
+  - {id: brockdorff, tipo: primaria, citazione: "Ulrich von Brockdorff-Rantzau, discorso a Versailles, 7 maggio 1919"}
+  - {id: londra1921, tipo: primaria, citazione: "Piano dei pagamenti di Londra, 5 maggio 1921"}
+  - {id: sykespicot, tipo: primaria, citazione: "Accordo Sykes-Picot, maggio 1916, lettere McMahon-Husayn, 1915-1916, e dichiarazione Balfour, 2 novembre 1917"}
+  - {id: kingcrane, tipo: primaria, citazione: "Commissione King-Crane, rapporto, 28 agosto 1919, con il memorandum del Congresso siriano", nota: "Inchiesta americana, resa nota nel 1922."}
+  - {id: zaghlul, tipo: primaria, citazione: "Saad Zaghlul e delegazione egiziana, petizioni alla conferenza, 1919"}
+  - {id: uguaglianza, tipo: primaria, citazione: "Verbale della commissione per la Società delle Nazioni, 11 aprile 1919"}
+  - {id: mandati, tipo: primaria, citazione: "Patto della Società delle Nazioni, articolo 22, e conferenza di Sanremo, 25 aprile 1920"}
+  - {id: dubois, tipo: primaria, citazione: "Risoluzioni del Congresso panafricano, Parigi, febbraio 1919"}
+  - {id: keynes, tipo: primaria, citazione: "John Maynard Keynes, Le conseguenze economiche della pace, 1919"}
+  - {id: macmillan, tipo: secondaria, citazione: "M. MacMillan, Peacemakers (Paris 1919), 2001"}
+  - {id: marks, tipo: secondaria, citazione: "S. Marks, «Mistakes and Myths: The Allies, Germany, and the Versailles Treaty», Journal of Modern History 85, 2013"}
+  - {id: manela, tipo: secondaria, citazione: "E. Manela, The Wilsonian Moment, 2007"}
+  - {id: fromkin, tipo: secondaria, citazione: "D. Fromkin, A Peace to End All Peace, 1989"}
+  - {id: weitz, tipo: secondaria, citazione: "E. D. Weitz, «From the Vienna to the Paris System», American Historical Review 113, 2008"}

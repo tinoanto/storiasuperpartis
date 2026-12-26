@@ -89,6 +89,7 @@ collegati:
   - {id: shoah, nota: "La persecuzione che rese il rifugio una questione di vita o di morte."}
   - {id: esilio-babilonia, nota: "L’esilio antico, a cui il sionismo si richiamò."}
   - {id: rivolte-ebraiche, nota: "La fine dell’antica autonomia ebraica nella regione."}
+  - {id: trattati-1919, nota: "La conferenza che assegnò i mandati."}
 fonti:
   - {id: balfour, tipo: primaria, citazione: "Dichiarazione Balfour, 2 novembre 1917", nota: "Impegno di una potenza che non governava ancora il Paese."}
   - {id: memorandum, tipo: primaria, citazione: "A. J. Balfour, memorandum su Siria, Palestina e Mesopotamia, 11 agosto 1919", nota: "Consultato attraverso citazioni di altri autori."}

@@ -108,6 +108,7 @@ collegati:
   - {id: corea-1592, nota: "La prima invasione della Corea, tre secoli prima."}
   - {id: samurai, nota: "La classe che si abolì da sola."}
   - {id: hiroshima, nota: "La fine dell’impero nato allora."}
+  - {id: corea-giappone, nota: "Che cosa fece in Corea la nuova potenza."}
 fonti:
   - {id: perry, tipo: primaria, citazione: "Lettera del presidente Fillmore e relazione della spedizione Perry, 1852-1856"}
   - {id: giuramento, tipo: primaria, citazione: "Giuramento della Carta, 6 aprile 1868"}

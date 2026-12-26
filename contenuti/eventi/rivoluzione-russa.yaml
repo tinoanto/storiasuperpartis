@@ -1,0 +1,127 @@
+id: rivoluzione-russa
+titolo: "La rivoluzione russa e la guerra civile"
+inizio: 1917
+fine: 1922
+dataTesto: "1917-1922"
+periodoLocale: "impero russo, poi Unione Sovietica"
+luoghi:
+  - {nome: "Pietrogrado", lat: 59.94, lon: 30.31}
+  - {nome: "Mosca", lat: 55.75, lon: 37.62}
+  - {nome: "Kronštadt", lat: 59.99, lon: 29.77}
+  - {nome: "Tambov", lat: 52.72, lon: 41.45}
+  - {nome: "Proskuriv (Chmel’nyc’kyj)", lat: 49.42, lon: 26.98}
+aree: [europa, asia-centrale]
+temi: [guerre, diritti, economia]
+inBreve: "Cominciano le operaie, chiedendo pane. In cinque giorni cade uno zar. In otto mesi un piccolo partito promette pace, terra e potere ai consigli, e prende il potere da solo. Seguono una guerra civile con milioni di morti, il terrore di entrambi i campi, i pogrom peggiori prima della Shoah. Quando i marinai che avevano fatto la rivoluzione chiedono ciò che aveva promesso, sono fucilati."
+antefatti:
+  - {quando: "1861-1905", testo: "La servitù è abolita, e i contadini pagano per decenni la terra. Nel 1905 la polizia spara su un corteo che porta icone.", fonti: [figes]}
+  - {quando: "1914-1917", testo: "La guerra mondiale costa alla Russia circa due milioni di soldati. In città manca il pane.", fonti: [figes, smith], evento: grande-guerra}
+fatti:
+  - {testo: "L’8 marzo 1917 le tessitrici di Pietrogrado scesero in piazza. I soldati si unirono. Lo zar abdicò il 15.", fonti: [figes, smith]}
+  - {testo: "Il governo provvisorio concesse libertà e voto alle donne. Continuò la guerra e rinviò la questione della terra.", fonti: [smith]}
+  - {testo: "Il 7 novembre i bolscevichi presero il potere. Nel gennaio 1918 sciolsero l’Assemblea costituente eletta, dove erano in minoranza.", fonti: [decreti, costituente]}
+  - {testo: "La polizia politica fucilò tra 50.000 e 200.000 persone o più. Le armate bianche uccisero a loro volta decine di migliaia di persone.", fonti: [terrore, figes]}
+  - {testo: "In Ucraina e Bielorussia furono uccisi nei pogrom tra 50.000 e oltre 100.000 ebrei, da nazionalisti ucraini, bianchi, bande e in parte anche rossi.", fonti: [pogrom, veidlinger]}
+  - {testo: "Tra il 1918 e il 1922 morirono 7-10 milioni di persone, in gran parte di tifo e nella carestia del 1921-1922.", fonti: [figes, smith]}
+  - {testo: "Quattordici Stati mandarono truppe contro i bolscevichi.", fonti: [smith]}
+potere:
+  rapporto: "Prima un’autocrazia contro quasi tutti. Poi eserciti in lotta che requisivano, arruolavano e fucilavano nelle stesse campagne."
+  giustificazione: "I rossi: difendere il potere dei lavoratori. I bianchi: salvare la Russia."
+  riscontro: "Sciolti i soviet contrari, il potere fu del partito. I bianchi non riconobbero né la terra ai contadini né l’autonomia dei popoli."
+  fonti: [costituente, kronstadt, denikin]
+bilancio:
+  vantaggio: "Il partito comunista. Per qualche anno i contadini, che ebbero la terra. Finlandia, Polonia e paesi baltici, indipendenti."
+  danno: "Contadini del Volga e di Tambov, ebrei d’Ucraina, cosacchi, nobili e preti. I bambini abbandonati, milioni."
+  prevale: "I bolscevichi."
+  fonti: [smith, figes, veidlinger]
+prospettive:
+  - parte: "Bolscevichi"
+    ruolo: vincitore
+    sintesi: "Pace, terra, pane."
+    racconto: "Lenin era convinto che una rivoluzione in Germania li avrebbe salvati. Approvarono divorzio, parità legale delle donne, istruzione. Nell’agosto 1918 Lenin ordinò di impiccare almeno cento contadini ricchi, in modo che la gente vedesse."
+    voce: diretta
+    motivi:
+      obiettivi: "Una società senza classi, in tutto il mondo."
+      timori: "Finire come la Comune di Parigi."
+      convinzioni: "La storia ci darà ragione."
+    fonti: [decreti, terrore]
+  - parte: "Bianchi"
+    ruolo: sconfitto
+    sintesi: "Una Russia unita e indivisibile."
+    racconto: "Ufficiali, liberali, cosacchi, monarchici, uniti solo dal nemico. Il generale Denikin ammise che le sue truppe si erano macchiate di saccheggi e pogrom."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, esercito, proprietà."
+      timori: "La fine della nazione."
+      convinzioni: "Il popolo è stato ingannato."
+    fonti: [denikin]
+  - parte: "Contadini"
+    ruolo: vittima
+    sintesi: "Abbasso i comunisti, viva i bolscevichi."
+    racconto: "Lo gridavano davvero: i bolscevichi avevano dato la terra, i comunisti portavano via il grano. A Tambov insorsero in decine di migliaia. L’esercito usò ostaggi e gas."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra e essere lasciati in pace."
+      timori: "Ogni colonna in arrivo."
+      convinzioni: "La terra è di chi la lavora."
+    fonti: [tambov, figes]
+  - parte: "Marinai di Kronštadt e altri socialisti"
+    ruolo: sconfitto
+    sintesi: "Tutto il potere ai soviet, e non ai partiti."
+    racconto: "Nel marzo 1921 chiesero elezioni libere, parola e stampa per operai e contadini. Trockij li fece reprimere. Rosa Luxemburg dal carcere aveva scritto che la libertà è sempre libertà di chi la pensa diversamente."
+    voce: diretta
+    motivi:
+      obiettivi: "Una rivoluzione con libertà."
+      timori: "Il ritorno dei padroni, rossi o bianchi."
+      convinzioni: "Nessun partito possiede il popolo."
+    fonti: [kronstadt, luxemburg]
+  - parte: "Ebrei e altre minoranze"
+    ruolo: vittima
+    sintesi: "A Proskuriv in tre ore uccisero millecinquecento persone."
+    racconto: "Lo raccolsero comitati ebraici sul posto. Gli aggressori accusavano gli ebrei di essere tutti bolscevichi. Molti si unirono ai rossi per avere protezione. In Asia centrale la rivolta dei basmachi continuò per anni."
+    voce: diretta
+    motivi:
+      obiettivi: "Vita e uguaglianza."
+      timori: "Il cambio di esercito."
+      convinzioni: "Fuori di qui ci sarà un posto per noi."
+    fonti: [pogrom, veidlinger]
+intreccio: "Una guerra che il governo non sapeva finire diede il potere a chi prometteva di farlo. Presero il potere senza maggioranza, e poterono tenerlo solo con la forza. L’assedio spiega in parte la violenza, e servì anche a scusarla."
+vociMancanti: "Le operaie dell’8 marzo, ricordate con un fiore. I milioni di morti del Volga. I figli dello zar, uccisi in una cantina, e i ragazzi contadini uccisi come ostaggi, di cui non si conosce il nome."
+valutazione:
+  consenso:
+    - {testo: "La rivoluzione ebbe un ampio sostegno popolare nel 1917. La dittatura del partito unico si formò già tra il 1918 e il 1921.", fonti: [smith, figes]}
+  contesi:
+    - {testo: "Se lo stalinismo fosse già contenuto nel 1917.", fonti: [figes, smith]}
+    - {testo: "Quanti furono uccisi nel terrore rosso e nei pogrom.", fonti: [terrore, veidlinger, figes]}
+  miti:
+    - {mito: "Fu un complotto ebraico.", realta: "È una menzogna diffusa dai bianchi e poi dai nazisti. Gli ebrei furono tra le prime vittime della guerra civile.", fonti: [veidlinger, denikin]}
+    - {mito: "Fu solo un colpo di Stato pagato dai tedeschi.", realta: "La Germania aiutò Lenin a tornare e diede denaro. Milioni di soldati, operai e contadini si mossero per ragioni proprie.", fonti: [smith, figes]}
+certezza: {livello: alto, motivazione: "Gli archivi, aperti dopo il 1991, hanno chiarito molto. I totali restano stime."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1921 Lenin concede un ritorno parziale al mercato.", fonti: [smith]}
+  lungo:
+    - {testo: "Nel 1922 nasce l’Unione Sovietica. Ispira rivoluzioni in tutto il mondo e la paura di chi le teme.", fonti: [smith]}
+    - {testo: "Collettivizzazione e carestia tornano in Ucraina nel 1932.", fonti: [figes]}
+lettura:
+  testo:
+    - "I primi giorni furono opera di tutti. Ciò che seguì fu opera di sempre meno persone. I marinai di Kronštadt lo dissero con le parole del 1917, ed ebbero la risposta dello zar."
+    - "Chi volle la rivoluzione voleva pane e pace, e aveva ragione. Chi la temeva vide il terrore, e aveva ragione. Un contadino di Tambov aveva imparato a temere entrambi, perché li aveva visti arrivare tutti e due."
+  fonti: [decreti, kronstadt, tambov, denikin, smith]
+collegati:
+  - {id: comune-parigi, nota: "Il precedente che ossessionava Lenin."}
+  - {id: grande-guerra, nota: "La guerra che fece cadere lo zar."}
+  - {id: holodomor, nota: "La carestia di dieci anni dopo."}
+  - {id: cosacchi-1648, nota: "Le stragi di ebrei di tre secoli prima, negli stessi luoghi."}
+fonti:
+  - {id: decreti, tipo: primaria, citazione: "Decreti sulla pace e sulla terra, 8 novembre 1917"}
+  - {id: costituente, tipo: primaria, citazione: "Risultati elettorali e decreto di scioglimento dell’Assemblea costituente, novembre 1917 - gennaio 1918"}
+  - {id: terrore, tipo: primaria, citazione: "Decreto sul terrore rosso, 5 settembre 1918, e telegramma di Lenin a Penza, 11 agosto 1918", nota: "Ammissione dei responsabili."}
+  - {id: denikin, tipo: primaria, citazione: "Anton Denikin, Saggi sui torbidi russi, 1921-1926", nota: "Generale bianco."}
+  - {id: kronstadt, tipo: primaria, citazione: "Risoluzione degli equipaggi di Kronštadt, 28 febbraio 1921"}
+  - {id: luxemburg, tipo: primaria, citazione: "Rosa Luxemburg, La rivoluzione russa, 1918"}
+  - {id: tambov, tipo: primaria, citazione: "Ordini n. 130 e 171 di Tuchačevskij, giugno 1921, e documenti della rivolta di Tambov"}
+  - {id: pogrom, tipo: primaria, citazione: "Testimonianze raccolte da E. Čerikover e dal Comitato per i pogrom, 1919-1921"}
+  - {id: figes, tipo: secondaria, citazione: "O. Figes, A People’s Tragedy, 1996"}
+  - {id: smith, tipo: secondaria, citazione: "S. A. Smith, Russia in Revolution, 2017"}
+  - {id: veidlinger, tipo: secondaria, citazione: "J. Veidlinger, In the Midst of Civilized Europe, 2021"}

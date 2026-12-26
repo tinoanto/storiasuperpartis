@@ -1,0 +1,130 @@
+id: greco-turca
+titolo: "La guerra greco-turca e lo scambio delle popolazioni"
+inizio: 1919
+fine: 1923
+dataTesto: "1919-1923"
+periodoLocale: "Anatolia, fine dell’impero ottomano"
+luoghi:
+  - {nome: "Smirne (İzmir)", lat: 38.42, lon: 27.14}
+  - {nome: "Sakarya (Polatlı)", lat: 39.58, lon: 32.15}
+  - {nome: "Atene", lat: 37.98, lon: 23.73}
+  - {nome: "Losanna", lat: 46.52, lon: 6.63}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, migrazioni, religioni]
+inBreve: "Con il permesso degli alleati la Grecia sbarca a Smirne per unire i greci d’Anatolia. I turchi rispondono con una guerra d’indipendenza. Entrambi gli eserciti bruciano i villaggi dell’altro. Finisce con una città in fiamme e la gente in acqua sul molo. Poi i diplomatici firmano la soluzione: ognuno perderà la casa in base alla religione. Un milione e mezzo di persone, e la chiamano pace."
+antefatti:
+  - {quando: "1914-1918", testo: "Il governo dei Giovani Turchi deporta e uccide armeni, assiri e molti greci d’Anatolia.", fonti: [gingeras, toynbee], evento: armeni}
+  - {quando: "1912-1913", testo: "Centinaia di migliaia di musulmani sono stati cacciati dai Balcani e hanno raggiunto l’Anatolia.", fonti: [clark, gingeras], evento: libia-balcani}
+  - {quando: "1919-1920", testo: "Gli alleati occupano Istanbul e con il trattato di Sèvres dividono l’Anatolia. Mustafa Kemal organizza la resistenza ad Ankara.", fonti: [sevres, nutuk], evento: trattati-1919}
+fatti:
+  - {testo: "Il 15 maggio 1919 l’esercito greco sbarcò a Smirne. Nei primi giorni uccise tra 300 e 400 turchi. Una commissione interalleata condannò le violenze e chiese di fermare l’occupazione.", fonti: [commissione]}
+  - {testo: "Nel 1921 a Yalova villaggi musulmani furono distrutti, come verificarono la Croce Rossa e lo storico Toynbee. Nel Ponto le forze turche deportarono e uccisero migliaia di greci.", fonti: [gehri, toynbee, clark]}
+  - {testo: "I greci furono fermati sul Sakarya, a poca distanza da Ankara. Nell’agosto 1922 si ritirarono bruciando città e paesi.", fonti: [gingeras, nutuk]}
+  - {testo: "I turchi entrarono a Smirne il 9 settembre 1922. Il 13 cominciò un incendio che distrusse i quartieri greco e armeno. I morti si stimano tra 10.000 e oltre 100.000.", fonti: [horton, hatcherian, gingeras]}
+  - {testo: "La convenzione del 30 gennaio 1923 impose lo scambio. Circa 1,2 milioni di ortodossi lasciarono la Turchia, 400.000 musulmani circa la Grecia.", fonti: [convenzione, clark]}
+potere:
+  rapporto: "La Grecia, spinta e poi abbandonata dalla Gran Bretagna, contro un movimento nazionale in patria. Sotto entrambi, le minoranze."
+  giustificazione: "Liberare i fratelli. Difendere la patria."
+  riscontro: "I greci sbarcarono in una provincia in maggioranza musulmana. I turchi difendevano un paese invaso, e finirono di svuotarlo dei cristiani."
+  fonti: [commissione, sevres, clark]
+bilancio:
+  vantaggio: "La nuova Repubblica turca, sovrana. Le potenze, che chiusero la questione a basso costo."
+  danno: "I cristiani d’Anatolia. I musulmani di Grecia e dell’Anatolia occidentale."
+  prevale: "La Turchia di Kemal."
+  fonti: [convenzione, clark, gingeras]
+prospettive:
+  - parte: "Governo greco"
+    ruolo: sconfitto
+    sintesi: "La grande Grecia dei due continenti e dei cinque mari."
+    racconto: "Venizelos aveva convinto Lloyd George. Perse le elezioni, e i suoi avversari, che avevano promesso la pace, continuarono la guerra. Sei di loro furono fucilati nel 1922."
+    voce: diretta
+    motivi:
+      obiettivi: "Riunire tutti i greci."
+      timori: "Lasciarli in mano a chi aveva sterminato gli armeni."
+      convinzioni: "La storia ci rende Costantinopoli."
+    fonti: [venizelos, gingeras]
+  - parte: "Mustafa Kemal e i nazionalisti turchi"
+    ruolo: vincitore
+    sintesi: "Non c’è una linea di difesa, c’è una superficie di difesa, ed è tutta la patria."
+    racconto: "Nel discorso del 1927 raccontò la nascita della nazione. Donne come Halide Edib arruolarono e scrissero. Lei ricordò con vergogna anche le violenze dei propri."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza, uno Stato turco."
+      timori: "La spartizione in colonie."
+      convinzioni: "Un popolo sconfitto può scegliere di non esserlo."
+    fonti: [nutuk, halide]
+  - parte: "Greci e armeni d’Anatolia"
+    ruolo: vittima
+    sintesi: "Ci buttavamo in mare, e dalle navi suonavano musica per non sentirci."
+    racconto: "Il medico armeno Garabed Hatcherian tenne un diario del molo di Smirne. Le navi alleate avevano ordine di restare neutrali. Il pastore americano Asa Jennings, quasi da solo, organizzò navi che salvarono centinaia di migliaia di persone."
+    voce: diretta
+    motivi:
+      obiettivi: "Un posto su una nave."
+      timori: "La separazione dagli uomini, mandati nell’interno."
+      convinzioni: "Il nostro paese è questo."
+    fonti: [hatcherian, horton]
+  - parte: "Musulmani di Grecia"
+    ruolo: vittima
+    sintesi: "Eravamo turchi per loro, e greci per i turchi."
+    racconto: "I musulmani di Creta parlavano greco. Arrivati ad Ayvalık e a Mersin trovarono case saccheggiate. Alcuni ortodossi dell’Anatolia, al contrario, parlavano solo turco e pregavano in quella lingua."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare, o almeno i campi promessi."
+      timori: "Essere stranieri per sempre."
+      convinzioni: "La patria è dove sono sepolti i miei."
+    fonti: [clark, convenzione]
+  - parte: "Diplomatici"
+    ruolo: terzo
+    sintesi: "Una soluzione completamente cattiva e viziosa, per la quale il mondo pagherà."
+    racconto: "Lo disse Lord Curzon, che la firmò. Nansen, premio Nobel per la pace, la propose come il male minore davanti a profughi già in fuga."
+    voce: diretta
+    motivi:
+      obiettivi: "Chiudere in fretta la questione orientale."
+      timori: "Altri massacri."
+      convinzioni: "Popoli omogenei non si combattono."
+    fonti: [losanna]
+intreccio: "I massacri del 1915 fecero credere ai greci che restare fosse impossibile, e l’occupazione greca lo fece credere ai turchi. Le potenze promisero a ognuno la stessa terra. Quando i loro interessi cambiarono, lasciarono le due popolazioni a regolare il conto."
+vociMancanti: "Le ragazze rapite e rimaste, che i nipoti hanno scoperto decenni dopo. I turchi delle città bruciate nella ritirata, come Manisa e Alaşehir. Gli zingari musulmani scambiati anche loro."
+valutazione:
+  consenso:
+    - {testo: "Entrambi gli eserciti compirono crimini contro i civili. Lo scambio fu una deportazione legalizzata.", fonti: [clark, toynbee, gingeras]}
+  contesi:
+    - {testo: "Chi appiccò l’incendio di Smirne. La maggior parte dei testimoni occidentali e molti storici indicano soldati e irregolari turchi. La versione ufficiale turca accusa greci e armeni.", fonti: [horton, hatcherian, gingeras]}
+    - {testo: "Quanti morirono a Smirne e in tutta la guerra.", fonti: [gingeras, clark]}
+    - {testo: "Se le violenze contro i greci ottomani, dal 1914 al 1922, siano state genocidio. Un’associazione internazionale di studiosi lo afferma, la Turchia lo nega, altri storici distinguono fasi diverse.", fonti: [iags, gingeras]}
+  miti:
+    - {mito: "Fu uno scambio tra greci e turchi.", realta: "Il criterio era la religione, non la lingua né la scelta.", fonti: [convenzione, clark]}
+    - {mito: "Lo scambio portò la pace.", realta: "Evitò forse altre stragi. Lasciò minoranze poi perseguitate, a Istanbul nel 1955, e il modello fu invocato per giustificare altre espulsioni.", fonti: [clark]}
+certezza: {livello: medio, motivazione: "Osservatori neutrali criticarono entrambi. I numeri e l’incendio restano contesi."}
+conseguenze:
+  breve:
+    - {testo: "La Grecia accoglie profughi pari a un quinto degli abitanti. Molti vivono per anni in baracche.", fonti: [clark]}
+    - {testo: "Nasce la Repubblica di Turchia, il 29 ottobre 1923.", fonti: [nutuk]}
+  lungo:
+    - {testo: "Lo scambio è citato come precedente per l’India, i Balcani, Cipro e la Palestina.", fonti: [clark]}
+lettura:
+  testo:
+    - "Toynbee era arrivato in Anatolia come amico della Grecia. Scrisse ciò che vide a Yalova e perse la cattedra. Aveva già documentato le stragi degli armeni, e i turchi lo avevano chiamato nemico. Il suo caso dice quanto costa guardare da entrambe le parti."
+    - "Quelli che non si capivano tra loro furono i governi. A Creta e in Cappadocia i vicini si lasciarono le chiavi di casa. Qualcuna è ancora nei cassetti, da una parte e dall’altra del mare."
+  fonti: [toynbee, hatcherian, halide, commissione, clark]
+collegati:
+  - {id: armeni, nota: "Il genocidio che precedette questa guerra."}
+  - {id: libia-balcani, nota: "Le espulsioni di dieci anni prima."}
+  - {id: trattati-1919, nota: "Le decisioni prese a Parigi."}
+  - {id: spartizione-india, nota: "Un’altra divisione secondo la religione."}
+  - {id: costantinopoli-1453, nota: "La città al centro dei due sogni."}
+fonti:
+  - {id: commissione, tipo: primaria, citazione: "Commissione interalleata d’inchiesta sull’occupazione greca di Smirne, rapporto, 12 ottobre 1919", nota: "Indipendente dalle due parti."}
+  - {id: gehri, tipo: primaria, citazione: "Maurice Gehri, relazione per il Comitato internazionale della Croce Rossa sulla penisola di Yalova, luglio 1921"}
+  - {id: sevres, tipo: primaria, citazione: "Trattato di Sèvres, 10 agosto 1920"}
+  - {id: venizelos, tipo: primaria, citazione: "Eleftherios Venizelos, memorandum alla conferenza di pace, 30 dicembre 1918"}
+  - {id: nutuk, tipo: primaria, citazione: "Mustafa Kemal Atatürk, Nutuk, ottobre 1927", nota: "Racconto del vincitore."}
+  - {id: halide, tipo: primaria, citazione: "Halide Edib Adıvar, The Turkish Ordeal, 1928"}
+  - {id: hatcherian, tipo: primaria, citazione: "Garabed Hatcherian, diario di Smirne, settembre 1922, edito nel 1997", nota: "Medico armeno."}
+  - {id: horton, tipo: primaria, citazione: "George Horton, The Blight of Asia, 1926", nota: "Console americano, testimone molto ostile ai turchi."}
+  - {id: convenzione, tipo: primaria, citazione: "Convenzione sullo scambio delle popolazioni greca e turca, Losanna, 30 gennaio 1923"}
+  - {id: losanna, tipo: primaria, citazione: "Atti della conferenza di Losanna, dicembre 1922 - gennaio 1923"}
+  - {id: iags, tipo: primaria, citazione: "International Association of Genocide Scholars, risoluzione, dicembre 2007"}
+  - {id: toynbee, tipo: secondaria, citazione: "A. J. Toynbee, The Western Question in Greece and Turkey, 1922", nota: "Storico e testimone."}
+  - {id: clark, tipo: secondaria, citazione: "B. Clark, Twice a Stranger, 2006"}
+  - {id: gingeras, tipo: secondaria, citazione: "R. Gingeras, Sorrowful Shores, 2009; The Last Days of the Ottoman Empire, 2022"}

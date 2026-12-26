@@ -106,6 +106,7 @@ collegati:
   - {id: guerra-oppio, nota: "I trattati da cui tutto cominciò."}
   - {id: taiping, nota: "Una rivolta precedente, che invece era cristiana."}
   - {id: meiji, nota: "Una delle otto potenze, nata trent’anni prima."}
+  - {id: cina-1911, nota: "La caduta dell’impero, dieci anni dopo."}
 fonti:
   - {id: manifesti, tipo: primaria, citazione: "Manifesti e canti dei Boxer, 1899-1900"}
   - {id: interviste, tipo: primaria, citazione: "Interviste a ex Boxer raccolte dall’università dello Shandong, 1960 e 1965-1966", nota: "Fatte sotto il governo comunista."}

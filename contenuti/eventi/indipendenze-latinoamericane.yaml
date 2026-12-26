@@ -110,6 +110,7 @@ collegati:
   - {id: napoleone, nota: "L’invasione che lasciò l’impero senza re."}
   - {id: haiti, nota: "L’alleato di Bolívar."}
   - {id: triplice-alleanza, nota: "La guerra tra i nuovi Stati, cinquant’anni dopo."}
+  - {id: rivoluzione-messicana, nota: "La rivolta contro il latifondo, un secolo dopo."}
 fonti:
   - {id: hidalgo, tipo: primaria, citazione: "Miguel Hidalgo, decreti di Guadalajara, dicembre 1810"}
   - {id: bolivar, tipo: primaria, citazione: "Simón Bolívar, decreto di guerra a morte, 1813, Lettera dalla Giamaica, 1815, lettera a Flores, 1830"}

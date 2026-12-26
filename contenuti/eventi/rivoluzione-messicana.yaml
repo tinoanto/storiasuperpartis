@@ -1,0 +1,121 @@
+id: rivoluzione-messicana
+titolo: "La rivoluzione messicana"
+inizio: 1910
+fine: 1920
+dataTesto: "1910-1920"
+periodoLocale: "Messico, fine del Porfiriato"
+luoghi:
+  - {nome: "Città del Messico", lat: 19.43, lon: -99.13}
+  - {nome: "Anenecuilco (Morelos)", lat: 18.78, lon: -98.98}
+  - {nome: "Torreón", lat: 25.54, lon: -103.41}
+  - {nome: "Veracruz", lat: 19.17, lon: -96.13}
+aree: [mesoamerica-caraibi, nord-america]
+temi: [guerre, diritti, economia]
+inBreve: "Un vecchio presidente ha dato al Messico ferrovie e pozzi di petrolio, e ha lasciato che i villaggi perdessero le terre. Quando cade, chi vuole elezioni e chi vuole campi scopre di non volere la stessa cosa. In dieci anni muoiono oltre un milione di persone, più di malattia e fame che di battaglia. Ne esce una costituzione avanzatissima, scritta da chi ha ucciso Zapata."
+antefatti:
+  - {quando: "1876-1910", testo: "Porfirio Díaz governa quasi senza interruzione. Capitali americani e britannici comprano miniere, ferrovie, petrolio. Moltissime famiglie rurali restano senza terra.", fonti: [womack, knight]}
+  - {quando: "1907-1910", testo: "Una crisi e scioperi repressi nel sangue. Francisco Madero, ricco liberale, sfida Díaz ed è arrestato.", fonti: [madero, knight]}
+fatti:
+  - {testo: "Il 20 novembre 1910 Madero chiamò alla rivolta. Díaz partì per l’esilio nel maggio 1911.", fonti: [madero]}
+  - {testo: "Quello stesso mese, a Torreón, soldati rivoluzionari e folla uccisero circa 300 immigrati cinesi.", fonti: [torreon]}
+  - {testo: "Zapata, con il Piano di Ayala, ruppe con Madero perché non restituiva le terre ai villaggi.", fonti: [ayala]}
+  - {testo: "Nel febbraio 1913 il generale Huerta fece uccidere Madero, con l’aiuto dell’ambasciatore americano. Nel 1914 gli Stati Uniti occuparono Veracruz.", fonti: [wilson, knight]}
+  - {testo: "Vinto Huerta, i capi si combatterono tra loro. Villa e Zapata persero contro Carranza e Obregón.", fonti: [womack, knight]}
+  - {testo: "Robert McCaa calcola 1,4 milioni di morti in più del normale, per guerra, fame, tifo e influenza.", fonti: [mccaa]}
+potere:
+  rapporto: "All’inizio uno Stato e i proprietari contro contadini. Poi eserciti rivoluzionari che vivevano a spese degli stessi villaggi."
+  giustificazione: "Suffragio, terra e libertà."
+  riscontro: "Le terre comuni erano state tolte con leggi e tribunali di parte, come mostravano i titoli conservati nei villaggi."
+  fonti: [ayala, womack]
+bilancio:
+  vantaggio: "La nuova classe politica del nord. In parte i contadini, con le terre distribuite soprattutto negli anni 1930."
+  danno: "I civili delle campagne, gli indigeni yaqui, gli immigrati cinesi."
+  prevale: "I costituzionalisti, poi un partito al potere fino al 2000."
+  fonti: [mccaa, knight, costituzione]
+prospettive:
+  - parte: "Emiliano Zapata e i villaggi"
+    ruolo: sconfitto
+    sintesi: "La terra, i boschi e le acque usurpate torneranno ai villaggi."
+    racconto: "A trent’anni Zapata fu eletto custode dei documenti di Anenecuilco, alcuni in lingua nahuatl. Combatté cinque governi. Nel 1919 fu attirato in un’imboscata e ucciso."
+    voce: diretta
+    motivi:
+      obiettivi: "I campi, l’autonomia del villaggio."
+      timori: "Un altro governo di avvocati."
+      convinzioni: "I titoli antichi sono veri."
+    fonti: [ayala, womack]
+  - parte: "Madero e i liberali"
+    ruolo: sconfitto
+    sintesi: "Suffragio effettivo, nessuna rielezione."
+    racconto: "Credeva che la democrazia avrebbe risolto il resto con il tempo. Conservò l’esercito di Díaz, che lo uccise."
+    voce: diretta
+    motivi:
+      obiettivi: "Elezioni e legge."
+      timori: "La violenza dei poveri."
+      convinzioni: "Il popolo chiede libertà, non pane."
+    fonti: [madero]
+  - parte: "Carranza e Obregón"
+    ruolo: vincitore
+    sintesi: "Diamo per legge ciò che altri prendono con le armi."
+    racconto: "Per battere Villa e Zapata promisero terra e diritti del lavoro. L’articolo 27 disse che il sottosuolo è della nazione. Zapata fu ucciso per ordine di un loro generale."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato forte."
+      timori: "L’intervento americano."
+      convinzioni: "La rivoluzione deve finire in istituzioni."
+    fonti: [costituzione, knight]
+  - parte: "Stati Uniti e compagnie"
+    ruolo: terzo
+    sintesi: "Insegnerò ai sudamericani a eleggere uomini onesti."
+    racconto: "Lo disse Wilson. L’ambasciatore Henry Lane Wilson aveva aiutato il golpe. Il petrolio di Tampico alimentava la flotta britannica. Villa assalì Columbus nel 1916, e diecimila soldati lo cercarono invano."
+    voce: diretta
+    motivi:
+      obiettivi: "Proprietà protette, ordine al confine."
+      timori: "Esproprio, influenza tedesca."
+      convinzioni: "La stabilità è un diritto degli investitori."
+    fonti: [wilson]
+  - parte: "Soldaderas e civili"
+    ruolo: vittima
+    sintesi: "Dovevamo cucinare, combattere e seppellire."
+    racconto: "Donne seguivano gli uomini, alcune comandarono. Molte erano state rapite. Le interviste raccolte decenni dopo ricordano soprattutto la fame del 1915."
+    voce: diretta
+    motivi:
+      obiettivi: "Trovare mais."
+      timori: "Tutti gli eserciti."
+      convinzioni: "Che Dio li perdoni, a me hanno preso le galline."
+    fonti: [soldaderas, mccaa]
+intreccio: "Una dittatura modernizzò il paese per pochi. Bastò una promessa di elezioni ad aprire una porta a chi aspettava terra. I vincitori finirono per scrivere nella legge le richieste dei vinti, dopo averli eliminati."
+vociMancanti: "I cinesi di Torreón. Gli yaqui, deportati da Díaz nelle piantagioni dello Yucatán e delusi da ogni governo successivo. Il milione di messicani emigrati a nord."
+valutazione:
+  consenso:
+    - {testo: "Fu una guerra civile e una rivoluzione sociale, con esiti reali e parziali.", fonti: [knight, womack]}
+  contesi:
+    - {testo: "Quanti morirono. Le perdite totali vanno da uno a oltre due milioni, a seconda del conteggio di emigrati e nascite mancate.", fonti: [mccaa]}
+    - {testo: "Se cambiò davvero la società o costruì un nuovo Stato autoritario.", fonti: [knight]}
+  miti:
+    - {mito: "Villa e Zapata erano banditi.", realta: "Lo scriveva la stampa della capitale. Zapata aveva documenti legali e un programma scritto.", fonti: [ayala, womack]}
+certezza: {livello: alto, motivazione: "Piani, leggi e stampa sono conservati. I morti sono calcolati dai censimenti."}
+conseguenze:
+  breve:
+    - {testo: "La costituzione del 1917 stabilisce otto ore, sciopero, istruzione laica.", fonti: [costituzione]}
+  lungo:
+    - {testo: "Nel 1938 il Messico nazionalizza il petrolio.", fonti: [knight]}
+    - {testo: "Nel 1994 in Chiapas insorge un esercito che prende il nome di Zapata.", fonti: [ezln]}
+lettura:
+  testo:
+    - "Madero voleva un voto, Zapata un campo. Avevano ragione entrambi e non si ascoltarono. Li uccisero uomini che poi li misero sulle stesse banconote."
+    - "I trecento cinesi di Torreón furono uccisi da rivoluzionari, in nome del popolo, perché avevano negozi. Il Messico ne pagò il risarcimento sulla carta. Nel 2021 un presidente ha chiesto scusa."
+  fonti: [ayala, madero, torreon, knight]
+collegati:
+  - {id: indipendenze-latinoamericane, nota: "L’indipendenza che lasciò intatto il latifondo."}
+  - {id: tenochtitlan, nota: "L’inizio della perdita delle terre."}
+fonti:
+  - {id: madero, tipo: primaria, citazione: "Francisco I. Madero, La sucesión presidencial en 1910, 1908, e Piano di San Luis, ottobre 1910"}
+  - {id: ayala, tipo: primaria, citazione: "Piano di Ayala, 25 novembre 1911", nota: "Voce zapatista."}
+  - {id: torreon, tipo: primaria, citazione: "L. Wilfley, A. Bassett, rapporto sul massacro di Torreón, 1911, e scuse dello Stato messicano, 17 maggio 2021"}
+  - {id: wilson, tipo: primaria, citazione: "Dispacci di Henry Lane Wilson, febbraio 1913, e colloquio di Woodrow Wilson con W. Tyrrell, novembre 1913"}
+  - {id: costituzione, tipo: primaria, citazione: "Costituzione degli Stati Uniti messicani, 5 febbraio 1917"}
+  - {id: soldaderas, tipo: primaria, citazione: "Interviste a reduci, Archivo de la Palabra, INAH, dal 1972"}
+  - {id: ezln, tipo: primaria, citazione: "EZLN, Dichiarazione della Selva Lacandona, 1 gennaio 1994"}
+  - {id: womack, tipo: secondaria, citazione: "J. Womack, Zapata and the Mexican Revolution, 1969"}
+  - {id: knight, tipo: secondaria, citazione: "A. Knight, The Mexican Revolution, 1986"}
+  - {id: mccaa, tipo: secondaria, citazione: "R. McCaa, «Missing Millions: The Demographic Costs of the Mexican Revolution», Mexican Studies 19, 2003"}

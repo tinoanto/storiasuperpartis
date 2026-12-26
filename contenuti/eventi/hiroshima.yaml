@@ -99,6 +99,7 @@ collegati:
   - {id: guerra-oppio, nota: "La superiorità tecnica usata per imporre la resa."}
   - {id: gaza, nota: "Fino a che punto una guerra di difesa può colpire le città? La domanda ritorna."}
   - {id: meiji, nota: "L’inizio dell’impero giapponese."}
+  - {id: corea-giappone, nota: "Il dominio che finì nell’agosto 1945."}
 fonti:
   - {id: rescritto, tipo: primaria, citazione: "Imperatore Hirohito, rescritto sulla fine della guerra, 15 agosto 1945", nota: "Versione dell’imperatore."}
   - {id: stimson, tipo: primaria, citazione: "H. L. Stimson, «The Decision to Use the Atomic Bomb», Harper’s, febbraio 1947", nota: "Il ministro della Guerra americano difende la decisione."}

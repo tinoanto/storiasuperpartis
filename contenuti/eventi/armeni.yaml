@@ -97,6 +97,10 @@ collegati:
   - {id: shoah, nota: "Un altro sterminio in cui un gruppo fu dichiarato nemico interno. Contesti e metodi restano diversi."}
   - {id: gaza, nota: "La stessa parola, genocidio, qui accolta dalla maggior parte degli storici, là affermata da un’inchiesta dell’ONU e ancora davanti a un giudice."}
   - {id: circassi, nota: "La cacciata dei musulmani del Caucaso, mezzo secolo prima."}
+  - {id: libia-balcani, nota: "Le guerre che radicalizzarono i Giovani Turchi."}
+  - {id: grande-guerra, nota: "La guerra in cui avvenne il genocidio."}
+  - {id: trattati-1919, nota: "Lo Stato armeno promesso a Sèvres."}
+  - {id: greco-turca, nota: "La guerra e lo scambio che seguirono."}
 fonti:
   - {id: legge, tipo: primaria, citazione: "Legge ottomana provvisoria sulle deportazioni, fine maggio 1915"}
   - {id: morgenthau, tipo: primaria, citazione: "H. Morgenthau, Ambassador Morgenthau’s Story, 1918", nota: "L’autore era ambasciatore di un Paese che nel 1917 era entrato in guerra contro la Germania, alleata degli ottomani."}

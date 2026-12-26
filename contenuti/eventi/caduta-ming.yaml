@@ -100,6 +100,7 @@ collegati:
   - {id: zungari, nota: "La conquista Qing del secolo dopo."}
   - {id: qin, nota: "Le origini dell’impero."}
   - {id: gengis-khan, nota: "Un’altra conquista dalla steppa."}
+  - {id: cina-1911, nota: "La fine della dinastia, 268 anni dopo."}
 fonti:
   - {id: wang, tipo: primaria, citazione: "Wang Xiuchu, Diario di dieci giorni a Yangzhou, circa 1645", nota: "Sopravvissuto. Il testo circolò clandestino."}
   - {id: dorgon, tipo: primaria, citazione: "Dorgon, lettera a Shi Kefa, 1644"}

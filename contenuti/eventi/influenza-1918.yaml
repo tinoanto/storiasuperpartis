@@ -1,0 +1,110 @@
+id: influenza-1918
+titolo: "L’influenza del 1918"
+inizio: 1918
+fine: 1920
+dataTesto: "1918-1920"
+periodoLocale: "tutto il mondo"
+luoghi:
+  - {nome: "Camp Funston (Kansas)", lat: 39.09, lon: -96.72}
+  - {nome: "Bombay (Mumbai)", lat: 19.08, lon: 72.88}
+  - {nome: "Apia (Samoa)", lat: -13.83, lon: -171.77}
+  - {nome: "Brevig Mission (Alaska)", lat: 65.33, lon: -166.49}
+aree: [nord-america, europa, asia-meridionale, africa-subsahariana, oceania]
+temi: [epidemie, scienza, economia]
+inBreve: "Uccide in due anni più persone di quattro anni di guerra, e colpisce soprattutto giovani adulti. I governi in guerra censurano le notizie. La Spagna, neutrale, ne parla, e la malattia prende il suo nome. Il paese più colpito è l’India. Per decenni quasi nessuno ne scrive, tranne chi ha perso una madre."
+antefatti:
+  - {quando: "1914-1918", testo: "Milioni di soldati viaggiano ammassati su treni e navi. La fame indebolisce i civili.", fonti: [spinney], evento: grande-guerra}
+fatti:
+  - {testo: "Nel marzo 1918 il virus colpì l’accampamento di Camp Funston. La seconda ondata, da agosto, fu la più mortale.", fonti: [crosby, spinney]}
+  - {testo: "Circa un terzo della popolazione mondiale fu contagiato.", fonti: [taubenberger]}
+  - {testo: "Le stime dei morti vanno da 17 milioni a 50, e fino a 100.", fonti: [spreeuwenberg, johnson]}
+  - {testo: "In India morirono probabilmente tra 12 e 18 milioni di persone, durante una carestia. Il cibo e i medici erano stati in parte destinati alla guerra.", fonti: [commissario, johnson]}
+  - {testo: "Nelle Samoa occidentali, amministrate dalla Nuova Zelanda, una nave infetta non fu messa in quarantena. Morì oltre un quinto degli abitanti. Nelle vicine Samoa americane, chiuse, nessuno.", fonti: [samoa]}
+  - {testo: "Nel 2005 il virus fu ricostruito da corpi conservati nel ghiaccio dell’Alaska.", fonti: [taubenberger]}
+potere:
+  rapporto: "Tutti erano esposti. Non tutti avevano medici, cibo, un letto, un governo che dicesse la verità."
+  giustificazione: "Non creare panico, mantenere il morale."
+  riscontro: "Le autorità sapevano e tacquero. A Filadelfia una parata per i prestiti di guerra si tenne lo stesso. In pochi giorni gli ospedali erano pieni."
+  fonti: [filadelfia, crosby]
+bilancio:
+  vantaggio: "Quasi nessuno. Chi vendeva rimedi inutili."
+  danno: "I poveri, le donne incinte, i popoli colonizzati, le comunità indigene isolate."
+  prevale: "Il virus, che si attenuò e continua a circolare nei discendenti."
+  fonti: [commissario, samoa, johnson]
+prospettive:
+  - parte: "Malati e famiglie"
+    ruolo: vittima
+    sintesi: "Il Gange era gonfio di corpi."
+    racconto: "Il poeta indiano Nirala perse in poche settimane la moglie e quasi tutta la famiglia. In Alaska villaggi interi morirono. A Brevig Mission sopravvissero otto adulti su ottanta."
+    voce: diretta
+    motivi:
+      obiettivi: "Un dottore, un po’ di legna."
+      timori: "Svegliarsi soli."
+      convinzioni: "È una prova, o un castigo."
+    fonti: [nirala, spinney]
+  - parte: "Medici e infermiere"
+    ruolo: osservatore
+    sintesi: "Abbiamo visto morire tanti, e non sapevamo di che cosa."
+    racconto: "Molti cercavano un batterio sbagliato. Quello che servì di più furono aria, acqua e qualcuno accanto. In molte città le infermiere nere e le suore furono chiamate solo quando mancarono le altre."
+    voce: diretta
+    interessi: "Capire e assistere. Non avevano antibiotici né vaccini adatti."
+    fonti: [crosby]
+  - parte: "Governi in guerra"
+    ruolo: responsabile
+    sintesi: "Niente che possa allarmare."
+    racconto: "In Italia si vietò di suonare le campane a morto e ai giornali di pubblicare gli elenchi. Navi cariche di truppe partirono con i malati a bordo. Il presidente Wilson non ne parlò mai in pubblico."
+    voce: diretta
+    motivi:
+      obiettivi: "Vincere, non fermare le fabbriche."
+      timori: "Il disfattismo."
+      convinzioni: "La guerra viene prima."
+    fonti: [censura, crosby]
+  - parte: "Colonizzati"
+    ruolo: vittima
+    sintesi: "Il governo si prese i medici e ci lasciò la febbre."
+    racconto: "Un giornale legato a Gandhi scrisse che in un paese civile non si sarebbe lasciata morire tanta gente senza soccorsi. In Samoa il ricordo alimentò il movimento per l’indipendenza."
+    voce: diretta
+    motivi:
+      obiettivi: "Cure, poi autogoverno."
+      timori: "Essere contati solo dopo."
+      convinzioni: "Chi governa risponde dei vivi."
+    fonti: [younghindia, samoa]
+intreccio: "Il virus non aveva intenzioni. La guerra gli diede navi, trincee e silenzio. Le colonie gli diedero corpi già affamati. Dove si disse la verità e si chiusero i porti in tempo, morirono meno persone."
+vociMancanti: "I morti dell’Africa, che nessuno registrò: forse due milioni. La Persia, dove si aggiunse la fame. Gli orfani."
+valutazione:
+  consenso:
+    - {testo: "Fu una delle pandemie più mortali della storia.", fonti: [johnson, crosby, spreeuwenberg]}
+  contesi:
+    - {testo: "Quanti morirono. Johnson e Mueller proposero 50 milioni o più. Spreeuwenberg e colleghi, nel 2018, circa 17.", fonti: [johnson, spreeuwenberg]}
+    - {testo: "Da dove venne. Si discute di Kansas, campi militari in Francia, Cina del nord.", fonti: [crosby, spinney, taubenberger]}
+  miti:
+    - {mito: "Cominciò in Spagna.", realta: "In Spagna i giornali erano liberi di parlarne.", fonti: [censura, spinney]}
+    - {mito: "Fu l’aspirina, o una punizione, o un’arma tedesca.", realta: "Furono voci del tempo. Il virus è stato identificato.", fonti: [taubenberger]}
+certezza: {livello: medio, motivazione: "Il virus è noto con certezza. Origine e numero dei morti no."}
+conseguenze:
+  breve:
+    - {testo: "Molti paesi creano ministeri della sanità.", fonti: [spinney]}
+  lungo:
+    - {testo: "La Società delle Nazioni istituisce un ufficio per le epidemie, antenato dell’Organizzazione mondiale della sanità.", fonti: [spinney]}
+lettura:
+  testo:
+    - "In Samoa due isole vicine ebbero lo stesso virus alle porte. Un governatore chiuse il porto e l’altro no. È raro che la storia offra un confronto così pulito, e così crudele."
+    - "Ai caduti in guerra si fecero monumenti in ogni paese. Ai morti di febbre quasi nessuno, benché fossero di più. Non avevano sconfitto nessuno, e nessuno li aveva sconfitti."
+  fonti: [nirala, samoa, censura, spinney, johnson]
+collegati:
+  - {id: grande-guerra, nota: "Le navi e le trincee che la diffusero."}
+  - {id: peste-nera, nota: "L’altra grande pandemia."}
+  - {id: peste-giustiniano, nota: "La prima pandemia documentata."}
+  - {id: vaiolo, nota: "Una malattia che l’umanità ha sconfitto."}
+fonti:
+  - {id: nirala, tipo: primaria, citazione: "Suryakant Tripathi «Nirala», A Life Misspent (Kulli Bhat), 1939", nota: "Poeta indiano, testimone."}
+  - {id: commissario, tipo: primaria, citazione: "Commissario sanitario del governo dell’India, rapporto preliminare sull’influenza, 1919", nota: "Fonte coloniale."}
+  - {id: younghindia, tipo: primaria, citazione: "Young India, articoli, 1919"}
+  - {id: samoa, tipo: primaria, citazione: "Commissione d’inchiesta neozelandese sull’epidemia di Samoa, 1919", nota: "Riconobbe la negligenza."}
+  - {id: filadelfia, tipo: primaria, citazione: "Philadelphia Inquirer e Dipartimento della sanità di Filadelfia, settembre-ottobre 1918"}
+  - {id: censura, tipo: primaria, citazione: "Italia, circolari del ministero dell’Interno sulla stampa, ottobre 1918, in E. Tognotti, La «spagnola» in Italia, 2002"}
+  - {id: crosby, tipo: secondaria, citazione: "A. W. Crosby, America’s Forgotten Pandemic, 1976, ed. 2003"}
+  - {id: spinney, tipo: secondaria, citazione: "L. Spinney, Pale Rider, 2017"}
+  - {id: johnson, tipo: secondaria, citazione: "N. P. A. S. Johnson, J. Mueller, «Updating the Accounts», Bulletin of the History of Medicine 76, 2002"}
+  - {id: spreeuwenberg, tipo: secondaria, citazione: "P. Spreeuwenberg et al., «Reassessing the Global Mortality Burden of the 1918 Influenza Pandemic», American Journal of Epidemiology 187, 2018"}
+  - {id: taubenberger, tipo: secondaria, citazione: "J. K. Taubenberger, D. M. Morens, «1918 Influenza: the Mother of All Pandemics», Emerging Infectious Diseases 12, 2006"}

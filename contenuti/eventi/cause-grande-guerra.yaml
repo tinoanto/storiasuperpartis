@@ -1,0 +1,164 @@
+id: cause-grande-guerra
+titolo: "Le strade verso la prima guerra mondiale"
+inizio: 1890
+fine: 1914
+dataTesto: "1890-1914"
+periodoLocale: "Europa degli imperi"
+luoghi:
+  - {nome: "Sarajevo", lat: 43.86, lon: 18.41}
+  - {nome: "Berlino", lat: 52.52, lon: 13.4}
+  - {nome: "Londra", lat: 51.51, lon: -0.13}
+  - {nome: "San Pietroburgo", lat: 59.94, lon: 30.31}
+  - {nome: "Vienna", lat: 48.21, lon: 16.37}
+  - {nome: "Agadir", lat: 30.42, lon: -9.6}
+aree: [europa, vicino-oriente-nord-africa, africa-subsahariana]
+temi: [economia, colonialismo, guerre]
+inBreve: "A scuola si racconta un attentato a Sarajevo e una catena di alleanze. Ma perché due spari diventassero una guerra mondiale servivano altre cose. C’erano imperi che si dividevano il pianeta, industrie che vendevano cannoni a tutti, generali con gli orari dei treni già pronti, governi che temevano gli scioperi più dei nemici. Nessuno voleva quella guerra. Quasi tutti accettarono il rischio di farla."
+antefatti:
+  - {quando: "1871-1890", testo: "La Germania unita prende l’Alsazia-Lorena. Bismarck isola la Francia con una rete di alleanze. Il suo successore lascia cadere quella con la Russia.", fonti: [clark, mombauer], evento: unita-tedesca}
+  - {quando: "1884-1904", testo: "Le potenze si dividono Africa e Asia. Germania e Italia arrivano tardi e chiedono la loro parte.", fonti: [clark], evento: berlino-1884}
+fatti:
+  - {testo: "Nel 1894 la Francia si alleò con la Russia, prestandole miliardi per ferrovie utili anche a spostare soldati. Dal 1882 Germania, Austria e Italia formavano la Triplice.", fonti: [alleanza1894, clark]}
+  - {testo: "Dal 1898 la Germania costruì una grande flotta. Londra rispose, e si accordò con Parigi nel 1904 scambiando l’Egitto con il Marocco. Nel 1907 si accordò con la Russia sulla Persia.", fonti: [crowe, intesa1904]}
+  - {testo: "Le crisi del Marocco, nel 1905 e 1911, portarono Francia e Germania vicine alla guerra per una colonia.", fonti: [intesa1904, clark]}
+  - {testo: "La Germania ottenne la ferrovia per Baghdad. Nel 1914 lo Stato britannico comprò la maggioranza della compagnia petrolifera anglo-persiana. Quelle dispute erano state però composte con accordi, nel giugno 1914.", fonti: [petrolio, clark]}
+  - {testo: "Nel 1908 l’Austria annesse la Bosnia. Nel 1911 l’Italia attaccò la Libia, nel 1912-1913 gli Stati balcanici si divisero l’Europa ottomana.", fonti: [clark]}
+  - {testo: "Il 28 giugno 1914 Gavrilo Princip, serbo di Bosnia, uccise l’erede austriaco e la moglie. Capi dei servizi militari serbi avevano armato il gruppo.", fonti: [princip, clark]}
+  - {testo: "Il 5 luglio Berlino promise a Vienna appoggio pieno. Il 23 Vienna mandò un ultimatum pensato per essere rifiutato. Il 30 la Russia mobilitò. Il 4 agosto cinque grandi potenze erano in guerra.", fonti: [assegno, consiglio, ultimatum, mombauer]}
+potere:
+  rapporto: "Sei grandi potenze armate. Sotto di loro, popoli coloniali e nazioni senza Stato, che non decidevano."
+  giustificazione: "Per tutte: guerra difensiva, imposta dall’altro."
+  riscontro: "Ogni governo pubblicò raccolte di documenti tagliati per dimostrarlo. Tutti avevano piani d’attacco."
+  fonti: [assegno, consiglio, mombauer]
+bilancio:
+  vantaggio: "Le industrie di armamenti, come Krupp, Schneider, Vickers, Škoda. I governi in difficoltà, che per qualche mese ebbero il paese unito."
+  danno: "Chi avrebbe combattuto. I serbi e i belgi, invasi per primi. Le colonie, trascinate in una guerra altrui."
+  prevale: "Nessuno, nel 1914. Tutti pensavano di farcela entro Natale."
+  fonti: [liebknecht, clark, ferguson]
+prospettive:
+  - parte: "Austria-Ungheria"
+    ruolo: responsabile
+    sintesi: "Se dobbiamo perire, periamo con onore."
+    racconto: "Undici nazionalità in uno Stato. I capi vedevano nella Serbia la calamita che lo avrebbe smembrato. Conrad, capo di stato maggiore, aveva proposto la guerra venticinque volte in un anno. L’ungherese Tisza all’inizio era contrario."
+    voce: diretta
+    motivi:
+      obiettivi: "Eliminare la Serbia come potenza."
+      timori: "La fine dell’impero."
+      convinzioni: "Meglio una guerra ora che la decomposizione."
+    fonti: [consiglio, ultimatum]
+  - parte: "Germania"
+    ruolo: responsabile
+    sintesi: "Più aspettiamo, peggio è per noi."
+    racconto: "Moltke temeva la Russia, che nel 1917 avrebbe finito di riarmarsi. Il cancelliere parlò di un salto nel buio. L’industriale Stinnes diceva invece che tre anni di pace avrebbero dato alla Germania il primato economico senza combattere."
+    voce: diretta
+    motivi:
+      obiettivi: "Un posto al sole, rompere l’accerchiamento."
+      timori: "Essere schiacciata tra due fronti."
+      convinzioni: "Una potenza che si ferma decade."
+    fonti: [assegno, moltke]
+  - parte: "Russia e Francia"
+    ruolo: responsabile
+    sintesi: "Questa volta terremo duro."
+    racconto: "Lo zar aveva ceduto nel 1909 e non volle rifarlo. Pensava anche agli Stretti, da cui passava metà del suo commercio. Il presidente Poincaré, in visita a San Pietroburgo a luglio, confermò l’alleanza. La mobilitazione russa fu la prima generale."
+    voce: diretta
+    motivi:
+      obiettivi: "Serbi, Stretti, Alsazia, prestigio."
+      timori: "Restare soli davanti alla Germania."
+      convinzioni: "Cedere ora significa cedere sempre."
+    fonti: [alleanza1894, sazonov]
+  - parte: "Gran Bretagna"
+    ruolo: terzo
+    sintesi: "Le luci si spengono in tutta Europa."
+    racconto: "Il ministro Grey avvertì tardi e in modo poco chiaro. L’invasione del Belgio convinse un paese diviso. In un memorandum del 1907 Crowe aveva scritto che una Germania padrona del continente minacciava l’impero. Prima di agosto il governo pensava alla guerra civile in Irlanda."
+    voce: diretta
+    motivi:
+      obiettivi: "Nessun padrone in Europa, mari liberi per sé."
+      timori: "Flotta tedesca, e anche una Russia ostile verso l’India."
+      convinzioni: "L’equilibrio protegge l’impero."
+    fonti: [crowe, grey]
+  - parte: "Serbia e nazionalisti slavi"
+    ruolo: terzo
+    sintesi: "Sono un nazionalista jugoslavo, e non mi importa quale forma di Stato, purché liberi dall’Austria."
+    racconto: "Princip aveva diciannove anni, era figlio di contadini poveri e malato di tubercolosi. Il governo serbo sapeva qualcosa e avvisò Vienna in modo vago. Accettò quasi tutto l’ultimatum."
+    voce: diretta
+    motivi:
+      obiettivi: "Unire gli slavi del sud."
+      timori: "Un’occupazione austriaca."
+      convinzioni: "Uccidere un tiranno libera un popolo."
+    fonti: [princip, ultimatum]
+  - parte: "Italia"
+    ruolo: terzo
+    sintesi: "L’Italia non è informata, dunque non è obbligata."
+    racconto: "La Triplice era difensiva, e Vienna non aveva consultato Roma. L’Italia restò neutrale e trattò con entrambi. Firmò nel 1915, in segreto, con chi prometteva di più: Trento, Trieste, Istria, Dalmazia."
+    voce: diretta
+    motivi:
+      obiettivi: "Le terre austriache, un ruolo da grande potenza."
+      timori: "Le flotte inglese e francese."
+      convinzioni: "Il sacro egoismo."
+    fonti: [londra1915]
+  - parte: "Socialisti e pacifisti"
+    ruolo: sconfitto
+    sintesi: "Il capitalismo porta in sé la guerra come la nuvola porta l’uragano."
+    racconto: "Lo disse Jean Jaurès, ucciso da un nazionalista il 31 luglio 1914. Rosa Luxemburg era stata condannata per aver invitato gli operai a non sparare. In agosto quasi tutti i partiti socialisti votarono i crediti di guerra."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno sciopero internazionale contro la guerra."
+      timori: "Che la patria contasse più della classe."
+      convinzioni: "I popoli non hanno niente da dividersi."
+    fonti: [jaures, liebknecht]
+intreccio: "Ogni potenza si sentiva debole e voleva sembrare forte. Le alleanze, nate per scoraggiare, resero ogni crisi una questione di tutti. Gli imperi abituarono a pensare che il mondo si dividesse. I piani militari richiedevano di partire per primi. In luglio nessuno disse apertamente all’altro ciò che avrebbe fatto."
+vociMancanti: "I sudditi delle colonie, a cui nessuno annunciò che erano in guerra. Le donne del congresso per la pace dell’Aia, nel 1915, ricevute con cortesia dai ministri. Le folle entusiaste delle fotografie, che erano una parte. Nelle campagne si pianse."
+valutazione:
+  consenso:
+    - {testo: "La guerra non ebbe una causa sola. Furono decisivi le scelte di pochi uomini nel luglio 1914, dentro rivalità costruite in decenni.", fonti: [mombauer, clark]}
+    - {testo: "Austria-Ungheria e Germania accettarono coscientemente il rischio di una guerra europea. Su quanto fosse voluto, gli storici si dividono.", fonti: [mombauer, fischer]}
+  contesi:
+    - {testo: "Di chi fu la responsabilità maggiore. Fritz Fischer indicò un progetto tedesco di dominio. Christopher Clark parla di sonnambuli in tutte le capitali. Sean McMeekin insiste sulla Russia. Altri difendono la tesi di Fischer.", fonti: [fischer, clark, mcmeekin, mombauer]}
+    - {testo: "Quanto contò l’economia. Lenin e Hobson vi videro la radice. Ferguson ricorda che banchieri e mercanti di Londra e Berlino erano per lo più contrari alla guerra.", fonti: [lenin, ferguson]}
+    - {testo: "Quanto contarono le colonie. Le principali dispute erano state composte. L’abitudine alla rivalità no.", fonti: [clark, mombauer]}
+  miti:
+    - {mito: "La guerra scoppiò per l’attentato di Sarajevo.", realta: "Fu l’occasione. Altre crisi simili, nel 1908, 1911 e 1912, non erano arrivate alla guerra. Nel 1914 si scelse di non fermarsi.", fonti: [clark, mombauer]}
+    - {mito: "Fu colpa solo della Germania.", realta: "Lo disse chi vinse, per fondare le riparazioni. La Germania ebbe una parte enorme, non l’unica.", fonti: [versailles231, mombauer]}
+    - {mito: "Fu un incidente che nessuno poteva fermare.", realta: "Proposte di mediazione arrivarono fino al 30 luglio. Furono scartate da persone precise.", fonti: [assegno, grey, mombauer]}
+    - {mito: "Entrarono in guerra per difendere i piccoli popoli.", realta: "Belgio e Serbia furono davvero aggrediti. Gli stessi difensori occupavano Egitto, Marocco, Polonia e Congo.", fonti: [intesa1904, clark]}
+certezza: {livello: alto, motivazione: "Gli archivi di tutte le potenze sono aperti e i documenti pubblicati. Il giudizio sul peso delle cause resta discusso da oltre un secolo."}
+conseguenze:
+  breve:
+    - {testo: "L’Austria attacca la Serbia, la Germania il Belgio e la Francia.", fonti: [mombauer]}
+  lungo:
+    - {testo: "Trattati segreti prometteranno terre a chi entra in guerra, dagli Stretti alla Palestina.", fonti: [londra1915]}
+    - {testo: "La disputa sulla colpa, nel 1919, avvelena la pace.", fonti: [versailles231]}
+lettura:
+  testo:
+    - "Ogni governo raccontò di essere stato costretto. Messi insieme, i loro verbali segreti dicono altro: si discuteva se quello fosse il momento buono. È la distanza tra i discorsi e i verbali il posto dove si trova la causa."
+    - "Votava una minoranza, decidevano in pochissimi, e chi sarebbe morto non fu informato. Jaurès aveva spiegato tutto in pubblico, con parole semplici. Gli spararono mentre cenava, e l’assassino fu assolto nel 1919."
+  fonti: [assegno, consiglio, jaures, clark, mombauer]
+collegati:
+  - {id: unita-tedesca, nota: "L’Alsazia-Lorena e la nascita della nuova potenza."}
+  - {id: berlino-1884, nota: "La gara coloniale tra le potenze."}
+  - {id: unita-italia, nota: "Il paese che cercava le terre ancora austriache."}
+  - {id: boxer, nota: "Le stesse potenze alleate in Cina, quattordici anni prima."}
+  - {id: libia-balcani, nota: "Le guerre locali che prepararono quella mondiale."}
+  - {id: grande-guerra, nota: "Che cosa accadde dopo il 4 agosto."}
+fonti:
+  - {id: alleanza1894, tipo: primaria, citazione: "Convenzione militare franco-russa, 1892-1894"}
+  - {id: intesa1904, tipo: primaria, citazione: "Accordi anglo-francesi, 8 aprile 1904, con articoli segreti sul Marocco, e trattato franco-tedesco, 4 novembre 1911"}
+  - {id: crowe, tipo: primaria, citazione: "Eyre Crowe, memorandum sulle relazioni con Francia e Germania, 1 gennaio 1907"}
+  - {id: petrolio, tipo: primaria, citazione: "Accordo anglo-tedesco sulla ferrovia di Baghdad, 15 giugno 1914, e Anglo-Persian Oil Company (Acquisition of Capital) Act, 1914"}
+  - {id: assegno, tipo: primaria, citazione: "Documenti tedeschi sullo scoppio della guerra, luglio 1914, tra cui il telegramma di Bethmann Hollweg del 6 luglio, editi da K. Kautsky, 1919"}
+  - {id: moltke, tipo: primaria, citazione: "Helmuth von Moltke, colloqui con G. von Jagow, maggio 1914, e memorie"}
+  - {id: consiglio, tipo: primaria, citazione: "Verbali del Consiglio dei ministri austro-ungarico, 7 e 19 luglio 1914"}
+  - {id: ultimatum, tipo: primaria, citazione: "Ultimatum austriaco alla Serbia, 23 luglio 1914, e risposta serba, 25 luglio"}
+  - {id: princip, tipo: primaria, citazione: "Atti del processo di Sarajevo, ottobre 1914", nota: "Parole degli attentatori."}
+  - {id: sazonov, tipo: primaria, citazione: "Diario del ministero degli Esteri russo, luglio 1914, e M. Paléologue, La Russie des tsars, 1921"}
+  - {id: grey, tipo: primaria, citazione: "Edward Grey, discorso ai Comuni, 3 agosto 1914, e Twenty-Five Years, 1925"}
+  - {id: londra1915, tipo: primaria, citazione: "Patto di Londra tra Italia e Intesa, 26 aprile 1915", nota: "Reso pubblico dai bolscevichi nel 1917."}
+  - {id: jaures, tipo: primaria, citazione: "Jean Jaurès, discorsi, 7 marzo 1895 e 25 luglio 1914"}
+  - {id: liebknecht, tipo: primaria, citazione: "Karl Liebknecht, discorso al Reichstag sugli affari di Krupp, 18 aprile 1913"}
+  - {id: versailles231, tipo: primaria, citazione: "Trattato di Versailles, articolo 231, 28 giugno 1919"}
+  - {id: lenin, tipo: secondaria, citazione: "V. I. Lenin, L’imperialismo, fase suprema del capitalismo, 1917", nota: "Analisi politica di parte."}
+  - {id: fischer, tipo: secondaria, citazione: "F. Fischer, Griff nach der Weltmacht, 1961", nota: "Storico tedesco che accusò il proprio paese."}
+  - {id: ferguson, tipo: secondaria, citazione: "N. Ferguson, The Pity of War, 1998"}
+  - {id: clark, tipo: secondaria, citazione: "C. Clark, The Sleepwalkers, 2012"}
+  - {id: mcmeekin, tipo: secondaria, citazione: "S. McMeekin, The Russian Origins of the First World War, 2011"}
+  - {id: mombauer, tipo: secondaria, citazione: "A. Mombauer, «Guilt or Responsibility? The Hundred-Year Debate on the Origins of World War I», Central European History 48, 2015"}

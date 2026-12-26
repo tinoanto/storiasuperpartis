@@ -104,6 +104,7 @@ collegati:
   - {id: samurai, nota: "I guerrieri di cui Hideyoshi aveva ereditato il mondo."}
   - {id: banda, nota: "Mercenari giapponesi al servizio degli olandesi, pochi anni dopo."}
   - {id: hiroshima, nota: "L’altra grande guerra d’espansione giapponese e la sua fine."}
+  - {id: corea-giappone, nota: "La seconda invasione giapponese."}
 fonti:
   - {id: ryu, tipo: primaria, citazione: "Ryu Seong-ryong, Jingbirok (Libro delle correzioni), circa 1604", nota: "Ministro coreano, riconosce i propri errori."}
   - {id: yi, tipo: primaria, citazione: "Yi Sun-sin, Nanjung ilgi (Diario di guerra), 1592-1598"}
