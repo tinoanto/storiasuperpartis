@@ -103,6 +103,8 @@ collegati:
   - {id: moghul, nota: "Il terzo grande impero musulmano dell’epoca."}
   - {id: armeni, nota: "Gli armeni tre secoli dopo, nell’impero ottomano."}
   - {id: assiri, nota: "Un’altra politica di deportazioni nella stessa regione."}
+  - {id: iran-1979, nota: "Lo Stato sciita diventa repubblica."}
+  - {id: iran-iraq, nota: "Il vecchio confine torna un fronte."}
 fonti:
   - {id: khvandamir, tipo: primaria, citazione: "Khvandamir, Habib al-siyar, 1524", nota: "Cronaca persiana contemporanea."}
   - {id: ismail, tipo: primaria, citazione: "Ismail I (Khatai), Divan, inizio XVI secolo"}

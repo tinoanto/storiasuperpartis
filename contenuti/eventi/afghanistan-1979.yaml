@@ -1,0 +1,136 @@
+id: afghanistan-1979
+titolo: "L’invasione sovietica dell’Afghanistan"
+inizio: 1978
+fine: 1992
+dataTesto: "1979-1989"
+periodoLocale: "Afghanistan"
+luoghi:
+  - {nome: "Kabul", lat: 34.53, lon: 69.17}
+  - {nome: "Herat", lat: 34.35, lon: 62.2}
+  - {nome: "Valle del Panjshir", lat: 35.31, lon: 69.52}
+  - {nome: "Peshawar", lat: 34.01, lon: 71.58}
+aree: [asia-centrale, asia-meridionale]
+temi: [guerre, religioni, migrazioni]
+inBreve: "L’Unione Sovietica entra a Kabul per salvare un governo comunista, e per prima cosa ne uccide il presidente. Resta nove anni. I suoi elicotteri svuotano le campagne, metà degli afghani perde la casa. Gli Stati Uniti e l’Arabia Saudita armano i combattenti più estremisti senza guardare troppo. Quando i russi partono tutti si dimenticano dell’Afghanistan. Gli afghani continuano a morire."
+antefatti:
+  - {quando: "1839-1919", testo: "L’Afghanistan resiste a tre guerre britanniche, resta fra due imperi e un confine divide i pashtun.", fonti: [barfield], evento: rivolta-1857}
+  - {quando: "1978-1979", testo: "Militari comunisti prendono il potere, impongono riforme e fucilano migliaia di oppositori. A Herat una rivolta è bombardata con migliaia di morti.", fonti: [giustizia, barfield]}
+fatti:
+  - {testo: "Nel luglio 1979, prima dell’invasione, gli Stati Uniti cominciarono a finanziare i ribelli.", fonti: [gates]}
+  - {testo: "Il 27 dicembre 1979 commando sovietici uccisero il presidente Hafizullah Amin e insediarono Babrak Karmal.", fonti: [politburo79]}
+  - {testo: "Morirono da 800.000 a oltre un milione e mezzo di afghani. Circa cinque milioni fuggirono in Pakistan e Iran.", fonti: [khalidi, barfield]}
+  - {testo: "A Padkhwab-e Shana, nel 1982, soldati sovietici bruciarono vive 105 persone in una galleria.", fonti: [ermacora]}
+  - {testo: "Gli Stati Uniti spesero circa 3 miliardi di dollari in armi, l’Arabia Saudita altrettanto. Il Pakistan scelse a chi darle.", fonti: [coll]}
+  - {testo: "L’ultimo reparto sovietico uscì il 15 febbraio 1989. I morti ufficiali furono circa 15.000.", fonti: [krivosheev2]}
+potere:
+  rapporto: "Una superpotenza contro contadini armati prima di vecchi fucili, poi di missili americani."
+  giustificazione: "Aiuto internazionalista a un governo amico."
+  riscontro: "Chi aveva chiesto truppe fu ucciso dalle truppe. I verbali di Mosca mostrano che i capi sapevano di essere impopolari."
+  fonti: [politburo79, ermacora, coll]
+bilancio:
+  vantaggio: "I servizi pakistani, i capi della guerriglia più radicali, i trafficanti."
+  danno: "I contadini afghani."
+  prevale: "I mujaheddin, che si combatterono tra loro e distrussero Kabul."
+  fonti: [coll, giustizia, barfield]
+prospettive:
+  - parte: "Mujaheddin"
+    ruolo: vincitore
+    sintesi: "Non per l’America e non per l’Arabia. Per la casa e per Dio."
+    racconto: "Ahmad Shah Massoud tenne il Panjshir contro nove offensive. Gulbuddin Hekmatyar, preferito dal Pakistan, uccise molti rivali."
+    voce: diretta
+    motivi:
+      obiettivi: "Cacciare gli stranieri."
+      timori: "L’elicottero, il traditore."
+      convinzioni: "Nessun impero è rimasto qui."
+    fonti: [massoud, coll]
+  - parte: "Governo comunista afghano"
+    ruolo: sconfitto
+    sintesi: "Volevamo scuole per le figlie dei contadini, e mandammo i soldati a portarle."
+    racconto: "A Kabul le donne insegnavano e lavoravano. Nelle prigioni di Pul-e-Charkhi si torturava."
+    voce: diretta
+    motivi:
+      obiettivi: "Modernizzare in pochi anni."
+      timori: "I mullah, i compagni dell’altra fazione."
+      convinzioni: "Il popolo capirà dopo."
+    fonti: [giustizia, barfield]
+  - parte: "Dirigenti sovietici"
+    ruolo: responsabile
+    sintesi: "Se perdiamo l’Afghanistan, è un duro colpo."
+    racconto: "In marzo il Politburo aveva detto no all’intervento. A dicembre pochi uomini decisero il contrario, temendo che Amin passasse agli americani."
+    voce: diretta
+    motivi:
+      obiettivi: "Un vicino fedele."
+      timori: "L’islam nelle proprie repubbliche."
+      convinzioni: "Sarà questione di settimane."
+    fonti: [politburo79]
+  - parte: "Soldati sovietici"
+    ruolo: terzo
+    sintesi: "Ci dissero di piantare alberi. Io ho raccolto i pezzi di un amico."
+    racconto: "Svetlana Aleksievič raccolse le voci di reduci e madri. Le bare di zinco arrivavano sigillate con l’ordine di tacere."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "La mina, i compagni anziani che picchiano."
+      convinzioni: "Siamo eroi, poi assassini, poi niente."
+    fonti: [aleksievic]
+  - parte: "Civili e profughi"
+    ruolo: vittima
+    sintesi: "Il pane era in forno quando arrivarono gli elicotteri."
+    racconto: "I campi di Peshawar diventarono città. I bambini vi studiarono in scuole pagate dai sauditi, su libri americani che contavano con i proiettili."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare al frutteto."
+      timori: "La mina a forma di farfalla."
+      convinzioni: "Nessuno ci ha chiesto chi volevamo."
+    fonti: [profughiaf, coll]
+  - parte: "Stati Uniti, Pakistan, Arabia Saudita"
+    ruolo: terzo
+    sintesi: "Abbiamo l’occasione di dare all’Unione Sovietica il suo Vietnam."
+    racconto: "Il consigliere Brzezinski raccontò poi di averlo scritto a Carter. Alla domanda sui rimpianti rispose di no."
+    voce: diretta
+    motivi:
+      obiettivi: "Logorare Mosca. Per Islamabad, un governo amico contro l’India."
+      timori: "I sovietici verso il Golfo."
+      convinzioni: "Che importa di qualche islamista esaltato?"
+    fonti: [gates, brzezinski]
+intreccio: "Un piccolo partito volle cambiare tutto dall’alto. Mosca ereditò il suo disastro e lo ingrandì. Washington vide una rivincita, il Pakistan un’occasione. Tra tutti i calcoli, quello su che cosa sarebbe venuto dopo mancava."
+vociMancanti: "I hazara, colpiti da tutti. Le donne delle campagne, che né i comunisti né i guerriglieri ascoltarono. I tagiki e uzbeki sovietici mandati a combattere gente della loro lingua."
+valutazione:
+  consenso:
+    - {testo: "L’invasione violò la sovranità afghana. La condannarono 104 Stati all’ONU.", fonti: [onu80, politburo79]}
+    - {testo: "I sovietici e i loro alleati colpirono i civili in modo sistematico.", fonti: [ermacora, giustizia]}
+  contesi:
+    - {testo: "Se gli Stati Uniti volessero attirare i sovietici nella trappola. Brzezinski lo lasciò intendere, i documenti mostrano un aiuto iniziale piccolo.", fonti: [gates, brzezinski, coll]}
+    - {testo: "Quanti afghani morirono.", fonti: [khalidi, barfield]}
+  miti:
+    - {mito: "Gli Stati Uniti crearono Al Qaida.", realta: "Finanziarono la guerra e i gruppi afghani. I volontari arabi avevano soprattutto fondi propri e sauditi. L’ambiente fu lo stesso.", fonti: [coll]}
+certezza: {livello: alto, motivazione: "I verbali sovietici e molte carte americane sono pubblici."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1992 i mujaheddin prendono Kabul e la bombardano. Muoiono decine di migliaia di abitanti.", fonti: [giustizia]}
+  lungo:
+    - {testo: "Dal caos nascono i talebani, che prendono Kabul nel 1996.", fonti: [coll, barfield]}
+    - {testo: "Il costo e il discredito della guerra contribuiscono alla crisi sovietica.", fonti: [politburo79, aleksievic]}
+lettura:
+  testo:
+    - "Un ufficiale russo e uno americano hanno combattuto nelle stesse valli a vent’anni di distanza, contro uomini di uno stesso villaggio. Entrambi hanno detto che la popolazione non era riconoscente. Avrebbero potuto leggersi a vicenda."
+    - "I comunisti di Kabul volevano davvero che le ragazze andassero a scuola. La causa giusta arrivò con un elicottero, e per molti restò legata all’elicottero. Le ragazze afghane pagano ancora quel legame, che non avevano scelto."
+  fonti: [massoud, politburo79, aleksievic, ermacora, coll]
+collegati:
+  - {id: guerra-fredda, nota: "Lo scontro che la trasformò."}
+  - {id: vietnam, nota: "Il paragone voluto a Washington."}
+  - {id: iran-1979, nota: "La rivoluzione nel paese vicino, lo stesso anno."}
+fonti:
+  - {id: politburo79, tipo: primaria, citazione: "Verbali del Politburo sovietico sull’Afghanistan, 17-18 marzo e 12 dicembre 1979"}
+  - {id: gates, tipo: primaria, citazione: "Robert Gates, From the Shadows, 1996, e direttiva di J. Carter, 3 luglio 1979"}
+  - {id: brzezinski, tipo: primaria, citazione: "Zbigniew Brzezinski, intervista a Le Nouvel Observateur, 15 gennaio 1998", nota: "Ne contestò poi la traduzione."}
+  - {id: massoud, tipo: primaria, citazione: "Ahmad Shah Massoud, interviste e lettere, 1981-2001"}
+  - {id: aleksievic, tipo: primaria, citazione: "Svetlana Aleksievič, Ragazzi di zinco, 1989", nota: "Voci di soldati e madri."}
+  - {id: profughiaf, tipo: primaria, citazione: "Testimonianze di profughi afghani, raccolte da J. Laber e B. Rubin, A Nation Is Dying, 1988"}
+  - {id: ermacora, tipo: primaria, citazione: "Felix Ermacora, relatore speciale ONU, rapporti sull’Afghanistan, 1985-1989"}
+  - {id: onu80, tipo: primaria, citazione: "Assemblea generale ONU, risoluzione ES-6/2, 14 gennaio 1980"}
+  - {id: giustizia, tipo: secondaria, citazione: "Afghanistan Justice Project, Casting Shadows, 2005"}
+  - {id: khalidi, tipo: secondaria, citazione: "N. A. Khalidi, «Afghanistan: Demographic Consequences of War», Central Asian Survey 10, 1991"}
+  - {id: krivosheev2, tipo: secondaria, citazione: "G. F. Krivosheev, Soviet Casualties and Combat Losses, 1997"}
+  - {id: coll, tipo: secondaria, citazione: "S. Coll, Ghost Wars, 2004"}
+  - {id: barfield, tipo: secondaria, citazione: "T. Barfield, Afghanistan: A Cultural and Political History, 2010"}

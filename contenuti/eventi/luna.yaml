@@ -1,0 +1,121 @@
+id: luna
+titolo: "La Luna"
+inizio: 1957
+fine: 1972
+dataTesto: "1969, corsa allo spazio 1957-1972"
+periodoLocale: "Stati Uniti, Unione Sovietica"
+luoghi:
+  - {nome: "Cape Canaveral", lat: 28.52, lon: -80.68}
+  - {nome: "Baikonur", lat: 45.92, lon: 63.34}
+  - {nome: "Peenemünde e Mittelbau-Dora", lat: 51.54, lon: 10.75}
+  - {nome: "Houston", lat: 29.56, lon: -95.09}
+aree: [nord-america, asia-centrale, europa]
+temi: [scienza, guerre, economia]
+inBreve: "Due uomini camminano sulla Luna e mezzo miliardo di persone li guarda. Ci sono arrivati con il lavoro di quattrocentomila tecnici e con un razzo progettato da un ex ufficiale delle SS. L’Unione Sovietica, prima in quasi tutto, ha perso l’ultima tappa. Un poeta nero ad Harlem chiede chi paga la visita del dottore a sua sorella. Hanno ragione sia lui sia chi piangeva di gioia."
+antefatti:
+  - {quando: "1942-1945", testo: "La Germania costruisce i missili V2 con il lavoro di prigionieri. A Mittelbau-Dora ne muoiono circa 20.000.", fonti: [neufeld, dora], evento: seconda-guerra}
+  - {quando: "1945-1957", testo: "Americani e sovietici si dividono scienziati e missili tedeschi. Lo stesso razzo può portare una bomba o un satellite.", fonti: [siddiqi, neufeld], evento: guerra-fredda}
+fatti:
+  - {testo: "Il 4 ottobre 1957 l’Unione Sovietica lanciò il primo satellite, lo Sputnik.", fonti: [siddiqi]}
+  - {testo: "Il 12 aprile 1961 Jurij Gagarin fu il primo uomo nello spazio. Nel 1963 Valentina Tereškova fu la prima donna.", fonti: [gagarin, siddiqi]}
+  - {testo: "Nel 1967 morirono tre astronauti in un incendio a terra e il cosmonauta Komarov al rientro.", fonti: [logsdon, siddiqi]}
+  - {testo: "Il 20 luglio 1969 Neil Armstrong e Buzz Aldrin scesero sulla Luna, mentre Michael Collins restava in orbita.", fonti: [apollo]}
+  - {testo: "Fino al 1972 vi camminarono dodici uomini, tutti americani e bianchi.", fonti: [apollo, shetterly]}
+potere:
+  rapporto: "Due superpotenze in gara, e un pianeta di spettatori."
+  giustificazione: "Venire in pace per tutta l’umanità."
+  riscontro: "In privato Kennedy disse che dello spazio non gli importava molto, contava battere i russi."
+  fonti: [kennedytapes, logsdon]
+bilancio:
+  vantaggio: "Gli Stati Uniti in prestigio, l’elettronica, la scienza della Terra e della Luna."
+  danno: "I prigionieri di Dora, morti per i primi razzi. I contadini spostati per le basi."
+  prevale: "Gli Stati Uniti nella gara, la conoscenza per tutti."
+  fonti: [logsdon, dora, apollo]
+prospettive:
+  - parte: "Astronauti e tecnici americani"
+    ruolo: vincitore
+    sintesi: "Un piccolo passo per un uomo, un balzo gigantesco per l’umanità."
+    racconto: "Margaret Hamilton guidò il programma del computer di bordo. Katherine Johnson, matematica nera, calcolò le traiettorie. Collins, solo dietro la Luna, scrisse di sentirsi parte di tutto."
+    voce: diretta
+    motivi:
+      obiettivi: "Andare e tornare vivi."
+      timori: "Il motore che non si riaccende."
+      convinzioni: "Se ognuno fa la sua parte funziona."
+    fonti: [apollo, shetterly]
+  - parte: "Cosmonauti e progettisti sovietici"
+    ruolo: sconfitto
+    sintesi: "Vedo la Terra, è bellissima."
+    racconto: "Sergej Korolëv, sopravvissuto al Gulag, fu il padre del programma. Il suo nome restò segreto fino alla morte, nel 1966. Il razzo lunare sovietico esplose quattro volte, e il governo negò di avere partecipato alla gara."
+    voce: diretta
+    motivi:
+      obiettivi: "Esplorare, dimostrare la forza del socialismo."
+      timori: "L’incidente da nascondere."
+      convinzioni: "Siamo arrivati primi quasi in tutto."
+    fonti: [gagarin, siddiqi]
+  - parte: "Governi"
+    ruolo: protagonista
+    sintesi: "Se arriviamo secondi, tanto vale non farlo."
+    racconto: "Kennedy lo disse in sostanza al capo della NASA nel 1962. Mosca chiedeva primati per gli anniversari."
+    voce: diretta
+    motivi:
+      obiettivi: "Prestigio, missili."
+      timori: "L’umiliazione."
+      convinzioni: "Il mondo sceglierà chi vince."
+    fonti: [kennedytapes]
+  - parte: "Critici"
+    ruolo: osservatore
+    sintesi: "Un topo ha morso mia sorella Nell, e i bianchi sono sulla Luna."
+    racconto: "Gil Scott-Heron ne fece una canzone. Il pastore Ralph Abernathy portò famiglie povere con dei muli davanti alla base di lancio, e pregò anche per gli astronauti."
+    voce: diretta
+    interessi: "Case, medici, scuole."
+    fonti: [whitey, abernathy]
+  - parte: "Superstiti di Dora"
+    ruolo: vittima
+    sintesi: "Quel razzo passò prima sopra i nostri morti."
+    racconto: "Il francese Jean Michel raccontò le gallerie dove si dormiva accanto agli scavi. Wernher von Braun, che le aveva visitate, disse poi di non avere potuto fare nulla."
+    voce: diretta
+    motivi:
+      obiettivi: "Che si dicesse anche questo."
+      timori: "L’eroe sulle copertine."
+      convinzioni: "Lui sapeva."
+    fonti: [dora, neufeld]
+intreccio: "La paura delle bombe pagò un sogno antico. Senza la gara il viaggio non si sarebbe fatto allora. Senza il sogno, sarebbe rimasto un programma di missili. Chi restava fuori vide insieme la meraviglia e il conto."
+vociMancanti: "Le tredici aviatrici che superarono i test nel 1961 e furono scartate. I navajo e i nevadani esposti agli esperimenti nucleari di quegli anni. I tecnici sovietici morti nell’esplosione del 1960, tenuta segreta."
+valutazione:
+  consenso:
+    - {testo: "L’uomo camminò sulla Luna sei volte. Rocce, riflettori laser e tracciati seguiti anche dai sovietici lo provano.", fonti: [apollo, siddiqi]}
+  contesi:
+    - {testo: "Quanto sapesse e volesse von Braun del lavoro forzato. Neufeld mostra che ne era a conoscenza e vi collaborò.", fonti: [neufeld, dora]}
+    - {testo: "Se il denaro speso fosse giustificato. Costò circa il 4 per cento del bilancio federale nell’anno di punta.", fonti: [logsdon, abernathy]}
+  miti:
+    - {mito: "Lo sbarco fu girato in uno studio.", realta: "Lo smentiscono i campioni studiati in molti paesi, i sensori ancora attivi e le foto recenti dei luoghi.", fonti: [apollo]}
+    - {mito: "Tutti gli americani lo volevano.", realta: "Per gran parte degli anni 1960 i sondaggi mostravano una maggioranza contraria alla spesa.", fonti: [logsdon]}
+certezza: {livello: alto, motivazione: "Pochi eventi sono così documentati."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1967 un trattato vieta di appropriarsi della Luna e di mettervi armi nucleari.", fonti: [trattato67]}
+  lungo:
+    - {testo: "La foto della Terra che sorge aiuta la nascita del movimento ecologista.", fonti: [apollo]}
+    - {testo: "Satelliti, meteorologia e telecomunicazioni entrano nella vita quotidiana. Nuove gare coinvolgono Cina e India.", fonti: [siddiqi, logsdon]}
+lettura:
+  testo:
+    - "Lo stesso oggetto ha tre storie. Cadde sulle case di Londra, uccise chi lo costruiva in galleria e portò due uomini su un altro mondo. Un superstite di Dora aveva il diritto di non applaudire."
+    - "La predicazione di Abernathy davanti al razzo durò pochi minuti. Disse che in cima alla torre c’era una delle nostre conquiste più nobili, e chiese al governo di trattare la fame con la stessa serietà. Il capo della NASA lo ascoltò sotto la pioggia, con l’ombrello."
+  fonti: [apollo, gagarin, whitey, dora, logsdon]
+collegati:
+  - {id: seconda-guerra, nota: "I missili tedeschi."}
+  - {id: guerra-fredda, nota: "La gara tra i due blocchi."}
+  - {id: galileo, nota: "Il primo sguardo ravvicinato alla Luna."}
+  - {id: diritti-civili, nota: "Le proteste di quegli anni."}
+fonti:
+  - {id: apollo, tipo: primaria, citazione: "NASA, registrazioni e diari di bordo delle missioni Apollo, 1968-1972, e M. Collins, Carrying the Fire, 1974"}
+  - {id: gagarin, tipo: primaria, citazione: "Jurij Gagarin, registrazioni del volo e rapporto, 12-13 aprile 1961"}
+  - {id: kennedytapes, tipo: primaria, citazione: "Registrazione della riunione tra John F. Kennedy e James Webb, 21 novembre 1962"}
+  - {id: whitey, tipo: primaria, citazione: "Gil Scott-Heron, «Whitey on the Moon», 1970"}
+  - {id: abernathy, tipo: primaria, citazione: "Ralph Abernathy e Thomas Paine, incontro a Cape Kennedy, 15 luglio 1969, resoconti"}
+  - {id: dora, tipo: primaria, citazione: "Jean Michel, Dora, 1975, e atti del processo di Dachau per Dora, 1947"}
+  - {id: trattato67, tipo: primaria, citazione: "Trattato sullo spazio extra-atmosferico, 27 gennaio 1967"}
+  - {id: siddiqi, tipo: secondaria, citazione: "A. A. Siddiqi, Challenge to Apollo, 2000"}
+  - {id: neufeld, tipo: secondaria, citazione: "M. J. Neufeld, Von Braun: Dreamer of Space, Engineer of War, 2007"}
+  - {id: logsdon, tipo: secondaria, citazione: "J. M. Logsdon, John F. Kennedy and the Race to the Moon, 2010"}
+  - {id: shetterly, tipo: secondaria, citazione: "M. L. Shetterly, Hidden Figures, 2016"}

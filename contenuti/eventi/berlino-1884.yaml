@@ -101,6 +101,7 @@ collegati:
   - {id: cause-grande-guerra, nota: "Le rivalità coloniali e la guerra."}
   - {id: mau-mau, nota: "Una colonia nata da quella spartizione."}
   - {id: indipendenze-africane, nota: "La fine degli imperi in Africa."}
+  - {id: sahara-occidentale, nota: "Un confine ancora aperto."}
 fonti:
   - {id: attogenerale, tipo: primaria, citazione: "Atto generale della conferenza di Berlino, 26 febbraio 1885"}
   - {id: bismarck, tipo: primaria, citazione: "Otto von Bismarck, colloquio con Eugen Wolf, 5 dicembre 1888"}

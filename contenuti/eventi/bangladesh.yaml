@@ -1,0 +1,127 @@
+id: bangladesh
+titolo: "La nascita del Bangladesh e i suoi massacri"
+inizio: 1970
+fine: 1972
+dataTesto: "1971"
+periodoLocale: "Pakistan orientale, poi Bangladesh"
+luoghi:
+  - {nome: "Dacca", lat: 23.81, lon: 90.41}
+  - {nome: "Chuknagar", lat: 22.84, lon: 89.3}
+  - {nome: "Calcutta", lat: 22.57, lon: 88.36}
+  - {nome: "Khulna", lat: 22.85, lon: 89.54}
+aree: [asia-meridionale]
+temi: [guerre, diritti, migrazioni]
+inBreve: "Il Pakistan è diviso in due pezzi lontani millesettecento chilometri. Il pezzo povero vince le elezioni, e l’esercito dell’altro risponde sparando all’università. In nove mesi muoiono centinaia di migliaia di persone, dieci milioni fuggono in India. Molte donne sono violentate per disprezzo di un popolo. Gli Stati Uniti sanno e tacciono. Dopo la vittoria anche i bengalesi hanno i loro massacri da raccontare."
+antefatti:
+  - {quando: "1947", testo: "La spartizione dell’India crea uno Stato musulmano in due parti. Il bengalese, lingua della maggioranza, è escluso. Nel 1952 studenti sono uccisi per difenderlo.", fonti: [bass, saikia], evento: spartizione-india}
+  - {quando: "1970", testo: "Un ciclone uccide da 300.000 a 500.000 persone e gli aiuti arrivano tardi. A dicembre la Lega Awami di Mujibur Rahman ottiene la maggioranza dell’intero Pakistan.", fonti: [bass, mujib]}
+fatti:
+  - {testo: "I generali e Zulfikar Ali Bhutto, vincitore a ovest, rinviarono il parlamento.", fonti: [hamoodur, mujib]}
+  - {testo: "In marzo folle bengalesi uccisero centinaia o migliaia di bihari, musulmani di lingua urdu.", fonti: [bose, saikia]}
+  - {testo: "Nella notte del 25 marzo 1971 l’esercito attaccò Dacca, l’università, i quartieri indù.", fonti: [blood, mascarenhas]}
+  - {testo: "A Chuknagar, il 20 maggio, soldati uccisero migliaia di profughi in fuga verso l’India.", fonti: [chuknagar]}
+  - {testo: "Dieci milioni di persone fuggirono in India. Uno studio recente stima circa 560.000 morti in eccesso nei campi.", fonti: [profughi, bass]}
+  - {testo: "Dopo l’attacco pakistano del 3 dicembre l’India entrò in guerra. Il 16 dicembre l’esercito pakistano si arrese. Due giorni prima milizie filopakistane avevano ucciso decine di intellettuali.", fonti: [bass, icj72]}
+potere:
+  rapporto: "Un esercito professionale contro una popolazione, poi contro l’esercito indiano."
+  giustificazione: "Salvare l’unità del Pakistan e l’islam."
+  riscontro: "Il voto lo aveva vinto il partito che si voleva sciogliere. La stessa inchiesta pakistana parlò di atrocità."
+  fonti: [hamoodur, mascarenhas, mujib]
+bilancio:
+  vantaggio: "Il Bangladesh. L’India, che dimezzò il rivale."
+  danno: "I bengalesi, gli indù più di tutti. Le donne. Poi i bihari."
+  prevale: "Il Bangladesh e l’India."
+  fonti: [bass, icj72, saikia]
+prospettive:
+  - parte: "Bengalesi"
+    ruolo: vincitore
+    sintesi: "Questa volta la lotta è per la libertà."
+    racconto: "Lo disse Mujib davanti a una folla immensa il 7 marzo. Jahanara Imam, madre di un partigiano ucciso, tenne un diario in città."
+    voce: diretta
+    motivi:
+      obiettivi: "Lingua, voto, i soldi della iuta."
+      timori: "I colpi alla porta."
+      convinzioni: "Siamo maggioranza e ci trattano da colonia."
+    fonti: [mujib, imam]
+  - parte: "Esercito e governo pakistani"
+    ruolo: responsabile
+    sintesi: "Uccidetene tre milioni e il resto mangerà dalle nostre mani."
+    racconto: "La frase è attribuita al presidente Yahya Khan da un giornalista, e non è provata. Al reporter Anthony Mascarenhas gli ufficiali parlarono apertamente di soluzione finale."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità, potere dei militari."
+      timori: "Un complotto indiano."
+      convinzioni: "I bengalesi sono mezzi indù."
+    fonti: [mascarenhas, hamoodur]
+  - parte: "Donne violentate"
+    ruolo: vittima
+    sintesi: "Mi chiamarono eroina, e nessuno volle affittarmi una stanza."
+    racconto: "La scultrice Ferdousi Priyabhashini parlò in pubblico nel 1999. Il governo le chiamò birangona. Molte furono respinte dalle famiglie."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere senza nascondersi."
+      timori: "Il villaggio."
+      convinzioni: "La vergogna è di chi lo ha fatto."
+    fonti: [birangona, saikia]
+  - parte: "Bihari"
+    ruolo: vittima
+    sintesi: "Eravamo venuti qui per salvarci, nel 1947."
+    racconto: "Alcuni collaborarono con l’esercito, e l’intera comunità pagò, prima e dopo. Molti vissero per decenni in campi senza cittadinanza."
+    voce: diretta
+    motivi:
+      obiettivi: "Una patria."
+      timori: "La vendetta."
+      convinzioni: "Nessuno dei tre paesi ci vuole."
+    fonti: [saikia, bose]
+  - parte: "India e Stati Uniti"
+    ruolo: terzo
+    sintesi: "Il nostro governo non ha denunciato la soppressione della democrazia."
+    racconto: "Lo scrisse il console americano Archer Blood con i suoi colleghi. Nixon e Kissinger avevano bisogno del Pakistan per arrivare a Pechino e lo richiamarono. Indira Gandhi aiutò i profughi e vide anche l’occasione."
+    voce: diretta
+    motivi:
+      obiettivi: "Washington: la Cina. Delhi: profughi a casa, un vicino più debole."
+      timori: "L’alleato sovietico, la guerra."
+      convinzioni: "I massacri sono affari interni."
+    fonti: [blood, bass]
+intreccio: "Uno Stato costruito sulla sola religione scoprì che la lingua e il pane contano. Chi comandava non accettò di essere governato da chi disprezzava. Le grandi potenze misurarono tutto con altri interessi."
+vociMancanti: "Gli indù, bersaglio principale e poco nominati. I popoli delle colline di Chittagong. I figli nati dagli stupri, dati in adozione all’estero."
+valutazione:
+  consenso:
+    - {testo: "L’esercito pakistano compì massacri e stupri su larga scala, con particolare accanimento sugli indù.", fonti: [blood, mascarenhas, icj72]}
+  contesi:
+    - {testo: "Quanti morirono. Il Bangladesh dice tre milioni. Studiosi indipendenti indicano da 300.000 a 500.000 uccisi, altri di più o di meno.", fonti: [bass, bose, profughi]}
+    - {testo: "Quante donne furono violentate. Si va da poche migliaia, secondo il Pakistan, a 200-400.000.", fonti: [hamoodur, saikia]}
+    - {testo: "Se riconoscerlo come genocidio. I giuristi internazionali nel 1972 ritennero che gli atti contro gli indù potessero esserlo.", fonti: [icj72]}
+  miti:
+    - {mito: "Fu una guerra tra India e Pakistan.", realta: "L’India intervenne per tredici giorni dopo otto mesi di massacri.", fonti: [bass]}
+    - {mito: "Le vittime furono solo da una parte.", realta: "I bihari uccisi furono migliaia o decine di migliaia.", fonti: [bose, saikia]}
+certezza: {livello: medio, motivazione: "Testimoni e telegrammi sono concordi sui fatti. Le cifre sono molto contese."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1974 una carestia uccide centinaia di migliaia di persone nel nuovo Stato. Mujib è assassinato nel 1975.", fonti: [bass]}
+  lungo:
+    - {testo: "Dal 2010 un tribunale nazionale condanna alcuni collaboratori, con processi criticati per le garanzie.", fonti: [hrwbd]}
+    - {testo: "Il Pakistan non ha mai presentato scuse formali complete.", fonti: [hamoodur]}
+lettura:
+  testo:
+    - "Mascarenhas era pakistano, e l’esercito gli mostrò i villaggi sicuro della sua lealtà. Tornò a casa, fece partire la famiglia per Londra e scrisse la parola genocidio in prima pagina. Disse che non avrebbe più potuto scrivere un’altra riga se avesse taciuto."
+    - "Tre milioni è un numero scritto sui monumenti, e in Bangladesh una legge ha punito chi lo negava. Le vittime non hanno bisogno di essere tre milioni. Anche mezzo milione basta. E tra loro vanno contati i bihari."
+  fonti: [mujib, mascarenhas, blood, birangona, saikia]
+collegati:
+  - {id: spartizione-india, nota: "Lo Stato in due pezzi creato allora."}
+  - {id: guerra-fredda, nota: "Le alleanze che coprirono i massacri."}
+  - {id: bengala-1943, nota: "L’altra tragedia nella stessa regione."}
+fonti:
+  - {id: mujib, tipo: primaria, citazione: "Mujibur Rahman, discorso di Dacca, 7 marzo 1971"}
+  - {id: imam, tipo: primaria, citazione: "Jahanara Imam, Of Blood and Fire, 1986", nota: "Diario."}
+  - {id: mascarenhas, tipo: primaria, citazione: "Anthony Mascarenhas, «Genocide», The Sunday Times, 13 giugno 1971", nota: "Giornalista pakistano."}
+  - {id: blood, tipo: primaria, citazione: "Archer Blood e altri, telegramma di dissenso, 6 aprile 1971"}
+  - {id: hamoodur, tipo: primaria, citazione: "Commissione Hamoodur Rahman, rapporto supplementare, 1974, noto dal 2000", nota: "Inchiesta pakistana."}
+  - {id: birangona, tipo: primaria, citazione: "Nilima Ibrahim, A War Heroine, I Speak, 1994, e testimonianza di Ferdousi Priyabhashini"}
+  - {id: chuknagar, tipo: primaria, citazione: "Testimonianze di superstiti di Chuknagar, raccolte da M. Mamoon"}
+  - {id: icj72, tipo: secondaria, citazione: "Commissione internazionale dei giuristi, The Events in East Pakistan, 1972"}
+  - {id: hrwbd, tipo: secondaria, citazione: "Human Rights Watch, rapporti sul tribunale dei crimini internazionali del Bangladesh, 2011-2016"}
+  - {id: profughi, tipo: secondaria, citazione: "Studio sulla mortalità dei profughi del 1971, PLoS ONE, 2025"}
+  - {id: bass, tipo: secondaria, citazione: "G. J. Bass, The Blood Telegram, 2013"}
+  - {id: saikia, tipo: secondaria, citazione: "Y. Saikia, Women, War, and the Making of Bangladesh, 2011"}
+  - {id: bose, tipo: secondaria, citazione: "S. Bose, Dead Reckoning, 2011", nota: "Stime basse, molto criticata in Bangladesh."}

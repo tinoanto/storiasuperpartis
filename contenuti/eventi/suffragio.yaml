@@ -95,6 +95,7 @@ collegati:
   - {id: tasmania, nota: "Un’altra colonia del Pacifico, pochi decenni prima, vista da chi la subì."}
   - {id: diritti-civili, nota: "Avere un diritto sulla carta e poterlo usare."}
   - {id: atene, nota: "La prima democrazia, che escludeva le donne."}
+  - {id: diritti-donne, nota: "La lotta riprende sul corpo e sul lavoro."}
 fonti:
   - {id: petizione, tipo: primaria, citazione: "Petizione per il suffragio femminile, 1893, Archives New Zealand"}
   - {id: sheppard, tipo: primaria, citazione: "K. Sheppard, opuscoli e articoli, 1888-1893"}

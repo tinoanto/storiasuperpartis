@@ -93,6 +93,7 @@ collegati:
   - {id: triplice-alleanza, nota: "L’esercito cresciuto in quella guerra."}
   - {id: little-bighorn, nota: "Lo stesso schema nelle pianure del nord."}
   - {id: california, nota: "Un’altra campagna finanziata dallo Stato."}
+  - {id: desaparecidos, nota: "Un secolo dopo, un altro silenzio."}
 fonti:
   - {id: roca, tipo: primaria, citazione: "Julio A. Roca, lettera al ministro Alsina, 1875, e messaggio al Congresso, 1878-1879", nota: "Ammissione del responsabile."}
   - {id: legge947, tipo: primaria, citazione: "Argentina, Legge 947 sulla frontiera, 5 ottobre 1878, e registri delle terre"}

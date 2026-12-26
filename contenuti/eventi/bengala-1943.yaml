@@ -103,6 +103,7 @@ collegati:
   - {id: fame-irlandese, nota: "La carestia irlandese del secolo prima."}
   - {id: seconda-guerra, nota: "La guerra che causò quelle scelte."}
   - {id: grande-balzo, nota: "Un’altra carestia causata da scelte."}
+  - {id: bangladesh, nota: "La stessa terra, trent’anni dopo."}
 fonti:
   - {id: commissione, tipo: primaria, citazione: "Famine Inquiry Commission, Report on Bengal, 1945", nota: "Commissione nominata dal governo coloniale. Criticò le autorità locali e fu più cauta su Londra."}
   - {id: amery, tipo: primaria, citazione: "L. Amery, The Empire at Bay. Diaries 1929-1945, 1988", nota: "Ministro per l’India: testimone interno, spesso in contrasto con Churchill. Consultato attraverso studi."}

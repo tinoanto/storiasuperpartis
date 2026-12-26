@@ -1,0 +1,139 @@
+id: iran-1979
+titolo: "La rivoluzione iraniana"
+inizio: 1978
+fine: 1989
+dataTesto: "1979"
+periodoLocale: "Iran imperiale, Repubblica islamica"
+luoghi:
+  - {nome: "Teheran", lat: 35.69, lon: 51.39}
+  - {nome: "Qom", lat: 34.64, lon: 50.88}
+  - {nome: "Abadan", lat: 30.34, lon: 48.3}
+  - {nome: "Sanandaj", lat: 35.31, lon: 46.99}
+aree: [vicino-oriente-nord-africa]
+temi: [religioni, diritti, economia]
+inBreve: "Milioni di persone scendono in piazza, operai del petrolio, studenti marxisti, donne velate e senza velo, bottegai e preti. Lo scià, amico dell’Occidente, fugge con una scatola di terra. In due anni i religiosi eliminano gli alleati di ieri. Nelle prigioni passate da un regime all’altro cambiano solo le guardie. Molti iraniani dicono ancora di avere fatto quella rivoluzione, e di averne avuta un’altra."
+antefatti:
+  - {quando: "1953", testo: "Un colpo di Stato anglo-americano rimette al potere lo scià.", fonti: [abrahamian2], evento: iran-1953}
+  - {quando: "1963-1977", testo: "Riforme agrarie, petrolio, scuole e voto alle donne. Anche polizia segreta, torture, un partito unico e molto lusso.", fonti: [pahlavi, abrahamian2]}
+fatti:
+  - {testo: "Nel gennaio 1978 la polizia sparò a Qom. Ogni quaranta giorni i funerali diventavano nuove proteste.", fonti: [abrahamian2, khomeini]}
+  - {testo: "Il 19 agosto 1978 un incendio doloso nel cinema Rex di Abadan uccise circa 400 persone. Fu attribuito allo scià. Un processo indicò militanti islamisti.", fonti: [rex]}
+  - {testo: "Dall’autunno gli operai del petrolio scioperarono. Lo scià partì il 16 gennaio 1979 e Khomeini tornò il 1° febbraio.", fonti: [abrahamian2, khomeini]}
+  - {testo: "Il 1° aprile un referendum approvò la Repubblica islamica. Già l’8 marzo migliaia di donne avevano manifestato contro il velo obbligatorio.", fonti: [donne79]}
+  - {testo: "Il 4 novembre studenti occuparono l’ambasciata americana e tennero 52 ostaggi per 444 giorni.", fonti: [ostaggi]}
+  - {testo: "Nell’estate 1988 furono impiccati in segreto migliaia di detenuti politici.", fonti: [montazeri, amnestyiran]}
+potere:
+  rapporto: "Prima un esercito armato dagli Stati Uniti contro una folla. Poi uno Stato religioso contro ogni altra voce."
+  giustificazione: "Libertà dai tiranni e dagli stranieri."
+  riscontro: "Khomeini aveva detto da Parigi che i religiosi non avrebbero governato."
+  fonti: [khomeini, montazeri, abrahamian2]
+bilancio:
+  vantaggio: "Il clero vicino a Khomeini, i guardiani della rivoluzione, molti poveri ebbero luce e scuola."
+  danno: "Curdi, baha’i, donne, sinistra, liberali, poi un’intera generazione mandata al fronte."
+  prevale: "I religiosi."
+  fonti: [abrahamian2, bahai, donne79]
+prospettive:
+  - parte: "Khomeini e gli islamisti"
+    ruolo: vincitore
+    sintesi: "Né Est né Ovest, Repubblica islamica."
+    racconto: "Per milioni di fedeli poveri fu dignità ritrovata. Ali Shariati aveva unito Karbala e anticolonialismo."
+    voce: diretta
+    motivi:
+      obiettivi: "Governo dei giuristi, indipendenza."
+      timori: "Un altro 1953."
+      convinzioni: "La politica senza Dio è corruzione."
+    fonti: [khomeini]
+  - parte: "Sinistra, liberali e laici"
+    ruolo: sconfitto
+    sintesi: "Pensavamo di usarli, ed erano più bravi di noi."
+    racconto: "Mehdi Bazargan, primo capo del governo, si dimise dopo l’occupazione dell’ambasciata. I mojahedin del popolo passarono agli attentati, e furono fucilati a migliaia."
+    voce: diretta
+    motivi:
+      obiettivi: "Costituzione, uguaglianza."
+      timori: "Le liste."
+      convinzioni: "La rivoluzione appartiene a tutti."
+    fonti: [bazargan, amnestyiran]
+  - parte: "Donne"
+    ruolo: terzo
+    sintesi: "Non abbiamo fatto la rivoluzione per tornare indietro."
+    racconto: "Lo gridarono l’8 marzo. Shirin Ebadi, tra le prime giudici, fu retrocessa a segretaria del proprio tribunale. Altre donne scelsero il velo come libertà dallo scià che lo aveva umiliato. Le ragazze di campagna studiarono di più."
+    voce: diretta
+    motivi:
+      obiettivi: "Lavoro, custodia dei figli."
+      timori: "La pattuglia."
+      convinzioni: "Il velo non va né strappato né imposto."
+    fonti: [donne79, ebadi]
+  - parte: "Scià e monarchici"
+    ruolo: sconfitto
+    sintesi: "Ho sentito la voce della vostra rivoluzione."
+    racconto: "Lo disse in televisione nel novembre 1978, malato e tardi. Pensava a un complotto delle compagnie petrolifere."
+    voce: diretta
+    motivi:
+      obiettivi: "Un Iran grande e moderno."
+      timori: "I comunisti, i preti neri."
+      convinzioni: "Il popolo non era pronto."
+    fonti: [pahlavi]
+  - parte: "Curdi, baha’i, minoranze"
+    ruolo: vittima
+    sintesi: "Chiesero la libertà anche per noi, finché vinsero."
+    racconto: "A Sanandaj e altrove i curdi che volevano autonomia furono bombardati. Oltre 200 baha’i furono giustiziati per la loro fede, tra cui dieci donne a Shiraz nel 1983."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, esistere."
+      timori: "L’accusa di spionaggio."
+      convinzioni: "Siamo iraniani da sempre."
+    fonti: [bahai, amnestyiran]
+  - parte: "Stati Uniti"
+    ruolo: terzo
+    sintesi: "Un’isola di stabilità in una delle zone più agitate del mondo."
+    racconto: "Carter lo disse dello scià un anno prima della caduta. Gli ostaggi umiliarono un paese che ricordava poco il 1953."
+    voce: diretta
+    motivi:
+      obiettivi: "Petrolio, ascolto dell’Unione Sovietica."
+      timori: "Mosca nel Golfo."
+      convinzioni: "Ci odiano senza motivo."
+    fonti: [carter, ostaggi]
+intreccio: "Lo scià aveva chiuso partiti e giornali, le moschee restavano aperte. Tutti gli oppositori si unirono contro qualcuno e nessuno discusse per che cosa. Il ricordo del 1953 fece sembrare ogni moderato un possibile traditore."
+vociMancanti: "Le famiglie del cinema Rex, a cui nessuno volle dare ragione. Le lavoratrici sessuali fucilate nel 1979. I soldati di leva dello scià."
+valutazione:
+  consenso:
+    - {testo: "Fu una rivoluzione di massa, sostenuta da forze molto diverse, poi monopolizzata dal clero.", fonti: [abrahamian2, bazargan, donne79]}
+  contesi:
+    - {testo: "Quante furono le vittime del 1978. Il regime parlò di 60.000 martiri. La stessa fondazione dei martiri ne contò circa 2.800.", fonti: [baghi]}
+    - {testo: "Quanti furono impiccati nel 1988. Montazeri indicò fra 2.800 e 3.800, Amnesty almeno 5.000.", fonti: [montazeri, amnestyiran]}
+  miti:
+    - {mito: "Fu fin dall’inizio la rivoluzione dei preti.", realta: "Operai, studenti e laici furono decisivi.", fonti: [abrahamian2, bazargan]}
+    - {mito: "Sotto lo scià l’Iran era libero.", realta: "Lo era il costume di una parte delle città. La politica no.", fonti: [abrahamian2, ebadi]}
+certezza: {livello: alto, motivazione: "Testimonianze di ogni parte, molti archivi iraniani chiusi."}
+conseguenze:
+  breve:
+    - {testo: "Nel settembre 1980 l’Iraq invade l’Iran e il regime si rafforza.", fonti: [abrahamian2]}
+  lungo:
+    - {testo: "Proteste nel 1999, 2009, 2019 e 2022, guidate anche da donne, sono represse nel sangue.", fonti: [ebadi, onuiran]}
+    - {testo: "Tra dicembre 2025 e gennaio 2026 una nuova rivolta è schiacciata con migliaia di morti. Dal 28 febbraio 2026 Stati Uniti e Israele bombardano il paese e uccidono la guida Khamenei. Gli esiti sono aperti.", fonti: [onuiran]}
+lettura:
+  testo:
+    - "Il grande ayatollah Montazeri doveva succedere a Khomeini. Quando seppe delle impiccagioni del 1988 scrisse che erano il più grande crimine della Repubblica islamica. Perse la carica e finì agli arresti in casa. La voce più dura contro il regime venne da chi lo aveva fondato."
+    - "Lo scià chiamava reazionari quelli che protestavano, i religiosi li chiamarono poi agenti stranieri. Gli stranieri intanto c’erano davvero, nel 1953 e dopo. Così gli iraniani si sono trovati spesso a dover scegliere tra due padroni e a cercare una terza strada."
+  fonti: [khomeini, bazargan, ebadi, montazeri, abrahamian2]
+collegati:
+  - {id: iran-1953, nota: "Il golpe che ogni manifestante ricordava."}
+  - {id: karbala, nota: "Il lutto che diede linguaggio alla protesta."}
+  - {id: safavidi, nota: "L’origine dell’Iran sciita."}
+  - {id: afghanistan-1979, nota: "Il paese vicino invaso dieci mesi dopo."}
+  - {id: iran-iraq, nota: "La guerra che rafforzò il regime."}
+fonti:
+  - {id: khomeini, tipo: primaria, citazione: "Ruhollah Khomeini, Il governo del giurista, 1970, e interviste di Neauphle-le-Château, autunno 1978"}
+  - {id: pahlavi, tipo: primaria, citazione: "Mohammad Reza Pahlavi, discorso televisivo, 6 novembre 1978, e Risposta alla storia, 1980"}
+  - {id: bazargan, tipo: primaria, citazione: "Mehdi Bazargan, dichiarazioni e dimissioni, 1979"}
+  - {id: donne79, tipo: primaria, citazione: "Testimonianze e filmati delle manifestazioni dell’8 marzo 1979 a Teheran"}
+  - {id: ebadi, tipo: primaria, citazione: "Shirin Ebadi, Il mio Iran, 2006"}
+  - {id: montazeri, tipo: primaria, citazione: "Hossein-Ali Montazeri, lettere a Khomeini, luglio-agosto 1988, e registrazione del 15 agosto 1988", nota: "Critica dall’interno del regime."}
+  - {id: carter, tipo: primaria, citazione: "Jimmy Carter, brindisi a Teheran, 31 dicembre 1977"}
+  - {id: ostaggi, tipo: primaria, citazione: "Accordi di Algeri, 19 gennaio 1981, e testimonianze degli ostaggi"}
+  - {id: rex, tipo: primaria, citazione: "Atti del processo per l’incendio del cinema Rex, 1980, e studi successivi"}
+  - {id: bahai, tipo: primaria, citazione: "Comunità internazionale baha’i, documenti sulle esecuzioni, 1979-1998"}
+  - {id: onuiran, tipo: primaria, citazione: "ONU, missione d’inchiesta sull’Iran, rapporti, 2024-2026"}
+  - {id: baghi, tipo: secondaria, citazione: "Emadeddin Baghi, ricerca sui martiri della rivoluzione, 2003", nota: "Ex ricercatore della fondazione."}
+  - {id: amnestyiran, tipo: secondaria, citazione: "Amnesty International, Blood-Soaked Secrets, 2018"}
+  - {id: abrahamian2, tipo: secondaria, citazione: "E. Abrahamian, A History of Modern Iran, 2008"}

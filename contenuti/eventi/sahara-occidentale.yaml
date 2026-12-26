@@ -1,0 +1,126 @@
+id: sahara-occidentale
+titolo: "Il Sahara occidentale"
+inizio: 1975
+fine: 2026
+dataTesto: "dal 1975"
+periodoLocale: "ex Sahara spagnolo"
+luoghi:
+  - {nome: "El Aaiún", lat: 27.15, lon: -13.2}
+  - {nome: "Tindouf (campi profughi)", lat: 27.67, lon: -8.13}
+  - {nome: "Tifariti", lat: 26.16, lon: -10.57}
+  - {nome: "Bou Craa", lat: 26.32, lon: -12.85}
+aree: [vicino-oriente-nord-africa, africa-subsahariana]
+temi: [colonialismo, migrazioni, economia]
+inBreve: "La Spagna lascia una colonia nel deserto e la divide tra i due vicini senza chiedere agli abitanti. Trecentocinquantamila marocchini vi entrano a piedi con il Corano in mano. Molti sahrawi fuggono in tenda, sotto le bombe al napalm, e ci vivono ancora. L’ONU promette da oltre trent’anni un referendum. Intanto un muro di sabbia lungo duemilasettecento chilometri divide un popolo di pastori."
+antefatti:
+  - {quando: "1884-1973", testo: "La Spagna occupa la costa, poi trova i fosfati. I nomadi sahrawi resistono e nel 1973 fondano il Fronte Polisario.", fonti: [hodges, zunes], evento: berlino-1884}
+  - {quando: "1956-1975", testo: "Il Marocco indipendente rivendica legami storici con il territorio.", fonti: [cig75, verde], evento: indipendenze-africane}
+fatti:
+  - {testo: "Il 16 ottobre 1975 la Corte internazionale di giustizia riconobbe antichi legami di fedeltà di alcune tribù con il sultano, ma nessuna sovranità, e affermò il diritto all’autodeterminazione.", fonti: [cig75]}
+  - {testo: "Il 6 novembre partì la Marcia verde. Il 14 la Spagna cedette l’amministrazione a Marocco e Mauritania.", fonti: [verde, madrid75]}
+  - {testo: "Tra gennaio e febbraio 1976 aerei marocchini colpirono i profughi a Umm Dreiga e altrove. Decine di migliaia passarono in Algeria.", fonti: [guelta, hodges]}
+  - {testo: "La Mauritania si ritirò nel 1979. Il Marocco costruì il muro, con milioni di mine.", fonti: [zunes]}
+  - {testo: "Nel 1991 un cessate il fuoco promise un referendum, mai tenuto. Le parti non si accordarono su chi potesse votare.", fonti: [minurso]}
+  - {testo: "Nel 2020 il Polisario dichiarò finita la tregua. Il 31 ottobre 2025 il Consiglio di sicurezza ha indicato il piano di autonomia marocchino come base del negoziato.", fonti: [ris2797]}
+potere:
+  rapporto: "Un regno armato da Francia e Stati Uniti contro un movimento sostenuto dall’Algeria. Per l’ONU il territorio non è ancora decolonizzato."
+  giustificazione: "Riunire alla patria una terra divisa dai coloni."
+  riscontro: "La Corte aveva appena detto che quei legami non davano sovranità."
+  fonti: [cig75, zunes, verde]
+bilancio:
+  vantaggio: "Il Marocco: fosfati, pesca, prestigio della monarchia. Chi compra."
+  danno: "I sahrawi, nei campi e sotto occupazione. Prigionieri di guerra marocchini tenuti fino a vent’anni."
+  prevale: "Il Marocco controlla circa quattro quinti del territorio."
+  fonti: [hodges, prigionieri, minurso]
+prospettive:
+  - parte: "Sahrawi"
+    ruolo: vittima
+    sintesi: "Nacqui in una tenda provvisoria. Ora ci è nata mia figlia."
+    racconto: "Nei campi le donne organizzarono scuole, razioni e quartieri. Aminatou Haidar, rimasta a El Aaiún, passò quasi quattro anni in un carcere segreto."
+    voce: diretta
+    motivi:
+      obiettivi: "Votare, e tornare."
+      timori: "Essere dimenticati."
+      convinzioni: "La sabbia non è vuota, ha i nostri pozzi."
+    fonti: [haidar, zunes]
+  - parte: "Marocco"
+    ruolo: vincitore
+    sintesi: "Il Sahara è marocchino."
+    racconto: "Per la grande maggioranza dei marocchini è un’evidenza. Hassan II vi trovò anche il modo di unire il paese dopo due tentati golpe. Offre autonomia, strade, investimenti."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità nazionale."
+      timori: "Uno Stato ostile a sud, l’Algeria."
+      convinzioni: "Il colonialismo ci ha tagliati a pezzi."
+    fonti: [verde, piano07]
+  - parte: "Fronte Polisario e Algeria"
+    ruolo: sconfitto
+    sintesi: "Tutta la patria o il martirio."
+    racconto: "Il Polisario proclamò una repubblica, riconosciuta da decine di Stati. Ebbe nei campi prigioni e torture contro dissidenti. L’Algeria aiuta per principio e per rivalità."
+    voce: diretta
+    motivi:
+      obiettivi: "Referendum."
+      timori: "Un accordo sopra la testa."
+      convinzioni: "I popoli colonizzati scelgono."
+    fonti: [polisario, prigionieri]
+  - parte: "Spagna e potenze"
+    ruolo: terzo
+    sintesi: "Non potevamo fare una guerra per il Sahara mentre Franco moriva."
+    racconto: "Documenti mostrano gli Stati Uniti favorevoli a Rabat. Parigi e Washington, e nel 2022 Madrid, hanno appoggiato il piano marocchino."
+    voce: diretta
+    motivi:
+      obiettivi: "Stabilità, pesca, controllo delle migrazioni."
+      timori: "Irritare Rabat."
+      convinzioni: "È una causa persa."
+    fonti: [madrid75, ris2797]
+  - parte: "Prigionieri marocchini"
+    ruolo: vittima
+    sintesi: "Tornai e i miei figli avevano la mia età di allora."
+    racconto: "Circa duemila soldati furono tenuti in condizioni durissime, gli ultimi liberati nel 2005."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Essere negati dal proprio re."
+      convinzioni: "Ci avevano detto che non c’era nessuna guerra."
+    fonti: [prigionieri]
+intreccio: "Il Marocco vide un pezzo rubato dal colonialismo, i sahrawi un altro colonizzatore. Ciascuno usò la stessa parola, decolonizzazione. La Spagna scappò, e le potenze trovarono comodo lasciare aperto ciò che avrebbero dovuto chiudere."
+vociMancanti: "I circa 400 sahrawi scomparsi negli anni 1970 e 1980. I coloni marocchini poveri, venuti per lavoro. I pastori con le gambe perse sulle mine."
+valutazione:
+  consenso:
+    - {testo: "Il territorio è per l’ONU non autonomo, e il suo popolo ha diritto a scegliere.", fonti: [cig75, minurso, corteue]}
+  contesi:
+    - {testo: "Se il piano di autonomia sia una scelta sufficiente. Il Consiglio di sicurezza lo ha chiamato la soluzione più realizzabile. Il Polisario lo rifiuta senza un voto.", fonti: [ris2797, piano07, polisario]}
+    - {testo: "Quanti sono i profughi. L’Algeria dice 165-173.000, il Marocco molti meno e chiede un censimento.", fonti: [minurso]}
+  miti:
+    - {mito: "Era terra di nessuno.", realta: "La Corte rispose che nel 1884 vi abitavano popoli organizzati con propri capi.", fonti: [cig75]}
+certezza: {livello: medio, motivazione: "I testi giuridici sono chiari. L’accesso di osservatori al territorio è limitato."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1984 il Marocco lascia l’Organizzazione dell’unità africana, che ammette la repubblica sahrawi. Rientra nel 2017.", fonti: [zunes]}
+  lungo:
+    - {testo: "Nel 2024 la Corte europea annulla accordi commerciali conclusi senza il consenso dei sahrawi.", fonti: [corteue]}
+    - {testo: "Alla fine del 2026 i negoziati sono aperti senza un’intesa sul voto.", fonti: [ris2797, icg26]}
+lettura:
+  testo:
+    - "Un marocchino e un sahrawi possono raccontare la stessa carovana e dire ognuno che era sua. Per questo esistono i voti. Dopo cinquant’anni gli abitanti sono i soli a cui nessuno ha ancora chiesto."
+    - "La forza ha funzionato, e ciò che dura abbastanza finisce per sembrare ragionevole. Le cancellerie parlano di realismo. A Tindouf crescono bambini della quarta generazione che disegnano il mare, e non l’hanno mai visto."
+  fonti: [cig75, verde, haidar, polisario, zunes]
+collegati:
+  - {id: berlino-1884, nota: "La spartizione che assegnò la costa alla Spagna."}
+  - {id: indipendenze-africane, nota: "La decolonizzazione rimasta a metà."}
+  - {id: occupazione-1967, nota: "Un altro muro e un’altra occupazione lunga."}
+fonti:
+  - {id: cig75, tipo: primaria, citazione: "Corte internazionale di giustizia, parere sul Sahara occidentale, 16 ottobre 1975"}
+  - {id: verde, tipo: primaria, citazione: "Hassan II, discorsi, 16 ottobre e 5 novembre 1975"}
+  - {id: madrid75, tipo: primaria, citazione: "Dichiarazione di Madrid, 14 novembre 1975, e documenti del Dipartimento di Stato americano"}
+  - {id: guelta, tipo: primaria, citazione: "Testimonianze sui bombardamenti di Umm Dreiga, febbraio 1976, e inchiesta della Audiencia Nacional spagnola"}
+  - {id: haidar, tipo: primaria, citazione: "Aminatou Haidar, interviste e dichiarazioni, dal 2005", nota: "Voce sahrawi sotto occupazione."}
+  - {id: polisario, tipo: primaria, citazione: "Fronte Polisario, lettere al Consiglio di sicurezza, 2007-2026"}
+  - {id: piano07, tipo: primaria, citazione: "Regno del Marocco, iniziativa per un’autonomia, 11 aprile 2007"}
+  - {id: prigionieri, tipo: primaria, citazione: "Comitato internazionale della Croce Rossa, comunicati sui prigionieri marocchini, fino al 18 agosto 2005, e rapporto France Libertés, 2003"}
+  - {id: minurso, tipo: primaria, citazione: "Segretario generale ONU, rapporti sul Sahara occidentale, 1991-2025"}
+  - {id: ris2797, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzione 2797, 31 ottobre 2025"}
+  - {id: corteue, tipo: primaria, citazione: "Corte di giustizia dell’Unione europea, sentenze sugli accordi con il Marocco, 4 ottobre 2024"}
+  - {id: icg26, tipo: secondaria, citazione: "International Crisis Group, analisi sul Sahara occidentale, 2026"}
+  - {id: hodges, tipo: secondaria, citazione: "T. Hodges, Western Sahara: The Roots of a Desert War, 1983"}
+  - {id: zunes, tipo: secondaria, citazione: "S. Zunes, J. Mundy, Western Sahara, 2010"}

@@ -119,6 +119,7 @@ collegati:
   - {id: cambogia, nota: "Che cosa accadde al paese vicino."}
   - {id: diritti-civili, nota: "Il movimento americano di quegli anni."}
   - {id: sessantotto, nota: "La protesta che attraversò il mondo."}
+  - {id: afghanistan-1979, nota: "La stessa trappola per l’altra potenza."}
 fonti:
   - {id: tram, tipo: primaria, citazione: "Dang Thuy Tram, Diario, 1968-1970, edito nel 2005", nota: "Medico nordvietnamita."}
   - {id: tang, tipo: primaria, citazione: "Truong Nhu Tang, A Vietcong Memoir, 1985"}

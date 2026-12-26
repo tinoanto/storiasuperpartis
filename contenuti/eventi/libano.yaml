@@ -1,0 +1,124 @@
+id: libano
+titolo: "La guerra civile libanese"
+inizio: 1975
+fine: 1990
+dataTesto: "1975-1990"
+periodoLocale: "Libano"
+luoghi:
+  - {nome: "Beirut", lat: 33.89, lon: 35.5}
+  - {nome: "Karantina e Damour", lat: 33.73, lon: 35.46}
+  - {nome: "Tell al-Zaatar", lat: 33.88, lon: 35.56}
+  - {nome: "Sabra e Shatila", lat: 33.86, lon: 35.5}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, religioni, migrazioni]
+inBreve: "Un paese piccolo, con diciotto comunità religiose e molte banche, si rompe. Combattono cristiani, musulmani, drusi, palestinesi, e poi ciascuno contro i propri. Siria e Israele entrano e restano. A Sabra e Shatila miliziani cristiani massacrano profughi palestinesi mentre l’esercito israeliano illumina la notte. Dopo quindici anni i capi delle milizie si danno un’amnistia e diventano ministri."
+antefatti:
+  - {quando: "1920-1943", testo: "La Francia crea il Grande Libano. Il potere è diviso per religione secondo un censimento del 1932.", fonti: [traboulsi], evento: mandato-palestina}
+  - {quando: "1948-1975", testo: "Arrivano oltre 100.000 profughi palestinesi. Dopo il 1970 anche i combattenti dell’OLP. Il sud povero e sciita subisce le rappresaglie israeliane.", fonti: [sayigh, traboulsi], evento: palestina-1948}
+fatti:
+  - {testo: "Il 13 aprile 1975 miliziani falangisti uccisero 27 persone su un autobus di palestinesi, dopo spari davanti a una chiesa.", fonti: [traboulsi]}
+  - {testo: "Nel 1976 miliziani cristiani massacrarono a Karantina, combattenti palestinesi e alleati a Damour, poi di nuovo milizie cristiane a Tell al-Zaatar.", fonti: [fisk, traboulsi]}
+  - {testo: "La Siria intervenne nel 1976, prima contro i palestinesi. Rimase fino al 2005.", fonti: [traboulsi]}
+  - {testo: "Nel giugno 1982 Israele invase il paese e assediò Beirut. I morti furono circa 17-19.000, secondo stime libanesi.", fonti: [fisk, kahan]}
+  - {testo: "Tra il 16 e il 18 settembre 1982 le Falangi uccisero a Sabra e Shatila da 700 a oltre 2.000 civili. Una commissione israeliana giudicò il ministro Sharon personalmente responsabile di non averlo impedito.", fonti: [kahan, hout]}
+  - {testo: "In quindici anni morirono da 120.000 a 150.000 persone. Circa 17.000 sono ancora dispersi.", fonti: [labaki, dispersi]}
+potere:
+  rapporto: "Milizie più o meno equivalenti tra loro, contro civili della comunità sbagliata. Due vicini molto più forti di tutte."
+  giustificazione: "Difendere la propria comunità."
+  riscontro: "Uccidere all’incrocio chi aveva sulla carta d’identità un’altra religione non difendeva nessuno."
+  fonti: [fisk, traboulsi, kahan]
+bilancio:
+  vantaggio: "Capi delle milizie, contrabbandieri, Siria."
+  danno: "Palestinesi dei campi, sciiti del sud, cristiani e drusi della montagna."
+  prevale: "Damasco, fino al 2005."
+  fonti: [traboulsi, hout, labaki]
+prospettive:
+  - parte: "Cristiani maroniti"
+    ruolo: terzo
+    sintesi: "Temevamo di diventare ospiti a casa nostra."
+    racconto: "Vedevano altre minoranze sparite nella regione. Bashir Gemayel si alleò con Israele e fu ucciso appena eletto. Un ex miliziano, Assaad Chaftari, chiese scusa nel 2000."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare il Libano e il potere."
+      timori: "I palestinesi armati, la demografia."
+      convinzioni: "Siamo l’ultimo rifugio."
+    fonti: [chaftari, traboulsi]
+  - parte: "Musulmani, drusi e sinistra"
+    ruolo: terzo
+    sintesi: "Il paese lo mandavamo avanti anche noi, e contavamo meno."
+    racconto: "Kamal Jumblatt voleva abolire le quote religiose. Fu ucciso nel 1977, forse dalla Siria. Anche i drusi massacrarono cristiani sulle montagne."
+    voce: altrui
+    motivi:
+      obiettivi: "Uguaglianza, riforme."
+      timori: "L’esercito in mano agli altri."
+      convinzioni: "Il censimento è vecchio di quarant’anni."
+    fonti: [jumblatt]
+  - parte: "Palestinesi"
+    ruolo: vittima
+    sintesi: "Contavo le persone dalle scarpe."
+    racconto: "I superstiti di Shatila lo raccontarono a Bayan al-Hout. L’OLP si era comportata nel sud da padrona, e molti libanesi non lo perdonarono."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare in Palestina."
+      timori: "Un’altra espulsione."
+      convinzioni: "Siamo profughi, non invasori."
+    fonti: [hout, sayigh]
+  - parte: "Israele"
+    ruolo: responsabile
+    sintesi: "Pace in Galilea."
+    racconto: "Il nome parlava di quaranta chilometri. Sharon arrivò a Beirut. Quasi 400.000 israeliani, secondo gli organizzatori, scesero in piazza dopo Shatila per chiedere un’inchiesta."
+    voce: diretta
+    motivi:
+      obiettivi: "Cacciare l’OLP, un governo amico."
+      timori: "I razzi sul nord."
+      convinzioni: "Una guerra breve metterà ordine."
+    fonti: [kahan, fisk]
+  - parte: "Sciiti del sud e Hezbollah"
+    ruolo: vincitore
+    sintesi: "All’inizio lanciarono riso ai soldati israeliani."
+    racconto: "L’occupazione durata diciotto anni cambiò tutto. Con l’aiuto dell’Iran nacque Hezbollah. Attentati contro truppe americane e francesi uccisero quasi 300 militari."
+    voce: diretta
+    motivi:
+      obiettivi: "Liberare il sud, rappresentanza."
+      timori: "Essere sempre carne da cannone."
+      convinzioni: "Nessuno ci difende, ci difendiamo noi."
+    fonti: [hezbollah, fisk]
+intreccio: "Un sistema che dava posti secondo la fede trasformò ogni lite in lite tra fedi. I profughi, vittime di un’altra storia, vi portarono la loro guerra. I vicini trovarono un campo dove combattersi a spese altrui."
+vociMancanti: "Le madri dei dispersi, che manifestano da oltre quarant’anni. Gli ebrei libanesi, rapiti e scomparsi. I libanesi di ogni comunità che nascosero i vicini."
+valutazione:
+  consenso:
+    - {testo: "Tutte le milizie commisero crimini contro civili.", fonti: [fisk, traboulsi, chaftari]}
+  contesi:
+    - {testo: "Quanti morirono a Sabra e Shatila. Israele stimò 700-800, al-Hout ha raccolto oltre 900 nomi e stima di più.", fonti: [kahan, hout]}
+    - {testo: "Se i comandi israeliani sapessero mentre accadeva. La commissione parlò di responsabilità indiretta. Altri la ritengono diretta.", fonti: [kahan, fisk, hout]}
+  miti:
+    - {mito: "Si odiavano da secoli.", realta: "Le violenze ebbero ragioni politiche recenti, e le linee attraversarono anche le comunità.", fonti: [traboulsi, chaftari]}
+certezza: {livello: medio, motivazione: "Molte memorie, pochi processi. Nelle scuole libanesi manca un manuale comune su quegli anni."}
+conseguenze:
+  breve:
+    - {testo: "L’accordo di Taif del 1989 riequilibra le quote. L’amnistia del 1991 cancella quasi tutti i crimini.", fonti: [taif]}
+  lungo:
+    - {testo: "Israele si ritira nel 2000. Nuove guerre nel 2006 e nel 2024 devastano di nuovo il sud.", fonti: [hezbollah, fisk]}
+    - {testo: "L’élite uscita dalla guerra porta il paese al crollo economico del 2019 e all’esplosione del porto del 2020.", fonti: [traboulsi]}
+lettura:
+  testo:
+    - "Assaad Chaftari firmava ordini di uccisione, poi andava a messa. Dopo anni scrisse una lettera di scuse a tutte le sue vittime. Pochi altri lo hanno seguito, da ogni parte. Gli altri siedono in parlamento, o ci siedono i figli."
+    - "Israele fece un’inchiesta su Shatila, e nessun altro la fece sui propri massacri. Va riconosciuto. Sharon perse un ministero e diciotto anni dopo guidò il governo. I falangisti che uccisero non furono mai processati."
+  fonti: [chaftari, jumblatt, hout, kahan, traboulsi]
+collegati:
+  - {id: palestina-1948, nota: "I profughi arrivati allora."}
+  - {id: mandato-palestina, nota: "Le frontiere disegnate dopo l’impero ottomano."}
+  - {id: occupazione-1967, nota: "La guerra che armò la resistenza palestinese."}
+  - {id: suez-ungheria, nota: "La crisi regionale precedente."}
+fonti:
+  - {id: chaftari, tipo: primaria, citazione: "Assaad Chaftari, lettera di scuse, febbraio 2000, e La vérité même si ma voix tremble, 2015", nota: "Ex capo dei servizi delle Forze libanesi."}
+  - {id: jumblatt, tipo: primaria, citazione: "Kamal Jumblatt, I Speak for Lebanon, 1978"}
+  - {id: kahan, tipo: primaria, citazione: "Commissione Kahan, rapporto, 8 febbraio 1983", nota: "Inchiesta israeliana sul proprio esercito."}
+  - {id: hezbollah, tipo: primaria, citazione: "Hezbollah, lettera aperta agli oppressi, 16 febbraio 1985"}
+  - {id: taif, tipo: primaria, citazione: "Accordo di Taif, 22 ottobre 1989, e legge di amnistia n. 84, 26 agosto 1991"}
+  - {id: dispersi, tipo: primaria, citazione: "Comitato delle famiglie dei rapiti e dispersi in Libano, documenti, dal 1982"}
+  - {id: hout, tipo: secondaria, citazione: "Bayan N. al-Hout, Sabra and Shatila: September 1982, 2004", nota: "Ricerca nominativa."}
+  - {id: sayigh, tipo: secondaria, citazione: "R. Sayigh, Too Many Enemies, 1994"}
+  - {id: fisk, tipo: secondaria, citazione: "R. Fisk, Pity the Nation, 1990", nota: "Giornalista testimone."}
+  - {id: labaki, tipo: secondaria, citazione: "B. Labaki, K. Abou Rjeily, Bilan des guerres du Liban, 1993"}
+  - {id: traboulsi, tipo: secondaria, citazione: "F. Traboulsi, A History of Modern Lebanon, 2007"}

@@ -109,6 +109,7 @@ collegati:
   - {id: indonesia-1965, nota: "Un altro colpo di forza contro la sinistra sostenuto da Washington."}
   - {id: guerra-fredda, nota: "Lo scontro mondiale in cui avvenne."}
   - {id: guatemala, nota: "Il precedente in America centrale."}
+  - {id: desaparecidos, nota: "La dittatura vicina, tre anni dopo."}
 fonti:
   - {id: allende, tipo: primaria, citazione: "S. Allende, ultimo discorso a Radio Magallanes, 11 settembre 1973"}
   - {id: bando, tipo: primaria, citazione: "Giunta militare, Bando n. 5, 11 settembre 1973", nota: "Versione dei golpisti."}

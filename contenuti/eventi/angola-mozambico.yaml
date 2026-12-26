@@ -1,0 +1,128 @@
+id: angola-mozambico
+titolo: "Le guerre di Angola e Mozambico"
+inizio: 1975
+fine: 2002
+dataTesto: "1975-2002"
+periodoLocale: "Angola e Mozambico"
+luoghi:
+  - {nome: "Luanda", lat: -8.84, lon: 13.29}
+  - {nome: "Cuito Cuanavale", lat: -15.17, lon: 19.17}
+  - {nome: "Homoine", lat: -23.87, lon: 35.15}
+  - {nome: "Kuito (Bié)", lat: -12.38, lon: 16.94}
+aree: [africa-subsahariana]
+temi: [guerre, colonialismo, economia]
+inBreve: "Il Portogallo se ne va dopo cinque secoli e in pochi mesi due paesi sono in guerra. In Angola tre movimenti di liberazione si combattono con cubani, sudafricani, americani e sovietici alle spalle. In Mozambico la Rhodesia inventa una guerriglia, il Sudafrica la eredita. Muore un milione e mezzo di persone, soprattutto di fame e malattia. Restano diamanti venduti e milioni di mine."
+antefatti:
+  - {quando: "1500-1961", testo: "Schiavi, poi lavoro forzato nelle colonie portoghesi.", fonti: [birmingham], evento: tratta-atlantica}
+  - {quando: "1961-1974", testo: "Insurrezioni e guerra coloniale. A Wiriyamu, nel 1972, soldati portoghesi uccidono centinaia di abitanti. La rivoluzione dei garofani a Lisbona chiude la guerra.", fonti: [wiriyamu, newitt], evento: indipendenze-africane}
+fatti:
+  - {testo: "L’Angola diventò indipendente l’11 novembre 1975 mentre truppe sudafricane e cubane vi entravano. Il MPLA tenne la capitale contro FNLA e UNITA.", fonti: [gleijeses2, birmingham]}
+  - {testo: "Il 27 maggio 1977 il MPLA represse una fazione interna uccidendo migliaia di persone.", fonti: [pawson]}
+  - {testo: "In Mozambico il FRELIMO impose villaggi collettivi e campi di rieducazione. La RENAMO, creata dai servizi rhodesiani, trovò anche contadini scontenti.", fonti: [gersony, newitt]}
+  - {testo: "A Homoine, il 18 luglio 1987, furono uccise oltre 400 persone, molte in ospedale.", fonti: [gersony]}
+  - {testo: "Nel 1987-1988, a Cuito Cuanavale, cubani e angolani fermarono i sudafricani. L’accordo che seguì portò all’indipendenza della Namibia.", fonti: [gleijeses2, mandela91]}
+  - {testo: "La pace arrivò in Mozambico nel 1992. In Angola Savimbi rifiutò il voto del 1992 e la guerra continuò fino alla sua morte, il 22 febbraio 2002.", fonti: [santegidio, fowler]}
+potere:
+  rapporto: "Potenze lontane e il Sudafrica dell’apartheid contro paesi appena nati. Dentro, uomini armati contro villaggi."
+  giustificazione: "Fermare il comunismo. Difendere la rivoluzione."
+  riscontro: "Pretoria voleva vicini deboli che non aiutassero l’ANC. Un’inchiesta commissionata dagli Stati Uniti attribuì alla RENAMO la gran parte delle atrocità."
+  fonti: [gersony, gleijeses2, mandela91]
+bilancio:
+  vantaggio: "Mercanti d’armi e di diamanti, generali angolani, compagnie petrolifere."
+  danno: "I contadini, i bambini soldato, i mutilati."
+  prevale: "I due partiti di governo, ancora oggi al potere."
+  fonti: [fowler, birmingham, newitt]
+prospettive:
+  - parte: "MPLA e FRELIMO"
+    ruolo: vincitore
+    sintesi: "Abbiamo vinto una guerra e ce ne hanno data un’altra."
+    racconto: "Agostinho Neto era medico e poeta, Samora Machel infermiere. Volevano scuole per tutti e un partito solo."
+    voce: diretta
+    motivi:
+      obiettivi: "Socialismo, unità nazionale."
+      timori: "L’invasione sudafricana."
+      convinzioni: "Chi non è con noi è un bandito."
+    fonti: [neto, pawson]
+  - parte: "UNITA e RENAMO"
+    ruolo: sconfitto
+    sintesi: "Il governo della città non sa niente della campagna."
+    racconto: "Jonas Savimbi, colto e feroce, piacque a Mao, a Pretoria e a Reagan. Fece bruciare donne come streghe. Molti ovimbundu lo seguirono perché si sentivano disprezzati."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere, riconoscimento dei popoli dell’interno."
+      timori: "Essere eliminati."
+      convinzioni: "Prima l’Africa dei villaggi."
+    fonti: [savimbi, fowler]
+  - parte: "Sudafrica dell’apartheid e Stati Uniti"
+    ruolo: responsabile
+    sintesi: "Meglio combatterli lì."
+    racconto: "La CIA intervenne in Angola nel 1975 di nascosto dal Congresso. Un suo ufficiale, John Stockwell, poi denunciò tutto."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere lontano Mosca e la fine dell’apartheid."
+      timori: "Un’Africa rossa."
+      convinzioni: "Il nemico del comunismo è un amico."
+    fonti: [stockwell, gleijeses2]
+  - parte: "Cubani e sovietici"
+    ruolo: terzo
+    sintesi: "Portiamo nelle vene sangue africano."
+    racconto: "Castro decise l’invio di soldati senza chiedere a Mosca. In totale passarono circa 400.000 cubani, con medici e insegnanti. Morirono oltre 2.000."
+    voce: diretta
+    motivi:
+      obiettivi: "Solidarietà, prestigio."
+      timori: "L’America."
+      convinzioni: "È un debito verso gli schiavi."
+    fonti: [castroafrica, mandela91]
+  - parte: "Popolazione"
+    ruolo: vittima
+    sintesi: "Kuito aveva due eserciti sulla stessa strada, e noi in mezzo."
+    racconto: "I ragazzi rapiti dovevano uccidere un parente per non poter tornare. In Mozambico guaritori celebrarono riti per riaccoglierli."
+    voce: diretta
+    motivi:
+      obiettivi: "Campi senza mine."
+      timori: "La notte."
+      convinzioni: "La guerra è di chi mangia."
+    fonti: [testguerra, gersony]
+intreccio: "Movimenti cresciuti in regioni e lingue diverse non avevano mai imparato a dividere il potere. Il Portogallo partì in fretta e senza accordi. L’apartheid e la guerra fredda pagarono chi era disposto a continuare."
+vociMancanti: "I coloni poveri portoghesi, i retornados, mezzo milione. Le vittime dell’enclave di Cabinda. Le donne rapite come mogli dai combattenti."
+valutazione:
+  consenso:
+    - {testo: "Gli interventi esterni prolungarono e aggravarono guerre che avevano anche cause interne.", fonti: [gleijeses2, gersony, birmingham]}
+  contesi:
+    - {testo: "Quanti morirono. Si indicano 500-800.000 persone in Angola e circa un milione in Mozambico, stime grossolane.", fonti: [birmingham, newitt]}
+    - {testo: "Se Cuito Cuanavale fu una vittoria. Cuba e ANC lo sostengono, ex generali sudafricani parlano di pareggio.", fonti: [gleijeses2, mandela91]}
+    - {testo: "Se la RENAMO fosse solo un’invenzione straniera.", fonti: [newitt, gersony]}
+  miti:
+    - {mito: "Furono guerre tribali.", realta: "Etnia, ideologia, armi straniere e risorse si intrecciarono.", fonti: [birmingham, newitt]}
+certezza: {livello: medio, motivazione: "Buone fonti diplomatiche. I morti nei villaggi non furono contati."}
+conseguenze:
+  breve:
+    - {testo: "La Comunità di Sant’Egidio media a Roma la pace del Mozambico, firmata il 4 ottobre 1992.", fonti: [santegidio]}
+  lungo:
+    - {testo: "Nasce un sistema per controllare i diamanti di guerra e un trattato contro le mine.", fonti: [fowler]}
+    - {testo: "L’Angola del petrolio ha una capitale carissima e molti bambini malnutriti. Dal 2017 una nuova guerra colpisce il nord del Mozambico.", fonti: [birmingham, testguerra]}
+lettura:
+  testo:
+    - "Mandela, uscito di prigione, andò all’Avana a ringraziare. Un contadino di Homoine non distingueva le bandiere. La stessa guerra contribuì a liberare un paese e ne distrusse due."
+    - "In Mozambico la pace fu fatta senza processi, con parole difficili dette a voce bassa e riti nei villaggi. Molti non approvarono. In Angola si aspettò che un uomo morisse. Dieci anni di differenza, centinaia di migliaia di vite."
+  fonti: [neto, savimbi, castroafrica, testguerra, gersony]
+collegati:
+  - {id: indipendenze-africane, nota: "La fine dell’impero portoghese."}
+  - {id: apartheid, nota: "Il regime che finanziò la destabilizzazione."}
+  - {id: guerra-fredda, nota: "Le potenze che armarono le parti."}
+  - {id: cuba-1959, nota: "Il paese che mandò i soldati."}
+fonti:
+  - {id: neto, tipo: primaria, citazione: "Agostinho Neto, proclamazione dell’indipendenza, 11 novembre 1975, e Sacra speranza, 1974"}
+  - {id: savimbi, tipo: primaria, citazione: "Jonas Savimbi, discorsi e interviste, 1975-2001"}
+  - {id: castroafrica, tipo: primaria, citazione: "Fidel Castro, discorso, 19 aprile 1976, e documenti cubani editi dal Cold War International History Project"}
+  - {id: mandela91, tipo: primaria, citazione: "Nelson Mandela, discorso di Matanzas, 26 luglio 1991"}
+  - {id: stockwell, tipo: primaria, citazione: "John Stockwell, In Search of Enemies, 1978", nota: "Ex capo della missione CIA in Angola."}
+  - {id: wiriyamu, tipo: primaria, citazione: "Adrian Hastings, denuncia del massacro di Wiriyamu, The Times, 10 luglio 1973, e scuse del governo portoghese, settembre 2022"}
+  - {id: gersony, tipo: primaria, citazione: "Robert Gersony, rapporto per il Dipartimento di Stato americano sui profughi mozambicani, aprile 1988"}
+  - {id: fowler, tipo: primaria, citazione: "ONU, rapporto Fowler sulle violazioni delle sanzioni contro UNITA, 10 marzo 2000"}
+  - {id: santegidio, tipo: primaria, citazione: "Accordo generale di pace per il Mozambico, Roma, 4 ottobre 1992"}
+  - {id: testguerra, tipo: primaria, citazione: "Testimonianze di bambini soldato e civili, raccolte da A. Honwana, Child Soldiers in Africa, 2006"}
+  - {id: pawson, tipo: secondaria, citazione: "L. Pawson, In the Name of the People, 2014"}
+  - {id: gleijeses2, tipo: secondaria, citazione: "P. Gleijeses, Conflicting Missions, 2002, e Visions of Freedom, 2013"}
+  - {id: birmingham, tipo: secondaria, citazione: "D. Birmingham, A Short History of Modern Angola, 2015"}
+  - {id: newitt, tipo: secondaria, citazione: "M. Newitt, A Short History of Mozambique, 2017"}

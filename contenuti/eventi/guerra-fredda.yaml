@@ -119,6 +119,10 @@ collegati:
   - {id: cuba-1959, nota: "Il confronto arriva ai Caraibi."}
   - {id: lumumba, nota: "Un paese che voleva essere neutrale."}
   - {id: missili-cuba, nota: "Il momento più pericoloso."}
+  - {id: luna, nota: "La gara nello spazio."}
+  - {id: bangladesh, nota: "Un massacro taciuto per un’alleanza."}
+  - {id: angola-mozambico, nota: "Due paesi usati per procura."}
+  - {id: afghanistan-1979, nota: "L’ultima grande guerra per procura."}
 fonti:
   - {id: truman, tipo: primaria, citazione: "Harry Truman, discorso al Congresso, 12 marzo 1947"}
   - {id: kennan, tipo: primaria, citazione: "George Kennan, telegramma lungo, 22 febbraio 1946"}

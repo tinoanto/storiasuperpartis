@@ -85,6 +85,7 @@ collegati:
   - {id: traduzioni-baghdad, nota: "L’altro grande laboratorio in cui l’astronomia antica fu messa in dubbio."}
   - {id: streghe, nota: "Le persecuzioni della stessa epoca."}
   - {id: darwin, nota: "Un’altra idea che cambiò il posto dell’uomo."}
+  - {id: luna, nota: "L’uomo arriva dove guardava il cannocchiale."}
 fonti:
   - {id: bellarmino, tipo: primaria, citazione: "R. Bellarmino, lettera a P. A. Foscarini, 12 aprile 1615"}
   - {id: cristina, tipo: primaria, citazione: "G. Galilei, lettera a Cristina di Lorena, 1615"}

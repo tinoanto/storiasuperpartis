@@ -1,0 +1,132 @@
+id: diritti-donne
+titolo: "I nuovi diritti delle donne"
+inizio: 1960
+fine: 1985
+dataTesto: "1960-1980"
+periodoLocale: "Europa, Americhe, India, Africa"
+luoghi:
+  - {nome: "Città del Messico", lat: 19.43, lon: -99.13}
+  - {nome: "Trapani e Alcamo", lat: 37.98, lon: 12.96}
+  - {nome: "Reykjavik", lat: 64.15, lon: -21.94}
+  - {nome: "Dakar", lat: 14.69, lon: -17.45}
+  - {nome: "Washington", lat: 38.9, lon: -77.04}
+aree: [europa, nord-america, asia-meridionale, africa-subsahariana, mesoamerica-caraibi]
+temi: [diritti, economia, scienza]
+inBreve: "Nel 1965 una moglie francese non può aprire un conto senza il permesso del marito. In Italia chi stupra una ragazza può cancellare il reato sposandola, finché una siciliana di diciassette anni dice no. In vent’anni cambiano leggi, corpi e parole. Le donne non sono d’accordo tra loro su tutto. Molte non bianche e povere fanno notare che la liberazione di alcune usa il lavoro di altre."
+antefatti:
+  - {quando: "1893-1945", testo: "Le donne ottengono il voto in molti paesi. Famiglia, lavoro e corpo restano governati da altri.", fonti: [anderson-b, beauvoir], evento: suffragio}
+  - {quando: "1949-1963", testo: "Simone de Beauvoir scrive che donna si diventa. Dopo la guerra molte erano state rimandate a casa.", fonti: [beauvoir, friedan]}
+fatti:
+  - {testo: "Dal 1960 si diffuse la pillola anticoncezionale. Era stata sperimentata su donne povere di Porto Rico, poco informate.", fonti: [pillola]}
+  - {testo: "Nel gennaio 1966 Franca Viola, rapita e violentata, rifiutò il matrimonio riparatore. L’articolo che lo permetteva fu abolito nel 1981.", fonti: [viola]}
+  - {testo: "In Italia furono approvati il divorzio nel 1970, il nuovo diritto di famiglia nel 1975, l’aborto legale nel 1978.", fonti: [leggi70]}
+  - {testo: "Il 24 ottobre 1975 nove islandesi su dieci smisero di lavorare in casa e fuori per un giorno.", fonti: [islanda]}
+  - {testo: "In India le proteste per lo stupro in custodia di Mathura, una ragazza adivasi, portarono a cambiare la legge nel 1983.", fonti: [mathura]}
+  - {testo: "Nel 1979 l’ONU adottò la convenzione contro ogni discriminazione delle donne.", fonti: [cedaw]}
+potere:
+  rapporto: "Leggi, chiese e abitudini vecchie di secoli contro donne disperse nelle case."
+  giustificazione: "Proteggere la famiglia e la natura."
+  riscontro: "La protezione toglieva il conto, il nome, il passaporto e la parola in tribunale."
+  fonti: [friedan, leggi70, viola]
+bilancio:
+  vantaggio: "Le donne, soprattutto istruite e di città. Anche gli uomini che poterono fare i padri."
+  danno: "Chi restò esclusa: contadine, domestiche, straniere. Le donne sterilizzate senza consenso."
+  prevale: "Molti diritti sulla carta, pratiche più lente."
+  fonti: [anderson-b, hooks, relf]
+prospettive:
+  - parte: "Femministe"
+    ruolo: vincitore
+    sintesi: "Il personale è politico."
+    racconto: "Si riunivano a parlare di ciò che pareva solo privato, e scoprivano di avere la stessa storia. Discussero duramente di lavoro domestico pagato, separatismo, sessualità."
+    voce: diretta
+    motivi:
+      obiettivi: "Decidere del proprio corpo e tempo."
+      timori: "Tornare a casa come nel 1945."
+      convinzioni: "Non esiste un destino femminile."
+    fonti: [friedan, carla]
+  - parte: "Franca Viola e altre che dissero no"
+    ruolo: protagonista
+    sintesi: "Io non sono proprietà di nessuno."
+    racconto: "Il paese aspettava che cedesse. Il padre, contadino, le disse che le avrebbe dato una mano, lei la sua, e in due ce l’avrebbero fatta. Gli bruciarono la vigna."
+    voce: diretta
+    motivi:
+      obiettivi: "Una vita normale."
+      timori: "La vergogna rovesciata sulla vittima."
+      convinzioni: "L’onore lo perde chi fa certe cose."
+    fonti: [viola]
+  - parte: "Donne nere, povere e del Sud del mondo"
+    ruolo: terzo
+    sintesi: "Non sono forse una donna anch’io?"
+    racconto: "Bell hooks riprese la domanda attribuita a Sojourner Truth. Nel 1975 la boliviana Domitila Barrios de Chungara chiese alle signore della conferenza dell’ONU che cosa avessero in comune con lei. Negli Stati Uniti donne nere e native erano state sterilizzate con l’inganno."
+    voce: diretta
+    motivi:
+      obiettivi: "Pane, sindacato, figli desiderati."
+      timori: "Essere un capitolo aggiunto."
+      convinzioni: "Il nostro nemico non è solo l’uomo."
+    fonti: [domitila, hooks, relf]
+  - parte: "Oppositori e Chiese"
+    ruolo: sconfitto
+    sintesi: "L’amore coniugale resti aperto alla vita."
+    racconto: "Paolo VI lo confermò nel 1968 contro il parere di gran parte della sua commissione. L’americana Phyllis Schlafly fermò l’emendamento sull’uguaglianza sostenendo che avrebbe tolto tutele alle madri."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere famiglia e nascituri."
+      timori: "L’egoismo, il servizio militare delle figlie."
+      convinzioni: "La differenza è un valore."
+    fonti: [humanae, schlafly]
+  - parte: "Governi comunisti e nuovi Stati"
+    ruolo: terzo
+    sintesi: "Da noi la questione è risolta."
+    racconto: "Nell’Est le donne lavoravano, e poi facevano la fila e la cena. Nasser e Burghiba cambiarono leggi di famiglia. Nawal al-Sa’dawi, medico egiziana, denunciò le mutilazioni genitali e perse il posto."
+    voce: diretta
+    motivi:
+      obiettivi: "Manodopera, modernità."
+      timori: "Un movimento indipendente."
+      convinzioni: "L’uguaglianza la concede lo Stato."
+    fonti: [saadawi, anderson-b]
+intreccio: "La scuola e il lavoro cambiarono le aspettative più in fretta delle leggi. La pillola separò la sessualità dalla maternità. I movimenti dei neri e degli studenti insegnarono a organizzarsi, e anche a riconoscere il padrone dentro il compagno."
+vociMancanti: "Le portoricane morte durante le prove della pillola, mai sottoposte ad autopsia. Le lesbiche, spesso invitate a tacere. Le contadine che non lasciarono scritti."
+valutazione:
+  consenso:
+    - {testo: "In due decenni cambiarono in gran parte dell’Occidente le leggi su matrimonio, lavoro, violenza e corpo.", fonti: [leggi70, cedaw, anderson-b]}
+  contesi:
+    - {testo: "L’aborto. Per molti è una libertà essenziale della donna, per altri la fine di una vita umana. Le due posizioni restano inconciliabili.", fonti: [leggi70, humanae]}
+    - {testo: "Quanto il movimento fu occidentale. In India, Egitto e America Latina esistevano lotte proprie.", fonti: [mathura, saadawi, domitila]}
+  miti:
+    - {mito: "Le femministe bruciavano i reggiseni.", realta: "A una protesta del 1968 li gettarono in un bidone. Nessun rogo è documentato.", fonti: [anderson-b]}
+    - {mito: "Fu un regalo della pillola.", realta: "Servirono anni di processi, scioperi e denunce.", fonti: [viola, islanda]}
+certezza: {livello: alto, motivazione: "Leggi, processi e testimonianze sono abbondanti. Meno per campagne e paesi poveri."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1980 l’Islanda elegge presidente Vigdís Finnbogadóttir.", fonti: [islanda]}
+  lungo:
+    - {testo: "La violenza in casa diventa reato in molti paesi. In altri lo stupro coniugale è ancora ammesso.", fonti: [cedaw]}
+    - {testo: "Dal 2022 il diritto federale all’aborto non esiste più negli Stati Uniti. Altri paesi, come l’Argentina, lo hanno introdotto.", fonti: [dobbs]}
+lettura:
+  testo:
+    - "Domitila chiese a una senatrice messicana se le loro case si somigliassero. Fu applaudita e un po’ sopportata. Un movimento cresce quando qualcuno gli dice che manca, e molte impararono da lei."
+    - "Chi difendeva la famiglia di prima diceva una cosa vera, che i figli hanno bisogno di cura e di tempo. Le femministe chiedevano perché il tempo dovesse essere sempre quello della stessa persona. A questa domanda molti paesi non hanno ancora risposto."
+  fonti: [viola, domitila, hooks, humanae, anderson-b]
+collegati:
+  - {id: suffragio, nota: "La conquista precedente."}
+  - {id: sessantotto, nota: "Le assemblee dove il movimento prese voce."}
+  - {id: diritti-civili, nota: "L’esempio e i limiti di un altro movimento."}
+  - {id: dichiarazione-1948, nota: "L’uguaglianza promessa nel 1948."}
+fonti:
+  - {id: beauvoir, tipo: primaria, citazione: "Simone de Beauvoir, Il secondo sesso, 1949"}
+  - {id: friedan, tipo: primaria, citazione: "Betty Friedan, La mistica della femminilità, 1963"}
+  - {id: carla, tipo: primaria, citazione: "Carla Lonzi e Rivolta femminile, Manifesto, luglio 1970"}
+  - {id: viola, tipo: primaria, citazione: "Atti del processo di Trapani, dicembre 1966, e interviste a Franca Viola"}
+  - {id: domitila, tipo: primaria, citazione: "Domitila Barrios de Chungara, Si me permiten hablar, 1977", nota: "Moglie di un minatore boliviano."}
+  - {id: hooks, tipo: primaria, citazione: "bell hooks, Ain’t I a Woman, 1981"}
+  - {id: relf, tipo: primaria, citazione: "Relf contro Weinberger, Tribunale distrettuale del District of Columbia, 1974", nota: "Sterilizzazioni forzate."}
+  - {id: saadawi, tipo: primaria, citazione: "Nawal al-Sa’dawi, Women and Sex, 1972, e Il volto nascosto di Eva, 1977"}
+  - {id: mathura, tipo: primaria, citazione: "Tukaram contro lo Stato del Maharashtra, Corte suprema indiana, 1978, e lettera aperta di giuristi, 1979"}
+  - {id: humanae, tipo: primaria, citazione: "Paolo VI, Humanae vitae, 25 luglio 1968"}
+  - {id: schlafly, tipo: primaria, citazione: "Phyllis Schlafly, «What’s Wrong with Equal Rights for Women?», febbraio 1972"}
+  - {id: leggi70, tipo: primaria, citazione: "Italia, leggi 898/1970, 151/1975, 194/1978 e 442/1981"}
+  - {id: islanda, tipo: primaria, citazione: "Archivio delle donne d’Islanda, documenti sulla giornata del 24 ottobre 1975"}
+  - {id: cedaw, tipo: primaria, citazione: "ONU, Convenzione sull’eliminazione di ogni forma di discriminazione contro le donne, 18 dicembre 1979"}
+  - {id: dobbs, tipo: primaria, citazione: "Corte suprema degli Stati Uniti, Dobbs contro Jackson, 24 giugno 2022"}
+  - {id: pillola, tipo: secondaria, citazione: "L. Marks, Sexual Chemistry: A History of the Contraceptive Pill, 2001"}
+  - {id: anderson-b, tipo: secondaria, citazione: "B. S. Anderson, J. P. Zinsser, A History of Their Own, 1988 e ed. successive"}

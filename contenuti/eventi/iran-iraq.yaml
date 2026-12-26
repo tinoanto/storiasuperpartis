@@ -1,0 +1,126 @@
+id: iran-iraq
+titolo: "La guerra tra Iran e Iraq"
+inizio: 1980
+fine: 1988
+dataTesto: "1980-1988"
+periodoLocale: "Iraq di Saddam Hussein, Iran di Khomeini"
+luoghi:
+  - {nome: "Khorramshahr", lat: 30.44, lon: 48.17}
+  - {nome: "Bassora", lat: 30.51, lon: 47.78}
+  - {nome: "Sardasht", lat: 36.16, lon: 45.48}
+  - {nome: "Isole Majnoon", lat: 31.1, lon: 47.6}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, religioni, economia]
+inBreve: "Saddam Hussein invade l’Iran pensando di vincere in poche settimane. Dopo due anni è respinto e l’Iran, invece di fermarsi, invade a sua volta. Ragazzi con una chiave al collo corrono sui campi minati. L’Iraq usa gas mortali con materiali comprati in Europa. Quasi tutti i governi vendono armi, a volte a entrambi. Otto anni dopo il confine è dov’era."
+antefatti:
+  - {quando: "1501-1975", testo: "Ottomani e persiani, poi Iraq e Iran, litigano sul fiume Shatt al-Arab. Nel 1975 un accordo fissa il confine.", fonti: [razoux, algeri75], evento: safavidi}
+  - {quando: "1979", testo: "La rivoluzione iraniana chiama gli sciiti iracheni a ribellarsi. Saddam prende tutto il potere e reprime.", fonti: [razoux, khomeini82], evento: iran-1979}
+fatti:
+  - {testo: "Il 22 settembre 1980 l’Iraq attaccò. Khorramshahr fu distrutta.", fonti: [onu91, razoux]}
+  - {testo: "Nel 1982 l’Iran riprese i propri territori. Khomeini rifiutò la tregua e continuò per abbattere Saddam.", fonti: [khomeini82, razoux]}
+  - {testo: "Dal 1983 l’Iraq usò iprite e gas nervini. Commissioni dell’ONU lo accertarono più volte. A Sardasht, nel 1987, furono colpiti i civili.", fonti: [gas, hiltermann]}
+  - {testo: "Bombardamenti e missili caddero sulle città di entrambi.", fonti: [razoux]}
+  - {testo: "Il 3 luglio 1988 una nave americana abbatté un aereo di linea iraniano con 290 persone.", fonti: [vincennes]}
+  - {testo: "La tregua cominciò il 20 agosto 1988. I morti furono probabilmente circa 500.000.", fonti: [razoux]}
+potere:
+  rapporto: "All’inizio un esercito moderno contro un paese in rivoluzione. Poi due Stati logorati, uno sostenuto da quasi tutti."
+  giustificazione: "Fermare l’esportazione della rivoluzione. Punire l’aggressore."
+  riscontro: "Saddam voleva territorio e primato arabo. Dal 1982 l’Iran combatteva per conquistare."
+  fonti: [onu91, khomeini82, razoux]
+bilancio:
+  vantaggio: "I mercanti d’armi di una quarantina di paesi. I guardiani della rivoluzione."
+  danno: "I soldati giovanissimi dei due paesi, i curdi, i civili gasati."
+  prevale: "Nessuno."
+  fonti: [hiltermann, razoux]
+prospettive:
+  - parte: "Iran"
+    ruolo: vittima
+    sintesi: "La via per Gerusalemme passa da Karbala."
+    racconto: "Aggredito e quasi solo, trovò nel martirio una spiegazione. Molti ragazzi volontari avevano tredici o quattordici anni."
+    voce: diretta
+    motivi:
+      obiettivi: "Respingere, poi abbattere Saddam."
+      timori: "Il mondo intero contro la rivoluzione."
+      convinzioni: "La guerra è una benedizione, disse Khomeini."
+    fonti: [khomeini82, basij]
+  - parte: "Iraq"
+    ruolo: responsabile
+    sintesi: "Difendiamo la porta orientale degli arabi."
+    racconto: "Saddam stracciò l’accordo in televisione. Molti sciiti iracheni combatterono lealmente per l’Iraq. Un tecnico disse che per gli insetti serve un insetticida."
+    voce: diretta
+    motivi:
+      obiettivi: "Lo Shatt al-Arab, il primato arabo."
+      timori: "Una rivolta sciita."
+      convinzioni: "Sono indeboliti, adesso o mai."
+    fonti: [saddam, hiltermann]
+  - parte: "Soldati"
+    ruolo: vittima
+    sintesi: "Scrissi alla madre di quello che avevo ucciso. Aveva le foto dei figli."
+    racconto: "Lettere trovate sui morti dei due eserciti si somigliano. Molti prigionieri tornarono dopo quindici o vent’anni."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "L’odore di aglio e di mele, cioè il gas."
+      convinzioni: "Siamo tutti e due musulmani."
+    fonti: [basij, prigionieriq]
+  - parte: "Stati Uniti, Europa, Unione Sovietica, monarchie del Golfo"
+    ruolo: terzo
+    sintesi: "Peccato che non possano perdere entrambi."
+    racconto: "La frase è attribuita a Kissinger. Washington passò informazioni a Baghdad sapendo dei gas e nello stesso tempo vendette missili a Teheran. Aziende tedesche fornirono gli impianti chimici."
+    voce: diretta
+    motivi:
+      obiettivi: "Petrolio, affari, contenere Khomeini."
+      timori: "Una vittoria iraniana."
+      convinzioni: "Un equilibrio ci conviene."
+    fonti: [cia88, hiltermann]
+  - parte: "Curdi"
+    ruolo: vittima
+    sintesi: "Tra due eserciti, tutti e due contro di noi."
+    racconto: "In Iraq e in Iran cercarono autonomia e furono usati da ciascuno contro l’altro."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia."
+      timori: "Il cielo giallo."
+      convinzioni: "I nostri soli amici sono le montagne."
+    fonti: [hiltermann]
+intreccio: "Uno credeva l’altro finito, l’altro credeva di avere Dio con sé. Una volta versato tanto sangue, fermarsi pareva tradirlo. I fornitori non avevano fretta."
+vociMancanti: "I bambini delle scuole coraniche mandati avanti. Gli arabi del Khuzestan. Gli egiziani e i sudanesi immigrati in Iraq e arruolati."
+valutazione:
+  consenso:
+    - {testo: "L’Iraq fu l’aggressore. Lo riconobbe il segretario generale dell’ONU nel 1991.", fonti: [onu91]}
+    - {testo: "L’Iraq usò armi chimiche in modo esteso e gli Stati occidentali lo sapevano.", fonti: [gas, cia88, hiltermann]}
+  contesi:
+    - {testo: "Quanti morirono. L’Iran dichiara circa 190-220.000 morti. Per l’Iraq si stimano 105-250.000 e più. Alcuni totali superano il milione.", fonti: [razoux]}
+    - {testo: "Se continuare dopo il 1982 fosse evitabile. In Iran lo discutono anche ex comandanti.", fonti: [khomeini82, razoux]}
+  miti:
+    - {mito: "Fu una guerra tra sunniti e sciiti.", realta: "Più di metà dei soldati iracheni era sciita.", fonti: [razoux, prigionieriq]}
+    - {mito: "Le chiavi del paradiso di plastica furono prodotte a milioni.", realta: "Ne parlano molti giornali dell’epoca. Alcuni storici non ne trovano prove certe, e pensano a piastrine o libretti di preghiera.", fonti: [basij, razoux]}
+certezza: {livello: alto, motivazione: "Rapporti dell’ONU, documenti americani e archivi iracheni presi nel 2003."}
+conseguenze:
+  breve:
+    - {testo: "Khomeini accetta la tregua dicendo che è come bere un calice di veleno.", fonti: [khomeini82]}
+  lungo:
+    - {testo: "L’Iraq indebitato invade il Kuwait nel 1990.", fonti: [razoux]}
+    - {testo: "L’Iran conclude di doversi fidare solo delle proprie armi. Decine di migliaia di gasati si curano ancora.", fonti: [hiltermann, gas]}
+lettura:
+  testo:
+    - "Il mondo sapeva dei gas, e lo scrisse in rapporti ben fatti. Quindici anni dopo quelle armi, ormai distrutte, furono la ragione di un’altra guerra. Quando si usavano davvero erano un dettaglio imbarazzante."
+    - "Saddam cominciò, e Khomeini poteva finire nel 1982. Metà dei morti cadde dopo quella data. Dare torto a chi ha cominciato non toglie la domanda a chi ha voluto continuare."
+  fonti: [khomeini82, saddam, basij, onu91, hiltermann]
+collegati:
+  - {id: iran-1979, nota: "La rivoluzione che Saddam temeva."}
+  - {id: safavidi, nota: "Il confine antico tra i due mondi."}
+  - {id: guerra-fredda, nota: "Le potenze che fornirono armi."}
+  - {id: karbala, nota: "Il luogo santo invocato dagli iraniani."}
+fonti:
+  - {id: algeri75, tipo: primaria, citazione: "Accordo di Algeri tra Iran e Iraq, 6 marzo 1975"}
+  - {id: saddam, tipo: primaria, citazione: "Saddam Hussein, discorso, 17 settembre 1980, e registrazioni del consiglio, Conflict Records Research Center"}
+  - {id: khomeini82, tipo: primaria, citazione: "Ruhollah Khomeini, discorsi, 1980-1982, e messaggio del 20 luglio 1988"}
+  - {id: basij, tipo: primaria, citazione: "Lettere e testamenti di volontari iraniani, 1980-1988, e testimonianze di reduci"}
+  - {id: prigionieriq, tipo: primaria, citazione: "Testimonianze di prigionieri iracheni e iraniani e comunicati della Croce Rossa, 1983-2003"}
+  - {id: gas, tipo: primaria, citazione: "Missioni del segretario generale ONU, rapporti sull’uso di armi chimiche, 1984-1988"}
+  - {id: vincennes, tipo: primaria, citazione: "ICAO, rapporto sull’abbattimento del volo Iran Air 655, dicembre 1988"}
+  - {id: cia88, tipo: primaria, citazione: "CIA, documenti sull’uso iracheno dei gas, 1983-1988, editi da Foreign Policy, 26 agosto 2013"}
+  - {id: onu91, tipo: primaria, citazione: "Segretario generale ONU, rapporto S/23273, 9 dicembre 1991"}
+  - {id: hiltermann, tipo: secondaria, citazione: "J. Hiltermann, A Poisonous Affair, 2007"}
+  - {id: razoux, tipo: secondaria, citazione: "P. Razoux, La guerre Iran-Irak, 2013"}

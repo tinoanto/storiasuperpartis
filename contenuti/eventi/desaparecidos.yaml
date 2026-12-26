@@ -1,0 +1,125 @@
+id: desaparecidos
+titolo: "I desaparecidos argentini"
+inizio: 1976
+fine: 1983
+dataTesto: "1976-1983"
+periodoLocale: "Argentina"
+luoghi:
+  - {nome: "Buenos Aires (ESMA)", lat: -34.54, lon: -58.46}
+  - {nome: "Plaza de Mayo", lat: -34.61, lon: -58.37}
+  - {nome: "Tucumán", lat: -26.82, lon: -65.22}
+  - {nome: "La Plata", lat: -34.92, lon: -57.95}
+aree: [sud-america]
+temi: [diritti]
+inBreve: "Li prendono di notte, su automobili senza targa. Le famiglie chiedono notizie e lo Stato risponde che forse sono all’estero. Molti, drogati, sono gettati vivi in mare dagli aerei. I bambini nati in prigionia sono regalati agli ufficiali. Quattordici donne con un fazzoletto bianco cominciano a girare in tondo davanti al palazzo del governo. Quattro mesi dopo il primo giro, anche tre di loro spariscono."
+antefatti:
+  - {quando: "1930-1973", testo: "Colpi di Stato ripetuti, il peronismo proibito per diciotto anni. Nascono guerriglie.", fonti: [novaro, feitlowitz]}
+  - {quando: "1973-1976", testo: "Perón ritorna. I Montoneros e l’ERP uccidono poliziotti, militari e imprenditori. Una banda di Stato, la Triplice A, uccide centinaia di oppositori.", fonti: [novaro, conadep], evento: cile-1973}
+fatti:
+  - {testo: "Il 24 marzo 1976 i militari presero il potere. La guerriglia era già quasi sconfitta.", fonti: [novaro, juicio85]}
+  - {testo: "Crearono oltre 340 centri clandestini. Nella Scuola di meccanica della marina, a Buenos Aires, passarono circa 5.000 persone.", fonti: [conadep, juicio85]}
+  - {testo: "L’ex ufficiale Adolfo Scilingo confessò nel 1995 i voli della morte.", fonti: [scilingo]}
+  - {testo: "Nel dicembre 1977 furono sequestrate tre fondatrici delle Madri di Plaza de Mayo, due suore francesi e altri. I corpi tornarono sulla spiaggia.", fonti: [madres, juicio85]}
+  - {testo: "Circa 500 bambini furono rubati. Le Nonne ne hanno ritrovati circa 140.", fonti: [abuelas]}
+  - {testo: "Dittature di sei paesi si scambiavano prigionieri nel piano Condor.", fonti: [condor]}
+potere:
+  rapporto: "Uno Stato intero contro persone legate e bendate."
+  giustificazione: "Una guerra sporca contro la sovversione."
+  riscontro: "Tra gli spariti molti erano operai, studenti, avvocati, suore. Una guerra non spiega i neonati."
+  fonti: [juicio85, conadep, abuelas]
+bilancio:
+  vantaggio: "Grandi imprese liberate dai sindacati. Ufficiali che rubarono case e figli."
+  danno: "Operai, giovani, donne incinte. Ebrei in proporzione più alta."
+  prevale: "I militari, fino alla sconfitta delle Malvinas nel 1982."
+  fonti: [conadep, novaro, feitlowitz]
+prospettive:
+  - parte: "Madri e nonne"
+    ruolo: vittima
+    sintesi: "Vivi li hanno presi, vivi li vogliamo."
+    racconto: "Azucena Villaflor propose di andare in piazza. Era vietato stare fermi in gruppo, perciò camminavano. Più tardi si divisero su indennizzi, politica e riesumazioni."
+    voce: diretta
+    motivi:
+      obiettivi: "Sapere, ritrovare i nipoti."
+      timori: "Il telefono che non suona."
+      convinzioni: "Il figlio non è un numero."
+    fonti: [madres, abuelas]
+  - parte: "Sequestrati sopravvissuti"
+    ruolo: vittima
+    sintesi: "Riconoscevo la stagione dall’odore che entrava sotto la benda."
+    racconto: "Alla ESMA alcuni furono costretti a lavorare. Tornati liberi si sentirono chiedere perché loro erano vivi."
+    voce: diretta
+    motivi:
+      obiettivi: "Raccontare i nomi."
+      timori: "Il rumore delle catene, il sospetto."
+      convinzioni: "Testimoniare è l’unica risposta."
+    fonti: [conadep, juicio85]
+  - parte: "Militari"
+    ruolo: responsabile
+    sintesi: "Il desaparecido è un’incognita, non ha entità, non è né morto né vivo."
+    racconto: "Lo disse Videla in conferenza stampa nel 1979. Prima di morire ammise che erano stati uccisi sette o ottomila. Si credevano difensori della civiltà cristiana."
+    voce: diretta
+    motivi:
+      obiettivi: "Eliminare la sinistra, riordinare l’economia."
+      timori: "Un’altra Cuba."
+      convinzioni: "Devono morire quanti sono necessari."
+    fonti: [videla]
+  - parte: "Guerriglieri"
+    ruolo: sconfitto
+    sintesi: "Credevamo che il popolo ci avrebbe seguito."
+    racconto: "Uccisero alcune centinaia di persone, anche con bombe. Alcuni dirigenti in esilio ordinarono ai giovani di tornare e li mandarono a morire. Alcuni reduci hanno fatto autocritica."
+    voce: diretta
+    motivi:
+      obiettivi: "Rivoluzione."
+      timori: "Il tradimento."
+      convinzioni: "La violenza di chi sta sopra viene prima."
+    fonti: [novaro, delbarco]
+  - parte: "Chiesa, imprese, alleati"
+    ruolo: terzo
+    sintesi: "Se ci sono cose da fare, fatele in fretta."
+    racconto: "Lo disse Kissinger al ministro degli Esteri argentino nel giugno 1976. Molti vescovi tacquero e un cappellano benedisse gli assassini. Altri preti furono uccisi. Il presidente Carter poi protestò."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, affari."
+      timori: "Il comunismo."
+      convinzioni: "Qualcosa avranno fatto."
+    fonti: [kissinger, conadep]
+intreccio: "Una società stanca della violenza accolse i militari come una pausa. La sparizione toglieva alle famiglie il lutto e agli altri la certezza. La frase che circolava, qualcosa avranno fatto, teneva buona la coscienza."
+vociMancanti: "Gli indigeni e i contadini di Tucumán. Le persone omosessuali e trans perseguitate, citate tardi nei rapporti. I poliziotti e i civili uccisi dalla guerriglia, le cui famiglie si sentono dimenticate."
+valutazione:
+  consenso:
+    - {testo: "Lo Stato attuò un piano sistematico di sequestro, tortura e uccisione. Lo stabilì il tribunale nel 1985.", fonti: [juicio85, conadep]}
+  contesi:
+    - {testo: "Quanti furono. La commissione documentò 8.961 casi, dichiarando la lista aperta. Le organizzazioni dicono 30.000. Il governo Milei usa la cifra bassa per ridurre il fatto, documenti militari del 1978 ne contavano già 22.000.", fonti: [conadep, condor, madres]}
+    - {testo: "Se chiamarlo genocidio. Alcuni tribunali argentini lo hanno fatto, altri giuristi preferiscono crimini contro l’umanità.", fonti: [juicio85, feitlowitz]}
+  miti:
+    - {mito: "Furono due demoni uguali.", realta: "La guerriglia commise omicidi. Lo Stato aveva leggi, tribunali e obblighi, e scelse campi segreti.", fonti: [juicio85, novaro]}
+certezza: {livello: alto, motivazione: "Un processo, una commissione, confessioni e l’identificazione genetica."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1983 torna la democrazia. Nel 1985 cinque comandanti sono condannati.", fonti: [juicio85]}
+  lungo:
+    - {testo: "Leggi e indulti bloccano i processi fino al 2005. Da allora oltre 1.200 persone sono state condannate.", fonti: [procura]}
+    - {testo: "Per dare un nome ai nipoti nasce un nuovo metodo genetico, l’indice di nonnità.", fonti: [abuelas]}
+lettura:
+  testo:
+    - "Un generale spiegò alla stampa che uno scomparso non esiste. Una madre risolse il problema scrivendo il nome del figlio su un pannolino e mettendoselo in testa. Vinse lei, con molta fatica e solo in parte."
+    - "Le vittime della guerriglia hanno diritto a essere ricordate, e molte famiglie lo chiedono con dignità. Chi le usa per dire che tutto fu pari sbaglia i conti. Trentamila o novemila, la differenza la conosce soltanto chi ha bruciato gli archivi."
+  fonti: [madres, videla, conadep, juicio85, novaro]
+collegati:
+  - {id: cile-1973, nota: "La dittatura vicina e alleata."}
+  - {id: guerra-fredda, nota: "La dottrina del nemico interno."}
+  - {id: guerra-algeria, nota: "Il metodo francese insegnato agli argentini."}
+  - {id: conquista-deserto, nota: "Un’altra violenza di Stato argentina."}
+fonti:
+  - {id: madres, tipo: primaria, citazione: "Madri di Plaza de Mayo, testimonianze, dal 1977, e dichiarazioni di Azucena Villaflor"}
+  - {id: abuelas, tipo: primaria, citazione: "Abuelas de Plaza de Mayo, casi risolti e archivio"}
+  - {id: conadep, tipo: primaria, citazione: "CONADEP, Nunca más, 20 settembre 1984", nota: "Commissione indipendente."}
+  - {id: juicio85, tipo: primaria, citazione: "Camera federale di Buenos Aires, sentenza contro i comandanti, 9 dicembre 1985"}
+  - {id: scilingo, tipo: primaria, citazione: "Horacio Verbitsky, Il volo, 1995", nota: "Confessione dell’ufficiale Scilingo."}
+  - {id: videla, tipo: primaria, citazione: "Jorge Rafael Videla, conferenza stampa, 13 dicembre 1979, e interviste a C. Reato, 2011-2012"}
+  - {id: delbarco, tipo: primaria, citazione: "Oscar del Barco, lettera, dicembre 2004", nota: "Autocritica di un sostenitore della guerriglia."}
+  - {id: kissinger, tipo: primaria, citazione: "Verbale dell’incontro tra H. Kissinger e C. Guzzetti, 10 giugno 1976, National Security Archive"}
+  - {id: condor, tipo: primaria, citazione: "Documenti sul piano Condor e rapporto di E. Arancibia Clavel, luglio 1978"}
+  - {id: procura, tipo: primaria, citazione: "Procura argentina per i crimini contro l’umanità, dati sulle condanne, marzo 2026"}
+  - {id: feitlowitz, tipo: secondaria, citazione: "M. Feitlowitz, A Lexicon of Terror, 1998"}
+  - {id: novaro, tipo: secondaria, citazione: "M. Novaro, V. Palermo, La dictadura militar 1976-1983, 2003"}

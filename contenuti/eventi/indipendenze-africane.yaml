@@ -115,6 +115,8 @@ collegati:
   - {id: mau-mau, nota: "La via armata in Kenya."}
   - {id: lumumba, nota: "L’indipendenza più contrastata."}
   - {id: biafra, nota: "Una guerra nata dentro quei confini."}
+  - {id: sahara-occidentale, nota: "L’ultima colonia africana."}
+  - {id: angola-mozambico, nota: "Le guerre dopo la partenza dei portoghesi."}
 fonti:
   - {id: manchester, tipo: primaria, citazione: "Quinto congresso panafricano, dichiarazione ai popoli coloniali, ottobre 1945"}
   - {id: nkrumah, tipo: primaria, citazione: "Kwame Nkrumah, discorso di Accra, 6 marzo 1957, e Neo-Colonialism, 1965"}

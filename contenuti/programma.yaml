@@ -239,19 +239,19 @@
     - biafra
     - occupazione-1967
     - sessantotto
-    - {quando: "1969", titolo: "La Luna"}
-    - {quando: "1960-1980", titolo: "I nuovi diritti delle donne"}
-    - {quando: "1971", titolo: "La nascita del Bangladesh e i suoi massacri"}
+    - luna
+    - diritti-donne
+    - bangladesh
     - cile-1973
-    - {quando: "dal 1975", titolo: "Il Sahara occidentale"}
-    - {quando: "1975-1990", titolo: "La guerra civile libanese"}
-    - {quando: "1975-2002", titolo: "Le guerre di Angola e Mozambico"}
+    - sahara-occidentale
+    - libano
+    - angola-mozambico
     - cambogia
     - timor-est
-    - {quando: "1976-1983", titolo: "I desaparecidos argentini"}
-    - {quando: "1979", titolo: "La rivoluzione iraniana"}
-    - {quando: "1979-1989", titolo: "L’invasione sovietica dell’Afghanistan"}
-    - {quando: "1980-1988", titolo: "La guerra tra Iran e Iraq"}
+    - desaparecidos
+    - iran-1979
+    - afghanistan-1979
+    - iran-iraq
     - {quando: "dal 1981", titolo: "L’AIDS"}
     - {quando: "1982", titolo: "Hama e la Siria degli Assad"}
     - {quando: "1983-2009", titolo: "La guerra civile in Sri Lanka"}

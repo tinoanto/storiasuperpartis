@@ -102,6 +102,7 @@ collegati:
   - {id: gaza, nota: "Una parte della popolazione di Gaza discende dai profughi del 1948."}
   - {id: spartizione-india, nota: "Negli stessi mesi, un’altra partenza britannica e un’altra divisione con milioni di profughi."}
   - {id: suez-ungheria, nota: "La guerra successiva."}
+  - {id: libano, nota: "I profughi in Libano e la guerra."}
 fonti:
   - {id: rkhalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020", nota: "Storico palestinese-americano; la sua famiglia ebbe un ruolo negli eventi."}
   - {id: onu181, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 181, 29 novembre 1947", nota: "Votata quando gran parte dell’Asia e dell’Africa era ancora sotto dominio coloniale e non votava."}
