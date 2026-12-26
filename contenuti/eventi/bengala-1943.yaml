@@ -99,6 +99,7 @@ collegati:
   - {id: spartizione-india, nota: "Quattro anni dopo il Bengala fu diviso."}
   - {id: holodomor, nota: "Un’altra carestia in cui contarono le scelte di governo, con responsabilità diverse."}
   - {id: hiroshima, nota: "La guerra contro il Giappone, che qui fece da sfondo e da giustificazione."}
+  - {id: bengala-1770, nota: "La carestia sotto la Compagnia inglese."}
 fonti:
   - {id: commissione, tipo: primaria, citazione: "Famine Inquiry Commission, Report on Bengal, 1945", nota: "Commissione nominata dal governo coloniale. Criticò le autorità locali e fu più cauta su Londra."}
   - {id: amery, tipo: primaria, citazione: "L. Amery, The Empire at Bay. Diaries 1929-1945, 1988", nota: "Ministro per l’India: testimone interno, spesso in contrasto con Churchill. Consultato attraverso studi."}

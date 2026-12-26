@@ -1,0 +1,109 @@
+id: bengala-1770
+titolo: "La Compagnia inglese e la fame in Bengala"
+inizio: 1757
+fine: 1773
+dataTesto: "1757-1773"
+periodoLocale: "dominio della East India Company"
+luoghi:
+  - {nome: "Palashi (Plassey)", lat: 23.8, lon: 88.25}
+  - {nome: "Murshidabad", lat: 24.18, lon: 88.27}
+  - {nome: "Calcutta", lat: 22.57, lon: 88.36}
+  - {nome: "Londra", lat: 51.51, lon: -0.13}
+aree: [asia-meridionale]
+temi: [economia, colonialismo]
+inBreve: "Una società per azioni compra il tradimento di un generale, vince una battaglia e si trova a governare la regione più ricca dell’India. Raccoglie le tasse per conto dei propri azionisti. Quando manca il raccolto, non smette. Muoiono milioni di persone. L’anno dopo le entrate aumentano, scrive il governatore, perché sono state riscosse con violenza."
+antefatti:
+  - {quando: "1717-1756", testo: "Il Bengala, quasi indipendente dai Moghul, vende tessuti a tutto il mondo. La Compagnia inglese ha privilegi doganali e ne abusa.", fonti: [marshall], evento: moghul}
+  - {quando: "1756", testo: "Il nababbo Siraj ud-Daula prende Calcutta. Prigionieri inglesi muoiono soffocati in una cella. Le cifre raccontate allora furono gonfiate.", fonti: [holwell, marshall]}
+fatti:
+  - {testo: "Nel giugno 1757 Robert Clive vinse a Plassey, dopo un accordo segreto con il generale Mir Jafar e i banchieri. Ricevette una fortuna personale.", fonti: [clive]}
+  - {testo: "Nel 1765 l’imperatore moghul cedette alla Compagnia il diritto di riscuotere le tasse del Bengala.", fonti: [diwani]}
+  - {testo: "Nel 1769-1770 mancarono le piogge. La Compagnia comprò riso per i soldati e ridusse pochissimo le tasse.", fonti: [becher, hastings]}
+  - {testo: "Il governatore Hastings scrisse che era morto un terzo degli abitanti, cioè circa dieci milioni. Studi recenti ritengono la cifra troppo alta e indicano da uno a pochi milioni.", fonti: [hastings, datta]}
+  - {testo: "Lo stesso rapporto dice che le entrate del 1771 superarono quelle precedenti la carestia, mantenute con la violenza.", fonti: [hastings]}
+potere:
+  rapporto: "Una compagnia con esercito proprio, responsabile solo verso azionisti lontani."
+  giustificazione: "Riscuotiamo imposte legali per incarico dell’imperatore."
+  riscontro: "I suoi stessi funzionari, come Becher, scrissero che il paese era stato rovinato dal nuovo sistema."
+  fonti: [becher, hastings, marshall]
+bilancio:
+  vantaggio: "Azionisti, funzionari tornati ricchi, i banchieri e i proprietari che si allearono in tempo."
+  danno: "Contadini, tessitori e braccianti del Bengala e del Bihar."
+  prevale: "La Compagnia, poi la Corona britannica fino al 1947."
+  fonti: [clive, datta, marshall]
+prospettive:
+  - parte: "La Compagnia e Clive"
+    ruolo: responsabile
+    sintesi: "Resto stupito della mia moderazione."
+    racconto: "Lo disse in parlamento, ricordando i tesori di Murshidabad aperti davanti a lui. Alcuni funzionari speculavano sul riso."
+    voce: diretta
+    motivi:
+      obiettivi: "Dividendi, fortune personali."
+      timori: "Fallimento, francesi, azionisti."
+      convinzioni: "Il mercato non va disturbato."
+    fonti: [clive, becher]
+  - parte: "Nababbi e corte del Bengala"
+    ruolo: sconfitto
+    sintesi: "Questi mercanti si credono sovrani."
+    racconto: "Lo storico Ghulam Husain Tabatabai, nobile bengalese, descrive governanti incapaci e inglesi che comandano senza ascoltare nessuno né restare abbastanza da conoscere il paese."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere l’autorità."
+      timori: "Rivali in casa, più numerosi degli inglesi."
+      convinzioni: "Il principe deve essere accessibile a chi soffre."
+    fonti: [ghulam]
+  - parte: "Contadini e tessitori"
+    ruolo: vittima
+    sintesi: "Prima il riso, poi i semi, poi i figli."
+    racconto: "Lo raccontano i funzionari: vendettero attrezzi, bambini, mangiarono foglie. I tessitori erano obbligati a vendere alla Compagnia a prezzi fissati da lei. Bande di asceti e contadini affamati assalirono i magazzini."
+    voce: altrui
+    motivi:
+      obiettivi: "Mangiare, tenere il campo."
+      timori: "L’esattore che arriva anche quando non c’è raccolto."
+      convinzioni: "Chi governa deve nutrire."
+    fonti: [becher, datta]
+  - parte: "Critici britannici"
+    ruolo: osservatore
+    sintesi: "Uccelli da preda e di passaggio."
+    racconto: "Edmund Burke chiamò così i giovani funzionari. Horace Walpole paragonò la Compagnia agli spagnoli in Perù. Altri difesero l’impero chiedendo solo regole."
+    voce: diretta
+    interessi: "Giustizia, o paura che quel denaro corrompesse il parlamento."
+    fonti: [burke]
+intreccio: "Un traffico di stoffe divenne una riscossione di tasse, perché rendeva di più. Chi decideva a Londra leggeva bilanci. Il funzionario che chiedeva clemenza rischiava il posto. La siccità fece il resto."
+vociMancanti: "I morti non hanno registri. Nelle canzoni e nelle leggende del Bengala la carestia si chiama Chhiyattarer monnontor, la fame dell’anno 76."
+valutazione:
+  consenso:
+    - {testo: "La siccità fu naturale. Fisco e speculazione aggravarono molto le conseguenze.", fonti: [datta, marshall]}
+  contesi:
+    - {testo: "Quanti morirono.", fonti: [hastings, datta]}
+    - {testo: "Quanto la ricchezza presa in Bengala finanziò l’industria inglese.", fonti: [marshall]}
+  miti:
+    - {mito: "Gli inglesi conquistarono l’India con pochi eroi.", realta: "A Plassey combatterono soprattutto soldati indiani, e la vittoria era stata comprata.", fonti: [clive, marshall]}
+certezza: {livello: medio, motivazione: "I rapporti interni della Compagnia ammettono la gravità. Il numero dei morti è molto incerto."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1773 il governo salva la Compagnia dal fallimento e le permette di vendere tè in America.", fonti: [teaact]}
+  lungo:
+    - {testo: "Nel 1943 un’altra carestia colpisce il Bengala sotto governo britannico.", fonti: [datta]}
+    - {testo: "Il Bengala passa in un secolo da esportatore di tessuti a mercato per quelli inglesi.", fonti: [marshall]}
+lettura:
+  testo:
+    - "Hastings scrisse una sola frase con dentro tutto: gli abitanti diminuiti di un terzo e le entrate mantenute. La scrisse come un problema di gestione."
+    - "Nessuno a Londra volle quella strage. Un’impresa che guadagna dove nessuno la controlla non ha bisogno di volerla. Basta che la lettera arrivi dopo i dividendi."
+  fonti: [hastings, becher, ghulam, datta]
+collegati:
+  - {id: moghul, nota: "L’impero di cui la Compagnia prese le tasse."}
+  - {id: bengala-1943, nota: "La carestia di centosettant’anni dopo."}
+  - {id: banda, nota: "La compagnia rivale, olandese."}
+  - {id: sette-anni, nota: "La guerra mondiale in cui avvenne la conquista."}
+fonti:
+  - {id: clive, tipo: primaria, citazione: "Robert Clive, lettere, 1757, e testimonianza al parlamento, 1772-1773"}
+  - {id: holwell, tipo: primaria, citazione: "J. Z. Holwell, A Genuine Narrative, 1758", nota: "Racconto della cella di Calcutta, ritenuto esagerato."}
+  - {id: diwani, tipo: primaria, citazione: "Decreto dell’imperatore Shah Alam II, 12 agosto 1765"}
+  - {id: becher, tipo: primaria, citazione: "Richard Becher, lettere al comitato di Calcutta, maggio 1769 e 1770", nota: "Funzionario della Compagnia, critico."}
+  - {id: hastings, tipo: primaria, citazione: "Warren Hastings, lettera ai direttori, 3 novembre 1772", nota: "Ammissione della Compagnia."}
+  - {id: ghulam, tipo: primaria, citazione: "Ghulam Husain Tabatabai, Seir mutaqherin, 1781-1782"}
+  - {id: burke, tipo: primaria, citazione: "Edmund Burke, discorso sull’India Bill, 1 dicembre 1783"}
+  - {id: teaact, tipo: primaria, citazione: "Tea Act, 1773"}
+  - {id: marshall, tipo: secondaria, citazione: "P. J. Marshall, Bengal: The British Bridgehead, 1987"}
+  - {id: datta, tipo: secondaria, citazione: "R. Datta, Society, Economy and the Market: Commercialization in Rural Bengal, 2000", nota: "Storico indiano, rivede al ribasso le cifre."}

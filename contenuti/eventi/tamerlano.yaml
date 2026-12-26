@@ -104,6 +104,7 @@ collegati:
   - {id: mahmud-ghazna, nota: "Un altro conquistatore dell’India diventato simbolo."}
   - {id: costantinopoli-1453, nota: "La conquista ottomana che la sua vittoria ritardò."}
   - {id: moghul, nota: "L’impero fondato in India da un suo discendente."}
+  - {id: nadir-shah, nota: "Un altro saccheggio di Delhi."}
 fonti:
   - {id: yazdi, tipo: primaria, citazione: "Sharaf al-Din Yazdi, Zafarnama, 1425, e Nizam al-Din Shami, Zafarnama, 1404", nota: "Storie di corte."}
   - {id: abru, tipo: primaria, citazione: "Hafiz-i Abru, cronaca, inizio XV secolo", nota: "Testimone a Isfahan, al servizio dei Timuridi."}

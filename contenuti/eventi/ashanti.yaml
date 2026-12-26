@@ -1,0 +1,122 @@
+id: ashanti
+titolo: "L’impero ashanti"
+inizio: 1701
+fine: 1900
+dataTesto: "1701-1900"
+periodoLocale: "Costa d’Oro, Africa occidentale"
+luoghi:
+  - {nome: "Kumasi (Ghana)", lat: 6.69, lon: -1.62}
+  - {nome: "Elmina (Ghana)", lat: 5.08, lon: -1.35}
+  - {nome: "Cape Coast (Ghana)", lat: 5.1, lon: -1.24}
+aree: [africa-subsahariana]
+temi: [guerre, economia, colonialismo]
+inBreve: "Un sacerdote fa scendere dal cielo, si racconta, uno sgabello d’oro che contiene l’anima di un popolo. Attorno a esso gli ashanti costruiscono uno Stato ricco di oro, strade e funzionari. Si espandono vincendo i vicini, e vendono prigionieri agli europei. Poi arriva il turno loro. Gli inglesi bruciano la capitale e chiedono lo sgabello per sedervisi."
+antefatti:
+  - {quando: "XV-XVII secolo", testo: "L’oro attira portoghesi, olandesi e inglesi sulla costa. In cambio arrivano fucili. Dalla fine del Seicento la merce principale diventano le persone.", fonti: [mccaskie, shumway], evento: tratta-atlantica}
+  - {quando: "fino al 1701", testo: "Gli ashanti pagano tributo al regno di Denkyira.", fonti: [wilks]}
+fatti:
+  - {testo: "Nel 1701 Osei Tutu, con il sacerdote Okomfo Anokye, sconfisse Denkyira e unì i principati attorno allo sgabello d’oro.", fonti: [tradizione, wilks]}
+  - {testo: "Nel Settecento l’impero sottomise Akyem, Gonja, Dagomba e altri. I popoli del nord dovevano tributi annuali in schiavi.", fonti: [bowdich, wilks]}
+  - {testo: "Dopo l’abolizione britannica della tratta, nel 1807, l’impero vendette soprattutto oro e cola. Gli schiavi rimasti a lavorare nel paese aumentarono.", fonti: [bowdich, wilks]}
+  - {testo: "Nel 1874 un esercito britannico saccheggiò e bruciò Kumasi. Nel 1896 il re Prempeh I fu arrestato ed esiliato alle Seychelles.", fonti: [stanley, prempeh]}
+  - {testo: "Nel 1900 il governatore Hodgson chiese lo sgabello d’oro. Yaa Asantewaa, regina madre di Ejisu, guidò l’assedio del forte. Gli inglesi vinsero e annessero il paese.", fonti: [hodgson, boahen]}
+potere:
+  rapporto: "Prima un impero africano sopra i vicini. Poi l’impero britannico, con mitragliatrici, sopra quello."
+  giustificazione: "Gli ashanti: gli antenati ci hanno unito. Gli inglesi: fermare schiavitù e sacrifici umani."
+  riscontro: "Schiavitù e sacrifici di condannati e prigionieri esistevano. Gli inglesi però avevano comprato schiavi in quei forti per due secoli, e nel 1874 volevano soprattutto il commercio e l’oro."
+  fonti: [bowdich, stanley, boahen]
+bilancio:
+  vantaggio: "I re e i mercanti ashanti, i negrieri europei. Poi la Corona britannica e le compagnie minerarie."
+  danno: "I popoli tributari del nord e i prigionieri venduti. Poi gli ashanti sconfitti."
+  prevale: "La Gran Bretagna fino al 1957. La monarchia ashanti esiste ancora."
+  fonti: [wilks, boahen, shumway]
+prospettive:
+  - parte: "Sovrani ashanti"
+    ruolo: vincitore
+    sintesi: "Gli inglesi dicono che la tratta è cattiva. Perché prima la dicevano buona?"
+    racconto: "Osei Bonsu lo chiese nel 1820 all’inviato Dupuis. Spiegò che non faceva guerra per prendere schiavi, ma che dei prigionieri doveva pur fare qualcosa."
+    voce: diretta
+    motivi:
+      obiettivi: "Unità, tributi, accesso alla costa."
+      timori: "Rivolte delle province, alleanze tra fante e inglesi."
+      convinzioni: "Lo sgabello è l’anima del popolo."
+    fonti: [dupuis, tradizione]
+  - parte: "Popoli sottomessi e schiavizzati"
+    ruolo: vittima
+    sintesi: "Ogni anno il tributo ha un volto."
+    racconto: "Le fonti del nord ricordano le consegne di persone a Kumasi. Nei villaggi ashanti è ancora scortese chiedere a qualcuno la sua origine: potrebbe discendere da uno schiavo."
+    voce: altrui
+    motivi:
+      obiettivi: "Protezione dalle razzie."
+      timori: "La vendita sulla costa, il coltello ai funerali dei re."
+      convinzioni: "Raccolte da altri, raramente."
+    fonti: [wilks, shumway]
+  - parte: "Fante e popoli della costa"
+    ruolo: terzo
+    sintesi: "Ci servono gli inglesi, e non vogliamo che comandino."
+    racconto: "Vivevano tra i forti europei e l’impero dell’interno. Nel 1871 scrissero una costituzione per governarsi da soli. Gli inglesi arrestarono i promotori."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, commercio."
+      timori: "L’invasione ashanti."
+      convinzioni: "Possiamo governarci con leggi nostre."
+    fonti: [fante]
+  - parte: "Britannici"
+    ruolo: responsabile
+    sintesi: "Dov’è lo sgabello? Perché non ci sto seduto io?"
+    racconto: "Così il governatore Hodgson ai capi riuniti, nel marzo 1900. Il giornalista Stanley descrisse l’incendio di Kumasi e la vendita all’asta degli oggetti del palazzo."
+    voce: diretta
+    motivi:
+      obiettivi: "Oro, prestigio, escludere i francesi."
+      timori: "Una guerra africana costosa."
+      convinzioni: "L’impero porta civiltà."
+    fonti: [hodgson, stanley]
+  - parte: "Yaa Asantewaa e gli insorti"
+    ruolo: sconfitto
+    sintesi: "Se gli uomini non vanno, andremo noi donne."
+    racconto: "Le parole sono tramandate a voce. Aveva circa sessant’anni e il nipote in esilio con il re. Morì prigioniera alle Seychelles nel 1921."
+    voce: altrui
+    motivi:
+      obiettivi: "Riavere il re, salvare lo sgabello."
+      timori: "La fine del popolo."
+      convinzioni: "Nessuno straniero può toccare ciò che è sacro."
+    fonti: [boahen, tradizione]
+intreccio: "I fucili comprati sulla costa servivano a catturare le persone che pagavano altri fucili. Un impero nato per liberarsi da un tributo ne impose ad altri. Quando gli europei passarono dal comprare al possedere, trovarono vicini pronti ad aiutarli."
+vociMancanti: "Le persone sacrificate e vendute. Quelle dei regni del nord, di cui restano tradizioni poco ascoltate. Gli schiavi domestici, di cui in Ghana si parla con imbarazzo."
+valutazione:
+  consenso:
+    - {testo: "Fu uno degli Stati più organizzati dell’Africa precoloniale, e ricavò parte della sua forza dalla schiavitù.", fonti: [wilks, mccaskie]}
+  contesi:
+    - {testo: "Quanto dipendesse dalla tratta e quanto dall’oro.", fonti: [wilks, shumway]}
+    - {testo: "Quanto fossero frequenti i sacrifici umani. Gli europei esagerarono, le esecuzioni rituali però ci furono.", fonti: [bowdich, mccaskie]}
+  miti:
+    - {mito: "Gli europei catturavano gli schiavi nell’interno.", realta: "Quasi sempre li compravano da Stati e mercanti africani. La domanda, le navi e il mercato erano europei.", fonti: [shumway, dupuis]}
+certezza: {livello: medio, motivazione: "Visitatori, archivi e tradizioni orali si completano. Le voci dei popoli sottomessi mancano."}
+conseguenze:
+  breve:
+    - {testo: "La Gran Bretagna ottiene un’indennità in oro mai pagata del tutto.", fonti: [stanley]}
+  lungo:
+    - {testo: "Nel 1957 il Ghana ottiene l’indipendenza, tra i primi paesi dell’Africa subsahariana.", fonti: [boahen]}
+    - {testo: "Nel 2024 due musei di Londra restituiscono in prestito parte degli oggetti presi.", fonti: [musei]}
+lettura:
+  testo:
+    - "Osei Bonsu mise l’inviato inglese davanti a una domanda senza buona risposta. Resta senza risposta anche per lui: chi era venduto non aveva chiesto se la guerra fosse giusta."
+    - "Lo sgabello non fu mai consegnato. Quell’oggetto unì un popolo, ne sottomise altri e poi ne guidò la resistenza. Raccontare una sola di queste storie sarebbe più facile."
+  fonti: [dupuis, hodgson, wilks, boahen]
+collegati:
+  - {id: tratta-atlantica, nota: "Il commercio che legò l’impero all’Europa."}
+  - {id: mansa-musa, nota: "Un altro impero dell’oro, più a nord."}
+  - {id: congo, nota: "La conquista coloniale nel centro dell’Africa."}
+fonti:
+  - {id: tradizione, tipo: primaria, citazione: "Tradizioni orali ashanti, tra cui la Storia degli Ashanti compilata sotto Prempeh II, anni 1930-1940", nota: "Voce della corte."}
+  - {id: bowdich, tipo: primaria, citazione: "T. E. Bowdich, Mission from Cape Coast Castle to Ashantee, 1819"}
+  - {id: dupuis, tipo: primaria, citazione: "J. Dupuis, Journal of a Residence in Ashantee, 1824"}
+  - {id: fante, tipo: primaria, citazione: "Costituzione della Confederazione fante, Mankessim, 1871"}
+  - {id: stanley, tipo: primaria, citazione: "H. M. Stanley, Coomassie and Magdala, 1874"}
+  - {id: prempeh, tipo: primaria, citazione: "Prempeh I, The History of Ashanti Kings, scritto in esilio, 1907"}
+  - {id: hodgson, tipo: primaria, citazione: "Discorso di Frederick Hodgson ai capi, Kumasi, 28 marzo 1900"}
+  - {id: musei, tipo: primaria, citazione: "British Museum e Victoria and Albert Museum, accordo di prestito con il Manhyia Palace Museum, 2024"}
+  - {id: wilks, tipo: secondaria, citazione: "I. Wilks, Asante in the Nineteenth Century, 1975"}
+  - {id: mccaskie, tipo: secondaria, citazione: "T. C. McCaskie, State and Society in Pre-colonial Asante, 1995"}
+  - {id: shumway, tipo: secondaria, citazione: "R. Shumway, The Fante and the Transatlantic Slave Trade, 2011"}
+  - {id: boahen, tipo: secondaria, citazione: "A. A. Boahen, Yaa Asantewaa and the Asante-British War of 1900-1, 2003", nota: "Storico ghanese."}

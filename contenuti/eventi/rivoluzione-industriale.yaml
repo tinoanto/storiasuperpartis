@@ -1,0 +1,118 @@
+id: rivoluzione-industriale
+titolo: "La rivoluzione industriale"
+inizio: 1760
+fine: 1850
+dataTesto: "circa 1760-1850"
+periodoLocale: "Gran Bretagna, poi Europa e Nord America"
+luoghi:
+  - {nome: "Manchester", lat: 53.48, lon: -2.24}
+  - {nome: "Ironbridge", lat: 52.63, lon: -2.49}
+  - {nome: "New Lanark", lat: 55.66, lon: -3.78}
+  - {nome: "Dacca", lat: 23.72, lon: 90.41}
+aree: [europa, asia-meridionale, nord-america]
+temi: [economia, scienza, diritti]
+inBreve: "Macchine, carbone e fabbriche moltiplicano ciò che un essere umano può produrre. In due secoli la povertà di gran parte del mondo diminuirà come mai prima. Le prime generazioni pagano con turni di quattordici ore, bambini al telaio e città dove a Manchester un operaio vive in media diciassette anni. Il cotone lo raccolgono persone in schiavitù."
+antefatti:
+  - {quando: "XVII-XVIII secolo", testo: "Schiavitù e commercio coloniale danno all’Inghilterra zucchero, cotone, capitali e mercati.", fonti: [berg], evento: tratta-atlantica}
+  - {quando: "XVIII secolo", testo: "I tessuti indiani dominano il mercato mondiale. Londra ne vieta l’importazione nel 1701 e 1721, e gli inglesi cercano di imitarli a macchina.", fonti: [parthasarathi]}
+  - {quando: "1750-1830", testo: "Con le recinzioni molti contadini perdono le terre comuni e cercano salario.", fonti: [humphries]}
+fatti:
+  - {testo: "Tra il 1764 e il 1785 filatoi meccanici, la macchina a vapore di Watt e il telaio di Cartwright cambiarono la produzione.", fonti: [allen]}
+  - {testo: "In molte fabbriche tessili tra un terzo e metà degli operai erano bambini o ragazzi.", fonti: [sadler, humphries]}
+  - {testo: "Nel 1842 l’inchiesta di Chadwick calcolò l’età media di morte a Manchester: 38 anni tra i benestanti e 17 tra gli operai, per la forte mortalità infantile.", fonti: [chadwick]}
+  - {testo: "Tra il 1811 e il 1816 i luddisti distrussero telai. Il parlamento punì il reato con la morte.", fonti: [luddisti]}
+  - {testo: "Leggi del 1833 e del 1847 limitarono il lavoro dei bambini e poi delle donne.", fonti: [leggi]}
+potere:
+  rapporto: "Pochi proprietari di macchine davanti a famiglie che potevano solo accettare o avere fame. Un impero che apriva i mercati altrui e chiudeva i propri."
+  giustificazione: "Il libero mercato arricchisce tutti."
+  riscontro: "Alla lunga i redditi crebbero. Nei primi decenni i salari rimasero quasi fermi mentre la produzione aumentava. Le leggi vietavano ai lavoratori di unirsi."
+  fonti: [allen, humphries, sadler]
+bilancio:
+  vantaggio: "Industriali, banchieri, proprietari di miniere. Nel tempo, la maggioranza degli abitanti dei paesi industriali."
+  danno: "Operai delle prime generazioni, soprattutto bambini. Schiavi del cotone. Tessitori indiani."
+  prevale: "La Gran Bretagna, officina del mondo fino a fine Ottocento."
+  fonti: [allen, berg, parthasarathi]
+prospettive:
+  - parte: "Industriali e inventori"
+    ruolo: vincitore
+    sintesi: "Vendo ciò che tutto il mondo desidera: la potenza."
+    racconto: "Matthew Boulton lo disse a un visitatore. Molti venivano dal nulla e lavoravano senza sosta. Robert Owen, padrone anche lui, dimostrò a New Lanark che si guadagnava pure riducendo le ore."
+    voce: diretta
+    motivi:
+      obiettivi: "Profitto, prestigio, ingegno."
+      timori: "Concorrenza, macchine distrutte."
+      convinzioni: "Il lavoro e il risparmio salvano."
+    fonti: [boulton, owen]
+  - parte: "Operai e bambini"
+    ruolo: vittima
+    sintesi: "Cominciai a sei anni. Se rallentavo, mi frustavano."
+    racconto: "Elizabeth Bentley, 23 anni e già deforme, lo raccontò al parlamento nel 1832. Altri ricordano con orgoglio il primo salario e l’indipendenza dalla famiglia."
+    voce: diretta
+    motivi:
+      obiettivi: "Pane, riposo, scuola."
+      timori: "Infortuni, multe, l’ospizio dei poveri."
+      convinzioni: "Una giornata giusta per una paga giusta."
+    fonti: [sadler, humphries]
+  - parte: "Luddisti e artigiani"
+    ruolo: sconfitto
+    sintesi: "Distruggeremo le macchine dannose al bene comune."
+    racconto: "Così una loro lettera. Non odiavano ogni macchina. Colpivano quelle usate per pagare meno e produrre peggio."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare un mestiere e un prezzo equo."
+      timori: "La miseria."
+      convinzioni: "Il lavoro ben fatto ha dei diritti."
+    fonti: [luddisti]
+  - parte: "Tessitori indiani e schiavi del cotone"
+    ruolo: vittima
+    sintesi: "Abito Bengala, e per il vostro cotone non pagate dazio qui, mentre io lo pago da voi."
+    racconto: "È il senso di una petizione di mercanti di Calcutta del 1831. Intanto le piantagioni americane moltiplicavano gli schiavi, da 700.000 nel 1790 a quasi quattro milioni nel 1860."
+    voce: diretta
+    motivi:
+      obiettivi: "Vendere alla pari. Essere liberi."
+      timori: "La rovina, la frusta."
+      convinzioni: "Una stessa legge per tutti i sudditi."
+    fonti: [petizione1831, berg]
+intreccio: "Salari alti e carbone a buon mercato rendevano conveniente la macchina in Inghilterra. Colonie e schiavitù fornivano materia prima e clienti. Ogni innovazione abbassava un prezzo e toglieva il lavoro a qualcuno, spesso molto lontano."
+vociMancanti: "I bambini raccolti dagli orfanotrofi e mandati in fabbrica. Le persone morte per il fumo, che nessuno contò. Gli animali e i fiumi."
+valutazione:
+  consenso:
+    - {testo: "Fu una svolta senza precedenti, che dopo il 1850 migliorò le condizioni di vita di molti.", fonti: [allen, humphries]}
+  contesi:
+    - {testo: "Se le prime generazioni di operai vissero meglio o peggio. Le stime più pessimiste e più ottimiste differiscono molto.", fonti: [humphries, allen]}
+    - {testo: "Quanto contò la schiavitù. Eric Williams la ritenne decisiva. Berg e Hudson la considerano importante, altri marginale.", fonti: [williams, berg, eltis]}
+  miti:
+    - {mito: "Avvenne in Inghilterra perché gli inglesi erano più ingegnosi.", realta: "Contarono carbone, salari, impero e protezione dalla concorrenza indiana.", fonti: [allen, parthasarathi]}
+    - {mito: "Schiavitù e industria moderna sono opposte.", realta: "Per decenni crebbero insieme.", fonti: [berg]}
+certezza: {livello: alto, motivazione: "Inchieste e statistiche sono abbondanti. Il bilancio tra vantaggi e costi è discusso."}
+conseguenze:
+  breve:
+    - {testo: "Crescono città senza fogne, e arrivano colera e scioperi.", fonti: [chadwick]}
+  lungo:
+    - {testo: "Nascono sindacati, socialismo e Stato sociale.", fonti: [leggi, owen]}
+    - {testo: "Comincia l’aumento dell’anidride carbonica che scalda il pianeta.", fonti: [clima]}
+lettura:
+  testo:
+    - "Chi oggi vive a lungo, legge di notte e non perde figli per fame deve qualcosa a quelle macchine. Lo deve anche a Elizabeth Bentley, che non ne ebbe nulla."
+    - "Si poteva fare diversamente? Owen lo provò nella propria fabbrica e guadagnò lo stesso. La sofferenza non era tutta necessaria. Una parte era solo comoda."
+  fonti: [sadler, owen, humphries, berg]
+collegati:
+  - {id: tratta-atlantica, nota: "Il lavoro schiavo che riforniva le fabbriche."}
+  - {id: bengala-1770, nota: "La conquista della terra dei tessuti."}
+  - {id: guerra-oppio, nota: "I mercati aperti con le navi da guerra."}
+  - {id: metalli, nota: "Un’altra tecnica che cambiò i rapporti di potere."}
+fonti:
+  - {id: sadler, tipo: primaria, citazione: "Parlamento britannico, testimonianze alla commissione Sadler sul lavoro in fabbrica, 1832", nota: "Raccolte per sostenere la riforma."}
+  - {id: chadwick, tipo: primaria, citazione: "Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population, 1842"}
+  - {id: luddisti, tipo: primaria, citazione: "Lettere e proclami luddisti, 1811-1816, editi da K. Binfield, 2004, e Frame Breaking Act, 1812"}
+  - {id: boulton, tipo: primaria, citazione: "Matthew Boulton, in J. Boswell, Life of Johnson, 1776"}
+  - {id: owen, tipo: primaria, citazione: "Robert Owen, A New View of Society, 1813-1816"}
+  - {id: petizione1831, tipo: primaria, citazione: "Petizione dei mercanti del Bengala al Privy Council, 1831"}
+  - {id: leggi, tipo: primaria, citazione: "Factory Act, 1833, e Ten Hours Act, 1847"}
+  - {id: clima, tipo: primaria, citazione: "IPCC, Sesto rapporto di valutazione, 2021"}
+  - {id: allen, tipo: secondaria, citazione: "R. C. Allen, The British Industrial Revolution in Global Perspective, 2009"}
+  - {id: humphries, tipo: secondaria, citazione: "J. Humphries, Childhood and Child Labour in the British Industrial Revolution, 2010", nota: "Usa 600 autobiografie operaie."}
+  - {id: parthasarathi, tipo: secondaria, citazione: "P. Parthasarathi, Why Europe Grew Rich and Asia Did Not, 2011"}
+  - {id: williams, tipo: secondaria, citazione: "E. Williams, Capitalism and Slavery, 1944"}
+  - {id: berg, tipo: secondaria, citazione: "M. Berg, P. Hudson, Slavery, Capitalism and the Industrial Revolution, 2023"}
+  - {id: eltis, tipo: secondaria, citazione: "D. Eltis, S. L. Engerman, «The Importance of Slavery and the Slave Trade to Industrializing Britain», Journal of Economic History 60, 2000"}

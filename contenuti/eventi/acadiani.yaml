@@ -1,0 +1,112 @@
+id: acadiani
+titolo: "La cacciata degli acadiani"
+inizio: 1755
+fine: 1764
+dataTesto: "1755-1764"
+periodoLocale: "Nuova Scozia, America del Nord"
+luoghi:
+  - {nome: "Grand-Pré (Nuova Scozia)", lat: 45.11, lon: -64.31}
+  - {nome: "Louisbourg", lat: 45.89, lon: -59.99}
+  - {nome: "Lafayette (Louisiana)", lat: 30.22, lon: -92.02}
+aree: [nord-america]
+temi: [migrazioni, guerre, colonialismo]
+inBreve: "Coloni francesi vivono da un secolo su terre strappate alle maree e non vogliono combattere per nessuno. Il governatore britannico chiama gli uomini in chiesa, li arresta e carica le famiglie sulle navi. Le case sono bruciate. Migliaia muoiono. Gli alleati mi’kmaq, a cui quella terra apparteneva, sono cacciati con taglie sugli scalpi."
+antefatti:
+  - {quando: "dal 1604", testo: "Coloni francesi si stabiliscono nella baia di Fundy. Con dighe rendono coltivabili le paludi e vivono in rapporti spesso buoni con i mi’kmaq.", fonti: [faragher]}
+  - {quando: "1713-1749", testo: "La Francia cede la regione alla Gran Bretagna. Gli acadiani giurano neutralità. Nel 1749 il governatore Cornwallis fonda Halifax e mette una taglia sui mi’kmaq.", fonti: [cornwallis, faragher]}
+fatti:
+  - {testo: "Nel luglio 1755 il governatore Lawrence decise la deportazione, senza ordine esplicito da Londra.", fonti: [lawrence, griffiths]}
+  - {testo: "Il 5 settembre il colonnello Winslow lesse agli uomini chiusi nella chiesa di Grand-Pré che terre e bestiame erano confiscati.", fonti: [winslow]}
+  - {testo: "Tra 10.000 e 11.500 persone, su circa 14.000, furono deportate in più fasi. Le stime dei morti per malattia, naufragio e fame arrivano a 5.000.", fonti: [faragher, leblanc]}
+  - {testo: "Nel 1756 Lawrence rinnovò le taglie sugli scalpi mi’kmaq.", fonti: [taglia]}
+potere:
+  rapporto: "Un impero in guerra contro contadini disarmati, e contro un popolo indigeno di poche migliaia di persone."
+  giustificazione: "Rifiutano il giuramento senza riserve e aiutano il nemico."
+  riscontro: "Una minoranza aveva combattuto con i francesi. Furono deportati tutti, anche chi alla fine offriva di giurare. Coloni del New England aspettavano già quelle terre."
+  fonti: [lawrence, petizione, faragher]
+bilancio:
+  vantaggio: "I coloni del New England, a cui dal 1760 furono date le terre."
+  danno: "Gli acadiani e i mi’kmaq."
+  prevale: "La Gran Bretagna. Le due comunità però esistono ancora."
+  fonti: [faragher, paul]
+prospettive:
+  - parte: "Acadiani"
+    ruolo: vittima
+    sintesi: "Abbiamo sempre rispettato il giuramento, e ci punite per non averne fatto un altro."
+    racconto: "Nelle petizioni ricordano quarant’anni di neutralità promessa. Dal molo, scrisse Winslow, le donne salivano pregando, cantando, piangendo. Famiglie furono divise tra colonie diverse."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare sulle dighe dei padri, non combattere."
+      timori: "Dover uccidere francesi o mi’kmaq."
+      convinzioni: "La neutralità è una parola data."
+    fonti: [petizione, winslow]
+  - parte: "Governatore Lawrence e coloni"
+    ruolo: responsabile
+    sintesi: "Un nobile e grande progetto."
+    racconto: "Così un giornale coloniale chiamò il piano. Lawrence scriveva di territori tra i migliori del mondo, liberati per buoni sudditi."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza e terra."
+      timori: "Un’invasione francese con una popolazione ostile alle spalle."
+      convinzioni: "Un cattolico francese non può essere leale."
+    fonti: [lawrence, gazzetta]
+  - parte: "John Winslow"
+    ruolo: responsabile
+    sintesi: "Un compito molto sgradevole alla mia natura."
+    racconto: "Lo disse agli uomini mentre li arrestava. Nel diario annota pena, conti e ordini. Fece bruciare centinaia di edifici."
+    voce: diretta
+    motivi:
+      obiettivi: "Obbedire e finire presto."
+      timori: "Una fuga."
+      convinzioni: "Sono ordini del re."
+    fonti: [winslow]
+  - parte: "Mi’kmaq"
+    ruolo: vittima
+    sintesi: "Questa terra Dio me l’ha data, e tu ci costruisci una fortezza."
+    racconto: "Lo scrissero a Cornwallis nel 1749. Nascosero fuggitivi acadiani e combatterono. Lo storico mi’kmaq Daniel Paul ha portato la vicenda delle taglie nel dibattito pubblico."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra e pesca."
+      timori: "Lo sterminio, che le taglie incoraggiavano."
+      convinzioni: "La terra non è stata mai ceduta."
+    fonti: [mikmaq, paul]
+intreccio: "Due imperi disegnarono confini sopra una comunità che aveva imparato a non appartenere a nessuno. In tempo di guerra la neutralità parve tradimento a entrambi. Chi voleva quella terra ebbe l’occasione per prenderla."
+vociMancanti: "I bambini morti sulle navi. Gli schiavi africani delle colonie dove gli acadiani furono sbarcati, e che alcuni di loro in Louisiana arrivarono poi a possedere."
+valutazione:
+  consenso:
+    - {testo: "Fu la rimozione forzata di una popolazione civile, più dura di quanto la guerra richiedesse.", fonti: [faragher, griffiths]}
+  contesi:
+    - {testo: "Se si debba parlare di pulizia etnica. Faragher lo sostiene. Griffiths insiste sul contesto militare.", fonti: [faragher, griffiths]}
+    - {testo: "Quanti morirono.", fonti: [leblanc, faragher]}
+  miti:
+    - {mito: "L’ordine venne dal re.", realta: "Londra fu informata a cose fatte. Non disapprovò e promosse Lawrence.", fonti: [griffiths, lawrence]}
+certezza: {livello: alto, motivazione: "Il diario di chi eseguì e le petizioni delle vittime concordano. Il totale dei morti è stimato."}
+conseguenze:
+  breve:
+    - {testo: "Molti tornano a piedi, o restano nascosti nei boschi.", fonti: [leblanc]}
+  lungo:
+    - {testo: "Migliaia raggiungono la Louisiana spagnola. I loro discendenti sono i cajun.", fonti: [faragher]}
+    - {testo: "Nel 2003 una proclamazione reale riconosce i torti della deportazione. Nel 2018 Halifax rimuove la statua di Cornwallis.", fonti: [proclama, paul]}
+lettura:
+  testo:
+    - "Winslow trovava sgradevole ciò che faceva, e lo fece con cura. Il suo diario è una delle prove più complete contro di lui."
+    - "Gli acadiani vivevano su terra mi’kmaq, e lo avevano fatto senza cacciarli. È una differenza che conta, anche se non cancella il resto. Chi li sostituì costruì case sulle loro cantine."
+  fonti: [winslow, petizione, mikmaq, faragher]
+collegati:
+  - {id: re-filippo, nota: "Le guerre coloniali precedenti nella stessa regione."}
+  - {id: cromwell-irlanda, nota: "Un altro trasferimento per religione e terra."}
+  - {id: circassi, nota: "Un popolo deportato via mare un secolo dopo."}
+  - {id: sette-anni, nota: "La guerra mondiale in cui avvenne la deportazione."}
+fonti:
+  - {id: winslow, tipo: primaria, citazione: "John Winslow, diario, 1755", nota: "Eseguì la deportazione a Grand-Pré."}
+  - {id: lawrence, tipo: primaria, citazione: "Charles Lawrence, lettere e verbali del consiglio di Halifax, luglio-ottobre 1755"}
+  - {id: petizione, tipo: primaria, citazione: "Petizioni degli abitanti acadiani, 1755, e a Filadelfia, 1756-1760"}
+  - {id: cornwallis, tipo: primaria, citazione: "Edward Cornwallis, proclama del 2 ottobre 1749"}
+  - {id: mikmaq, tipo: primaria, citazione: "Lettera dei capi mi’kmaq a Cornwallis, settembre 1749", nota: "Tradotta da un missionario francese."}
+  - {id: taglia, tipo: primaria, citazione: "Charles Lawrence, proclama del 14 maggio 1756"}
+  - {id: gazzetta, tipo: primaria, citazione: "Pennsylvania Gazette, 4 settembre 1755"}
+  - {id: proclama, tipo: primaria, citazione: "Proclamazione reale canadese, 9 dicembre 2003"}
+  - {id: faragher, tipo: secondaria, citazione: "J. M. Faragher, A Great and Noble Scheme, 2005"}
+  - {id: griffiths, tipo: secondaria, citazione: "N. E. S. Griffiths, From Migrant to Acadian, 2005"}
+  - {id: leblanc, tipo: secondaria, citazione: "R.-G. LeBlanc, «Les migrations acadiennes», Cahiers de géographie du Québec 23, 1979"}
+  - {id: paul, tipo: secondaria, citazione: "D. N. Paul, We Were Not the Savages, 1993, 4ª ed. 2022", nota: "Storico mi’kmaq."}

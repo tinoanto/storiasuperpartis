@@ -107,6 +107,7 @@ collegati:
   - {id: mahmud-ghazna, nota: "Le prime conquiste musulmane e la loro memoria."}
   - {id: safavidi, nota: "L’impero vicino, che aiutò Babur e suo figlio."}
   - {id: spartizione-india, nota: "La divisione tra indù e musulmani nel 1947."}
+  - {id: bengala-1770, nota: "La Compagnia che prese il posto dell’impero."}
 fonti:
   - {id: baburnama, tipo: primaria, citazione: "Babur, Baburnama, circa 1530", nota: "Autobiografia del conquistatore."}
   - {id: abulfazl, tipo: primaria, citazione: "Abu’l Fazl, Akbarnama, circa 1596", nota: "Storia ufficiale, ammette la strage di Chittor."}

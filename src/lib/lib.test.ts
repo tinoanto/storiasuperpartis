@@ -11,8 +11,8 @@ const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi
 const copia = () => structuredClone(eventi[0])
 
 describe('contenuti', () => {
-  it('ha 145 schede valide in tutti i continenti abitati', () => {
-    expect(eventi).toHaveLength(145)
+  it('ha 151 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(151)
     const aree = new Set(eventi.flatMap((e) => e.aree))
     for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
       expect(aree.has(a), a).toBe(true)
@@ -102,7 +102,7 @@ describe('tempo', () => {
 describe('filtri', () => {
   const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
   it('combina i gruppi', () => {
-    expect(ids({})).toHaveLength(145)
+    expect(ids({})).toHaveLength(151)
     const attesi = (ok: (e: (typeof eventi)[number]) => boolean) => eventi.filter(ok).map((e) => e.id).sort()
     const africa = ids({ aree: ['africa-subsahariana'] })
     expect(africa.slice(0, 5)).toEqual(['strumenti-pietra', 'fuoco', 'homo-sapiens', 'prime-immagini', 'uscita-africa'])

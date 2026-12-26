@@ -1,0 +1,101 @@
+id: nadir-shah
+titolo: "Nadir Shah a Delhi"
+inizio: 1738
+fine: 1747
+dataTesto: "1738-1747"
+periodoLocale: "fine dei Safavidi, crisi dei Moghul"
+luoghi:
+  - {nome: "Delhi", lat: 28.65, lon: 77.23}
+  - {nome: "Karnal", lat: 29.69, lon: 76.98}
+  - {nome: "Mashhad", lat: 36.3, lon: 59.6}
+aree: [asia-meridionale, vicino-oriente-nord-africa, asia-centrale]
+temi: [guerre, economia]
+inBreve: "Un pastore divenuto generale salva la Persia dall’invasione e poi se ne prende il trono. Nel 1739 entra a Delhi senza quasi combattere. Una voce falsa scatena una rivolta, e la risposta è una strage di ore. Se ne va con il trono del Pavone e tanto bottino da sospendere le tasse in Persia per tre anni."
+antefatti:
+  - {quando: "1722-1736", testo: "Afghani, ottomani e russi si spartiscono la Persia. Nadir li scaccia, depone l’ultimo safavide e si fa incoronare.", fonti: [astarabadi, axworthy], evento: safavidi}
+  - {quando: "1707-1738", testo: "Dopo Aurangzeb l’impero moghul si divide tra governatori, maratha e sikh. L’imperatore Muhammad Shah controlla poco più del nord.", fonti: [anandram, axworthy], evento: moghul}
+fatti:
+  - {testo: "Nel febbraio 1739, a Karnal, Nadir sconfisse in poche ore un esercito moghul molto più grande. Tenne l’imperatore come ospite e prigioniero.", fonti: [astarabadi, abdulkarim]}
+  - {testo: "Il 22 marzo, dopo l’uccisione di centinaia di soldati persiani, ordinò la strage in diversi quartieri di Delhi. Durò circa sei ore.", fonti: [anandram, astarabadi]}
+  - {testo: "Le stime contemporanee dei morti vanno da 8.000 a oltre 100.000. Molti storici indicano 20-30.000.", fonti: [anandram, abdulkarim, axworthy]}
+  - {testo: "Portò via il trono del Pavone, il Koh-i-Noor e somme enormi, estorte anche casa per casa con la tortura.", fonti: [anandram, astarabadi]}
+  - {testo: "Tornato in Persia divenne sempre più crudele, accecò il figlio e schiacciò rivolte. Fu ucciso dai suoi ufficiali nel 1747.", fonti: [astarabadi, axworthy]}
+potere:
+  rapporto: "L’esercito più efficiente dell’Asia contro una corte ricca, lenta e divisa."
+  giustificazione: "L’India dava asilo ai nemici afghani e aveva ignorato i miei ambasciatori."
+  riscontro: "Il pretesto era reale e minimo. L’interesse per il tesoro è scritto dallo stesso storico di corte."
+  fonti: [astarabadi, axworthy]
+bilancio:
+  vantaggio: "Nadir e i suoi soldati. Poi afghani, maratha e la Compagnia inglese, davanti a un impero umiliato."
+  danno: "Gli abitanti di Delhi. Poi i persiani, tassati fino alla rovina per le guerre seguenti."
+  prevale: "Nessuna delle due dinastie."
+  fonti: [anandram, axworthy]
+prospettive:
+  - parte: "Nadir Shah"
+    ruolo: responsabile
+    sintesi: "Sono figlio della spada, nipote della spada."
+    racconto: "La tradizione gli attribuisce questa risposta quando gli chiesero la genealogia. Il segretario Astarabadi lo ammira finché è vivo. Dopo la sua morte aggiunge le crudeltà."
+    voce: diretta
+    motivi:
+      obiettivi: "Denaro per l’esercito, gloria pari a Tamerlano."
+      timori: "Complotti, anche del figlio."
+      convinzioni: "Chi vince ha il favore di Dio."
+    fonti: [astarabadi]
+  - parte: "Abitanti di Delhi"
+    ruolo: vittima
+    sintesi: "Le strade erano piene di cadaveri come un giardino di foglie secche."
+    racconto: "Lo scrive il funzionario indù Anand Ram Mukhlis, che difese la propria casa. Racconta le donne uccise dai parenti o gettatesi nei pozzi, e le esazioni che seguirono."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la famiglia e l’onore."
+      timori: "Stupro, tortura, fame."
+      convinzioni: "È una prova del destino."
+    fonti: [anandram]
+  - parte: "La corte moghul"
+    ruolo: sconfitto
+    sintesi: "Ognuno sperava che cadesse l’altro."
+    racconto: "I grandi nobili si accusavano a vicenda e trattavano in segreto. L’imperatore consegnò le chiavi del tesoro e riebbe la corona."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare il posto."
+      timori: "Il rivale più che l’invasore."
+      convinzioni: "L’impero è eterno."
+    fonti: [anandram, abdulkarim]
+  - parte: "Abd al-Karim, viaggiatore"
+    ruolo: osservatore
+    sintesi: "Ho seguito il conquistatore, e ho visto villaggi senza più nessuno."
+    racconto: "Kashmiro, si unì al ritorno di Nadir per andare in pellegrinaggio. Descrive la Persia ridotta in miseria mentre il suo re era l’uomo più ricco del mondo."
+    voce: diretta
+    interessi: "Voleva un passaggio sicuro per la Mecca. Scrisse libero da obblighi verso Nadir."
+    fonti: [abdulkarim]
+intreccio: "Un capo venuto dal nulla durava finché pagava i soldati. L’India era la cassa più vicina e peggio custodita. A Delhi una voce sul prezzo del grano e una sulla morte dello scià accesero una folla che non aveva chiesto quella guerra."
+vociMancanti: "I morti dei quartieri poveri, contati solo a mucchi. Le donne indiane portate via. Gli artigiani deportati in Persia."
+valutazione:
+  consenso:
+    - {testo: "Il saccheggio mostrò a tutti la debolezza dei Moghul e ne accelerò la fine.", fonti: [axworthy, alam]}
+  contesi:
+    - {testo: "Quanti morirono, e quanto valesse il bottino.", fonti: [axworthy, anandram]}
+    - {testo: "Se l’impero moghul fosse già finito o avesse province ancora in crescita.", fonti: [alam]}
+  miti:
+    - {mito: "La dominazione inglese cominciò perché l’India era nel caos.", realta: "Molte regioni erano prospere. La Compagnia approfittò delle divisioni e poi le aumentò.", fonti: [alam]}
+certezza: {livello: medio, motivazione: "Testimoni persiani e indiani concordano sui fatti. Le cifre sono discordanti."}
+conseguenze:
+  breve:
+    - {testo: "L’ufficiale Ahmad Shah Durrani fonda l’Afghanistan e saccheggia a sua volta l’India.", fonti: [axworthy]}
+  lungo:
+    - {testo: "Il Koh-i-Noor passa di conquistatore in conquistatore fino alla corona britannica. India, Pakistan, Iran e Afghanistan lo hanno rivendicato.", fonti: [axworthy]}
+lettura:
+  testo:
+    - "Nadir aveva liberato il suo paese da tre occupanti. La stessa abilità, portata fuori, fece ad altri ciò che i persiani avevano appena sofferto. Poi si voltò contro i persiani."
+    - "Il diamante è diventato famoso. La casa di Anand Ram, con lui sul tetto e i vicini nei pozzi, no."
+  fonti: [astarabadi, anandram, abdulkarim, axworthy]
+collegati:
+  - {id: safavidi, nota: "La dinastia di cui prese il posto."}
+  - {id: moghul, nota: "L’impero saccheggiato."}
+  - {id: tamerlano, nota: "Il modello che imitò, compresa Delhi."}
+fonti:
+  - {id: astarabadi, tipo: primaria, citazione: "Mirza Mahdi Khan Astarabadi, Jahangusha-yi Nadiri, circa 1757", nota: "Segretario di Nadir."}
+  - {id: anandram, tipo: primaria, citazione: "Anand Ram Mukhlis, Tadhkira, 1739-1740", nota: "Testimone di Delhi."}
+  - {id: abdulkarim, tipo: primaria, citazione: "Abd al-Karim Kashmiri, Bayan-i waqi, circa 1784", nota: "Viaggiò con Nadir."}
+  - {id: axworthy, tipo: secondaria, citazione: "M. Axworthy, The Sword of Persia, 2006"}
+  - {id: alam, tipo: secondaria, citazione: "M. Alam, The Crisis of Empire in Mughal North India, 1986", nota: "Storico indiano."}

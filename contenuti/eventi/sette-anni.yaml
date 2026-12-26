@@ -1,0 +1,111 @@
+id: sette-anni
+titolo: "La guerra dei Sette anni"
+inizio: 1754
+fine: 1763
+dataTesto: "1754/1756-1763"
+periodoLocale: "conflitto mondiale tra imperi"
+luoghi:
+  - {nome: "Berlino", lat: 52.52, lon: 13.4}
+  - {nome: "Québec", lat: 46.81, lon: -71.21}
+  - {nome: "Kunersdorf (Kunowice)", lat: 52.35, lon: 14.62}
+  - {nome: "L’Avana", lat: 23.13, lon: -82.36}
+  - {nome: "Plassey (Palashi)", lat: 23.8, lon: 88.25}
+aree: [europa, nord-america, asia-meridionale, mesoamerica-caraibi]
+temi: [guerre, colonialismo, economia]
+inBreve: "Si combatte in Boemia e nel Canada, in Senegal e nel Bengala, nelle Filippine e a Cuba. Muore forse un milione di persone. La Prussia sopravvive, la Francia perde un impero, la Gran Bretagna ne vince uno e si trova piena di debiti. Per i popoli indigeni d’America cambia una cosa sola: non c’è più un altro impero con cui trattare."
+antefatti:
+  - {quando: "1740-1748", testo: "Federico II di Prussia toglie la Slesia all’Austria. Maria Teresa si prepara a riprenderla.", fonti: [szabo]}
+  - {quando: "1754-1755", testo: "Francesi e britannici si contendono la valle dell’Ohio, abitata da shawnee, delaware e irochesi. Un giovane Washington vi apre il fuoco.", fonti: [washington, anderson]}
+fatti:
+  - {testo: "Nel 1756 Austria, Francia e Russia si unirono contro la Prussia. Federico attaccò per primo e invase la Sassonia.", fonti: [federico, szabo]}
+  - {testo: "Nel 1759 la Gran Bretagna prese Québec, nel 1762 L’Avana e Manila. In India vinse i francesi e i loro alleati.", fonti: [baugh, anderson]}
+  - {testo: "Le stime dei morti vanno da 900.000 a 1,4 milioni, per metà circa civili o più.", fonti: [szabo]}
+  - {testo: "Con il trattato di Parigi, nel 1763, la Francia cedette il Canada e quasi tutta l’India. Nessun popolo indigeno fu consultato.", fonti: [parigi, anderson]}
+  - {testo: "Subito dopo Pontiac e altri capi insorsero. Ufficiali britannici regalarono coperte di un ospedale del vaiolo.", fonti: [trent, anderson]}
+potere:
+  rapporto: "Sette o otto Stati armati, che si spostavano popolazioni e province come pedine."
+  giustificazione: "Per tutti, difesa contro l’aggressione altrui."
+  riscontro: "Ogni sovrano voleva una provincia, un mercato o una rivincita."
+  fonti: [parigi, federico, szabo]
+bilancio:
+  vantaggio: "La Gran Bretagna e la Compagnia delle Indie. La Prussia, che tenne la Slesia."
+  danno: "I civili di Sassonia, Pomerania, Slesia. I popoli indigeni d’America. I marinai e i soldati, per lo più morti di malattia."
+  prevale: "Londra e Berlino."
+  fonti: [baugh, szabo, anderson]
+prospettive:
+  - parte: "Federico II"
+    ruolo: terzo
+    sintesi: "Primo servitore dello Stato, e vivo per miracolo."
+    racconto: "Dopo Kunersdorf pensò al suicidio. Lo salvò la morte della zarina Elisabetta. Scrisse poi che la Prussia era come un uomo coperto di ferite, debole per il sangue perso."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare la Slesia."
+      timori: "La spartizione del suo regno."
+      convinzioni: "Meglio colpire per primi."
+    fonti: [federico]
+  - parte: "Maria Teresa e gli alleati"
+    ruolo: sconfitto
+    sintesi: "Non riavrò la mia provincia."
+    racconto: "Voleva giustizia per un furto evidente. Accettò per questo l’alleanza con la Francia, nemica di sempre, e milioni di debiti."
+    voce: altrui
+    motivi:
+      obiettivi: "La Slesia."
+      timori: "Un vicino senza scrupoli."
+      convinzioni: "Un trattato firmato con la forza non vale."
+    fonti: [szabo]
+  - parte: "Ministri e mercanti britannici"
+    ruolo: vincitore
+    sintesi: "Conquisteremo l’America in Germania."
+    racconto: "È una frase di William Pitt. Finanziava la Prussia perché la Francia restasse occupata in Europa, mentre le navi prendevano zucchero, pesce, pellicce e schiavi."
+    voce: diretta
+    motivi:
+      obiettivi: "Commercio mondiale."
+      timori: "L’invasione francese."
+      convinzioni: "L’impero è libertà protestante."
+    fonti: [pitt, baugh]
+  - parte: "Popoli indigeni dell’Ohio e dei Grandi Laghi"
+    ruolo: vittima
+    sintesi: "Avete vinto i francesi, non avete vinto noi."
+    racconto: "Lo disse il capo ojibwe Minavavana al mercante Alexander Henry. Neolin, profeta delaware, predicava di abbandonare i costumi degli europei."
+    voce: diretta
+    motivi:
+      obiettivi: "Una terra tra due imperi, libera da entrambi."
+      timori: "I coloni, più dei soldati."
+      convinzioni: "I francesi erano ospiti, non padroni."
+    fonti: [henry, anderson]
+intreccio: "Due rivalità vecchie, una per la Slesia e una per il mare, si legarono insieme. Le alleanze si rovesciarono e ognuno pagò la guerra dell’altro. I conti rimasti aperti produssero le rivoluzioni successive."
+vociMancanti: "I contadini di Pomerania e Sassonia. Gli schiavi neri usati come soldati e merce di scambio. I sepoy indiani. La Spagna offrì la libertà ad alcuni difensori neri di L’Avana, e dei loro nomi si sa poco."
+valutazione:
+  consenso:
+    - {testo: "Fu il primo conflitto combattuto su più continenti da alleanze stabili, con effetti decisivi sull’egemonia britannica.", fonti: [baugh, anderson]}
+  contesi:
+    - {testo: "Quanti morirono in tutto.", fonti: [szabo]}
+    - {testo: "Se il vaiolo regalato a Fort Pitt causò davvero un’epidemia. L’intenzione è provata, l’effetto no.", fonti: [trent, anderson]}
+  miti:
+    - {mito: "Vinse il genio di Federico.", realta: "Vinse alcune battaglie e ne perse molte. Lo salvarono denaro inglese, alleati nemici mal coordinati e un cambio di zar.", fonti: [szabo]}
+certezza: {livello: alto, motivazione: "Archivi militari e diplomatici sono vastissimi. I morti civili sono stimati."}
+conseguenze:
+  breve:
+    - {testo: "Un proclama britannico del 1763 vieta ai coloni le terre oltre gli Appalachi. I coloni si infuriano.", fonti: [proclama1763]}
+  lungo:
+    - {testo: "Le tasse per ripagare la guerra portano all’indipendenza degli Stati Uniti. I debiti francesi alla Rivoluzione.", fonti: [anderson]}
+lettura:
+  testo:
+    - "Federico prese una provincia, e per ventitré anni l’Europa morì per decidere di chi fosse. Gli abitanti della Slesia, a cui nessuno chiese nulla, cambiarono tasse e divise."
+    - "Nel trattato di Parigi la Francia cedette terre che non possedeva a un re che non le aveva viste. Minavavana lo fece notare con cortesia. È l’obiezione più semplice di tutta la guerra."
+  fonti: [federico, henry, parigi, szabo]
+collegati:
+  - {id: acadiani, nota: "La deportazione cominciata all’inizio del conflitto."}
+  - {id: vaiolo, nota: "La malattia usata a Fort Pitt."}
+  - {id: moghul, nota: "L’impero indiano ormai conteso dalle compagnie."}
+fonti:
+  - {id: federico, tipo: primaria, citazione: "Federico II, Storia della guerra dei Sette anni, 1763, e lettere"}
+  - {id: pitt, tipo: primaria, citazione: "William Pitt, discorso alla Camera dei Comuni, 13 novembre 1761"}
+  - {id: washington, tipo: primaria, citazione: "George Washington, diario e rapporti, 1754"}
+  - {id: henry, tipo: primaria, citazione: "Alexander Henry, Travels and Adventures in Canada, 1809", nota: "Mercante, riporta il discorso di Minavavana del 1761."}
+  - {id: trent, tipo: primaria, citazione: "William Trent, diario di Fort Pitt, 24 giugno 1763, e lettere di Jeffery Amherst, luglio 1763", nota: "Ammissione dei responsabili."}
+  - {id: parigi, tipo: primaria, citazione: "Trattato di Parigi, 10 febbraio 1763"}
+  - {id: proclama1763, tipo: primaria, citazione: "Proclama reale del 7 ottobre 1763"}
+  - {id: anderson, tipo: secondaria, citazione: "F. Anderson, Crucible of War, 2000"}
+  - {id: szabo, tipo: secondaria, citazione: "F. A. J. Szabo, The Seven Years War in Europe, 2008"}
+  - {id: baugh, tipo: secondaria, citazione: "D. Baugh, The Global Seven Years War, 2011"}

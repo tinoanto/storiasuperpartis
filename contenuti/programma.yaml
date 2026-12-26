@@ -121,13 +121,13 @@
     - re-filippo
     - pueblo-1680
     - rivoluzione-inglese
-    - {quando: "1701-1896", titolo: "L’impero ashanti"}
-    - {quando: "1739", titolo: "Nadir Shah a Delhi"}
+    - ashanti
+    - nadir-shah
     - zungari
-    - {quando: "1755-1764", titolo: "La cacciata degli acadiani"}
-    - {quando: "1756-1763", titolo: "La guerra dei Sette anni"}
-    - {quando: "1757-1770", titolo: "La Compagnia inglese e la fame in Bengala"}
-    - {quando: "dal 1760", titolo: "La rivoluzione industriale"}
+    - acadiani
+    - sette-anni
+    - bengala-1770
+    - rivoluzione-industriale
     - {quando: "1768-1779", titolo: "Cook e i popoli del Pacifico"}
     - {quando: "1772-1795", titolo: "Le spartizioni della Polonia"}
     - {quando: "1775-1783", titolo: "L’indipendenza degli Stati Uniti"}
