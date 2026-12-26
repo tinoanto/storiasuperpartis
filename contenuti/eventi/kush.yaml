@@ -96,6 +96,7 @@ collegati:
   - {id: egitto-unificazione, nota: "I primi attacchi alla Nubia."}
   - {id: assiri, nota: "Chi scacciò Kush dall’Egitto."}
   - {id: adua, nota: "Un’altra potenza africana raccontata a lungo dai suoi nemici."}
+  - {id: aksum, nota: "Il regno vicino che ne raccolse in parte lo spazio."}
 fonti:
   - {id: semna, tipo: primaria, citazione: "Stele di Sesostri III a Semna, circa 1860 a.C.", nota: "Propaganda di frontiera."}
   - {id: elkab, tipo: primaria, citazione: "Iscrizione della tomba di Sobeknakht, Elkab, ed. W. V. Davies, Egyptian Archaeology 23, 2003", nota: "Voce egizia su una vittoria nubiana. Consultata attraverso sintesi."}

@@ -1,0 +1,134 @@
+id: gesu
+titolo: Gesù di Nazaret e i primi cristiani
+inizio: 28
+fine: 64
+dataTesto: circa 28-64
+periodoLocale: Giudea romana, tardo periodo del Secondo Tempio
+luoghi:
+  - {nome: Nazaret, lat: 32.7, lon: 35.3}
+  - {nome: Gerusalemme, lat: 31.78, lon: 35.23}
+  - {nome: Antiochia, lat: 36.2, lon: 36.16}
+  - {nome: Roma, lat: 41.9, lon: 12.5}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [religioni, diritti]
+inBreve: "Un predicatore ebreo della Galilea annuncia il regno di Dio ai poveri e muore su una croce romana. I suoi seguaci, ebrei anche loro, dicono di averlo visto vivo. Da lì nasce una religione che oggi conta oltre due miliardi di persone. Su chi lo uccise si è costruita per secoli un’accusa falsa contro un intero popolo."
+antefatti:
+  - {quando: "63 a.C.", testo: "Pompeo conquista Gerusalemme. Roma governa tramite re alleati, poi in Giudea con un prefetto.", fonti: [giuseppe]}
+  - {quando: "6 d.C.", testo: "Un censimento per le tasse provoca una rivolta. Sacerdoti, farisei, esseni e altri discutono su come vivere sotto Roma.", fonti: [giuseppe, sanders]}
+fatti:
+  - {testo: "Quasi tutti gli storici accettano che Gesù sia esistito, che fu battezzato da Giovanni e crocifisso per ordine di Ponzio Pilato intorno al 30.", fonti: [sanders, tacito, giuseppe]}
+  - {testo: "La croce era una pena romana, usata contro schiavi e ribelli. Il motivo della condanna, secondo i vangeli, fu «re dei Giudei».", fonti: [vangeli, sanders]}
+  - {testo: "I testi cristiani più antichi sono le lettere di Paolo, degli anni 50. I vangeli furono scritti circa 40-70 anni dopo i fatti.", fonti: [paolo, sanders]}
+  - {testo: "Nel 64 Nerone fece uccidere cristiani di Roma dopo un grande incendio, secondo Tacito.", fonti: [tacito]}
+potere:
+  rapporto: "Un impero e le famiglie sacerdotali che ne dipendevano davanti a un predicatore senza armi, in una città piena di pellegrini."
+  giustificazione: "Prevenire un tumulto durante la Pasqua."
+  riscontro: "Pilato, ricordato dagli ebrei Filone e Giuseppe per la sua durezza, eliminò un possibile agitatore. La violenza romana contro folle e profeti era abituale."
+  fonti: [filone, giuseppe, fredriksen]
+bilancio:
+  vantaggio: "Nell’immediato chi teneva l’ordine. Nel tempo le comunità di credenti, e poi anche gli imperi che adottarono la croce."
+  danno: "Gesù e i primi uccisi. Nei secoli gli ebrei, accusati in blocco della sua morte."
+  prevale: "Roma in quel giorno. Il messaggio del condannato nei tre secoli seguenti."
+  fonti: [tacito, fredriksen, nostra]
+prospettive:
+  - parte: Gesù e i discepoli
+    ruolo: protagonista
+    sintesi: Beati i poveri, vostro è il regno di Dio.
+    racconto: "Mangiava con esclusi e discuteva la Legge come altri maestri ebrei. Un gesto di protesta nel Tempio lo rese pericoloso. Dopo la morte, Maria di Magdala e altri dissero che era risorto. Per i cristiani è il centro della fede, e gli strumenti dello storico non possono provarlo né negarlo."
+    voce: diretta
+    motivi:
+      obiettivi: "Preparare Israele al regno di Dio imminente."
+      timori: "Per i discepoli, la stessa fine."
+      convinzioni: "Dio è padre e sta per capovolgere il mondo."
+    lente: "Gesù non scrisse nulla. Parlano credenti, decenni dopo."
+    fonti: [vangeli, paolo]
+  - parte: Autorità del Tempio
+    ruolo: responsabile
+    sintesi: Meglio che muoia uno solo, e non tutta la nazione.
+    racconto: "Così il sommo sacerdote Caifa nel vangelo di Giovanni. Era nominato dai Romani e rispondeva dell’ordine. Sul suo ruolo esatto gli storici non concordano."
+    voce: altrui
+    motivi:
+      obiettivi: "Evitare una strage romana, conservare Tempio e carica."
+      timori: "Un tumulto tra i pellegrini di Pasqua."
+      convinzioni: "Il culto deve continuare a ogni costo."
+    lente: "Ne parlano solo testi ostili."
+    fonti: [vangeli, giuseppe]
+  - parte: Ponzio Pilato e Roma
+    ruolo: responsabile
+    sintesi: Un altro agitatore, un’altra croce.
+    racconto: "I vangeli lo mostrano esitante. Per Tacito fu una normale esecuzione, e il cristianesimo una superstizione dannosa. Pilato fu richiamato a Roma anni dopo per un massacro di samaritani."
+    voce: diretta
+    motivi:
+      obiettivi: "Calma, tasse, carriera."
+      timori: "Folle, profeti, denunce a Roma."
+      convinzioni: "Chi si dice re sfida Cesare."
+    fonti: [tacito, giuseppe, filone]
+  - parte: Ebrei che non lo seguirono
+    ruolo: terzo
+    sintesi: Il mondo non è cambiato. Aspettiamo ancora.
+    racconto: "La maggioranza non lo riconobbe come messia, anche perché l’oppressione continuava. Non fu una colpa ma una fede diversa. Il fariseo Gamaliele, secondo gli Atti, difese gli apostoli."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare fedeli alla Torah."
+      timori: "Divisioni e rappresaglie romane."
+      convinzioni: "Il messia porterà giustizia e pace visibili."
+    fonti: [atti, fredriksen]
+  - parte: Paolo e i credenti non ebrei
+    ruolo: protagonista
+    sintesi: Non c’è giudeo né greco, schiavo né libero, maschio e femmina.
+    racconto: "Fariseo che aveva perseguitato i cristiani, portò il messaggio ai pagani senza circoncisione. Discusse aspramente con Pietro e Giacomo. Donne come Febe e Giunia avevano incarichi. La schiavitù però non fu messa in causa."
+    voce: diretta
+    motivi:
+      obiettivi: "Riunire i popoli prima della fine del mondo, ritenuta vicina."
+      timori: "Che regole e rivalità spezzino le comunità."
+      convinzioni: "La morte di Cristo salva tutti."
+    fonti: [paolo, atti]
+  - parte: Tradizione islamica
+    ruolo: osservatore
+    sintesi: Profeta e messia, ma non figlio di Dio.
+    racconto: "Il Corano onora Gesù e Maria. Dice che non fu ucciso né crocifisso, ma che così parve. La maggior parte dei musulmani crede che Dio lo abbia innalzato a sé."
+    voce: diretta
+    interessi: "Afferma l’unità di Dio, e risponde sei secoli dopo a dispute tra cristiani ed ebrei."
+    fonti: [corano]
+intreccio: "Un annuncio di giustizia nella settimana più affollata dell’anno, sacerdoti stretti tra popolo e impero, un governatore abituato a uccidere. Ognuno agì dentro la paura di una rivolta, che infatti arrivò una generazione dopo."
+vociMancanti: "Il gruppo di Gerusalemme guidato da Giacomo, fratello di Gesù, parla poco nel Nuovo Testamento, dominato da Paolo. Molti vangeli furono esclusi dal canone. Le discepole hanno perso spazio nei testi più tardi."
+valutazione:
+  consenso:
+    - {testo: "Gesù fu un ebreo di Galilea, e a metterlo a morte fu Roma.", fonti: [sanders, fredriksen, tacito]}
+    - {testo: "I primi cristiani erano un movimento interno all’ebraismo.", fonti: [fredriksen, paolo]}
+  contesi:
+    - {testo: "Quanto pesarono le autorità del Tempio nella condanna.", fonti: [sanders, fredriksen]}
+    - {testo: "Se Gesù si considerasse il messia.", fonti: [sanders]}
+    - {testo: "Quali parole del passo di Giuseppe su Gesù siano autentiche. Molti vi vedono aggiunte cristiane.", fonti: [giuseppe, sanders]}
+  miti:
+    - {mito: "Gli ebrei uccisero Gesù.", realta: "Lo uccisero i Romani, forse con la complicità di alcuni capi. La Chiesa cattolica respinse nel 1965 la colpa collettiva degli ebrei.", fonti: [nostra, fredriksen]}
+    - {mito: "Nacque il 25 dicembre dell’anno 1.", realta: "Nessun testo antico dà il giorno. L’anno è collocato di solito tra il 7 e il 4 a.C.", fonti: [sanders]}
+certezza: {livello: medio, motivazione: "Esistenza, contesto e crocifissione sono solidi. Parole ed episodi dipendono da testi di credenti."}
+conseguenze:
+  breve:
+    - {testo: "Piccole comunità nascono da Antiochia a Roma.", fonti: [paolo, atti]}
+  lungo:
+    - {testo: "Nel IV secolo il cristianesimo passa da perseguitato a religione favorita e poi ufficiale dell’impero.", fonti: [fredriksen]}
+    - {testo: "L’accusa di deicidio alimenta persecuzioni contro gli ebrei fino al Novecento.", fonti: [nostra, fredriksen]}
+    - {testo: "Lo stesso vangelo ispira ospedali, abolizionisti, teologi della liberazione, e anche crociate e conquiste.", fonti: [fredriksen]}
+lettura:
+  testo:
+    - "Per i cristiani è il figlio di Dio, per i musulmani un grande profeta, per gli ebrei un ebreo che non fu il messia, per molti altri un maestro. La storia non può scegliere tra queste fedi. Può dire che fu un povero messo a morte da un impero."
+    - "Il rovesciamento più triste è che i vincitori portarono poi la croce come bandiera, e la usarono contro il popolo da cui lui veniva. Chi lo segue e chi non lo segue possono riconoscere insieme che questo era l’opposto di quanto aveva detto."
+  fonti: [vangeli, corano, fredriksen, nostra]
+collegati:
+  - {id: rivolte-ebraiche, nota: "La guerra che travolse la stessa terra una generazione dopo."}
+  - {id: nicea, nota: "Quando l’impero discusse chi fosse Gesù."}
+  - {id: egira, nota: "Un’altra fede che lo riconosce profeta."}
+  - {id: shoah, nota: "Lo sterminio preparato anche da secoli di antigiudaismo."}
+fonti:
+  - {id: paolo, tipo: primaria, citazione: "Paolo, Lettere ai Galati, ai Corinzi, ai Romani, anni 50"}
+  - {id: vangeli, tipo: primaria, citazione: "Vangeli di Marco, Matteo, Luca e Giovanni, circa 70-100", nota: "Testi di fede. Tendono ad attenuare le responsabilità romane."}
+  - {id: atti, tipo: primaria, citazione: "Atti degli apostoli, circa 80-100"}
+  - {id: giuseppe, tipo: primaria, citazione: "Flavio Giuseppe, Antichità giudaiche XVIII e XX, circa 94", nota: "Storico ebreo legato agli imperatori Flavi."}
+  - {id: tacito, tipo: primaria, citazione: "Tacito, Annali XV, 44, circa 116", nota: "Fonte romana, ostile ai cristiani."}
+  - {id: filone, tipo: primaria, citazione: "Filone di Alessandria, Ambasceria a Gaio, 299-305, circa 41"}
+  - {id: corano, tipo: primaria, citazione: "Corano 3, 45-55; 4, 157-158"}
+  - {id: nostra, tipo: primaria, citazione: "Concilio Vaticano II, Nostra Aetate, 4, 1965"}
+  - {id: sanders, tipo: secondaria, citazione: "E. P. Sanders, The Historical Figure of Jesus, 1993"}
+  - {id: fredriksen, tipo: secondaria, citazione: "P. Fredriksen, When Christians Were Jews, 2018"}

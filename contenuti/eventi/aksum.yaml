@@ -1,0 +1,119 @@
+id: aksum
+titolo: Aksum, potenza del mar Rosso
+inizio: 50
+fine: 630
+dataTesto: circa 50-630
+periodoLocale: regno di Aksum
+luoghi:
+  - {nome: Aksum (Etiopia), lat: 14.13, lon: 38.72}
+  - {nome: Adulis (Eritrea), lat: 15.26, lon: 39.66}
+  - {nome: Meroe (Sudan), lat: 16.9, lon: 33.7}
+  - {nome: Najran (Arabia Saudita), lat: 17.5, lon: 44.2}
+aree: [africa-subsahariana, vicino-oriente-nord-africa]
+temi: [economia, religioni, guerre]
+inBreve: "Tra l’altopiano etiope e il mar Rosso cresce un regno che conia oro, alza stele alte come palazzi e commercia da Roma all’India. È tra i primi Stati al mondo a farsi cristiano. Combatte in Sudan e in Arabia, dove difende altri cristiani e insieme i propri interessi. Nei manuali europei compare di rado."
+antefatti:
+  - {quando: "I millennio a.C.", testo: "Tra Eritrea ed Etiopia del nord esistono centri con scrittura e legami con l’Arabia del sud, dall’altra parte del mare.", fonti: [phillipson]}
+fatti:
+  - {testo: "Il Periplo del mare Eritreo, del I secolo, descrive il porto di Adulis e l’avorio che vi arriva dall’interno.", fonti: [periplo]}
+  - {testo: "Dal III secolo i re coniarono monete in oro, argento e bronzo, con scritte in greco e in ge’ez.", fonti: [monete, phillipson]}
+  - {testo: "Nel IV secolo re Ezana adottò il cristianesimo. Le croci sulle monete e un’iscrizione lo mostrano.", fonti: [ezana, monete]}
+  - {testo: "Ezana condusse una campagna fino al Nilo, nella terra di Kush. L’iscrizione conta uccisi, prigionieri e bestiame preso.", fonti: [ezana]}
+  - {testo: "Dopo il massacro di cristiani a Najran nel 523, re Kaleb invase Himyar, nell’attuale Yemen, e ne rovesciò il re ebreo Yusuf.", fonti: [cosma, yusuf, bowersock]}
+potere:
+  rapporto: "Un re dei re con flotta, oro e tributi dai popoli vicini. Oltremare, uno strumento utile anche a Bisanzio contro la Persia."
+  giustificazione: "Ezana disse di punire chi violava i giuramenti e opprimeva i vicini. Kaleb di soccorrere i cristiani."
+  riscontro: "Le offese erano forse vere. Il bottino e il controllo delle rotte dell’incenso lo erano di sicuro. Al massacro di Najran seguirono uccisioni di himyariti ebrei."
+  fonti: [ezana, bowersock, phillipson]
+bilancio:
+  vantaggio: "Re, mercanti e clero di Aksum."
+  danno: "Popolazioni vinte e deportate dell’Etiopia e del Nilo, i cristiani di Najran, poi gli ebrei di Himyar."
+  prevale: "Aksum fino al VI secolo. Poi Persiani e Arabi sul mar Rosso. La Chiesa etiope dura ancora."
+  fonti: [ezana, bowersock, phillipson]
+prospettive:
+  - parte: Ezana e i re di Aksum
+    ruolo: vincitore
+    sintesi: Con la forza del Signore del cielo ho combattuto i Noba.
+    racconto: "Nelle prime iscrizioni si dice figlio del dio Mahrem, poi ringrazia il Signore del cielo. Trasferì popoli sconfitti nel suo regno, dando loro cibo e terre, a suo dire."
+    voce: diretta
+    motivi:
+      obiettivi: "Tributi, rotte sicure, prestigio alla pari di Roma e Persia."
+      timori: "Vassalli ribelli e carovane saccheggiate."
+      convinzioni: "Prima Mahrem, poi il Dio cristiano, danno la vittoria."
+    lente: "Iscrizioni celebrative."
+    fonti: [ezana, monete]
+  - parte: Popoli del Nilo e dell’altopiano
+    ruolo: sconfitto
+    sintesi: Per lui eravamo superbi, per noi era un esercito alle porte.
+    racconto: "L’iscrizione accusa i Noba di aver deriso Aksum e maltrattato i suoi inviati. Kush, già indebolito, scompare in quegli anni. Se fu Aksum a finirlo non è certo."
+    voce: altrui
+    motivi:
+      obiettivi: "Controllare le proprie vie e il proprio avorio."
+      timori: "Razzie, tributi, trasferimenti."
+      convinzioni: "Ignote in questi testi."
+    lente: "Parla solo il vincitore."
+    fonti: [ezana, phillipson]
+  - parte: Himyar e re Yusuf
+    ruolo: sconfitto
+    sintesi: Contro gli abissini, le loro chiese e chi li aiuta.
+    racconto: "Himyar aveva adottato da oltre un secolo una fede vicina all’ebraismo. Le iscrizioni dei generali di Yusuf contano 12.500-14.000 uccisi e 11.000 prigionieri tra i nemici. I testi cristiani descrivono i morti di Najran come martiri."
+    voce: diretta
+    motivi:
+      obiettivi: "Liberarsi della tutela di Aksum."
+      timori: "I cristiani come alleati di Aksum e di Bisanzio."
+      convinzioni: "Un solo Dio, Signore del cielo e della terra. In che misura fosse ebraismo pieno è discusso."
+    lente: "Il timore politico non giustifica la strage degli abitanti."
+    fonti: [yusuf, bowersock]
+  - parte: Primi musulmani
+    ruolo: osservatore
+    sintesi: Là c’è un re presso il quale nessuno subisce ingiustizia.
+    racconto: "Così, secondo la tradizione islamica, Muhammad consigliò ai seguaci perseguitati di rifugiarsi in Abissinia intorno al 615. Il re rifiutò di consegnarli ai nemici."
+    voce: diretta
+    interessi: "Mostrare un sovrano cristiano giusto accanto alla nuova fede. Il racconto fu scritto oltre un secolo dopo."
+    fonti: [ibnishaq]
+  - parte: Italia ed Etiopia nel Novecento
+    ruolo: osservatore
+    sintesi: Di chi è questa stele?
+    racconto: "Nel 1937 l’Italia fascista portò a Roma una stele di Aksum come bottino. Promise di restituirla nel 1947 e lo fece nel 2005. Durante la guerra in Tigray, dal 2020, la città ha subito un nuovo massacro."
+    voce: diretta
+    interessi: "Per il regime era un trofeo, per l’Etiopia la prova di una storia che la colonizzazione negava."
+    fonti: [unesco, amnesty]
+intreccio: "Il mar Rosso univa e divideva. Religioni diverse diventarono segni di alleanze diverse, e le minoranze ne pagarono il prezzo su entrambe le sponde."
+vociMancanti: "Contadini, schiavi e donne di Aksum non hanno lasciato iscrizioni. Solo una piccola parte della città è stata scavata."
+valutazione:
+  consenso:
+    - {testo: "Fu un grande Stato africano, di sviluppo in gran parte locale, inserito nei commerci tra Mediterraneo e oceano Indiano.", fonti: [phillipson, periplo, monete]}
+  contesi:
+    - {testo: "Se Aksum distrusse Meroe.", fonti: [phillipson, ezana]}
+    - {testo: "Perché declinò. Si parla di clima, suoli impoveriti, guerre in Arabia e nuove rotte.", fonti: [phillipson, bowersock]}
+  miti:
+    - {mito: "L’Africa a sud del Sahara non ebbe Stati, scrittura e monete prima degli Europei.", realta: "Aksum aveva tutto questo già nei primi secoli dopo Cristo.", fonti: [monete, ezana, phillipson]}
+    - {mito: "Il cristianesimo arrivò in Africa con i colonizzatori.", realta: "In Etiopia è più antico che in gran parte d’Europa.", fonti: [ezana, phillipson]}
+certezza: {livello: medio, motivazione: "Monete, iscrizioni e testi stranieri concordano sull’essenziale. Società e declino sono poco noti."}
+conseguenze:
+  breve:
+    - {testo: "L’Arabia del sud passa ad Aksum, poi ai Persiani intorno al 570.", fonti: [bowersock]}
+  lungo:
+    - {testo: "Ge’ez, Chiesa e tradizione regale di Aksum restano al centro della storia etiope.", fonti: [phillipson]}
+    - {testo: "La sua memoria sostiene la resistenza etiope all’Italia, da Adua in poi.", fonti: [phillipson, unesco]}
+lettura:
+  testo:
+    - "Aksum fu perseguitato e conquistatore, protettore di profughi e deportatore di vinti. A Najran morirono cristiani, a Himyar poi ebrei. Chi racconta solo una delle due stragi difende una parte, non le vittime."
+    - "Che questo regno manchi da tanti libri non dipende dalla sua importanza. Dipende da chi ha scritto i libri."
+  fonti: [ezana, yusuf, bowersock, phillipson]
+collegati:
+  - {id: kush, nota: "Il regno vicino, scomparso in quegli anni."}
+  - {id: egira, nota: "I primi musulmani e il rifugio in Abissinia."}
+  - {id: nicea, nota: "Il cristianesimo dell’impero romano nello stesso secolo di Ezana."}
+  - {id: adua, nota: "L’Etiopia che sconfisse l’Italia."}
+fonti:
+  - {id: periplo, tipo: primaria, citazione: "Periplo del mare Eritreo, 4-6, I secolo", nota: "Guida di un mercante greco d’Egitto."}
+  - {id: ezana, tipo: primaria, citazione: "Iscrizioni di Ezana, Aksum, IV secolo", nota: "Voce diretta del re."}
+  - {id: monete, tipo: primaria, citazione: "Monete aksumite, III-VII secolo"}
+  - {id: yusuf, tipo: primaria, citazione: "Iscrizioni sudarabiche di Bir Hima e Kawkab (Ry 507, Ry 508, Ja 1028), 523", nota: "Voce del regno di Himyar. Non citano Najran come massacro."}
+  - {id: cosma, tipo: primaria, citazione: "Cosma Indicopleuste, Topografia cristiana II, circa 550", nota: "Mercante cristiano, testimone ad Adulis."}
+  - {id: ibnishaq, tipo: primaria, citazione: "Ibn Ishaq, Vita del Profeta, VIII secolo, nella versione di Ibn Hisham"}
+  - {id: unesco, tipo: primaria, citazione: "UNESCO, documenti sul ritorno e la ricollocazione della stele di Aksum, 2005-2008"}
+  - {id: amnesty, tipo: primaria, citazione: "Amnesty International, The Massacre in Axum, 2021", nota: "Organizzazione indipendente. L’indagine si basa su testimonianze e immagini satellitari."}
+  - {id: phillipson, tipo: secondaria, citazione: "D. W. Phillipson, Foundations of an African Civilisation: Aksum and the Northern Horn, 2012"}
+  - {id: bowersock, tipo: secondaria, citazione: "G. W. Bowersock, The Throne of Adulis: Red Sea Wars on the Eve of Islam, 2013"}

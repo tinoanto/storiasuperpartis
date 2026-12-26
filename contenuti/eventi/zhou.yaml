@@ -101,6 +101,7 @@ collegati:
   - {id: qin, nota: "Chi mise fine all’epoca Zhou."}
   - {id: scrittura, nota: "Le ossa oracolari Shang, primi testi cinesi sicuri."}
   - {id: egitto-unificazione, nota: "Altri re accompagnati da persone uccise."}
+  - {id: cento-scuole, nota: "I pensatori nati dal crollo del loro ordine."}
 fonti:
   - {id: oracolari, tipo: primaria, citazione: "Ossa oracolari di Anyang, circa 1250-1046 a.C.", nota: "Voce diretta della corte Shang."}
   - {id: ligui, tipo: primaria, citazione: "Iscrizione del vaso Li gui, circa 1046 a.C."}

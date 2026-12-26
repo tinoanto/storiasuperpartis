@@ -1,0 +1,123 @@
+id: cento-scuole
+titolo: Confucio, Laozi e le cento scuole
+inizio: -551
+fine: -221
+dataTesto: circa 551-221 a.C.
+periodoLocale: Primavere e autunni; Stati combattenti
+luoghi:
+  - {nome: "Qufu, nello Stato di Lu", lat: 35.6, lon: 117}
+  - {nome: "Linzi, nello Stato di Qi", lat: 36.8, lon: 118.3}
+  - {nome: "Xianyang, nello Stato di Qin", lat: 34.3, lon: 108.7}
+aree: [asia-orientale]
+temi: [scienza, religioni, diritti]
+inBreve: "Il re Zhou conta sempre meno e gli Stati si divorano tra loro. In mezzo alle guerre, maestri itineranti si chiedono come si possa vivere bene insieme. Rispondono con il rito, la cura per tutti, il non agire, la legge spietata. Vincerà quest’ultima, ma non per sempre."
+antefatti:
+  - {quando: "dopo il 1046 a.C.", testo: "Gli Zhou insediano parenti e alleati come signori. Con le generazioni i loro discendenti diventano rivali.", fonti: [lifeng], evento: zhou}
+  - {quando: "771 a.C.", testo: "La capitale Zhou è saccheggiata. Il re si sposta a est e perde il controllo degli Stati.", fonti: [lifeng]}
+fatti:
+  - {testo: "Confucio visse secondo la tradizione dal 551 al 479 a.C. I Dialoghi furono composti dai discepoli e dai loro successori, a strati.", fonti: [dialoghi, lifeng]}
+  - {testo: "Mozi e la sua scuola condannarono la guerra di aggressione: chi ruba una pesca è punito, chi ruba uno Stato è lodato.", fonti: [mozi]}
+  - {testo: "Nel IV secolo a.C. Shang Yang riformò lo Stato di Qin con leggi uguali anche per i nobili, responsabilità collettiva e premi per ogni nemico ucciso.", fonti: [shangjun, shiji]}
+  - {testo: "Su Laozi non c’è certezza. I frammenti più antichi del suo libro, trovati a Guodian, sono di circa il 300 a.C.", fonti: [guodian]}
+potere:
+  rapporto: "Principi in lotta che cercavano consiglieri. Sotto di loro contadini tassati e arruolati in massa."
+  giustificazione: "Ogni Stato diceva di voler riportare l’ordine sotto il Cielo."
+  riscontro: "La ricerca dell’ordine produsse guerre sempre più grandi. Le cifre antiche, come i 400.000 prigionieri uccisi a Changping, sono probabilmente gonfiate, ma la scala fu enorme."
+  fonti: [shiji, lifeng, mozi]
+bilancio:
+  vantaggio: "Uomini istruiti di origine modesta, che salirono grazie al sapere. E lo Stato che li usò meglio, Qin."
+  danno: "I contadini, soldati e contribuenti di tutte le parti. Le donne, collocate sotto padre, marito e figlio."
+  prevale: "Prima la dottrina della legge con Qin, poi un confucianesimo adattato dagli Han al governo dell’impero."
+  fonti: [shiji, lifeng, riti]
+prospettive:
+  - parte: Confucio e i suoi discepoli
+    ruolo: protagonista
+    sintesi: Non fare agli altri ciò che non vuoi per te.
+    racconto: "Cercò per anni un principe che lo ascoltasse, senza molto successo. Accettò allievi anche poveri. Voleva governanti educati alla benevolenza, dentro una gerarchia ordinata."
+    voce: diretta
+    motivi:
+      obiettivi: "Restaurare i riti e la fiducia dei primi Zhou."
+      timori: "Un mondo retto solo da punizioni e forza."
+      convinzioni: "Chi governa con la virtù è come la stella polare: gli altri gli si dispongono attorno."
+    lente: "Nei Dialoghi una frase accosta le donne alla gente da poco, difficile da trattare. Interpreti di ogni epoca hanno discusso come leggerla."
+    fonti: [dialoghi]
+  - parte: Mozi e i moisti
+    ruolo: terzo
+    sintesi: Cura per tutti, senza parti.
+    racconto: "Forse artigiani, criticarono funerali costosi, musica di corte e guerre di conquista. La loro scuola aiutava anche le città assediate a difendersi."
+    voce: diretta
+    motivi:
+      obiettivi: "Sfamare, vestire e dare riposo al popolo."
+      timori: "La parzialità, da cui nascono furti e guerre."
+      convinzioni: "Il Cielo vuole che ci si aiuti a vicenda."
+    fonti: [mozi]
+  - parte: Laozi e Zhuangzi
+    ruolo: terzo
+    sintesi: Più leggi si fanno, più ladri ci sono.
+    racconto: "I loro testi diffidano di re, virtù esibite e grandi progetti. Zhuangzi racconta di aver rifiutato un’alta carica: meglio una tartaruga viva nel fango che una sacra nel tempio."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere secondo la via naturale delle cose."
+      timori: "Che ambizione e regole rovinino persone e popoli."
+      convinzioni: "Il debole e il morbido vincono sul duro."
+    fonti: [guodian, zhuangzi]
+  - parte: Shang Yang e i teorici della legge
+    ruolo: vincitore
+    sintesi: Se il popolo è forte lo Stato è debole.
+    racconto: "Volevano contadini e soldati, non filosofi. Shang Yang tolse privilegi ai nobili, e questi lo fecero uccidere alla morte del suo principe. Le sue leggi restarono."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato ricco e un esercito invincibile."
+      timori: "Nobili, mercanti e discorsi che indeboliscono l’obbedienza."
+      convinzioni: "Le persone seguono premio e castigo."
+    fonti: [shangjun, shiji]
+  - parte: Contadini
+    ruolo: vittima
+    sintesi: Grosso ratto, non mangiare il nostro miglio.
+    racconto: "Così un canto del Classico delle odi, letto da sempre come protesta contro chi riscuote. Chi canta minaccia di andarsene in una terra felice."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere il raccolto e i figli."
+      timori: "Tasse, leva, carestia."
+      convinzioni: "Esiste un posto dove si vive senza lamento."
+    lente: "I canti furono raccolti e ordinati da letterati."
+    fonti: [odi]
+intreccio: "Le guerre rendevano preziosi i consiglieri, e i consiglieri rendevano più efficaci gli Stati. Ogni scuola rispondeva allo stesso dolore. Solo una offriva ai principi ciò che chiedevano, vincere."
+vociMancanti: "Dei moisti, molto influenti, i manuali parlano poco. Le donne che pensarono e scrissero in quell’epoca sono quasi tutte senza nome. Le «cento scuole» furono poi ordinate in categorie da bibliotecari Han, e i confini erano meno netti."
+valutazione:
+  consenso:
+    - {testo: "Fu un’epoca di dibattito intenso, legata alla competizione tra Stati.", fonti: [lifeng, graham]}
+    - {testo: "I testi delle scuole sono opere collettive, cresciute nel tempo.", fonti: [graham, guodian, dialoghi]}
+  contesi:
+    - {testo: "Quali parti dei Dialoghi risalgano davvero a Confucio.", fonti: [graham, dialoghi]}
+    - {testo: "Se Laozi sia esistito.", fonti: [graham, guodian]}
+  miti:
+    - {mito: "La Cina è sempre stata confuciana e obbediente.", realta: "Il pensiero cinese nacque plurale. Mencio ammise perfino di abbattere un tiranno.", fonti: [mencio, graham]}
+certezza: {livello: medio, motivazione: "Il contesto e i testi sono ben noti. Biografie e attribuzioni sono in gran parte tradizionali."}
+conseguenze:
+  breve:
+    - {testo: "Le riforme rendono Qin la potenza che nel 221 a.C. unifica la Cina.", fonti: [shiji, lifeng]}
+  lungo:
+    - {testo: "Testi confuciani diventano per secoli la base degli esami di Stato in Cina, e modello in Corea, Giappone e Vietnam.", fonti: [lifeng]}
+    - {testo: "Confucio è condannato nel Novecento come simbolo del passato, poi di nuovo celebrato dallo Stato cinese.", fonti: [lifeng]}
+lettura:
+  testo:
+    - "Nessuno di questi maestri difendeva il disordine. Uno affidava la pace all’esempio, uno alla cura per tutti, uno al fare meno, uno alla paura. I principi scelsero ciò che dava soldati."
+    - "Mozi aveva posto la domanda più semplice: perché uccidere un uomo è un delitto e ucciderne migliaia una gloria? La storia dei vincitori non gli rispose, e il suo nome è il meno ricordato."
+  fonti: [mozi, dialoghi, shangjun, guodian]
+collegati:
+  - {id: zhou, nota: "L’ordine perduto che Confucio rimpiangeva."}
+  - {id: qin, nota: "Lo Stato che mise in pratica la dottrina della legge."}
+  - {id: buddha, nota: "Un maestro vicino nel tempo, dall’altra parte dell’Himalaya."}
+fonti:
+  - {id: dialoghi, tipo: primaria, citazione: "Dialoghi di Confucio (Lunyu), in particolare II, 1; XV, 24; XVII, 25", nota: "Voce dei discepoli, non trascrizione."}
+  - {id: mozi, tipo: primaria, citazione: "Mozi, capitoli 14-19, «Cura imparziale» e «Contro le guerre di aggressione»"}
+  - {id: guodian, tipo: primaria, citazione: "Manoscritti su bambù di Guodian, circa 300 a.C.; Laozi, 57 e 78"}
+  - {id: zhuangzi, tipo: primaria, citazione: "Zhuangzi, capitolo 17"}
+  - {id: shangjun, tipo: primaria, citazione: "Libro del signore di Shang", nota: "Attribuito a Shang Yang, in gran parte opera di seguaci."}
+  - {id: odi, tipo: primaria, citazione: "Classico delle odi, 113, «Grosso ratto»"}
+  - {id: riti, tipo: primaria, citazione: "Memorie sui riti (Liji), «Jiao te sheng»", nota: "Compilato in epoca Han."}
+  - {id: mencio, tipo: primaria, citazione: "Mencio, 1B8"}
+  - {id: shiji, tipo: primaria, citazione: "Sima Qian, Memorie storiche, capitoli 47, 68 e 73, circa 100 a.C.", nota: "Scritto sotto gli Han, ostili ai Qin."}
+  - {id: lifeng, tipo: secondaria, citazione: "Li Feng, Early China: A Social and Cultural History, 2013"}
+  - {id: graham, tipo: secondaria, citazione: "A. C. Graham, Disputers of the Tao, 1989"}

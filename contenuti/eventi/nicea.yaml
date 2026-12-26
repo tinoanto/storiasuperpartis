@@ -84,6 +84,7 @@ lettura:
 collegati:
   - {id: egira, nota: "Un’altra comunità di fede che diventa anche ordine politico."}
   - {id: riforma, nota: "Dodici secoli dopo, un altro imperatore e un’altra divisione."}
+  - {id: gesu, nota: "L’uomo di cui il concilio discusse la natura."}
 fonti:
   - {id: credo, tipo: primaria, citazione: "Credo e canoni del concilio di Nicea, 325"}
   - {id: ario, tipo: primaria, citazione: "Ario, lettera a Eusebio di Nicomedia, 318-321 circa", nota: "Voce della parte poi condannata, conservata in opere di autori successivi."}

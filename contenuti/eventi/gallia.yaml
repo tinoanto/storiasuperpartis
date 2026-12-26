@@ -1,0 +1,115 @@
+id: gallia
+titolo: Cesare e la conquista della Gallia
+inizio: -58
+fine: -50
+dataTesto: 58-50 a.C.
+periodoLocale: tarda repubblica romana; tarda età del ferro
+luoghi:
+  - {nome: Bibracte, lat: 46.9, lon: 4.04}
+  - {nome: Alesia, lat: 47.5, lon: 4.5}
+  - {nome: Avarico (Bourges), lat: 47.1, lon: 2.4}
+  - {nome: "Confluenza di Mosa e Waal, presso Kessel", lat: 51.8, lon: 5.4}
+aree: [europa]
+temi: [guerre, colonialismo]
+inBreve: "Un proconsole indebitato e ambizioso conquista in otto anni un territorio grande come la Francia. Lo racconta lui stesso, in terza persona, come una serie di difese necessarie. Gli antichi parlano di un milione di morti e un milione di schiavi. Generazioni di studenti hanno imparato il latino su quel rapporto."
+antefatti:
+  - {quando: "390-121 a.C.", testo: "I Galli saccheggiano Roma intorno al 390. Nel 121 Roma occupa il sud della Gallia.", fonti: [goldsworthy]}
+  - {quando: "60-59 a.C.", testo: "Cesare, pieno di debiti, si allea con Pompeo e Crasso e ottiene il comando delle province del nord.", fonti: [plutarco, goldsworthy]}
+fatti:
+  - {testo: "Nel 58 a.C. Cesare fermò la migrazione degli Elvezi. Secondo lui di 368.000 persone ne tornarono 110.000.", fonti: [cesare]}
+  - {testo: "Nel 55 attaccò Usipeti e Tencteri, che trattavano una tregua. Vanta di aver colpito una massa di 430.000 persone, donne e bambini compresi.", fonti: [cesare]}
+  - {testo: "Dopo la rivolta di Ambiorige ordinò di cancellare la stirpe e il nome degli Eburoni.", fonti: [cesare, roymans]}
+  - {testo: "Ad Avarico, nel 52, su circa 40.000 abitanti se ne salvarono 800. Lo stesso anno Vercingetorige si arrese ad Alesia.", fonti: [cesare]}
+potere:
+  rapporto: "Legioni professionali e ingegneri contro popoli numerosi ma divisi, alcuni dei quali alleati di Roma."
+  giustificazione: "Difendere gli alleati e l’Italia dai barbari del nord."
+  riscontro: "La guerra non era stata ordinata dal Senato. Portò a Cesare denaro, soldati fedeli e potere personale."
+  fonti: [cesare, plutarco, goldsworthy]
+bilancio:
+  vantaggio: "Cesare, i suoi ufficiali, i mercanti di schiavi. In parte le élite galliche schierate con lui."
+  danno: "Le popolazioni della Gallia. Un milione di uccisi e un milione di schiavi è la cifra degli autori antichi, non verificabile. Alcune regioni del nord risultano davvero spopolate."
+  prevale: "Roma, per quasi cinque secoli. Il gallico scomparve lentamente."
+  fonti: [plutarco, appiano, roymans]
+prospettive:
+  - parte: Cesare
+    ruolo: vincitore
+    sintesi: Tutta la Gallia è pacificata.
+    racconto: "Scrive in modo asciutto e sembra imparziale. Non nasconde le stragi, le presenta come conseguenze della slealtà altrui."
+    voce: diretta
+    motivi:
+      obiettivi: "Gloria, soldi, un esercito, evitare i processi a Roma."
+      timori: "I rivali in Senato, un disastro che lo rovini."
+      convinzioni: "Roma ha il diritto di punire chi non obbedisce."
+    lente: "È un rapporto politico scritto per i lettori di Roma."
+    fonti: [cesare]
+  - parte: Vercingetorige e i popoli in rivolta
+    ruolo: sconfitto
+    sintesi: Vogliono le nostre terre e una schiavitù eterna.
+    racconto: "Cesare stesso mette parole simili in bocca all’arverno Critognato. Riconosce che per i Galli la causa era la libertà. Vercingetorige restò sei anni in prigione e fu ucciso dopo il trionfo."
+    voce: altrui
+    motivi:
+      obiettivi: "Cacciare i Romani e, per lui, guidare tutti i Galli."
+      timori: "Diventare come la Gallia del sud, tassata e governata da fuori."
+      convinzioni: "La libertà ricevuta dagli antenati vale la terra bruciata."
+    lente: "La loro voce ci arriva dal nemico."
+    fonti: [cesare, plutarco]
+  - parte: Edui e altri alleati di Roma
+    ruolo: terzo
+    sintesi: Con Roma contro i nostri vicini, finché si può.
+    racconto: "Gli Edui chiamarono Roma contro Elvezi e Germani. Nel 52 passarono con i ribelli. Dopo la sconfitta furono perdonati, e i loro nobili entrarono poi in Senato."
+    voce: altrui
+    motivi:
+      obiettivi: "Primeggiare sugli altri popoli gallici."
+      timori: "Ariovisto, gli Arverni, e infine Cesare."
+      convinzioni: "Fratelli di sangue del popolo romano, titolo dato loro dal Senato."
+    fonti: [cesare, goldsworthy]
+  - parte: Usipeti, Tencteri ed Eburoni
+    ruolo: vittima
+    sintesi: Cercavamo terra, scacciati da altri.
+    racconto: "Chiesero campi dove stabilirsi. Cesare arrestò i loro capi venuti a parlamentare e assalì l’accampamento. Un archeologo ha collegato alla strage ossa e armi trovate presso Kessel."
+    voce: altrui
+    motivi:
+      obiettivi: "Terre e tregua."
+      timori: "Gli Svevi alle spalle, i Romani davanti."
+      convinzioni: "Ignote, salvo le poche frasi riferite da Cesare."
+    fonti: [cesare, roymans]
+  - parte: Catone e gli avversari romani
+    ruolo: osservatore
+    sintesi: Consegnatelo ai nemici che ha tradito.
+    racconto: "Mentre altri chiedevano feste di ringraziamento per la strage del 55, Catone propose di consegnare Cesare ai Germani per lavare la violazione della tregua."
+    voce: altrui
+    interessi: "Era un nemico politico di Cesare. L’argomento era però riconosciuto valido anche dalla morale romana."
+    fonti: [plutarco]
+intreccio: "I Galli chiamarono Roma nelle proprie rivalità. Cesare aveva bisogno di guerre, e ogni vittoria creava un confine nuovo da difendere. La rivolta comune arrivò quando era quasi troppo tardi."
+vociMancanti: "I druidi non affidavano le dottrine alla scrittura. Non resta alcun testo gallico sulla guerra, né il nome di uno solo dei venduti."
+valutazione:
+  consenso:
+    - {testo: "La conquista comportò stragi e riduzioni in schiavitù di massa, ammesse da Cesare.", fonti: [cesare, roymans, goldsworthy]}
+  contesi:
+    - {testo: "Le cifre. Quelle di Cesare sono spesso gonfiate, quelle degli altri autori arrotondate.", fonti: [goldsworthy, roymans]}
+    - {testo: "Se per alcuni popoli si debba parlare di genocidio. Roymans lo ritiene probabile per il nord.", fonti: [roymans]}
+  miti:
+    - {mito: "Cesare civilizzò tribù di selvaggi.", realta: "I Galli avevano città fortificate, monete, strade e scambi estesi.", fonti: [goldsworthy, cesare]}
+    - {mito: "La Gallia era una nazione, antenata della Francia.", realta: "Erano molti popoli distinti. «I nostri antenati i Galli» è un’idea dell’Ottocento.", fonti: [goldsworthy]}
+certezza: {livello: medio, motivazione: "Le campagne sono confermate anche dagli scavi. Il racconto è però di chi le guidò, e i numeri sono incerti."}
+conseguenze:
+  breve:
+    - {testo: "Con quell’esercito Cesare attraversa il Rubicone nel 49 a.C. e comincia la guerra civile.", fonti: [plutarco]}
+  lungo:
+    - {testo: "La Gallia diventa romana, con città, latino e nuove élite.", fonti: [goldsworthy]}
+    - {testo: "Imperi coloniali moderni citano Cesare come esempio di missione civilizzatrice.", fonti: [goldsworthy]}
+lettura:
+  testo:
+    - "Pochi conquistatori hanno descritto i propri massacri con tanta chiarezza e tanta calma. Che lo stile sia bello ha aiutato a non vedere che cosa dice."
+    - "Critognato, Catone e gli stessi numeri di Cesare indicano la stessa cosa: non fu una difesa. Il mondo gallo-romano nato dopo fu ricco e duraturo. Chi fu ucciso o venduto per fondarlo non poté sceglierlo."
+  fonti: [cesare, plutarco, roymans]
+collegati:
+  - {id: guerre-puniche, nota: "Un’altra guerra presentata come difesa."}
+  - {id: augusto, nota: "Dove portò il potere personale dei generali."}
+  - {id: spartaco, nota: "La sorte di chi veniva venduto."}
+fonti:
+  - {id: cesare, tipo: primaria, citazione: "Giulio Cesare, La guerra gallica I, 29; IV, 4-15; VI, 34; VII, 28 e 77", nota: "Versione del vincitore."}
+  - {id: plutarco, tipo: primaria, citazione: "Plutarco, Vite di Cesare, 15-27, e di Catone il Giovane, 51"}
+  - {id: appiano, tipo: primaria, citazione: "Appiano, Storia celtica, frammento 1, II secolo"}
+  - {id: roymans, tipo: secondaria, citazione: "N. Roymans, M. Fernández-Götz, «Caesar in Gaul: New Perspectives on the Archaeology of Mass Violence», TRAC 2014, 2015"}
+  - {id: goldsworthy, tipo: secondaria, citazione: "A. Goldsworthy, Caesar: Life of a Colossus, 2006"}

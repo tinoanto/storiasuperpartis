@@ -104,6 +104,7 @@ collegati:
   - {id: peste-nera, nota: "Persecuzioni antiebraiche precedenti e lunga storia dei pregiudizi."}
   - {id: herero-nama, nota: "Un genocidio tedesco precedente, in Africa. Quanto i due siano legati è discusso."}
   - {id: steppe, nota: "La storia che il mito della razza ariana deformò."}
+  - {id: rivolte-ebraiche, nota: "Una storia più antica di distruzione e sopravvivenza."}
 fonti:
   - {id: wannsee, tipo: primaria, citazione: "Protocollo della conferenza di Wannsee, 20 gennaio 1942", nota: "Verbale rielaborato, non trascrizione. Ne resta una sola copia su trenta."}
   - {id: himmler, tipo: primaria, citazione: "H. Himmler, discorso di Posen, 4 ottobre 1943"}

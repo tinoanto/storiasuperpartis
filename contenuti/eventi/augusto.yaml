@@ -1,0 +1,127 @@
+id: augusto
+titolo: Augusto e la fine della repubblica romana
+inizio: -44
+fine: 14
+dataTesto: 44 a.C. - 14 d.C.
+periodoLocale: secondo triumvirato e principato
+luoghi:
+  - {nome: Roma, lat: 41.9, lon: 12.5}
+  - {nome: Azio, lat: 38.9, lon: 20.7}
+  - {nome: Alessandria d’Egitto, lat: 31.2, lon: 29.9}
+  - {nome: Teutoburgo (Kalkriese), lat: 52.4, lon: 8.1}
+  - {nome: Meroe (Sudan), lat: 16.9, lon: 33.7}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, diritti]
+inBreve: "Il diciottenne erede di Cesare elimina i rivali, fa uccidere centinaia di cittadini e poi si presenta come restauratore della repubblica. Regna quarant’anni. Finiscono le guerre civili e finisce la politica libera. Per molti popoli ai confini, la pace romana arriva con le legioni."
+antefatti:
+  - {quando: "133-31 a.C.", testo: "Riforme agrarie soffocate nel sangue, generali con eserciti personali e guerre civili consumano la repubblica.", fonti: [syme]}
+  - {quando: "58-44 a.C.", testo: "Cesare conquista la Gallia, vince la guerra civile e diventa dittatore. Un gruppo di senatori lo uccide.", fonti: [appiano], evento: gallia}
+fatti:
+  - {testo: "Nel 43 a.C. Ottaviano, Antonio e Lepido pubblicarono liste di persone da uccidere. Appiano parla di 300 senatori e 2.000 cavalieri, altri autori di meno. Tra loro c’era Cicerone.", fonti: [appiano, livio]}
+  - {testo: "Nel 31 sconfisse Antonio e Cleopatra ad Azio. L’Egitto divenne suo possesso.", fonti: [resgestae, syme]}
+  - {testo: "Nel 27 a.C. dichiarò di restituire lo Stato al Senato. Conservò gli eserciti e ricevette il nome di Augusto.", fonti: [resgestae, tacito]}
+  - {testo: "Nel 9 d.C. Germani guidati da Arminio distrussero tre legioni a Teutoburgo.", fonti: [tacito, velleio]}
+potere:
+  rapporto: "Un uomo con legioni, tesoro d’Egitto e reti di fedeli davanti a un Senato decimato."
+  giustificazione: "Ho restaurato la repubblica e portato la pace."
+  riscontro: "Le istituzioni restarono di nome. Eserciti, nomine e denaro dipendevano da lui. La pace interna fu reale, le guerre esterne continuarono."
+  fonti: [resgestae, tacito, syme]
+bilancio:
+  vantaggio: "Augusto e la sua famiglia, i soldati premiati con terre, le élite d’Italia e di molte province stanche di guerra."
+  danno: "I proscritti, i contadini italici espropriati per i veterani, i popoli sottomessi in Spagna, sulle Alpi e in Germania."
+  prevale: "Il principato, durato secoli."
+  fonti: [appiano, virgilio, syme]
+prospettive:
+  - parte: Augusto
+    ruolo: vincitore
+    sintesi: Superai tutti in autorità, non in potere.
+    racconto: "Nel proprio testamento politico elenca doni, templi e popoli vinti. Dice di aver punito gli assassini del padre. Delle proscrizioni non fa parola."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere sicuro, vendetta di Cesare, un erede."
+      timori: "Finire pugnalato come lui."
+      convinzioni: "Senza un solo capo Roma si distrugge."
+    lente: "Testo scritto per essere inciso in tutto l’impero."
+    fonti: [resgestae]
+  - parte: Senatori repubblicani
+    ruolo: sconfitto
+    sintesi: Hanno chiamato pace la nostra servitù.
+    racconto: "Tacito, un secolo dopo, riporta due giudizi opposti ascoltati ai funerali: chi lodava la pace, chi ricordava il sangue. La libertà rimpianta era soprattutto quella di poche famiglie."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare il governo del Senato e il proprio rango."
+      timori: "Un re."
+      convinzioni: "Uccidere un tiranno è un dovere."
+    fonti: [tacito, cicerone]
+  - parte: Italici espropriati e province
+    ruolo: terzo
+    sintesi: Un soldato empio avrà questi campi così ben coltivati.
+    racconto: "È un pastore di Virgilio cacciato dalla terra. In Asia Minore invece molte città lo venerarono come salvatore, perché finivano saccheggi e tasse di guerra."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere la terra, vivere senza eserciti in casa."
+      timori: "Un’altra guerra civile."
+      convinzioni: "Meglio un padrone solo che dieci in lotta."
+    fonti: [virgilio, priene]
+  - parte: Cleopatra e l’Egitto
+    ruolo: sconfitto
+    sintesi: Non sarò portata in trionfo.
+    racconto: "Livio le attribuisce questa frase. Governò vent’anni un regno indebitato, parlava più lingue e usò le alleanze con Cesare e Antonio per salvarlo. La propaganda la ridusse a una seduttrice straniera."
+    voce: altrui
+    motivi:
+      obiettivi: "Indipendenza dell’Egitto e trono per i figli."
+      timori: "L’annessione."
+      convinzioni: "Era regina e immagine di Iside."
+    lente: "Quasi tutto viene da autori del vincitore."
+    fonti: [livio, plutarco]
+  - parte: Popoli di frontiera
+    ruolo: terzo
+    sintesi: Per noi la loro pace era un esercito sul fiume.
+    racconto: "Cantabri che preferirono uccidersi alla resa, Germani tornati liberi. La regina di Kush, forse Amanirenas, attaccò Assuan e trattò una pace senza tributo. La testa di una statua di Augusto fu ritrovata a Meroe, sotto la soglia di un edificio."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare fuori dalle province."
+      timori: "Tasse, leva, vendita dei prigionieri."
+      convinzioni: "Ognuno aveva dèi e capi propri."
+    fonti: [strabone, tacito, testa]
+intreccio: "La repubblica aveva conquistato un impero senza saperlo governare. I generali se ne servirono. Dopo un secolo di sangue, molti accettarono da Augusto ciò che avevano rifiutato a Cesare."
+vociMancanti: "Gli schiavi, forse un quinto o più degli abitanti d’Italia, non compaiono nel bilancio della pace. Le storie favorevoli ad Antonio sono perdute."
+valutazione:
+  consenso:
+    - {testo: "Augusto concentrò il potere conservando le forme della repubblica.", fonti: [syme, tacito]}
+  contesi:
+    - {testo: "Se la repubblica fosse già finita comunque.", fonti: [syme]}
+    - {testo: "Quanti morirono nelle proscrizioni. Alcuni storici moderni stimano circa 300 vittime in tutto.", fonti: [hinard, appiano]}
+  miti:
+    - {mito: "La pace di Augusto fu pace per tutti.", realta: "Finì la guerra tra Romani. Ai confini si combatté quasi ogni anno.", fonti: [resgestae, strabone]}
+certezza: {livello: alto, motivazione: "Vicende documentate da testi, iscrizioni e monete. Il racconto pubblico è però quello del vincitore."}
+conseguenze:
+  breve:
+    - {testo: "Dopo Teutoburgo il confine si ferma in sostanza al Reno.", fonti: [tacito, velleio]}
+  lungo:
+    - {testo: "L’impero unisce il Mediterraneo per secoli, con strade, diritto e città.", fonti: [syme]}
+    - {testo: "Mussolini celebra il bimillenario di Augusto nel 1937-38 per legittimare il fascismo.", fonti: [kallis]}
+lettura:
+  testo:
+    - "Chi aveva visto trent’anni di stragi aveva ragione di desiderare la quiete. Chi l’aveva portata era tra gli autori di quelle stragi. Entrambe le voci raccolte da Tacito dicono il vero."
+    - "Il testamento di Augusto omette le liste dei condannati. È una lezione utile per ogni monumento: guardare anche che cosa non c’è scritto."
+  fonti: [tacito, resgestae, appiano]
+collegati:
+  - {id: gallia, nota: "La conquista che diede a Cesare il suo esercito."}
+  - {id: kush, nota: "Il regno nubiano che trattò alla pari."}
+  - {id: gesu, nota: "Un suddito nato sotto il suo regno."}
+fonti:
+  - {id: resgestae, tipo: primaria, citazione: "Augusto, Res Gestae, 14 d.C.", nota: "Autocelebrazione."}
+  - {id: tacito, tipo: primaria, citazione: "Tacito, Annali I, 1-10 e I, 59-61; II, 88, circa 116"}
+  - {id: appiano, tipo: primaria, citazione: "Appiano, Guerre civili II e IV, II secolo"}
+  - {id: livio, tipo: primaria, citazione: "Livio, periochae 120 e frammento sui giorni di Cleopatra"}
+  - {id: cicerone, tipo: primaria, citazione: "Cicerone, Filippiche, 44-43 a.C.", nota: "Voce di una vittima, uomo di parte."}
+  - {id: virgilio, tipo: primaria, citazione: "Virgilio, Bucoliche I, 70-72, circa 39 a.C."}
+  - {id: priene, tipo: primaria, citazione: "Iscrizione del calendario di Priene, 9 a.C."}
+  - {id: strabone, tipo: primaria, citazione: "Strabone, Geografia III, 4 e XVII, 1, 54", nota: "Greco vicino ai Romani."}
+  - {id: testa, tipo: primaria, citazione: "Testa in bronzo di Augusto da Meroe, British Museum"}
+  - {id: plutarco, tipo: primaria, citazione: "Plutarco, Vita di Antonio"}
+  - {id: velleio, tipo: primaria, citazione: "Velleio Patercolo, Storia romana II, 117-120", nota: "Ufficiale devoto alla famiglia imperiale."}
+  - {id: syme, tipo: secondaria, citazione: "R. Syme, The Roman Revolution, 1939", nota: "Scritto mentre in Europa dominavano le dittature."}
+  - {id: hinard, tipo: secondaria, citazione: "F. Hinard, Les proscriptions de la Rome républicaine, 1985"}
+  - {id: kallis, tipo: secondaria, citazione: "A. Kallis, «“Framing” Romanità: The Celebrations for the Bimillenario Augusteo», Journal of Contemporary History 46, 2011"}

@@ -37,21 +37,21 @@
     - esilio-babilonia
     - persiani
     - buddha
-    - {quando: "circa 500 a.C.", titolo: "Confucio, Laozi e le cento scuole"}
-    - {quando: "508-404 a.C.", titolo: "La democrazia ateniese e chi ne era escluso"}
-    - {quando: "499-449 a.C.", titolo: "Le guerre persiane, viste anche dalla Persia"}
-    - {quando: "336-323 a.C.", titolo: "Le conquiste di Alessandro"}
+    - cento-scuole
+    - atene
+    - guerre-persiane
+    - alessandro
+    - guerre-puniche
     - kalinga
     - qin
-    - {quando: "149-146 a.C.", titolo: "Roma distrugge Cartagine e Corinto"}
     - via-seta
-    - {quando: "73-71 a.C.", titolo: "La rivolta di Spartaco"}
-    - {quando: "58-50 a.C.", titolo: "Cesare e la conquista della Gallia"}
-    - {quando: "27 a.C.", titolo: "Augusto e la fine della repubblica romana"}
-    - {quando: "circa 30", titolo: "Gesù di Nazaret e i primi cristiani"}
-    - {quando: "66-135", titolo: "Le rivolte ebraiche contro Roma"}
-    - {quando: "circa 100-550", titolo: "Teotihuacan"}
-    - {quando: "I-IV secolo", titolo: "Aksum, potenza del mar Rosso"}
+    - spartaco
+    - gallia
+    - augusto
+    - gesu
+    - rivolte-ebraiche
+    - teotihuacan
+    - aksum
     - nicea
     - {quando: "376-476", titolo: "La fine dell’impero romano d’Occidente"}
 - epoca: 500 – 1500
@@ -153,18 +153,21 @@
     - {quando: "1846-1873", titolo: "Lo sterminio dei nativi della California"}
     - {quando: "1848", titolo: "Le rivoluzioni del 1848"}
     - {quando: "1850-1864", titolo: "La rivolta dei Taiping"}
+    - {quando: "1853-1856", titolo: "La guerra di Crimea"}
     - {quando: "1857-1858", titolo: "La grande rivolta indiana"}
     - {quando: "1859", titolo: "Darwin e l’evoluzione"}
-    - {quando: "1859-1870", titolo: "L’unità d’Italia e la guerra al brigantaggio"}
+    - {quando: "1859-1870", titolo: "L’unità d’Italia: Cavour, i Borbone, Francia e Inghilterra, il brigantaggio"}
     - circassi
     - {quando: "1861-1865", titolo: "La guerra civile americana"}
     - triplice-alleanza
     - {quando: "1868", titolo: "Il Giappone Meiji"}
+    - {quando: "1864-1871", titolo: "Bismarck e l’unità tedesca"}
     - {quando: "1871", titolo: "La Comune di Parigi"}
     - {quando: "1873-1904", titolo: "La guerra di Aceh"}
     - little-bighorn
     - {quando: "1878-1885", titolo: "La «conquista del deserto» in Argentina"}
     - {quando: "circa 1880-1910", titolo: "Lo sterminio dei selk’nam"}
+    - {quando: "1882", titolo: "L’occupazione britannica dell’Egitto"}
     - {quando: "1884-1885", titolo: "La conferenza di Berlino e la spartizione dell’Africa"}
     - congo
     - suffragio
@@ -177,11 +180,14 @@
     - {quando: "1910-1920", titolo: "La rivoluzione messicana"}
     - {quando: "1910-1945", titolo: "La Corea sotto il Giappone"}
     - {quando: "1911-1912", titolo: "La fine dell’impero cinese"}
+    - {quando: "1890-1914", titolo: "Le strade verso la prima guerra mondiale: imperi, alleanze, industrie"}
+    - {quando: "1911-1913", titolo: "La guerra di Libia e le guerre balcaniche"}
     - {quando: "1914-1918", titolo: "La prima guerra mondiale"}
     - armeni
     - {quando: "1917-1922", titolo: "La rivoluzione russa e la guerra civile"}
     - mandato-palestina
     - {quando: "1918-1920", titolo: "L’influenza del 1918"}
+    - {quando: "1919-1923", titolo: "I trattati di pace e le loro conseguenze"}
     - {quando: "1919-1923", titolo: "La guerra greco-turca e lo scambio delle popolazioni"}
     - {quando: "1922-1943", titolo: "Il fascismo italiano"}
     - {quando: "1919-1947", titolo: "Gandhi e la disobbedienza civile"}

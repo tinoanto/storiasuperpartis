@@ -109,6 +109,8 @@ collegati:
   - {id: esilio-babilonia, nota: "Il popolo che attendeva la fine di Babilonia."}
   - {id: assiri, nota: "L’impero di cui i Persiani ereditarono i metodi."}
   - {id: kalinga, nota: "Un altro re che parlò a molti popoli incidendo la roccia."}
+  - {id: guerre-persiane, nota: "Lo scontro con le città greche."}
+  - {id: alessandro, nota: "Chi abbatté l’impero."}
 fonti:
   - {id: cilindro, tipo: primaria, citazione: "Cilindro di Ciro, 539-538 a.C., British Museum", nota: "Testo di legittimazione, scritto secondo l’uso babilonese."}
   - {id: cronaca, tipo: primaria, citazione: "Cronaca di Nabonedo", nota: "Fonte babilonese, ostile all’ultimo re di Babilonia."}

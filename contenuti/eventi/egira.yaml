@@ -89,6 +89,7 @@ lettura:
 collegati:
   - {id: nicea, nota: "Una fede che incontra il potere politico, in un altro tempo."}
   - {id: traduzioni-baghdad, nota: "La civiltà che crebbe nel mondo islamico nei secoli seguenti."}
+  - {id: aksum, nota: "Il regno che accolse i primi musulmani."}
 fonti:
   - {id: corano, tipo: primaria, citazione: "Corano, in particolare sure 8, 9, 33 e 59"}
   - {id: patto, tipo: primaria, citazione: "Costituzione di Medina, tramandata da Ibn Ishaq e Abu ‘Ubayd"}

@@ -1,0 +1,111 @@
+id: guerre-persiane
+titolo: Le guerre persiane, viste anche dalla Persia
+inizio: -499
+fine: -449
+dataTesto: 499-449 a.C.
+periodoLocale: Grecia classica; impero achemenide
+luoghi:
+  - {nome: Mileto, lat: 37.5, lon: 27.3}
+  - {nome: Sardi, lat: 38.5, lon: 28}
+  - {nome: Maratona, lat: 38.1, lon: 24}
+  - {nome: Salamina, lat: 37.95, lon: 23.55}
+  - {nome: Platea, lat: 38.2, lon: 23.3}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre]
+inBreve: "Le città greche d’Asia si ribellano all’impero persiano, e Atene le aiuta. I Persiani puniscono Atene, poi tentano di sottomettere la Grecia e falliscono. Per i Greci è la nascita di un’identità. Per la Persia, che regna altri 150 anni, è una frontiera persa. Il racconto che conosciamo è quasi tutto greco."
+antefatti:
+  - {quando: "circa 546 a.C.", testo: "Ciro conquista la Lidia e le città greche della costa asiatica.", fonti: [erodoto, briant], evento: persiani}
+  - {quando: "507-506 a.C.", testo: "Ambasciatori ateniesi, in cerca di aiuto contro Sparta, offrono terra e acqua al governatore persiano. Per la Persia è un atto di sottomissione.", fonti: [erodoto, kuhrt]}
+fatti:
+  - {testo: "Nel 498 a.C. ribelli ionici e ateniesi bruciarono Sardi, sede del governatore persiano.", fonti: [erodoto]}
+  - {testo: "Nel 494 Mileto fu presa. Molti uomini furono uccisi, gli altri deportati.", fonti: [erodoto]}
+  - {testo: "Nel 490 Atene e Platea vinsero a Maratona. Nel 480 Serse superò le Termopili e bruciò Atene, poi fu sconfitto a Salamina e nel 479 a Platea.", fonti: [erodoto]}
+  - {testo: "Molti Greci combatterono con i Persiani, tra cui i Tebani. Argo rimase neutrale.", fonti: [erodoto]}
+potere:
+  rapporto: "Un impero immenso contro poche decine di città. Lontano dalle proprie basi, però, l’impero dipendeva da navi, strade e alleati greci."
+  giustificazione: "Per i Persiani, punire chi aveva violato un accordo e bruciato Sardi. Per i Greci, la libertà."
+  riscontro: "La conquista della Grecia non era una semplice punizione. La libertà difesa dai Greci non comprendeva i loro schiavi, e Atene la negò presto agli alleati."
+  fonti: [erodoto, kuhrt, tucidide]
+bilancio:
+  vantaggio: "Atene, che guidò la lega e ne fece un impero. Sparta, per il prestigio."
+  danno: "Mileto, Eretria, Atene bruciata. I soldati di molti popoli portati da Serse a morire lontano."
+  prevale: "I Greci in Europa. La Persia mantenne quasi tutto il resto, e più tardi arbitrò le guerre tra Greci con il denaro."
+  fonti: [erodoto, tucidide, briant]
+prospettive:
+  - parte: Dario e Serse
+    ruolo: sconfitto
+    sintesi: Atene ha offerto terra e acqua, poi ha bruciato la nostra città.
+    racconto: "Le iscrizioni reali elencano gli Ioni tra i popoli tributari e non parlano di sconfitte. Un autore greco riferisce la versione udita da un Persiano: Serse vinse gli Spartani, uccise il loro re, prese Atene e tornò a casa dopo aver imposto tributi."
+    voce: diretta
+    motivi:
+      obiettivi: "Frontiera sicura, vendetta di Sardi, gloria del nuovo re."
+      timori: "Che una rivolta impunita ne provochi altre. Ce n’erano in Egitto e a Babilonia."
+      convinzioni: "Chi si ribella al re si ribella all’ordine di Ahura Mazda."
+    lente: "Nessun racconto persiano diretto della guerra. La versione citata è di seconda mano e tarda."
+    fonti: [daiva, dione, kuhrt]
+  - parte: Atene, Sparta e alleati
+    ruolo: vincitore
+    sintesi: Figli dei Greci, liberate la patria.
+    racconto: "È il grido dei Persiani di Eschilo, che aveva combattuto. La tragedia mette però in scena il dolore delle madri persiane, davanti a un pubblico ateniese."
+    voce: diretta
+    motivi:
+      obiettivi: "Non pagare tributo, difendere case e templi."
+      timori: "Schiavitù, deportazione, traditori interni."
+      convinzioni: "Obbediamo alla legge, non a un uomo."
+    fonti: [eschilo, erodoto]
+  - parte: Greci d’Asia e Greci passati ai Persiani
+    ruolo: terzo
+    sintesi: Tra due padroni, scegliamo quello vicino.
+    racconto: "Gli Ioni remarono a Salamina per Serse. Artemisia di Alicarnasso comandò navi e gli diede consigli. I Tebani dissero poi che a decidere era stata una cerchia ristretta."
+    voce: altrui
+    motivi:
+      obiettivi: "Salvare la città, tenere il potere, regolare conti con i vicini."
+      timori: "Rappresaglie persiane, dominio ateniese."
+      convinzioni: "Una causa comune a tutti i Greci era più uno slogan che un fatto."
+    fonti: [erodoto, tucidide]
+  - parte: Popoli arruolati dall’impero
+    ruolo: vittima
+    sintesi: Combattemmo sul mare di altri, per il re di altri.
+    racconto: "Fenici, Egizi, Cari, Sciti e molti altri. Erodoto elenca con cura i loro abiti e le loro armi. Dice poco di che cosa pensassero."
+    voce: altrui
+    motivi:
+      obiettivi: "Tornare vivi, a volte onori e bottino."
+      timori: "Punizioni, tempeste, fame nella ritirata."
+      convinzioni: "Ignote."
+    fonti: [erodoto, briant]
+intreccio: "Un gesto che per Atene era un messaggio diplomatico, per la Persia era sottomissione. Da lì ognuno vide nell’altro chi aveva rotto i patti. Il resto lo fecero la fame di gloria dei re e quella di libertà delle città."
+vociMancanti: "Gli archivi persiani conosciuti non parlano della campagna. Mancano gli schiavi greci che remarono o portarono armi, ricordati di sfuggita."
+valutazione:
+  consenso:
+    - {testo: "Le due spedizioni in Grecia fallirono, ma non provocarono il declino dell’impero persiano.", fonti: [briant, kuhrt]}
+    - {testo: "I milioni di soldati di Erodoto sono impossibili.", fonti: [briant]}
+  contesi:
+    - {testo: "Quanto fosse grande l’esercito di Serse. Le stime moderne vanno da poche decine di migliaia a oltre centomila.", fonti: [briant]}
+    - {testo: "Se nel 449 sia stata davvero firmata una pace.", fonti: [briant, tucidide]}
+  miti:
+    - {mito: "Fu lo scontro tra libertà occidentale e schiavitù orientale.", realta: "Greci combatterono su entrambi i fronti, e tutti avevano schiavi. L’immagine nacque dopo, e servì anche agli imperi moderni.", fonti: [kuhrt, erodoto]}
+    - {mito: "Alle Termopili morirono soltanto 300 Spartani.", realta: "Con loro rimasero circa 700 Tespiesi, oltre a Tebani e iloti.", fonti: [erodoto]}
+certezza: {livello: medio, motivazione: "Le battaglie sono sicure. Numeri, discorsi e intenzioni persiane vengono quasi solo dai Greci."}
+conseguenze:
+  breve:
+    - {testo: "Atene trasforma l’alleanza in impero e si scontra con Sparta.", fonti: [tucidide]}
+  lungo:
+    - {testo: "Alessandro userà la vendetta per quei templi come pretesto per invadere la Persia.", fonti: [briant]}
+    - {testo: "L’opposizione tra Greci e barbari diventa un’abitudine di pensiero europea.", fonti: [kuhrt]}
+lettura:
+  testo:
+    - "Difendersi da un’invasione era un buon motivo per combattere. Lo avevano avuto anche Mileto e, prima ancora, tutti i popoli piegati da Ciro e Dario."
+    - "Eschilo fece piangere i nemici in teatro, e gli Ateniesi lo premiarono. Pochi anni dopo la stessa città esigeva tributi dagli alleati. Aver subito una prepotenza non impedisce di commetterne."
+  fonti: [eschilo, erodoto, tucidide, kuhrt]
+collegati:
+  - {id: persiani, nota: "L’impero visto dall’interno."}
+  - {id: atene, nota: "La città che ne uscì potente."}
+  - {id: alessandro, nota: "L’invasione in senso opposto."}
+fonti:
+  - {id: erodoto, tipo: primaria, citazione: "Erodoto, Storie V-IX, circa 430 a.C.", nota: "Greco di Alicarnasso, nato suddito persiano."}
+  - {id: eschilo, tipo: primaria, citazione: "Eschilo, I Persiani, 472 a.C.", nota: "Teatro di un combattente."}
+  - {id: daiva, tipo: primaria, citazione: "Iscrizioni di Dario a Naqsh-e Rostam e di Serse a Persepoli (XPh)", nota: "Testi ufficiali. Non narrano la guerra."}
+  - {id: dione, tipo: primaria, citazione: "Dione Crisostomo, Orazione XI, 148-149, I secolo", nota: "Riporta una versione persiana, sei secoli dopo."}
+  - {id: tucidide, tipo: primaria, citazione: "Tucidide, La guerra del Peloponneso I, 89-117; III, 62"}
+  - {id: briant, tipo: secondaria, citazione: "P. Briant, From Cyrus to Alexander: A History of the Persian Empire, 2002"}
+  - {id: kuhrt, tipo: secondaria, citazione: "A. Kuhrt, The Persian Empire: A Corpus of Sources, 2007"}

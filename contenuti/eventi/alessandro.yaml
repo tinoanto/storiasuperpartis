@@ -1,0 +1,123 @@
+id: alessandro
+titolo: Le conquiste di Alessandro
+inizio: -336
+fine: -323
+dataTesto: 336-323 a.C.
+periodoLocale: regno macedone; fine dell’impero achemenide
+luoghi:
+  - {nome: Tebe (Grecia), lat: 38.3, lon: 23.3}
+  - {nome: Tiro, lat: 33.3, lon: 35.2}
+  - {nome: Persepoli, lat: 29.9, lon: 52.9}
+  - {nome: Samarcanda, lat: 39.65, lon: 67}
+  - {nome: Valle dell’Indo, lat: 30.2, lon: 71.5}
+  - {nome: Babilonia, lat: 32.5, lon: 44.4}
+aree: [europa, vicino-oriente-nord-africa, asia-centrale, asia-meridionale]
+temi: [guerre]
+inBreve: "In poco più di dieci anni un re ventenne distrugge l’impero persiano e arriva all’Indo. L’Europa lo chiamò Grande. La tradizione zoroastriana lo chiama il maledetto. Dietro le città che fondò ci sono quelle che rase al suolo."
+antefatti:
+  - {quando: "490-479 a.C.", testo: "I Persiani invadono la Grecia e bruciano Atene.", fonti: [arriano], evento: guerre-persiane}
+  - {quando: "338-336 a.C.", testo: "Filippo di Macedonia sconfigge le città greche e prepara l’invasione della Persia. Viene assassinato.", fonti: [diodoro]}
+fatti:
+  - {testo: "Nel 335 a.C. Tebe, ribelle, fu rasa al suolo. Oltre 6.000 persone furono uccise e circa 30.000 vendute, secondo gli autori antichi.", fonti: [arriano, diodoro]}
+  - {testo: "Nel 332 Tiro cadde dopo sette mesi di assedio. Migliaia furono uccisi o venduti. Seguì Gaza.", fonti: [arriano]}
+  - {testo: "Vinto Dario III a Gaugamela nel 331, Alessandro prese Babilonia, Susa e Persepoli. Il palazzo di Persepoli fu bruciato nel 330.", fonti: [diari, arriano, diodoro]}
+  - {testo: "In Sogdiana e nella terra dei Malli, lungo l’Indo, la resistenza fu punita con massacri di città intere.", fonti: [arriano, bosworth]}
+potere:
+  rapporto: "Un esercito professionale, compatto e veterano contro un impero in crisi di successione. Poi contro città e popoli isolati."
+  giustificazione: "Vendicare i Greci offesi da Serse. In seguito, essere figlio di Zeus e re dell’Asia."
+  riscontro: "La vendetta riguardava fatti di 150 anni prima. Le guerre continuarono ben oltre la Persia, contro popoli che ai Greci non avevano fatto nulla."
+  fonti: [arriano, bosworth]
+bilancio:
+  vantaggio: "Generali macedoni, che ne ebbero regni, e coloni greci."
+  danno: "Tebani, Tirii, Sogdiani, Malli e molti altri. Alla fine anche i soldati morti nel deserto di Gedrosia."
+  prevale: "Alessandro in battaglia. L’impero si spezzò appena morto."
+  fonti: [arriano, bosworth, diodoro]
+prospettive:
+  - parte: Alessandro e i suoi compagni
+    ruolo: vincitore
+    sintesi: Oltre c’è ancora terra.
+    racconto: "Dormiva con l’Iliade vicino, secondo Plutarco. Adottò abiti persiani e fece sposare i suoi ufficiali con nobili iraniane. Uccise in un banchetto Clito, che gli aveva salvato la vita e lo criticava."
+    voce: diretta
+    motivi:
+      obiettivi: "Gloria, bottino per pagare i debiti, il trono del Gran Re."
+      timori: "Congiure, e di restare inferiore al padre."
+      convinzioni: "Discendere da Achille e da Eracle."
+    lente: "I racconti dei compagni sono perduti. Leggiamo autori romani e greci di secoli dopo."
+    fonti: [arriano, plutarco]
+  - parte: Persiani
+    ruolo: sconfitto
+    sintesi: Alessandro il maledetto uccise i saggi e bruciò i libri.
+    racconto: "Testi zoroastriani scritti molti secoli dopo lo mettono all’inferno. Alcuni nobili persiani lo servirono, altri combatterono fino alla fine. In altri racconti iraniani diventa invece mezzo persiano e re legittimo."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la dinastia, le terre, il culto."
+      timori: "Templi violati, sacerdoti uccisi, figlie prese in moglie dai vincitori."
+      convinzioni: "Un re senza la buona religione porta rovina."
+    lente: "La memoria del maledetto fu rafforzata dalla propaganda sasanide. Quanto conservi di fatti reali è discusso."
+    fonti: [wiraz, iranica]
+  - parte: Babilonesi ed Egizi
+    ruolo: terzo
+    sintesi: Un altro re del mondo entra dalla porta.
+    racconto: "Un diario astronomico babilonese annota Gaugamela tra eclissi e prezzi dell’orzo. I sacerdoti trattarono la resa. In Egitto fu accolto come faraone, dopo anni di dominio persiano malvisto."
+    voce: diretta
+    motivi:
+      obiettivi: "Evitare il saccheggio e conservare i templi."
+      timori: "La sorte di Tiro."
+      convinzioni: "I re passano, gli dèi della città restano."
+    fonti: [diari, arriano]
+  - parte: Sogdiani e popoli dell’Indo
+    ruolo: vittima
+    sintesi: Non eravamo in guerra con te.
+    racconto: "Spitamene guidò una lunga rivolta nell’Asia centrale. Presso i Malli i soldati, credendo morto Alessandro, uccisero anche donne e bambini. Le fonti indiane antiche non lo nominano."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare sotto i propri capi."
+      timori: "Forti macedoni sulle proprie vie e pascoli."
+      convinzioni: "Per Arriano, asceti indiani gli dissero che ogni uomo possiede solo la terra su cui sta."
+    lente: "Le loro parole le scrivono i Greci."
+    fonti: [arriano, bosworth]
+  - parte: Greci delle città
+    ruolo: terzo
+    sintesi: Liberati da chi ci ha tolto la libertà.
+    racconto: "Tebe fu il monito. Molti mercenari greci combatterono per Dario. Alla notizia della sua morte, Atene si ribellò."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, o una parte del bottino."
+      timori: "La fine di Tebe."
+      convinzioni: "Per molti i Macedoni erano padroni, non fratelli."
+    fonti: [diodoro, arriano]
+intreccio: "Un esercito così costava più di quanto la Macedonia rendesse. Serviva una nuova conquista per pagare la precedente. L’ambizione del re trovò in questo la sua scusa, finché i soldati si rifiutarono di andare oltre."
+vociMancanti: "Tebani, Tirii e Malli non hanno lasciato un racconto. Le donne persiane sposate a Susa compaiono come premi, e quasi tutte furono ripudiate dopo la sua morte."
+valutazione:
+  consenso:
+    - {testo: "Le conquiste comportarono massacri ripetuti di popolazioni civili.", fonti: [bosworth, arriano]}
+    - {testo: "Lingua e città greche si diffusero, mescolandosi con culture locali molto più antiche.", fonti: [iranica, bosworth]}
+  contesi:
+    - {testo: "Se Persepoli bruciò per calcolo o in una notte di ubriachezza.", fonti: [arriano, plutarco]}
+    - {testo: "Se volesse unire i popoli o solo governarli.", fonti: [bosworth, plutarco]}
+  miti:
+    - {mito: "Portò la civiltà a popoli barbari.", realta: "Conquistò alcune delle società più antiche del mondo, e ne prese amministrazione e cerimoniale.", fonti: [diari, bosworth]}
+certezza: {livello: medio, motivazione: "Percorso ed esiti sono sicuri, con conferme babilonesi. Cifre e motivi dipendono da autori molto più tardi."}
+conseguenze:
+  breve:
+    - {testo: "I generali si combattono per decenni e fondano regni in Egitto, Siria e Macedonia.", fonti: [diodoro]}
+  lungo:
+    - {testo: "Il greco diventa lingua di cultura dal Mediterraneo alla Battriana.", fonti: [iranica]}
+    - {testo: "Generali romani e conquistatori moderni lo prendono a modello.", fonti: [plutarco, bosworth]}
+lettura:
+  testo:
+    - "Coraggio e genio militare sono testimoniati da tutti, nemici compresi. Gli stessi autori raccontano città svuotate. «Grande» è il giudizio di chi ne ereditò la gloria."
+    - "La vendetta per Atene arrivò addosso a persone nate un secolo dopo l’incendio. È uno dei modi più antichi per trasformare un’aggressione in un diritto."
+  fonti: [arriano, wiraz, bosworth]
+collegati:
+  - {id: persiani, nota: "L’impero che distrusse."}
+  - {id: guerre-persiane, nota: "L’offesa usata come pretesto."}
+  - {id: kalinga, nota: "Un conquistatore che dichiarò il proprio rimorso."}
+fonti:
+  - {id: arriano, tipo: primaria, citazione: "Arriano, Anabasi di Alessandro, II secolo", nota: "Ammiratore. Usa testimoni oculari oggi perduti."}
+  - {id: diodoro, tipo: primaria, citazione: "Diodoro Siculo, Biblioteca storica XVI-XVIII, I secolo a.C."}
+  - {id: plutarco, tipo: primaria, citazione: "Plutarco, Vita di Alessandro, circa 100"}
+  - {id: diari, tipo: primaria, citazione: "Diari astronomici di Babilonia, 331-323 a.C.", nota: "Documento contemporaneo e non greco."}
+  - {id: wiraz, tipo: primaria, citazione: "Arda Wiraz Namag, redazione del IX-X secolo", nota: "Testo religioso, molto posteriore."}
+  - {id: bosworth, tipo: secondaria, citazione: "A. B. Bosworth, Alexander and the East: The Tragedy of Triumph, 1996"}
+  - {id: iranica, tipo: secondaria, citazione: "«Alexander the Great», I-II, Encyclopædia Iranica"}

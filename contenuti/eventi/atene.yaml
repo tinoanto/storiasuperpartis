@@ -1,0 +1,120 @@
+id: atene
+titolo: La democrazia ateniese e chi ne era escluso
+inizio: -508
+fine: -404
+dataTesto: 508-404 a.C.
+periodoLocale: Atene classica
+luoghi:
+  - {nome: Atene, lat: 37.97, lon: 23.72}
+  - {nome: Miniere del Laurio, lat: 37.72, lon: 24.05}
+  - {nome: Melo, lat: 36.7, lon: 24.4}
+aree: [europa]
+temi: [diritti, guerre, economia]
+inBreve: "Ad Atene alcune decine di migliaia di uomini votano leggi, guerre e processi, compresi i poveri. È un’idea nuova e potente di libertà. Ne sono fuori donne, stranieri residenti e schiavi. E la città che si governa da sola impone tributi e massacri ad altre città."
+antefatti:
+  - {quando: "594 a.C.", testo: "Solone cancella la schiavitù per debiti dei cittadini. Il lavoro forzato ricade sempre più su stranieri comprati.", fonti: [aristotele, finley]}
+  - {quando: "546-510 a.C.", testo: "Governa la famiglia del tiranno Pisistrato, finché è cacciata con l’aiuto di Sparta.", fonti: [aristotele]}
+fatti:
+  - {testo: "Nel 508-507 a.C. Clistene riorganizzò i cittadini in nuove tribù miste e diede più peso all’assemblea.", fonti: [aristotele]}
+  - {testo: "I cittadini maschi erano forse 40.000-60.000 nel 431 a.C. Le stime prudenti sugli schiavi vanno da 60.000 a 100.000.", fonti: [akrigg]}
+  - {testo: "La lega nata contro la Persia divenne un impero. Atene fissava tributi e puniva chi usciva.", fonti: [tucidide, tributi]}
+  - {testo: "Nel 416-415 a.C. Atene conquistò Melo, uccise gli uomini adulti catturati e vendette donne e bambini.", fonti: [tucidide]}
+potere:
+  rapporto: "Uguaglianza ampia tra cittadini maschi, dominio netto su tutti gli altri."
+  giustificazione: "Verso gli alleati, la difesa dai Persiani. Verso Melo, secondo Tucidide, che i forti fanno ciò che possono e i deboli subiscono."
+  riscontro: "Tributi e argento scavato da schiavi pagarono flotta, templi e gettoni di presenza. La libertà di alcuni poggiava sul lavoro di altri."
+  fonti: [tucidide, senofonte, finley]
+bilancio:
+  vantaggio: "I cittadini, anche i più poveri, che ebbero voce, paga e dignità politica."
+  danno: "Gli schiavi delle miniere, gli abitanti di Melo e Scione, le donne senza voto. Anche gli Ateniesi morti in una guerra che avevano votato."
+  prevale: "Sparta nel 404 a.C. L’idea di democrazia molto più a lungo, anche tra chi allora ne era fuori."
+  fonti: [tucidide, senofonte, finley]
+prospettive:
+  - parte: Cittadini democratici
+    ruolo: protagonista
+    sintesi: Si chiama democrazia perché governano i molti.
+    racconto: "Molti incarichi erano estratti a sorte, e un vasaio poteva presiedere il consiglio per un giorno. Chi amministrava doveva rendere conto."
+    voce: diretta
+    motivi:
+      obiettivi: "Non essere mai più sotto un tiranno né sotto pochi ricchi."
+      timori: "Colpi di Stato, fame, perdita dell’impero."
+      convinzioni: "Chi non si occupa della città non è tranquillo, è inutile."
+    lente: "Le parole di Pericle ci arrivano riscritte da Tucidide."
+    fonti: [tucidide, aristotele]
+  - parte: Donne
+    ruolo: vittima
+    sintesi: Di quante creature hanno anima e senno, noi siamo la più infelice.
+    racconto: "Lo dice Medea, in versi scritti da un uomo. Una figlia di cittadini passava dalla tutela del padre a quella del marito. Alcune avevano però ruoli religiosi importanti, e le povere lavoravano al mercato."
+    voce: altrui
+    motivi:
+      obiettivi: "Protezione, figli riconosciuti, rispetto."
+      timori: "Matrimoni imposti, parto, processi sulla cittadinanza dei figli."
+      convinzioni: "Quasi sempre filtrate da autori maschi."
+    fonti: [medea, finley]
+  - parte: Schiavi e stranieri residenti
+    ruolo: vittima
+    sintesi: Affittati a un obolo al giorno.
+    racconto: "Senofonte dice che Nicia noleggiava mille uomini alle miniere, con l’obbligo di sostituire chi moriva. Tucidide parla di oltre 20.000 schiavi fuggiti quando Sparta si insediò in Attica."
+    voce: altrui
+    motivi:
+      obiettivi: "Libertà, riscatto, fuga. Per i residenti stranieri, sicurezza e affari."
+      timori: "Miniera, tortura legale come testimoni, vendita."
+      convinzioni: "Quella fuga di massa ne dice più di qualsiasi testo."
+    fonti: [senofonte, tucidide]
+  - parte: Città alleate e Melo
+    ruolo: sconfitto
+    sintesi: Vi chiediamo di restare neutrali, amici di entrambi.
+    racconto: "Così i Meli nel dialogo di Tucidide. Mitilene, ribelle nel 427, fu quasi sterminata: l’assemblea votò la strage e il giorno dopo cambiò idea in parte."
+    voce: altrui
+    motivi:
+      obiettivi: "Autonomia, meno tributi."
+      timori: "La flotta ateniese, e per alcuni anche i propri oligarchi."
+      convinzioni: "La giustizia dovrebbe valere anche tra diseguali."
+    lente: "Tucidide, esiliato da Atene, non assistette al dialogo e lo ricostruisce."
+    fonti: [tucidide, tributi]
+  - parte: Avversari della democrazia
+    ruolo: terzo
+    sintesi: La folla decide per sé, non per il bene.
+    racconto: "Un libello anonimo ammette però che il sistema funziona, perché chi muove le navi ha il potere. Nel 411 e nel 404 gruppi di ricchi presero il governo. I Trenta uccisero circa 1.500 persone."
+    voce: diretta
+    motivi:
+      obiettivi: "Governo dei migliori, cioè di loro stessi."
+      timori: "Processi, confische, guerre votate da chi non paga."
+      convinzioni: "L’uguaglianza tra diseguali è ingiusta."
+    fonti: [oligarca, aristotele]
+intreccio: "I poveri remavano e quindi votavano. Per pagarli serviva l’impero, per l’impero la guerra. La stessa spinta che allargò la libertà dentro la strinse fuori."
+vociMancanti: "Nessuna riga di uno schiavo del Laurio, e quasi nessuna di donne ateniesi. I nostri autori sono spesso ricchi e critici verso il popolo, che a sua volta ha lasciato soprattutto decreti."
+valutazione:
+  consenso:
+    - {testo: "Fu una democrazia diretta reale per una minoranza degli abitanti.", fonti: [akrigg, finley, aristotele]}
+  contesi:
+    - {testo: "Se la democrazia sarebbe esistita senza schiavitù e impero.", fonti: [finley]}
+    - {testo: "Quanti fossero schiavi e stranieri residenti.", fonti: [akrigg]}
+  miti:
+    - {mito: "Atene inventò la libertà per tutti.", realta: "La inventò per i cittadini maschi. Altre società ebbero assemblee e consigli per vie proprie.", fonti: [finley, akrigg]}
+certezza: {livello: alto, motivazione: "Istituzioni e guerre sono ben documentate. Numeri e vita degli esclusi restano stime."}
+conseguenze:
+  breve:
+    - {testo: "Sconfitta nel 404, Atene perde l’impero. Dopo i Trenta torna alla democrazia con un’amnistia.", fonti: [aristotele]}
+    - {testo: "Nel 399 un tribunale popolare condanna a morte Socrate.", fonti: [platone]}
+  lungo:
+    - {testo: "Dal Settecento rivoluzionari, schiavisti e abolizionisti citano Atene per ragioni opposte.", fonti: [finley]}
+lettura:
+  testo:
+    - "Che un povero potesse giudicare un ricco fu una conquista enorme. Che quel povero votasse di uccidere gli uomini di Melo fa parte della stessa storia."
+    - "La democrazia ateniese non fu falsa: fu parziale. Tutte le lotte per allargarla, dopo, partono dalla domanda che Atene evitò: perché noi sì e loro no?"
+  fonti: [tucidide, senofonte, finley, medea]
+collegati:
+  - {id: guerre-persiane, nota: "La guerra da cui nacque l’impero ateniese."}
+  - {id: suffragio, nota: "La lotta per il voto, venticinque secoli dopo."}
+  - {id: spartaco, nota: "Quando gli schiavi presero le armi."}
+fonti:
+  - {id: tucidide, tipo: primaria, citazione: "Tucidide, La guerra del Peloponneso II, 37-40; III, 36-50; V, 84-116; VII, 27", nota: "Generale ateniese in esilio."}
+  - {id: aristotele, tipo: primaria, citazione: "Costituzione degli Ateniesi, scuola di Aristotele, circa 330 a.C."}
+  - {id: tributi, tipo: primaria, citazione: "Liste dei tributi ateniesi, iscrizioni dal 454 a.C."}
+  - {id: senofonte, tipo: primaria, citazione: "Senofonte, Entrate IV, 14", nota: "Autore ricco, favorevole a Sparta."}
+  - {id: oligarca, tipo: primaria, citazione: "Pseudo-Senofonte, Costituzione degli Ateniesi, V secolo a.C."}
+  - {id: medea, tipo: primaria, citazione: "Euripide, Medea, 230-251, 431 a.C.", nota: "Teatro, non testimonianza."}
+  - {id: platone, tipo: primaria, citazione: "Platone, Apologia di Socrate"}
+  - {id: akrigg, tipo: secondaria, citazione: "B. Akrigg, Population and Economy in Classical Athens, 2019"}
+  - {id: finley, tipo: secondaria, citazione: "M. I. Finley, Ancient Slavery and Modern Ideology, 1980"}

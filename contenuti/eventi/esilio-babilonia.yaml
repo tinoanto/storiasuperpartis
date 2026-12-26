@@ -100,6 +100,7 @@ collegati:
   - {id: assiri, nota: "Le deportazioni che fecero da modello."}
   - {id: persiani, nota: "Chi conquistò Babilonia e permise il ritorno."}
   - {id: mandato-palestina, nota: "Un tempo in cui quella memoria tornò argomento politico."}
+  - {id: rivolte-ebraiche, nota: "La seconda distruzione del Tempio."}
 fonti:
   - {id: cronaca, tipo: primaria, citazione: "Cronaca babilonese degli anni 605-594 a.C., British Museum 21946", nota: "Voce del vincitore, sobria."}
   - {id: razioni, tipo: primaria, citazione: "Tavolette delle razioni per Ioiachin, Babilonia, circa 592 a.C."}

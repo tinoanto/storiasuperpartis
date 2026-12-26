@@ -1,0 +1,132 @@
+id: guerre-puniche
+titolo: Le guerre puniche e la fine di Cartagine
+inizio: -264
+fine: -146
+dataTesto: 264-146 a.C.
+periodoLocale: repubblica romana; Cartagine punica
+luoghi:
+  - {nome: Cartagine (Tunisia), lat: 36.85, lon: 10.33}
+  - {nome: Messina, lat: 38.2, lon: 15.55}
+  - {nome: Sagunto, lat: 39.7, lon: -0.3}
+  - {nome: Canne, lat: 41.3, lon: 16.15}
+  - {nome: Zama, lat: 36.1, lon: 9}
+  - {nome: Corinto, lat: 37.9, lon: 22.9}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, economia]
+inBreve: "Tre guerre in 118 anni decidono chi comanda nel Mediterraneo occidentale. La scuola racconta gli elefanti di Annibale. Si racconta meno che Roma prese la Sardegna in tempo di pace, e che l’ultima guerra colpì una città già disarmata su sua richiesta. Gli archivi cartaginesi andarono perduti, e la storia la scrisse chi vinse."
+antefatti:
+  - {quando: "dall’VIII secolo a.C.", testo: "Coloni fenici di Tiro fondano città commerciali in Africa, Sicilia, Sardegna e Spagna. Cartagine diventa la maggiore.", fonti: [hoyos, ringbauer]}
+  - {quando: "509-279 a.C.", testo: "Roma e Cartagine firmano più trattati e si dividono le zone d’influenza.", fonti: [polibio]}
+  - {quando: "entro il 270 a.C.", testo: "Roma sottomette l’Italia del sud e si affaccia sullo Stretto.", fonti: [hoyos]}
+fatti:
+  - {testo: "Nel 264 a.C. Roma aiutò i Mamertini, mercenari che avevano occupato Messina con la violenza. Anche Polibio ammette l’imbarazzo e ricorda le promesse di bottino.", fonti: [polibio]}
+  - {testo: "Persa la Sicilia nel 241, Cartagine affrontò una rivolta dei suoi mercenari e dei sudditi libici. Roma ne approfittò per prendersi la Sardegna, contro ogni giustizia secondo lo stesso Polibio.", fonti: [polibio]}
+  - {testo: "Nel 219-218 Annibale distrusse Sagunto e invase l’Italia. A Canne morirono decine di migliaia di Romani e alleati. Fu sconfitto a Zama nel 202.", fonti: [polibio, livio]}
+  - {testo: "Nel 149 Cartagine consegnò ostaggi e armi. Roma ordinò allora di abbandonare la città e trasferirsi lontano dal mare. Al rifiuto seguì un assedio di tre anni.", fonti: [appiano]}
+  - {testo: "Nel 146 la città fu distrutta e circa 50.000 superstiti furono ridotti in schiavitù. Lo stesso anno toccò a Corinto.", fonti: [appiano, polibio]}
+potere:
+  rapporto: "Due potenze quasi pari nella prima guerra. Nella terza, una potenza dominante contro una città senza flotta né diritto di difendersi."
+  giustificazione: "Difesa degli alleati, fede tradita dai «perfidi» Cartaginesi, paura di un nuovo Annibale."
+  riscontro: "Roma cercò anche terre, grano, argento e gloria per i consoli. Cartagine a sua volta dominava e tassava duramente libici, sardi e iberici."
+  fonti: [polibio, harris, hoyos]
+bilancio:
+  vantaggio: "L’aristocrazia romana, gli appaltatori e i mercanti italici. Il re numida Massinissa, per un tempo."
+  danno: "Gli abitanti di Cartagine e Corinto. E poi sardi, siciliani, iberici, contadini italici rovinati da anni di guerra."
+  prevale: "Roma, padrona del Mediterraneo. La lingua punica sopravvisse in Africa ancora per secoli."
+  fonti: [appiano, polibio, hoyos]
+prospettive:
+  - parte: Senato e popolo di Roma
+    ruolo: vincitore
+    sintesi: Cartagine dev’essere distrutta.
+    racconto: "Era il ritornello di Catone. Scipione Nasica gli rispondeva che Cartagine doveva vivere, perché la paura teneva Roma onesta. Davanti alle fiamme Scipione Emiliano pianse, dice Polibio, e pensò che un giorno sarebbe toccato a Roma."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, terre, bottino, trionfi per le grandi famiglie."
+      timori: "Il ricordo di Canne e una rivale che tornava ricca."
+      convinzioni: "Le nostre guerre sono giuste, gli dèi lo dimostrano."
+    lente: "Polibio era amico di Scipione. Livio scrive sotto Augusto."
+    fonti: [polibio, plutarco, livio]
+  - parte: Cartagine
+    ruolo: vittima
+    sintesi: Abbiamo consegnato tutto, e ci chiedete anche la città.
+    racconto: "Appiano mette parole simili in bocca all’ambasciatore Bannone. Il popolo fabbricò nuove armi giorno e notte, e le donne diedero i capelli per le corde delle macchine da guerra."
+    voce: altrui
+    motivi:
+      obiettivi: "Commerci, controllo di Sicilia e Spagna. Alla fine soltanto sopravvivere."
+      timori: "Roma, Massinissa, e la rivolta dei propri sudditi."
+      convinzioni: "Baal Hammon e Tanit proteggono la città. Il giuramento di Annibale contro Roma è raccontato da Polibio."
+    lente: "I loro libri furono dati ai principi africani e poi perduti."
+    fonti: [appiano, polibio, hoyos]
+  - parte: Numidi e Libici
+    ruolo: terzo
+    sintesi: L’Africa agli Africani.
+    racconto: "Livio attribuisce a Massinissa questa idea. Il re sottrasse terre a Cartagine sapendo che non poteva reagire senza il permesso di Roma. I contadini libici si erano ribellati a Cartagine nel 241 per le tasse di guerra."
+    voce: altrui
+    motivi:
+      obiettivi: "Riprendere terre, fondare un regno."
+      timori: "Passare da un padrone a un altro. Accadde un secolo dopo."
+      convinzioni: "Chi viene da Tiro è un ospite, non il padrone."
+    fonti: [livio, polibio]
+  - parte: Sardi, Siciliani e Iberici
+    ruolo: vittima
+    sintesi: Cambiarono i dominatori, restarono i tributi.
+    racconto: "Siracusa fu saccheggiata nel 212 e Archimede ucciso. La Sardegna si ribellò a Roma più volte, e nel 177-176 si contarono 80.000 sardi tra uccisi e prigionieri, secondo l’iscrizione del vincitore. In Spagna le miniere d’argento passarono di mano con i loro schiavi."
+    voce: altrui
+    motivi:
+      obiettivi: "Autonomia, o l’alleato meno esigente."
+      timori: "Rappresaglie di entrambi."
+      convinzioni: "Ogni popolo aveva le proprie."
+    fonti: [livio, hoyos]
+  - parte: Corinto e i Greci
+    ruolo: sconfitto
+    sintesi: Ci avevano proclamati liberi, cinquant’anni prima.
+    racconto: "Roma ordinò alla lega achea di sciogliere parte dei suoi legami. La lega entrò in guerra e fu travolta. Gli uomini di Corinto furono uccisi, donne e bambini venduti, le opere d’arte spedite a Roma."
+    voce: altrui
+    motivi:
+      obiettivi: "Tenere unita la lega e decidere da soli."
+      timori: "Diventare una provincia."
+      convinzioni: "Per Polibio, acheo, i capi furono folli. Era però ostaggio e amico dei Romani."
+    fonti: [polibio, pausania]
+intreccio: "Ogni guerra lasciò condizioni che preparavano la successiva: il tributo, la Sardegna, il divieto di difendersi. La paura romana dopo Canne era reale. Nel 149 non aveva più di fronte un esercito, e fu usata lo stesso."
+vociMancanti: "Quasi tutto ciò che sappiamo di Cartagine viene dai suoi nemici. Restano iscrizioni, monete e un trattato agricolo che il Senato fece tradurre perché utile. Filino, storico favorevole ai Cartaginesi, è noto solo dalle critiche di Polibio."
+valutazione:
+  consenso:
+    - {testo: "La distruzione del 146 fu una scelta politica, non una necessità militare immediata.", fonti: [harris, kiernan, appiano]}
+    - {testo: "Le guerre diedero a Roma province, ricchezze e un enorme numero di schiavi.", fonti: [harris, hoyos]}
+  contesi:
+    - {testo: "Se Roma entrò in Sicilia violando un trattato. Lo diceva Filino, Polibio lo nega.", fonti: [polibio, hoyos]}
+    - {testo: "Se la fine di Cartagine sia un genocidio. Lo storico Kiernan lo sostiene, altri trovano il termine inadatto.", fonti: [kiernan, hoyos]}
+    - {testo: "Se i Cartaginesi sacrificassero bambini. Molti studiosi oggi lo ritengono provato, altri pensano a cimiteri per neonati morti naturalmente.", fonti: [xella, schwartz]}
+  miti:
+    - {mito: "I Romani cosparsero di sale le rovine.", realta: "Nessun autore antico lo racconta. L’idea entrò nei libri in età moderna.", fonti: [ridley]}
+    - {mito: "I Cartaginesi erano un corpo estraneo venuto dall’Oriente.", realta: "La cultura era di origine fenicia. Il DNA mostra però antenati soprattutto mediterranei occidentali, egei e in parte nordafricani.", fonti: [ringbauer]}
+certezza: {livello: medio, motivazione: "Eventi ed esiti sono ben noti. Cause e intenzioni passano quasi solo da autori legati a Roma."}
+conseguenze:
+  breve:
+    - {testo: "Nascono le province di Sicilia, Sardegna, Spagna e Africa.", fonti: [hoyos]}
+    - {testo: "In Italia crescono grandi proprietà lavorate da schiavi, mentre molti piccoli contadini perdono la terra.", fonti: [harris]}
+  lungo:
+    - {testo: "Prima le rivolte servili, poi le guerre civili, nascono anche da questi squilibri.", fonti: [harris]}
+    - {testo: "«Fede punica» resta per secoli sinonimo di tradimento. Propaganda fascista e coloniale riprese Roma contro Cartagine per giustificare la presenza in Africa.", fonti: [hoyos]}
+lettura:
+  testo:
+    - "La prima guerra fu una gara tra due potenze che volevano la Sicilia, e nessuna delle due la chiese ai siciliani. Annibale portò la distruzione in Italia per anni. Tutto questo è vero, e non spiega il 146."
+    - "Allora fu chiesto a una città di disarmarsi, poi di scomparire. Polibio, che era lì dalla parte di Roma, annotò anche l’opinione di chi la giudicava un inganno. Il vincitore lasciò almeno questa crepa nel proprio racconto."
+  fonti: [polibio, appiano, kiernan, harris]
+collegati:
+  - {id: spartaco, nota: "La rivolta di una parte degli schiavi prodotti dalle conquiste."}
+  - {id: gallia, nota: "Un’altra guerra presentata come difensiva."}
+  - {id: libia, nota: "Quando l’Italia fascista invocò il ritorno di Roma in Africa."}
+fonti:
+  - {id: polibio, tipo: primaria, citazione: "Polibio, Storie I, 10-88; III, 6-33; XXXVI, 9; XXXVIII", nota: "Greco, ostaggio a Roma e amico degli Scipioni. Critico in più punti."}
+  - {id: appiano, tipo: primaria, citazione: "Appiano, Guerre puniche, 74-135, II secolo", nota: "Usa in parte Polibio perduto. I discorsi sono ricostruiti."}
+  - {id: livio, tipo: primaria, citazione: "Livio, Storia di Roma XXI-XXX; XXXIV, 62; XLI, 28", nota: "Autore patriottico romano."}
+  - {id: plutarco, tipo: primaria, citazione: "Plutarco, Vita di Catone il Vecchio, 26-27"}
+  - {id: pausania, tipo: primaria, citazione: "Pausania, Guida della Grecia VII, 14-16"}
+  - {id: harris, tipo: secondaria, citazione: "W. V. Harris, War and Imperialism in Republican Rome, 327-70 B.C., 1979", nota: "Sostiene la tesi dell’espansionismo romano. Altri danno più peso alla paura reciproca."}
+  - {id: hoyos, tipo: secondaria, citazione: "D. Hoyos (a cura di), A Companion to the Punic Wars, 2011"}
+  - {id: kiernan, tipo: secondaria, citazione: "B. Kiernan, «The First Genocide: Carthage, 146 BC», Diogenes 203, 2004"}
+  - {id: ridley, tipo: secondaria, citazione: "R. T. Ridley, «To Be Taken with a Pinch of Salt: The Destruction of Carthage», Classical Philology 81, 1986"}
+  - {id: xella, tipo: secondaria, citazione: "P. Xella et al., «Phoenician bones of contention», Antiquity 87, 2013"}
+  - {id: schwartz, tipo: secondaria, citazione: "J. H. Schwartz et al., «Skeletal Remains from Punic Carthage Do Not Support Systematic Sacrifice of Infants», PLOS One 5, 2010"}
+  - {id: ringbauer, tipo: secondaria, citazione: "H. Ringbauer et al., «Punic people were genetically diverse with almost no Levantine ancestors», Nature, 2025"}

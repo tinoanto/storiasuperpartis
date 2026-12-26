@@ -1,0 +1,127 @@
+id: rivolte-ebraiche
+titolo: Le rivolte ebraiche contro Roma
+inizio: 66
+fine: 135
+dataTesto: 66-135
+periodoLocale: Giudea romana
+luoghi:
+  - {nome: Gerusalemme, lat: 31.78, lon: 35.23}
+  - {nome: Masada, lat: 31.3, lon: 35.35}
+  - {nome: Betar, lat: 31.7, lon: 35.1}
+  - {nome: Cirene, lat: 32.8, lon: 21.85}
+  - {nome: Salamina di Cipro, lat: 35.2, lon: 33.9}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, religioni]
+inBreve: "In settant’anni gli ebrei si ribellano tre volte a Roma. La prima finisce con il Tempio in fiamme, l’ultima con la Giudea devastata e Gerusalemme vietata a loro. Per i Romani furono rivolte da soffocare. Per gli ebrei una catastrofe che cambiò il modo di essere popolo."
+antefatti:
+  - {quando: "63 a.C.-66 d.C.", testo: "Roma controlla la Giudea. Governatori avidi, tasse, offese al Tempio e scontri con i vicini greci e siriani accrescono la tensione.", fonti: [giuseppe, goodman]}
+  - {quando: "66", testo: "Il procuratore Floro prende denaro dal Tempio e fa uccidere manifestanti. Si smette di offrire il sacrificio per l’imperatore.", fonti: [giuseppe]}
+fatti:
+  - {testo: "Nel 70 Tito prese Gerusalemme dopo un assedio con una fame terribile. Il Tempio fu distrutto e la città saccheggiata.", fonti: [giuseppe, arco]}
+  - {testo: "Giuseppe parla di 1.100.000 morti e 97.000 prigionieri. Il primo numero è ritenuto impossibile dagli storici.", fonti: [giuseppe, goodman]}
+  - {testo: "Tra il 115 e il 117 comunità ebraiche di Cirenaica, Egitto e Cipro insorsero. Ci furono stragi reciproche, e grandi comunità della diaspora scomparvero.", fonti: [dione, goodman]}
+  - {testo: "Tra il 132 e il 135 Simone bar Kosiba, detto Bar Kokhba, governò un territorio indipendente. Dione parla di 580.000 uccisi e 985 villaggi distrutti.", fonti: [dione, lettere]}
+potere:
+  rapporto: "L’impero al massimo della forza contro una piccola provincia divisa al suo interno."
+  giustificazione: "Punire la ribellione e ristabilire la pace romana."
+  riscontro: "Roma distrusse molto più di quanto servisse a vincere. Monete, un arco e il Colosseo celebrarono il bottino."
+  fonti: [arco, dione, goodman]
+bilancio:
+  vantaggio: "Vespasiano e Tito, che fondarono su quella vittoria la loro dinastia. Coloni e vicini che ebbero terre e città."
+  danno: "Gli ebrei di Giudea, uccisi, affamati, venduti, cacciati da Gerusalemme. Anche greci e altri civili uccisi a Cipro e a Cirene."
+  prevale: "Roma. L’ebraismo sopravvisse senza Tempio né Stato, attorno a testi e maestri."
+  fonti: [giuseppe, dione, goodman]
+prospettive:
+  - parte: Insorti ebrei
+    ruolo: sconfitto
+    sintesi: Per la libertà di Sion.
+    racconto: "Lo scrissero sulle loro monete. Nel 66 c’erano zeloti, sicari, sacerdoti e contadini, spesso in guerra tra loro. Le lettere di Bar Kokhba mostrano un capo severo, attento al sabato e ai rami per la festa delle Capanne."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza, Tempio puro, fine delle tasse a Roma."
+      timori: "L’idolatria imposta, la perdita della terra."
+      convinzioni: "Nessun re all’infuori di Dio."
+    fonti: [monete, lettere]
+  - parte: Roma e gli imperatori
+    ruolo: vincitore
+    sintesi: Domata la nazione dei Giudei.
+    racconto: "Giuseppe dice che Tito voleva risparmiare il Tempio. Un’altra tradizione dice il contrario. Dopo il 70 ogni ebreo dell’impero dovette pagare al tempio di Giove la tassa che prima andava a Gerusalemme."
+    voce: diretta
+    motivi:
+      obiettivi: "Obbedienza, prestigio, sicurezza verso i Parti."
+      timori: "Che altri popoli seguano l’esempio."
+      convinzioni: "Chi rifiuta gli dèi comuni è un cattivo suddito."
+    fonti: [arco, giuseppe, dione]
+  - parte: Flavio Giuseppe e i moderati
+    ruolo: terzo
+    sintesi: Pochi fanatici hanno perduto tutti.
+    racconto: "Comandò in Galilea, si arrese e visse a Roma con una pensione imperiale. Molti sacerdoti e notabili avevano cercato di evitare la guerra. Secondo la tradizione Yohanan ben Zakkai uscì dalla città assediata per salvare lo studio della Torah."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare il popolo, e sé stesso."
+      timori: "Gli estremisti dentro, le legioni fuori."
+      convinzioni: "Dio per ora è dalla parte dei Romani."
+    lente: "Per molti ebrei fu un traditore. È anche la nostra fonte principale."
+    fonti: [giuseppe, talmud]
+  - parte: Greci, Samaritani e altri abitanti
+    ruolo: terzo
+    sintesi: Vivevamo nelle stesse città, e ci siamo uccisi.
+    racconto: "Nel 66 a Cesarea e in altre città greche migliaia di ebrei furono massacrati. Altrove gli insorti attaccarono villaggi siriani. A Cipro Dione riferisce atrocità ebraiche con cifre poco credibili."
+    voce: altrui
+    motivi:
+      obiettivi: "Controllo delle città, sicurezza."
+      timori: "Diventare le vittime della prossima strage."
+      convinzioni: "Ognuno pensava che quella terra fosse anche sua."
+    fonti: [giuseppe, dione]
+  - parte: Rabbini dopo il 135
+    ruolo: protagonista
+    sintesi: Abbiamo ancora qualcosa che vale quanto il sacrificio, le opere di bontà.
+    racconto: "Alcuni avevano creduto in Bar Kokhba, come Akiva, ucciso dai Romani. Le generazioni seguenti lo chiamarono «figlio della menzogna» e misero lo studio al posto delle armi."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere vivo il popolo senza Tempio."
+      timori: "Un altro messia armato."
+      convinzioni: "Il Tempio cadde anche per odio senza motivo tra fratelli."
+    fonti: [talmud]
+intreccio: "Governatori corrotti, fede in un aiuto divino e odi cittadini si accesero a vicenda. Ogni vittoria romana ferì di più, e preparò la rivolta seguente. L’ultima fu forse provocata dal progetto di Adriano di fondare una città pagana su Gerusalemme."
+vociMancanti: "Degli schiavi portati a Roma resta qualche iscrizione. Babatha, una donna in fuga con i documenti di famiglia, ci è nota da una borsa trovata in una grotta. Mancano racconti della seconda rivolta scritti da chi la visse."
+valutazione:
+  consenso:
+    - {testo: "Le tre rivolte furono represse con perdite enormi e il Tempio non fu ricostruito.", fonti: [goodman, giuseppe, dione]}
+    - {testo: "Gli ebrei continuarono a vivere nel Paese, soprattutto in Galilea.", fonti: [goodman]}
+  contesi:
+    - {testo: "Le cifre di Dione. Uno studio del 2021 le trova compatibili con gli scavi, altri le giudicano esagerate.", fonti: [raviv, mor]}
+    - {testo: "Che cosa scatenò la rivolta del 132: la nuova città, un divieto di circoncisione o entrambi.", fonti: [goodman, dione]}
+    - {testo: "Se a Masada ci fu davvero un suicidio collettivo. Lo racconta solo Giuseppe, e gli scavi non bastano a deciderlo.", fonti: [magness, giuseppe]}
+  miti:
+    - {mito: "Nel 70 i Romani cacciarono tutti gli ebrei dal Paese.", realta: "Molti furono uccisi o venduti. L’espulsione, dopo il 135, riguardò Gerusalemme e i dintorni. Grandi comunità vivevano fuori da secoli.", fonti: [goodman]}
+    - {mito: "Il nome Palestina fu inventato da Adriano.", realta: "Roma lo adottò per la provincia intorno al 135, forse come punizione. Erodoto usava un nome simile già nel V secolo a.C.", fonti: [erodoto, goodman]}
+certezza: {livello: medio, motivazione: "La prima guerra è molto documentata, da un autore di parte. Le altre due si ricostruiscono da frammenti, lettere e scavi."}
+conseguenze:
+  breve:
+    - {testo: "Gerusalemme diventa Aelia Capitolina, colonia romana vietata agli ebrei.", fonti: [dione, goodman]}
+  lungo:
+    - {testo: "L’ebraismo rabbinico si organizza attorno a sinagoga, studio e legge.", fonti: [talmud, goodman]}
+    - {testo: "Cristianesimo ed ebraismo si separano sempre più, e molti cristiani leggono la caduta del Tempio come condanna divina.", fonti: [goodman]}
+    - {testo: "Nel Novecento Masada diventa un simbolo nazionale israeliano.", fonti: [magness]}
+lettura:
+  testo:
+    - "Un popolo piccolo si ribellò a un impero che lo umiliava, e fu schiacciato oltre ogni misura. Nessuna delle divisioni interne giustifica ciò che Roma fece."
+    - "Da queste rovine si sono tratte lezioni opposte: resistere fino all’ultimo, oppure non affidarsi più alle armi. La memoria di quella perdita è vera e merita rispetto. Nessuna sofferenza antica, di nessun popolo, autorizza però a togliere la casa a chi in quella terra vive dopo."
+  fonti: [giuseppe, talmud, goodman]
+collegati:
+  - {id: esilio-babilonia, nota: "La prima distruzione del Tempio."}
+  - {id: gesu, nota: "La stessa terra, una generazione prima."}
+  - {id: mandato-palestina, nota: "Quando questa storia tornò argomento politico."}
+fonti:
+  - {id: giuseppe, tipo: primaria, citazione: "Flavio Giuseppe, La guerra giudaica, circa 75-79", nota: "Comandante ebreo passato ai Romani, protetto dagli imperatori."}
+  - {id: dione, tipo: primaria, citazione: "Cassio Dione, Storia romana LXVI; LXVIII, 32; LXIX, 12-14", nota: "Senatore romano. Libri noti in gran parte da riassunti."}
+  - {id: lettere, tipo: primaria, citazione: "Lettere di Bar Kokhba e archivio di Babatha, grotte del deserto di Giuda, II secolo", nota: "Voce diretta degli insorti e di una civile."}
+  - {id: monete, tipo: primaria, citazione: "Monete delle rivolte, 66-70 e 132-135"}
+  - {id: arco, tipo: primaria, citazione: "Arco di Tito e monete «Iudaea capta», Roma"}
+  - {id: talmud, tipo: primaria, citazione: "Talmud babilonese, Gittin 55b-57b e Yoma 9b; Avot de-Rabbi Natan 4", nota: "Memoria religiosa, scritta secoli dopo."}
+  - {id: erodoto, tipo: primaria, citazione: "Erodoto, Storie II, 104 e III, 91"}
+  - {id: goodman, tipo: secondaria, citazione: "M. Goodman, Rome and Jerusalem: The Clash of Ancient Civilizations, 2007"}
+  - {id: raviv, tipo: secondaria, citazione: "D. Raviv, C. Ben David, «Cassius Dio’s figures for the demographic consequences of the Bar Kokhba War: Exaggeration or reliable account?», Journal of Roman Archaeology 34, 2021"}
+  - {id: mor, tipo: secondaria, citazione: "M. Mor, The Second Jewish Revolt: The Bar Kokhba War, 132-136 CE, 2016"}
+  - {id: magness, tipo: secondaria, citazione: "J. Magness, Masada: From Jewish Revolt to Modern Myth, 2019"}

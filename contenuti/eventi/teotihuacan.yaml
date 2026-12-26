@@ -1,0 +1,105 @@
+id: teotihuacan
+titolo: Teotihuacan
+inizio: 100
+fine: 550
+dataTesto: circa 100-550
+periodoLocale: periodo classico della Mesoamerica
+luoghi:
+  - {nome: Teotihuacan (Messico), lat: 19.69, lon: -98.84}
+  - {nome: Tikal (Guatemala), lat: 17.22, lon: -89.62}
+  - {nome: Monte Albán (Oaxaca), lat: 17.04, lon: -96.77}
+aree: [mesoamerica-caraibi]
+temi: [religioni, economia, migrazioni]
+inBreve: "Una delle più grandi città del mondo del suo tempo, con forse 100.000 abitanti e nessun re riconoscibile. La maggioranza vive in grandi case comuni di muratura, compresi molti immigrati. Sotto una delle piramidi ci sono però circa duecento persone sacrificate. Verso il 550 qualcuno brucia i palazzi e i templi."
+antefatti:
+  - {quando: "I secolo a.C.-I secolo d.C.", testo: "Eruzioni nella valle del Messico, tra cui quella del Popocatépetl, spingono molta gente verso la nuova città.", fonti: [cowgill]}
+fatti:
+  - {testo: "La città copriva circa 20 chilometri quadrati, lungo un viale con le piramidi oggi dette del Sole e della Luna.", fonti: [sito, cowgill]}
+  - {testo: "Dal III secolo gran parte degli abitanti viveva in circa duemila complessi di appartamenti, ognuno per più famiglie.", fonti: [sito, manzanilla]}
+  - {testo: "Nella piramide del Serpente piumato furono sepolte circa 200 persone, molte con armi e mani dietro la schiena.", fonti: [sugiyama]}
+  - {testo: "Quartieri di gente di Oaxaca e della costa del golfo conservarono per generazioni usi propri.", fonti: [manzanilla, cowgill]}
+  - {testo: "Nel 378 un personaggio legato a Teotihuacan arrivò a Tikal. Lo stesso giorno il re della città maya morì.", fonti: [stele31]}
+potere:
+  rapporto: "Un potere capace di pianificare l’intera città, ma senza ritratti di sovrani. Forse un consiglio, forse capi di quartiere, forse re all’inizio."
+  giustificazione: "Il favore del Serpente piumato, della Tempesta e di altre divinità."
+  riscontro: "Le case mostrano benessere diffuso per l’epoca. I sacrificati mostrano che l’ordine poggiava anche sulla violenza."
+  fonti: [sugiyama, manzanilla, cowgill]
+bilancio:
+  vantaggio: "Molti abitanti con case solide. Più di tutti le élite dei quartieri e chi controllava l’ossidiana."
+  danno: "Le vittime dei sacrifici, forse soldati o prigionieri. Gli artigiani immigrati più poveri, con ossa segnate da fatica e fame. Forse il re di Tikal."
+  prevale: "La città per quattro secoli. Poi chi la incendiò, se veniva dall’interno."
+  fonti: [sugiyama, manzanilla]
+prospettive:
+  - parte: Abitanti e governanti
+    ruolo: protagonista
+    sintesi: Una città, molti quartieri.
+    racconto: "Dipinsero acqua, farfalle, giaguari e sacerdoti che spargono semi. Quasi mai un individuo con il suo nome."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine del mondo, scambi, cibo per tutti i quartieri. È dedotto dai resti."
+      timori: "Siccità, vulcani, divisioni tra gruppi."
+      convinzioni: "La città riproduce il cosmo. I sacrifici lo tengono in moto."
+    fonti: [sito, manzanilla]
+  - parte: Persone sacrificate
+    ruolo: vittima
+    sintesi: Sepolte con collane di mascelle, le mani legate.
+    racconto: "Isotopi e corredi fanno pensare a persone con origini e diete diverse da quelle degli abitanti comuni. Potevano essere guerrieri della città o nemici."
+    voce: altrui
+    motivi:
+      obiettivi: "Non li conosciamo."
+      timori: "Non li conosciamo."
+      convinzioni: "Dire che morirono volentieri sarebbe parlare al posto loro."
+    fonti: [sugiyama]
+  - parte: Città maya
+    ruolo: terzo
+    sintesi: Arrivò dall’ovest, e il re entrò nell’acqua.
+    racconto: "Le stele di Tikal, scritte da eredi della nuova dinastia, ricordano l’arrivo di Sihyaj K’ahk’ e la morte del re con una formula poetica. Il nuovo sovrano era figlio di un signore straniero."
+    voce: diretta
+    motivi:
+      obiettivi: "Per la nuova dinastia, prestigio e alleanza."
+      timori: "Per la vecchia, di perdere il trono. Accadde."
+      convinzioni: "Il potere viene anche da un luogo lontano e sacro."
+    fonti: [stele31, stuart]
+  - parte: Aztechi
+    ruolo: osservatore
+    sintesi: Il luogo dove si diventa dèi.
+    racconto: "Trovarono le rovine circa sette secoli dopo. Diedero alla città il nome con cui la conosciamo e vi collocarono la nascita del Sole. I loro sovrani vi andavano in pellegrinaggio."
+    voce: diretta
+    interessi: "Volevano legarsi al passato più glorioso."
+    fonti: [sahagun]
+intreccio: "Per tenere insieme migliaia di profughi e immigrati servivano case, culti comuni e distribuzione dei beni. Quando i quartieri ricchi pesarono più del patto comune, secondo alcuni studiosi, il patto si ruppe."
+vociMancanti: "Non sappiamo come chiamassero la città, che lingua parlassero né chi li governasse. I loro pochi segni scritti non sono ancora letti con sicurezza. Le ruspe e i negozi ai margini del sito continuano a cancellare tracce."
+valutazione:
+  consenso:
+    - {testo: "Fu una metropoli multietnica con un’influenza molto estesa.", fonti: [cowgill, manzanilla]}
+  contesi:
+    - {testo: "Se avesse un re o un governo collettivo. Molti studiosi pensano a un governo collettivo almeno nella fase più tarda.", fonti: [manzanilla, sugiyama, cowgill]}
+    - {testo: "Se a Tikal ci fu una conquista, un colpo di Stato o un’alleanza.", fonti: [stuart]}
+    - {testo: "Se l’incendio fu opera di rivoltosi o di invasori. I danni concentrati sui templi e sui palazzi fanno pensare ai primi.", fonti: [manzanilla, cowgill]}
+  miti:
+    - {mito: "La costruirono gli Aztechi.", realta: "Era in rovina da secoli quando essi arrivarono.", fonti: [sahagun, cowgill]}
+    - {mito: "Fu un’utopia senza violenza.", realta: "Case buone per molti e sacrifici umani esistettero insieme.", fonti: [sugiyama, manzanilla]}
+certezza: {livello: medio, motivazione: "Città e datazioni sono ben studiate. Governo, lingua e fine restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Dopo l’incendio la popolazione diminuisce e si disperde. Altri centri ne prendono il posto.", fonti: [cowgill]}
+  lungo:
+    - {testo: "Serpente piumato e forme architettoniche tornano presso toltechi, maya e aztechi.", fonti: [cowgill, sahagun]}
+lettura:
+  testo:
+    - "La città mostra che si può vivere in centomila senza celebrare un re, e che anche così si può uccidere in nome dell’ordine."
+    - "Se furono gli abitanti a bruciare i palazzi, lasciando in piedi le case, quello fu forse il loro unico discorso politico arrivato fino a noi. Lo si può ascoltare, senza essere sicuri di averlo capito."
+  fonti: [manzanilla, sugiyama, cowgill]
+collegati:
+  - {id: maya, nota: "Le città vicine, legate da scambi e conflitti."}
+  - {id: olmechi, nota: "Una società più antica della regione."}
+  - {id: tenochtitlan, nota: "La capitale azteca, che la venerava."}
+  - {id: indo, nota: "Un’altra grande civiltà urbana senza re visibili."}
+fonti:
+  - {id: sito, tipo: primaria, citazione: "Teotihuacan: architettura, murales, abitazioni e manufatti"}
+  - {id: stele31, tipo: primaria, citazione: "Stele 31 di Tikal, 445", nota: "Voce della dinastia nata dall’arrivo degli stranieri."}
+  - {id: sahagun, tipo: primaria, citazione: "B. de Sahagún e autori nahua, Codice fiorentino, libri III e VII, circa 1577"}
+  - {id: sugiyama, tipo: secondaria, citazione: "S. Sugiyama, Human Sacrifice, Militarism, and Rulership, 2005"}
+  - {id: manzanilla, tipo: secondaria, citazione: "L. R. Manzanilla, «Cooperation and tensions in multiethnic corporate societies using Teotihuacan, Central Mexico, as a case study», PNAS 112, 2015"}
+  - {id: cowgill, tipo: secondaria, citazione: "G. L. Cowgill, Ancient Teotihuacan: Early Urbanism in Central Mexico, 2015"}
+  - {id: stuart, tipo: secondaria, citazione: "D. Stuart, «“The Arrival of Strangers”: Teotihuacan and Tollan in Classic Maya History», in Mesoamerica’s Classic Heritage, 2000"}

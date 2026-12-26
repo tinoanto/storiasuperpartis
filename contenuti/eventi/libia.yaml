@@ -93,6 +93,7 @@ lettura:
 collegati:
   - {id: adua, nota: "L’inizio del colonialismo italiano in Africa, dove fu sconfitto."}
   - {id: congo, nota: "Un altro sistema coloniale di violenza a lungo negato in patria."}
+  - {id: guerre-puniche, nota: "La Roma antica invocata dalla propaganda."}
 fonti:
   - {id: poesia, tipo: primaria, citazione: "Rajab Buhwaish al-Minifi, Ma bi marad (Non ho altro male), poesia composta nel campo di El Agheila"}
   - {id: badoglio, tipo: primaria, citazione: "P. Badoglio, lettera a R. Graziani, 20 giugno 1930", nota: "Documento interno di chi ordinò le deportazioni."}

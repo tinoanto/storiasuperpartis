@@ -1,0 +1,106 @@
+id: spartaco
+titolo: La rivolta di Spartaco
+inizio: -73
+fine: -71
+dataTesto: 73-71 a.C.
+periodoLocale: tarda repubblica romana
+luoghi:
+  - {nome: Capua, lat: 41.1, lon: 14.2}
+  - {nome: Vesuvio, lat: 40.8, lon: 14.4}
+  - {nome: Modena, lat: 44.6, lon: 10.9}
+  - {nome: Alto Sele, lat: 40.8, lon: 15.2}
+aree: [europa]
+temi: [diritti, guerre, economia]
+inBreve: "Una settantina di gladiatori scappa da Capua con coltelli da cucina. In due anni diventano decine di migliaia e battono più eserciti romani. Alla fine seimila prigionieri vengono crocifissi lungo la via Appia. Nessuno di loro ha potuto raccontare perché combatteva."
+antefatti:
+  - {quando: "264-146 a.C.", testo: "Le guerre di conquista riempiono l’Italia e la Sicilia di prigionieri ridotti in schiavitù.", fonti: [bradley], evento: guerre-puniche}
+  - {quando: "135-132 e 104-100 a.C.", testo: "In Sicilia due grandi rivolte di schiavi eleggono propri re, e sono schiacciate.", fonti: [diodoro, bradley]}
+fatti:
+  - {testo: "Nel 73 a.C. circa settanta gladiatori fuggirono da Capua e si rifugiarono sul Vesuvio. Tra i capi c’erano Spartaco, trace, Crisso ed Enomao.", fonti: [plutarco, appiano]}
+  - {testo: "Si unirono schiavi di campagna, pastori e anche poveri liberi. Appiano parla di 70.000 persone e poi di più.", fonti: [appiano]}
+  - {testo: "Arrivati vicino alle Alpi, tornarono verso sud. Il motivo è ignoto.", fonti: [plutarco, strauss]}
+  - {testo: "Crasso li sconfisse nel 71. Circa 6.000 prigionieri furono crocifissi tra Capua e Roma.", fonti: [appiano]}
+potere:
+  rapporto: "Persone che per legge erano cose, contro lo Stato più potente del Mediterraneo."
+  giustificazione: "Per i Romani, ristabilire l’ordine contro briganti e fuggitivi."
+  riscontro: "La legalità romana comprendeva comprare persone e farle uccidere per spettacolo. Gli insorti compirono anche violenze su civili, ricordate dagli autori."
+  fonti: [plutarco, appiano, bradley]
+bilancio:
+  vantaggio: "Crasso e Pompeo, che ne trassero il consolato. I proprietari, che tennero il sistema."
+  danno: "Gli insorti, quasi tutti uccisi. Anche gli abitanti delle città saccheggiate, liberi e schiavi."
+  prevale: "Roma. Nessuna rivolta di schiavi di quella portata vi si ripeté."
+  fonti: [appiano, plutarco, bradley]
+prospettive:
+  - parte: Insorti
+    ruolo: sconfitto
+    sintesi: Meglio rischiare la vita per la libertà che per uno spettacolo.
+    racconto: "È Appiano ad attribuire a Spartaco questa idea. Il bottino, dice, era diviso in parti uguali. Plutarco parla di una compagna profetessa. Traci, Galli e Germani a volte si divisero."
+    voce: altrui
+    motivi:
+      obiettivi: "Libertà, per alcuni il ritorno a casa, per altri vendetta e bottino."
+      timori: "La cattura, che significava morte."
+      convinzioni: "Che fosse possibile vivere altrimenti. Non sappiamo se per tutti o solo per sé."
+    lente: "Nessuna fonte viene da uno schiavo. Le più antiche complete sono di oltre un secolo dopo."
+    fonti: [appiano, plutarco]
+  - parte: Senato, Crasso e proprietari
+    ruolo: vincitore
+    sintesi: Una guerra vergognosa, contro chi non merita il nome di nemico.
+    racconto: "All’inizio mandarono milizie raccolte in fretta. Crasso punì i propri soldati in fuga uccidendone uno su dieci. Per la vittoria ebbe solo una cerimonia minore."
+    voce: diretta
+    motivi:
+      obiettivi: "Proteggere beni e potere, far carriera."
+      timori: "Che ogni casa nasconda un nemico."
+      convinzioni: "La schiavitù è normale, la rivolta un crimine."
+    fonti: [appiano, plutarco, floro]
+  - parte: Abitanti dell’Italia meridionale
+    ruolo: vittima
+    sintesi: Saccheggiati da chi fuggiva, poi da chi li inseguiva.
+    racconto: "Sallustio, in frammenti, racconta stupri e uccisioni che Spartaco cercò invano di fermare. Alcune città chiusero le porte, dei poveri si unirono."
+    voce: altrui
+    motivi:
+      obiettivi: "Salvare famiglie e raccolti."
+      timori: "Entrambi gli eserciti."
+      convinzioni: "Molti Italici ricordavano la propria guerra contro Roma, di quindici anni prima."
+    fonti: [sallustio, appiano]
+  - parte: Eredi moderni del nome
+    ruolo: osservatore
+    sintesi: Spartaco siamo noi.
+    racconto: "Toussaint Louverture fu chiamato lo Spartaco nero. Marx lo ammirava, i rivoluzionari tedeschi del 1919 ne presero il nome, Hollywood ne fece un eroe della libertà."
+    voce: diretta
+    interessi: "Cercavano un antenato per le proprie lotte, e gli attribuirono programmi che le fonti non dicono."
+    fonti: [strauss, bradley]
+intreccio: "Le conquiste portavano prigionieri, i prigionieri lavoravano i campi, e i campi arricchivano chi votava nuove guerre. La fuga di settanta uomini mostrò quanto fosse fragile quel sistema."
+vociMancanti: "Di decine di migliaia di persone conosciamo tre o quattro nomi. Il corpo di Spartaco non fu trovato. Le donne e i bambini al seguito compaiono appena."
+valutazione:
+  consenso:
+    - {testo: "Fu una rivolta di massa, nata dalla fuga e non da un piano per rovesciare Roma.", fonti: [bradley, strauss]}
+  contesi:
+    - {testo: "Perché non lasciarono l’Italia.", fonti: [strauss, plutarco]}
+    - {testo: "Se vi parteciparono molti poveri liberi.", fonti: [appiano, bradley]}
+  miti:
+    - {mito: "Voleva abolire la schiavitù.", realta: "Nessuna fonte lo dice. Liberò chi lo seguiva, il che era già enorme.", fonti: [bradley, strauss]}
+    - {mito: "«Io sono Spartaco!» gridarono i prigionieri.", realta: "È una scena del film del 1960. Secondo gli antichi Spartaco morì in battaglia.", fonti: [strauss, appiano]}
+certezza: {livello: medio, motivazione: "Lo svolgimento generale è sicuro. Numeri e intenzioni vengono da autori tardi e di parte padronale."}
+conseguenze:
+  breve:
+    - {testo: "Crasso e Pompeo diventano consoli nel 70 a.C., e la loro rivalità segna la fine della repubblica.", fonti: [plutarco]}
+  lungo:
+    - {testo: "La schiavitù romana continua per secoli.", fonti: [bradley]}
+    - {testo: "Il nome di Spartaco accompagna rivolte e movimenti dal Settecento in poi.", fonti: [strauss]}
+lettura:
+  testo:
+    - "Per Roma fu un problema di ordine pubblico diventato umiliante. Per chi era inchiodato lungo la via Appia, il messaggio era un altro: questo vi aspetta. Seimila croci non si alzano se non si ha paura."
+    - "Spartaco non ha bisogno di essere un abolizionista per contare. Bastava dire, con i fatti, che un essere umano non è una cosa. Le violenze sui civili non smentiscono quella verità, e quella verità non le cancella."
+  fonti: [appiano, sallustio, bradley]
+collegati:
+  - {id: guerre-puniche, nota: "Le conquiste che riempirono l’Italia di schiavi."}
+  - {id: haiti, nota: "La rivolta di schiavi che vinse."}
+  - {id: tratta-atlantica, nota: "Un altro sistema fondato su persone vendute."}
+fonti:
+  - {id: plutarco, tipo: primaria, citazione: "Plutarco, Vita di Crasso, 8-11, circa 100", nota: "Mostra simpatia per la persona di Spartaco."}
+  - {id: appiano, tipo: primaria, citazione: "Appiano, Guerre civili I, 116-121, II secolo"}
+  - {id: sallustio, tipo: primaria, citazione: "Sallustio, Storie, frammenti dei libri III-IV", nota: "Quasi contemporaneo, ma conservato solo in parte."}
+  - {id: floro, tipo: primaria, citazione: "Floro, Epitome II, 8", nota: "Ostile."}
+  - {id: diodoro, tipo: primaria, citazione: "Diodoro Siculo, Biblioteca storica XXXIV-XXXVI, frammenti"}
+  - {id: bradley, tipo: secondaria, citazione: "K. R. Bradley, Slavery and Rebellion in the Roman World, 140 B.C.-70 B.C., 1989"}
+  - {id: strauss, tipo: secondaria, citazione: "B. Strauss, The Spartacus War, 2009"}

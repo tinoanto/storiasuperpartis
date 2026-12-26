@@ -10,8 +10,8 @@ const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi
 const copia = () => structuredClone(eventi[0])
 
 describe('contenuti', () => {
-  it('ha 85 schede valide in tutti i continenti abitati', () => {
-    expect(eventi).toHaveLength(85)
+  it('ha 97 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(97)
     const aree = new Set(eventi.flatMap((e) => e.aree))
     for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
       expect(aree.has(a), a).toBe(true)
@@ -101,8 +101,8 @@ describe('tempo', () => {
 describe('filtri', () => {
   const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
   it('combina i gruppi', () => {
-    expect(ids({})).toHaveLength(85)
-    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['strumenti-pietra', 'fuoco', 'homo-sapiens', 'prime-immagini', 'uscita-africa', 'egitto-unificazione', 'bantu', 'kush', 'mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'herero-nama', 'apartheid', 'ruanda'])
+    expect(ids({})).toHaveLength(97)
+    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['strumenti-pietra', 'fuoco', 'homo-sapiens', 'prime-immagini', 'uscita-africa', 'egitto-unificazione', 'bantu', 'kush', 'aksum', 'mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'herero-nama', 'apartheid', 'ruanda'])
     expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['steppe', 'peste-nera', 'vaiolo', 'bengala-1943'])
     expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['zhou', 'qin', 'via-seta', 'zungari', 'guerra-oppio', 'triplice-alleanza', 'hiroshima'])
   })
