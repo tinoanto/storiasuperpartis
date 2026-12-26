@@ -27,7 +27,7 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
 
   return (
     <article className="scheda">
-      <a className="indietro" href="#/">← Tutti gli eventi</a>
+      <a className="indietro" href="#esplora">← Tutti gli eventi</a>
       <header>
         <p className="data">{e.dataTesto}</p>
         <h1>{e.titolo}</h1>
@@ -100,7 +100,7 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
             <section>
               <h2>Da confrontare con</h2>
               <ul className="collegati">
-                {e.collegati.map((c) => <li key={c.id}><a href={`#/evento/${c.id}`}>{eventi.find((x) => x.id === c.id)!.titolo}</a> {c.nota}</li>)}
+                {e.collegati.map((c) => <li key={c.id}><a href={`#evento-${c.id}`}>{eventi.find((x) => x.id === c.id)!.titolo}</a> {c.nota}</li>)}
               </ul>
             </section>
           )}

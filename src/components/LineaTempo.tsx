@@ -76,7 +76,7 @@ export function LineaTempo({ eventi, periodo, setPeriodo, attivo, setAttivo }: P
           <span key={y} className="tacca" style={{ left: posizione(y, periodo) * larghezza }}><span>{formattaAnno(y)}</span></span>
         ))}
         {posti.map(({ e, x1, x2, aSinistra, riga, testo }) => (
-          <a key={e.id} href={`#/evento/${e.id}`} draggable={false} className={`barra ${attivo === e.id ? 'attivo' : ''} ${aSinistra ? 'sinistra' : ''}`}
+          <a key={e.id} href={`#evento-${e.id}`} draggable={false} className={`barra ${attivo === e.id ? 'attivo' : ''} ${aSinistra ? 'sinistra' : ''}`}
             style={{ top: riga * RIGA + 4, [aSinistra ? 'right' : 'left']: aSinistra ? larghezza - x2 : x1 }}
             onMouseEnter={() => setAttivo(e.id)} onMouseLeave={() => setAttivo(null)} onFocus={() => setAttivo(e.id)} onBlur={() => setAttivo(null)}>
             <span className="durata" style={{ width: x2 - x1 }} />

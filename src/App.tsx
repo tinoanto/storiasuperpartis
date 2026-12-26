@@ -11,13 +11,13 @@ const ascolta = (f: () => void) => {
 }
 
 export function App() {
-  const rotta = useSyncExternalStore(ascolta, () => location.hash.replace(/^#\/?/, ''))
+  const rotta = useSyncExternalStore(ascolta, () => location.hash.slice(1))
   const [filtri, setFiltri] = useState(SENZA_FILTRI)
   const main = useRef<HTMLElement>(null)
   const scorrimento = useRef(0)
   const precedente = useRef(rotta)
 
-  const evento = rotta.startsWith('evento/') ? eventi.find((e) => e.id === rotta.slice(7)) : undefined
+  const evento = rotta.startsWith('evento-') ? eventi.find((e) => e.id === rotta.slice(7)) : undefined
   const vista = evento ? 'scheda' : rotta === 'metodo' ? 'metodo' : 'esplora'
   const titolo = evento?.titolo ?? (vista === 'metodo' ? 'Metodo' : null)
 
@@ -39,10 +39,10 @@ export function App() {
   return (
     <>
       <header className="testata">
-        <a className="marchio" href="#/">Storia <b>Superpartis</b></a>
+        <a className="marchio" href="#esplora">Storia <b>Superpartis</b></a>
         <nav aria-label="Principale">
-          <a href="#/" aria-current={vista === 'esplora' ? 'page' : undefined}>Esplora</a>
-          <a href="#/metodo" aria-current={vista === 'metodo' ? 'page' : undefined}>Metodo</a>
+          <a href="#esplora" aria-current={vista === 'esplora' ? 'page' : undefined}>Esplora</a>
+          <a href="#metodo" aria-current={vista === 'metodo' ? 'page' : undefined}>Metodo</a>
         </nav>
       </header>
       <main ref={main} tabIndex={-1}>

@@ -59,7 +59,7 @@ export function Esplora({ eventi, filtri, setFiltri }: Props) {
         <ul>
           {visibili.map((e) => (
             <li key={e.id} className={attivo === e.id ? 'attivo' : ''} onMouseEnter={() => setAttivo(e.id)} onMouseLeave={() => setAttivo(null)}>
-              <a href={`#/evento/${e.id}`} onFocus={() => setAttivo(e.id)} onBlur={() => setAttivo(null)}>
+              <a href={`#evento-${e.id}`} onFocus={() => setAttivo(e.id)} onBlur={() => setAttivo(null)}>
                 <span className="data">{e.dataTesto}</span>
                 <h2>{e.titolo}</h2>
                 <span className="parti">{e.prospettive.map((p) => p.parte).join(' / ')}</span>

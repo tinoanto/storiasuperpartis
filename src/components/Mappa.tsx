@@ -67,7 +67,7 @@ export function Mappa({ eventi, attivo, setAttivo }: Props) {
           {eventi.map((e) => {
             const punti = e.luoghi.map((l) => proiezione([l.lon, l.lat])!)
             return (
-              <a key={e.id} href={`#/evento/${e.id}`} aria-label={`${e.titolo}, ${e.dataTesto}`} className={`segno ${attivo === e.id ? 'attivo' : ''}`}
+              <a key={e.id} href={`#evento-${e.id}`} aria-label={`${e.titolo}, ${e.dataTesto}`} className={`segno ${attivo === e.id ? 'attivo' : ''}`}
                 onMouseEnter={() => setAttivo(e.id)} onMouseLeave={() => setAttivo(null)} onFocus={() => setAttivo(e.id)} onBlur={() => setAttivo(null)}>
                 {punti.slice(1).map((p, i) => <line key={i} x1={punti[0][0]} y1={punti[0][1]} x2={p[0]} y2={p[1]} strokeWidth={1.2 * s} strokeDasharray={`${3 * s}`} />)}
                 {punti.map((p, i) => (

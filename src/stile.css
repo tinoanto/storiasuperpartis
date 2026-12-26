@@ -17,6 +17,8 @@
   --ui: 'Archivo Variable', system-ui, sans-serif;
   --testo: 'Literata Variable', Georgia, serif;
 }
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--carta); color: var(--inchiostro); font: 400 0.95rem/1.5 var(--ui); }
