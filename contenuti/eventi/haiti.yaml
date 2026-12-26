@@ -8,7 +8,6 @@ luoghi:
   - {nome: Cap-Français (Cap-Haïtien), lat: 19.76, lon: -72.2}
 aree: [mesoamerica-caraibi]
 temi: [diritti, colonialismo, guerre]
-stato: bozza-ai
 inBreve: Nella più ricca colonia francese le persone ridotte in schiavitù insorgono, ottengono l’abolizione e sconfiggono l’esercito di Napoleone. Nasce Haiti, primo Stato fondato da ex schiavi, che pagherà la libertà con isolamento e debito.
 fatti:
   - {testo: "Nell’agosto 1791 una grande insurrezione di schiavi travolse le piantagioni del nord.", fonti: [dubois, geggus]}
@@ -20,26 +19,45 @@ prospettive:
     ruolo: vincitore
     sintesi: Libertà o morte; non torneremo mai schiavi.
     racconto: La Dichiarazione d’indipendenza ricorda le crudeltà subite e rifiuta ogni ritorno della Francia. Per molti la libertà significava anche terra propria. Toussaint e i successori imposero invece il lavoro nelle piantagioni, e questo creò conflitti interni.
-    interessi: Fine della schiavitù per tutti; per i capi militari, anche la costruzione di uno Stato e di un’economia d’esportazione.
+    voce: diretta
+    motivi:
+      obiettivi: "La fine della schiavitù e, per molti, terra propria da coltivare."
+      timori: "Il ritorno dei padroni, confermato dalle notizie dalle altre colonie nel 1802."
+      convinzioni: "Nessuno può possedere un altro essere umano; meglio morire che tornare schiavi."
+    lente: "I proclami sono opera dei capi: le idee della maggioranza si intravedono appena."
     fonti: [dichiarazione, geggus, dubois]
   - parte: Coloni bianchi e proprietari
     ruolo: sconfitto
     sintesi: Una rivolta barbara ha distrutto proprietà e famiglie.
     racconto: Memorie e petizioni degli esuli descrivono incendi e uccisioni, e quasi mai la violenza quotidiana della schiavitù. Nel 1804 Dessalines ordinò l’uccisione della maggior parte dei francesi rimasti, inclusi donne e bambini; le stime più citate sono di alcune migliaia di vittime.
-    interessi: Recuperare beni o ottenere un indennizzo.
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare piantagioni, schiavi e autonomia commerciale."
+      timori: "La rivolta degli schiavi e la perdita di ogni bene."
+      convinzioni: "La proprietà, compresa quella di persone, è un diritto e la gerarchia razziale è naturale."
+    lente: "Gli esuli scrivono per ottenere un indennizzo e tacciono la violenza della schiavitù."
     fonti: [geggus, dubois]
   - parte: Liberi di colore
     ruolo: terzo
     sintesi: Chiedevamo l’uguaglianza promessa dalla Rivoluzione.
     racconto: Spesso proprietari, a volte anche di schiavi, reclamarono i diritti civili negati dai bianchi. Combatterono su fronti diversi, contro e poi insieme agli ex schiavi.
-    interessi: Pari diritti e tutela delle proprie posizioni economiche.
+    voce: altrui
+    motivi:
+      obiettivi: "La piena uguaglianza con i bianchi."
+      timori: "Perdere beni e posizione, sia con i coloni sia con una rivoluzione degli schiavi."
+      convinzioni: "I diritti dell’uomo valgono per ogni uomo libero; sulla schiavitù erano divisi."
     fonti: [dubois, james]
   - parte: Governo di Napoleone
     ruolo: sconfitto
     sintesi: Una colonia ribelle da riportare all’obbedienza.
     racconto: La spedizione fu presentata come ristabilimento dell’ordine. Nel 1802 la Francia mantenne o ripristinò la schiavitù in altre colonie, e la notizia convinse molti a riprendere le armi. La febbre gialla decimò le truppe.
-    interessi: Zucchero, caffè e un progetto imperiale nelle Americhe.
+    voce: altrui
+    motivi:
+      obiettivi: "Ristabilire il controllo e i profitti di zucchero e caffè."
+      timori: "Che un generale nero autonomo sottraesse la colonia alla Francia."
+      convinzioni: "L’ordine coloniale è necessario alla potenza francese."
     fonti: [dubois, geggus]
+intreccio: "Libertà, proprietà, uguaglianza: ogni parte usò parole della stessa epoca per difendere cose incompatibili. La ricchezza della colonia dipendeva dalla schiavitù, e per questo un compromesso stabile non fu trovato."
 vociMancanti: Gran parte degli insorti non sapeva scrivere, e li conosciamo da verbali e nemici. Quasi assenti le donne e i nati in Africa, che erano probabilmente la maggioranza degli schiavi adulti.
 valutazione:
   consenso:
@@ -57,13 +75,18 @@ conseguenze:
   lungo:
     - {testo: "Nel 1825 la Francia pretese 150 milioni di franchi in cambio del riconoscimento, poi ridotti nel 1838. Il debito pesò a lungo sul Paese.", fonti: [ordinanza]}
     - {testo: "Ispirò schiavi e abolizionisti e spaventò le società schiaviste, che reagirono con il silenzio o la repressione.", fonti: [trouillot, dubois]}
+lettura:
+  testo:
+    - "I coloni temevano di perdere tutto, e lo persero; i liberi di colore volevano un’uguaglianza che veniva loro negata; la Francia voleva la sua colonia più ricca. Sono motivi reali. Poggiavano però quasi tutti sul lavoro di persone trattate come cose."
+    - "Per questo il punto di vista degli schiavi non è uno fra tanti: mostra che cosa gli altri tacevano. La loro causa era giusta, e proprio per prenderla sul serio non occorre nascondere i massacri del 1804. Haiti rivela quanto fosse incompleta l’idea di diritti universali proclamata in Europa."
+  fonti: [dichiarazione, dubois, trouillot]
 collegati:
   - {id: tenochtitlan, nota: "Le origini del sistema coloniale nelle Americhe."}
   - {id: adua, nota: "Un’altra vittoria su un esercito europeo diventata simbolo internazionale."}
 fonti:
-  - {id: dichiarazione, tipo: primaria, riscontrata: true, citazione: "Dichiarazione d’indipendenza di Haiti, Gonaïves, 1° gennaio 1804", nota: "L’originale firmato è perduto; copie a stampa sono ai National Archives di Londra."}
-  - {id: ordinanza, tipo: primaria, riscontrata: true, citazione: "Ordinanza di Carlo X sull’indennità di Haiti, 1825"}
-  - {id: geggus, tipo: secondaria, riscontrata: true, citazione: "D. Geggus (a cura di), The Haitian Revolution. A Documentary History, 2014", nota: "Raccolta commentata di documenti."}
-  - {id: dubois, tipo: secondaria, riscontrata: true, citazione: "L. Dubois, Avengers of the New World, 2004"}
-  - {id: james, tipo: secondaria, riscontrata: true, citazione: "C. L. R. James, The Black Jacobins, 1938"}
-  - {id: trouillot, tipo: secondaria, riscontrata: true, citazione: "M.-R. Trouillot, Silencing the Past, 1995"}
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione d’indipendenza di Haiti, Gonaïves, 1° gennaio 1804", nota: "L’originale firmato è perduto; copie a stampa sono ai National Archives di Londra."}
+  - {id: ordinanza, tipo: primaria, citazione: "Ordinanza di Carlo X sull’indennità di Haiti, 1825"}
+  - {id: geggus, tipo: secondaria, citazione: "D. Geggus (a cura di), The Haitian Revolution. A Documentary History, 2014", nota: "Raccolta commentata di documenti."}
+  - {id: dubois, tipo: secondaria, citazione: "L. Dubois, Avengers of the New World, 2004"}
+  - {id: james, tipo: secondaria, citazione: "C. L. R. James, The Black Jacobins, 1938"}
+  - {id: trouillot, tipo: secondaria, citazione: "M.-R. Trouillot, Silencing the Past, 1995"}

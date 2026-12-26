@@ -33,11 +33,6 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
         <h1>{e.titolo}</h1>
         <p className="attacco">{e.inBreve}</p>
         <p className="meta">{e.periodoLocale}. {e.aree.map((a) => NOMI_AREE[a]).join(', ')}. {e.temi.map((t) => NOMI_TEMI[t]).join(', ')}.</p>
-        <p className="stato">
-          {e.stato === 'bozza-ai'
-            ? <><b>Bozza AI, non revisionata.</b> Testo scritto da un’intelligenza artificiale. Nessuno storico lo ha ancora controllato.</>
-            : <><b>Revisionata</b> da {e.revisore}.</>}
-        </p>
         <div className="livelli" role="group" aria-label="Livello di lettura">
           <button type="button" aria-pressed={!approfondita} onClick={() => setApprofondita(false)}>Breve</button>
           <button type="button" aria-pressed={approfondita} onClick={() => setApprofondita(true)}>Approfondita</button>
@@ -45,19 +40,37 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
       </header>
 
       <section className="prospettive">
-        <h2>Come lo racconta ogni parte</h2>
-        <p className="avviso">Le frasi in evidenza riassumono il punto di vista di ciascuno. Non sono citazioni.</p>
-        <div className="colonne" style={{ '--parti': e.prospettive.length } as React.CSSProperties}>
+        <h2>Le ragioni di ogni parte</h2>
+        <p className="avviso">Sintesi delle fonti, non citazioni. Capire un motivo non significa giustificarlo.</p>
+        <div className="colonne" style={{ '--parti': e.prospettive.length, '--righe': approfondita ? 8 : 7 } as React.CSSProperties}>
           {e.prospettive.map((p) => (
             <section key={p.parte} className={`parte ruolo-${p.ruolo}`}>
               <p className="ruolo">{NOMI_RUOLI[p.ruolo]}</p>
               <h3>{p.parte}</h3>
               <p className="sintesi">{p.sintesi}</p>
-              {approfondita && <p>{p.racconto}</p>}
-              {approfondita && <p className="interessi"><b>Interessi in gioco.</b> {p.interessi}</p>}
-              <Note ids={p.fonti} />
+              {p.motivi ? <>
+                <div className="motivo"><h4>Obiettivi</h4><p>{p.motivi.obiettivi}</p></div>
+                <div className="motivo"><h4>Timori</h4><p>{p.motivi.timori}</p></div>
+                <div className="motivo"><h4>Convinzioni</h4><p>{p.motivi.convinzioni}</p></div>
+              </> : <div className="motivo osserva"><h4>Perché se ne occupa</h4><p>{p.interessi}</p></div>}
+              {approfondita && (
+                <div className="motivo"><h4>Che cosa raccontano le fonti</h4><p>{p.racconto}</p>{p.lente && <p className="lente">{p.lente}</p>}</div>
+              )}
+              <div className="origine">
+                <h4>{p.voce === 'diretta' ? 'Fonti, con testimonianze proprie' : 'Fonti, tutte di altri'}</h4>
+                <ul>
+                  {p.fonti.map((id) => {
+                    const f = e.fonti.find((x) => x.id === id)!
+                    return <li key={id}><Note ids={[id]} /> <span>{f.citazione}</span></li>
+                  })}
+                </ul>
+              </div>
             </section>
           ))}
+        </div>
+        <div className="intreccio">
+          <h3>Come si arrivò a questo</h3>
+          <p>{e.intreccio}</p>
         </div>
       </section>
 
@@ -96,22 +109,27 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
             <h3>Nel tempo</h3>
             {elenco(e.conseguenze.lungo)}
           </section>
-          {e.collegati.length > 0 && (
-            <section>
-              <h2>Da confrontare con</h2>
-              <ul className="collegati">
-                {e.collegati.map((c) => <li key={c.id}><a href={`#evento-${c.id}`}>{eventi.find((x) => x.id === c.id)!.titolo}</a> {c.nota}</li>)}
-              </ul>
-            </section>
-          )}
         </> : <button type="button" className="continua" onClick={() => setApprofondita(true)}>Leggi miti, voci mancanti e conseguenze</button>}
+        <section className="lettura">
+          <h2>Una lettura che tiene conto di tutti</h2>
+          {e.lettura.testo.map((t, i) => <p key={i}>{t} {i === e.lettura.testo.length - 1 && <Note ids={e.lettura.fonti} />}</p>)}
+        </section>
+        {e.collegati.length > 0 && (
+          <section>
+            <h2>Da confrontare con</h2>
+            <ul className="collegati">
+              {e.collegati.map((c) => <li key={c.id}><a href={`#evento-${c.id}`}>{eventi.find((x) => x.id === c.id)!.titolo}</a> {c.nota}</li>)}
+            </ul>
+          </section>
+        )}
         <section>
-          <h2>Fonti</h2>
+          <h2>Tutte le fonti</h2>
+          <p className="avviso">Sintesi scritta con l’intelligenza artificiale. Le opere esistono, ma non sono state consultate per intero: per un uso di studio, risali ai testi.</p>
           <ol className="fonti">
             {e.fonti.map((f) => (
               <li key={f.id} id={`fonte-${f.id}`} tabIndex={-1}>
                 {f.citazione}. {f.nota && <span className="nota">{f.nota}</span>}
-                <span className="tipo">Fonte {f.tipo}. {f.riscontrata ? 'Opera riscontrata, testo non controllato.' : 'Citazione da verificare.'}</span>
+                <span className="tipo">{f.tipo === 'primaria' ? 'Fonte dell’epoca o testimonianza' : 'Studio storico'}</span>
               </li>
             ))}
           </ol>

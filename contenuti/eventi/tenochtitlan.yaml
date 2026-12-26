@@ -8,7 +8,6 @@ luoghi:
   - {nome: Tenochtitlan (Città del Messico), lat: 19.43, lon: -99.13}
 aree: [mesoamerica-caraibi]
 temi: [guerre, colonialismo, epidemie]
-stato: bozza-ai
 inBreve: La capitale dei Mexica cade dopo un lungo assedio. A prenderla non sono solo gli spagnoli di Cortés, ma una coalizione in larga maggioranza indigena, mentre il vaiolo devasta la popolazione.
 fatti:
   - {testo: "Nel novembre 1519 Cortés entrò in città, accolto da Moctezuma II, che fu poi tenuto prigioniero.", fonti: [cortes, diaz]}
@@ -19,20 +18,36 @@ prospettive:
     ruolo: vincitore
     sintesi: Pochi uomini valorosi sconfiggono un impero per il re e per la fede.
     racconto: Cortés scrive a Carlo V presentando la spedizione come servizio alla Corona e i Mexica come sudditi ribelli. Decenni dopo, il veterano Bernal Díaz rivendica il merito dei soldati. Entrambi ammirano la città e insistono sui sacrifici umani.
-    interessi: Cortés aveva agito contro gli ordini del governatore di Cuba e doveva giustificarsi; i veterani chiedevano ricompense.
+    voce: diretta
+    motivi:
+      obiettivi: "Oro, terre, titoli e il favore del re."
+      timori: "La punizione per aver disobbedito al governatore di Cuba, e la morte in terra nemica."
+      convinzioni: "Conquistare per il re e convertire alla fede è lecito e meritorio."
+    lente: "Cortés deve giustificarsi; i veterani come Díaz chiedono ricompense."
     fonti: [cortes, diaz]
   - parte: Mexica
     ruolo: sconfitto
     sintesi: Un massacro a tradimento, poi la malattia, la fame e la città in rovina.
     racconto: I testi in nahuatl ricordano la strage durante la festa, i corpi coperti di pustole, l’acqua salmastra e il cibo impossibile da trovare. Il tono degli Annali di Tlatelolco è quello del lutto e della rivendicazione della propria resistenza.
-    interessi: Il Codice Fiorentino raccoglie soprattutto informatori di Tlatelolco, che tendono a dare la colpa a Moctezuma e ai vicini di Tenochtitlan.
+    voce: diretta
+    motivi:
+      obiettivi: "All’inizio capire e contenere gli stranieri, poi cacciarli e difendere la città."
+      timori: "La ribellione dei popoli tributari e, dopo la strage della festa, lo sterminio."
+      convinzioni: "La città è il centro del mondo e il suo dominio va onorato con guerra, tributi e culto."
+    lente: "Molti informatori erano di Tlatelolco e tendono a incolpare Moctezuma e Tenochtitlan."
     fonti: [fiorentino, tlatelolco, townsend]
   - parte: Tlaxcaltechi e altri alleati indigeni
     ruolo: vincitore
     sintesi: Abbiamo vinto anche noi, da alleati e non da sudditi.
     racconto: Tlaxcala, nemica di lunga data dei Mexica, prima combatté gli spagnoli e poi si alleò con loro. Il Lienzo de Tlaxcala mostra i propri guerrieri protagonisti della guerra. Anche Texcoco e altre città contribuirono in modo decisivo.
-    interessi: Liberarsi dalla pressione mexica e, in seguito, difendere privilegi ed esenzioni davanti alla Corona.
+    voce: diretta
+    motivi:
+      obiettivi: "Abbattere la potenza mexica e ottenere una posizione privilegiata."
+      timori: "Restare accerchiati dai Mexica o venire distrutti dagli spagnoli combattendoli."
+      convinzioni: "Un’alleanza tra pari contro un nemico comune."
+    lente: "Il Lienzo serviva anche a ricordare alla Corona i servizi resi."
     fonti: [lienzo, restall]
+intreccio: "Cortés cercava una vittoria che lo salvasse dall’accusa di ribellione. I Tlaxcaltechi cercavano la fine di una minaccia più vecchia degli spagnoli. I Mexica difendevano un ordine che molti vicini avevano ragioni per rovesciare."
 vociMancanti: Rare sono le voci delle donne, degli schiavi e dei portatori. Malintzin, l’interprete senza cui la spedizione sarebbe stata muta, non ha lasciato parole proprie. Molti libri indigeni andarono distrutti.
 valutazione:
   consenso:
@@ -50,15 +65,20 @@ conseguenze:
   lungo:
     - {testo: "Crollo demografico delle popolazioni indigene nel corso del Cinquecento per epidemie, lavoro forzato e violenza.", fonti: [townsend]}
     - {testo: "Lingue, comunità e istituzioni nahua continuarono a esistere e ad adattarsi; il mondo mexica non sparì in un giorno.", fonti: [townsend]}
+lettura:
+  testo:
+    - "Per i Mexica fu la distruzione del loro mondo; per i Tlaxcaltechi una vittoria contro un vecchio nemico; per Cortés e i suoi una conquista meritoria. Tutti e tre descrivono qualcosa di vero: la città cadde, l’alleanza indigena fu decisiva e gli spagnoli ne raccolsero i frutti."
+    - "Nessuno, nel 1519, poteva vedere l’esito intero. I Tlaxcaltechi scelsero secondo una logica che aveva senso allora, non «tradirono» un’unità indigena che non esisteva. Ma le ragioni dei conquistatori, sincere o interessate, non tolgono che portarono guerra e dominio a chi non li aveva aggrediti."
+  fonti: [fiorentino, lienzo, cortes, restall]
 collegati:
   - {id: haiti, nota: "Dal lavoro forzato indigeno alla tratta africana nelle Americhe coloniali."}
   - {id: peste-nera, nota: "Epidemie e potere in due mondi diversi."}
 fonti:
-  - {id: cortes, tipo: primaria, riscontrata: true, citazione: "H. Cortés, Cartas de relación, 1519-1526"}
-  - {id: diaz, tipo: primaria, riscontrata: true, citazione: "B. Díaz del Castillo, Historia verdadera de la conquista de la Nueva España, pubbl. 1632"}
-  - {id: fiorentino, tipo: primaria, riscontrata: true, citazione: "Codice Fiorentino, Libro XII, manoscritto del 1577 circa", nota: "Redatto da autori nahua sotto la guida del frate Bernardino de Sahagún."}
-  - {id: tlatelolco, tipo: primaria, riscontrata: true, citazione: "Annali di Tlatelolco, XVI secolo", nota: "La data del 1528 riportata dalla tradizione è contestata; James Lockhart propone gli anni 1540 o dopo."}
-  - {id: lienzo, tipo: primaria, riscontrata: true, citazione: "Lienzo de Tlaxcala, 1552 circa", nota: "L’originale è perduto; si conosce da copie del 1773 e dell’Ottocento."}
-  - {id: restall, tipo: secondaria, riscontrata: true, citazione: "M. Restall, When Montezuma Met Cortés, 2018"}
-  - {id: townsend, tipo: secondaria, riscontrata: true, citazione: "C. Townsend, Fifth Sun. A New History of the Aztecs, 2019"}
-  - {id: townsend2003, tipo: secondaria, riscontrata: true, citazione: "C. Townsend, «Burying the White Gods», American Historical Review 108, 2003"}
+  - {id: cortes, tipo: primaria, citazione: "H. Cortés, Cartas de relación, 1519-1526"}
+  - {id: diaz, tipo: primaria, citazione: "B. Díaz del Castillo, Historia verdadera de la conquista de la Nueva España, pubbl. 1632"}
+  - {id: fiorentino, tipo: primaria, citazione: "Codice Fiorentino, Libro XII, manoscritto del 1577 circa", nota: "Redatto da autori nahua sotto la guida del frate Bernardino de Sahagún."}
+  - {id: tlatelolco, tipo: primaria, citazione: "Annali di Tlatelolco, XVI secolo", nota: "La data del 1528 riportata dalla tradizione è contestata; James Lockhart propone gli anni 1540 o dopo."}
+  - {id: lienzo, tipo: primaria, citazione: "Lienzo de Tlaxcala, 1552 circa", nota: "L’originale è perduto; si conosce da copie del 1773 e dell’Ottocento."}
+  - {id: restall, tipo: secondaria, citazione: "M. Restall, When Montezuma Met Cortés, 2018"}
+  - {id: townsend, tipo: secondaria, citazione: "C. Townsend, Fifth Sun. A New History of the Aztecs, 2019"}
+  - {id: townsend2003, tipo: secondaria, citazione: "C. Townsend, «Burying the White Gods», American Historical Review 108, 2003"}

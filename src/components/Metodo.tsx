@@ -2,29 +2,27 @@ import { NOMI_AREE } from '../lib/etichette'
 import { AREE, type Evento } from '../lib/schema'
 
 export function Metodo({ eventi }: { eventi: Evento[] }) {
-  const fonti = eventi.flatMap((e) => e.fonti)
-  const riscontrate = fonti.filter((f) => f.riscontrata).length
-  const bozze = eventi.filter((e) => e.stato === 'bozza-ai').length
   return (
     <article className="scheda metodo">
       <header>
-        <h1>Come lavoriamo</h1>
-        <p className="attacco">Superpartes non vuol dire dare ragione a metà a tutti. Vuol dire ascoltare ogni parte, dichiarare le prove e dire quando una versione è falsa.</p>
+        <h1>Capire i motivi di tutti</h1>
+        <p className="attacco">Ogni evento è raccontato attraverso le fonti di tutti gli attori, non solo dei vincitori, per capire che cosa mosse ciascuno.</p>
       </header>
       <div className="corpo">
         <section>
-          <h2>Le regole di ogni scheda</h2>
+          <h2>Come leggere una scheda</h2>
           <ul className="voci">
-            <li>Almeno due prospettive, ciascuna con il proprio ruolo, i propri interessi e le proprie fonti. Non solo vincitori e sconfitti: anche vittime, terze parti e osservatori.</li>
-            <li>Fatti, racconti e valutazione restano separati.</li>
-            <li>Ogni fatto e ogni giudizio rimanda ad almeno una fonte. Serve almeno una fonte primaria e una secondaria.</li>
-            <li>Quando le prove sono schiaccianti la scheda lo dice. Propaganda e negazione sono riportate come tali.</li>
-            <li>Chi non ha lasciato testimonianze viene nominato.</li>
+            <li>Per ogni parte trovi obiettivi, timori e convinzioni, uno accanto all’altro, così puoi confrontarli.</li>
+            <li>Per ogni parte è indicato se ha lasciato testimonianze proprie o se la conosciamo solo attraverso altri, a volte i suoi nemici.</li>
+            <li>Anche le fonti hanno un motivo: la versione approfondita spiega perché raccontano l’evento in quel modo.</li>
+            <li>Chi non ha lasciato voce viene nominato.</li>
+            <li>In chiusura, una lettura d’insieme tiene conto di tutti i punti di vista e dice che cosa cambia mettendoli insieme.</li>
+            <li>Capire non è giustificare. Quando una versione è propaganda o è falsa, la scheda lo dice.</li>
           </ul>
         </section>
         <section>
-          <h2>Quanto fidarsi oggi</h2>
-          <p>Questo è un prototipo. {bozze} schede su {eventi.length} sono bozze scritte da un’intelligenza artificiale e non riviste da storici. Per {riscontrate} fonti su {fonti.length} una ricerca in rete ha confermato che l’opera esiste. Non significa che dica proprio ciò che la scheda le attribuisce: nessuna è stata letta per intero, e questo controllo spetta a uno storico. Non usare le schede come riferimento per studio o pubblicazioni.</p>
+          <h2>Da dove vengono i testi</h2>
+          <p>Le sintesi sono scritte con l’intelligenza artificiale. Le opere citate esistono, ma non sono state consultate per intero: possono esserci errori o semplificazioni. Per studio o pubblicazioni risali alle fonti elencate in fondo a ogni scheda.</p>
         </section>
         <section>
           <h2>Che cosa manca</h2>

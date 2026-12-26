@@ -9,7 +9,6 @@ luoghi:
   - {nome: Cerro Corá (Paraguay), lat: -22.65, lon: -56.03}
 aree: [sud-america]
 temi: [guerre]
-stato: bozza-ai
 inBreve: Il Paraguay di Francisco Solano López combatte contro Brasile, Argentina e Uruguay. È il conflitto tra Stati più sanguinoso del Sud America. Il Paraguay ne esce devastato, e su cause e numero dei morti si discute ancora.
 fatti:
   - {testo: "Dopo l’intervento brasiliano in Uruguay, López attaccò il Mato Grosso alla fine del 1864 e la provincia argentina di Corrientes nel 1865.", fonti: [doratioto, whigham]}
@@ -20,26 +19,45 @@ prospettive:
     ruolo: sconfitto
     sintesi: Un piccolo Paese difende la propria indipendenza fino all’ultimo.
     racconto: López presentò la guerra come difesa dell’equilibrio regionale contro vicini espansionisti. Nel Novecento divenne eroe nazionale. Altri paraguaiani lo ricordarono come un tiranno che fece giustiziare oppositori, anche tra i familiari, e prolungò una guerra persa.
-    interessi: Accesso al mare e sicurezza; in seguito, uso della memoria di López da parte di governi autoritari.
+    voce: diretta
+    motivi:
+      obiettivi: "Contare nella regione, difendere i confini contesi e l’accesso al mare."
+      timori: "Essere stretto tra Brasile e Argentina e poi spartito."
+      convinzioni: "L’equilibrio tra gli Stati del Plata garantisce l’indipendenza dei più piccoli."
+    lente: "Centurión scrive da reduce: ammira i soldati e giudica i capi a distanza di anni."
     fonti: [centurion, whigham]
   - parte: Impero del Brasile
     ruolo: vincitore
     sintesi: Abbiamo risposto a un’aggressione e liberato il Paraguay da un dittatore.
     racconto: La versione ufficiale celebrò generali e unità nazionale. Il Brasile combatté anche con schiavi liberati per arruolarsi, e il peso della guerra rafforzò l’esercito e il dibattito sull’abolizione.
-    interessi: Navigazione dei fiumi, confini, influenza sull’Uruguay.
+    voce: diretta
+    motivi:
+      obiettivi: "Navigazione libera sui fiumi, confini favorevoli e un governo amico in Uruguay."
+      timori: "Un vicino armato che poteva isolare il Mato Grosso."
+      convinzioni: "L’onore dell’impero è stato offeso e la guerra è contro López, non contro il suo popolo."
     fonti: [doratioto, trattato]
   - parte: Argentina
     ruolo: vincitore
     sintesi: Onore nazionale per il governo, guerra impopolare per molte province.
     racconto: Il presidente Mitre rispose all’invasione di Corrientes. In varie province però ci furono diserzioni e rivolte, e Juan Bautista Alberdi la condannò come una guerra senza motivo.
-    interessi: Consolidare lo Stato centrale e ottenere territori contesi.
+    voce: diretta
+    motivi:
+      obiettivi: "Respingere l’invasione di Corrientes, unificare il Paese e ottenere i territori contesi."
+      timori: "Che i nemici interni di Buenos Aires si alleassero con López."
+      convinzioni: "Per Mitre era una guerra di civiltà contro la tirannia; per Alberdi una guerra senza motivo."
+    lente: "Alberdi scrive dall’Europa, da oppositore del governo."
     fonti: [alberdi, whigham]
   - parte: Uruguay
     ruolo: vincitore
     sintesi: Alleato di nome, terreno di scontro di fatto.
     racconto: La guerra nacque dallo scontro tra Blancos e Colorados. Venancio Flores, al potere con l’aiuto brasiliano, portò il Paese nell’alleanza con un contingente piccolo.
-    interessi: Per i Colorados, mantenere il potere conquistato.
+    voce: altrui
+    motivi:
+      obiettivi: "Per i Colorados di Flores, prendere e mantenere il potere."
+      timori: "Il ritorno dei Blancos, che guardavano a López."
+      convinzioni: "L’alleanza con il Brasile era il prezzo della vittoria interna."
     fonti: [doratioto, trattato]
+intreccio: "Ogni governo era convinto di difendersi. L’intervento brasiliano in Uruguay parve a López l’inizio dell’accerchiamento; il suo attacco parve ai vicini la prova che era un aggressore. Le pretese sui confini fecero il resto."
 vociMancanti: Le donne paraguaiane, che ressero campi e retrovie e poi ricostruirono il Paese, compaiono poco. Così anche i popoli indigeni della regione, i soldati bambini e gli schiavi arruolati.
 valutazione:
   consenso:
@@ -57,14 +75,19 @@ conseguenze:
   lungo:
     - {testo: "Forte squilibrio demografico tra uomini e donne nel Paraguay del dopoguerra.", fonti: [stele]}
     - {testo: "Nuovo peso politico dell’esercito in Brasile, che nel 1889 rovesciò la monarchia.", fonti: [doratioto]}
+lettura:
+  testo:
+    - "Il Paraguay temeva di essere schiacciato, il Brasile di essere isolato, l’Argentina di essere invasa e divisa; in Uruguay ci si contendeva il governo. Ogni timore aveva un fondamento, e ogni mossa per difendersi confermò i timori degli altri."
+    - "Leggere la guerra come follia di López o come complotto contro il Paraguay assolve sempre qualcuno. López attaccò e rifiutò di fermarsi; gli alleati avevano fissato in segreto condizioni durissime. Il prezzo più alto lo pagò la popolazione paraguaiana, che non aveva deciso né l’una né l’altra cosa."
+  fonti: [trattato, alberdi, doratioto, whigham]
 collegati:
   - {id: haiti, nota: "Schiavitù e servizio militare nelle Americhe dell’Ottocento."}
 fonti:
-  - {id: trattato, tipo: primaria, riscontrata: true, citazione: "Trattato della Triplice Alleanza, 1° maggio 1865"}
-  - {id: centurion, tipo: primaria, riscontrata: true, citazione: "J. C. Centurión, Memorias, o reminiscencias históricas sobre la guerra del Paraguay, dal 1894", nota: "Memorie di un ufficiale paraguaiano. I repertori divergono: tre volumi fino al 1897 o quattro fino al 1901."}
-  - {id: alberdi, tipo: primaria, riscontrata: true, citazione: "J. B. Alberdi, El crimen de la guerra, scritto nel 1869-1870, pubblicato postumo nel 1895", nota: "Opera generale contro la guerra; il conflitto con il Paraguay vi compare come esempio."}
-  - {id: doratioto, tipo: secondaria, riscontrata: true, citazione: "F. Doratioto, Maldita guerra. Nova história da Guerra do Paraguai, 2002"}
-  - {id: whigham, tipo: secondaria, riscontrata: true, citazione: "T. L. Whigham, The Paraguayan War, 2002, e The Road to Armageddon, 2017"}
-  - {id: stele, tipo: secondaria, riscontrata: true, citazione: "T. L. Whigham, B. Potthast, «The Paraguayan Rosetta Stone», Latin American Research Review 34, 1999"}
-  - {id: reber, tipo: secondaria, riscontrata: true, citazione: "V. B. Reber, «The Demographics of Paraguay: A Reinterpretation of the Great War, 1864-70», Hispanic American Historical Review 68, 1988"}
-  - {id: chiavenato, tipo: secondaria, riscontrata: true, citazione: "J. J. Chiavenato, Genocídio americano. A guerra do Paraguai, 1979", nota: "Testo della corrente revisionista, oggi molto criticato."}
+  - {id: trattato, tipo: primaria, citazione: "Trattato della Triplice Alleanza, 1° maggio 1865"}
+  - {id: centurion, tipo: primaria, citazione: "J. C. Centurión, Memorias, o reminiscencias históricas sobre la guerra del Paraguay, dal 1894", nota: "Memorie di un ufficiale paraguaiano. I repertori divergono: tre volumi fino al 1897 o quattro fino al 1901."}
+  - {id: alberdi, tipo: primaria, citazione: "J. B. Alberdi, El crimen de la guerra, scritto nel 1869-1870, pubblicato postumo nel 1895", nota: "Opera generale contro la guerra; il conflitto con il Paraguay vi compare come esempio."}
+  - {id: doratioto, tipo: secondaria, citazione: "F. Doratioto, Maldita guerra. Nova história da Guerra do Paraguai, 2002"}
+  - {id: whigham, tipo: secondaria, citazione: "T. L. Whigham, The Paraguayan War, 2002, e The Road to Armageddon, 2017"}
+  - {id: stele, tipo: secondaria, citazione: "T. L. Whigham, B. Potthast, «The Paraguayan Rosetta Stone», Latin American Research Review 34, 1999"}
+  - {id: reber, tipo: secondaria, citazione: "V. B. Reber, «The Demographics of Paraguay: A Reinterpretation of the Great War, 1864-70», Hispanic American Historical Review 68, 1988"}
+  - {id: chiavenato, tipo: secondaria, citazione: "J. J. Chiavenato, Genocídio americano. A guerra do Paraguai, 1979", nota: "Testo della corrente revisionista, oggi molto criticato."}

@@ -32,8 +32,6 @@ export const schemaEvento = z
       .min(1),
     aree: z.array(z.enum(AREE)).min(1),
     temi: z.array(z.enum(TEMI)).min(1),
-    stato: z.enum(['bozza-ai', 'revisionata']),
-    revisore: testo.optional(),
     inBreve: testo,
     fatti: z.array(affermazione).min(2),
     prospettive: z
@@ -42,12 +40,22 @@ export const schemaEvento = z
           parte: testo,
           ruolo: z.enum(RUOLI),
           sintesi: testo,
+          /** Che cosa raccontano le fonti su questa parte. */
           racconto: testo,
-          interessi: testo,
+          /** diretta: la parte ha lasciato testimonianze proprie; altrui: la conosciamo tramite altri. */
+          voce: z.enum(['diretta', 'altrui']),
+          /** Perché agì così. Obbligatori per chi prese parte all'evento. */
+          motivi: z.strictObject({ obiettivi: testo, timori: testo, convinzioni: testo }).optional(),
+          /** Solo per gli osservatori, al posto dei motivi. */
+          interessi: testo.optional(),
+          /** Perché le fonti di questa parte raccontano l'evento in questo modo. */
+          lente: testo.optional(),
           fonti: z.array(testo).min(1),
         }),
       )
       .min(2),
+    /** Come i motivi delle parti si incontrarono o si scontrarono. */
+    intreccio: testo,
     vociMancanti: testo,
     valutazione: z.strictObject({
       consenso: z.array(affermazione).min(1),
@@ -56,6 +64,8 @@ export const schemaEvento = z
     }),
     certezza: z.strictObject({ livello: z.enum(CERTEZZE), motivazione: testo }),
     conseguenze: z.strictObject({ breve: z.array(affermazione).min(1), lungo: z.array(affermazione).min(1) }),
+    /** Chiusura della scheda: tiene conto di ogni parte, senza fingere che le responsabilità siano pari. */
+    lettura: z.strictObject({ testo: z.array(testo).min(1), fonti: z.array(testo).min(2) }),
     collegati: z.array(z.strictObject({ id: testo, nota: testo })),
     fonti: z
       .array(
@@ -64,8 +74,6 @@ export const schemaEvento = z
           tipo: z.enum(['primaria', 'secondaria']),
           citazione: testo,
           nota: testo.optional(),
-          /** true solo se l'esistenza dell'opera è stata riscontrata; non attesta la lettura integrale. */
-          riscontrata: z.boolean(),
         }),
       )
       .min(3),
@@ -73,13 +81,15 @@ export const schemaEvento = z
   .superRefine((e, ctx) => {
     const errore = (message: string) => ctx.addIssue({ code: 'custom', message: `${e.id}: ${message}` })
     if (e.fine < e.inizio) errore('la fine precede l’inizio')
-    if (e.stato === 'revisionata' && !e.revisore) errore('una scheda revisionata deve indicare il revisore')
+    for (const p of e.prospettive)
+      if (p.ruolo === 'osservatore' ? !p.interessi || p.motivi : !p.motivi || p.interessi)
+        errore(`"${p.parte}": gli osservatori hanno interessi, tutti gli altri motivi`)
     const ids = e.fonti.map((f) => f.id)
     if (new Set(ids).size !== ids.length) errore('id di fonte duplicato')
     for (const tipo of ['primaria', 'secondaria'])
       if (!e.fonti.some((f) => f.tipo === tipo)) errore(`manca una fonte ${tipo}`)
     const citate = new Set([
-      ...e.fatti, ...e.prospettive, ...e.valutazione.consenso, ...e.valutazione.contesi,
+      ...e.fatti, ...e.prospettive, e.lettura, ...e.valutazione.consenso, ...e.valutazione.contesi,
       ...e.valutazione.miti, ...e.conseguenze.breve, ...e.conseguenze.lungo,
     ].flatMap((a) => a.fonti))
     for (const id of citate) if (!ids.includes(id)) errore(`fonte inesistente "${id}"`)

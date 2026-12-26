@@ -8,7 +8,6 @@ luoghi:
   - {nome: Madjedbebe (Australia settentrionale), lat: -12.5, lon: 132.9}
 aree: [oceania, asia-sudorientale]
 temi: [migrazioni]
-stato: bozza-ai
 inBreve: Gruppi umani attraversano tratti di mare e raggiungono Sahul, il continente che allora univa Australia e Nuova Guinea. I loro discendenti costruiscono alcune delle tradizioni culturali più lunghe del pianeta. Sulla data dell’arrivo gli studiosi non concordano.
 fatti:
   - {testo: "Con il mare più basso di oggi, Australia, Nuova Guinea e Tasmania formavano un’unica terra. Per raggiungerla dall’Asia serviva comunque attraversare il mare.", fonti: [oconnell]}
@@ -19,20 +18,31 @@ prospettive:
     ruolo: protagonista
     sintesi: Non siamo arrivati da altrove; apparteniamo a questa terra da sempre.
     racconto: Molte tradizioni raccontano di antenati che hanno dato forma al paesaggio, alle leggi e alle parentele. L’origine non è una data ma un legame con il Paese, trasmesso con canti, cerimonie e luoghi. Le tradizioni sono centinaia e diverse tra loro. Alcune sembrano conservare il ricordo dell’innalzamento del mare di oltre 7.000 anni fa.
-    interessi: Il riconoscimento di una presenza antica e continua ha peso culturale e giuridico, anche nelle rivendicazioni sulla terra.
+    voce: altrui
+    motivi:
+      obiettivi: "Restare sulla propria terra e trasmetterne leggi, canti e luoghi."
+      timori: "Perdere, con la terra, anche la memoria e la responsabilità verso gli antenati."
+      convinzioni: "La terra non si possiede: si appartiene a essa fin dal principio."
+    lente: "Le tradizioni ci arrivano spesso raccolte e tradotte da studiosi esterni."
     fonti: [nunn, mabo]
   - parte: Archeologi e genetisti
     ruolo: osservatore
     sintesi: Fu una colonizzazione via mare, tra le più antiche conosciute; resta da stabilire quando avvenne.
     racconto: Una parte degli studiosi accetta la data di 65.000 anni. Un’altra la ritiene troppo antica rispetto agli altri siti e alla cronologia genetica dell’uscita dall’Africa, e propone meno di 50.000 anni circa.
-    interessi: Le date record attirano attenzione e finanziamenti; anche per questo il confronto sui metodi è serrato.
+    voce: diretta
+    interessi: "Vogliono ricostruire quando e come avvenne la traversata. Le date record attirano attenzione e finanziamenti; anche per questo il confronto sui metodi è serrato."
     fonti: [clarkson, oconnell, malaspinas]
   - parte: Coloni britannici, dal 1788
     ruolo: terzo
     sintesi: La terra fu trattata come se non appartenesse a nessuno.
     racconto: Per gran parte del periodo coloniale i popoli originari furono descritti come pochi, erranti e senza storia. Il diritto coloniale non riconobbe i loro titoli sulla terra. Nel 1992 l’Alta Corte australiana respinse questa impostazione nella sentenza Mabo.
-    interessi: Negare un possesso precedente rendeva legittima l’occupazione.
+    voce: altrui
+    motivi:
+      obiettivi: "Terre per pascoli, insediamenti e colonie penali."
+      timori: "Dover riconoscere proprietari precedenti, e quindi trattare o risarcire."
+      convinzioni: "Solo chi coltivava e recintava la terra all’europea ne era davvero padrone."
     fonti: [mabo]
+intreccio: "Qui non ci sono due parti in lotta per lo stesso evento, ma tre modi di usare la stessa origine. Per chi discende dai primi abitanti fonda un legame, per la scienza è una domanda aperta, per i coloni fu un fatto scomodo da negare."
 vociMancanti: Non conosciamo i nomi, le lingue né le intenzioni di chi fece la traversata. Le coste su cui sbarcò sono oggi sommerse. Le tradizioni orali sono state in parte interrotte dalla colonizzazione, e alcune conoscenze non sono destinate al pubblico.
 valutazione:
   consenso:
@@ -50,11 +60,16 @@ conseguenze:
   lungo:
     - {testo: "Formazione di una grande varietà di popoli e di lingue, con una continuità culturale eccezionale.", fonti: [malaspinas, nunn]}
     - {testo: "Dal 1992 il diritto australiano riconosce che i titoli nativi possono essere sopravvissuti alla colonizzazione.", fonti: [mabo]}
+lettura:
+  testo:
+    - "Gli aborigeni australiani raccontano un’appartenenza, gli scienziati una migrazione. Le due versioni rispondono a domande diverse: la prima dice che cosa significa quella terra, la seconda cerca quando e come vi si arrivò. Possono convivere, purché nessuna pretenda di sostituire l’altra."
+    - "La versione coloniale è diversa, perché i fatti la smentiscono: la terra non era vuota. Capire che serviva a prendere i pascoli senza trattare spiega perché durò tanto. Letta con tutti, questa storia parla di un viaggio straordinario e di chi, molto dopo, ebbe interesse a dimenticarlo."
+  fonti: [mabo, clarkson, malaspinas]
 collegati:
   - {id: little-bighorn, nota: "Un altro caso in cui il diritto sulla terra dei popoli originari arriva in tribunale un secolo dopo."}
 fonti:
-  - {id: clarkson, tipo: secondaria, riscontrata: true, citazione: "C. Clarkson et al., «Human occupation of northern Australia by 65,000 years ago», Nature 547, 2017"}
-  - {id: oconnell, tipo: secondaria, riscontrata: true, citazione: "J. F. O’Connell, J. Allen et al., «When did Homo sapiens first reach Southeast Asia and Sahul?», PNAS 115, 2018"}
-  - {id: malaspinas, tipo: secondaria, riscontrata: true, citazione: "A.-S. Malaspinas et al., «A genomic history of Aboriginal Australia», Nature 538, 2016"}
-  - {id: nunn, tipo: secondaria, riscontrata: true, citazione: "P. D. Nunn, N. J. Reid, «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago», Australian Geographer 47, 2016"}
-  - {id: mabo, tipo: primaria, riscontrata: true, citazione: "High Court of Australia, Mabo v Queensland (No 2), 1992", nota: "Fonte giuridica sul riconoscimento dei titoli nativi, non sull’arrivo preistorico."}
+  - {id: clarkson, tipo: secondaria, citazione: "C. Clarkson et al., «Human occupation of northern Australia by 65,000 years ago», Nature 547, 2017"}
+  - {id: oconnell, tipo: secondaria, citazione: "J. F. O’Connell, J. Allen et al., «When did Homo sapiens first reach Southeast Asia and Sahul?», PNAS 115, 2018"}
+  - {id: malaspinas, tipo: secondaria, citazione: "A.-S. Malaspinas et al., «A genomic history of Aboriginal Australia», Nature 538, 2016"}
+  - {id: nunn, tipo: secondaria, citazione: "P. D. Nunn, N. J. Reid, «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago», Australian Geographer 47, 2016"}
+  - {id: mabo, tipo: primaria, citazione: "High Court of Australia, Mabo v Queensland (No 2), 1992", nota: "Fonte giuridica sul riconoscimento dei titoli nativi, non sull’arrivo preistorico."}

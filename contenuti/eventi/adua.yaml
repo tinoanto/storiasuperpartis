@@ -8,7 +8,6 @@ luoghi:
   - {nome: Adua (Tigray), lat: 14.17, lon: 38.9}
 aree: [africa-subsahariana, europa]
 temi: [guerre, colonialismo]
-stato: bozza-ai
 inBreve: L’esercito etiope di Menelik II sconfigge l’Italia, che voleva imporre il proprio protettorato. L’Etiopia conserva l’indipendenza nel pieno della spartizione dell’Africa. In Italia la sconfitta diventa trauma nazionale e, più tardi, pretesto di rivincita.
 fatti:
   - {testo: "Il trattato di Uccialli del 1889 aveva due versioni diverse. Quella italiana obbligava l’Etiopia a usare Roma per la politica estera, quella amarica lo rendeva una possibilità.", fonti: [uccialli]}
@@ -19,20 +18,36 @@ prospettive:
     ruolo: vincitore
     sintesi: Uniti abbiamo difeso il Paese da un invasore che ci aveva ingannati.
     racconto: Nel proclama di mobilitazione Menelik chiamò il popolo a difendere terra e fede. Regioni e capi rivali combatterono insieme, e l’imperatrice Taytu ebbe un ruolo politico e militare. La vittoria è ancora festa nazionale.
-    interessi: Indipendenza e consolidamento del potere imperiale, che negli stessi decenni si espandeva con la forza verso sud.
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare l’indipendenza e farla riconoscere dall’Europa."
+      timori: "Finire spartita come il resto del continente."
+      convinzioni: "Il regno è antico e cristiano, e va difeso insieme alla fede e alla terra."
+    lente: "Il proclama deve chiamare alle armi: insiste sull’unità e tace le rivalità interne."
     fonti: [proclama, bahru, jonas]
   - parte: Governo e militari italiani
     ruolo: sconfitto
     sintesi: Un disastro dovuto a errori, scarsi mezzi e pressioni politiche.
     racconto: Crispi spingeva per un successo e accusò Baratieri di inerzia. Dopo la sconfitta si cercarono colpevoli, si parlò di eroismo sfortunato e il governo cadde. In molte città ci furono proteste contro la guerra.
-    interessi: Prestigio di grande potenza e consenso interno; per i militari, scaricare le responsabilità.
+    voce: diretta
+    motivi:
+      obiettivi: "Una colonia che desse prestigio, terre per gli emigranti e consenso al governo."
+      timori: "L’umiliazione davanti alle altre potenze e il costo politico di una ritirata."
+      convinzioni: "Gli europei hanno il diritto di «civilizzare» l’Africa; molti sottovalutavano gli etiopi."
+    lente: "Baratieri scrive per difendersi dopo la sconfitta."
     fonti: [baratieri, labanca, delboca]
   - parte: Ascari eritrei
     ruolo: vittima
     sintesi: Arruolati dagli italiani, puniti come traditori.
     racconto: Combatterono e morirono in gran numero con le truppe italiane. A centinaia di prigionieri furono amputati una mano e un piede, pena prevista per tradimento. In Italia il loro sacrificio fu ricordato poco.
-    interessi: Paga, sicurezza e rivalità locali; per molti la scelta era limitata dalla dominazione coloniale.
+    voce: altrui
+    motivi:
+      obiettivi: "Una paga e una posizione sicura dopo anni di carestia."
+      timori: "Le ritorsioni di entrambe le parti."
+      convinzioni: "Per alcuni contava la fedeltà al reparto, per altri la rivalità con i capi del Tigray."
+    lente: "Ne parlano quasi soltanto ufficiali italiani e storici."
     fonti: [jonas, delboca]
+intreccio: "L’Italia cercava un protettorato per sentirsi grande potenza; Menelik cercava riconoscimento e armi, non un padrone. L’articolo 17 rese visibile un disaccordo che esisteva già."
 vociMancanti: Mancano quasi del tutto i contadini del Tigray, che sfamarono due eserciti dopo anni di carestia. Poche le voci dirette di ascari, portatori e donne al seguito.
 valutazione:
   consenso:
@@ -50,16 +65,21 @@ conseguenze:
   lungo:
     - {testo: "Adua diventò un simbolo per movimenti anticoloniali e panafricani.", fonti: [jonas, bahru]}
     - {testo: "Il fascismo presentò l’invasione del 1935 come vendetta. Fu condotta anche con armi chimiche e crimini contro i civili.", fonti: [delboca]}
+lettura:
+  testo:
+    - "L’Italia si sentiva in ritardo tra le potenze e lesse il trattato come le conveniva; Menelik difese un regno che non aveva ceduto. Gli ascari combatterono per l’Italia per ragioni che di rado riguardavano l’Italia: una paga, la sicurezza, rivalità locali."
+    - "I soldati italiani morti ad Adua meritano di essere ricordati, ma pagarono una guerra di conquista decisa altrove. La ragione politica, sull’indipendenza, stava dalla parte etiope. Tenere insieme tutti significa anche ricordare i contadini del Tigray, su cui pesarono entrambi gli eserciti."
+  fonti: [uccialli, jonas, labanca, bahru]
 collegati:
   - {id: haiti, nota: "Vittorie che smentirono l’idea della superiorità militare europea."}
   - {id: little-bighorn, nota: "Vincere una battaglia non sempre basta a vincere la guerra. Ad Adua bastò."}
 fonti:
-  - {id: uccialli, tipo: primaria, riscontrata: true, citazione: "Trattato di Uccialli, 2 maggio 1889, art. 17, testi italiano e amarico"}
-  - {id: proclama, tipo: primaria, riscontrata: true, citazione: "Menelik II, proclama di mobilitazione, settembre 1895", nota: "Proclama attestato da studi etiopi; il testo circola in versioni e traduzioni diverse, qui non confrontate."}
-  - {id: baratieri, tipo: primaria, riscontrata: true, citazione: "O. Baratieri, Memorie d’Africa (1892-1896), 1898", nota: "Scritto per difendersi dalle accuse."}
-  - {id: addis, tipo: primaria, riscontrata: true, citazione: "Trattato di Addis Abeba, ottobre 1896", nota: "Le opere consultate riportano il 23 o il 26 ottobre."}
-  - {id: jonas, tipo: secondaria, riscontrata: true, citazione: "R. Jonas, The Battle of Adwa. African Victory in the Age of Empire, 2011"}
-  - {id: giglio, tipo: secondaria, riscontrata: true, citazione: "C. Giglio, «Article 17 of the Treaty of Uccialli», Journal of African History 6, 1965"}
-  - {id: labanca, tipo: secondaria, riscontrata: true, citazione: "N. Labanca, In marcia verso Adua, 1993"}
-  - {id: delboca, tipo: secondaria, riscontrata: true, citazione: "A. Del Boca, Gli italiani in Africa orientale, 1976-1984"}
-  - {id: bahru, tipo: secondaria, riscontrata: true, citazione: "Bahru Zewde, A History of Modern Ethiopia, 1991"}
+  - {id: uccialli, tipo: primaria, citazione: "Trattato di Uccialli, 2 maggio 1889, art. 17, testi italiano e amarico"}
+  - {id: proclama, tipo: primaria, citazione: "Menelik II, proclama di mobilitazione, settembre 1895", nota: "Proclama attestato da studi etiopi; il testo circola in versioni e traduzioni diverse, qui non confrontate."}
+  - {id: baratieri, tipo: primaria, citazione: "O. Baratieri, Memorie d’Africa (1892-1896), 1898", nota: "Scritto per difendersi dalle accuse."}
+  - {id: addis, tipo: primaria, citazione: "Trattato di Addis Abeba, ottobre 1896", nota: "Le opere consultate riportano il 23 o il 26 ottobre."}
+  - {id: jonas, tipo: secondaria, citazione: "R. Jonas, The Battle of Adwa. African Victory in the Age of Empire, 2011"}
+  - {id: giglio, tipo: secondaria, citazione: "C. Giglio, «Article 17 of the Treaty of Uccialli», Journal of African History 6, 1965"}
+  - {id: labanca, tipo: secondaria, citazione: "N. Labanca, In marcia verso Adua, 1993"}
+  - {id: delboca, tipo: secondaria, citazione: "A. Del Boca, Gli italiani in Africa orientale, 1976-1984"}
+  - {id: bahru, tipo: secondaria, citazione: "Bahru Zewde, A History of Modern Ethiopia, 1991"}

@@ -9,7 +9,6 @@ luoghi:
   - {nome: Magonza (Germania), lat: 50.0, lon: 8.27}
 aree: [asia-orientale, europa]
 temi: [scienza, religioni, economia]
-stato: bozza-ai
 inBreve: In Cina, in Corea e poi in Europa si impara a comporre testi con caratteri riutilizzabili. Non c’è un solo inventore. Cambiano lingue, materiali, committenti e mercati, e con essi gli effetti sulla società.
 fatti:
   - {testo: "Shen Kuo descrive i caratteri mobili in argilla cotta realizzati da Bi Sheng negli anni 1040.", fonti: [shenkuo]}
@@ -20,20 +19,34 @@ prospettive:
     ruolo: protagonista
     sintesi: La stampa esisteva già da secoli; i caratteri mobili furono una tecnica tra le altre.
     racconto: In Asia orientale la stampa con matrici di legno produceva libri in quantità ben prima di Gutenberg. Con migliaia di caratteri, incidere una tavola era spesso più pratico che comporre. In Corea i caratteri metallici servirono soprattutto a monasteri e corte.
-    interessi: Conservare e diffondere testi religiosi, amministrativi e di studio; oggi il primato è anche motivo di orgoglio nazionale.
+    voce: altrui
+    motivi:
+      obiettivi: "Diffondere e conservare testi religiosi, amministrativi e di studio."
+      timori: "Copie scorrette o perdute, soprattutto dei testi sacri."
+      convinzioni: "Riprodurre un testo buddhista è un atto meritorio."
+    lente: "Il primato asiatico è oggi anche motivo di orgoglio nazionale."
     fonti: [shenkuo, jikji, tsien]
   - parte: Stampatori europei
     ruolo: protagonista
     sintesi: Un’arte nuova che moltiplica i libri e li rende un commercio.
     racconto: Gutenberg combinò lega metallica, fusione dei caratteri, inchiostro oleoso e torchio in un sistema adatto a un alfabeto con pochi segni. Le officine si diffusero in poche decine di anni, spinte da università, Chiesa e mercanti.
-    interessi: Il profitto, prima di tutto; la stessa officina poteva stampare Bibbie, indulgenze e pamphlet polemici.
+    voce: altrui
+    motivi:
+      obiettivi: "Guadagnare con copie numerose e uguali."
+      timori: "I debiti: caratteri, carta e torchi costavano molto prima di vendere una sola copia."
+      convinzioni: "Il libro può essere una merce per molti, non solo un oggetto per pochi."
     fonti: [bibbia, eisenstein]
   - parte: Autorità e critici della stampa
     ruolo: terzo
     sintesi: Uno strumento utile, ma che diffonde errori e disordine.
     racconto: Chiese e governi usarono la stampa e insieme cercarono di controllarla con privilegi, licenze e indici. Anche alcuni dotti temevano testi scorretti e troppi libri. L’affidabilità della pagina stampata fu costruita lentamente.
-    interessi: Difendere ortodossia, ordine pubblico e, per alcuni, il valore del lavoro dei copisti.
+    voce: altrui
+    motivi:
+      obiettivi: "Usare la stampa per leggi, dottrina e propaganda, controllandone l’accesso."
+      timori: "Eresie, disordini ed errori moltiplicati in centinaia di copie."
+      convinzioni: "La verità e l’ordine vanno custoditi da chi ne ha l’autorità."
     fonti: [johns, eisenstein]
+intreccio: "La stessa tecnica rispose a bisogni diversi: conservare testi sacri e di Stato in Asia, vendere libri in Europa. Chi governava la voleva per sé e la temeva in mano agli altri."
 vociMancanti: Conosciamo pochissimo degli operai, dei fonditori coreani e delle donne che lavoravano nelle botteghe. Di Bi Sheng sappiamo quasi solo quanto scrive Shen Kuo.
 valutazione:
   consenso:
@@ -51,14 +64,19 @@ conseguenze:
     - {testo: "Rapida diffusione di officine tipografiche in Europa nella seconda metà del Quattrocento.", fonti: [eisenstein]}
   lungo:
     - {testo: "Accesso più ampio ai testi, nuove forme di autore, mercato e censura.", fonti: [eisenstein, johns]}
+lettura:
+  testo:
+    - "Per i monaci e i funzionari dell’Asia orientale contava conservare e diffondere testi autorevoli; per i tipografi europei contava venderne molti. Nessuno dei due è il «vero» inventore contro l’altro: usarono tecniche affini per scopi e mercati diversi."
+    - "Anche chi censurava aveva una paura comprensibile, perché la stampa moltiplicava errori e conflitti oltre che conoscenze. Ma difendeva insieme l’ordine e il proprio potere. Vista da tutti, la stampa non è il dono di un genio: è uno strumento di cui ogni società decise quanto fidarsi."
+  fonti: [jikji, tsien, eisenstein, johns]
 collegati:
   - {id: peste-nera, nota: "La Magonza di Gutenberg viveva ancora in un’Europa segnata dal calo demografico della peste."}
   - {id: tenochtitlan, nota: "Le lettere di Cortés, stampate in Europa, diffusero presto la versione dei conquistatori."}
 fonti:
-  - {id: shenkuo, tipo: primaria, riscontrata: true, citazione: "Shen Kuo, Mengxi bitan (Appunti dal ruscello dei sogni), 1088 circa"}
-  - {id: jikji, tipo: primaria, riscontrata: true, citazione: "Jikji, tempio Heungdeoksa di Cheongju, 1377", nota: "L’unico volume superstite è alla Bibliothèque nationale de France."}
-  - {id: bibbia, tipo: primaria, riscontrata: true, citazione: "Bibbia a 42 linee, Magonza, 1455 circa"}
-  - {id: tsien, tipo: secondaria, riscontrata: true, citazione: "Tsien Tsuen-hsuin, Paper and Printing, in J. Needham (a cura di), Science and Civilisation in China, vol. 5, parte 1, 1985"}
-  - {id: eisenstein, tipo: secondaria, riscontrata: true, citazione: "E. L. Eisenstein, The Printing Press as an Agent of Change, 1979"}
-  - {id: johns, tipo: secondaria, riscontrata: true, citazione: "A. Johns, The Nature of the Book, 1998"}
-  - {id: schwartz, tipo: secondaria, riscontrata: true, citazione: "K. A. Schwartz, «Did Ottoman Sultans Ban Print?», Book History 20, 2017"}
+  - {id: shenkuo, tipo: primaria, citazione: "Shen Kuo, Mengxi bitan (Appunti dal ruscello dei sogni), 1088 circa"}
+  - {id: jikji, tipo: primaria, citazione: "Jikji, tempio Heungdeoksa di Cheongju, 1377", nota: "L’unico volume superstite è alla Bibliothèque nationale de France."}
+  - {id: bibbia, tipo: primaria, citazione: "Bibbia a 42 linee, Magonza, 1455 circa"}
+  - {id: tsien, tipo: secondaria, citazione: "Tsien Tsuen-hsuin, Paper and Printing, in J. Needham (a cura di), Science and Civilisation in China, vol. 5, parte 1, 1985"}
+  - {id: eisenstein, tipo: secondaria, citazione: "E. L. Eisenstein, The Printing Press as an Agent of Change, 1979"}
+  - {id: johns, tipo: secondaria, citazione: "A. Johns, The Nature of the Book, 1998"}
+  - {id: schwartz, tipo: secondaria, citazione: "K. A. Schwartz, «Did Ottoman Sultans Ban Print?», Book History 20, 2017"}

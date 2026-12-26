@@ -8,7 +8,6 @@ luoghi:
   - {nome: Little Bighorn (Montana), lat: 45.57, lon: -107.43}
 aree: [nord-america]
 temi: [guerre, colonialismo, diritti]
-stato: bozza-ai
 inBreve: Lakota, Cheyenne e Arapaho annientano il reparto di George A. Custer. Vincono la battaglia ma perdono la guerra. Per decenni il racconto dominante è stato quello degli sconfitti sul campo, che avevano vinto tutto il resto.
 fatti:
   - {testo: "Il trattato di Fort Laramie del 1868 aveva riservato ai Sioux le Black Hills. La scoperta dell’oro portò un afflusso illegale di cercatori.", fonti: [laramie, ostler]}
@@ -19,20 +18,35 @@ prospettive:
     ruolo: vincitore
     sintesi: I soldati attaccarono il nostro campo e noi difendemmo le famiglie.
     racconto: I testimoni ricordano la sorpresa, donne e bambini in fuga e una reazione rapida guidata tra gli altri da Cavallo Pazzo e Gall. Toro Seduto aveva avuto una visione di soldati che cadevano nel campo. Wooden Leg descrive un combattimento confuso, non un’ultima resistenza eroica.
-    interessi: Conservare terra, caccia e libertà di movimento garantite dal trattato. Alcune testimonianze furono date a militari, con comprensibile prudenza.
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere liberi nelle terre di caccia riconosciute dal trattato del 1868."
+      timori: "La scomparsa dei bisonti, la riserva e la fame."
+      convinzioni: "Le Black Hills sono sacre e non si vendono; chi attacca il campo va respinto."
+    lente: "Wooden Leg parla decenni dopo, tramite un medico dell’agenzia che ne traduce i segni."
     fonti: [legno, ostler]
   - parte: Esercito e opinione pubblica degli Stati Uniti
     ruolo: sconfitto
     sintesi: Un eroe e i suoi uomini massacrati da un nemico soverchiante.
     racconto: La notizia arrivò intorno al centenario dell’indipendenza. Stampa, quadri e spettacoli trasformarono Custer in martire, opera sostenuta a lungo dalla vedova Elizabeth. Altri, già allora, lo accusarono di imprudenza.
-    interessi: Giustificare la campagna militare e l’acquisizione delle Black Hills; all’interno dell’esercito, attribuire la colpa.
+    voce: diretta
+    motivi:
+      obiettivi: "Aprire le Black Hills all’oro e costringere tutti nelle riserve."
+      timori: "Che l’accampamento si disperdesse prima dell’attacco, più che la sua forza."
+      convinzioni: "L’espansione è il destino della nazione e la vita nomade deve finire."
+    lente: "Gli ufficiali testimoniavano anche per difendere la propria carriera."
     fonti: [utley, inchiesta]
   - parte: Esploratori crow e arikara
     ruolo: terzo
     sintesi: Combattemmo con l’esercito contro nemici che minacciavano il nostro popolo.
     racconto: Per i Crow i Lakota erano rivali che avevano occupato le loro terre. Allearsi con gli Stati Uniti sembrava il modo migliore per salvarsi. Gli esploratori avvertirono Custer della dimensione del campo.
-    interessi: Difesa del proprio territorio e di un rapporto favorevole con Washington, che poi ridusse anche le terre crow.
+    voce: altrui
+    motivi:
+      obiettivi: "Difendere le proprie terre e recuperare quelle occupate dai Lakota."
+      timori: "Essere distrutti da vicini più numerosi."
+      convinzioni: "Con gli Stati Uniti conviene essere alleati."
     fonti: [utley, ostler]
+intreccio: "Il governo voleva una terra che aveva promesso per trattato; i Lakota e i Cheyenne non intendevano cederla. I Crow, minacciati dai Lakota da prima, videro nell’esercito l’alleato meno pericoloso."
 vociMancanti: Le testimonianze indigene furono spesso tradotte, abbreviate o scartate perché contraddicevano la leggenda. Poco presenti le donne del campo, che pure videro e in parte combatterono.
 valutazione:
   consenso:
@@ -49,14 +63,19 @@ conseguenze:
     - {testo: "Offensiva militare, resa di molti gruppi e cessione forzata delle Black Hills nel 1877.", fonti: [ostler, utley]}
   lungo:
     - {testo: "I Sioux hanno rifiutato il denaro stabilito nel 1980 e continuano a chiedere la terra.", fonti: [corte, ostler]}
+lettura:
+  testo:
+    - "Lakota e Cheyenne difendevano il proprio campo e terre riconosciute da un trattato. I soldati eseguivano ordini, convinti che quel modo di vivere dovesse finire. I Crow difendevano la propria gente da un vicino più forte: non erano traditori, avevano un’altra storia."
+    - "Riconoscere le ragioni di tutti non rende pari le responsabilità. All’origine ci fu un impegno violato dal governo, come un secolo dopo mostrò anche la Corte Suprema. La «sconfitta di Custer» è una vittoria difensiva per gli uni, un lutto per gli altri e, per i vincitori di quel giorno, l’inizio della perdita."
+  fonti: [laramie, legno, corte, ostler]
 collegati:
   - {id: adua, nota: "Due vittorie contro eserciti coloniali con esiti politici opposti."}
   - {id: sahul, nota: "Terra, diritto e popoli originari."}
 fonti:
-  - {id: laramie, tipo: primaria, riscontrata: true, citazione: "Trattato di Fort Laramie, 1868"}
-  - {id: legno, tipo: primaria, riscontrata: true, citazione: "Wooden Leg, in T. B. Marquis, A Warrior Who Fought Custer, 1931", nota: "Testimonianza cheyenne raccolta decenni dopo, soprattutto nella lingua dei segni delle Pianure."}
-  - {id: inchiesta, tipo: primaria, riscontrata: true, citazione: "Reno Court of Inquiry, atti, 1879"}
-  - {id: corte, tipo: primaria, riscontrata: true, citazione: "Corte Suprema degli Stati Uniti, United States v. Sioux Nation of Indians, 1980"}
-  - {id: utley, tipo: secondaria, riscontrata: true, citazione: "R. M. Utley, The Lance and the Shield. The Life and Times of Sitting Bull, 1993"}
-  - {id: ostler, tipo: secondaria, riscontrata: true, citazione: "J. Ostler, The Plains Sioux and U.S. Colonialism from Lewis and Clark to Wounded Knee, 2004"}
-  - {id: fox, tipo: secondaria, riscontrata: true, citazione: "R. A. Fox, Archaeology, History, and Custer’s Last Battle, 1993"}
+  - {id: laramie, tipo: primaria, citazione: "Trattato di Fort Laramie, 1868"}
+  - {id: legno, tipo: primaria, citazione: "Wooden Leg, in T. B. Marquis, A Warrior Who Fought Custer, 1931", nota: "Testimonianza cheyenne raccolta decenni dopo, soprattutto nella lingua dei segni delle Pianure."}
+  - {id: inchiesta, tipo: primaria, citazione: "Reno Court of Inquiry, atti, 1879"}
+  - {id: corte, tipo: primaria, citazione: "Corte Suprema degli Stati Uniti, United States v. Sioux Nation of Indians, 1980"}
+  - {id: utley, tipo: secondaria, citazione: "R. M. Utley, The Lance and the Shield. The Life and Times of Sitting Bull, 1993"}
+  - {id: ostler, tipo: secondaria, citazione: "J. Ostler, The Plains Sioux and U.S. Colonialism from Lewis and Clark to Wounded Knee, 2004"}
+  - {id: fox, tipo: secondaria, citazione: "R. A. Fox, Archaeology, History, and Custer’s Last Battle, 1993"}

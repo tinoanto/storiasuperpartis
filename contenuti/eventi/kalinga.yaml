@@ -8,7 +8,6 @@ luoghi:
   - {nome: Dhauli (Odisha), lat: 20.19, lon: 85.84}
 aree: [asia-meridionale]
 temi: [guerre, religioni]
-stato: bozza-ai
 inBreve: L’imperatore Ashoka conquista il Kalinga, sulla costa orientale dell’India. Poi fa incidere sulla roccia il numero delle vittime e il proprio rimorso, un gesto quasi unico tra i sovrani antichi. La voce dei vinti non ci è arrivata.
 fatti:
   - {testo: "Ashoka conquistò il Kalinga nell’ottavo anno dopo la consacrazione.", fonti: [editto13]}
@@ -19,20 +18,32 @@ prospettive:
     ruolo: vincitore
     sintesi: Ho vinto, ma il dolore causato mi pesa; la vera conquista è quella del dhamma.
     racconto: L’imperatore dichiara rimorso per morti, deportazioni e famiglie spezzate, e invita i discendenti a preferire la conquista morale. Non restituisce però la regione. Nello stesso editto avverte i popoli della foresta che, pur nel rimorso, conserva il potere di punire.
-    interessi: Il pentimento può essere sincero e insieme utile a consolidare un impero vasto e diverso.
+    voce: diretta
+    motivi:
+      obiettivi: "Completare il dominio sul subcontinente e poi governarlo in pace."
+      timori: "Rivolte nei territori conquistati e tra i popoli della foresta."
+      convinzioni: "Dopo la guerra: la conquista migliore è quella del dhamma, la condotta giusta."
+    lente: "Il pentimento può essere sincero e insieme utile a consolidare l’impero."
     fonti: [editto13, thapar, olivelle]
   - parte: Popolazione del Kalinga
     ruolo: sconfitto
     sintesi: Nessun racconto diretto; restano le cifre scritte dal vincitore.
     racconto: Gli editti separati, rivolti ai funzionari locali, raccomandano giustizia e parlano dei sudditi come figli. Segnalano implicitamente un territorio inquieto da rassicurare. Un’iscrizione di un sovrano successivo, Kharavela, mostra che il Kalinga tornò poi a essere una potenza autonoma.
-    interessi: Ignoti nelle parole dei protagonisti. Il controllo di coste e commerci è un’ipotesi moderna sulle ragioni del conflitto.
+    voce: altrui
+    motivi:
+      obiettivi: "Con ogni probabilità, restare indipendenti: la durezza della guerra fa pensare a una forte resistenza."
+      timori: "Morte, deportazione e separazione delle famiglie, che l’editto stesso descrive."
+      convinzioni: "Non lo sappiamo: nessuna loro parola è arrivata fino a noi."
+    lente: "Li conosciamo solo attraverso il re che li sconfisse."
     fonti: [separati, kharavela]
   - parte: Tradizione buddhista
     ruolo: osservatore
     sintesi: Il re crudele diventa il sovrano giusto grazie al Buddha.
     racconto: Le cronache e le leggende buddhiste insistono sul contrasto tra l’Ashoka violento e quello convertito. Collegano la svolta ad altri episodi e, secondo Olivelle, tacciono del tutto la guerra del Kalinga.
-    interessi: Presentare Ashoka come modello di re protettore della comunità monastica.
+    voce: diretta
+    interessi: "Voleva presentare Ashoka come modello di re protettore della comunità monastica."
     fonti: [mahavamsa, thapar, olivelle]
+intreccio: "Un impero in espansione incontrò un territorio che non voleva entrarvi. Il vincitore, dopo, ebbe bisogno di una ragione morale per governarlo; di quelle dei vinti resta solo ciò che si intravede nelle sue parole."
 vociMancanti: Mancano i vinti, i deportati e gli abitanti delle foreste minacciati nell’editto. Non sappiamo nemmeno con certezza chi governasse il Kalinga al momento dell’invasione.
 valutazione:
   consenso:
@@ -50,12 +61,17 @@ conseguenze:
   lungo:
     - {testo: "Il patronato di Ashoka favorì la crescita del buddhismo in Asia meridionale e oltre.", fonti: [thapar, mahavamsa]}
     - {testo: "Il Kalinga riemerse come regno autonomo sotto Kharavela, in data discussa.", fonti: [kharavela]}
+lettura:
+  testo:
+    - "Ashoka parla di rimorso, e non c’è motivo di pensare che sia soltanto finzione. Ma non restituì il Kalinga, e nello stesso editto ammonì i popoli della foresta. Il pentimento e il potere stavano insieme: voleva governare meglio, non smettere di governare."
+    - "Dei vinti sappiamo che resistettero e quanto pagarono, non che cosa pensassero. Tenere conto anche di loro vuol dire lasciare visibile quel silenzio. La stessa pagina è una rara ammissione di dolore da parte di un vincitore e la prova che, senza di lui, di quel dolore non sapremmo nulla."
+  fonti: [editto13, separati, thapar]
 collegati:
   - {id: qadesh, nota: "Due re raccontano la propria guerra nella pietra, uno vantandosi e l’altro pentendosi."}
 fonti:
-  - {id: editto13, tipo: primaria, riscontrata: true, citazione: "Ashoka, Editto maggiore su roccia XIII"}
-  - {id: separati, tipo: primaria, riscontrata: true, citazione: "Ashoka, Editti separati di Dhauli e Jaugada"}
-  - {id: kharavela, tipo: primaria, riscontrata: true, citazione: "Iscrizione di Hathigumpha del re Kharavela", nota: "Datazione e lettura di vari passi sono discusse."}
-  - {id: mahavamsa, tipo: primaria, riscontrata: true, citazione: "Mahavamsa (cronaca di Sri Lanka) e Ashokavadana", nota: "Testi religiosi composti secoli dopo i fatti."}
-  - {id: thapar, tipo: secondaria, riscontrata: true, citazione: "R. Thapar, Aśoka and the Decline of the Mauryas, 1961"}
-  - {id: olivelle, tipo: secondaria, riscontrata: true, citazione: "P. Olivelle, Ashoka. Portrait of a Philosopher King, 2023"}
+  - {id: editto13, tipo: primaria, citazione: "Ashoka, Editto maggiore su roccia XIII"}
+  - {id: separati, tipo: primaria, citazione: "Ashoka, Editti separati di Dhauli e Jaugada"}
+  - {id: kharavela, tipo: primaria, citazione: "Iscrizione di Hathigumpha del re Kharavela", nota: "Datazione e lettura di vari passi sono discusse."}
+  - {id: mahavamsa, tipo: primaria, citazione: "Mahavamsa (cronaca di Sri Lanka) e Ashokavadana", nota: "Testi religiosi composti secoli dopo i fatti."}
+  - {id: thapar, tipo: secondaria, citazione: "R. Thapar, Aśoka and the Decline of the Mauryas, 1961"}
+  - {id: olivelle, tipo: secondaria, citazione: "P. Olivelle, Ashoka. Portrait of a Philosopher King, 2023"}

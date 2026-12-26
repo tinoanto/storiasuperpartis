@@ -21,7 +21,7 @@ describe('contenuti', () => {
       { ...copia(), fonti: copia().fonti.filter((f) => f.tipo === 'secondaria') },
       { ...copia(), fatti: [{ testo: 'x', fonti: ['inesistente'] }, copia().fatti[0]] },
       { ...copia(), fatti: [{ testo: 'x', fonti: [] }, copia().fatti[0]] },
-      { ...copia(), stato: 'revisionata' },
+      { ...copia(), prospettive: copia().prospettive.map((p) => ({ ...p, motivi: undefined })) },
       { ...copia(), inizio: 0 },
     ]
     for (const c of casi) expect(schemaEvento.safeParse(c).success).toBe(false)
