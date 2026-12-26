@@ -9,6 +9,11 @@ luoghi:
 aree: [vicino-oriente-nord-africa, europa]
 temi: [guerre, religioni]
 inBreve: "Dopo tre anni di marcia i crociati conquistano Gerusalemme e uccidono gran parte degli abitanti musulmani ed ebrei. Per loro è il compimento di un pellegrinaggio armato. Nel mondo islamico diventerà, col tempo, il simbolo di un’offesa da riparare."
+antefatti:
+  - {quando: "638 circa", testo: "Gli arabi conquistano Gerusalemme, fino ad allora bizantina. Cristiani ed ebrei vi restano, come sudditi con meno diritti.", fonti: [asbridge]}
+  - {quando: "Anni 1070", testo: "Il capo turco Atsiz prende la città. Quando gli abitanti si ribellano, la riprende e ne uccide molti.", fonti: [matveev]}
+  - {quando: "1095", testo: "Papa Urbano II invita i cavalieri d’Occidente a marciare verso Gerusalemme. L’imperatore bizantino aveva chiesto soldati contro i Turchi, non una conquista.", fonti: [asbridge]}
+  - {quando: "1096", testo: "Prima ancora di partire per l’Oriente, bande di crociati massacrano le comunità ebraiche del Reno.", fonti: [asbridge]}
 fatti:
   - {testo: "La città, tolta l’anno prima ai turchi dai Fatimidi d’Egitto, cadde dopo circa cinque settimane di assedio.", fonti: [gesta, hirschler]}
   - {testo: "All’ingresso dei crociati seguì un massacro di musulmani ed ebrei. Una parte degli abitanti si salvò, fuggì o fu riscattata.", fonti: [gesta, geniza, kedar]}
@@ -18,6 +23,11 @@ potere:
   giustificazione: "Liberare il Sepolcro e purificare la città per volontà di Dio."
   riscontro: "Nessuna minaccia veniva da chi fu ucciso dopo la resa delle difese. La cronaca lo racconta come gloria: la giustificazione fu scritta dagli stessi che colpirono."
   fonti: [gesta, raimondo, geniza]
+bilancio:
+  vantaggio: "I capi crociati, che ottennero una città santa e nuovi domini, e la Chiesa latina che vi si insediò."
+  danno: "Gli abitanti musulmani ed ebrei, massacrati quando la difesa era già caduta."
+  prevale: "I crociati, per 88 anni. Saladino riprese la città nel 1187."
+  fonti: [gesta, geniza, asbridge]
 prospettive:
   - parte: Crociati
     ruolo: vincitore
@@ -98,3 +108,4 @@ fonti:
   - {id: kedar, tipo: secondaria, citazione: "B. Z. Kedar, «The Jerusalem Massacre of July 1099 in the Western Historiography of the Crusades», Crusades 3, 2004"}
   - {id: hirschler, tipo: secondaria, citazione: "K. Hirschler, «The Jerusalem Conquest of 492/1099 in the Medieval Arabic Historiography of the Crusades», Crusades 13, 2014"}
   - {id: asbridge, tipo: secondaria, citazione: "T. Asbridge, The First Crusade. A New History, 2004"}
+  - {id: matveev, tipo: secondaria, citazione: "A. Matveev, «Palestine in the Last 3rd of the XI Century: between the Fatimids and the Crusaders»", nota: "Letto solo in sintesi. Le fonti divergono sull’anno della prima conquista, 1071 o 1073."}

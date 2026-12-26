@@ -19,6 +19,11 @@ potere:
   giustificazione: "La corte si presentava come erede legittima di Persia e Grecia, e come amica della ragione."
   riscontro: "L’interesse per il sapere era vero, e serviva anche al prestigio e all’amministrazione. Lo stesso califfo al-Ma’mun, celebrato come illuminato, impose una dottrina con interrogatori e carcere."
   fonti: [gutas, nadim]
+bilancio:
+  vantaggio: "La corte, i traduttori ben pagati e, nei secoli, chiunque studi medicina, matematica o filosofia."
+  danno: "Nessun popolo fu danneggiato dalle traduzioni. Chi rifiutò la dottrina del califfo al-Ma’mun subì interrogatori e carcere."
+  prevale: "Un sapere comune, nato da molte lingue. Sulla dottrina imposta dal califfo prevalsero alla fine gli studiosi religiosi che vi si erano opposti."
+  fonti: [gutas, saliba, hanbal]
 prospettive:
   - parte: Califfi e mecenati
     ruolo: protagonista

@@ -9,6 +9,11 @@ luoghi:
 aree: [nord-america]
 temi: [guerre, colonialismo, diritti]
 inBreve: Lakota, Cheyenne e Arapaho annientano il reparto di George A. Custer. Vincono la battaglia ma perdono la guerra. Per decenni il racconto dominante è stato quello degli sconfitti sul campo, che avevano vinto tutto il resto.
+antefatti:
+  - {quando: "1864", testo: "A Sand Creek la milizia del Colorado massacra un accampamento cheyenne e arapaho che si credeva protetto. Muoiono soprattutto donne, bambini e anziani.", fonti: [ostler]}
+  - {quando: "1866-1868", testo: "I Lakota e i loro alleati fermano i forti costruiti sulle loro terre. Il governo firma il trattato di Fort Laramie.", fonti: [laramie, ostler]}
+  - {quando: "1874", testo: "L’esercito manda Custer nelle Black Hills, garantite dal trattato. La notizia dell’oro attira migliaia di cercatori.", fonti: [ostler, utley]}
+  - {quando: "1875-1876", testo: "I Lakota rifiutano di vendere. Il governo ordina a tutti di rientrare nelle agenzie entro il 31 gennaio 1876, in pieno inverno, e poi manda l’esercito.", fonti: [ostler, utley]}
 fatti:
   - {testo: "Il trattato di Fort Laramie del 1868 aveva riservato ai Sioux le Black Hills. La scoperta dell’oro portò un afflusso illegale di cercatori.", fonti: [laramie, ostler]}
   - {testo: "Il 25 giugno 1876 il 7° cavalleria attaccò un grande accampamento sul fiume Little Bighorn e fu sconfitto.", fonti: [utley, legno]}
@@ -18,6 +23,11 @@ potere:
   giustificazione: "Il governo dichiarò «ostili» i gruppi che non rientravano nelle riserve e parlò di civiltà e sicurezza dei coloni."
   riscontro: "L’ultimatum seguiva la scoperta dell’oro nelle Black Hills, garantite per trattato. Nel 1980 la Corte Suprema riconobbe che furono prese senza un giusto compenso."
   fonti: [laramie, corte, ostler]
+bilancio:
+  vantaggio: "Cercatori d’oro, ferrovie e coloni, che ebbero le Black Hills e le pianure."
+  danno: "Lakota e Cheyenne: dopo la vittoria furono inseguiti, affamati e chiusi nelle riserve. Persero la terra che un trattato riconosceva loro."
+  prevale: "Sul campo Lakota, Cheyenne e Arapaho. Nella guerra gli Stati Uniti, che quella terra non l’hanno restituita."
+  fonti: [ostler, utley, corte]
 prospettive:
   - parte: Lakota, Cheyenne del Nord e Arapaho
     ruolo: vincitore
@@ -51,7 +61,7 @@ prospettive:
       timori: "Essere distrutti da vicini più numerosi."
       convinzioni: "Con gli Stati Uniti conviene essere alleati."
     fonti: [utley, ostler]
-intreccio: "Il governo voleva una terra che aveva promesso per trattato; i Lakota e i Cheyenne non intendevano cederla. I Crow, minacciati dai Lakota da prima, videro nell’esercito l’alleato meno pericoloso."
+intreccio: "Il governo voleva una terra che un trattato riconosceva ai Lakota; i Lakota e i Cheyenne non intendevano cederla. I Crow, minacciati dai Lakota da prima, videro nell’esercito l’alleato meno pericoloso."
 vociMancanti: Le testimonianze indigene furono spesso tradotte, abbreviate o scartate perché contraddicevano la leggenda. Poco presenti le donne del campo, che pure videro e in parte combatterono.
 valutazione:
   consenso:

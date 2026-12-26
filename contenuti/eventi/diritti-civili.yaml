@@ -10,6 +10,11 @@ luoghi:
 aree: [nord-america]
 temi: [diritti]
 inBreve: "Boicottaggi, marce e cause legali smontano la segregazione razziale imposta per legge nel Sud degli Stati Uniti. Milioni di persone comuni ottengono leggi sull’uguaglianza e sul voto. Allora il movimento era molto meno popolare di quanto si ricordi oggi."
+antefatti:
+  - {quando: "1619-1865", testo: "Gli africani deportati e i loro discendenti sono schiavi. Nel 1860 sono circa quattro milioni.", fonti: [eji], evento: tratta-atlantica}
+  - {quando: "1865-1877", testo: "Dopo la guerra civile gli ex schiavi hanno cittadinanza e voto. Quando l’esercito lascia il Sud, terrore e leggi glieli tolgono.", fonti: [eji]}
+  - {quando: "1896", testo: "La Corte Suprema dichiara legittima la segregazione, con la formula «separati ma uguali».", fonti: [plessy]}
+  - {quando: "1877-1950", testo: "Oltre 4.000 neri sono linciati negli Stati del Sud, spesso in pubblico. Quasi nessuno è punito.", fonti: [eji]}
 fatti:
   - {testo: "Nel marzo 1955 la quindicenne Claudette Colvin fu arrestata a Montgomery perché non cedette il posto sull’autobus. Nove mesi dopo toccò a Rosa Parks. Il boicottaggio durò oltre un anno e finì con una sentenza della Corte Suprema.", fonti: [stanford, theoharis]}
   - {testo: "Leggi federali vietarono la segregazione nel 1964 e gli ostacoli al voto nel 1965.", fonti: [leggi]}
@@ -19,6 +24,11 @@ potere:
   giustificazione: "Si parlò di diritti degli Stati, di tradizione e di «separati ma uguali»."
   riscontro: "Le scuole e i servizi per i neri erano sistematicamente peggiori. Chi chiedeva di votare perdeva il lavoro, la casa e a volte la vita. L’FBI sorvegliò King e cercò di distruggerlo."
   fonti: [manifesto, hamer, theoharis]
+bilancio:
+  vantaggio: "I neri americani, che ottennero leggi e voto. Ne beneficiarono poi anche altre minoranze e le donne."
+  danno: "Gli stessi neri del Sud, che pagarono la protesta con licenziamenti, carcere, bombe e omicidi."
+  prevale: "Il movimento, sulle leggi. Sui divari economici e sulle carceri la partita è aperta, e parte della legge sul voto è stata indebolita nel 2013."
+  fonti: [leggi, theoharis, shelby]
 prospettive:
   - parte: Movimento per i diritti civili
     ruolo: vincitore
@@ -99,3 +109,5 @@ fonti:
   - {id: branch, tipo: secondaria, citazione: "T. Branch, Parting the Waters, 1988"}
   - {id: theoharis, tipo: secondaria, citazione: "J. Theoharis, A More Beautiful and Terrible History, 2018"}
   - {id: dudziak, tipo: secondaria, citazione: "M. L. Dudziak, Cold War Civil Rights, 2000"}
+  - {id: plessy, tipo: primaria, citazione: "Corte Suprema degli Stati Uniti, Plessy v. Ferguson, 1896"}
+  - {id: eji, tipo: secondaria, citazione: "Equal Justice Initiative, Lynching in America, terza edizione, 2017", nota: "Conta 4.084 linciaggi in dodici Stati del Sud."}

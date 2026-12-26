@@ -63,6 +63,15 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
         </dl>
       </section>
 
+      <section className="potere bilancio">
+        <h2>Chi ci guadagnò, chi patì di più, chi prevalse</h2>
+        <dl>
+          <div><dt>Chi ne trasse vantaggio</dt><dd>{e.bilancio.vantaggio}</dd></div>
+          <div><dt>Chi subì i danni peggiori</dt><dd>{e.bilancio.danno}</dd></div>
+          <div><dt>Chi prevalse</dt><dd>{e.bilancio.prevale} <Note ids={e.bilancio.fonti} /></dd></div>
+        </dl>
+      </section>
+
       <section className="prospettive">
         <h2>Le ragioni di ogni parte</h2>
         <p className="avviso">Sintesi delle fonti, non citazioni. Le colonne hanno la stessa larghezza, le responsabilità no.</p>

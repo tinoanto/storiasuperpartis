@@ -11,16 +11,27 @@ luoghi:
 aree: [europa]
 temi: [diritti, guerre]
 inBreve: La Germania nazista e i suoi collaboratori assassinano circa sei milioni di ebrei europei. Qui le prospettive non hanno lo stesso valore di verità. La versione dei responsabili è riportata come propaganda e come prova, non come una ragione tra le altre.
+antefatti:
+  - {quando: "Dal Medioevo", testo: "Accuse false, massacri, ghetti ed espulsioni in molti Paesi cristiani d’Europa.", fonti: [hilberg], evento: peste-nera}
+  - {quando: "1933-1935", testo: "Hitler va al potere. Gli ebrei tedeschi, meno dell’uno per cento degli abitanti, sono esclusi dagli impieghi e poi dalla cittadinanza.", fonti: [hilberg]}
+  - {quando: "1938", testo: "Nella notte del 9 novembre sinagoghe e negozi sono distrutti in tutta la Germania. Nello stesso anno, alla conferenza di Évian, quasi nessuno Stato accetta più profughi ebrei. L’Italia approva le leggi razziali.", fonti: [hilberg, picciotto]}
+  - {quando: "1939-1941", testo: "Il regime uccide decine di migliaia di persone con disabilità. Il gas e parte del personale saranno poi usati nei campi di sterminio.", fonti: [friedlander, ushmm]}
 fatti:
   - {testo: "Dal giugno 1941, con l’invasione dell’URSS, unità tedesche e collaboratori locali fucilarono in massa la popolazione ebraica.", fonti: [hilberg, browning]}
   - {testo: "Il 20 gennaio 1942 la conferenza di Wannsee coordinò tra i ministeri la «soluzione finale», già in corso.", fonti: [wannsee]}
   - {testo: "Circa sei milioni di ebrei furono uccisi con fucilazioni, camere a gas, fame, malattie e lavoro forzato.", fonti: [hilberg, friedlander]}
   - {testo: "Dall’Italia furono deportate migliaia di ebrei. Agli arresti parteciparono anche autorità e polizia della Repubblica Sociale Italiana.", fonti: [picciotto]}
+  - {testo: "Il regime uccise anche circa 3,3 milioni di prigionieri di guerra sovietici, circa 1,8 milioni di civili polacchi non ebrei e almeno 250.000 rom e sinti, forse fino a 500.000.", fonti: [ushmm]}
 potere:
   rapporto: "Uno Stato con esercito, polizia, leggi e industria contro civili di ogni età, privati prima dei diritti, poi dei beni, infine della vita."
   giustificazione: "Il regime si disse costretto a difendersi da una congiura ebraica mondiale."
   riscontro: "La congiura non esisteva. La finta autodifesa servì a uccidere anche neonati e anziani, lontano da ogni fronte. Le vittime si opposero come poterono, anche con le armi e con gli archivi."
   fonti: [himmler, friedlander, ringelblum]
+bilancio:
+  vantaggio: "Il regime nazista e quanti, in Germania e nei Paesi occupati, ebbero case, aziende, posti di lavoro e manodopera forzata."
+  danno: "Gli ebrei d’Europa, circa sei milioni di uccisi, due su tre. Furono sterminati anche rom e sinti, persone con disabilità e milioni di prigionieri sovietici e civili polacchi."
+  prevale: "La Germania nazista fu sconfitta nel 1945 da Alleati che non combattevano per salvare gli ebrei. In gran parte dell’Europa orientale lo sterminio aveva ormai cancellato le comunità ebraiche."
+  fonti: [hilberg, friedlander, ushmm]
 prospettive:
   - parte: Ebrei perseguitati
     ruolo: vittima
@@ -93,3 +104,4 @@ fonti:
   - {id: browning, tipo: secondaria, citazione: "C. R. Browning, Uomini comuni, ed. or. 1992"}
   - {id: kassow, tipo: secondaria, citazione: "S. D. Kassow, Who Will Write Our History?, 2007"}
   - {id: picciotto, tipo: secondaria, citazione: "L. Picciotto, Il libro della memoria. Gli ebrei deportati dall’Italia (1943-1945), 1991, nuova ed. 2002"}
+  - {id: ushmm, tipo: secondaria, citazione: "United States Holocaust Memorial Museum, Documenting Numbers of Victims of the Holocaust and Nazi Persecution", nota: "Voce aggiornata periodicamente."}

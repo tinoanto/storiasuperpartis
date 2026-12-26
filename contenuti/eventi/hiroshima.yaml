@@ -10,6 +10,10 @@ luoghi:
 aree: [asia-orientale]
 temi: [guerre, scienza]
 inBreve: "Gli Stati Uniti sganciano due bombe atomiche su due città giapponesi. Negli stessi giorni l’Unione Sovietica entra in guerra e il Giappone si arrende. Per alcuni salvarono vite, per altri furono un crimine evitabile."
+antefatti:
+  - {quando: "1910-1941", testo: "Il Giappone annette la Corea, occupa la Manciuria e nel 1937 invade la Cina. A Nanchino i suoi soldati massacrano civili e prigionieri: da decine di migliaia a oltre 200.000, secondo le stime.", fonti: [frank, hasegawa]}
+  - {quando: "Dal dicembre 1941", testo: "Attacca Pearl Harbor e le colonie europee in Asia. La conquista, chiamata liberazione, costa milioni di vite asiatiche.", fonti: [frank]}
+  - {quando: "Marzo 1945", testo: "Bombe incendiarie americane uccidono in una notte circa 100.000 persone a Tokyo. Seguono decine di altre città. Colpire i civili è già diventato un metodo.", fonti: [frank, alperovitz]}
 fatti:
   - {testo: "Le due bombe uccisero entro la fine del 1945 tra circa 110.000 e 210.000 persone, in grande maggioranza civili. Molti altri si ammalarono negli anni seguenti.", fonti: [comitato, hersey]}
   - {testo: "L’8 agosto l’Unione Sovietica dichiarò guerra al Giappone e il giorno dopo invase la Manciuria.", fonti: [hasegawa]}
@@ -19,6 +23,11 @@ potere:
   giustificazione: "Washington parlò di basi militari colpite e di vite risparmiate. Tokyo aveva chiamato liberazione dell’Asia la propria conquista."
   riscontro: "Morirono soprattutto civili, e tra loro molti coreani già vittime del dominio giapponese. Le atrocità giapponesi sono certe, ma non erano colpa di quegli abitanti."
   fonti: [hersey, comitato, frank]
+bilancio:
+  vantaggio: "Gli Stati Uniti, che chiusero la guerra ed ebbero per qualche anno il monopolio dell’arma. Anche i popoli occupati dal Giappone, liberati dalla resa, qualunque ne fosse la causa."
+  danno: "Gli abitanti delle due città, in grande maggioranza civili, tra cui molti coreani portati lì dal dominio giapponese."
+  prevale: "Gli Stati Uniti, che da vincitori non risposero mai di quelle bombe."
+  fonti: [comitato, hasegawa, coreani]
 prospettive:
   - parte: Abitanti delle due città
     ruolo: vittima

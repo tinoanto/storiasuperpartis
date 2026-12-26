@@ -20,6 +20,11 @@ potere:
   giustificazione: "Salvare milioni di vite, anche contro la volontà di chi non capiva."
   riscontro: "Le vite salvate sono reali e immense. Ma le resistenze non erano solo ignoranza: nascevano da esperienze con autorità coloniali e di polizia. In Asia meridionale, tra il 1973 e il 1975, medici inviati dall’OMS fecero pressione sui funzionari locali e in alcuni casi si vaccinò con la forza."
   fonti: [greenough, bhattacharya]
+bilancio:
+  vantaggio: "Tutta l’umanità, e più di tutti i Paesi poveri, dove la malattia era rimasta. Anche gli Stati ricchi, che poterono smettere di vaccinare."
+  danno: "Le centinaia di milioni di persone uccise dal vaiolo. Tra i danni della campagna, chi fu vaccinato con la forza o usato come cavia."
+  prevale: "La cooperazione tra Paesi nemici. È uno dei rari eventi in cui il risultato è di tutti."
+  fonti: [fenner, greenough, jenner]
 prospettive:
   - parte: Jenner e i vaccinatori
     ruolo: protagonista

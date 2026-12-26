@@ -11,6 +11,10 @@ luoghi:
 aree: [vicino-oriente-nord-africa]
 temi: [diritti, guerre, migrazioni]
 inBreve: "Durante la prima guerra mondiale il governo ottomano deporta e fa uccidere gran parte dei suoi cittadini armeni. La maggioranza degli storici parla di genocidio. Lo Stato turco riconosce molte morti ma rifiuta il termine."
+antefatti:
+  - {quando: "1894-1896", testo: "Massacri di armeni sotto il sultano Abdülhamid II. Le stime vanno in genere da 100.000 a 300.000 morti.", fonti: [suny, kevorkian]}
+  - {quando: "1909", testo: "Ad Adana sono uccisi circa 20.000 armeni, secondo le stime più citate.", fonti: [kevorkian]}
+  - {quando: "1912-1913", testo: "Nelle guerre balcaniche l’Impero perde quasi tutte le terre europee. Centinaia di migliaia di musulmani fuggono o sono cacciati. Nel gennaio 1913 l’ala più dura dei Giovani Turchi prende il potere.", fonti: [suny, akcam]}
 fatti:
   - {testo: "Il 24 aprile 1915 furono arrestati a Costantinopoli centinaia di intellettuali e notabili armeni. A fine maggio una legge provvisoria autorizzò le deportazioni.", fonti: [legge, kevorkian]}
   - {testo: "Uomini uccisi, colonne di donne, vecchi e bambini spinte verso il deserto siriano, conversioni forzate e rapimenti. Le vittime stimate vanno da 600.000 a 1,5 milioni.", fonti: [morgenthau, kevorkian, suny]}
@@ -20,6 +24,11 @@ potere:
   giustificazione: "Il governo parlò di rivolta, tradimento a favore dei russi e necessità militare."
   riscontro: "Rivolte locali ci furono, ma furono deportati anche donne, vecchi e bambini di regioni lontane dal fronte. Un pericolo reale in alcuni luoghi divenne il pretesto per eliminare una popolazione."
   fonti: [akcam, kevorkian, suny]
+bilancio:
+  vantaggio: "Il governo dei Giovani Turchi, funzionari e vicini che presero case, terre e aziende, e il nuovo Stato, nato senza una grande minoranza cristiana."
+  danno: "Gli armeni ottomani, tra 600.000 e 1,5 milioni di morti. Furono distrutte anche le comunità assire e molte di quelle greche."
+  prevale: "I responsabili: gli armeni sparirono da quasi tutta l’Anatolia. Pochi furono puniti, e la negazione è ancora politica di Stato."
+  fonti: [kevorkian, akcam, suny]
 prospettive:
   - parte: Armeni ottomani
     ruolo: vittima

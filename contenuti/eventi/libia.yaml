@@ -10,6 +10,10 @@ luoghi:
 aree: [vicino-oriente-nord-africa, europa]
 temi: [colonialismo, guerre, diritti]
 inBreve: "Per piegare la resistenza guidata da Omar al-Mukhtar, l’Italia fascista deporta circa 100.000 persone della Cirenaica in campi di concentramento. Decine di migliaia muoiono. In Italia se n’è parlato pochissimo per decenni."
+antefatti:
+  - {quando: "1911", testo: "L’Italia attacca l’Impero ottomano per prendersi la Libia. A Sciara Sciat arabi e ottomani uccidono centinaia di soldati italiani, anche prigionieri. Seguono fucilazioni di massa di civili e deportazioni in isole come Ustica e le Tremiti.", fonti: [delboca, labanca]}
+  - {quando: "1912-1922", testo: "La resistenza riduce gli italiani alla costa. Roma firma accordi con la Senussia e riconosce una certa autonomia.", fonti: [evans, delboca]}
+  - {quando: "Dal 1922-1923", testo: "Il fascismo denuncia gli accordi e ricomincia la conquista.", fonti: [rochat, delboca]}
 fatti:
   - {testo: "Dal 1930 quasi tutta la popolazione seminomade del Gebel fu costretta a marciare verso campi recintati sulla costa e nel deserto.", fonti: [badoglio, rochat]}
   - {testo: "Le stime dei morti nei campi e nella repressione vanno in genere da 40.000 a 70.000, per fame, malattie, marce ed esecuzioni. Fu ucciso anche gran parte del bestiame.", fonti: [rochat, delboca, ahmida]}
@@ -19,6 +23,11 @@ potere:
   giustificazione: "Il regime parlò di pacificazione, di ribelli e del ritorno di Roma in Africa."
   riscontro: "I ribelli combattevano nella propria terra. Badoglio scrisse che la via andava seguita anche se avesse dovuto perire tutta la popolazione della Cirenaica. La terra liberata fu destinata a coloni italiani."
   fonti: [badoglio, rochat, labanca]
+bilancio:
+  vantaggio: "Il regime fascista, che ebbe la sua vittoria, e i coloni italiani a cui andarono le terre migliori."
+  danno: "I seminomadi della Cirenaica: decine di migliaia di morti nei campi e il bestiame, la loro ricchezza, quasi annientato."
+  prevale: "L’Italia, con la forza, per poco più di dieci anni. Nessun responsabile italiano fu processato per questi crimini."
+  fonti: [rochat, delboca, labanca]
 prospettive:
   - parte: Popolazioni della Cirenaica
     ruolo: vittima

@@ -19,6 +19,11 @@ potere:
   giustificazione: "I capi meccani difesero le usanze dei padri. Le fonti islamiche spiegano la guerra con la persecuzione subita, e la punizione delle tribù ebraiche con la rottura dei patti."
   riscontro: "L’ostilità contro i primi credenti è plausibile e centrale nel racconto. Le fonti islamiche raccontano che gli uomini dei Banu Qurayza furono uccisi e donne e bambini ridotti in schiavitù. Abbiamo solo questa versione, scritta oltre un secolo dopo."
   fonti: [ibnishaq, donner, watt]
+bilancio:
+  vantaggio: "I credenti, che da perseguitati divennero la guida dell’Arabia, e i clan alleati di Medina."
+  danno: "Le tribù ebraiche di Medina. Secondo le fonti islamiche alcune furono espulse e una distrutta: uomini uccisi, donne e bambini ridotti in schiavitù."
+  prevale: "Maometto e la sua comunità. I successori conquistarono poi con le armi Siria, Egitto e Persia: anche quella fu conquista, e la fede dei vincitori non la rende un diritto."
+  fonti: [ibnishaq, watt, hoyland]
 prospettive:
   - parte: Maometto e i primi credenti
     ruolo: vincitore

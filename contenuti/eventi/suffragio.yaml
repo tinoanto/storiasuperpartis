@@ -10,6 +10,9 @@ luoghi:
 aree: [oceania]
 temi: [diritti]
 inBreve: "La Nuova Zelanda è il primo Paese autonomo in cui tutte le donne adulte, europee e maori, votano alle elezioni nazionali. Ci arriva dopo anni di petizioni e per pochissimi voti. Nel resto del mondo ci vorrà quasi un secolo."
+antefatti:
+  - {quando: "1840", testo: "Con il trattato di Waitangi la Corona promette ai capi maori il possesso delle loro terre. I testi inglese e maori non dicono la stessa cosa.", fonti: [teara]}
+  - {quando: "Anni 1860-1890", testo: "Guerre, confische e tribunali fondiari tolgono ai maori gran parte del Paese. È lo Stato nato da qui che concederà il voto.", fonti: [teara]}
 fatti:
   - {testo: "La petizione del 1893 raccolse quasi 32.000 firme, circa una donna adulta su quattro.", fonti: [petizione, nzhistory]}
   - {testo: "Il Consiglio legislativo approvò la legge con 20 voti contro 18. Il governatore la firmò il 19 settembre.", fonti: [legge, grimshaw]}
@@ -19,6 +22,11 @@ potere:
   giustificazione: "Si disse che la politica avrebbe rovinato la famiglia, che le donne erano già rappresentate dai mariti e che la natura le destinava alla casa."
   riscontro: "Alle prime elezioni votò la gran parte delle donne iscritte e nessuna famiglia crollò. Dietro gli argomenti morali c’erano anche interessi, come quello dei venditori di alcol, che temevano il proibizionismo."
   fonti: [grimshaw, nzhistory]
+bilancio:
+  vantaggio: "Le donne neozelandesi e, con il loro esempio, i movimenti di altri Paesi."
+  danno: "Nessuno fu danneggiato dal voto. Il torto era quello di prima: donne senza voce, e tra loro le maori private anche della terra."
+  prevale: "Le suffragiste, per due voti. La parità in Parlamento arrivò molto più tardi."
+  fonti: [nzhistory, grimshaw, rei]
 prospettive:
   - parte: Suffragiste
     ruolo: vincitore
@@ -96,3 +104,4 @@ fonti:
   - {id: rei, tipo: secondaria, citazione: "T. Rei, Māori Women and the Vote, 1993"}
   - {id: nzhistory, tipo: secondaria, citazione: "NZHistory, Women and the Vote, ministero della Cultura della Nuova Zelanda"}
   - {id: adams, tipo: secondaria, citazione: "J. Adams, Women and the Vote. A World History, 2014"}
+  - {id: teara, tipo: secondaria, citazione: "R. Boast, «Te tango whenua. Māori land alienation», Te Ara, enciclopedia della Nuova Zelanda"}

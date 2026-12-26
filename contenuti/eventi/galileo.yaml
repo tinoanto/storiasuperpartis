@@ -19,6 +19,11 @@ potere:
   giustificazione: "Difendere la Scrittura e i fedeli da un’affermazione non provata, e punire la violazione di un ordine."
   riscontro: "È vero che mancava una prova definitiva. Ma il tribunale non chiese di moderare i toni: proibì un’idea sul mondo naturale. Il libro restò all’Indice fino all’Ottocento, quando le prove c’erano da tempo."
   fonti: [sentenza, finocchiaro, graney]
+bilancio:
+  vantaggio: "Sul momento l’Inquisizione e il papa, che riaffermarono la propria autorità."
+  danno: "Galileo, umiliato e confinato, e chi dopo di lui preferì tacere."
+  prevale: "Il tribunale nel 1633, Galileo in seguito: la Terra si muove, e la Chiesa lo ha riconosciuto."
+  fonti: [sentenza, finocchiaro, papa]
 prospettive:
   - parte: Galileo
     ruolo: sconfitto

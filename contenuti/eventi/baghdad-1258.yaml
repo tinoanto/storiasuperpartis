@@ -9,6 +9,9 @@ luoghi:
 aree: [vicino-oriente-nord-africa, asia-centrale]
 temi: [guerre, religioni]
 inBreve: "L’esercito mongolo di Hülegü assedia Baghdad, uccide il califfo e fa strage degli abitanti. Finisce un’istituzione vecchia di cinque secoli. Il numero dei morti e la distruzione delle biblioteche sono tra i racconti più ripetuti e meno sicuri."
+antefatti:
+  - {quando: "1219-1221", testo: "Gengis Khan invade la Persia orientale e l’Asia centrale. Città come Merv e Nishapur sono devastate.", fonti: [jackson]}
+  - {quando: "1253-1256", testo: "Il Gran Khan Möngke manda il fratello Hülegü a sottomettere l’Asia occidentale. Cadono le fortezze degli ismailiti.", fonti: [rashid, jackson]}
 fatti:
   - {testo: "Dopo il rifiuto di sottomettersi la città fu assediata e si arrese in circa due settimane. Seguirono giorni di saccheggio e uccisioni.", fonti: [rashid, tusi]}
   - {testo: "Il califfo al-Musta‘sim fu messo a morte; secondo il racconto più accettato fu avvolto in un tappeto, per non versarne il sangue a terra.", fonti: [jackson]}
@@ -18,6 +21,11 @@ potere:
   giustificazione: "I Mongoli sostenevano di avere dal Cielo il mandato di governare il mondo. Chi rifiutava la resa era un ribelle."
   riscontro: "La strage fu anche un messaggio alle altre città: il terrore faceva risparmiare assedi. Gli abitanti pagarono la scelta di un sovrano che non avevano eletto e l’ambizione di uno che non li conosceva."
   fonti: [lettera, rashid, jackson]
+bilancio:
+  vantaggio: "Hülegü e i suoi discendenti, che governarono Iran e Iraq, e gli alleati che ebbero parte del bottino o la salvezza."
+  danno: "Gli abitanti di Baghdad, uccisi, saccheggiati o resi schiavi."
+  prevale: "I Mongoli con le armi. Entro la fine del secolo, però, i loro re adottarono la religione dei vinti."
+  fonti: [rashid, lettera, jackson]
 prospettive:
   - parte: Mongoli di Hülegü
     ruolo: vincitore

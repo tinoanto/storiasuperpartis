@@ -19,6 +19,11 @@ potere:
   giustificazione: "Chi censurava parlava di difesa della fede, dell’ordine e della verità."
   riscontro: "Il controllo proteggeva anche il potere di chi lo esercitava. Ma la stampa non fu di per sé liberatrice: diffuse sapere e propaganda, a seconda di chi la usava."
   fonti: [johns, eisenstein]
+bilancio:
+  vantaggio: "Stampatori, studiosi, Chiese e Stati, che ebbero un mezzo potente per diffondere testi, leggi e propaganda."
+  danno: "Chi fu censurato o perseguitato per ciò che stampava o leggeva. Per un tempo lungo restò escluso chi non sapeva leggere, cioè la maggioranza."
+  prevale: "Il libro stampato. Nessun potere riuscì a controllarlo del tutto, e nessuno smise di provarci."
+  fonti: [eisenstein, johns]
 prospettive:
   - parte: Artigiani e istituzioni di Cina e Corea
     ruolo: protagonista

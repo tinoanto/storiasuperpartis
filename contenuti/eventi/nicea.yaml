@@ -9,6 +9,9 @@ luoghi:
 aree: [vicino-oriente-nord-africa, europa]
 temi: [religioni]
 inBreve: "L’imperatore Costantino riunisce i vescovi per risolvere una disputa su chi sia Cristo rispetto a Dio. Il concilio condanna Ario e scrive un credo ancora recitato. La Chiesa, perseguitata pochi anni prima, impara a decidere con lo Stato accanto."
+antefatti:
+  - {quando: "303-311", testo: "L’impero perseguita i cristiani: chiese distrutte, libri bruciati, esecuzioni.", fonti: [eusebio, drake]}
+  - {quando: "313", testo: "Costantino e Licinio concedono libertà di culto a tutti. In pochi anni la Chiesa passa da vittima a protetta.", fonti: [drake]}
 fatti:
   - {testo: "Parteciparono probabilmente tra 200 e 300 vescovi, quasi tutti dell’Oriente. Il numero tradizionale di 318 è simbolico.", fonti: [eusebio, hanson]}
   - {testo: "Il credo dichiarò il Figlio «della stessa sostanza» del Padre. Ario e due vescovi che rifiutarono di firmare furono esiliati.", fonti: [credo, hanson]}
@@ -18,6 +21,11 @@ potere:
   giustificazione: "Unità della Chiesa e pace dell’impero, volute da Dio."
   riscontro: "L’unità non arrivò: la disputa durò altri cinquant’anni e l’esilio colpì a turno entrambe le parti. Lo strumento usato contro Ario fu presto usato contro Atanasio, suo avversario."
   fonti: [ayres, drake]
+bilancio:
+  vantaggio: "I vescovi della maggioranza e l’imperatore, che legò a sé una Chiesa in crescita."
+  danno: "Ario e i vescovi esiliati, e nei decenni seguenti chi, da una parte o dall’altra, perdeva il favore dell’imperatore."
+  prevale: "La dottrina di Nicea, ma solo verso il 381. Prevalse anche l’idea che lo Stato possa punire chi dissente nella fede."
+  fonti: [hanson, ayres, drake]
 prospettive:
   - parte: Alessandro, Atanasio e la maggioranza
     ruolo: vincitore

@@ -9,6 +9,10 @@ luoghi:
 aree: [africa-subsahariana]
 temi: [diritti, guerre]
 inBreve: "In circa cento giorni il governo ad interim, l’esercito, le milizie e molti civili uccidono la maggior parte dei tutsi del Ruanda e gli hutu che si oppongono. Le potenze straniere non intervengono. Il genocidio finisce con la vittoria militare del Fronte patriottico ruandese."
+antefatti:
+  - {quando: "Dal 1890 al 1962", testo: "Tedeschi e poi belgi governano attraverso l’élite tutsi e descrivono hutu e tutsi come razze. Negli anni Trenta il Belgio scrive l’appartenenza sulle carte d’identità.", fonti: [mamdani, desforges]}
+  - {quando: "1959-1964", testo: "La rivolta hutu, appoggiata dai belgi, rovescia la monarchia. Migliaia di tutsi sono uccisi, centinaia di migliaia fuggono nei Paesi vicini e non possono tornare.", fonti: [mamdani, desforges]}
+  - {quando: "1990-1993", testo: "I figli degli esuli, nel Fronte patriottico, invadono il nord. Un milione di sfollati, massacri di tutsi, stragi compiute anche dal Fronte. Gli accordi di Arusha prevedono di dividere il potere.", fonti: [desforges, straus]}
 fatti:
   - {testo: "Il 6 aprile 1994 fu abbattuto l’aereo del presidente Habyarimana. Nelle ore successive iniziarono uccisioni organizzate di oppositori hutu e di tutsi.", fonti: [desforges]}
   - {testo: "Furono uccisi tra circa 500.000 e 800.000 tutsi, secondo le stime più citate dagli studiosi. Il governo ruandese parla di oltre un milione di vittime.", fonti: [desforges, verpoorten]}
@@ -18,6 +22,11 @@ potere:
   giustificazione: "Gli estremisti parlarono di autodifesa contro un nemico interno."
   riscontro: "Uccisero neonati, malati e persone rifugiate nelle chiese. L’avanzata del Fronte patriottico era reale, il complotto di tutti i tutsi no."
   fonti: [desforges, kangura, straus]
+bilancio:
+  vantaggio: "Per cento giorni gli estremisti e chi si prese case, terre e bestiame degli uccisi. Alla fine il Fronte patriottico, al potere da allora."
+  danno: "I tutsi, tra 500.000 e 800.000 uccisi, e gli hutu che si opposero. Dopo, anche civili hutu e congolesi, vittime di altre guerre."
+  prevale: "Il Fronte patriottico, che fermò il genocidio mentre il mondo guardava."
+  fonti: [desforges, verpoorten, mamdani]
 prospettive:
   - parte: Tutsi
     ruolo: vittima

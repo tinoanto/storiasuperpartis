@@ -10,6 +10,10 @@ luoghi:
 aree: [africa-subsahariana]
 temi: [diritti, colonialismo]
 inBreve: "Una minoranza bianca governa per legge sulla maggioranza della popolazione, separata per razza in ogni aspetto della vita. Resistenza interna e isolamento internazionale portano nel 1994 alle prime elezioni per tutti."
+antefatti:
+  - {quando: "Dal 1652", testo: "Coloni olandesi, poi britannici, prendono la terra ai khoisan, agli xhosa, agli zulu e ad altri popoli. Fino agli anni Trenta dell’Ottocento usano anche schiavi.", fonti: [giliomee, dubow]}
+  - {quando: "1899-1902", testo: "La Gran Bretagna conquista le repubbliche boere. Nei suoi campi muoiono circa 28.000 boeri, soprattutto bambini, e almeno 14.000 africani neri, dimenticati per decenni.", fonti: [giliomee, sahistory]}
+  - {quando: "1913", testo: "Una legge riserva ai neri, grande maggioranza, meno di un decimo del Paese e vieta loro di comprare terra altrove.", fonti: [landact]}
 fatti:
   - {testo: "Dal 1948 le leggi classificarono ogni persona per razza e stabilirono dove potesse vivere, studiare, lavorare e chi potesse sposare.", fonti: [dubow]}
   - {testo: "Tra il 1960 e il 1983 circa 3,5 milioni di persone furono trasferite con la forza.", fonti: [surplus]}
@@ -19,6 +23,11 @@ potere:
   giustificazione: "Il governo lo chiamò sviluppo separato, buon vicinato tra popoli diversi, e difesa dal comunismo."
   riscontro: "I popoli «separati» non scelsero nulla: le aree loro assegnate erano piccole e povere, mentre l’economia dipendeva dal loro lavoro. L’Assemblea dell’ONU definì l’apartheid crimine contro l’umanità."
   fonti: [verwoerd, surplus, convenzione]
+bilancio:
+  vantaggio: "La minoranza bianca, che ebbe terra, istruzione e lavori migliori, e le imprese minerarie, anche straniere, con manodopera a basso costo."
+  danno: "La maggioranza nera, e con essa i meticci e gli indiani: milioni di trasferiti a forza, uccisi, incarcerati, privati di scuola e diritti."
+  prevale: "Per oltre quarant’anni il governo bianco, poi la lotta della maggioranza. Il voto è di tutti, terra e ricchezza ancora di pochi."
+  fonti: [surplus, dubow, trc]
 prospettive:
   - parte: Maggioranza nera, meticcia e indiana
     ruolo: vittima
@@ -96,3 +105,5 @@ fonti:
   - {id: surplus, tipo: secondaria, citazione: "L. Platzky, C. Walker, The Surplus People, 1985"}
   - {id: dubow, tipo: secondaria, citazione: "S. Dubow, Apartheid 1948-1994, 2014"}
   - {id: giliomee, tipo: secondaria, citazione: "H. Giliomee, The Afrikaners, 2003"}
+  - {id: landact, tipo: primaria, citazione: "Unione Sudafricana, Natives Land Act, 1913"}
+  - {id: sahistory, tipo: secondaria, citazione: "South African History Online, Black Concentration Camps during the Anglo-Boer War 2", nota: "Il minimo ufficiale è 14.154 morti; altri studi ne stimano almeno 20.000."}

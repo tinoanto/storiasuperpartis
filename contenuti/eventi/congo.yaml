@@ -10,6 +10,10 @@ luoghi:
 aree: [africa-subsahariana, europa]
 temi: [colonialismo, economia, diritti]
 inBreve: "Il re dei Belgi possiede a titolo personale un territorio immenso e lo sfrutta per avorio e gomma. Lavoro forzato, ostaggi, uccisioni, fame e malattie devastano la popolazione. Una campagna internazionale lo costringe a cederlo al Belgio."
+antefatti:
+  - {quando: "Fino all’Ottocento", testo: "La tratta atlantica, poi quella verso l’oceano Indiano, svuotano intere regioni.", fonti: [hochschild, vansina], evento: tratta-atlantica}
+  - {quando: "1876-1884", testo: "Leopoldo si presenta come filantropo. Per suo conto Stanley fa firmare a centinaia di capi trattati che cedono terra e lavoro, in lingue che non conoscono.", fonti: [hochschild]}
+  - {quando: "1884-1885", testo: "A Berlino le potenze regolano la spartizione dell’Africa. Nessun africano è invitato.", fonti: [berlino, hochschild]}
 fatti:
   - {testo: "Dal 1885 le potenze riconobbero Leopoldo II sovrano dello Stato Libero del Congo, che si presentava come impresa umanitaria e contro la tratta.", fonti: [berlino, hochschild]}
   - {testo: "I villaggi dovevano consegnare quote di gomma. Chi non bastava subiva frustate, presa di ostaggi, incendi e uccisioni; sono documentate mani mozzate.", fonti: [casement, commissione]}
@@ -19,6 +23,11 @@ potere:
   giustificazione: "Civilizzare, abolire la tratta, insegnare il lavoro."
   riscontro: "Le testimonianze e la stessa commissione del re descrivono un’estorsione organizzata. Gli ideali umanitari servirono a ottenere il territorio, la forza a renderlo redditizio."
   fonti: [commissione, deposizioni, hochschild]
+bilancio:
+  vantaggio: "Leopoldo II, le società concessionarie e gli azionisti. Anche l’industria mondiale della gomma e il Belgio, che ereditò la colonia."
+  danno: "Le popolazioni del Congo: morti in numero incerto ma enorme, villaggi distrutti, persone mutilate."
+  prevale: "Il re per vent’anni. Poi la campagna di denuncia gli tolse il Congo, ma non lo restituì ai congolesi: passò al Belgio fino al 1960."
+  fonti: [hochschild, casement, vansina]
 prospettive:
   - parte: Popolazioni del Congo
     ruolo: vittima

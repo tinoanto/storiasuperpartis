@@ -23,6 +23,7 @@ Le regole sono in `src/lib/schema.ts`; se una scheda non le rispetta, test e bui
 - almeno due prospettive, ciascuna con ruolo, fonti e motivi (obiettivi, timori, convinzioni);
 - `antefatti` (facoltativo): che cosa viene prima, quando l’evento nasce da una storia lunga;
 - `potere`: chi era più forte, quale giustificazione diede e che cosa mostrano le prove;
+- `bilancio`: chi trasse vantaggio dall’evento, chi subì i danni peggiori e chi prevalse;
 - `voce`: `diretta` se la parte ha lasciato testimonianze proprie, `altrui` se la conosciamo solo tramite altri;
 - `lente` (facoltativo): perché le sue fonti raccontano l'evento in quel modo;
 - `aggiornataAl` (solo eventi in corso): data dell'ultimo aggiornamento;

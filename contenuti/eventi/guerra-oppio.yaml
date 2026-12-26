@@ -9,7 +9,11 @@ luoghi:
   - {nome: Nanchino, lat: 32.06, lon: 118.78}
 aree: [asia-orientale]
 temi: [guerre, economia, colonialismo]
-inBreve: La Cina sequestra e distrugge l’oppio dei mercanti stranieri. La Gran Bretagna risponde con la guerra e impone un trattato che apre porti e cede Hong Kong. Per Londra era una questione di onore e commercio, per la Cina un’aggressione in difesa della droga.
+inBreve: Mercanti britannici vendono in Cina oppio vietato dalla legge. Quando la Cina lo sequestra e lo distrugge, la Gran Bretagna la attacca e impone un trattato che apre porti e cede Hong Kong. Per Londra era una questione di onore e commercio, per la Cina un’aggressione in difesa della droga.
+antefatti:
+  - {quando: "1729-1800", testo: "La Cina vieta prima di vendere oppio da fumare, poi di importarlo. I mercanti continuano di contrabbando.", fonti: [lovell, platt]}
+  - {quando: "Dal 1757", testo: "La Compagnia delle Indie conquista il Bengala e fa dell’oppio un proprio monopolio.", fonti: [bauer, lovell]}
+  - {quando: "Primo Ottocento", testo: "I britannici comprano molto tè, e l’argento va in Cina. Con l’oppio il flusso si rovescia: è l’argento cinese a uscire.", fonti: [lovell, platt]}
 fatti:
   - {testo: "Nel 1839 il commissario Lin Zexu fece distruggere a Humen circa 20.000 casse di oppio, oltre mille tonnellate.", fonti: [lin, lovell]}
   - {testo: "L’oppio, vietato in Cina, era prodotto in gran parte nell’India controllata dalla Compagnia delle Indie orientali e venduto da mercanti privati.", fonti: [platt, bauer]}
@@ -19,6 +23,11 @@ potere:
   giustificazione: "Londra parlò di sudditi minacciati, beni distrutti e libertà di commercio."
   riscontro: "I beni distrutti erano oppio, vietato dalla legge cinese. Il trattato impose porti, denaro e territorio con la forza: molto più della protezione dei sudditi."
   fonti: [hansard, nanchino, lovell]
+bilancio:
+  vantaggio: "Mercanti d’oppio, governo britannico e Compagnia delle Indie, che dall’oppio traeva entrate. Dopo di loro le altre potenze, con trattati simili."
+  danno: "La popolazione delle coste cinesi, uccisa e saccheggiata, e chi si ammalò di oppio. In India, i contadini obbligati a coltivarlo a prezzi bassi."
+  prevale: "La Gran Bretagna, con le armi. Tenne Hong Kong fino al 1997, e l’oppio continuò ad arrivare."
+  fonti: [nanchino, lovell, bauer]
 prospettive:
   - parte: Governo e mercanti britannici
     ruolo: vincitore
@@ -73,7 +82,7 @@ conseguenze:
 lettura:
   testo:
     - "Londra diceva il vero quando parlava di mercanti minacciati e di relazioni diseguali; la corte Qing diceva il vero quando denunciava un traffico illegale e dannoso. Ognuna taceva la parte scomoda: gli inglesi quanto rendesse l’oppio, la corte quanto fosse debole e male informata."
-    - "Le ragioni non pesano però allo stesso modo: uno Stato fece guerra per ottenere risarcimenti e porti, anche a vantaggio di quel traffico, e già in Parlamento molti lo criticarono. Tra i due, la popolazione della costa subì una contesa che altri avevano deciso."
+    - "Le ragioni non pesano però allo stesso modo. La Cina applicava le proprie leggi sul proprio territorio; la Gran Bretagna la aggredì per farsi pagare la droga distrutta e aprirsi i porti. Già allora, in Parlamento, molti lo dissero. Tra i due, la popolazione della costa subì una contesa che altri avevano deciso."
   fonti: [lin, hansard, lovell, platt]
 collegati:
   - {id: adua, nota: "Trattati diseguali e contese sul loro significato."}

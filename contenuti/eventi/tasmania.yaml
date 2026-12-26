@@ -10,15 +10,23 @@ luoghi:
 aree: [oceania]
 temi: [colonialismo, guerre, diritti]
 inBreve: "I coloni britannici occupano le terre di caccia degli aborigeni della Tasmania. Segue una guerra feroce. In meno di dieci anni la popolazione aborigena dell’isola principale è quasi annientata e i superstiti sono deportati. I discendenti esistono ancora oggi."
+antefatti:
+  - {quando: "Prima del 1803", testo: "L’isola è abitata da decine di migliaia di anni. All’arrivo dei britannici vi vivono, secondo molte stime, tra 3.000 e 7.000 persone.", fonti: [ryan], evento: sahul}
+  - {quando: "1803-1804", testo: "La Gran Bretagna fonda una colonia penale senza trattare con nessuno. A Risdon Cove i soldati sparano su un gruppo di aborigeni; il numero dei morti è discusso.", fonti: [ryan]}
 fatti:
   - {testo: "Dagli anni Venti dell’Ottocento pecore e coloni si moltiplicarono nelle pianure centrali. Aumentarono rapimenti di donne, rappresaglie e attacchi alle fattorie.", fonti: [ryan, clements]}
   - {testo: "Morirono oltre 200 coloni e un numero molto maggiore di aborigeni, probabilmente centinaia, spesso in assalti notturni ai loro fuochi.", fonti: [clements, ryan]}
   - {testo: "Nel 1828 il governatore Arthur proclamò la legge marziale. Tra il 1832 e il 1835 quasi tutti i superstiti, poco più di 200, furono portati sull’isola Flinders, dove molti morirono.", fonti: [arthur, robinson, ryan]}
 potere:
-  rapporto: "Migliaia di coloni, soldati e detenuti armati, con un impero alle spalle, contro poche centinaia di persone già colpite dalle malattie. In alcuni anni la guerriglia aborigena mise davvero in difficoltà la colonia."
+  rapporto: "Migliaia di coloni, soldati e detenuti armati, con un impero alle spalle, contro una popolazione aborigena già molto ridotta. In alcuni anni la guerriglia aborigena mise davvero in difficoltà la colonia."
   giustificazione: "I coloni parlarono di autodifesa contro selvaggi. Il governo disse di voler proteggere gli aborigeni, anche deportandoli."
   riscontro: "Gli attacchi ai coloni ci furono, ma nacquero dall’occupazione della terra e dalle violenze sulle donne. Gli assassini di aborigeni non furono praticamente mai puniti. La «protezione» fu un esilio mortale."
   fonti: [robinson, ryan, reynolds]
+bilancio:
+  vantaggio: "I coloni e i grandi allevatori di pecore, che ebbero quasi tutta la terra dell’isola, e l’impero che ne esportava la lana."
+  danno: "Gli aborigeni della Tasmania: uccisi, rapiti, deportati, ridotti in una generazione da alcune migliaia a poco più di duecento."
+  prevale: "I coloni, in modo quasi totale. I discendenti degli aborigeni sono sopravvissuti e chiedono ancora riconoscimento."
+  fonti: [ryan, clements, robinson]
 prospettive:
   - parte: Aborigeni della Tasmania
     ruolo: vittima
@@ -53,7 +61,7 @@ prospettive:
       convinzioni: "La colonizzazione non si può fermare, si può solo renderla ordinata."
     lente: "I dispacci sono scritti per superiori che chiedevano umanità e risultati insieme."
     fonti: [arthur, ryan]
-intreccio: "Due popoli dipendevano dalle stesse pianure per vivere. Uno poteva ricevere rinforzi via mare, l’altro no. Il governo riconobbe il problema e scelse sempre di spostare chi c’era prima."
+intreccio: "Gli aborigeni avevano bisogno di quelle pianure per vivere, i coloni le presero per le pecore e la lana. I coloni potevano ricevere rinforzi via mare, gli aborigeni no. Il governo riconobbe il problema e scelse sempre di spostare chi c’era prima."
 vociMancanti: "Le donne rapite dai cacciatori di foche, da cui discendono molte famiglie aborigene di oggi. I clan scomparsi prima che qualcuno ne scrivesse il nome."
 valutazione:
   consenso:

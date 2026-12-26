@@ -10,6 +10,10 @@ luoghi:
 aree: [europa, asia-centrale]
 temi: [diritti, economia]
 inBreve: "La collettivizzazione forzata e le requisizioni di grano provocano una carestia in cui muoiono milioni di sovietici. Le più colpite sono Ucraina e Kazakistan. Per l’Ucraina e molti Stati è un genocidio; tra gli storici il termine è discusso."
+antefatti:
+  - {quando: "1918-1922", testo: "Requisizioni, guerra civile e siccità causano una prima carestia, con milioni di morti, in Russia, Ucraina e Kazakistan.", fonti: [applebaum, cameron]}
+  - {quando: "1929-1931", testo: "Lo Stato costringe i contadini nei kolchoz e i pastori kazaki a stabilirsi. Circa 1,8 milioni di persone definite kulaki sono deportate.", fonti: [wheatcroft, cameron]}
+  - {quando: "1930", testo: "In tutta l’URSS i contadini protestano in massa, soprattutto in Ucraina. Per Stalin è la prova di un pericolo politico.", fonti: [applebaum, graziosi]}
 fatti:
   - {testo: "In tutta l’URSS morirono di fame tra circa 5,7 e 8,7 milioni di persone. Per l’Ucraina uno studio demografico stima circa 3,9 milioni di morti.", fonti: [wheatcroft, demografi]}
   - {testo: "In Kazakistan morirono circa un milione e mezzo di persone, in gran parte kazaki: più di un terzo di quel popolo.", fonti: [cameron]}
@@ -19,6 +23,11 @@ potere:
   giustificazione: "Il governo parlò di sabotatori, di kulaki che nascondevano il grano e di nazionalisti al servizio di nemici stranieri."
   riscontro: "Gran parte del grano nascosto era il cibo delle famiglie. Al vertice arrivavano rapporti sulla fame. Si concessero alcuni aiuti, tardivi, ma si bloccarono le fughe e si negò tutto al mondo."
   fonti: [stalin, direttiva, wheatcroft, applebaum]
+bilancio:
+  vantaggio: "Lo Stato di Stalin, che spezzò i contadini, ebbe grano da esportare e piegò le resistenze nazionali."
+  danno: "I contadini dell’Ucraina, circa 3,9 milioni di morti, e in proporzione ancora di più i kazaki, che persero oltre un terzo del popolo."
+  prevale: "Il regime, che impose i kolchoz e il silenzio: per oltre mezzo secolo negò la carestia."
+  fonti: [demografi, cameron, applebaum]
 prospettive:
   - parte: Contadini dell’Ucraina
     ruolo: vittima

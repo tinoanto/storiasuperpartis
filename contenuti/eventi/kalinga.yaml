@@ -18,6 +18,11 @@ potere:
   giustificazione: "L’editto non dà alcun motivo per l’attacco. Presenta invece il rimorso e il governo secondo il dharma."
   riscontro: "Il vincitore stesso parla di 100.000 uccisi e 150.000 deportati, ma tiene il territorio. Il pentimento è vero o utile, forse entrambe le cose; la conquista non fu annullata."
   fonti: [editto13, thapar]
+bilancio:
+  vantaggio: "L’impero maurya, che ottenne la costa e i suoi abitanti. In seguito anche il buddhismo, sostenuto da Ashoka."
+  danno: "La popolazione del Kalinga: 100.000 uccisi e 150.000 deportati, secondo lo stesso vincitore."
+  prevale: "Ashoka. Il rimorso non restituì la terra: il Kalinga tornò autonomo solo dopo, con Kharavela."
+  fonti: [editto13, thapar, kharavela]
 prospettive:
   - parte: Ashoka e l’amministrazione maurya
     ruolo: vincitore

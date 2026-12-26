@@ -21,6 +21,11 @@ potere:
   giustificazione: "Diffondere la virtù dell’imperatore e accogliere i popoli lontani in un ordine armonioso."
   riscontro: "Non ci furono colonie né conquiste durature, a differenza di quanto accadde con gli europei. Ma l’armonia aveva un centro, e chi non lo riconosceva poteva essere rimosso."
   fonti: [changle, shilu, wade]
+bilancio:
+  vantaggio: "La corte di Yongle, che ne trasse prestigio, e porti come Malacca, protetti dai vicini più forti."
+  danno: "Chi resistette, a Palembang e nello Sri Lanka, e i marinai e soldati morti in mare o in battaglia."
+  prevale: "La flotta cinese ovunque arrivò. Poi, a corte, chi la giudicava uno spreco: le spedizioni cessarono e il mare restò aperto ad altri."
+  fonti: [shilu, dreyer, wade]
 prospettive:
   - parte: Imperatore Yongle
     ruolo: protagonista

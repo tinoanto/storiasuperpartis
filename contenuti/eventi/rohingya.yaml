@@ -9,7 +9,13 @@ luoghi:
   - {nome: "Cox’s Bazar", lat: 21.43, lon: 92.0}
 aree: [asia-sudorientale, asia-meridionale]
 temi: [diritti, religioni, migrazioni]
-inBreve: "Dopo attacchi di un gruppo armato, l’esercito del Myanmar uccide migliaia di rohingya, minoranza musulmana senza cittadinanza, e brucia i villaggi. Oltre 700.000 fuggono in Bangladesh. Nel novembre 2026 la Corte dell’Aia ha stabilito che fu genocidio."
+inBreve: "I rohingya, minoranza musulmana del Myanmar, sono da decenni privati della cittadinanza e perseguitati. Nel 2017, dopo gli attacchi di un piccolo gruppo armato, l’esercito ne uccide migliaia e brucia i villaggi. Oltre 700.000 fuggono in Bangladesh. Nel novembre 2026 la Corte dell’Aia ha stabilito che fu genocidio."
+antefatti:
+  - {quando: "1942", testo: "Con l’invasione giapponese scoppiano massacri tra buddhisti e musulmani dell’Arakan. Ognuna delle comunità ricorda soprattutto i propri morti.", fonti: [wade]}
+  - {quando: "1978", testo: "Un’operazione militare contro presunti stranieri spinge circa 200.000 rohingya in Bangladesh.", fonti: [ibrahim]}
+  - {quando: "1982", testo: "La nuova legge sulla cittadinanza li esclude dalle etnie riconosciute. Quasi tutti restano senza Stato.", fonti: [ffm, ibrahim]}
+  - {quando: "1991-1992", testo: "Fuggono di nuovo, circa 250.000, da lavoro forzato, stupri e persecuzione religiosa.", fonti: [ibrahim]}
+  - {quando: "2012", testo: "Violenze in tutto il Rakhine. Circa 140.000 persone, quasi tutte rohingya, finiscono in campi da cui non possono uscire.", fonti: [ffm, wade]}
 fatti:
   - {testo: "Il 25 agosto 2017 il gruppo armato ARSA attaccò circa trenta posti di polizia. L’esercito rispose colpendo l’intera popolazione rohingya del nord del Rakhine.", fonti: [ffm, amnesty]}
   - {testo: "Medici Senza Frontiere stimò almeno 6.700 uccisi nel primo mese. Oltre 740.000 persone passarono in Bangladesh.", fonti: [msf]}
@@ -19,6 +25,11 @@ potere:
   giustificazione: "Operazioni di sgombero contro terroristi, e difesa del Paese da «immigrati bengalesi»."
   riscontro: "Gli attacchi dell’ARSA ci furono, e il gruppo uccise anche civili indù. Ma furono bruciati centinaia di villaggi e uccisi bambini. Truppe erano state spostate nella zona prima degli attacchi, e la cittadinanza era stata negata da decenni."
   fonti: [ffm, cig, amnesty]
+bilancio:
+  vantaggio: "L’esercito, che si presentò come difensore della nazione, e chi occupò le terre svuotate, su cui sono sorte anche basi militari."
+  danno: "I rohingya: migliaia di uccisi, villaggi bruciati, oltre 700.000 persone cacciate in poche settimane."
+  prevale: "Sul terreno l’esercito: quasi nessuno dei profughi è potuto tornare. In tribunale i rohingya, nel 2026."
+  fonti: [ffm, cig, wade]
 prospettive:
   - parte: Rohingya
     ruolo: vittima

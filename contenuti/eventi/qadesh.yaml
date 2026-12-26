@@ -18,6 +18,11 @@ potere:
   giustificazione: "Entrambi i re parlarono di alleati traditori e del favore degli dèi."
   riscontro: "Lottavano per tributi e vie commerciali in terre di altri. Il trattato protesse i due troni e previde la riconsegna dei fuggiaschi."
   fonti: [poema, trattato, bryce]
+bilancio:
+  vantaggio: "I due sovrani, che ne ricavarono prestigio in patria e, anni dopo, un trattato a tutela dei loro troni."
+  danno: "I soldati di entrambi gli eserciti e i regni della Siria, contesi e tassati. Quanti morirono non si sa."
+  prevale: "Nessuno sul campo in modo netto. Sul piano politico gli Ittiti, che tennero la regione."
+  fonti: [trattato, bryce, kitchen]
 prospettive:
   - parte: Egitto di Ramses II
     ruolo: protagonista

@@ -20,6 +20,11 @@ potere:
   giustificazione: "Furono accusate di avvelenare i pozzi, con confessioni ottenute sotto tortura."
   riscontro: "L’accusa era falsa, e lo si poteva capire anche allora: gli ebrei morivano come gli altri. In più luoghi chi li uccise ne prese i beni o cancellò i propri debiti."
   fonti: [clemente, cohn]
+bilancio:
+  vantaggio: "La peste non avvantaggiò nessuno, ma i massacri sì: chi prese i beni degli ebrei uccisi o vide sparire i propri debiti. In alcune regioni i lavoratori superstiti ottennero salari migliori."
+  danno: "In numeri, l’intera popolazione colpita. Le comunità ebraiche patirono due volte: la malattia e lo sterminio per una colpa inventata."
+  prevale: "Nessuno sulla malattia, che tornò per secoli. Dove le folle e i signori lo vollero, prevalse la calunnia: molte comunità ebraiche sparirono."
+  fonti: [cohn, clemente, benedictow]
 prospettive:
   - parte: Cristiani d’Europa
     ruolo: vittima

@@ -9,6 +9,10 @@ luoghi:
 aree: [africa-subsahariana, europa]
 temi: [guerre, colonialismo]
 inBreve: L’esercito etiope di Menelik II sconfigge l’Italia, che voleva imporre il proprio protettorato. L’Etiopia conserva l’indipendenza nel pieno della spartizione dell’Africa. In Italia la sconfitta diventa trauma nazionale e, più tardi, pretesto di rivincita.
+antefatti:
+  - {quando: "1869-1890", testo: "L’Italia compra la baia di Assab, occupa Massaua nel 1885 e avanza verso l’interno. Nel 1890 proclama la colonia Eritrea.", fonti: [labanca]}
+  - {quando: "1887", testo: "A Dogali gli etiopi annientano una colonna italiana di circa 500 uomini.", fonti: [labanca, bahru]}
+  - {quando: "Anni 1880 e 1890", testo: "Intanto anche Menelik si espande con le armi verso sud, su Oromo, Wolayta e altri popoli, con stragi e persone ridotte in schiavitù.", fonti: [bahru]}
 fatti:
   - {testo: "Il trattato di Uccialli del 1889 aveva due versioni diverse. Quella italiana obbligava l’Etiopia a usare Roma per la politica estera, quella amarica lo rendeva una possibilità.", fonti: [uccialli]}
   - {testo: "Il 1° marzo 1896 le colonne del generale Baratieri, separate tra loro, furono battute da un esercito etiope molto più numeroso.", fonti: [jonas, labanca]}
@@ -18,6 +22,11 @@ potere:
   giustificazione: "L’Italia si richiamò al trattato di Uccialli e alla missione di portare civiltà."
   riscontro: "L’obbligo esisteva solo nella versione italiana del testo. Il protettorato era una conquista. A pagare senza decidere furono i contadini del Tigray e gli ascari."
   fonti: [uccialli, bahru, labanca]
+bilancio:
+  vantaggio: "L’Etiopia, che restò indipendente, e il prestigio di Menelik. Ne trasse forza anche la sua espansione verso sud."
+  danno: "I caduti dei due eserciti, i contadini del Tigray che dovettero sfamarli e gli ascari catturati, puniti con la mutilazione."
+  prevale: "L’Etiopia, che difendeva la propria terra. L’Italia tenne l’Eritrea e tornò a invadere nel 1935."
+  fonti: [bahru, jonas, delboca]
 prospettive:
   - parte: Impero d’Etiopia
     ruolo: vincitore
@@ -53,7 +62,7 @@ prospettive:
     lente: "Ne parlano quasi soltanto ufficiali italiani e storici."
     fonti: [jonas, delboca]
 intreccio: "L’Italia cercava un protettorato per sentirsi grande potenza; Menelik cercava riconoscimento e armi, non un padrone. L’articolo 17 rese visibile un disaccordo che esisteva già."
-vociMancanti: Mancano quasi del tutto i contadini del Tigray, che sfamarono due eserciti dopo anni di carestia. Poche le voci dirette di ascari, portatori e donne al seguito.
+vociMancanti: Mancano quasi del tutto i contadini del Tigray, che sfamarono due eserciti dopo anni di carestia. Poche le voci dirette di ascari, portatori e donne al seguito. Quasi mai ricordati, nel racconto della vittoria, i popoli del sud che Menelik stava conquistando.
 valutazione:
   consenso:
     - {testo: "Fu una vittoria etiope decisiva per strategia, logistica e unità politica, non un caso fortunato.", fonti: [jonas, bahru]}
@@ -73,7 +82,7 @@ conseguenze:
 lettura:
   testo:
     - "L’Italia si sentiva in ritardo tra le potenze e lesse il trattato come le conveniva; Menelik difese un regno che non aveva ceduto. Gli ascari combatterono per l’Italia per ragioni che di rado riguardavano l’Italia: una paga, la sicurezza, rivalità locali."
-    - "I soldati italiani morti ad Adua meritano di essere ricordati, ma pagarono una guerra di conquista decisa altrove. La ragione politica, sull’indipendenza, stava dalla parte etiope. Tenere insieme tutti significa anche ricordare i contadini del Tigray, su cui pesarono entrambi gli eserciti."
+    - "I soldati italiani morti ad Adua meritano di essere ricordati, ma pagarono una guerra di conquista decisa altrove. La ragione, sull’indipendenza, stava dalla parte etiope: l’Italia era venuta a prendere la terra di altri. Lo stesso metro vale per Menelik, che negli stessi anni toglieva la libertà ai popoli del sud. Tenere insieme tutti significa anche ricordare i contadini del Tigray, su cui pesarono entrambi gli eserciti."
   fonti: [uccialli, jonas, labanca, bahru]
 collegati:
   - {id: haiti, nota: "Vittorie che smentirono l’idea della superiorità militare europea."}

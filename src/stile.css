@@ -118,6 +118,7 @@ button[aria-pressed='true'] { background: var(--inchiostro); color: var(--carta)
 .potere dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem 2rem; margin: 0.8rem 0 0; }
 .potere dt { font: 650 0.95rem var(--ui); border-top: 2px solid var(--rubino); padding-top: 0.5rem; }
 .potere dd { margin: 0.3rem 0 0; font-family: var(--testo); }
+.bilancio dt { border-top-color: var(--accento); }
 .prospettive { margin-top: 2.5rem; }
 .avviso { color: var(--tenue); font-size: 0.9rem; margin: 0.25rem 0 1rem; }
 .colonne { display: grid; grid-template-columns: repeat(var(--parti), minmax(0, 1fr)); background: var(--foglio); border-block: 1px solid var(--linea); }

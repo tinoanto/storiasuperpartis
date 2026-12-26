@@ -10,6 +10,11 @@ luoghi:
 aree: [asia-meridionale]
 temi: [migrazioni, religioni, colonialismo]
 inBreve: "La Gran Bretagna lascia l’India e la divide in due Stati, India e Pakistan. Circa 15 milioni di persone cambiano Paese. Centinaia di migliaia, forse molti di più, vengono uccise in violenze tra indù, musulmani e sikh."
+antefatti:
+  - {quando: "1757-1858", testo: "Prima la Compagnia delle Indie, poi la Corona britannica prendono il controllo dell’India.", fonti: [khan]}
+  - {quando: "1909", testo: "La riforma coloniale crea elettori separati per religione. L’appartenenza diventa una regola della politica.", fonti: [talbot, jalal]}
+  - {quando: "1943", testo: "Sotto il governo britannico, in guerra, una carestia uccide da due a tre milioni di persone o più in Bengala. Il cibo c’era, dicono molti studi, ma prezzi e scelte politiche lo resero irraggiungibile.", fonti: [mukherjee]}
+  - {quando: "Agosto 1946", testo: "A Calcutta migliaia di persone muoiono in pochi giorni di scontri tra indù e musulmani. La violenza si estende ad altre regioni.", fonti: [khan, talbot]}
 fatti:
   - {testo: "L’indipendenza arrivò il 14 e 15 agosto 1947. Il confine, tracciato in poche settimane da Cyril Radcliffe, fu reso pubblico solo il 17.", fonti: [radcliffe, khan]}
   - {testo: "Si spostarono circa 12-15 milioni di persone o più. Le stime dei morti vanno da 200.000 a 2 milioni.", fonti: [talbot, khan]}
@@ -19,6 +24,11 @@ potere:
   giustificazione: "Londra disse che le comunità non potevano convivere e che la fretta evitava una guerra civile."
   riscontro: "Il dominio coloniale aveva reso le divisioni religiose una regola politica. La fretta lasciò senza protezione chi era minoranza. Nei villaggi, poi, chi era più numeroso colpì chi lo era meno, da ogni parte."
   fonti: [khan, butalia, radcliffe]
+bilancio:
+  vantaggio: "I gruppi dirigenti dei due nuovi Stati e la Gran Bretagna, che uscì senza pagare il costo del disordine. Sul posto, chi prese le case dei vicini."
+  danno: "I profughi di ogni fede e più di tutti le donne, rapite e violentate da uomini di tutte le comunità."
+  prevale: "L’indipendenza dal dominio coloniale, e insieme la divisione. Nessuna delle comunità del Punjab e del Bengala ne uscì vincitrice."
+  fonti: [khan, butalia, talbot]
 prospettive:
   - parte: Lega musulmana
     ruolo: vincitore
@@ -98,3 +108,4 @@ fonti:
   - {id: butalia, tipo: secondaria, citazione: "U. Butalia, The Other Side of Silence, 1998", nota: "Basato su interviste a testimoni."}
   - {id: jalal, tipo: secondaria, citazione: "A. Jalal, The Sole Spokesman, 1985"}
   - {id: talbot, tipo: secondaria, citazione: "I. Talbot, G. Singh, The Partition of India, 2009"}
+  - {id: mukherjee, tipo: secondaria, citazione: "J. Mukherjee, Hungry Bengal. War, Famine and the End of Empire, 2015", nota: "Le stime dei morti vanno da 0,8 a 3,8 milioni; la più citata è circa 3."}

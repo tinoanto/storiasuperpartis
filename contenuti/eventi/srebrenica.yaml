@@ -9,6 +9,10 @@ luoghi:
 aree: [europa]
 temi: [guerre, diritti, religioni]
 inBreve: "Le forze serbo-bosniache conquistano una città che l’ONU aveva dichiarato zona protetta e uccidono circa 8.000 uomini e ragazzi musulmani. Donne e bambini sono espulsi. Due tribunali internazionali l’hanno riconosciuto come genocidio."
+antefatti:
+  - {quando: "1941-1945", testo: "Sotto l’occupazione nazista lo Stato ustascia croato stermina serbi, ebrei e rom. I cetnici serbi massacrano musulmani anche nella valle della Drina. I ricordi saranno usati dalla propaganda.", fonti: [niod]}
+  - {quando: "Primavera 1992", testo: "La Bosnia vota l’indipendenza. Forze serbe prendono le città della Drina, uccidono migliaia di bosgnacchi ed espellono gli altri. Molti si rifugiano a Srebrenica.", fonti: [krstic, niod]}
+  - {quando: "1992-1993", testo: "Dall’enclave assediata partono anche attacchi in cui sono uccisi civili serbi. Nell’aprile 1993 l’ONU la dichiara zona protetta.", fonti: [niod, onu1999]}
 fatti:
   - {testo: "L’11 luglio 1995 le truppe di Ratko Mladić entrarono a Srebrenica. Nei giorni seguenti furono uccisi oltre 7.000, circa 8.000 uomini e ragazzi bosgnacchi.", fonti: [krstic, irmct]}
   - {testo: "I corpi furono spostati con mezzi pesanti in altre fosse per nascondere le prove. L’identificazione con il DNA ha confermato la scala della strage.", fonti: [krstic, irmct]}
@@ -18,6 +22,11 @@ potere:
   giustificazione: "I comandanti parlarono di risposta agli attacchi partiti da Srebrenica e di vendetta storica contro i «turchi»."
   riscontro: "Attacchi e uccisioni di civili serbi ci furono e sono documentati. Ma gli uomini uccisi in luglio erano prigionieri, compresi adolescenti e anziani. L’operazione richiese autobus, scavatori e ordini: non fu uno sfogo."
   fonti: [krstic, mladic, niod]
+bilancio:
+  vantaggio: "La dirigenza serbo-bosniaca, che ottenne un territorio senza più la popolazione che lo abitava."
+  danno: "I bosgnacchi: circa 8.000 uomini e ragazzi uccisi, donne e bambini espulsi."
+  prevale: "Sul terreno chi compì il genocidio: la città fa parte dell’entità serba. Nei tribunali le vittime, con condanne definitive."
+  fonti: [krstic, irmct]
 prospettive:
   - parte: Bosgnacchi di Srebrenica
     ruolo: vittima

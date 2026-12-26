@@ -28,6 +28,8 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
             <li>Vincere una guerra non dà diritto sulla terra degli altri. Fede, bisogno, progresso e sicurezza possono spiegare una conquista, non legittimarla. Vale per ogni conquistatore, antico o recente.</li>
             <li>Difendere la propria terra è diverso dal prendere quella altrui. Anche chi si difende, però, non può colpire i civili: dirlo non serve a pareggiare i conti.</li>
             <li>Ogni scheda dice chi era più forte, come giustificò ciò che fece e se le prove reggono quella giustificazione. Quasi ogni crimine è stato presentato come difesa o necessità.</li>
+            <li>Ogni scheda dice anche chi trasse vantaggio dall’evento, chi subì i danni peggiori e chi prevalse. Prevalere non vuol dire avere ragione.</li>
+            <li>La memoria non è distribuita in modo giusto: di alcuni stermini si parla molto, di altri quasi mai. Lo spazio di una scheda non dipende dalla fama o dall’influenza di chi ha subito.</li>
             <li>I civili uccisi contano allo stesso modo, chiunque li abbia uccisi. Una causa giusta non cancella un crimine, e un crimine subito non ne giustifica un altro.</li>
             <li>La parola genocidio è nel titolo quando lo concludono un tribunale, un’inchiesta internazionale indipendente o la maggior parte degli storici. Un veto o il rifiuto di uno Stato non bastano a toglierla. La scheda dice sempre chi la contesta, con quali argomenti, e se un tribunale ha deciso.</li>
             <li>Ascoltare tutti non significa dividere la colpa in parti uguali: quando potere e responsabilità sono diversi, la scheda lo scrive.</li>

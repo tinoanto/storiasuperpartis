@@ -19,6 +19,11 @@ potere:
   giustificazione: "Roma difese l’unità e l’autorità voluta da Cristo. I principi parlarono di vero Vangelo. Lutero giustificò la repressione dei contadini come difesa dell’ordine stabilito da Dio."
   riscontro: "Le convinzioni erano profonde, ma molti principi guadagnarono terre della Chiesa. Quasi nessuno estese ad altri la libertà che aveva chiesto per sé."
   fonti: [contadini, macculloch, blickle]
+bilancio:
+  vantaggio: "I principi, che acquistarono potere e terre della Chiesa, e i cristiani che cercavano una fede diversa."
+  danno: "I contadini in rivolta, uccisi in decine di migliaia, e gli anabattisti, perseguitati da entrambe le parti."
+  prevale: "I principi, cattolici e luterani: furono loro a scegliere la religione dei sudditi."
+  fonti: [augusta, blickle, macculloch]
 prospettive:
   - parte: Lutero e i riformatori
     ruolo: protagonista

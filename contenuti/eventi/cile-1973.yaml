@@ -9,6 +9,10 @@ luoghi:
 aree: [sud-america]
 temi: [diritti, economia]
 inBreve: "I militari rovesciano il presidente socialista Salvador Allende, eletto democraticamente. Seguono diciassette anni di dittatura, con migliaia di uccisi e scomparsi e decine di migliaia di torturati. Gli Stati Uniti avevano lavorato per destabilizzare Allende."
+antefatti:
+  - {quando: "1964", testo: "La CIA spende circa tre milioni di dollari per aiutare Eduardo Frei a battere Allende.", fonti: [church]}
+  - {quando: "Settembre-ottobre 1970", testo: "Allende vince. Nixon ordina di impedirne l’insediamento. Il generale Schneider, contrario a un golpe, è ucciso durante un tentativo di rapimento.", fonti: [church, kornbluh]}
+  - {quando: "1970-1973", testo: "Washington taglia i crediti e versa circa otto milioni di dollari in operazioni segrete, tra partiti, giornali e gruppi dell’opposizione.", fonti: [church]}
 fatti:
   - {testo: "Allende fu eletto nel 1970 con circa il 36% dei voti e confermato dal Parlamento. Nazionalizzò il rame e accelerò la riforma agraria, in un’economia che andò in grave crisi.", fonti: [harmer, stern]}
   - {testo: "L’11 settembre 1973 i militari bombardarono il palazzo presidenziale. Allende vi morì, suicida secondo le perizie.", fonti: [allende, stern]}
@@ -18,6 +22,11 @@ potere:
   giustificazione: "La giunta disse di salvare la patria dal marxismo e dal caos. Washington disse di difendere la democrazia."
   riscontro: "La crisi era reale, ma la giunta non ripristinò la democrazia: sciolse il Parlamento e governò diciassette anni. L’inchiesta del Senato americano documentò milioni di dollari spesi contro Allende. Non provò un ruolo diretto nell’esecuzione del colpo."
   fonti: [bando, church, rettig]
+bilancio:
+  vantaggio: "I militari, i grandi proprietari che riebbero terre e aziende e il governo degli Stati Uniti, che voleva la fine di Allende."
+  danno: "I sostenitori di Allende, i sindacalisti, i contadini e i mapuche: migliaia di uccisi e scomparsi, decine di migliaia di torturati. Le loro famiglie aspettano ancora i corpi."
+  prevale: "La giunta per diciassette anni. Nel 1988 perse con il voto, ma Pinochet morì senza una condanna."
+  fonti: [rettig, valech, kornbluh, stern]
 prospettive:
   - parte: Allende e i suoi sostenitori
     ruolo: sconfitto

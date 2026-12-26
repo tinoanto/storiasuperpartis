@@ -19,6 +19,11 @@ potere:
   giustificazione: "Musa si presentò come pellegrino e come sovrano musulmano generoso. Il possesso di schiavi era considerato normale, al Cairo come in Mali."
   riscontro: "La fede appare sincera, e il viaggio fu anche diplomazia. La generosità celebrata dalle cronache si reggeva su tributi e lavoro di chi non ha lasciato parole."
   fonti: [umari, gomez]
+bilancio:
+  vantaggio: "Musa, che ne ebbe fama nel mondo, e i mercanti del Cairo."
+  danno: "Le persone schiavizzate del corteo e i lavoratori delle miniere, di cui quasi nessuno scrisse."
+  prevale: "Il prestigio del Mali, finché l’impero restò forte. Più tardi la fama di quell’oro attirò i portoghesi sulla costa."
+  fonti: [umari, gomez, levtzion]
 prospettive:
   - parte: Mansa Musa e la corte del Mali
     ruolo: protagonista

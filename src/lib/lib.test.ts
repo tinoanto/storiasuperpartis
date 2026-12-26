@@ -19,6 +19,10 @@ describe('contenuti', () => {
     const gaza = eventi.find((e) => e.id === 'gaza')!
     expect(gaza.antefatti?.flatMap((a) => a.evento ?? [])).toEqual(['mandato-palestina', 'palestina-1948', 'occupazione-1967'])
   })
+  it('fa cominciare dagli antefatti gli eventi con una storia lunga', () => {
+    for (const id of ['shoah', 'armeni', 'ruanda', 'srebrenica', 'rohingya', 'cile-1973', 'cambogia', 'haiti', 'tenochtitlan', 'gaza'])
+      expect(eventi.find((e) => e.id === id)!.antefatti?.length, id).toBeGreaterThanOrEqual(3)
+  })
   it('rifiuta schede che violano le regole editoriali', () => {
     const casi = [
       { ...copia(), prospettive: copia().prospettive.slice(0, 1) },
@@ -26,6 +30,7 @@ describe('contenuti', () => {
       { ...copia(), fatti: [{ testo: 'x', fonti: ['inesistente'] }, copia().fatti[0]] },
       { ...copia(), fatti: [{ testo: 'x', fonti: [] }, copia().fatti[0]] },
       { ...copia(), prospettive: copia().prospettive.map((p) => ({ ...p, motivi: undefined })) },
+      { ...copia(), bilancio: undefined },
       { ...copia(), inizio: 0 },
     ]
     for (const c of casi) expect(schemaEvento.safeParse(c).success).toBe(false)

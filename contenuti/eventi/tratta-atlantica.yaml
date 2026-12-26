@@ -12,6 +12,10 @@ luoghi:
 aree: [africa-subsahariana, europa, sud-america, mesoamerica-caraibi, nord-america]
 temi: [economia, colonialismo, diritti, migrazioni]
 inBreve: "Per oltre tre secoli navi europee e americane trasportano circa 12,5 milioni di africani verso la schiavitù nelle Americhe. Quasi due milioni muoiono in mare. È una delle più grandi deportazioni della storia, e fu un commercio legale."
+antefatti:
+  - {quando: "Prima del 1400", testo: "La schiavitù esiste in molte società, africane ed europee comprese. Carovane portano da secoli prigionieri africani oltre il Sahara.", fonti: [thornton]}
+  - {quando: "Dal 1441", testo: "Navi portoghesi rapiscono e poi comprano africani sulla costa occidentale. Li vendono in Portogallo e nelle isole dello zucchero.", fonti: [thornton, eltis]}
+  - {quando: "Dopo il 1492", testo: "Nelle Americhe conquistate gli indigeni muoiono in massa per lavoro forzato, violenze e malattie. I coloni li sostituiscono con africani.", fonti: [eltis, williams], evento: tenochtitlan}
 fatti:
   - {testo: "Le stime più usate parlano di circa 12,5 milioni di persone imbarcate e 10,7 milioni sbarcate vive.", fonti: [voyages]}
   - {testo: "Le navi portoghesi e brasiliane ne trasportarono circa 5,8 milioni, quelle britanniche circa 3,3 milioni. La maggior parte finì in Brasile e nei Caraibi.", fonti: [voyages]}
@@ -21,6 +25,11 @@ potere:
   giustificazione: "Si disse che erano prigionieri legittimi, che sarebbero diventati cristiani, che gli africani erano inferiori e che senza di loro l’economia sarebbe crollata."
   riscontro: "La domanda europea alimentò guerre e rapimenti. L’idea di inferiorità razziale crebbe insieme al profitto e servì a difenderlo. Alla fine, quando la schiavitù fu abolita, in molti casi furono risarciti i proprietari, non gli schiavi."
   fonti: [equiano, williams, eltis]
+bilancio:
+  vantaggio: "Mercanti, armatori e piantatori, gli Stati europei che tassavano quel commercio, chi comprava zucchero e cotone a basso prezzo, e i regni africani che vendevano prigionieri."
+  danno: "Circa 12,5 milioni di africani deportati, quasi due milioni dei quali morti in mare, i loro discendenti nati schiavi e le società africane svuotate."
+  prevale: "Per tre secoli i mercanti. L’abolizione vinse grazie anche alle rivolte degli schiavi, ma in molti casi furono risarciti i proprietari e non chi era stato schiavo."
+  fonti: [voyages, williams, eltis]
 prospettive:
   - parte: Africani deportati
     ruolo: vittima

@@ -9,6 +9,10 @@ luoghi:
 aree: [asia-sudorientale]
 temi: [diritti, guerre]
 inBreve: "I Khmer Rossi svuotano le città, aboliscono denaro, scuole e religione e trasformano il Paese in un campo di lavoro. In meno di quattro anni muore circa un quinto della popolazione. Un tribunale ha riconosciuto il genocidio di vietnamiti e cham."
+antefatti:
+  - {quando: "1863-1953", testo: "La Cambogia è un protettorato francese.", fonti: [short]}
+  - {quando: "1969-1973", testo: "Gli Stati Uniti bombardano il Paese con circa 500.000 tonnellate di bombe. Kiernan stima tra 50.000 e 150.000 civili uccisi.", fonti: [owen]}
+  - {quando: "1970-1975", testo: "Un colpo di Stato rovescia Sihanouk. Scoppia una guerra civile che coinvolge Vietnam, Stati Uniti e Cina. I Khmer Rossi, prima pochi, diventano un esercito.", fonti: [kiernan, short]}
 fatti:
   - {testo: "Morirono tra circa 1,5 e 2 milioni di persone, per esecuzioni, fame, lavoro e malattie.", fonti: [kiernan, chandler]}
   - {testo: "Nella prigione S-21 di Phnom Penh entrarono almeno 12.000 persone; ne sopravvissero pochissime.", fonti: [vannnath, chandler]}
@@ -18,6 +22,11 @@ potere:
   giustificazione: "Il regime parlò di uguaglianza, indipendenza e di nemici nascosti ovunque, al servizio di Vietnam e CIA."
   riscontro: "L’uguaglianza fu fame per tutti tranne i capi. Le confessioni di spionaggio erano estorte con la tortura. L’invasione vietnamita, temuta a parole, fu provocata anche dagli attacchi del regime oltre confine."
   fonti: [polpot, vannnath, chandler]
+bilancio:
+  vantaggio: "I capi dei Khmer Rossi, finché durò. Poi le potenze che usarono la Cambogia nella loro rivalità."
+  danno: "I cambogiani, circa uno su cinque morto. In proporzione furono colpiti ancora di più i cham e i vietnamiti rimasti nel Paese."
+  prevale: "Il Vietnam, che rovesciò il regime e occupò il Paese per dieci anni. Quasi tutti i responsabili dello sterminio non furono mai processati."
+  fonti: [kiernan, eccc, short]
 prospettive:
   - parte: Popolazione cambogiana
     ruolo: vittima
@@ -103,3 +112,4 @@ fonti:
   - {id: kiernan, tipo: secondaria, citazione: "B. Kiernan, The Pol Pot Regime, 1996"}
   - {id: chandler, tipo: secondaria, citazione: "D. Chandler, Voices from S-21, 1999"}
   - {id: short, tipo: secondaria, citazione: "P. Short, Pol Pot. Anatomia di uno sterminio, ed. or. 2004"}
+  - {id: owen, tipo: secondaria, citazione: "B. Kiernan, T. Owen, «Making More Enemies than We Kill?», The Asia-Pacific Journal, 2015", nota: "Corregge al ribasso una precedente stima di 2,7 milioni di tonnellate."}

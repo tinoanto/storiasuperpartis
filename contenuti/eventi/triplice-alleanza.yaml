@@ -10,6 +10,9 @@ luoghi:
 aree: [sud-america]
 temi: [guerre]
 inBreve: Il Paraguay di Francisco Solano López combatte contro Brasile, Argentina e Uruguay. È il conflitto tra Stati più sanguinoso del Sud America. Il Paraguay ne esce devastato, e su cause e numero dei morti si discute ancora.
+antefatti:
+  - {quando: "Dal 1811", testo: "Il Paraguay è indipendente. Restano contesi i confini con Brasile e Argentina, tracciati su terre che erano dei popoli indigeni.", fonti: [whigham, doratioto]}
+  - {quando: "1863-1864", testo: "In Uruguay il generale Flores si ribella con l’appoggio argentino. Nel 1864 il Brasile invade il Paese in suo aiuto, e López lo considera una minaccia diretta.", fonti: [whigham, doratioto]}
 fatti:
   - {testo: "Dopo l’intervento brasiliano in Uruguay, López attaccò il Mato Grosso alla fine del 1864 e la provincia argentina di Corrientes nel 1865.", fonti: [doratioto, whigham]}
   - {testo: "Il 1° maggio 1865 Brasile, Argentina e Uruguay firmarono l’alleanza. Clausole segrete fissavano pretese territoriali e la caduta di López.", fonti: [trattato]}
@@ -19,6 +22,11 @@ potere:
   giustificazione: "Gli alleati dissero di combattere un tiranno e non il suo popolo. López disse di difendere l’equilibrio della regione."
   riscontro: "Le clausole segrete prevedevano annessioni, e la guerra proseguì quando il Paraguay era già distrutto. López, da parte sua, mandò a morire anche ragazzi e fece giustiziare molti dei suoi."
   fonti: [trattato, doratioto, whigham]
+bilancio:
+  vantaggio: "Brasile e Argentina, che ottennero i territori contesi, e i loro fornitori e finanziatori."
+  danno: "La popolazione del Paraguay. Le stime dei morti sono molto discusse, da meno di un quinto a oltre metà degli abitanti. Tra loro anche moltissimi ragazzi."
+  prevale: "L’alleanza, soprattutto il Brasile, che occupò il Paese fino al 1876."
+  fonti: [trattato, doratioto, stele, reber]
 prospettive:
   - parte: Paraguay
     ruolo: sconfitto

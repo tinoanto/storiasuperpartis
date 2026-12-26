@@ -9,6 +9,10 @@ luoghi:
 aree: [mesoamerica-caraibi]
 temi: [guerre, colonialismo, epidemie]
 inBreve: La capitale dei Mexica cade dopo un lungo assedio. A prenderla non sono solo gli spagnoli di Cortés, ma una coalizione in larga maggioranza indigena, mentre il vaiolo devasta la popolazione.
+antefatti:
+  - {quando: "Dal 1428", testo: "I Mexica e due città alleate costruiscono un impero fondato sui tributi. Popoli come i Tlaxcaltechi resistono e restano circondati.", fonti: [townsend]}
+  - {quando: "1492-1518", testo: "Gli spagnoli occupano le isole dei Caraibi. In una generazione lavoro forzato, violenze e malattie distruggono gran parte dei taíno. Cuba diventa la base per nuove spedizioni.", fonti: [restall]}
+  - {quando: "Autunno 1519", testo: "Sulla via per la capitale, gli spagnoli e gli alleati tlaxcaltechi massacrano gli abitanti di Cholula.", fonti: [cortes, restall]}
 fatti:
   - {testo: "Nel novembre 1519 Cortés entrò in città, accolto da Moctezuma II, che fu poi tenuto prigioniero.", fonti: [cortes, diaz]}
   - {testo: "Nel maggio 1520 gli uomini di Pedro de Alvarado massacrarono nobili mexica durante la festa di Toxcatl. Seguì la rivolta e la cacciata degli spagnoli.", fonti: [fiorentino, diaz]}
@@ -18,6 +22,11 @@ potere:
   giustificazione: "Cortés invocò la fede, l’obbedienza al re di Spagna e la fine dei sacrifici umani."
   riscontro: "I sacrifici erano reali, ma non spiegano il massacro di Toxcatl, le spartizioni di lavoro forzato e la perdita di potere anche per gli alleati. L’abuso di un impero non dava diritto a un altro."
   fonti: [cortes, fiorentino, restall]
+bilancio:
+  vantaggio: "La Corona spagnola e i conquistadores: oro, terre, tributi e lavoro forzato. In misura minore i Tlaxcaltechi, che ottennero privilegi."
+  danno: "I Mexica, uccisi da assedio, fame e vaiolo. Poi, nel corso del secolo, quasi tutti i popoli indigeni del Messico, anche gli alleati della Spagna."
+  prevale: "La Spagna, che governò per tre secoli una terra non sua. I popoli e le lingue nahua però non sparirono."
+  fonti: [cortes, townsend, restall]
 prospettive:
   - parte: Conquistadores spagnoli
     ruolo: vincitore
@@ -72,8 +81,8 @@ conseguenze:
     - {testo: "Lingue, comunità e istituzioni nahua continuarono a esistere e ad adattarsi; il mondo mexica non sparì in un giorno.", fonti: [townsend]}
 lettura:
   testo:
-    - "Per i Mexica fu la distruzione del loro mondo; per i Tlaxcaltechi una vittoria contro un vecchio nemico; per Cortés e i suoi una conquista meritoria. Tutti e tre descrivono qualcosa di vero: la città cadde, l’alleanza indigena fu decisiva e gli spagnoli ne raccolsero i frutti."
-    - "Nessuno, nel 1519, poteva vedere l’esito intero. I Tlaxcaltechi scelsero secondo una logica che aveva senso allora, non «tradirono» un’unità indigena che non esisteva. Ma le ragioni dei conquistatori, sincere o interessate, non tolgono che portarono guerra e dominio a chi non li aveva aggrediti."
+    - "Per i Mexica fu la distruzione del loro mondo; per i Tlaxcaltechi una vittoria contro un vecchio nemico; per Cortés e i suoi una conquista meritoria. La città cadde, l’alleanza indigena fu decisiva e gli spagnoli ne raccolsero i frutti: questo è vero. Che fosse un merito lo dissero solo i vincitori."
+    - "Nessuno, nel 1519, poteva vedere l’esito intero. I Tlaxcaltechi scelsero secondo una logica che aveva senso allora, non «tradirono» un’unità indigena che non esisteva. I conquistadores, invece, attraversarono un oceano per prendere oro, terra e lavoro a chi non li aveva mai aggrediti. Né la fede né gli abusi dei Mexica lo giustificano."
   fonti: [fiorentino, lienzo, cortes, restall]
 collegati:
   - {id: haiti, nota: "Dal lavoro forzato indigeno alla tratta africana nelle Americhe coloniali."}

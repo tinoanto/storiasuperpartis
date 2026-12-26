@@ -9,6 +9,10 @@ luoghi:
 aree: [mesoamerica-caraibi]
 temi: [diritti, colonialismo, guerre]
 inBreve: Nella più ricca colonia francese le persone ridotte in schiavitù insorgono, ottengono l’abolizione e sconfiggono l’esercito di Napoleone. Nasce Haiti, primo Stato fondato da ex schiavi, che pagherà la libertà con isolamento e debito.
+antefatti:
+  - {quando: "Dal 1492", testo: "Gli spagnoli conquistano l’isola. I suoi abitanti, i taíno, sono quasi annientati in pochi decenni.", fonti: [dubois]}
+  - {quando: "1685-1697", testo: "Il Codice nero francese regola la schiavitù e ammette punizioni come la mutilazione. Nel 1697 la Spagna riconosce alla Francia la parte occidentale dell’isola.", fonti: [dubois]}
+  - {quando: "Settecento", testo: "Centinaia di migliaia di africani sono deportati a Saint-Domingue. Ne muoiono così tanti che i proprietari ne comprano sempre di nuovi.", fonti: [dubois, geggus], evento: tratta-atlantica}
 fatti:
   - {testo: "Nell’agosto 1791 una grande insurrezione di schiavi travolse le piantagioni del nord.", fonti: [dubois, geggus]}
   - {testo: "La schiavitù fu abolita nella colonia nel 1793 e la Convenzione estese l’abolizione nel febbraio 1794.", fonti: [geggus]}
@@ -19,6 +23,11 @@ potere:
   giustificazione: "La schiavitù fu difesa come diritto di proprietà, necessità economica e ordine naturale tra le razze."
   riscontro: "Era ricchezza ottenuta con la violenza. Anche dopo la vittoria degli schiavi il più forte ebbe l’ultima parola: nel 1825 la Francia pretese un’indennità per i beni perduti dai coloni."
   fonti: [ordinanza, dubois, trouillot]
+bilancio:
+  vantaggio: "Circa mezzo milione di persone uscite dalla schiavitù. Dal 1825 anche gli ex proprietari francesi, risarciti da chi avevano tenuto schiavo."
+  danno: "Le persone schiavizzate, prima, durante e dopo: uccise dal lavoro e dalla guerra, poi impoverite dal debito. Nel 1804 furono massacrati anche molti dei coloni francesi rimasti."
+  prevale: "Gli ex schiavi, che sconfissero Napoleone. Sul piano economico, però, la Francia impose il suo prezzo per generazioni."
+  fonti: [dubois, ordinanza, geggus]
 prospettive:
   - parte: Insorti ed ex schiavi
     ruolo: vincitore

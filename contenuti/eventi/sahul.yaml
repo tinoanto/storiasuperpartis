@@ -18,6 +18,11 @@ potere:
   giustificazione: "La terra fu trattata come se non appartenesse a nessuno."
   riscontro: "Era abitata da decine di migliaia di anni. L’Alta Corte australiana respinse quella finzione nel 1992, due secoli dopo che era servita a prendere la terra."
   fonti: [mabo, clarkson]
+bilancio:
+  vantaggio: "I primi arrivati e i loro discendenti, che ebbero un continente senza toglierlo ad altri. Dal 1788 il vantaggio passò ai coloni britannici: terra e pascoli presi senza trattare."
+  danno: "All’inizio nessun popolo. Dopo il 1788 i popoli aborigeni e delle isole dello Stretto di Torres, privati della terra e colpiti da violenze e malattie."
+  prevale: "I primi abitanti per decine di migliaia di anni, poi lo Stato coloniale. I loro discendenti ci sono ancora, e dal 1992 la legge riconosce che la terra non era di nessuno solo nella versione dei coloni."
+  fonti: [clarkson, malaspinas, mabo]
 prospettive:
   - parte: Popoli aborigeni e delle isole dello Stretto di Torres
     ruolo: protagonista
