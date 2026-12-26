@@ -100,6 +100,7 @@ collegati:
   - {id: banda, nota: "La stessa Compagnia in Indonesia."}
   - {id: apartheid, nota: "Il regime che nacque da questa colonia."}
   - {id: vaiolo, nota: "La malattia che la accompagnò."}
+  - {id: shaka, nota: "I regni che la colonia incontrò a est."}
 fonti:
   - {id: riebeeck, tipo: primaria, citazione: "Jan van Riebeeck, Journal, 1651-1662, in particolare 5-6 aprile 1660", nota: "Voce della Compagnia, riporta parole khoikhoi."}
   - {id: giornale, tipo: primaria, citazione: "Daghregister del Capo, 1662-1713"}

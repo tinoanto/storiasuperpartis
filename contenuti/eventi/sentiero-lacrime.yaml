@@ -1,0 +1,124 @@
+id: sentiero-lacrime
+titolo: "Il Sentiero delle lacrime"
+inizio: 1830
+fine: 1842
+dataTesto: "1830-1842"
+periodoLocale: "Stati Uniti sudorientali"
+luoghi:
+  - {nome: "New Echota (Georgia)", lat: 34.54, lon: -84.91}
+  - {nome: "Vicksburg (Mississippi)", lat: 32.35, lon: -90.88}
+  - {nome: "Tahlequah (Oklahoma)", lat: 35.92, lon: -94.97}
+aree: [nord-america]
+temi: [migrazioni, colonialismo, diritti]
+inBreve: "Cherokee, choctaw, creek, chickasaw e seminole hanno fattorie, scuole, giornali e perfino una costituzione. Hanno anche terre perfette per il cotone. Una legge ne ordina il trasferimento oltre il Mississippi. La Corte suprema dà loro ragione e nessuno la ascolta. Migliaia muoiono di freddo e malattia, e con loro camminano gli schiavi che alcuni possedevano."
+antefatti:
+  - {quando: "1785-1828", testo: "Trattati garantiscono ai popoli del Sud le terre rimaste. I cherokee adottano un alfabeto inventato da Sequoyah e stampano un giornale bilingue.", fonti: [phoenix, perdue]}
+  - {quando: "1820-1829", testo: "Il prezzo del cotone e l’oro trovato in Georgia attirano coloni e speculatori. Andrew Jackson è eletto presidente.", fonti: [saunt], evento: indipendenza-usa}
+fatti:
+  - {testo: "Il 28 maggio 1830 l’Indian Removal Act passò alla Camera per cinque voti.", fonti: [legge1830]}
+  - {testo: "Nel 1832 la Corte suprema dichiarò illegali le leggi della Georgia sui cherokee. Il governo continuò.", fonti: [worcester]}
+  - {testo: "I choctaw partirono per primi, nell’inverno del 1831. Un viaggiatore francese li vide attraversare il Mississippi tra i ghiacci.", fonti: [tocqueville]}
+  - {testo: "Nel 1838 circa 7.000 soldati presero i cherokee dalle case e li chiusero in campi. Dei circa 16.000 deportati ne morirono forse 4.000. Thornton stima una perdita doppia, contando anche le mancate nascite.", fonti: [butler, burnett, thornton]}
+  - {testo: "Tra tutti i popoli furono trasferite circa 60-80.000 persone. Con loro andarono migliaia di africani schiavizzati.", fonti: [saunt, perdue]}
+  - {testo: "I seminole combatterono in Florida per sette anni, insieme a comunità nere.", fonti: [saunt]}
+potere:
+  rapporto: "Governo, Stati e milizie contro comunità che avevano scelto i tribunali invece delle armi."
+  giustificazione: "Proteggerli dall’estinzione, lasciando spazio alla civiltà."
+  riscontro: "I trattati furono spesso firmati da minoranze o sotto minaccia. Quello cherokee da un gruppo che non rappresentava la nazione."
+  fonti: [jackson, ross, saunt]
+bilancio:
+  vantaggio: "Coltivatori di cotone, speculatori e banche, anche di New York."
+  danno: "I popoli deportati. Gli schiavi neri, sia al loro seguito sia nelle nuove piantagioni."
+  prevale: "Gli Stati Uniti."
+  fonti: [saunt, legge1830]
+prospettive:
+  - parte: "Andrew Jackson e i sostenitori"
+    ruolo: responsabile
+    sintesi: "Quale uomo buono preferirebbe foreste e qualche migliaio di selvaggi a città e fattorie prospere?"
+    racconto: "Così al Congresso nel 1830. Si presentava come un padre severo. Aveva combattuto con alleati cherokee e poi tolse loro la terra."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra per i bianchi, voti, cotone."
+      timori: "Guerra tra Stati e governo federale."
+      convinzioni: "Due razze non possono vivere vicine."
+    fonti: [jackson]
+  - parte: "La nazione cherokee"
+    ruolo: vittima
+    sintesi: "Siamo privati di tutto, anche del nome di uomini liberi."
+    racconto: "Il capo John Ross raccolse oltre 15.000 firme contro il falso trattato. Le donne cherokee avevano scritto già nel 1818 di essere le madri della terra."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare, secondo i trattati."
+      timori: "La dispersione, la fine."
+      convinzioni: "La legge vale anche per il più forte."
+    fonti: [ross, donne, phoenix]
+  - parte: "Il gruppo del trattato"
+    ruolo: terzo
+    sintesi: "Ho firmato la mia condanna a morte."
+    racconto: "John Ridge ed Elias Boudinot erano convinti che restare significasse sparire. Nel 1839 furono uccisi da altri cherokee."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare qualcosa vendendo tutto."
+      timori: "Lo sterminio."
+      convinzioni: "Una nazione può vivere altrove."
+    fonti: [ridge, perdue]
+  - parte: "Soldati e testimoni bianchi"
+    ruolo: osservatore
+    sintesi: "Li vidi caricare come bestiame su seicentoquarantacinque carri."
+    racconto: "John Burnett, soldato e interprete, scrisse i ricordi a ottant’anni. Il missionario Butler camminò con loro. Il Senato ricevette centinaia di petizioni di donne bianche contrarie."
+    voce: diretta
+    interessi: "Fermare un’ingiustizia, o almeno raccontarla."
+    fonti: [burnett, butler]
+  - parte: "Schiavi dei cherokee"
+    ruolo: vittima
+    sintesi: "Camminavamo anche noi, e portavamo i loro bagagli."
+    racconto: "Circa 1.600 persone schiavizzate vivevano tra i cherokee. Cacciavano, curavano, montavano la guardia durante la marcia. Liberate nel 1866, ottennero la cittadinanza cherokee e la difesero in tribunale fino al 2017."
+    voce: altrui
+    motivi:
+      obiettivi: "Libertà."
+      timori: "Restare doppiamente invisibili."
+      convinzioni: "Anche noi siamo di questa nazione."
+    fonti: [saunt, perdue]
+intreccio: "I popoli del Sud fecero ciò che era stato chiesto loro: scuole, leggi, agricoltura, e alcuni anche schiavi. Proprio il successo rendeva più difficile cacciarli con la scusa della civiltà. Rimasero il cotone, l’oro e un presidente deciso."
+vociMancanti: "I morti senza tomba lungo tre strade e due fiumi. I creek incatenati nel 1836. I bambini, che morirono per primi nei campi."
+valutazione:
+  consenso:
+    - {testo: "Fu una deportazione di massa decisa dal governo, contro i propri trattati.", fonti: [saunt, perdue]}
+  contesi:
+    - {testo: "Quanti cherokee morirono. Da 2.000 a 8.000, secondo il metodo.", fonti: [thornton, butler]}
+    - {testo: "Se si debba parlare di genocidio o pulizia etnica.", fonti: [saunt, thornton]}
+  miti:
+    - {mito: "Jackson disse: il giudice Marshall ha deciso, ora applichi lui la sentenza.", realta: "La frase fu riportata decenni dopo. Il comportamento fu comunque quello.", fonti: [worcester, perdue]}
+    - {mito: "I nativi erano nomadi senza proprietà.", realta: "Avevano villaggi, campi, mulini, traghetti e una costituzione scritta.", fonti: [phoenix, perdue]}
+certezza: {livello: alto, motivazione: "Leggi, petizioni, conti dell’esercito e testimoni concordano. Le morti sono stimate."}
+conseguenze:
+  breve:
+    - {testo: "In dieci anni quelle terre diventano il centro mondiale del cotone, coltivato da schiavi.", fonti: [saunt]}
+  lungo:
+    - {testo: "Le nazioni deportate ricostruiscono scuole e governi in Oklahoma, dove vivono ancora.", fonti: [perdue]}
+    - {testo: "Nel 2020 la Corte suprema riconosce che la riserva creek non è mai stata abolita.", fonti: [mcgirt]}
+lettura:
+  testo:
+    - "I cherokee vinsero in tribunale. Non servì. Non mancava una legge, mancava chi volesse obbedirle quando costava qualcosa."
+    - "Alcune delle vittime possedevano altre persone, e le portarono con sé. Dirlo non diminuisce il torto subito. Impedisce solo di lasciare di nuovo indietro chi, in quella fila, portava i bagagli."
+  fonti: [ross, donne, jackson, saunt]
+collegati:
+  - {id: re-filippo, nota: "Le guerre per la terra nel New England."}
+  - {id: indipendenza-usa, nota: "La nascita dello Stato che firmò i trattati."}
+  - {id: little-bighorn, nota: "L’espansione arriva alle pianure."}
+  - {id: acadiani, nota: "Un’altra deportazione nel continente."}
+fonti:
+  - {id: legge1830, tipo: primaria, citazione: "Indian Removal Act, 28 maggio 1830"}
+  - {id: jackson, tipo: primaria, citazione: "Andrew Jackson, messaggio al Congresso, 6 dicembre 1830"}
+  - {id: worcester, tipo: primaria, citazione: "Corte suprema degli Stati Uniti, Worcester contro Georgia, 3 marzo 1832"}
+  - {id: ross, tipo: primaria, citazione: "John Ross, lettera al Senato e alla Camera, 28 settembre 1836"}
+  - {id: donne, tipo: primaria, citazione: "Petizioni delle donne cherokee, 1817 e 1818"}
+  - {id: ridge, tipo: primaria, citazione: "Elias Boudinot, lettere e articoli a favore del trattato, 1837"}
+  - {id: phoenix, tipo: primaria, citazione: "Cherokee Phoenix, 1828-1834, e Costituzione cherokee, 1827"}
+  - {id: butler, tipo: primaria, citazione: "Elizur Butler, lettere, 1838-1839", nota: "Medico missionario, autore della stima di 4.000 morti."}
+  - {id: burnett, tipo: primaria, citazione: "John G. Burnett, ricordi, 1890", nota: "Scritti cinquant’anni dopo, con alcune imprecisioni."}
+  - {id: tocqueville, tipo: primaria, citazione: "Alexis de Tocqueville, La democrazia in America, 1835"}
+  - {id: mcgirt, tipo: primaria, citazione: "Corte suprema degli Stati Uniti, McGirt contro Oklahoma, 9 luglio 2020"}
+  - {id: saunt, tipo: secondaria, citazione: "C. Saunt, Unworthy Republic, 2020"}
+  - {id: perdue, tipo: secondaria, citazione: "T. Perdue, M. D. Green, The Cherokee Nation and the Trail of Tears, 2007"}
+  - {id: thornton, tipo: secondaria, citazione: "R. Thornton, «Cherokee Population Losses during the Trail of Tears», Ethnohistory 31, 1984", nota: "Demografo cherokee."}

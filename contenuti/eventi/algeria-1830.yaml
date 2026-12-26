@@ -1,0 +1,110 @@
+id: algeria-1830
+titolo: "La conquista francese dell’Algeria"
+inizio: 1830
+fine: 1875
+dataTesto: "1830-1875"
+periodoLocale: "reggenza ottomana di Algeri"
+luoghi:
+  - {nome: "Algeri", lat: 36.75, lon: 3.06}
+  - {nome: "Costantina", lat: 36.37, lon: 6.61}
+  - {nome: "Dahra", lat: 36.25, lon: 0.77}
+  - {nome: "Mascara", lat: 35.4, lon: 0.14}
+aree: [vicino-oriente-nord-africa]
+temi: [colonialismo, guerre]
+inBreve: "Tutto comincia con un debito non pagato e un ventaglio in faccia a un console. Un re impopolare cerca una vittoria e sbarca ad Algeri. Per vincere la resistenza i generali bruciano i raccolti e affumicano centinaia di persone nelle grotte. Lo scrivono loro stessi. In quarant’anni la popolazione algerina cala di centinaia di migliaia, forse di un terzo."
+antefatti:
+  - {quando: "1793-1827", testo: "Algeri vende grano alla Francia rivoluzionaria e non è pagata. Nel 1827 il governatore Hussein colpisce il console con uno scacciamosche.", fonti: [hamdan, brower]}
+  - {quando: "XVI-XIX secolo", testo: "I corsari di Algeri catturano e schiavizzano marinai europei. Nel 1830 l’attività è quasi finita.", fonti: [brower]}
+fatti:
+  - {testo: "Il 14 giugno 1830 sbarcarono circa 37.000 soldati. Il 5 luglio Algeri si arrese in cambio della promessa di rispettare religione, beni e donne.", fonti: [capitolazione]}
+  - {testo: "Nel 1833 una commissione francese scrisse che la promessa era stata tradita: avevamo superato in barbarie i barbari.", fonti: [commissione]}
+  - {testo: "L’emiro Abd el-Kader unì molte tribù e resistette fino al 1847.", fonti: [abdelkader]}
+  - {testo: "Il maresciallo Bugeaud ordinò di distruggere raccolti e mandrie. Nel giugno 1845 il colonnello Pélissier fece morire con il fumo centinaia di persone, forse oltre 700, nelle grotte del Dahra.", fonti: [bugeaud, pelissier]}
+  - {testo: "Tra guerra, carestia del 1866-1868 ed epidemie, la popolazione scese da circa 3 milioni a poco più di 2 nel 1872. Kateb stima centinaia di migliaia di morti di guerra.", fonti: [kateb, brower]}
+potere:
+  rapporto: "Il più grande esercito d’Europa, fino a 100.000 uomini, contro tribù spesso divise."
+  giustificazione: "Vendicare un’offesa, fermare i pirati, portare civiltà."
+  riscontro: "Il governo cercava prestigio prima delle elezioni. Il tesoro di Algeri pagò la spedizione."
+  fonti: [commissione, hamdan, brower]
+bilancio:
+  vantaggio: "Ufficiali in carriera, speculatori, coloni europei."
+  danno: "I contadini e le tribù algerine, privati di vite, terre e scuole."
+  prevale: "La Francia, fino al 1962."
+  fonti: [tocqueville, kateb]
+prospettive:
+  - parte: "Generali e governo francesi"
+    ruolo: responsabile
+    sintesi: "Uccidere tutti gli uomini sopra i quindici anni, prendere donne e bambini. In una parola, annientare chi non striscia ai nostri piedi."
+    racconto: "Lo scrisse il colonnello Montagnac a un amico. Bugeaud chiedeva dove ci fossero acqua buona e terre fertili, per metterci coloni senza chiedere di chi fossero."
+    voce: diretta
+    motivi:
+      obiettivi: "Vittoria, terra, promozioni."
+      timori: "Una guerra senza fine."
+      convinzioni: "Con gli arabi valgono altre regole."
+    fonti: [montagnac, bugeaud, pelissier]
+  - parte: "Abd el-Kader e la resistenza"
+    ruolo: sconfitto
+    sintesi: "Se foste ben informati, sapreste che combattiamo per la nostra casa."
+    racconto: "Studioso e poeta, creò uno Stato con monete e giudici. Punì duramente le tribù ostili. Catturato e ingannato sull’esilio, nel 1860 salvò a Damasco migliaia di cristiani da un massacro."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato musulmano indipendente."
+      timori: "La divisione tra tribù."
+      convinzioni: "Chi difende la propria terra ha Dio con sé."
+    fonti: [abdelkader]
+  - parte: "Abitanti di Algeri"
+    ruolo: vittima
+    sintesi: "Ci avevate promesso le leggi della civiltà."
+    racconto: "Hamdan Khodja, notabile, scrisse a Parigi nel 1833 un libro in francese. Elenca moschee distrutte, ossa di cimiteri spedite a Marsiglia, case occupate. Citava ai francesi i loro stessi filosofi."
+    voce: diretta
+    motivi:
+      obiettivi: "Il rispetto dei patti."
+      timori: "Perdere tutto legalmente."
+      convinzioni: "La libertà vale anche per noi."
+    fonti: [hamdan]
+  - parte: "Francesi divisi"
+    ruolo: osservatore
+    sintesi: "Abbiamo reso la società musulmana molto più misera, più ignorante e più barbara."
+    racconto: "Lo scrisse Tocqueville nel 1847. Lo stesso autore aveva ritenuto necessario bruciare i raccolti. Alla Camera altri chiesero di andarsene e furono pochi."
+    voce: diretta
+    interessi: "Grandezza della nazione, e una coscienza tranquilla."
+    fonti: [tocqueville]
+intreccio: "Una lite commerciale servì a un re in difficoltà. Caduto il re, nessun governo osò rinunciare a una conquista. La resistenza fu usata per giustificare metodi sempre più duri, e i metodi per creare nuova resistenza."
+vociMancanti: "Le donne e i bambini delle grotte. Le tribù cancellate dai registri. I soldati francesi poveri, morti soprattutto di febbri, che non avevano scelto l’Africa."
+valutazione:
+  consenso:
+    - {testo: "La conquista fu condotta con una violenza estrema contro i civili, documentata dagli stessi autori.", fonti: [brower, kateb, gallois]}
+  contesi:
+    - {testo: "Quanti morirono per violenza e quanti per fame ed epidemie. Le stime della popolazione del 1830 vanno da 2 a oltre 4 milioni.", fonti: [kateb, brower]}
+    - {testo: "Se si debba parlare di genocidio. Alcuni studiosi usano il termine per singoli episodi o per l’insieme, altri parlano di guerra di sterminio senza un piano unico.", fonti: [gallois, brower]}
+  miti:
+    - {mito: "La Francia trovò una terra senza cultura.", realta: "Le scuole coraniche erano diffuse. Generali francesi annotarono che l’alfabetizzazione era simile a quella dei loro contadini. Poi crollò.", fonti: [tocqueville, kateb]}
+certezza: {livello: alto, motivazione: "I crimini sono ammessi nelle lettere e nei rapporti degli esecutori. Il totale delle vittime è incerto."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1871 una grande rivolta in Cabilia porta alla confisca di centinaia di migliaia di ettari.", fonti: [kateb]}
+  lungo:
+    - {testo: "Gli algerini diventano sudditi francesi senza cittadinanza, salvo rinunciare allo statuto musulmano.", fonti: [senato]}
+    - {testo: "La guerra d’indipendenza del 1954-1962 chiude un secolo e più di dominio.", fonti: [brower]}
+lettura:
+  testo:
+    - "Pélissier fece rapporto e il suo capo lo difese. Un anno di polemiche a Parigi non gli costò il grado, e divenne maresciallo. Non mancavano le informazioni. Mancava chi ritenesse uomini quelli delle grotte."
+    - "Abd el-Kader salvò dei cristiani tredici anni dopo la propria sconfitta. Napoleone III gli mandò una medaglia. L’Algeria, intanto, era diventata tre dipartimenti francesi."
+  fonti: [montagnac, hamdan, abdelkader, brower]
+collegati:
+  - {id: napoleone, nota: "La precedente invasione francese, in Egitto."}
+  - {id: libia, nota: "La conquista italiana della terra vicina."}
+  - {id: tratta-transahariana, nota: "Schiavitù e corsari nel Nord Africa."}
+fonti:
+  - {id: capitolazione, tipo: primaria, citazione: "Convenzione tra il generale de Bourmont e il dey di Algeri, 5 luglio 1830"}
+  - {id: commissione, tipo: primaria, citazione: "Rapporto della Commissione d’Africa, 7 luglio 1833", nota: "Ammissione ufficiale francese."}
+  - {id: hamdan, tipo: primaria, citazione: "Hamdan Khodja, Le Miroir, 1833", nota: "Voce algerina."}
+  - {id: abdelkader, tipo: primaria, citazione: "Abd el-Kader, lettere e autobiografia scritta in prigionia, 1848-1849"}
+  - {id: bugeaud, tipo: primaria, citazione: "Thomas-Robert Bugeaud, discorsi e ordini, 1840-1846"}
+  - {id: pelissier, tipo: primaria, citazione: "Aimable Pélissier, rapporto sulle grotte del Dahra, giugno 1845", nota: "Ammissione del responsabile."}
+  - {id: montagnac, tipo: primaria, citazione: "Lucien de Montagnac, Lettres d’un soldat, 1837-1845, edite 1885"}
+  - {id: tocqueville, tipo: primaria, citazione: "Alexis de Tocqueville, scritti sull’Algeria, 1841-1847"}
+  - {id: senato, tipo: primaria, citazione: "Francia, senatoconsulto del 14 luglio 1865"}
+  - {id: kateb, tipo: secondaria, citazione: "K. Kateb, Européens, «indigènes» et Juifs en Algérie, 2001", nota: "Demografo algerino-francese."}
+  - {id: brower, tipo: secondaria, citazione: "B. C. Brower, A Desert Named Peace, 2009"}
+  - {id: gallois, tipo: secondaria, citazione: "W. Gallois, A History of Violence in the Early Algerian Colony, 2013"}

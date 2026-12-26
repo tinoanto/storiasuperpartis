@@ -1,0 +1,125 @@
+id: napoleone
+titolo: "Napoleone e l’Europa"
+inizio: 1803
+fine: 1815
+dataTesto: "1803-1815"
+periodoLocale: "Primo impero francese"
+luoghi:
+  - {nome: "Parigi", lat: 48.86, lon: 2.35}
+  - {nome: "Austerlitz (Slavkov)", lat: 49.15, lon: 16.88}
+  - {nome: "Madrid", lat: 40.42, lon: -3.7}
+  - {nome: "Borodino", lat: 55.52, lon: 35.82}
+  - {nome: "Waterloo", lat: 50.68, lon: 4.41}
+aree: [europa, vicino-oriente-nord-africa, mesoamerica-caraibi]
+temi: [guerre, diritti]
+inBreve: "Un ufficiale corso si fa imperatore di una repubblica stanca. In dodici anni porta in mezza Europa un codice di leggi uguali e la coscrizione, ruba quadri e corone, rimette in catene gli schiavi dei Caraibi. Contro di lui, monarchie che difendono i popoli e soprattutto se stesse. I morti si contano in milioni."
+antefatti:
+  - {quando: "1792-1799", testo: "La Francia rivoluzionaria combatte contro quasi tutte le monarchie. L’esercito diventa la via per salire.", fonti: [broers], evento: rivoluzione-francese}
+  - {quando: "1798-1801", testo: "Bonaparte invade l’Egitto. Il Cairo si ribella e i francesi sparano sulla moschea di al-Azhar.", fonti: [jabarti]}
+fatti:
+  - {testo: "Nel 1802 Napoleone ristabilì la schiavitù nelle colonie. A Haiti perse un esercito, e in Guadalupa vinse con migliaia di morti.", fonti: [decreto1802]}
+  - {testo: "Nel 1804 il Codice civile garantì l’uguaglianza degli uomini davanti alla legge e la proprietà. Sottomise la moglie al marito.", fonti: [codice]}
+  - {testo: "Nel maggio 1808 Madrid insorse. Seguirono sei anni di guerriglia, rappresaglie, fame. In tutta la penisola morirono centinaia di migliaia di persone.", fonti: [goya, esdaile]}
+  - {testo: "Nel 1812 oltre 500.000 uomini, meno della metà francesi, entrarono in Russia. Ne tornò una piccola parte.", fonti: [walter, esdaile]}
+  - {testo: "Le stime dei morti di tutte le guerre vanno da circa 3 a oltre 6 milioni, civili compresi.", fonti: [esdaile]}
+potere:
+  rapporto: "L’esercito più potente d’Europa contro coalizioni pagate da Londra. Sotto entrambi, contadini arruolati a forza."
+  giustificazione: "Napoleone: porto libertà e ordine. I re: difendiamo l’indipendenza dei popoli."
+  riscontro: "Mise fratelli e cognati sui troni. I vincitori del 1815 divisero poi le terre senza chiedere ai popoli."
+  fonti: [vienna, broers]
+bilancio:
+  vantaggio: "La Gran Bretagna, padrona dei mari. Russia e Prussia. I borghesi che comprarono beni della Chiesa."
+  danno: "I soldati di leva di ogni paese. I civili di Spagna, Russia, Calabria. Le persone di nuovo schiave."
+  prevale: "Le monarchie, ma le leggi francesi restarono in molti paesi."
+  fonti: [vienna, decreto1802, broers]
+prospettive:
+  - parte: "Napoleone"
+    ruolo: responsabile
+    sintesi: "La mia vera gloria è il Codice civile. Quella nulla potrà cancellarla."
+    racconto: "Lo disse a Sant’Elena, dove costruì con cura la propria leggenda. A Metternich, nel 1813, avrebbe detto che un uomo come lui se ne infischia della vita di un milione di uomini."
+    voce: diretta
+    motivi:
+      obiettivi: "Gloria, un’Europa guidata da Parigi."
+      timori: "Che una sola sconfitta bastasse a cancellarlo."
+      convinzioni: "L’ordine vale più della libertà."
+    fonti: [santelena, metternich]
+  - parte: "Le monarchie alleate"
+    ruolo: vincitore
+    sintesi: "Difendiamo l’Europa dal tiranno."
+    racconto: "La Gran Bretagna finanziò tutte le coalizioni e bombardò Copenaghen, capitale neutrale, nel 1807. Lo zar temeva che la sua nobiltà pagasse le idee francesi."
+    voce: altrui
+    motivi:
+      obiettivi: "Equilibrio, commercio, troni sicuri."
+      timori: "La rivoluzione, anche in casa."
+      convinzioni: "I re legittimi garantiscono la pace."
+    fonti: [vienna, esdaile]
+  - parte: "Popoli occupati"
+    ruolo: vittima
+    sintesi: "Con ragione o senza."
+    racconto: "È la didascalia di Goya sotto uomini infilzati e fucilati. In Calabria e in Spagna si insorse contro tasse, leva e saccheggi. Altri spagnoli e italiani collaborarono, sperando in riforme vere."
+    voce: diretta
+    motivi:
+      obiettivi: "Essere lasciati in pace."
+      timori: "Fame e rappresaglie, da entrambi."
+      convinzioni: "Dio, il re, il paese."
+    fonti: [goya, broers]
+  - parte: "Un soldato"
+    ruolo: terzo
+    sintesi: "Vidi uomini uccidersi per un pezzo di pane."
+    racconto: "Jakob Walter, tessitore del Württemberg arruolato due volte, tornò dalla Russia coperto di pidocchi. La madre non lo riconobbe. Nel diario non c’è una parola sulla causa per cui combatteva."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Il freddo."
+      convinzioni: "La Provvidenza."
+    fonti: [walter]
+  - parte: "Egiziani e schiavi delle colonie"
+    ruolo: vittima
+    sintesi: "Hanno detto di venire a liberarci."
+    racconto: "Al-Jabarti ammirò la biblioteca dei francesi e derise la loro pretesa di amare l’islam. In Guadalupa Louis Delgrès si fece esplodere con trecento compagni pur di non tornare schiavo."
+    voce: diretta
+    motivi:
+      obiettivi: "Libertà, rispetto."
+      timori: "Il ritorno dei padroni."
+      convinzioni: "La resistenza all’oppressione è un diritto naturale."
+    fonti: [jabarti, delgres]
+intreccio: "Una rivoluzione minacciata creò un esercito enorme, e l’esercito aveva bisogno di guerre per mantenersi. Ogni vittoria imponeva al vicino un’umiliazione, e ogni umiliazione una nuova coalizione. Londra non poteva accettare un padrone del continente, né lui un padrone dei mari."
+vociMancanti: "Le donne violentate e affamate nella guerra di Spagna. I polacchi mandati a combattere gli haitiani. I cavalli, i villaggi bruciati per ritirata, chi morì di tifo in ospedali senza nome."
+valutazione:
+  consenso:
+    - {testo: "Le riforme giuridiche sopravvissero all’impero. Il costo umano fu altissimo.", fonti: [broers, esdaile]}
+  contesi:
+    - {testo: "Quanti morirono.", fonti: [esdaile]}
+    - {testo: "Se le guerre furono soprattutto volute da lui o anche dai suoi avversari.", fonti: [broers, esdaile]}
+  miti:
+    - {mito: "Era bassissimo.", realta: "Era di statura media per il suo tempo. La caricatura inglese ha vinto.", fonti: [broers]}
+    - {mito: "Liberò gli schiavi e i popoli.", realta: "Ristabilì la schiavitù, e i popoli li diede in regno ai parenti.", fonti: [decreto1802, broers]}
+certezza: {livello: alto, motivazione: "Documenti di ogni parte. I morti civili sono la cifra meno sicura."}
+conseguenze:
+  breve:
+    - {testo: "Il congresso di Vienna rimette sul trono i re e ridisegna i confini.", fonti: [vienna]}
+  lungo:
+    - {testo: "Il codice influenza le leggi di decine di paesi.", fonti: [codice]}
+    - {testo: "Il nazionalismo tedesco, italiano e spagnolo cresce combattendo contro o con lui.", fonti: [broers]}
+lettura:
+  testo:
+    - "Le statue ricordano le battaglie. Jakob Walter ricordava i pidocchi. Hanno vissuto la stessa guerra, e solo uno dei due racconti viene insegnato con ammirazione."
+    - "Il Codice disse agli uomini che erano uguali. Due anni prima lo stesso governo aveva deciso che in Guadalupa non lo erano. Delgrès lo scrisse ai posteri prima di morire, chiedendo una lacrima."
+  fonti: [walter, codice, delgres, broers]
+collegati:
+  - {id: rivoluzione-francese, nota: "Le idee e le guerre che ereditò."}
+  - {id: haiti, nota: "L’esercito che perse per ristabilire la schiavitù."}
+  - {id: spartizioni-polonia, nota: "I polacchi che sperarono in lui."}
+  - {id: indipendenze-latinoamericane, nota: "L’effetto dell’invasione della Spagna in America."}
+fonti:
+  - {id: codice, tipo: primaria, citazione: "Code civil des Français, 1804"}
+  - {id: decreto1802, tipo: primaria, citazione: "Legge del 20 maggio 1802 sulla schiavitù nelle colonie"}
+  - {id: delgres, tipo: primaria, citazione: "Louis Delgrès, proclama «All’universo intero», 10 maggio 1802"}
+  - {id: santelena, tipo: primaria, citazione: "C.-T. de Montholon, Récits de la captivité, 1847", nota: "Parole riportate, a fini di leggenda."}
+  - {id: metternich, tipo: primaria, citazione: "K. von Metternich, Memorie, colloquio di Dresda del 1813", nota: "Avversario, scrisse anni dopo."}
+  - {id: goya, tipo: primaria, citazione: "Francisco Goya, I disastri della guerra, 1810-1820"}
+  - {id: walter, tipo: primaria, citazione: "Jakob Walter, Diario di un soldato napoleonico, circa 1830"}
+  - {id: jabarti, tipo: primaria, citazione: "Abd al-Rahman al-Jabarti, cronache dell’occupazione francese, 1798-1801", nota: "Studioso egiziano."}
+  - {id: vienna, tipo: primaria, citazione: "Atto finale del congresso di Vienna, 9 giugno 1815"}
+  - {id: broers, tipo: secondaria, citazione: "M. Broers, Europe under Napoleon, 1996, ed. 2015"}
+  - {id: esdaile, tipo: secondaria, citazione: "C. Esdaile, Napoleon’s Wars, 2007"}

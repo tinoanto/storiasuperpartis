@@ -138,17 +138,17 @@
     - vaiolo
 - epoca: 1800 – 1945
   eventi:
-    - {quando: "1803-1815", titolo: "Napoleone e l’Europa"}
-    - {quando: "1804", titolo: "Il califfato di Sokoto"}
-    - {quando: "1808-1826", titolo: "Le indipendenze dell’America latina"}
-    - {quando: "1816-1828", titolo: "Shaka e il regno zulu"}
+    - napoleone
+    - sokoto
+    - indipendenze-latinoamericane
+    - shaka
     - tasmania
-    - {quando: "1825-1830", titolo: "La guerra di Giava"}
-    - {quando: "1830-1847", titolo: "La conquista francese dell’Algeria"}
-    - {quando: "1830-1838", titolo: "Il Sentiero delle lacrime"}
-    - {quando: "1833-1888", titolo: "L’abolizione della schiavitù"}
+    - giava-1825
+    - algeria-1830
+    - sentiero-lacrime
+    - abolizione-schiavitu
     - guerra-oppio
-    - {quando: "1845-1852", titolo: "La grande fame irlandese"}
+    - fame-irlandese
     - {quando: "1845-1872", titolo: "Le guerre per la terra dei maori"}
     - {quando: "1846-1873", titolo: "Lo sterminio dei nativi della California"}
     - {quando: "1848", titolo: "Le rivoluzioni del 1848"}

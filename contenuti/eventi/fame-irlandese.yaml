@@ -1,0 +1,121 @@
+id: fame-irlandese
+titolo: "La grande fame irlandese"
+inizio: 1845
+fine: 1852
+dataTesto: "1845-1852"
+periodoLocale: "Irlanda nel Regno Unito"
+luoghi:
+  - {nome: "Skibbereen", lat: 51.55, lon: -9.27}
+  - {nome: "Dublino", lat: 53.35, lon: -6.26}
+  - {nome: "Grosse Île (Québec)", lat: 47.03, lon: -70.67}
+aree: [europa, nord-america]
+temi: [economia, migrazioni, epidemie]
+inBreve: "Un fungo distrugge le patate in tutta Europa. Solo in Irlanda ne muore un milione di persone, perché tre milioni di poveri mangiano quasi solo quelle e pagano l’affitto con il resto. Il paese fa parte dello Stato più ricco del mondo. Dai porti continuano a partire grano e bestiame. Un altro milione parte sulle navi."
+antefatti:
+  - {quando: "1650-1800", testo: "Dopo le confische quasi tutta la terra è di grandi proprietari protestanti, spesso lontani.", fonti: [ograda], evento: cromwell-irlanda}
+  - {quando: "1801-1845", testo: "L’Irlanda è unita alla Gran Bretagna. La popolazione supera gli otto milioni. Commissioni parlamentari avvertono che milioni di persone sono a rischio.", fonti: [devon, ograda]}
+fatti:
+  - {testo: "Nell’autunno 1845 la peronospora distrusse un terzo del raccolto, nel 1846 quasi tutto.", fonti: [ograda]}
+  - {testo: "Il governo conservatore di Peel comprò mais. Quello liberale di Russell, dal 1846, limitò gli aiuti e affidò i poveri a lavori pubblici pagati pochissimo.", fonti: [trevelyan, ograda]}
+  - {testo: "Nel 1847 le mense nutrirono fino a tre milioni di persone al giorno. Funzionavano, e furono chiuse dopo pochi mesi.", fonti: [trevelyan, ograda]}
+  - {testo: "Morì circa un milione di persone, soprattutto di tifo e dissenteria. È una stima, perché non c’era un registro. Tra uno e due milioni emigrarono.", fonti: [ograda]}
+  - {testo: "Centinaia di migliaia furono sfrattate. Chi aveva più di un quarto d’acro di terra doveva cederlo per ricevere aiuto.", fonti: [gregory, ograda]}
+potere:
+  rapporto: "Un parlamento lontano, dove sedevano molti proprietari, davanti a contadini senza voto."
+  giustificazione: "Il mercato farà arrivare il cibo. Gli aiuti rendono pigri."
+  riscontro: "Le mense del 1847 dimostrarono che si poteva sfamare tutti. Si scelse di smettere."
+  fonti: [trevelyan, ograda]
+bilancio:
+  vantaggio: "Proprietari che allargarono i pascoli, mercanti di grano, contadini medi che presero le terre vuote."
+  danno: "Braccianti e piccoli affittuari cattolici dell’ovest, spesso di lingua irlandese."
+  prevale: "L’ordine dei proprietari, per altri quarant’anni."
+  fonti: [gregory, ograda]
+prospettive:
+  - parte: "Contadini irlandesi"
+    ruolo: vittima
+    sintesi: "Signore, moriamo a poco a poco, e la terra ci guarda."
+    racconto: "Lettere ai proprietari e canti in irlandese raccontano porte chiuse dall’interno, perché nessuno vedesse. Asenath Nicholson trovò una donna che portava in braccio il figlio morto chiedendo una bara."
+    voce: diretta
+    motivi:
+      obiettivi: "Mangiare e tenere la casa."
+      timori: "L’ospizio, dove le famiglie venivano divise."
+      convinzioni: "Una maledizione, o un’ingiustizia."
+    fonti: [folklore, nicholson]
+  - parte: "Trevelyan e il governo"
+    ruolo: responsabile
+    sintesi: "Il vero male è il carattere egoista e turbolento di questo popolo."
+    racconto: "Funzionario del Tesoro, vide nella fame un colpo diretto della Provvidenza per correggere l’Irlanda. Lavorava giorno e notte ed era convinto di essere giusto."
+    voce: diretta
+    motivi:
+      obiettivi: "Ridurre la spesa, modernizzare."
+      timori: "Una dipendenza senza fine."
+      convinzioni: "Il commercio libero è legge di Dio."
+    fonti: [trevelyan]
+  - parte: "Proprietari"
+    ruolo: terzo
+    sintesi: "Senza affitti andremo in rovina anche noi."
+    racconto: "Alcuni si indebitarono per aiutare. Altri demolirono i villaggi mentre pioveva. Molti pagarono il viaggio in America ai propri affittuari perché costava meno che sfamarli."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare le tenute."
+      timori: "Le tasse per i poveri e la vendetta."
+      convinzioni: "La terra è nostra e l’affitto è dovuto."
+    fonti: [devon, ograda]
+  - parte: "Chi aiutò"
+    ruolo: osservatore
+    sintesi: "Lo diciamo con vergogna, davanti a questi scheletri."
+    racconto: "I quaccheri aprirono le prime cucine e nel 1849 smisero, dichiarando che solo lo Stato avrebbe potuto bastare. I choctaw, deportati sedici anni prima, mandarono 170 dollari."
+    voce: diretta
+    interessi: "Salvare vite, senza interesse."
+    fonti: [quaccheri, choctaw]
+  - parte: "Nazionalisti"
+    ruolo: sconfitto
+    sintesi: "L’Onnipotente mandò la malattia, ma la carestia la fecero gli inglesi."
+    racconto: "John Mitchel lo scrisse in esilio. Molti emigrati portarono questa certezza in America."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza."
+      timori: "La scomparsa del popolo."
+      convinzioni: "Fu voluta."
+    fonti: [mitchel]
+intreccio: "Le confische di due secoli prima avevano spinto i poveri su terre minuscole, dove solo la patata bastava. Il fungo colpì la pianta. L’affitto, la legge e una certa idea dell’economia colpirono le persone."
+vociMancanti: "I morti di Skibbereen, in fosse senza nome. I bambini mandati in Australia dagli orfanotrofi. La lingua irlandese, che perse la metà dei parlanti."
+valutazione:
+  consenso:
+    - {testo: "Il disastro naturale divenne carestia per la povertà e per le scelte del governo.", fonti: [ograda, gray]}
+  contesi:
+    - {testo: "Quanto contarono le esportazioni. Dal 1847 entrò più grano di quanto ne uscisse, ma nell’inverno decisivo del 1846 mancò.", fonti: [ograda, gray]}
+    - {testo: "Se fu genocidio. La maggior parte degli storici lo esclude, perché manca l’intento di distruggere. Coogan lo sostiene. Pochi negano la responsabilità del governo.", fonti: [coogan, ograda, gray]}
+  miti:
+    - {mito: "In Irlanda non c’era altro cibo.", realta: "C’erano cereali, burro, bestiame. I poveri non potevano comprarli.", fonti: [ograda]}
+    - {mito: "La regina Vittoria diede solo cinque sterline.", realta: "Ne donò duemila. Fu la maggiore donazione singola, e comunque poca cosa.", fonti: [gray]}
+certezza: {livello: alto, motivazione: "Rapporti, giornali e memoria orale concordano. Il numero dei morti è una stima solida."}
+conseguenze:
+  breve:
+    - {testo: "In dieci anni la popolazione scende di circa un quarto e continua a calare per un secolo.", fonti: [ograda]}
+  lungo:
+    - {testo: "Gli irlandesi d’America sostengono le lotte per l’indipendenza.", fonti: [mitchel]}
+    - {testo: "Nel 1997 il primo ministro Blair riconosce che chi governava a Londra tradì il popolo irlandese.", fonti: [blair]}
+lettura:
+  testo:
+    - "Trevelyan non odiava gli irlandesi più di molti suoi colleghi. Credeva in una regola, e guardò morire un milione di persone per non romperla. È una forma di colpa che non ha bisogno dell’odio."
+    - "I choctaw non avevano quasi nulla, e capirono subito. A Midleton, in Irlanda, un monumento di nove piume d’acciaio li ringrazia."
+  fonti: [trevelyan, folklore, choctaw, ograda]
+collegati:
+  - {id: cromwell-irlanda, nota: "Le confische da cui nacque quella proprietà."}
+  - {id: sentiero-lacrime, nota: "I choctaw che mandarono un aiuto."}
+  - {id: bengala-1943, nota: "Un’altra carestia sotto governo britannico."}
+  - {id: holodomor, nota: "Fame e responsabilità dello Stato, un secolo dopo."}
+fonti:
+  - {id: trevelyan, tipo: primaria, citazione: "Charles Trevelyan, The Irish Crisis, 1848, e lettere, 1846-1847"}
+  - {id: devon, tipo: primaria, citazione: "Commissione Devon, rapporto sull’occupazione della terra in Irlanda, 1845"}
+  - {id: gregory, tipo: primaria, citazione: "Clausola Gregory, Poor Law Extension Act, giugno 1847"}
+  - {id: folklore, tipo: primaria, citazione: "Irish Folklore Commission, ricordi della fame, raccolti 1935-1945"}
+  - {id: nicholson, tipo: primaria, citazione: "Asenath Nicholson, Annals of the Famine in Ireland, 1851", nota: "Americana, testimone indipendente."}
+  - {id: quaccheri, tipo: primaria, citazione: "Society of Friends, Transactions of the Central Relief Committee, 1852"}
+  - {id: choctaw, tipo: primaria, citazione: "Arkansas Intelligencer, colletta choctaw, aprile 1847"}
+  - {id: mitchel, tipo: primaria, citazione: "John Mitchel, The Last Conquest of Ireland (Perhaps), 1861", nota: "Nazionalista."}
+  - {id: blair, tipo: primaria, citazione: "Tony Blair, messaggio letto a Millstreet, 1 giugno 1997"}
+  - {id: ograda, tipo: secondaria, citazione: "C. Ó Gráda, Black ’47 and Beyond, 1999", nota: "Storico economico irlandese."}
+  - {id: gray, tipo: secondaria, citazione: "P. Gray, Famine, Land and Politics, 1999"}
+  - {id: coogan, tipo: secondaria, citazione: "T. P. Coogan, The Famine Plot, 2012", nota: "Giornalista, tesi minoritaria."}

@@ -97,6 +97,7 @@ collegati:
   - {id: moriscos, nota: "Un’altra popolazione punita per la propria religione."}
   - {id: trent-anni, nota: "La guerra europea appena finita."}
   - {id: tasmania, nota: "Una colonizzazione britannica successiva."}
+  - {id: fame-irlandese, nota: "Dove portarono quelle confische."}
 fonti:
   - {id: cromwell, tipo: primaria, citazione: "Oliver Cromwell, lettere al parlamento, settembre-ottobre 1649, e dichiarazione del gennaio 1650"}
   - {id: deposizioni, tipo: primaria, citazione: "Deposizioni del 1641, Trinity College Dublin", nota: "Testimonianze di protestanti raccolte dalle autorità."}

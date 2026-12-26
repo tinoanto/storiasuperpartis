@@ -1,0 +1,109 @@
+id: sokoto
+titolo: "Il califfato di Sokoto"
+inizio: 1804
+fine: 1903
+dataTesto: "1804-1903"
+periodoLocale: "Hausaland, Africa occidentale"
+luoghi:
+  - {nome: "Sokoto (Nigeria)", lat: 13.06, lon: 5.24}
+  - {nome: "Kano", lat: 12, lon: 8.52}
+  - {nome: "Gudu", lat: 13.4, lon: 4.55}
+aree: [africa-subsahariana]
+temi: [religioni, guerre, diritti]
+inBreve: "Un insegnante musulmano accusa i re hausa di tasse ingiuste e di ridurre in schiavitù altri musulmani. Lo cacciano, e lui guida una guerra santa. Nasce uno degli Stati più grandi dell’Africa dell’Ottocento, con poeti, scuole e donne istruite. Nasce anche una delle più grandi società schiaviste del mondo."
+antefatti:
+  - {quando: "XI-XVIII secolo", testo: "L’islam si diffonde tra mercanti e corti hausa. Città come Kano prosperano di tessuti e commercio attraverso il Sahara.", fonti: [last], evento: tratta-transahariana}
+  - {quando: "1774-1803", testo: "Usman dan Fodio predica nei villaggi, in lingua fulfulde e hausa. Il re di Gobir vieta conversioni, turbanti e veli.", fonti: [danfodio, last]}
+fatti:
+  - {testo: "Nel febbraio 1804 Usman fuggì a Gudu. I seguaci lo proclamarono guida dei credenti e cominciò la guerra.", fonti: [danfodio, bello]}
+  - {testo: "Entro il 1808 cadde la capitale di Gobir, Alkalawa. Emiri con il suo stendardo presero gran parte dell’attuale nord della Nigeria.", fonti: [bello, last]}
+  - {testo: "Secondo Lovejoy e Hogendorn, a fine secolo gli schiavi erano da un quarto a metà della popolazione, almeno un milione e forse oltre due.", fonti: [lovejoy]}
+  - {testo: "La figlia Nana Asma’u scrisse poemi in tre lingue e formò una rete di maestre per le donne dei villaggi.", fonti: [asmau, boyd]}
+  - {testo: "Nel 1903 la Gran Bretagna conquistò Kano e Sokoto.", fonti: [lugard]}
+potere:
+  rapporto: "Prima predicatori contro re. Poi emirati potenti contro popoli non musulmani dei loro confini."
+  giustificazione: "Combattere l’ingiustizia e l’idolatria."
+  riscontro: "Le tasse e la vendita di musulmani liberi erano reali. Gli eredi praticarono poi razzie annuali su chi non era musulmano."
+  fonti: [danfodio, kanemi, lovejoy]
+bilancio:
+  vantaggio: "Gli studiosi e i clan fulani diventati emiri. I mercanti."
+  danno: "I popoli delle colline e del sud, catturati per le piantagioni."
+  prevale: "Gli emiri, e poi i britannici, che governarono attraverso di loro."
+  fonti: [lovejoy, lugard]
+prospettive:
+  - parte: "Usman dan Fodio e i riformatori"
+    ruolo: vincitore
+    sintesi: "Un regno può durare con la miscredenza, non con l’ingiustizia."
+    racconto: "Nei suoi scritti elenca gli abusi dei re: tasse non previste, terre prese, giustizia venduta, donne tenute a forza. Condannava anche i mariti che lasciavano le mogli ignoranti. Negli ultimi anni si ritirò, deluso da molti seguaci arricchiti."
+    voce: diretta
+    motivi:
+      obiettivi: "Una comunità giusta secondo la legge islamica."
+      timori: "La corruzione dei propri."
+      convinzioni: "Chi governa risponde a Dio."
+    fonti: [danfodio]
+  - parte: "Al-Kanemi, sovrano del Bornu"
+    ruolo: terzo
+    sintesi: "Dicci perché ci combattete e ci rendete schiavi."
+    racconto: "Anche lui studioso musulmano, scrisse che per qualche peccato non si può chiamare infedele un popolo intero. La risposta di Muhammad Bello arrivò in un lungo carteggio."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere il proprio paese."
+      timori: "L’invasione in nome della sua stessa fede."
+      convinzioni: "Anche i peccatori restano musulmani."
+    fonti: [kanemi, bello]
+  - parte: "Popoli razziati e schiavi"
+    ruolo: vittima
+    sintesi: "Avevamo una casa e una lingua."
+    racconto: "Samuel Ajayi Crowther, yoruba, fu preso da ragazzo in una guerra legata all’espansione. Liberato da una nave inglese, divenne vescovo. Altri fondarono villaggi su rocce imprendibili."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare liberi."
+      timori: "L’alba, quando arrivavano i cavalieri."
+      convinzioni: "Gli antenati proteggono la collina."
+    fonti: [crowther, lovejoy]
+  - parte: "Donne del califfato"
+    ruolo: protagonista
+    sintesi: "Cercare il sapere è un obbligo anche per voi."
+    racconto: "Asma’u insegnava con poesie da imparare a memoria. Le sue maestre portavano un cappello speciale. Molte donne schiave filavano e coltivavano per quelle famiglie."
+    voce: diretta
+    motivi:
+      obiettivi: "Istruzione, dignità nella fede."
+      timori: "L’ignoranza."
+      convinzioni: "Uomini e donne risponderanno allo stesso giudizio."
+    fonti: [asmau, boyd]
+intreccio: "Un’élite istruita e senza potere trovò contadini esasperati. La guerra unì pietà, protesta e rivalità tra fulani e hausa. Per tenere e arricchire un territorio così grande servivano braccia. Le stesse regole che proteggevano i musulmani permisero di prenderle altrove."
+vociMancanti: "I contadini hausa che cambiarono solo esattore. I popoli delle colline, conosciuti attraverso i racconti orali. Gli schiavi non ebbero un cronista a corte."
+valutazione:
+  consenso:
+    - {testo: "Fu una riforma religiosa e politica, che creò uno Stato duraturo e colto, fondato anche sulla schiavitù.", fonti: [last, lovejoy]}
+  contesi:
+    - {testo: "Se contò di più la fede, la protesta sociale o l’interesse dei fulani.", fonti: [last, lovejoy]}
+    - {testo: "Quanti fossero gli schiavi.", fonti: [lovejoy]}
+  miti:
+    - {mito: "L’Africa precoloniale non aveva scrittura.", realta: "Il califfato produsse migliaia di manoscritti in arabo, fulfulde e hausa.", fonti: [asmau, boyd]}
+certezza: {livello: alto, motivazione: "I fondatori scrissero moltissimo. Le vittime quasi nulla."}
+conseguenze:
+  breve:
+    - {testo: "Decine di emirati nascono sotto l’autorità di Sokoto.", fonti: [last]}
+  lungo:
+    - {testo: "Gli inglesi conservano gli emiri. Il nord e il sud della Nigeria si sviluppano in modo diverso.", fonti: [lugard, lovejoy]}
+    - {testo: "Il sultano di Sokoto è ancora una guida religiosa molto ascoltata.", fonti: [last]}
+lettura:
+  testo:
+    - "Usman combatté re che vendevano uomini liberi. Un secolo dopo il suo Stato aveva più schiavi di loro. La regola non era cambiata: contava solo chi si poteva chiamare infedele."
+    - "La domanda di al-Kanemi era fatta da un credente a un altro. Non gli servivano idee europee per sapere che la schiavitù poteva essere un’ingiustizia. Gli serviva guardare chi veniva preso."
+  fonti: [danfodio, kanemi, asmau, lovejoy]
+collegati:
+  - {id: tratta-transahariana, nota: "Il commercio in cui entravano molti prigionieri."}
+  - {id: mansa-musa, nota: "L’islam nei regni della regione, secoli prima."}
+  - {id: ashanti, nota: "Uno Stato vicino, con altri dèi e gli stessi schiavi."}
+fonti:
+  - {id: danfodio, tipo: primaria, citazione: "Usman dan Fodio, Kitab al-Farq, circa 1806, e altri trattati", nota: "Voce del fondatore."}
+  - {id: bello, tipo: primaria, citazione: "Muhammad Bello, Infaq al-Maysur, 1812", nota: "Figlio e successore."}
+  - {id: kanemi, tipo: primaria, citazione: "Muhammad al-Amin al-Kanemi, lettere a Muhammad Bello, circa 1808-1812", nota: "Avversario musulmano."}
+  - {id: asmau, tipo: primaria, citazione: "Nana Asma’u, Collected Works, scritti 1820-1864, editi da J. Boyd e B. Mack, 1997"}
+  - {id: crowther, tipo: primaria, citazione: "Samuel Ajayi Crowther, lettera sulla propria cattura, 1837"}
+  - {id: lugard, tipo: primaria, citazione: "Frederick Lugard, rapporti sulla Northern Nigeria, 1900-1904", nota: "Conquistatore britannico."}
+  - {id: last, tipo: secondaria, citazione: "M. Last, The Sokoto Caliphate, 1967"}
+  - {id: boyd, tipo: secondaria, citazione: "J. Boyd, The Caliph’s Sister, 1989"}
+  - {id: lovejoy, tipo: secondaria, citazione: "P. E. Lovejoy, J. S. Hogendorn, Slow Death for Slavery, 1993"}

@@ -111,6 +111,7 @@ collegati:
   - {id: haiti, nota: "Gli schiavi che ne pretesero i princìpi."}
   - {id: guerre-religione-francia, nota: "Le guerre civili di due secoli prima."}
   - {id: suffragio, nota: "Il lungo seguito delle parole di Olympe de Gouges."}
+  - {id: napoleone, nota: "L’impero nato dalla Rivoluzione."}
 fonti:
   - {id: cahiers, tipo: primaria, citazione: "Quaderni di doglianze, primavera 1789"}
   - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione dei diritti dell’uomo e del cittadino, 26 agosto 1789"}

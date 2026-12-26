@@ -1,0 +1,106 @@
+id: giava-1825
+titolo: "La guerra di Giava"
+inizio: 1825
+fine: 1830
+dataTesto: "1825-1830"
+periodoLocale: "Giava centrale, Indie orientali olandesi"
+luoghi:
+  - {nome: "Yogyakarta", lat: -7.8, lon: 110.36}
+  - {nome: "Magelang", lat: -7.47, lon: 110.22}
+aree: [asia-sudorientale]
+temi: [guerre, colonialismo, religioni]
+inBreve: "Un principe che preferisce la moschea alla corte vede piantare paletti per una strada vicino alle tombe della sua famiglia. È l’ultima goccia, dopo anni di tasse e affitti che rovinano i villaggi. Cinque anni di guerra uccidono circa 200.000 giavanesi. Invitato a trattare, viene arrestato. L’Olanda inventa subito dopo il sistema che la farà ricca."
+antefatti:
+  - {quando: "1799-1816", testo: "Fallita la Compagnia, Giava passa allo Stato olandese e poi, per cinque anni, agli inglesi. Nel 1812 questi saccheggiano la corte di Yogyakarta.", fonti: [carey], evento: banda}
+  - {quando: "1816-1825", testo: "Europei e cinesi affittano terre e appaltano pedaggi. Contadini pagano per portare al mercato perfino i figli in braccio. Nel 1821 arrivano colera e fame.", fonti: [carey]}
+fatti:
+  - {testo: "Il 20 luglio 1825 gli olandesi attaccarono la residenza del principe Diponegoro, che fuggì e chiamò alla guerra.", fonti: [babad, carey]}
+  - {testo: "Nobili, contadini e maestri religiosi lo seguirono. Nei primi mesi furono uccisi anche molti cinesi, comprese donne e bambini.", fonti: [babad, carey]}
+  - {testo: "Gli olandesi costruirono centinaia di piccoli forti per isolare i ribelli. Morirono circa 15.000 soldati del governo, in parte indonesiani.", fonti: [dekock, carey]}
+  - {testo: "Si stimano 200.000 giavanesi morti, la maggior parte per fame e malattia. Un quarto dei campi dell’isola subì danni.", fonti: [carey]}
+  - {testo: "Il 28 marzo 1830 Diponegoro, venuto a trattare a Magelang nel mese dopo il Ramadan, fu arrestato dal generale De Kock. Morì in esilio nel 1855.", fonti: [dekock, babad]}
+potere:
+  rapporto: "Uno Stato coloniale con cannoni e alleati locali contro contadini e principi divisi."
+  giustificazione: "Ristabilire l’ordine contro un fanatico."
+  riscontro: "De Kock sapeva di arrestarlo durante una tregua. Lo scrisse e ne provò disagio."
+  fonti: [dekock, carey]
+bilancio:
+  vantaggio: "Lo Stato olandese e i principi giavanesi alleati."
+  danno: "I contadini di Giava centrale. La minoranza cinese."
+  prevale: "L’Olanda, fino al 1942."
+  fonti: [carey, multatuli]
+prospettive:
+  - parte: "Diponegoro"
+    ruolo: sconfitto
+    sintesi: "Non ho altro desiderio che elevare la religione di Giava."
+    racconto: "In esilio scrisse in versi la propria vita, oltre mille pagine. Vi si trovano visioni della Regina del mare del Sud e critiche alle feste di corte. Racconta anche le proprie debolezze."
+    voce: diretta
+    motivi:
+      obiettivi: "Un re giusto, fede, fine degli abusi."
+      timori: "L’ira di Dio, più dei cannoni."
+      convinzioni: "Verrà il Re Giusto."
+    fonti: [babad]
+  - parte: "Contadini"
+    ruolo: vittima
+    sintesi: "Paghiamo persino per il sedere, dicevano dei pedaggi."
+    racconto: "I doganieri tassavano chi passava anche a mani vuote. Combatterono con lance di bambù, vendettero riso ai ribelli e poi ai forti."
+    voce: altrui
+    motivi:
+      obiettivi: "Poter seminare e vendere."
+      timori: "Fame."
+      convinzioni: "Una profezia prometteva tempi migliori."
+    fonti: [carey]
+  - parte: "Governo olandese"
+    ruolo: vincitore
+    sintesi: "Una guerra che ci ha quasi rovinati."
+    racconto: "Il generale De Kock ammirava il suo nemico. Il governatore van den Bosch decise che l’isola doveva ripagare i debiti e quelli della separazione del Belgio."
+    voce: diretta
+    motivi:
+      obiettivi: "Entrate, ordine."
+      timori: "Il fallimento dello Stato."
+      convinzioni: "I giavanesi lavorano solo se obbligati."
+    fonti: [dekock, bosch]
+  - parte: "Cinesi di Giava"
+    ruolo: vittima
+    sintesi: "Eravamo l’esattore che si poteva toccare."
+    racconto: "Nati spesso nell’isola, appaltavano pedaggi per conto dei governanti, che ne incassavano la parte maggiore. A Lasem alcuni combatterono con i ribelli."
+    voce: altrui
+    motivi:
+      obiettivi: "Vivere e commerciare."
+      timori: "La folla e il governo insieme."
+      convinzioni: "Si sta con chi ci protegge."
+    fonti: [carey, babad]
+intreccio: "Una potenza indebitata spremeva attraverso intermediari. I principi perdevano rango e i contadini il riso. La religione diede parole comuni a scontenti diversi. Il risultato della sconfitta fu uno sfruttamento più ordinato di prima."
+vociMancanti: "Raden Ayu Yudakusuma, principessa e comandante di cavalleria, compare in poche righe. Le vittime cinesi non hanno monumenti. I contadini morti di fame hanno solo una cifra."
+valutazione:
+  consenso:
+    - {testo: "La guerra ebbe cause economiche, politiche e religiose, e segnò il vero inizio del dominio coloniale olandese su tutta Giava.", fonti: [carey]}
+  contesi:
+    - {testo: "Se fu una guerra santa, una rivolta sociale o una lotta di corte.", fonti: [carey, ricklefs]}
+    - {testo: "I 200.000 morti derivano da stime olandesi dell’epoca.", fonti: [carey]}
+  miti:
+    - {mito: "Diponegoro fu un nazionalista indonesiano.", realta: "L’Indonesia non esisteva ancora come idea. Pensava a Giava e all’islam.", fonti: [babad, ricklefs]}
+certezza: {livello: alto, motivazione: "Il racconto del protagonista e gli archivi del vincitore si confrontano bene."}
+conseguenze:
+  breve:
+    - {testo: "Dal 1830 i villaggi devono coltivare caffè, zucchero e indaco per il governo.", fonti: [bosch]}
+  lungo:
+    - {testo: "I profitti arrivano a un terzo o più delle entrate dello Stato olandese verso il 1850. A Giava seguono carestie.", fonti: [multatuli, ricklefs]}
+    - {testo: "Nel 2020 il re dei Paesi Bassi restituisce il pugnale di Diponegoro e chiede scusa per le violenze eccessive del 1945-1949.", fonti: [kris]}
+lettura:
+  testo:
+    - "Il pittore olandese dell’arresto dipinse un vinto a testa china. Il giavanese Raden Saleh rifece la scena con il principe in piedi e gli ufficiali dalla testa troppo grande. Gli stessi uomini, lo stesso giorno."
+    - "I cinesi uccisi nel 1825 non decidevano i pedaggi. La colonia li aveva messi lì, tra chi incassava e chi pagava. È una posizione che tornerà, in quell’isola, nelle ore peggiori."
+  fonti: [babad, dekock, saleh, carey]
+collegati:
+  - {id: banda, nota: "L’inizio del dominio olandese."}
+  - {id: indonesia-1965, nota: "Altri massacri nella stessa isola."}
+fonti:
+  - {id: babad, tipo: primaria, citazione: "Diponegoro, Babad Diponegoro, 1831-1832", nota: "Autobiografia, scritta in esilio."}
+  - {id: dekock, tipo: primaria, citazione: "H. M. de Kock, rapporti e diario, 1825-1830"}
+  - {id: bosch, tipo: primaria, citazione: "Johannes van den Bosch, rapporto sul sistema delle coltivazioni, 1829-1830"}
+  - {id: saleh, tipo: primaria, citazione: "Raden Saleh, L’arresto di Pangeran Diponegoro, dipinto, 1857"}
+  - {id: multatuli, tipo: primaria, citazione: "Multatuli (E. Douwes Dekker), Max Havelaar, 1860", nota: "Ex funzionario olandese, denuncia."}
+  - {id: kris, tipo: primaria, citazione: "Governo dei Paesi Bassi e Museo nazionale di Giacarta, restituzione del kris, marzo 2020"}
+  - {id: carey, tipo: secondaria, citazione: "P. Carey, The Power of Prophecy: Prince Dipanagara and the End of an Old Order in Java, 2007"}
+  - {id: ricklefs, tipo: secondaria, citazione: "M. C. Ricklefs, A History of Modern Indonesia, 4ª ed. 2008"}

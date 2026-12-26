@@ -103,6 +103,7 @@ collegati:
   - {id: conquista-inca, nota: "La conquista e il primo Túpac Amaru."}
   - {id: potosi, nota: "Il lavoro forzato contro cui si ribellarono."}
   - {id: indipendenza-usa, nota: "La rivoluzione degli stessi anni, che ebbe altri vincitori."}
+  - {id: indipendenze-latinoamericane, nota: "L’indipendenza che dimenticò quella rivolta."}
 fonti:
   - {id: micaela, tipo: primaria, citazione: "Micaela Bastidas, lettere a Túpac Amaru, novembre 1780 - marzo 1781", nota: "Voce diretta dei ribelli."}
   - {id: bando, tipo: primaria, citazione: "Túpac Amaru II, bandi e lettere, tra cui il bando di libertà agli schiavi, 16 novembre 1780"}

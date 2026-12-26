@@ -1,0 +1,117 @@
+id: abolizione-schiavitu
+titolo: "L’abolizione della schiavitù"
+inizio: 1833
+fine: 1888
+dataTesto: "1833-1888"
+periodoLocale: "Atlantico, impero britannico, Brasile"
+luoghi:
+  - {nome: "Londra", lat: 51.51, lon: -0.13}
+  - {nome: "Montego Bay (Giamaica)", lat: 18.47, lon: -77.92}
+  - {nome: "Rio de Janeiro", lat: -22.91, lon: -43.17}
+  - {nome: "L’Avana", lat: 23.13, lon: -82.36}
+aree: [europa, mesoamerica-caraibi, sud-america, africa-subsahariana]
+temi: [diritti, economia]
+inBreve: "In mezzo secolo una pratica antica quanto gli Stati diventa illegale in quasi tutte le Americhe. La raccontano come un dono di uomini buoni. Fu strappata anche da rivolte, fughe e donne che smisero di mettere zucchero nel tè. Lo Stato britannico pagò un enorme risarcimento. Ai proprietari."
+antefatti:
+  - {quando: "1791-1804", testo: "Gli schiavi di Haiti si liberano da soli e fondano uno Stato.", fonti: [drescher], evento: haiti}
+  - {quando: "1787-1807", testo: "Quaccheri, ex schiavi come Equiano e deputati come Wilberforce ottengono dal parlamento britannico il divieto della tratta.", fonti: [equiano, drescher], evento: tratta-atlantica}
+fatti:
+  - {testo: "A Natale del 1831 Samuel Sharpe, predicatore battista schiavo, guidò in Giamaica uno sciopero di decine di migliaia di persone. Oltre 500 furono uccise o impiccate.", fonti: [sharpe, craton]}
+  - {testo: "La legge del 1833 liberò circa 800.000 persone. Prima però dovettero lavorare come apprendisti fino al 1838.", fonti: [legge1833]}
+  - {testo: "I proprietari ricevettero 20 milioni di sterline, il 40 per cento della spesa annua dello Stato. Gli schiavi nulla.", fonti: [legge1833, draper]}
+  - {testo: "La Francia abolì la schiavitù nel 1848, gli Stati Uniti nel 1865, Cuba nel 1886, il Brasile nel 1888.", fonti: [aurea, drescher]}
+  - {testo: "A partire dal 1838 centinaia di migliaia di indiani furono portati a lavorare nelle stesse piantagioni con contratti a termine.", fonti: [tinker]}
+potere:
+  rapporto: "Persone considerate cose contro proprietari protetti da leggi, polizie e banche."
+  giustificazione: "La proprietà è sacra. Senza schiavi l’economia crolla."
+  riscontro: "Alcune economie rallentarono, nessuna crollò."
+  fonti: [schoelcher, draper, drescher]
+bilancio:
+  vantaggio: "Le persone liberate. In denaro, i proprietari e le banche."
+  danno: "Chi era morto prima. Chi fu liberato senza terra né salario. I nuovi lavoratori a contratto."
+  prevale: "Il principio che nessuno può essere proprietà."
+  fonti: [legge1833, draper, tinker]
+prospettive:
+  - parte: "Persone schiavizzate"
+    ruolo: protagonista
+    sintesi: "Preferisco morire su quella forca che vivere in schiavitù."
+    racconto: "Così Samuel Sharpe prima dell’esecuzione. Mary Prince fu la prima donna nera a pubblicare in Gran Bretagna la propria storia: essere liberi è molto dolce."
+    voce: diretta
+    motivi:
+      obiettivi: "Libertà, famiglia, un pezzo di terra."
+      timori: "La vendita dei figli."
+      convinzioni: "Dio ci ha fatti liberi."
+    fonti: [sharpe, prince]
+  - parte: "Abolizionisti"
+    ruolo: vincitore
+    sintesi: "Non sono un uomo e un fratello?"
+    racconto: "Era il motto sulle medaglie. Elizabeth Heyrick chiese nel 1824 l’abolizione immediata, contro la prudenza dei capi uomini, e guidò il boicottaggio dello zucchero. Molti credevano comunque che gli africani andassero guidati."
+    voce: diretta
+    motivi:
+      obiettivi: "Fine di un peccato nazionale."
+      timori: "Una rivoluzione come ad Haiti."
+      convinzioni: "Tutti gli esseri umani hanno un’anima e diritti."
+    fonti: [heyrick, equiano]
+  - parte: "Proprietari"
+    ruolo: sconfitto
+    sintesi: "Se ci togliete gli schiavi, pagateci."
+    racconto: "L’elenco degli indennizzi conta 46.000 richieste. Vi sono vescovi, vedove, nobili e il padre del futuro primo ministro Gladstone. In Brasile alcuni passarono ai repubblicani contro la monarchia che li aveva espropriati."
+    voce: diretta
+    motivi:
+      obiettivi: "Denaro, manodopera obbediente."
+      timori: "Rovina, vendetta."
+      convinzioni: "La legge ce li ha venduti."
+    fonti: [draper, aurea]
+  - parte: "Lavoratori indiani a contratto"
+    ruolo: vittima
+    sintesi: "Ci dissero zucchero, ci diedero la frusta."
+    racconto: "Firmavano con il pollice contratti che non sapevano leggere. Morivano in molti durante il viaggio. Alcuni restarono e costruirono nuove comunità a Trinidad, Guyana, Mauritius."
+    voce: diretta
+    motivi:
+      obiettivi: "Sfuggire alla fame."
+      timori: "Non tornare."
+      convinzioni: "Un contratto è pur sempre una promessa."
+    fonti: [tinker]
+intreccio: "La morale e l’interesse per un tratto camminarono insieme. Le rivolte rendevano la schiavitù costosa e pericolosa. Le fabbriche volevano operai e clienti. Senza chi rischiò la vita, i calcoli da soli non sarebbero bastati."
+vociMancanti: "I bambini nati liberi per legge e tenuti al lavoro fino a ventun anni. Gli schiavi dell’Africa, dell’India e dell’impero ottomano, liberati molto più tardi. Nelle colonie africane la stessa Gran Bretagna abolì con calma."
+valutazione:
+  consenso:
+    - {testo: "L’abolizione fu il risultato di movimenti, rivolte e cambiamenti economici insieme.", fonti: [drescher, craton]}
+  contesi:
+    - {testo: "Quanto pesò l’economia. Eric Williams sostenne che lo zucchero non rendeva più. Drescher rispose che rendeva ancora, e che si scelse contro l’interesse.", fonti: [williams, drescher]}
+  miti:
+    - {mito: "Wilberforce liberò gli schiavi.", realta: "Fu uno dei protagonisti. Sharpe e migliaia di ribelli resero impossibile aspettare ancora.", fonti: [sharpe, craton]}
+    - {mito: "Con l’abolizione finì la schiavitù.", realta: "Nel 2021 l’Organizzazione internazionale del lavoro stimava quasi 50 milioni di persone in lavoro forzato o matrimonio forzato.", fonti: [ilo]}
+certezza: {livello: alto, motivazione: "Leggi, conti e testimonianze sono conservati. Discusso è il peso delle cause."}
+conseguenze:
+  breve:
+    - {testo: "In Giamaica le terre restano ai padroni. Nel 1865 una protesta a Morant Bay è repressa con oltre 400 morti.", fonti: [craton]}
+  lungo:
+    - {testo: "Il debito per risarcire i proprietari è estinto dai contribuenti britannici solo nel 2015.", fonti: [tesoro]}
+    - {testo: "I paesi dei Caraibi chiedono riparazioni.", fonti: [caricom]}
+lettura:
+  testo:
+    - "Nel conto del 1833 c’è scritto quanto valeva ogni persona, e a chi andava il denaro. È una pagina onesta: dice chi, per la legge, era stato danneggiato."
+    - "Chi parla solo di Wilberforce racconta la generosità. Chi parla solo dell’economia racconta il calcolo. Samuel Sharpe aveva trentun anni e aveva proposto uno sciopero pacifico."
+  fonti: [sharpe, prince, legge1833, draper]
+collegati:
+  - {id: tratta-atlantica, nota: "Il traffico durato quattro secoli."}
+  - {id: haiti, nota: "La prima abolizione, conquistata con le armi."}
+  - {id: rivoluzione-industriale, nota: "L’economia che cambiava nello stesso tempo."}
+  - {id: diritti-civili, nota: "Che cosa mancò dopo la libertà."}
+fonti:
+  - {id: legge1833, tipo: primaria, citazione: "Slavery Abolition Act, 28 agosto 1833"}
+  - {id: sharpe, tipo: primaria, citazione: "Henry Bleby, Death Struggles of Slavery, 1853", nota: "Missionario, riporta le parole di Sharpe."}
+  - {id: prince, tipo: primaria, citazione: "Mary Prince, The History of Mary Prince, 1831"}
+  - {id: equiano, tipo: primaria, citazione: "Olaudah Equiano, The Interesting Narrative, 1789"}
+  - {id: heyrick, tipo: primaria, citazione: "Elizabeth Heyrick, Immediate, Not Gradual Abolition, 1824"}
+  - {id: schoelcher, tipo: primaria, citazione: "Victor Schoelcher, rapporto della commissione per l’abolizione, 1848"}
+  - {id: aurea, tipo: primaria, citazione: "Brasile, Lei Áurea, 13 maggio 1888"}
+  - {id: tesoro, tipo: primaria, citazione: "Tesoro britannico, risposta sull’estinzione del debito, 2018"}
+  - {id: caricom, tipo: primaria, citazione: "CARICOM, piano in dieci punti per le riparazioni, 2014"}
+  - {id: ilo, tipo: primaria, citazione: "Organizzazione internazionale del lavoro e altri, Global Estimates of Modern Slavery, 2022"}
+  - {id: drescher, tipo: secondaria, citazione: "S. Drescher, Abolition: A History of Slavery and Antislavery, 2009"}
+  - {id: williams, tipo: secondaria, citazione: "E. Williams, Capitalism and Slavery, 1944"}
+  - {id: craton, tipo: secondaria, citazione: "M. Craton, Testing the Chains, 1982"}
+  - {id: draper, tipo: secondaria, citazione: "N. Draper, The Price of Emancipation, 2010"}
+  - {id: tinker, tipo: secondaria, citazione: "H. Tinker, A New System of Slavery, 1974"}

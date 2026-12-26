@@ -103,6 +103,9 @@ collegati:
   - {id: palmares, nota: "Una comunità di fuggitivi che resistette quasi un secolo."}
   - {id: indipendenza-usa, nota: "La repubblica vicina che non volle riconoscerla."}
   - {id: rivoluzione-francese, nota: "La rivoluzione da cui partirono le parole di libertà."}
+  - {id: napoleone, nota: "Napoleone e il ritorno della schiavitù."}
+  - {id: indipendenze-latinoamericane, nota: "L’aiuto dato a Bolívar."}
+  - {id: abolizione-schiavitu, nota: "Le abolizioni che seguirono altrove."}
 fonti:
   - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione d’indipendenza di Haiti, Gonaïves, 1° gennaio 1804", nota: "L’originale firmato è perduto; copie a stampa sono ai National Archives di Londra."}
   - {id: ordinanza, tipo: primaria, citazione: "Ordinanza di Carlo X sull’indennità di Haiti, 1825"}

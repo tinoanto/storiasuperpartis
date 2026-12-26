@@ -1,0 +1,107 @@
+id: shaka
+titolo: "Shaka e il regno zulu"
+inizio: 1816
+fine: 1828
+dataTesto: "1816-1828"
+periodoLocale: "mfecane o difaqane; Africa meridionale"
+luoghi:
+  - {nome: "Dukuza (KwaDukuza)", lat: -29.33, lon: 31.29}
+  - {nome: "Baia di Delagoa (Maputo)", lat: -25.97, lon: 32.57}
+  - {nome: "Thaba Bosiu (Lesotho)", lat: -29.35, lon: 27.67}
+aree: [africa-subsahariana]
+temi: [guerre, migrazioni]
+inBreve: "Il figlio respinto di un piccolo capo costruisce in dodici anni il regno più temuto dell’Africa australe. Attorno, popoli in fuga ne travolgono altri. I coloni europei racconteranno di un mostro che aveva svuotato la terra: era molto comodo per chi veniva a prenderla. La realtà è più complicata, e in parte resta sconosciuta."
+antefatti:
+  - {quando: "XVIII secolo", testo: "Attorno alla baia di Delagoa crescono commercio di avorio e poi di schiavi. I capi più forti riuniscono i giovani in reggimenti.", fonti: [hamilton, eldredge]}
+  - {quando: "1800-1818", testo: "Siccità, e lotta tra i Ndwandwe di Zwide e i Mthethwa di Dingiswayo, che protegge Shaka.", fonti: [stuart, eldredge]}
+fatti:
+  - {testo: "Verso il 1816 Shaka divenne capo degli zulu. Ucciso Dingiswayo, sconfisse Zwide e unì con la forza e con alleanze molti gruppi.", fonti: [stuart, wylie]}
+  - {testo: "Organizzò uomini e donne in reggimenti legati al re, che decideva quando potessero sposarsi.", fonti: [stuart]}
+  - {testo: "Gruppi in fuga o in conquista si spostarono fino all’attuale Tanzania. Altri si rifugiarono sulle montagne con il re Moshoeshoe.", fonti: [casalis, eldredge]}
+  - {testo: "Nel 1827, morta la madre Nandi, seguirono uccisioni di chi non piangeva abbastanza. Le proporzioni sono discusse.", fonti: [fynn, stuart]}
+  - {testo: "Nel settembre 1828 fu ucciso dai fratellastri Dingane e Mhlangana.", fonti: [stuart, isaacs]}
+potere:
+  rapporto: "Un regno in espansione contro vicini più piccoli. Nello stesso tempo mercanti di schiavi e coloni premevano da est e da ovest."
+  giustificazione: "Unire i popoli e proteggere le mandrie."
+  riscontro: "L’unione portò sicurezza a chi obbediva e morte o fuga a molti altri."
+  fonti: [stuart, eldredge]
+bilancio:
+  vantaggio: "La casa reale zulu, i guerrieri premiati con bestiame. Poi i coloni bianchi, che trovarono popoli divisi."
+  danno: "I ndwandwe, i gruppi scacciati, chi fu preso schiavo durante il disordine."
+  prevale: "Il regno zulu, fino alla guerra con gli inglesi del 1879."
+  fonti: [eldredge, hamilton]
+prospettive:
+  - parte: "Shaka e gli zulu"
+    ruolo: vincitore
+    sintesi: "Un solo popolo, una sola lancia."
+    racconto: "Le testimonianze raccolte da James Stuart settant’anni dopo mostrano un re ammirato e temuto. I poemi di lode lo chiamano fuoco che divora. Alcuni anziani lo dicevano generoso, altri tiranno."
+    voce: altrui
+    motivi:
+      obiettivi: "Sicurezza, potere, un ordine nuovo."
+      timori: "Congiure in famiglia."
+      convinzioni: "Il re è il popolo."
+    fonti: [stuart]
+  - parte: "Popoli in fuga"
+    ruolo: vittima
+    sintesi: "Mangiammo le pelli, poi le radici."
+    racconto: "Tra i sotho i missionari raccolsero racconti di fame e perfino di cannibalismo. Moshoeshoe accolse i rifugiati di ogni gruppo, compresi quelli che, si diceva, gli avevano ucciso il nonno."
+    voce: altrui
+    motivi:
+      obiettivi: "Bestiame, un’altura da difendere."
+      timori: "Chi arrivava dall’altra valle."
+      convinzioni: "La pace è come la pioggia."
+    fonti: [casalis, eldredge]
+  - parte: "Mercanti e coloni europei"
+    ruolo: terzo
+    sintesi: "Descriveteli più sanguinari che potete."
+    racconto: "È il consiglio che Isaacs diede per lettera a Fynn nel 1832, per vendere il libro e attirare la colonizzazione. Entrambi avevano ricevuto terre e avorio da Shaka e combattuto per lui."
+    voce: diretta
+    motivi:
+      obiettivi: "Avorio, terra, un intervento britannico."
+      timori: "Perdere il favore del re."
+      convinzioni: "Una terra vuota aspetta i bianchi."
+    fonti: [isaacslettera, fynn, isaacs]
+  - parte: "Storici e memoria zulu"
+    ruolo: osservatore
+    sintesi: "Quello Shaka lo abbiamo inventato in molti."
+    racconto: "Nel 1988 Cobbing sostenne che l’idea del mfecane servisse da alibi all’apartheid e nascondesse la tratta. Hamilton rispose che un’immagine terribile di Shaka esisteva già tra gli africani. Oggi si pensa a molte cause insieme."
+    voce: diretta
+    interessi: "Capire senza servire una politica."
+    fonti: [cobbing, hamilton, wylie]
+intreccio: "Commercio, siccità e rivalità spinsero i capi a radunare più uomini. Chi radunava di più costringeva gli altri a fare lo stesso o a partire. Ogni gruppo in fuga diventava l’invasore di qualcuno."
+vociMancanti: "Le donne dei reggimenti e quelle prese come bottino. I gruppi assorbiti, che persero il nome. I prigionieri venduti a Delagoa."
+valutazione:
+  consenso:
+    - {testo: "Il regno zulu nacque da un processo già avviato prima di Shaka e con molte cause.", fonti: [hamilton, eldredge]}
+  contesi:
+    - {testo: "Quanti morirono. Si legge spesso un milione o due, cifra ripetuta da autori coloniali senza prove.", fonti: [hamilton, wylie]}
+    - {testo: "Quanto contò la tratta degli schiavi, che secondo Cobbing era decisiva e secondo altri crebbe dopo.", fonti: [cobbing, eldredge]}
+  miti:
+    - {mito: "La guerra lasciò una terra vuota, che i boeri occuparono.", realta: "Molti vi abitavano ancora, altri si erano spostati di poco.", fonti: [cobbing, eldredge]}
+    - {mito: "Shaka inventò dal nulla lancia corta e reggimenti.", realta: "Esistevano già in forme simili. Li usò meglio.", fonti: [wylie, eldredge]}
+certezza: {livello: basso, motivazione: "Pochi testimoni europei interessati e racconti zulu raccolti decenni dopo. Quasi ogni cifra è incerta."}
+conseguenze:
+  breve:
+    - {testo: "Dingane uccide nel 1838 una delegazione di boeri ed è sconfitto a Blood River.", fonti: [eldredge]}
+  lungo:
+    - {testo: "Nel 1879 gli inglesi invadono il regno e, dopo la disfatta di Isandlwana, lo distruggono.", fonti: [eldredge]}
+    - {testo: "Shaka diventa simbolo di orgoglio zulu e nome dell’aeroporto di Durban.", fonti: [hamilton]}
+lettura:
+  testo:
+    - "Di Shaka sappiamo soprattutto ciò che altri avevano interesse a dire. Isaacs lo ha persino messo per iscritto. Toglierlo dal piedistallo o dal banco degli imputati non basta, se si continua a non dire: qui non lo sappiamo."
+    - "La violenza ci fu, e chi fuggiva non aveva bisogno di un mercante bianco per aver paura. Ma chi la raccontò per prendersi la terra non lo fece per pietà di quei fuggitivi."
+  fonti: [stuart, isaacslettera, hamilton, eldredge]
+collegati:
+  - {id: capo-khoikhoi, nota: "La colonia che si espandeva da ovest."}
+  - {id: grande-zimbabwe, nota: "Uno Stato più antico della regione."}
+  - {id: apartheid, nota: "Il regime che usò il mito della terra vuota."}
+fonti:
+  - {id: stuart, tipo: primaria, citazione: "The James Stuart Archive, testimonianze zulu raccolte 1897-1922, edite dal 1976", nota: "Voci africane, trascritte da un funzionario coloniale."}
+  - {id: fynn, tipo: primaria, citazione: "Henry Francis Fynn, diario, ricostruito a memoria, edito 1950"}
+  - {id: isaacs, tipo: primaria, citazione: "Nathaniel Isaacs, Travels and Adventures in Eastern Africa, 1836"}
+  - {id: isaacslettera, tipo: primaria, citazione: "Nathaniel Isaacs, lettera a Fynn, 10 dicembre 1832", nota: "Prova dell’esagerazione voluta."}
+  - {id: casalis, tipo: primaria, citazione: "Eugène Casalis, Les Bassoutos, 1859", nota: "Missionario francese presso Moshoeshoe."}
+  - {id: cobbing, tipo: secondaria, citazione: "J. Cobbing, «The Mfecane as Alibi», Journal of African History 29, 1988"}
+  - {id: hamilton, tipo: secondaria, citazione: "C. Hamilton (a cura di), The Mfecane Aftermath, 1995"}
+  - {id: wylie, tipo: secondaria, citazione: "D. Wylie, Myth of Iron: Shaka in History, 2006", nota: "Molto scettico, anche criticato."}
+  - {id: eldredge, tipo: secondaria, citazione: "E. A. Eldredge, The Creation of the Zulu Kingdom, 1815-1828, 2014"}

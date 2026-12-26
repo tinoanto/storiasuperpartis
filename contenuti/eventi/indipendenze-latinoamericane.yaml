@@ -1,0 +1,123 @@
+id: indipendenze-latinoamericane
+titolo: "Le indipendenze dell’America latina"
+inizio: 1808
+fine: 1826
+dataTesto: "1808-1826"
+periodoLocale: "fine degli imperi spagnolo e portoghese in America"
+luoghi:
+  - {nome: "Dolores Hidalgo (Messico)", lat: 21.16, lon: -100.93}
+  - {nome: "Caracas", lat: 10.49, lon: -66.88}
+  - {nome: "Ayacucho", lat: -13.16, lon: -74.22}
+  - {nome: "Buenos Aires", lat: -34.6, lon: -58.38}
+  - {nome: "Rio de Janeiro", lat: -22.91, lon: -43.17}
+aree: [sud-america, mesoamerica-caraibi]
+temi: [diritti, guerre, economia]
+inBreve: "Napoleone fa prigioniero il re di Spagna e un intero impero si chiede chi comandi. In quindici anni di guerra nascono una decina di repubbliche. I creoli bianchi diventano padroni al posto degli spagnoli. Chi ha combattuto per loro, indigeni, neri, meticci, scopre che la libertà ha un colore e un prezzo. Le banche di Londra sono contente."
+antefatti:
+  - {quando: "1780-1804", testo: "Le rivolte andine e la rivoluzione di Haiti spaventano i creoli, che vogliono autonomia senza rivoluzione sociale.", fonti: [lynch], evento: tupac-amaru}
+  - {quando: "1808", testo: "Napoleone impone il fratello sul trono di Spagna. A Cadice un parlamento scrive una costituzione, ma concede agli americani meno seggi.", fonti: [cadice], evento: napoleone}
+fatti:
+  - {testo: "Il 16 settembre 1810 il parroco Hidalgo chiamò alla rivolta i contadini messicani. Abolì schiavitù e tributo. A Guanajuato i suoi massacrarono centinaia di spagnoli. Fu fucilato nel 1811.", fonti: [hidalgo, lynch]}
+  - {testo: "In Venezuela Bolívar proclamò la guerra a morte contro gli spagnoli. I llaneros, cavalieri poveri e di colore, all’inizio combatterono per il re.", fonti: [bolivar, lynch]}
+  - {testo: "Nel 1816 Bolívar ottenne armi e navi da Haiti, in cambio della promessa di liberare gli schiavi.", fonti: [petion]}
+  - {testo: "San Martín liberò Cile e Lima. La battaglia di Ayacucho, nel 1824, chiuse il dominio spagnolo sul continente.", fonti: [sanmartin, lynch]}
+  - {testo: "Il Brasile si separò nel 1822 con un imperatore della stessa famiglia reale portoghese, e tenne la schiavitù fino al 1888.", fonti: [lynch]}
+potere:
+  rapporto: "Un impero indebolito contro élite locali ricche, che avevano bisogno del popolo e lo temevano."
+  giustificazione: "Libertà contro tre secoli di tirannia."
+  riscontro: "Il dominio spagnolo escludeva i creoli dal potere. Loro escludevano tutti gli altri."
+  fonti: [bolivar, lynch, cadice]
+bilancio:
+  vantaggio: "I creoli proprietari, i generali, i mercanti e i banchieri britannici."
+  danno: "Indigeni, che persero spesso le terre comuni protette dalla Corona. Schiavi non liberati. I civili di Venezuela e Messico."
+  prevale: "Le nuove élite e l’influenza economica di Londra."
+  fonti: [canning, lynch]
+prospettive:
+  - parte: "Bolívar e i patrioti creoli"
+    ruolo: vincitore
+    sintesi: "Chi serve una rivoluzione ara il mare."
+    racconto: "Lo scrisse poco prima di morire, malato e quasi in esilio. Anni prima aveva scritto di appartenere a una specie intermedia, né indiani né europei, che disputava la terra agli uni e agli altri."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza, un continente unito."
+      timori: "La guerra tra i colori."
+      convinzioni: "Un popolo si educa prima di governarsi."
+    fonti: [bolivar]
+  - parte: "Spagna e realisti"
+    ruolo: sconfitto
+    sintesi: "Gli americani sono figli, e si ribellano al padre."
+    racconto: "Il generale Morillo entrò a Caracas promettendo clemenza e poi fucilò a Bogotá scienziati e avvocati. Molti realisti erano americani: indigeni di Pasto, che difesero il re fino al massacro del 1822."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere l’argento e il prestigio."
+      timori: "Diventare una potenza minore."
+      convinzioni: "Il re unisce ciò che i creoli dividono."
+    fonti: [morillo, lynch]
+  - parte: "Indigeni, neri e meticci"
+    ruolo: terzo
+    sintesi: "Lo stesso cavaliere, in groppa a un’altra mula."
+    racconto: "È un detto popolare andino. Juana Azurduy, meticcia, combatté in Bolivia, perse quattro figli e morì in miseria. José Padilla, ammiraglio nero, fu fucilato per ordine di Bolívar."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, fine del tributo, libertà."
+      timori: "Morire per i padroni."
+      convinzioni: "Una promessa di guerra è un debito."
+    fonti: [hidalgo, azurduy, lynch]
+  - parte: "Gran Bretagna"
+    ruolo: terzo
+    sintesi: "L’America spagnola è libera, e se non sbagliamo è inglese."
+    racconto: "Lo scrisse il ministro Canning nel 1824. Migliaia di volontari britannici combatterono con Bolívar. Le banche prestarono milioni a interessi pesanti."
+    voce: diretta
+    motivi:
+      obiettivi: "Mercati, argento, meno Francia e Spagna."
+      timori: "Un’Europa coalizzata nei mari."
+      convinzioni: "Il commercio vale più del possesso."
+    fonti: [canning]
+  - parte: "Haiti"
+    ruolo: terzo
+    sintesi: "Non chiediamo nulla, se non la libertà di tutti."
+    racconto: "Il presidente Pétion aiutò Bolívar due volte. Nel 1826 Haiti non fu invitata al congresso americano di Panama."
+    voce: diretta
+    motivi:
+      obiettivi: "Diffondere l’abolizione."
+      timori: "Un ritorno della Francia."
+      convinzioni: "Nessuno è libero accanto a uno schiavo."
+    fonti: [petion]
+intreccio: "Un re prigioniero lasciò vuoto il centro dell’impero. I creoli occuparono quel vuoto per non lasciarlo alla folla. Per vincere dovettero armarla, e poi la rimandarono nei campi."
+vociMancanti: "Le comunità indigene che scelsero il re e furono cancellate dalla storia patria. Le donne soldato. I neri degli eserciti di San Martín, quasi tutti morti e poco ricordati a Buenos Aires."
+valutazione:
+  consenso:
+    - {testo: "Fu una rottura politica profonda con un cambiamento sociale limitato.", fonti: [lynch]}
+  contesi:
+    - {testo: "Quanti morirono. In Venezuela si stima fino a un quarto degli abitanti, con dati fragili.", fonti: [lynch]}
+    - {testo: "Se fossero nazioni che si liberavano o nazioni che ancora non esistevano.", fonti: [lynch, anderson]}
+  miti:
+    - {mito: "Bolívar fu un liberatore di tutti.", realta: "Liberò gli schiavi arruolati e chiese l’abolizione, che i congressi rinviarono. Temeva il governo delle persone di colore.", fonti: [bolivar, lynch]}
+certezza: {livello: alto, motivazione: "Lettere, proclami e archivi abbondano. Le perdite civili sono stimate."}
+conseguenze:
+  breve:
+    - {testo: "Molti Stati contraggono debiti con Londra e nel 1826-1828 quasi tutti falliscono.", fonti: [canning]}
+  lungo:
+    - {testo: "Le terre comuni indigene passano nell’Ottocento ai latifondi.", fonti: [lynch]}
+    - {testo: "Il Regno Unito e poi gli Stati Uniti condizionano l’economia della regione.", fonti: [canning, lynch]}
+lettura:
+  testo:
+    - "Gli eroi a cavallo stanno in tutte le piazze. Uno di loro scrisse di avere arato il mare. Aveva visto prima degli altri che la partenza degli spagnoli non bastava."
+    - "Haiti diede le armi e chiese in cambio la libertà degli schiavi. Fu l’unico alleato a non chiedere interessi, e il primo a essere dimenticato."
+  fonti: [bolivar, petion, canning, lynch]
+collegati:
+  - {id: tupac-amaru, nota: "La rivolta indigena che spaventò i creoli."}
+  - {id: napoleone, nota: "L’invasione che lasciò l’impero senza re."}
+  - {id: haiti, nota: "L’alleato di Bolívar."}
+  - {id: triplice-alleanza, nota: "La guerra tra i nuovi Stati, cinquant’anni dopo."}
+fonti:
+  - {id: hidalgo, tipo: primaria, citazione: "Miguel Hidalgo, decreti di Guadalajara, dicembre 1810"}
+  - {id: bolivar, tipo: primaria, citazione: "Simón Bolívar, decreto di guerra a morte, 1813, Lettera dalla Giamaica, 1815, lettera a Flores, 1830"}
+  - {id: petion, tipo: primaria, citazione: "Alexandre Pétion, lettera a Bolívar, 18 febbraio 1816"}
+  - {id: sanmartin, tipo: primaria, citazione: "José de San Martín, proclami, 1819-1821"}
+  - {id: cadice, tipo: primaria, citazione: "Costituzione di Cadice, 1812"}
+  - {id: morillo, tipo: primaria, citazione: "Pablo Morillo, lettere e proclami, 1815-1820", nota: "Voce realista."}
+  - {id: azurduy, tipo: primaria, citazione: "Juana Azurduy, petizioni al governo di Salta e alla Bolivia, 1825-1830"}
+  - {id: canning, tipo: primaria, citazione: "George Canning, lettera a Granville, 17 dicembre 1824"}
+  - {id: lynch, tipo: secondaria, citazione: "J. Lynch, The Spanish American Revolutions 1808-1826, 2ª ed. 1986"}
+  - {id: anderson, tipo: secondaria, citazione: "B. Anderson, Imagined Communities, 1983"}
