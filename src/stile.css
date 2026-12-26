@@ -33,7 +33,7 @@ button:disabled { opacity: 0.4; cursor: default; }
 button[aria-pressed='true'] { background: var(--inchiostro); color: var(--carta); border-color: var(--inchiostro); }
 .solo-lettore { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
-.testata { background: var(--petrolio); color: #e8f0ef; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0 max(1rem, env(safe-area-inset-right)) 0 max(1rem, env(safe-area-inset-left)); min-height: 3.25rem; }
+.testata { background: var(--petrolio); color: #e8f0ef; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0 max(1rem, env(safe-area-inset-right)) 0 max(1rem, env(safe-area-inset-left)); min-height: 3.25rem; padding-top: env(safe-area-inset-top); }
 .testata a { text-decoration: none; }
 .marchio { font-size: 1.15rem; font-stretch: 80%; }
 .marchio b { font-weight: 750; }

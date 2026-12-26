@@ -26,7 +26,7 @@ export function LineaTempo({ eventi, periodo, setPeriodo, attivo, setAttivo }: P
   const tratto = useRef<{ x: number; mosso: boolean } | null>(null)
 
   useEffect(() => {
-    const o = new ResizeObserver(([r]) => setLarghezza(r.contentRect.width))
+    const o = new ResizeObserver(([r]) => { if (r.contentRect.width) setLarghezza(r.contentRect.width) })
     o.observe(pista.current!)
     return () => o.disconnect()
   }, [])

@@ -42,7 +42,7 @@ export function Mappa({ eventi, attivo, setAttivo }: Props) {
     comando.current = z
     select(nodo).call(z)
     // I segni devono avere la stessa dimensione sullo schermo a ogni larghezza.
-    const o = new ResizeObserver(([r]) => setScala(W / r.contentRect.width))
+    const o = new ResizeObserver(([r]) => { if (r.contentRect.width) setScala(W / r.contentRect.width) })
     o.observe(nodo)
     return () => { o.disconnect(); select(nodo).on('.zoom', null) }
   }, [])
