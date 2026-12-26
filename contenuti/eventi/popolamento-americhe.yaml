@@ -1,0 +1,90 @@
+id: popolamento-americhe
+titolo: I primi abitanti delle Americhe
+inizio: -21000
+fine: -11000
+dataTesto: forse da oltre 21.000 anni fa, con certezza da circa 13.000
+periodoLocale: Pleistocene finale; per molti popoli nativi, il tempo delle origini
+luoghi:
+  - {nome: White Sands (Nuovo Messico), lat: 32.8, lon: -106.3}
+  - {nome: Monte Verde (Cile), lat: -41.5, lon: -73.2}
+aree: [nord-america, sud-america, mesoamerica-caraibi]
+temi: [migrazioni]
+inBreve: Gruppi venuti dall’Asia nordorientale popolano un doppio continente senza abitanti. Quando e per quale via è una delle dispute più accese dell’archeologia. Molti popoli nativi dicono di esserci sempre stati, e hanno ragioni per diffidare di chi li studia.
+fatti:
+  - {testo: "A White Sands ci sono impronte umane che più metodi datano tra circa 23.000 e 21.000 anni fa. Alcuni specialisti restano dubbiosi sulle datazioni.", fonti: [bennett, holliday]}
+  - {testo: "Strumenti della cultura Clovis, di circa 13.000 anni fa, sono diffusi in gran parte del Nord America.", fonti: [meltzer]}
+  - {testo: "Monte Verde, in Cile, era considerato di 14.500 anni fa. Nel 2026 uno studio lo ha datato a meno di 8.600 anni; gli scavatori respingono la nuova data.", fonti: [surovell, dillehay]}
+  - {testo: "Il DNA antico collega i primi americani a popolazioni dell’Asia nordorientale e agli abitanti nativi di oggi.", fonti: [rasmussen, meltzer]}
+potere:
+  rapporto: "All’arrivo non c’erano altri abitanti da vincere. Lo squilibrio nasce molto dopo, tra coloni europei e popoli nativi."
+  giustificazione: "Dall’Ottocento alcuni coloni attribuirono monumenti e resti a un popolo scomparso, non agli indiani: così la terra sembrava già rubata una volta."
+  riscontro: "Archeologia e genetica smentiscono quel racconto. L’uomo di Kennewick, conteso per vent’anni, è risultato più vicino ai nativi di oggi che a ogni altra popolazione."
+  fonti: [rasmussen, meltzer]
+bilancio:
+  vantaggio: "I primi arrivati, che ebbero due continenti senza toglierli a nessuno."
+  danno: "Nessun popolo, per quanto sappiamo. Molti grandi animali scomparvero; quanto pesò la caccia e quanto il clima è discusso."
+  prevale: "I popoli nativi, unici abitanti per oltre diecimila anni."
+  fonti: [meltzer]
+prospettive:
+  - parte: Popoli nativi delle Americhe
+    ruolo: protagonista
+    sintesi: Siamo di qui. Le nostre storie lo dicono da prima delle vostre date.
+    racconto: Molte tradizioni parlano di origini nel territorio, dalla terra, dall’acqua o da un mondo precedente. Altre parlano di viaggi. Lo studioso lakota Vine Deloria accusò gli archeologi di trattare quei racconti come favole e i resti degli antenati come oggetti.
+    voce: diretta
+    motivi:
+      obiettivi: "Vedere rispettati i propri racconti e riavere i resti degli antenati."
+      timori: "Che dire «anche voi siete immigrati» serva a indebolire i loro diritti sulla terra."
+      convinzioni: "L’origine è un legame con un luogo, non solo una data."
+    lente: "Le tradizioni sono centinaia e diverse. Deloria era anche un militante, e alcune sue tesi scientifiche non reggono."
+    fonti: [deloria]
+  - parte: Archeologi favorevoli alle date antiche
+    ruolo: osservatore
+    sintesi: Le impronte ci sono, e più laboratori danno la stessa età.
+    racconto: Le prime datazioni di White Sands, fatte su semi acquatici, furono criticate. Seguirono prove su pollini, quarzo e fanghi, con risultati simili.
+    voce: diretta
+    interessi: "Una scoperta che cambia i manuali porta fama e fondi. Chi la difende lo fa anche sul proprio lavoro."
+    fonti: [bennett, holliday, dillehay]
+  - parte: Archeologi prudenti
+    ruolo: osservatore
+    sintesi: Una tesi eccezionale richiede prove senza falle.
+    racconto: Per loro mancano utensili sicuri accanto alle tracce più antiche, e i siti più citati hanno problemi di datazione. Propongono un arrivo più recente.
+    voce: diretta
+    interessi: "Per decenni la tesi «prima Clovis» fu dominante, e chi trovava date più antiche era screditato. Oggi il rischio di partito preso vale per tutti."
+    fonti: [surovell, meltzer]
+intreccio: "La scienza chiede quando, i popoli nativi chiedono anche a chi serve la risposta. La diffidenza nasce da secoli di scavi nelle tombe senza permesso."
+vociMancanti: Non conosciamo lingue e nomi dei primi arrivati. Le coste che forse percorsero sono sott’acqua. Molte tradizioni andarono perdute con le epidemie e le scuole forzate.
+valutazione:
+  consenso:
+    - {testo: "Gli antenati dei popoli nativi vennero dall’Asia nordorientale ed erano già diffusi nel continente circa 13.000 anni fa.", fonti: [meltzer, rasmussen]}
+  contesi:
+    - {testo: "Se ci fossero esseri umani oltre 20.000 anni fa.", fonti: [bennett, holliday, surovell]}
+    - {testo: "L’età di Monte Verde.", fonti: [surovell, dillehay]}
+    - {testo: "Se la via principale fu la costa del Pacifico o un corridoio tra i ghiacci.", fonti: [meltzer]}
+  miti:
+    - {mito: "L’America fu scoperta nel 1492.", realta: "Era abitata da molte migliaia di anni.", fonti: [meltzer, rasmussen]}
+    - {mito: "I nativi sono immigrati come gli altri, quindi la terra non era loro.", realta: "Arrivarono in terre vuote, millenni prima di chiunque altro. Un’antica migrazione non toglie diritti a chi fu espropriato.", fonti: [meltzer, deloria]}
+certezza: {livello: conteso, motivazione: "Origine asiatica e presenza 13.000 anni fa sono solide. Il primo arrivo varia di circa 10.000 anni secondo gli studi."}
+conseguenze:
+  breve:
+    - {testo: "In pochi millenni gli esseri umani vivono dall’Artico alla Terra del Fuoco.", fonti: [meltzer]}
+  lungo:
+    - {testo: "Nascono centinaia di popoli, lingue e società diverse.", fonti: [meltzer]}
+    - {testo: "Nel 2017 i resti dell’uomo di Kennewick furono restituiti alle tribù e sepolti.", fonti: [meltzer]}
+lettura:
+  testo:
+    - "Le date possono cambiare ancora, e il 2026 lo ha dimostrato. Non cambia un punto: quando arrivarono gli europei, quelle terre avevano abitanti da tempi lunghissimi."
+    - "Si può dire che gli antenati vennero dall’Asia e capire perché quella frase possa ferire. È stata usata per dire che nessuno era davvero a casa propria. Le prove non dicono questo."
+  fonti: [meltzer, deloria, rasmussen, surovell]
+collegati:
+  - {id: uscita-africa, nota: "L’inizio dello stesso lungo viaggio."}
+  - {id: sahul, nota: "Un altro continente popolato per la prima volta."}
+  - {id: caral, nota: "Una delle prime società complesse nate dai loro discendenti."}
+  - {id: little-bighorn, nota: "Che cosa accadde quando altri pretesero quella terra."}
+fonti:
+  - {id: deloria, tipo: primaria, citazione: "V. Deloria Jr., Red Earth, White Lies: Native Americans and the Myth of Scientific Fact, 1995", nota: "Voce nativa e militante, usata per il punto di vista e non per le date."}
+  - {id: bennett, tipo: primaria, citazione: "M. R. Bennett et al., «Evidence of humans in North America during the Last Glacial Maximum», Science 373, 2021", nota: "Pubblica le impronte. Autori della scoperta."}
+  - {id: holliday, tipo: secondaria, citazione: "V. T. Holliday et al., studio sulle datazioni di White Sands, Science Advances, 2025", nota: "Consultato attraverso sintesi giornalistiche. Holliday è anche tra i critici della nuova data di Monte Verde."}
+  - {id: surovell, tipo: secondaria, citazione: "T. A. Surovell et al., «A mid-Holocene age for Monte Verde challenges the timeline of human colonization of South America», Science, 2026", nota: "Consultato attraverso riassunti."}
+  - {id: dillehay, tipo: secondaria, citazione: "T. D. Dillehay, M. Pino et al., risposta su Monte Verde II, PaleoAmerica, 2026", nota: "Gli scavatori del sito difendono la propria datazione."}
+  - {id: rasmussen, tipo: secondaria, citazione: "M. Rasmussen et al., «The ancestry and affiliations of Kennewick Man», Nature 523, 2015"}
+  - {id: meltzer, tipo: secondaria, citazione: "D. J. Meltzer, First Peoples in a New World, 2ª ed., 2021"}

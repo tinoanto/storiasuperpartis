@@ -2,7 +2,7 @@
 
 PWA in italiano che sintetizza le fonti storiche di tutte le parti, non solo dei vincitori, per far capire i motivi di ogni attore di un evento.
 
-**Stato:** prototipo con 49 eventi. Le sintesi sono scritte con l'AI, senza consultare per intero le opere citate.
+**Stato:** prototipo con 61 eventi. Le sintesi sono scritte con l'AI, senza consultare per intero le opere citate.
 
 ## Avvio
 
@@ -33,9 +33,11 @@ Le regole sono in `src/lib/schema.ts`; se una scheda non le rispetta, test e bui
 - almeno una fonte primaria e una secondaria, e nessuna fonte mai citata;
 - anni a.C. negativi (`-1274`), l'anno 0 non esiste.
 
+`contenuti/programma.yaml` elenca i principali eventi di ogni epoca. Quando una scheda è pronta, sostituisci lì la voce con il suo `id`: se una scheda manca dall’elenco, test e build si fermano.
+
 ## Struttura
 
-- `src/components/`: mappa, linea del tempo, filtri, scheda, pagina sul metodo
+- `src/components/`: mappa, linea del tempo, filtri, scheda, elenco per epoche, pagina sul metodo
 - `src/lib/`: schema e caricamento dei contenuti, scala temporale, filtri
 
 Coste: Natural Earth (pubblico dominio), tramite `world-atlas`.

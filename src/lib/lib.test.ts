@@ -1,7 +1,7 @@
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { caricaEventi } from './carica.ts'
-import { copertura } from './copertura'
+import { caricaEventi, caricaProgramma } from './carica.ts'
+import { copertura, EPOCHE } from './copertura'
 import { filtra, SENZA_FILTRI } from './filtri'
 import { schemaEvento } from './schema.ts'
 import { formattaAnno, posizione, sposta, tacche, TUTTO, zoom } from './tempo'
@@ -10,8 +10,8 @@ const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi
 const copia = () => structuredClone(eventi[0])
 
 describe('contenuti', () => {
-  it('ha 49 schede valide in tutti i continenti abitati', () => {
-    expect(eventi).toHaveLength(49)
+  it('ha 61 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(61)
     const aree = new Set(eventi.flatMap((e) => e.aree))
     for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
       expect(aree.has(a), a).toBe(true)
@@ -36,6 +36,26 @@ describe('contenuti', () => {
     ]
     for (const c of casi) expect(schemaEvento.safeParse(c).success).toBe(false)
     expect(schemaEvento.safeParse(copia()).success).toBe(true)
+  })
+})
+
+describe('programma', () => {
+  const cartella = resolve(import.meta.dirname, '../../contenuti')
+  const programma = caricaProgramma(`${cartella}/programma.yaml`, eventi)
+  it('contiene ogni scheda una sola volta, nell’epoca giusta', () => {
+    expect(programma.flatMap((p) => p.eventi).filter((v) => typeof v === 'string').sort()).toEqual(eventi.map((e) => e.id).sort())
+    expect(programma.map((p) => p.epoca)).toEqual(EPOCHE.map((p) => p.nome))
+    programma.forEach((p, i) => {
+      for (const v of p.eventi) {
+        if (typeof v !== 'string') continue
+        const e = eventi.find((x) => x.id === v)!
+        expect(e.inizio <= EPOCHE[i].a && e.fine >= EPOCHE[i].da, v).toBe(true)
+      }
+    })
+  })
+  it('rifiuta schede dimenticate', () => {
+    expect(() => caricaProgramma(`${cartella}/programma.yaml`, [...eventi, { ...copia(), id: 'nuova' }])).toThrow('nuova')
+    expect(() => caricaProgramma(`${cartella}/programma.yaml`, eventi.slice(1))).toThrow(eventi[0].id)
   })
 })
 
@@ -81,12 +101,12 @@ describe('tempo', () => {
 describe('filtri', () => {
   const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
   it('combina i gruppi', () => {
-    expect(ids({})).toHaveLength(49)
-    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'herero-nama', 'apartheid', 'ruanda'])
+    expect(ids({})).toHaveLength(61)
+    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['uscita-africa', 'bantu', 'mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'herero-nama', 'apartheid', 'ruanda'])
     expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['peste-nera', 'vaiolo', 'bengala-1943'])
-    expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['guerra-oppio', 'triplice-alleanza', 'hiroshima'])
+    expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['qin', 'via-seta', 'zungari', 'guerra-oppio', 'triplice-alleanza', 'hiroshima'])
   })
   it('include gli eventi che toccano il periodo', () => {
-    expect(ids({ periodo: { da: 1350, a: 1500 } })).toEqual(['stampa', 'peste-nera', 'zheng-he'])
+    expect(ids({ periodo: { da: 1350, a: 1500 } })).toEqual(['stampa', 'cahokia', 'peste-nera', 'zheng-he'])
   })
 })

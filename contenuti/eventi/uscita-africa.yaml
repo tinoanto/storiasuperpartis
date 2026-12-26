@@ -1,0 +1,90 @@
+id: uscita-africa
+titolo: L’uscita dall’Africa e l’incontro con i Neanderthal
+inizio: -60000
+fine: -43000
+dataTesto: tra circa 60.000 e 45.000 anni fa
+periodoLocale: Pleistocene; Paleolitico medio e superiore
+luoghi:
+  - {nome: Corno d’Africa, lat: 11.5, lon: 43}
+  - {nome: Ranis (Germania), lat: 50.7, lon: 11.6}
+aree: [africa-subsahariana, vicino-oriente-nord-africa, europa]
+temi: [migrazioni]
+inBreve: La nostra specie nasce in Africa. Un gruppo ne esce e da lì discende gran parte degli esseri umani che vivono altrove. Lungo la strada incontra i Neanderthal e ha figli con loro. Pochi millenni dopo i Neanderthal scompaiono, e non sappiamo bene perché.
+antefatti:
+  - {quando: "circa 300.000 anni fa", testo: "Resti attribuiti ai primi Homo sapiens a Jebel Irhoud, in Marocco. La specie si forma in più zone dell’Africa, non in un solo luogo.", fonti: [hublin]}
+  - {quando: "oltre 100.000 anni fa", testo: "Alcuni gruppi escono dall’Africa verso il Vicino Oriente. Sembrano aver lasciato poca o nessuna discendenza.", fonti: [stringer]}
+fatti:
+  - {testo: "Tutti i genomi antichi e moderni studiati fuori dall’Africa portano tracce di una stessa mescolanza con i Neanderthal.", fonti: [iasi, sumer]}
+  - {testo: "Uno studio su oltre 300 genomi colloca quell’incontro tra 50.500 e 43.500 anni fa. Un altro, sui resti di Ranis e Zlatý kůň, tra 49.000 e 45.000.", fonti: [iasi, sumer]}
+  - {testo: "Gli individui di Ranis appartenevano a un gruppo piccolo che non ha discendenti oggi: anche tra i sapiens molte linee si estinsero.", fonti: [sumer]}
+potere:
+  rapporto: "Piccoli gruppi di sapiens e gruppi ancora più piccoli e isolati di Neanderthal. Nessuno Stato, nessun esercito."
+  giustificazione: "Non ne conosciamo nessuna. L’idea di una razza superiore che elimina le altre è un’aggiunta degli europei dell’Ottocento."
+  riscontro: "Ci sono prove di figli in comune, non di una guerra. Singole violenze sono possibili; uno sterminio non è dimostrato."
+  fonti: [iasi, stringer]
+bilancio:
+  vantaggio: "I sapiens usciti dall’Africa, che si diffusero in quasi tutto il mondo."
+  danno: "I Neanderthal, scomparsi come popolazione distinta. Anche diversi gruppi di sapiens si estinsero."
+  prevale: "La nostra specie. Una piccola parte del patrimonio genetico neandertaliano sopravvive nelle persone di oggi."
+  fonti: [sumer, iasi, stringer]
+prospettive:
+  - parte: Gruppi di Homo sapiens
+    ruolo: protagonista
+    sintesi: Seguiamo acqua, animali e coste, una generazione dopo l’altra.
+    racconto: Probabilmente nessuno decise di lasciare l’Africa. Spostamenti brevi, ripetuti per secoli, bastano a coprire grandi distanze. Lasciarono utensili, ornamenti e resti, ma nessuna parola.
+    voce: diretta
+    motivi:
+      obiettivi: "Trovare cibo, acqua e compagni. È una deduzione dai resti, non una testimonianza."
+      timori: "Siccità, freddo, isolamento."
+      convinzioni: "Ignote. Ornamenti e pigmenti fanno pensare a una vita simbolica."
+    fonti: [hublin, sumer]
+  - parte: Neanderthal
+    ruolo: sconfitto
+    sintesi: Vivevamo qui da centinaia di migliaia di anni.
+    racconto: Cacciavano, usavano il fuoco e curavano almeno alcuni malati. Erano pochi e divisi in gruppi isolati. Per molto tempo furono descritti come bruti da chi si considerava il vertice dell’evoluzione.
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere in territori freddi e poco popolati."
+      timori: "Fame e isolamento, che riducevano le possibilità di avere figli."
+      convinzioni: "Ignote. Alcune sepolture sono interpretate come gesti di cura, ma il punto è discusso."
+    lente: "La loro immagine dipende da chi li ha studiati: la nostra specie."
+    fonti: [stringer]
+  - parte: Genetisti e archeologi
+    ruolo: osservatore
+    sintesi: Una storia di incroci, non una marcia in linea retta.
+    racconto: Il modello di una sola uscita è stato corretto più volte. Oggi si parla di più uscite, di popolazioni africane diverse tra loro e di incontri con altri gruppi umani.
+    voce: diretta
+    interessi: "Ricostruire le origini con pochi reperti. Le date più antiche attirano attenzione, e i fossili europei sono studiati molto più di quelli africani."
+    fonti: [iasi, sumer, hublin, stringer]
+intreccio: "Non risulta un piano di conquista. Due popolazioni in cerca delle stesse risorse si incontrarono, ebbero figli e una delle due scomparve. Pochi individui e lunghi tempi possono bastare a spiegarlo."
+vociMancanti: Mancano tutte le voci. Per l’Africa di quel periodo abbiamo pochi scavi e pochissimo DNA antico, perché il caldo lo distrugge. La storia di chi restò, cioè della maggior parte degli esseri umani, è la meno raccontata.
+valutazione:
+  consenso:
+    - {testo: "La nostra specie ha origine in Africa.", fonti: [hublin, stringer]}
+    - {testo: "Le persone di origine non africana hanno una piccola parte di ascendenza neandertaliana.", fonti: [iasi, sumer]}
+  contesi:
+    - {testo: "Quante uscite ci furono, per quali vie e quando ebbe inizio quella principale.", fonti: [stringer, sumer]}
+    - {testo: "Perché scomparvero i Neanderthal: competizione, clima, malattie, scarso numero o assorbimento.", fonti: [stringer]}
+  miti:
+    - {mito: "Gli umani moderni sterminarono i Neanderthal.", realta: "Possibile in singoli casi, ma non dimostrato. Le prove certe riguardano la mescolanza.", fonti: [iasi, stringer]}
+    - {mito: "L’evoluzione è una scala con gli europei in cima.", realta: "È un’idea nata per giustificare il dominio coloniale. Tutti gli umani di oggi discendono da antenati africani recenti.", fonti: [hublin, stringer]}
+certezza: {livello: medio, motivazione: "Origine africana e mescolanza sono solide. Percorsi, date e scomparsa dei Neanderthal restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Gruppi umani raggiungono l’Asia, l’Europa e l’Australia.", fonti: [stringer]}
+  lungo:
+    - {testo: "La nostra diventa l’unica specie umana rimasta.", fonti: [stringer]}
+    - {testo: "La genetica smentisce l’idea di razze umane separate da tempi antichissimi.", fonti: [iasi, hublin]}
+lettura:
+  testo:
+    - "Per molto tempo questa storia è stata raccontata come la vittoria del più intelligente. Le prove mostrano altro: popolazioni piccole, molte linee estinte da entrambe le parti, figli in comune."
+    - "Chi è sopravvissuto ha scritto anche la storia di chi è scomparso. Accettare che sappiamo poco è il modo più corretto di trattare i Neanderthal, e anche gli africani che non partirono."
+  fonti: [iasi, sumer, stringer]
+collegati:
+  - {id: sahul, nota: "Una delle mete più lontane della stessa dispersione."}
+  - {id: popolamento-americhe, nota: "L’ultimo grande continente raggiunto."}
+fonti:
+  - {id: sumer, tipo: primaria, citazione: "A. P. Sümer et al., «Earliest modern human genomes constrain timing of Neanderthal admixture», Nature 638, 2025 (online dal 2024)", nota: "Pubblica i dati genetici dei resti di Ranis e Zlatý kůň. Consultato attraverso il riassunto."}
+  - {id: iasi, tipo: secondaria, citazione: "L. N. M. Iasi et al., «Neanderthal ancestry through time», Science 386, 2024", nota: "Consultato attraverso comunicati e sintesi."}
+  - {id: hublin, tipo: secondaria, citazione: "J.-J. Hublin et al., «New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens», Nature 546, 2017"}
+  - {id: stringer, tipo: secondaria, citazione: "C. Stringer, «The origin and evolution of Homo sapiens», Philosophical Transactions of the Royal Society B 371, 2016"}

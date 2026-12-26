@@ -1,0 +1,107 @@
+id: banda
+titolo: Lo sterminio delle isole Banda
+inizio: 1609
+fine: 1621
+dataTesto: 1609-1621
+periodoLocale: Compagnia olandese delle Indie orientali (VOC); comunità musulmane delle Molucche
+luoghi:
+  - {nome: Isole Banda, lat: -4.5, lon: 129.9}
+  - {nome: Banda Eli (isole Kei), lat: -5.5, lon: 133.1}
+aree: [asia-sudorientale, europa]
+temi: [colonialismo, economia, guerre]
+inBreve: La noce moscata cresce quasi solo in un minuscolo arcipelago, e vale una fortuna. La Compagnia olandese vuole comprarla da sola. Nel 1621 conquista le isole e ne distrugge la popolazione in pochi mesi, poi la sostituisce con schiavi. Per una spezia.
+antefatti:
+  - {quando: "prima del 1599", testo: "I bandanesi vendono noce moscata e macis a mercanti giavanesi, malesi, arabi e cinesi. Li governano gli orang kaya, capi scelti tra le famiglie eminenti.", fonti: [villiers, loth]}
+  - {quando: "1602-1605", testo: "La Compagnia fa firmare ad alcuni capi contratti di esclusiva. Non tutti li hanno approvati, e le merci offerte in cambio servono poco.", fonti: [loth, voc]}
+  - {quando: "1609", testo: "Gli olandesi costruiscono un forte senza consenso. I bandanesi attirano l’ammiraglio Verhoeven a una trattativa e lo uccidono con decine di uomini.", fonti: [voc, loth]}
+fatti:
+  - {testo: "Nel 1621 il governatore Jan Pieterszoon Coen sbarcò con circa 2.000 uomini, tra cui mercenari giapponesi.", fonti: [voc, loth]}
+  - {testo: "Circa quaranta orang kaya furono giustiziati dopo confessioni ottenute sotto tortura.", fonti: [relazione, loth]}
+  - {testo: "Villaggi e barche furono distrutti. Molti morirono di fame sulle montagne, altri furono deportati come schiavi a Batavia.", fonti: [voc, loth]}
+  - {testo: "Degli abitanti, stimati in circa 15.000, ne restarono nelle isole forse un migliaio. Quanti furono uccisi e quanti fuggirono non si sa con precisione.", fonti: [loth, kiernan]}
+potere:
+  rapporto: "Una compagnia privata con navi, cannoni e poteri di guerra ricevuti dallo Stato, contro villaggi senza un comando unico."
+  giustificazione: "I contratti violati e l’uccisione di Verhoeven."
+  riscontro: "L’agguato avvenne davvero, dopo un forte imposto sulla loro terra. Ma Coen progettava da anni di svuotare le isole e ripopolarle. Uccidere e deportare un popolo non è la risposta a un contratto."
+  fonti: [voc, loth, kiernan]
+bilancio:
+  vantaggio: "La Compagnia e i suoi azionisti, poi i concessionari delle piantagioni."
+  danno: "I bandanesi, quasi annientati. Dopo di loro gli schiavi portati da altre isole e dall’Asia per lavorare al loro posto."
+  prevale: "La Compagnia, che tenne il monopolio per oltre un secolo. I discendenti dei fuggiaschi conservano lingua e memoria nelle isole Kei."
+  fonti: [loth, kaartinen]
+prospettive:
+  - parte: Bandanesi
+    ruolo: vittima
+    sintesi: Non possiamo vivere vendendo a uno solo.
+    racconto: Le isole avevano poco cibo e dipendevano dai mercanti asiatici. Per i capi un contratto con uno straniero non impegnava tutti. Nei canti di Banda Eli i discendenti ricordano ancora la partenza e i luoghi perduti.
+    voce: diretta
+    motivi:
+      obiettivi: "Restare liberi di vendere a chi portava riso e tessuti."
+      timori: "Fame, forti stranieri, fine dell’autonomia e della fede islamica."
+      convinzioni: "La terra e gli alberi appartengono alle comunità, e gli accordi si prendono insieme."
+    lente: "I canti sono stati raccolti secoli dopo. Sulla conquista i testi scritti sono quasi tutti olandesi."
+    fonti: [canti, villiers]
+  - parte: Coen e la Compagnia
+    ruolo: responsabile
+    sintesi: Non c’è commercio senza guerra, né guerra senza commercio.
+    racconto: Coen scrisse più volte ai direttori che l’unica soluzione era cacciare i bandanesi e mettere altri al loro posto. I direttori chiedevano il monopolio; poi trovarono eccessiva la durezza, ma lo premiarono.
+    voce: diretta
+    motivi:
+      obiettivi: "Il monopolio di una merce che in Europa moltiplicava il prezzo."
+      timori: "Inglesi alleati dei bandanesi, contrabbando, perdite per gli azionisti."
+      convinzioni: "Un contratto firmato autorizza la forza, e Dio favorisce l’impresa."
+    fonti: [voc, loth]
+  - parte: Testimoni olandesi critici
+    ruolo: terzo
+    sintesi: Dio sa chi ha ragione. Noi ne siamo usciti sgomenti.
+    racconto: Una relazione attribuita a un ufficiale presente descrive le esecuzioni come orribili e dice che molti ne provarono disgusto. Anche un ex dirigente della Compagnia, Aert Gysels, condannò la strage.
+    voce: diretta
+    motivi:
+      obiettivi: "Lasciare traccia di ciò che videro."
+      timori: "Il giudizio divino e il danno al nome olandese."
+      convinzioni: "I bandanesi avevano combattuto per la loro terra, come gli olandesi contro la Spagna."
+    fonti: [relazione, loth]
+  - parte: Mercanti inglesi
+    ruolo: osservatore
+    sintesi: Sosteniamo Banda, finché conviene.
+    racconto: La Compagnia inglese teneva gli isolotti di Ai e Run e prometteva protezione. Nel 1621 non intervenne. Nel 1667 l’Inghilterra rinunciò a Run e tenne Manhattan.
+    voce: diretta
+    interessi: "Voleva la stessa noce moscata. Denunciò la crudeltà olandese anche per rivalità."
+    fonti: [courthope, loth]
+intreccio: "I bandanesi avevano bisogno di molti compratori, la Compagnia voleva essere l’unica. Gli inglesi promisero aiuto senza darlo. Quando la gente delle isole diventò un ostacolo al prezzo, fu eliminata."
+vociMancanti: Non abbiamo la parola dei capi giustiziati, se non attraverso chi li torturò. Quasi nulla sappiamo delle donne e dei bambini deportati, né degli schiavi che ne presero il posto.
+valutazione:
+  consenso:
+    - {testo: "La società di Banda fu distrutta per ottenere un monopolio commerciale.", fonti: [loth, villiers, kiernan]}
+    - {testo: "Coen agì con un piano espresso prima della conquista.", fonti: [voc, loth]}
+  contesi:
+    - {testo: "Il numero dei morti rispetto a fuggiti e deportati.", fonti: [loth, kiernan]}
+    - {testo: "La parola genocidio: è accolta da molti studiosi, ma nessun tribunale si è espresso. Altri preferiscono parlare di massacro e deportazione.", fonti: [kiernan, loth]}
+  miti:
+    - {mito: "Gli olandesi erano solo mercanti.", realta: "La Compagnia aveva eserciti, forti e il diritto di fare guerra.", fonti: [loth, voc]}
+certezza: {livello: alto, motivazione: "Conquista, esecuzioni e deportazioni sono documentate dagli stessi olandesi. Le cifre sono stime."}
+conseguenze:
+  breve:
+    - {testo: "Le isole sono divise in piantagioni affidate a europei e lavorate da schiavi.", fonti: [loth]}
+  lungo:
+    - {testo: "Il modello di monopolio, terra tolta e lavoro schiavo torna in altre colonie.", fonti: [kiernan, loth]}
+    - {testo: "I discendenti dei fuggiaschi conservano nelle isole Kei una lingua e canti che parlano di Banda.", fonti: [kaartinen, canti]}
+lettura:
+  testo:
+    - "I bandanesi uccisero degli ospiti a tradimento, e va detto. Lo fecero contro chi alzava un forte in casa loro. La Compagnia rispose distruggendo un popolo intero, e lo aveva immaginato prima."
+    - "Capire Coen significa capire una logica fredda: se la gente rende incerto il guadagno, si toglie la gente. Alcuni olandesi videro l’orrore già allora. Non serve quindi il metro di oggi per giudicarlo."
+  fonti: [voc, relazione, loth, canti]
+collegati:
+  - {id: tratta-atlantica, nota: "Lo stesso secolo, altre merci coltivate da persone schiavizzate."}
+  - {id: tasmania, nota: "Un altro popolo di un’isola quasi cancellato."}
+  - {id: congo, nota: "Un’altra impresa privata con poteri di Stato."}
+  - {id: indonesia-1965, nota: "Una strage nella stessa nazione, tre secoli dopo."}
+fonti:
+  - {id: voc, tipo: primaria, citazione: "J. P. Coen, lettere ai direttori della VOC, 1614-1623 (ed. H. T. Colenbrander, 1919-1953)", nota: "Documenti del responsabile: ammettono lo scopo, presentano la conquista come legittima."}
+  - {id: relazione, tipo: primaria, citazione: "Relazione anonima sulla conquista di Banda, 1621, attribuita a Nicolas van Waert", nota: "Testimone olandese critico. L’attribuzione è incerta."}
+  - {id: canti, tipo: primaria, citazione: "Canti narrativi (onotani) della comunità di Banda Eli, isole Kei", nota: "Memoria orale dei discendenti, consultata attraverso gli studi di Kaartinen."}
+  - {id: courthope, tipo: primaria, citazione: "Carte di Nathaniel Courthope e della Compagnia inglese delle Indie orientali, 1616-1621", nota: "Rivali commerciali degli olandesi."}
+  - {id: loth, tipo: secondaria, citazione: "V. C. Loth, «Pioneers and Perkeniers: The Banda Islands in the 17th Century», Cakalele 6, 1995"}
+  - {id: villiers, tipo: secondaria, citazione: "J. Villiers, «Trade and Society in the Banda Islands in the Sixteenth Century», Modern Asian Studies 15, 1981"}
+  - {id: kiernan, tipo: secondaria, citazione: "B. Kiernan et al. (a cura di), The Cambridge World History of Genocide, vol. II, 2023, capitolo sulle isole delle spezie", nota: "Consultato attraverso il riassunto."}
+  - {id: kaartinen, tipo: secondaria, citazione: "T. Kaartinen, Songs of Travel, Stories of Place: Poetics of Absence in an Eastern Indonesian Society, 2010"}

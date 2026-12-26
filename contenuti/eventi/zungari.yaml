@@ -1,0 +1,110 @@
+id: zungari
+titolo: Il genocidio degli zungari
+inizio: 1755
+fine: 1758
+dataTesto: 1755-1758
+periodoLocale: regno dell’imperatore Qianlong, dinastia Qing
+luoghi:
+  - {nome: Bacino zungaro (Xinjiang settentrionale), lat: 45, lon: 85}
+  - {nome: Valle dell’Ili, lat: 43.9, lon: 81.3}
+aree: [asia-centrale, asia-orientale]
+temi: [guerre, epidemie, colonialismo]
+inBreve: L’Impero Qing distrugge l’ultimo grande Stato nomade della steppa. Dopo una rivolta l’imperatore ordina di uccidere gli uomini zungari validi. Tra stragi, vaiolo e fuga un popolo di forse 600.000 persone quasi scompare. Fuori dagli studi specialistici se ne parla pochissimo.
+antefatti:
+  - {quando: "1670-1697", testo: "Gli zungari, mongoli occidentali, costruiscono un impero. Conquistano le oasi musulmane e attaccano i mongoli khalkha, che chiedono protezione ai Qing.", fonti: [perdue]}
+  - {quando: "1717-1741", testo: "Gli zungari invadono il Tibet e saccheggiano Lhasa. Le loro razzie causano ai kazachi una catastrofe ancora ricordata.", fonti: [perdue]}
+  - {quando: "1745-1755", testo: "Lotte per la successione ed epidemie dividono gli zungari. Il principe Amursana passa ai Qing e li guida contro i suoi rivali.", fonti: [perdue, editti]}
+fatti:
+  - {testo: "Nel 1755 l’esercito Qing occupò la regione quasi senza combattere. Amursana, che voleva governare da solo, si ribellò.", fonti: [perdue, editti]}
+  - {testo: "Tra il 1756 e il 1757 Qianlong ordinò di non avere pietà e di uccidere i giovani e forti. Donne, bambini e altri superstiti andarono come servi a soldati e alleati.", fonti: [editti, perdue]}
+  - {testo: "Lo storico cinese Wei Yuan, nell’Ottocento, scrisse che il 40 per cento delle famiglie morì di vaiolo, il 30 per cento fu ucciso e il 20 per cento fuggì in Russia o tra i kazachi.", fonti: [weiyuan]}
+  - {testo: "Le stime moderne parlano di una perdita tra il 70 e l’80 per cento, su circa 600.000 persone.", fonti: [perdue, clarke]}
+potere:
+  rapporto: "L’impero più popoloso del mondo contro un popolo diviso e malato. Mezzo secolo prima però le forze erano molto più vicine."
+  giustificazione: "Punire i traditori e dare pace definitiva alla frontiera."
+  riscontro: "Gli zungari erano stati anch’essi conquistatori e razziatori. Ma l’ordine colpì una popolazione già occupata, e per la sua appartenenza. L’epidemia uccise molti, le stragi furono una decisione."
+  fonti: [editti, perdue, clarke]
+bilancio:
+  vantaggio: "La corte Qing, che ottenne un territorio enorme. Poi soldati e coloni portati sulle terre svuotate, e i kazachi che vi tornarono a pascolare."
+  danno: "Gli zungari, distrutti come Stato e quasi come popolo."
+  prevale: "I Qing. La regione, chiamata poi Xinjiang, «nuova frontiera», fa parte oggi della Cina."
+  fonti: [perdue, millward]
+prospettive:
+  - parte: Zungari
+    ruolo: vittima
+    sintesi: Non siamo sudditi di nessuno. La steppa ha i suoi khan.
+    racconto: Avevano leggi proprie, una scrittura e un’intesa religiosa con il buddhismo tibetano. Amursana collaborò con i Qing per ambizione, poi combatté; morì di vaiolo in Russia nel 1757. I calmucchi del Volga, loro parenti, ne tramandarono la storia.
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare uno Stato mongolo indipendente. Amursana voleva guidarlo."
+      timori: "Essere divisi in quattro parti sotto l’imperatore, e il vaiolo."
+      convinzioni: "Il potere spetta ai discendenti dei capi oirati, con il favore dei lama."
+    lente: "Gran parte dei loro archivi è perduta. Li conosciamo da fonti Qing e russe e da testi calmucchi."
+    fonti: [calmucchi, perdue]
+  - parte: Imperatore Qianlong
+    ruolo: responsabile
+    sintesi: Li ho perdonati una volta, e hanno tradito. Ora basta clemenza.
+    racconto: Fece incidere stele che celebravano la vittoria come volontà del Cielo. Rimproverò i generali troppo miti. Dopo la metà del 1757 alcuni ordini diventarono meno duri.
+    voce: diretta
+    motivi:
+      obiettivi: "Chiudere una guerra iniziata dal nonno e superarne la gloria."
+      timori: "Una nuova potenza mongola alleata del Tibet o della Russia."
+      convinzioni: "L’imperatore governa popoli diversi, e chi rifiuta la grazia perde il diritto di vivere."
+    lente: "Le stele sono propaganda, ma gli ordini conservati negli archivi sono espliciti."
+    fonti: [editti, stele, perdue]
+  - parte: Mongoli khalkha, uiguri e kazachi
+    ruolo: terzo
+    sintesi: Gli zungari ci avevano fatto guerra. Poi venne il turno di altri.
+    racconto: Molti avevano subito gli zungari e all’inizio accolsero la loro caduta. Tra i khalkha però scoppiò una rivolta nel 1756, repressa. Le città uigure furono conquistate nel 1759.
+    voce: altrui
+    motivi:
+      obiettivi: "Riavere pascoli e autonomia."
+      timori: "Un padrone nuovo più forte del vecchio, con coscrizioni e tributi."
+      convinzioni: "Lealtà ai propri capi e alla propria fede."
+    fonti: [perdue, millward]
+  - parte: Storici cinesi e internazionali
+    ruolo: osservatore
+    sintesi: Unificazione o sterminio?
+    racconto: La storiografia ufficiale cinese parla di pacificazione e unità della patria. Diversi studiosi esterni parlano di sterminio deliberato, e alcuni di genocidio.
+    voce: diretta
+    interessi: "Lo Xinjiang è un tema politico attuale. Pechino difende la continuità del proprio dominio; i critici legano a volte il passato alle politiche di oggi verso gli uiguri."
+    fonti: [perdue, clarke, weiyuan]
+intreccio: "Amursana usò i Qing per vincere una lotta interna, i Qing usarono Amursana per entrare. Quando i loro scopi si rivelarono opposti, l’imperatore punì un intero popolo per il tradimento di un capo."
+vociMancanti: Le donne e i bambini distribuiti come servi compaiono nei documenti solo come numeri. Nessuna cronaca zungara della strage è giunta fino a noi, per quanto si sa.
+valutazione:
+  consenso:
+    - {testo: "Lo Stato zungaro fu distrutto e la popolazione crollò tra strage, vaiolo e fuga.", fonti: [perdue, clarke, weiyuan]}
+    - {testo: "L’imperatore diede ordini di sterminio.", fonti: [editti, perdue]}
+  contesi:
+    - {testo: "Quanti morirono per mano dei soldati e quanti di vaiolo.", fonti: [weiyuan, perdue]}
+    - {testo: "L’uso della parola genocidio. La sostengono gli studiosi che se ne sono occupati in quella prospettiva; la storiografia cinese ufficiale non la usa e nessun tribunale si è espresso.", fonti: [clarke, levene]}
+  miti:
+    - {mito: "Lo Xinjiang è sempre stato governato dalla Cina.", realta: "Alcune dinastie ne controllarono parti in periodi diversi. Il dominio Qing nacque con questa conquista.", fonti: [millward, perdue]}
+    - {mito: "Gli zungari erano vittime innocue da sempre.", realta: "Avevano costruito un impero con guerre e razzie. Questo non giustifica lo sterminio.", fonti: [perdue]}
+certezza: {livello: alto, motivazione: "Ordini e crollo della popolazione sono documentati dagli stessi vincitori. Cifre e divisione delle cause sono stime."}
+conseguenze:
+  breve:
+    - {testo: "Nella regione svuotata arrivano soldati, coloni cinesi, manciù, uiguri e altri.", fonti: [millward, perdue]}
+  lungo:
+    - {testo: "Finisce l’epoca degli imperi della steppa, stretta tra Qing e Russia.", fonti: [perdue]}
+    - {testo: "La conquista fissa in gran parte i confini occidentali della Cina attuale.", fonti: [perdue, millward]}
+lettura:
+  testo:
+    - "Gli zungari avevano a loro volta conquistato e saccheggiato, e i vicini avevano motivo di temerli. I Qing volevano sicurezza. Niente di questo spiega perché dovessero morire persone già sconfitte, se non la volontà di impedire per sempre un ritorno."
+    - "Il vaiolo fece la parte più grande, forse, ma non fu il vaiolo a scrivere gli ordini. Li abbiamo grazie all’archivio del vincitore, che li conservò come prova di grandezza."
+  fonti: [editti, perdue, clarke]
+collegati:
+  - {id: via-seta, nota: "Le stesse regioni al tempo degli Han."}
+  - {id: qin, nota: "Un’altra conquista presentata come fine delle guerre."}
+  - {id: circassi, nota: "Un altro impero che svuota una frontiera, un secolo dopo."}
+  - {id: vaiolo, nota: "La malattia che accompagnò la strage."}
+  - {id: guerra-oppio, nota: "Gli stessi Qing, poi sconfitti da un impero più forte."}
+fonti:
+  - {id: editti, tipo: primaria, citazione: "Editti di Qianlong sulla campagna zungara, 1755-1758 (Pingding Zhunga’er fanglüe, 1770)", nota: "Raccolta ufficiale del vincitore. Consultata attraverso le traduzioni riportate da Perdue."}
+  - {id: stele, tipo: primaria, citazione: "Stele di Qianlong per la pacificazione degli zungari, 1755 e 1758", nota: "Propaganda imperiale."}
+  - {id: weiyuan, tipo: primaria, citazione: "Wei Yuan, Shengwu ji, 1842", nota: "Scritto circa 85 anni dopo da uno studioso favorevole all’espansione Qing."}
+  - {id: calmucchi, tipo: primaria, citazione: "Batur Ubashi Tümen, Storia dei quattro oirati, 1819", nota: "Scritta da un calmucco, popolo parente, sessant’anni dopo; non è la voce dei superstiti."}
+  - {id: perdue, tipo: secondaria, citazione: "P. C. Perdue, China Marches West: The Qing Conquest of Central Eurasia, 2005"}
+  - {id: clarke, tipo: secondaria, citazione: "M. E. Clarke, In the Eye of Power: China and Xinjiang from the Qing Conquest to the «New Great Game», tesi di dottorato, 2004", nota: "Consultata attraverso citazioni."}
+  - {id: levene, tipo: secondaria, citazione: "M. Levene, «Empires, Native Peoples, and Genocide», in A. D. Moses (a cura di), Empire, Colony, Genocide, 2008"}
+  - {id: millward, tipo: secondaria, citazione: "J. A. Millward, Eurasian Crossroads: A History of Xinjiang, 2007"}

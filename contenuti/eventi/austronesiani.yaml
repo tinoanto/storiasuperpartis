@@ -1,0 +1,105 @@
+id: austronesiani
+titolo: Il grande viaggio degli austronesiani
+inizio: -3000
+fine: -800
+dataTesto: tra circa 3000 e 800 a.C.
+periodoLocale: Neolitico dell’Asia sudorientale; cultura Lapita nel Pacifico
+luoghi:
+  - {nome: Taiwan, lat: 23.7, lon: 121}
+  - {nome: Luzon (Filippine), lat: 17, lon: 121.5}
+  - {nome: Arcipelago di Bismarck, lat: -4.5, lon: 151}
+  - {nome: Vanuatu, lat: -17.7, lon: 168.3}
+aree: [asia-orientale, asia-sudorientale, oceania]
+temi: [migrazioni, scienza]
+inBreve: Popoli di navigatori e coltivatori partono con ogni probabilità da Taiwan. Di isola in isola raggiungono Filippine, Indonesia e Pacifico, fino a terre mai abitate. Nelle isole già popolate incontrano altri, e i risultati sono molto diversi da luogo a luogo.
+antefatti:
+  - {quando: "oltre 45.000 anni fa", testo: "Le isole maggiori del Sudest asiatico, la Nuova Guinea e il Bismarck sono già abitate.", fonti: [bellwood], evento: sahul}
+  - {quando: "circa 2800 a.C.", testo: "Coltivatori provenienti dalla costa della Cina meridionale sono presenti a Taiwan.", fonti: [bellwood]}
+fatti:
+  - {testo: "Le lingue austronesiane, più di mille, vanno oggi dal Madagascar all’isola di Pasqua. La maggiore varietà di rami si trova a Taiwan.", fonti: [gray, bellwood]}
+  - {testo: "La ceramica decorata Lapita compare nell’arcipelago di Bismarck intorno al 1300 a.C. e arriva a Tonga in pochi secoli.", fonti: [lapita, bellwood]}
+  - {testo: "I primi abitanti di Vanuatu e Tonga di cui si ha il DNA avevano pochissima ascendenza papua.", fonti: [skoglund]}
+  - {testo: "Entro circa 2.300 anni fa a Vanuatu prevale un’ascendenza papua, portata da nuovi arrivi. La lingua resta austronesiana.", fonti: [lipson]}
+potere:
+  rapporto: "Nessun impero: piccoli gruppi con canoe, piante e animali. In alcune isole trovarono comunità radicate, in altre nessuno."
+  giustificazione: "Non la conosciamo. Le lingue ricostruite fanno pensare a gruppi legati a un antenato fondatore."
+  riscontro: "Nel Pacifico lontano non tolsero terra a nessuno. Nelle Filippine e in Indonesia i cacciatori-raccoglitori furono in gran parte assorbiti o spinti all’interno; quanto con la forza non è noto."
+  fonti: [bellwood, lipson]
+bilancio:
+  vantaggio: "I gruppi austronesiani, che si diffusero su mezzo pianeta."
+  danno: "Alcuni popoli più antichi delle isole, ridotti a minoranze. Anche molti animali delle isole vergini, estinti dopo l’arrivo dell’uomo."
+  prevale: "Le lingue austronesiane quasi ovunque, ma non sempre le persone che le portarono: a Vanuatu gli antenati principali di oggi vennero dopo."
+  fonti: [lipson, bellwood]
+prospettive:
+  - parte: Navigatori austronesiani
+    ruolo: protagonista
+    sintesi: Oltre l’orizzonte c’è sempre un’altra isola.
+    racconto: Avevano canoe a bilanciere, vele, maiali, galline, taro e banane. Le parole ricostruite per barca, vela e antenato fondatore raccontano una società di mare.
+    voce: diretta
+    motivi:
+      obiettivi: "Nuove terre e risorse, prestigio per chi fondava una comunità."
+      timori: "Terre insufficienti, conflitti tra fratelli, viaggi senza ritorno."
+      convinzioni: "Il rispetto per gli antenati e per chi arriva primo. È una ricostruzione dalle lingue e dalle società successive."
+    fonti: [lapita, bellwood]
+  - parte: Popoli papua e del vicino Pacifico
+    ruolo: terzo
+    sintesi: Noi c’eravamo già, e navigavamo anche noi.
+    racconto: Nel Bismarck si scambiava ossidiana per mare da millenni. In Nuova Guinea si coltivava da prima. Molti gruppi mantennero lingue e terre, altri si unirono ai nuovi arrivati e ripresero il mare con loro.
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare terre e reti di scambio, e sfruttare le nuove."
+      timori: "Perdere coste e approdi."
+      convinzioni: "Non conosciute direttamente."
+    fonti: [lipson, bellwood]
+  - parte: Popoli indigeni di Taiwan, oggi
+    ruolo: terzo
+    sintesi: Da qui partì mezzo Pacifico, eppure siamo diventati minoranza in casa nostra.
+    racconto: Oggi sono circa il 2 per cento della popolazione dell’isola, dopo secoli di colonizzazione cinese e giapponese. Nel 2016 la presidente di Taiwan ha chiesto loro scusa a nome del governo.
+    voce: diretta
+    motivi:
+      obiettivi: "Riconoscimento, terre e lingue."
+      timori: "Scomparire, o diventare un simbolo usato da altri."
+      convinzioni: "Il legame con i popoli del Pacifico è una parentela viva."
+    lente: "Il governo di Taiwan valorizza questa origine anche per distinguersi dalla Cina."
+    fonti: [scuse]
+  - parte: Studiosi
+    ruolo: osservatore
+    sintesi: Lingue, vasi e geni non raccontano sempre la stessa storia.
+    racconto: L’origine da Taiwan ha il sostegno maggiore. Altri danno più peso a scambi nati nelle isole del Sudest asiatico, non a un’unica migrazione.
+    voce: diretta
+    interessi: "Ogni disciplina tende a dare più peso alle proprie prove. Il dibattito tocca anche le identità nazionali."
+    fonti: [bellwood, gray, lipson]
+intreccio: "Chi arrivava cercava coste e scambi, chi c’era aveva entrambe le cose. Da isola a isola l’incontro diventò unione, convivenza o sostituzione."
+vociMancanti: Non abbiamo racconti dell’epoca. Dei popoli delle Filippine e dell’Indonesia precedenti, i cui discendenti sono spesso discriminati ancora oggi, si sa molto meno.
+valutazione:
+  consenso:
+    - {testo: "Le lingue austronesiane si diffusero con migrazioni via mare, con Taiwan come origine più probabile.", fonti: [gray, bellwood, skoglund]}
+    - {testo: "A Vanuatu le persone cambiarono in gran parte senza che cambiasse la famiglia linguistica.", fonti: [lipson]}
+  contesi:
+    - {testo: "Quanto la diffusione dipese da migrazioni e quanto da scambi e imitazione.", fonti: [bellwood, lipson]}
+    - {testo: "Se gli arrivi successivi a Vanuatu furono pacifici.", fonti: [lipson]}
+  miti:
+    - {mito: "Il Pacifico fu popolato per caso, da barche alla deriva.", realta: "Portarono piante, animali e famiglie, e tornarono più volte: erano viaggi preparati.", fonti: [bellwood, lapita]}
+certezza: {livello: medio, motivazione: "Direzione e tempi generali sono sostenuti da lingue, scavi e DNA. I rapporti con chi c’era prima sono poco noti."}
+conseguenze:
+  breve:
+    - {testo: "Isole del Pacifico mai abitate, come Vanuatu, Tonga e Samoa, vengono popolate.", fonti: [skoglund, bellwood]}
+  lungo:
+    - {testo: "Dopo una lunga pausa i discendenti raggiungono Hawaii, Rapa Nui e Aotearoa.", fonti: [bellwood]}
+    - {testo: "Una sola famiglia di lingue unisce Madagascar, Indonesia, Filippine e Polinesia.", fonti: [gray]}
+lettura:
+  testo:
+    - "È una delle più grandi imprese di navigazione della storia, compiuta senza metallo né scrittura. Una parte si svolse in isole vuote, dove nessuno perse la propria terra. Un’altra in isole abitate, e lì ci fu chi arretrò."
+    - "Il caso di Vanuatu invita alla prudenza: lingua, oggetti e antenati possono venire da persone diverse. Un popolo non è una linea pura che avanza."
+  fonti: [lipson, skoglund, bellwood]
+collegati:
+  - {id: sahul, nota: "Chi era arrivato decine di migliaia di anni prima."}
+  - {id: polinesia, nota: "La tappa successiva dello stesso viaggio."}
+  - {id: bantu, nota: "Un’altra grande diffusione di lingue e persone."}
+fonti:
+  - {id: lapita, tipo: primaria, citazione: "Ceramica e sepolture Lapita, sito di Teouma (Vanuatu) e arcipelago di Bismarck"}
+  - {id: scuse, tipo: primaria, citazione: "Tsai Ing-wen, scuse ai popoli indigeni a nome del governo di Taiwan, 1 agosto 2016", nota: "Atto politico, usato per la situazione di oggi."}
+  - {id: bellwood, tipo: secondaria, citazione: "P. Bellwood, First Islanders: Prehistory and Human Migration in Island Southeast Asia, 2017", nota: "Principale sostenitore dell’origine da Taiwan."}
+  - {id: gray, tipo: secondaria, citazione: "R. D. Gray, A. J. Drummond, S. J. Greenhill, «Language phylogenies reveal expansion pulses and pauses in Pacific settlement», Science 323, 2009"}
+  - {id: skoglund, tipo: secondaria, citazione: "P. Skoglund et al., «Genomic insights into the peopling of the Southwest Pacific», Nature 538, 2016"}
+  - {id: lipson, tipo: secondaria, citazione: "M. Lipson et al., «Population Turnover in Remote Oceania Shortly after Initial Settlement», Current Biology 28, 2018"}

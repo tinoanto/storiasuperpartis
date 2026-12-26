@@ -78,6 +78,7 @@ lettura:
   fonti: [editto13, separati, thapar]
 collegati:
   - {id: qadesh, nota: "Due re raccontano la propria guerra nella pietra, uno vantandosi e l’altro pentendosi."}
+  - {id: qin, nota: "Un’altra unificazione con le armi, nello stesso secolo."}
 fonti:
   - {id: editto13, tipo: primaria, citazione: "Ashoka, Editto maggiore su roccia XIII", nota: "Unica fonte sulla guerra, ed è la voce del vincitore. Le cifre non si possono verificare."}
   - {id: separati, tipo: primaria, citazione: "Ashoka, Editti separati di Dhauli e Jaugada"}

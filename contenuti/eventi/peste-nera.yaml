@@ -98,6 +98,7 @@ collegati:
   - {id: stampa, nota: "Il mondo in cui si diffonde la stampa europea è quello uscito dalla peste."}
   - {id: tenochtitlan, nota: "Un’altra epidemia, il vaiolo, pesa sull’esito della conquista."}
   - {id: shoah, nota: "Le accuse medievali agli ebrei furono riprese dalla propaganda antisemita moderna."}
+  - {id: via-seta, nota: "Le vie degli scambi, molti secoli prima."}
 fonti:
   - {id: boccaccio, tipo: primaria, citazione: "G. Boccaccio, Decameron, introduzione alla Prima giornata", nota: "Testimonianza letteraria, debitrice in particolare di Paolo Diacono."}
   - {id: alwardi, tipo: primaria, citazione: "Ibn al-Wardi, Risalat al-naba’ ‘an al-waba’, 1348-1349", nota: "Testo letterario in prosa rimata (maqama), non una cronaca. Trad. inglese di M. W. Dols, 1974."}

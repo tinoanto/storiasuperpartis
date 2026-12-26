@@ -1,0 +1,95 @@
+id: bantu
+titolo: L’espansione dei popoli di lingua bantu
+inizio: -3000
+fine: 500
+dataTesto: tra circa 3000 a.C. e 500 d.C.
+periodoLocale: dalla tarda età della pietra all’età del ferro africana
+luoghi:
+  - {nome: Grassfields (Camerun), lat: 6, lon: 10.5}
+  - {nome: Bacino del Congo, lat: -1, lon: 18}
+  - {nome: Grandi Laghi, lat: -2, lon: 30.5}
+  - {nome: Africa meridionale, lat: -25, lon: 30}
+aree: [africa-subsahariana]
+temi: [migrazioni, economia]
+inBreve: Dall’attuale confine tra Camerun e Nigeria, comunità di coltivatori si diffondono nel corso di millenni in metà dell’Africa. Portano lingue, piante e più tardi il ferro. Incontrano popoli della foresta e della savana che vivevano lì da molto prima, e oggi quei popoli sono spesso ai margini.
+fatti:
+  - {testo: "Lingue e genetica indicano un’origine nell’Africa occidentale tra circa 6.000 e 4.000 anni fa.", fonti: [fortes, bostoen]}
+  - {testo: "Uno studio su 1.763 persone trova meno varietà genetica allontanandosi dalla zona d’origine: segno di spostamenti reali e non solo di lingue adottate.", fonti: [fortes]}
+  - {testo: "Le persone di lingua bantu hanno ricevuto un contributo genetico importante dalle popolazioni locali incontrate.", fonti: [fortes]}
+  - {testo: "Nella foresta del Congo gli insediamenti crollano intorno al 400-600 d.C. e poi riprendono: l’espansione non fu continua.", fonti: [seidensticker]}
+potere:
+  rapporto: "Piccoli gruppi di coltivatori contro gruppi ancora più piccoli e mobili. Col tempo numero, scorte e ferro favorirono i primi."
+  giustificazione: "Molti racconti fondano il diritto sulla terra sull’arrivo degli antenati. Alcuni riconoscono che altri c’erano prima e ne conservano il ruolo nei riti."
+  riscontro: "Ci furono unioni, scambi, dipendenza e perdita di territori. Non ci sono prove di una conquista organizzata, ma nemmeno di una convivenza sempre alla pari."
+  fonti: [bostoen, fortes, vansina]
+bilancio:
+  vantaggio: "Le comunità agricole di lingua bantu, che crebbero e si diffusero."
+  danno: "I popoli cacciatori-raccoglitori della foresta e del Sud, assorbiti, resi dipendenti o ridotti a territori più poveri."
+  prevale: "Le lingue bantu, oggi parlate da centinaia di milioni di persone. La discriminazione di batwa e san continua."
+  fonti: [bostoen, achpr]
+prospettive:
+  - parte: Comunità di lingua bantu
+    ruolo: protagonista
+    sintesi: Ci spostiamo un villaggio alla volta, dove la terra lo permette.
+    racconto: Non erano un popolo unico, ma molte comunità con lingue imparentate. Coltivavano igname e palma da olio, poi cereali; lavorarono il ferro in fasi successive. Le tradizioni di origine parlano spesso di antenati che attraversano un fiume.
+    voce: altrui
+    motivi:
+      obiettivi: "Nuovi campi, pesca, autonomia da capi e parenti."
+      timori: "Terre esaurite, malattie, conflitti nel villaggio."
+      convinzioni: "Chi apre la terra stringe un patto con i suoi spiriti. È ricostruito da lingue e tradizioni successive."
+    lente: "Le tradizioni orali furono raccolte secoli dopo e difendono spesso diritti di chi le racconta."
+    fonti: [vansina, bostoen]
+  - parte: Popoli della foresta e della savana (batwa, san e altri)
+    ruolo: vittima
+    sintesi: Eravamo qui prima, e ci chiedono ancora di provarlo.
+    racconto: Scambiarono carne e miele con cibo coltivato e oggetti di ferro, e insegnarono ai nuovi arrivati a vivere nella foresta. Molti ne adottarono la lingua. In epoche recenti diversi gruppi vivono in rapporti di servitù con i vicini agricoltori.
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare terre di caccia, mobilità e libertà di andarsene."
+      timori: "Diventare dipendenti, perdere foresta e figli."
+      convinzioni: "Per molti la foresta è un essere che nutre e protegge."
+    lente: "Le testimonianze dirette sono recenti: non si possono proiettare senza cautela a duemila anni fa."
+    fonti: [achpr, bostoen]
+  - parte: Studiosi e Stati coloniali
+    ruolo: osservatore
+    sintesi: Un nome per una famiglia di lingue, trasformato in razza.
+    racconto: Il termine «bantu» fu scelto dal linguista tedesco Wilhelm Bleek nell’Ottocento. In Sudafrica l’apartheid lo usò per classificare le persone, e sostenne che bianchi e bantu fossero arrivati insieme in una terra vuota.
+    voce: diretta
+    interessi: "Ai governi coloniali serviva un’Africa di invasori recenti, per presentarsi come invasori tra gli altri."
+    fonti: [vansina, bostoen]
+intreccio: "Chi coltivava cercava terra e braccia, chi cacciava cercava scambi senza perdere la libertà. Dove il numero crebbe da una parte sola, lo scambio divenne dipendenza."
+vociMancanti: Nessuna testimonianza scritta. Le lingue originarie di molti popoli della foresta sono scomparse, e con loro il nome che davano a sé e ai nuovi vicini.
+valutazione:
+  consenso:
+    - {testo: "Si spostarono sia le persone sia le lingue, con mescolanze diverse da zona a zona.", fonti: [fortes, bostoen]}
+    - {testo: "Fu un processo di millenni, non un’unica migrazione.", fonti: [bostoen, vansina, seidensticker]}
+  contesi:
+    - {testo: "Se la via principale attraversò la foresta o la aggirò, e quanto contarono i cambiamenti del clima.", fonti: [bostoen, fortes]}
+    - {testo: "Quanta violenza ci fu verso i popoli precedenti.", fonti: [bostoen]}
+    - {testo: "Che cosa causò il crollo del Congo intorno al 400-600 d.C.; un’epidemia è solo un’ipotesi.", fonti: [seidensticker]}
+  miti:
+    - {mito: "L’Africa meridionale era vuota quando arrivarono gli europei.", realta: "I san vi abitavano da tempi antichissimi e comunità di lingua bantu almeno dai primi secoli d.C.", fonti: [vansina, fortes]}
+    - {mito: "I bantu conquistarono l’Africa con le armi di ferro.", realta: "L’espansione cominciò prima del ferro e non ebbe una guida unica.", fonti: [bostoen, vansina]}
+certezza: {livello: medio, motivazione: "Origine e direzione generale sono solide. Vie, tempi locali e rapporti con chi c’era prima sono incerti."}
+conseguenze:
+  breve:
+    - {testo: "Agricoltura, villaggi stabili e lavorazione del ferro si diffondono in gran parte dell’Africa centrale, orientale e meridionale.", fonti: [vansina, bostoen]}
+  lungo:
+    - {testo: "Nascono centinaia di lingue imparentate e regni come Congo e Grande Zimbabwe.", fonti: [vansina]}
+    - {testo: "Molti gruppi batwa e san chiedono ancora terra, documenti e parità di diritti.", fonti: [achpr]}
+lettura:
+  testo:
+    - "L’espansione bantu è un grande capitolo della storia africana, spesso ignorato o deformato. I governi coloniali la chiamarono invasione per rendere meno grave la propria. Per reazione, altri tacciono sulla sorte di chi viveva lì prima."
+    - "Le due omissioni si correggono insieme. Una diffusione lenta durata millenni non è una conquista coloniale. E il danno ai popoli della foresta e della savana è reale, e continua."
+  fonti: [bostoen, fortes, achpr]
+collegati:
+  - {id: agricoltura, nota: "Coltivatori e raccoglitori, lo stesso confronto altrove."}
+  - {id: austronesiani, nota: "Un’altra grande diffusione di lingue, via mare."}
+  - {id: congo, nota: "La stessa regione, conquistata molto dopo da un re europeo."}
+  - {id: apartheid, nota: "Un governo che usò questa storia per dividere."}
+fonti:
+  - {id: achpr, tipo: primaria, citazione: "Commissione africana dei diritti dell’uomo e dei popoli, Rapporto del gruppo di lavoro sulle popolazioni indigene, 2005", nota: "Raccoglie testimonianze di oggi. Alcuni Stati africani ne contestano l’uso della parola indigeni."}
+  - {id: fortes, tipo: secondaria, citazione: "C. A. Fortes-Lima et al., «The genetic legacy of the expansion of Bantu-speaking peoples in Africa», Nature 625, 2024"}
+  - {id: seidensticker, tipo: secondaria, citazione: "D. Seidensticker et al., «Population collapse in Congo rainforest from 400 CE urges reassessment of the Bantu Expansion», Science Advances 7, 2021"}
+  - {id: bostoen, tipo: secondaria, citazione: "K. Bostoen, «The Bantu Expansion», Oxford Research Encyclopedia of African History, 2018", nota: "Consultato solo in parte."}
+  - {id: vansina, tipo: secondaria, citazione: "J. Vansina, Paths in the Rainforests, 1990"}

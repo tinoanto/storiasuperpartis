@@ -1,0 +1,106 @@
+id: qin
+titolo: L’unificazione della Cina sotto i Qin
+inizio: -230
+fine: -206
+dataTesto: 230-206 a.C.
+periodoLocale: fine degli Stati Combattenti; dinastia Qin
+luoghi:
+  - {nome: Xianyang, lat: 34.4, lon: 108.7}
+aree: [asia-orientale]
+temi: [guerre, diritti]
+inBreve: Il re di Qin conquista in dieci anni gli altri sei Stati e nel 221 a.C. si proclama primo imperatore. Unifica scrittura, misure e leggi, e impone lavori enormi. Dopo la sua morte una rivolta abbatte la dinastia. Chi la racconta sono soprattutto i successori, che avevano interesse a farne un mostro.
+antefatti:
+  - {quando: "475-221 a.C.", testo: "Sette grandi Stati si combattono con eserciti sempre più numerosi.", fonti: [pines, lewis]}
+  - {quando: "dal 356 a.C.", testo: "A Qin le riforme di Shang Yang premiano i soldati per i nemici uccisi, indeboliscono la nobiltà e legano i contadini allo Stato.", fonti: [shangjunshu, lewis]}
+  - {quando: "260 a.C.", testo: "A Changping Qin sconfigge Zhao e uccide i prigionieri. Le cronache parlano di 400.000 morti, cifra che molti storici ritengono gonfiata.", fonti: [shiji, lewis]}
+fatti:
+  - {testo: "Tra il 230 e il 221 a.C. caddero Han, Zhao, Wei, Chu, Yan e Qi.", fonti: [shiji, lewis]}
+  - {testo: "L’impero fu diviso in comandi con funzionari nominati; scrittura, pesi, misure e monete furono uniformati.", fonti: [shiji, lewis]}
+  - {testo: "Tavolette trovate nella tomba di un funzionario a Shuihudi mostrano leggi minuziose e severe. Mostrano anche procedure, razioni e controlli sugli abusi.", fonti: [shuihudi]}
+  - {testo: "Nel 209 a.C. una rivolta partita da coscritti si estese; nel 206 la dinastia era finita.", fonti: [shiji, lewis]}
+potere:
+  rapporto: "Uno Stato militarizzato contro sei rivali divisi. All’interno, un governo centrale con pochi limiti sopra milioni di contadini."
+  giustificazione: "Porre fine a secoli di guerre: un solo sovrano, una sola legge, pace per tutti."
+  riscontro: "Le guerre tra Stati finirono davvero, ma dopo una conquista che costò un numero ignoto di vite. Alla guerra seguirono coscrizioni, deportazioni e altre campagne a nord e a sud."
+  fonti: [stele, shiji, lewis]
+bilancio:
+  vantaggio: "La casa regnante e i funzionari Qin, per pochi anni; poi la dinastia Han, che tenne gran parte dell’apparato."
+  danno: "Popolazioni e soldati degli Stati vinti, coscritti e condannati ai lavori forzati, e i popoli attaccati oltre i confini."
+  prevale: "La dinastia crollò in quindici anni. L’idea di un impero unico invece durò due millenni."
+  fonti: [lewis, pines]
+prospettive:
+  - parte: Primo imperatore e ministri
+    ruolo: vincitore
+    sintesi: Ho messo fine alle guerre. Ora una sola legge sotto il cielo.
+    racconto: Le stele fatte incidere sui monti celebrano pace, ordine e famiglie protette. Il ministro Li Si sosteneva che la discussione del passato indebolisse il governo.
+    voce: diretta
+    motivi:
+      obiettivi: "Eliminare i rivali, rendere obbedienti nobili e studiosi, garantire la dinastia."
+      timori: "Il ritorno degli Stati, congiure, la propria morte."
+      convinzioni: "Gli uomini rispondono a premi e pene; un potere diviso produce guerra."
+    lente: "Le stele sono propaganda e tacciono i costi."
+    fonti: [stele, shiji]
+  - parte: Stati conquistati
+    ruolo: sconfitto
+    sintesi: Qin è una terra di tigri e lupi.
+    racconto: Per gli altri regni Qin era brutale e senza onore. Molti archivi andarono distrutti. Nel 227 a.C. lo Stato di Yan tentò di fare uccidere il re.
+    voce: altrui
+    motivi:
+      obiettivi: "Restare indipendenti e conservare culti e antenati."
+      timori: "Stragi come quella di Changping, fine delle casate."
+      convinzioni: "La guerra doveva rispettare riti e gerarchie. Anche questi Stati però avevano inghiottito vicini più piccoli."
+    fonti: [shiji, pines]
+  - parte: Contadini, coscritti e condannati
+    ruolo: vittima
+    sintesi: Se tardiamo ci aspetta la pena, se ci ribelliamo forse la morte. Tanto vale provare.
+    racconto: Lavorarono a strade, mura e alla tomba imperiale. Lì accanto sono state trovate sepolture di operai, alcune con ceppi di ferro. La frase sulla rivolta è attribuita ai ribelli da Sima Qian.
+    voce: altrui
+    motivi:
+      obiettivi: "Tornare ai campi e alle famiglie."
+      timori: "Pene, fame, morire lontano da casa."
+      convinzioni: "Un sovrano che pretende troppo può perdere il diritto a governare."
+    lente: "Le parole dei ribelli furono scritte un secolo dopo da uno storico di corte."
+    fonti: [shiji, lewis]
+  - parte: Storici della dinastia Han
+    ruolo: osservatore
+    sintesi: Qin cadde perché governò senza umanità.
+    racconto: Sima Qian, circa un secolo dopo, resta la fonte principale. Racconta il rogo dei libri nel 213 a.C. e l’uccisione di oltre 460 studiosi l’anno dopo. Riconosce anche i risultati dei Qin.
+    voce: diretta
+    interessi: "Gli Han dovevano mostrare di essere diversi da chi avevano sostituito, pur usandone leggi e uffici."
+    fonti: [shiji, nylan, pines]
+intreccio: "Tutti gli Stati volevano la fine della guerra, ciascuno alle proprie condizioni. Vinse quello più disposto a trattare le persone come risorse. Lo stesso metodo che vinse la guerra rese insopportabile la pace."
+vociMancanti: Mancano i popoli attaccati a sud e nella steppa, le donne, e quasi tutti i documenti degli Stati vinti. Le tavolette ritrovate vengono da funzionari, non da chi subiva le leggi.
+valutazione:
+  consenso:
+    - {testo: "L’unificazione del 221 a.C. creò istituzioni che gli Han conservarono in larga parte.", fonti: [lewis, pines]}
+    - {testo: "Il ritratto dei Qin tramandato è in parte ostile per ragioni politiche.", fonti: [pines, nylan]}
+  contesi:
+    - {testo: "Quanto fu ampio il rogo dei libri: copie rimasero almeno a corte.", fonti: [nylan, shiji]}
+    - {testo: "Se gli studiosi uccisi fossero confuciani, sepolti vivi, o se l’episodio sia stato ingigantito.", fonti: [nylan]}
+    - {testo: "Il numero dei morti nelle guerre e nei lavori.", fonti: [lewis]}
+  miti:
+    - {mito: "Il primo imperatore costruì la Grande Muraglia che si visita oggi.", realta: "Unì e prolungò muri di terra più antichi. I tratti famosi sono di epoca Ming, oltre 1.500 anni dopo.", fonti: [lewis]}
+certezza: {livello: medio, motivazione: "Conquista e riforme sono confermate da scavi e documenti. Molti episodi dipendono da una sola fonte successiva."}
+conseguenze:
+  breve:
+    - {testo: "Rivolte, guerra civile e nascita della dinastia Han nel 202 a.C.", fonti: [shiji, lewis]}
+  lungo:
+    - {testo: "Una scrittura comune permette di governare e comunicare tra lingue diverse, ma cancella le varianti locali.", fonti: [lewis]}
+    - {testo: "L’unità diventa un ideale politico, usato più volte per giustificare altre conquiste.", fonti: [pines]}
+lettura:
+  testo:
+    - "Il primo imperatore offriva la fine delle guerre, e i suoi sudditi la ebbero, a un prezzo che nessuno aveva accettato. I vinti lo ricordarono come un tiranno, i successori ne presero le istituzioni e ne condannarono il nome."
+    - "Le tavolette correggono la leggenda: non un mostro solitario, ma un sistema ordinato, capace di pesare le razioni e di mutilare i condannati. Un ordine efficiente non è per questo giusto."
+  fonti: [shuihudi, shiji, lewis, pines]
+collegati:
+  - {id: kalinga, nota: "Un altro sovrano conquistatore dello stesso secolo, che però si disse pentito."}
+  - {id: via-seta, nota: "Gli eredi Han guardano a occidente."}
+  - {id: zungari, nota: "Un altro impero cinese, molto dopo, e un’altra conquista in nome della pace."}
+fonti:
+  - {id: shiji, tipo: primaria, citazione: "Sima Qian, Memorie di uno storico (Shiji), circa 100 a.C., capp. 6, 48, 87", nota: "Scritto a corte sotto gli Han, che avevano preso il posto dei Qin."}
+  - {id: shuihudi, tipo: primaria, citazione: "Testi giuridici su bambù della tomba 11 di Shuihudi, circa 217 a.C.", nota: "Documenti del tempo, non passati attraverso gli storici Han."}
+  - {id: stele, tipo: primaria, citazione: "Iscrizioni su pietra del primo imperatore, 219-210 a.C., tramandate nello Shiji", nota: "Propaganda ufficiale."}
+  - {id: shangjunshu, tipo: primaria, citazione: "Libro del signore di Shang, IV-III secolo a.C."}
+  - {id: lewis, tipo: secondaria, citazione: "M. E. Lewis, The Early Chinese Empires: Qin and Han, 2007"}
+  - {id: pines, tipo: secondaria, citazione: "Y. Pines et al. (a cura di), Birth of an Empire: The State of Qin Revisited, 2013"}
+  - {id: nylan, tipo: secondaria, citazione: "M. Nylan, The Five «Confucian» Classics, 2001"}

@@ -87,6 +87,7 @@ lettura:
 collegati:
   - {id: haiti, nota: "Dal lavoro forzato indigeno alla tratta africana nelle Americhe coloniali."}
   - {id: peste-nera, nota: "Epidemie e potere in due mondi diversi."}
+  - {id: maya, nota: "La crisi delle città maya, secoli prima degli spagnoli."}
 fonti:
   - {id: cortes, tipo: primaria, citazione: "H. Cortés, Cartas de relación, 1519-1526", nota: "Scritte al re per giustificare un’impresa non autorizzata."}
   - {id: diaz, tipo: primaria, citazione: "B. Díaz del Castillo, Historia verdadera de la conquista de la Nueva España, pubbl. 1632", nota: "Soldato di Cortés, scrive decenni dopo."}

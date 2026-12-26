@@ -35,7 +35,7 @@ button[aria-pressed='true'] { background: var(--inchiostro); color: var(--carta)
 
 .testata { background: var(--petrolio); color: #e8f0ef; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0 max(1rem, env(safe-area-inset-right)) 0 max(1rem, env(safe-area-inset-left)); min-height: 3.25rem; padding-top: env(safe-area-inset-top); }
 .testata a { text-decoration: none; }
-.marchio { font-size: 1.15rem; font-stretch: 80%; }
+.marchio { white-space: nowrap; font-size: 1.15rem; font-stretch: 80%; }
 .marchio b { font-weight: 750; }
 .testata nav { display: flex; gap: 0.25rem; }
 .testata nav a { padding: 0.75rem 0.6rem; border-bottom: 3px solid transparent; }
@@ -47,7 +47,17 @@ button[aria-pressed='true'] { background: var(--inchiostro); color: var(--carta)
 .copertura-numero { font-size: 1.05rem; font-weight: 650; }
 .copertura-numero b { font-size: 1.7rem; line-height: 1; font-stretch: 80%; font-variant-numeric: tabular-nums; margin-right: 0.2rem; }
 .copertura a { color: var(--accento); }
-.copertura-vuoti { color: var(--tenue); }
+progress { appearance: none; flex: none; width: 9rem; height: 0.6rem; border: 0; background: var(--linea); }
+progress::-webkit-progress-bar { background: var(--linea); }
+progress::-webkit-progress-value { background: var(--accento); }
+progress::-moz-progress-bar { background: var(--accento); }
+.epoche section { margin-top: 2.5rem; }
+.epoca-stato { display: flex; align-items: center; gap: 0.6rem; margin: 0.5rem 0 0.8rem; color: var(--tenue); font-variant-numeric: tabular-nums; }
+.epoche ul { columns: 24rem 2; column-gap: 2.5rem; }
+.epoche li { display: grid; grid-template-columns: 9rem 1fr; gap: 0 1rem; padding: 0.45rem 0; border-top: 1px solid var(--linea); break-inside: avoid; }
+.epoche li a { font: 600 1.02rem/1.4 var(--testo); color: var(--accento); }
+.epoche .manca { color: var(--tenue); font-family: var(--testo); }
+.epoche .data { font-family: var(--ui); padding-top: 0.15rem; }
 .filtri { padding: 1rem; }
 .filtri summary { font-weight: 650; cursor: pointer; min-height: 2rem; }
 .filtri fieldset { border: 0; margin: 0 0 1rem; padding: 0; }
@@ -192,6 +202,9 @@ button[aria-pressed='true'] { background: var(--inchiostro); color: var(--carta)
   .parte + .parte { border-left: 0; border-top: 1px solid var(--linea); }
 }
 @media (max-width: 759px) {
+  .testata { gap: 0.5rem; }
+  .testata nav { gap: 0; }
+  .testata nav a { padding-inline: 0.45rem; }
   .esplora { grid-template-columns: minmax(0, 1fr); }
   .filtri { order: 1; border-block: 1px solid var(--linea); padding-block: 0.6rem; }
   .filtri[open] summary { margin-bottom: 0.6rem; }

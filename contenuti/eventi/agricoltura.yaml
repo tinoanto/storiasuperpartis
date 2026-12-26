@@ -1,0 +1,96 @@
+id: agricoltura
+titolo: La nascita dell’agricoltura
+inizio: -9500
+fine: -4000
+dataTesto: tra circa 11.500 e 6.000 anni fa, in luoghi diversi
+periodoLocale: Neolitico; in ogni regione con tempi propri
+luoghi:
+  - {nome: Mezzaluna fertile, lat: 37, lon: 38.5}
+  - {nome: Valle dello Yangzi, lat: 30, lon: 120}
+  - {nome: Valle del Balsas (Messico), lat: 18.3, lon: -99.8}
+  - {nome: Ande centrali, lat: -10, lon: -76}
+  - {nome: Kuk (Nuova Guinea), lat: -5.8, lon: 144.3}
+aree: [vicino-oriente-nord-africa, asia-orientale, mesoamerica-caraibi, sud-america, oceania]
+temi: [economia, scienza, epidemie]
+inBreve: In più parti del mondo, senza contatti tra loro, gruppi umani iniziano a coltivare piante e allevare animali. Si producono più cibo e più figli. Ma i corpi dei primi agricoltori mostrano spesso più fatica e malattie, e col tempo il raccolto può essere accumulato e tolto ad altri.
+fatti:
+  - {testo: "Grano e orzo furono coltivati nella Mezzaluna fertile circa 11.000 anni fa. Riso e miglio furono domesticati in Cina in modo indipendente.", fonti: [larson]}
+  - {testo: "Mais e zucca in Mesoamerica e patata e altre piante nelle Ande ebbero domesticazioni proprie.", fonti: [larson]}
+  - {testo: "A Kuk, in Nuova Guinea, si coltivava almeno 7.000-6.500 anni fa, senza influssi esterni.", fonti: [denham]}
+  - {testo: "In Europa i primi agricoltori erano in media più bassi di quanto i loro geni facessero prevedere, segno probabile di cibo povero o malattie.", fonti: [marciniak]}
+potere:
+  rapporto: "All’inizio villaggi abbastanza egualitari. In seguito gli agricoltori superarono per numero i cacciatori-raccoglitori, e dove il raccolto si poteva immagazzinare qualcuno poté controllarlo."
+  giustificazione: "Più tardi gli Stati agricoli si dissero civili e chiamarono selvaggio chi non coltivava."
+  riscontro: "Chi raccoglieva e cacciava aveva conoscenze profonde e spesso una dieta più varia. L’idea che non usasse la terra servì molte volte a prendergliela."
+  fonti: [scott, larsen]
+bilancio:
+  vantaggio: "Le comunità agricole come gruppo, che crebbero di numero. Molto dopo, chi controllava granai e terre."
+  danno: "I primi agricoltori pagarono in salute. I cacciatori-raccoglitori persero via via territori, a volte assorbiti, a volte spinti altrove."
+  prevale: "L’agricoltura: oggi quasi tutta l’umanità dipende da essa."
+  fonti: [larsen, marciniak, scott]
+prospettive:
+  - parte: Primi agricoltori
+    ruolo: protagonista
+    sintesi: Seminiamo per non dipendere solo dal caso.
+    racconto: Il passaggio durò millenni e nessuno poteva prevederne l’esito. A Çatalhöyük, in Anatolia, si viveva addossati, con segni di infezioni, lavoro pesante e qualche violenza. Racconti molto più tardi conservano un’ambivalenza. Nella Genesi coltivare è una fatica e una punizione; nel Popol Vuh gli uomini sono fatti di mais.
+    voce: diretta
+    motivi:
+      obiettivi: "Avere cibo più prevedibile, restare in un luogo, nutrire più figli."
+      timori: "Carestie, raccolti perduti, furti."
+      convinzioni: "Legami con gli antenati, spesso sepolti sotto le case."
+    lente: "I testi citati sono di migliaia di anni dopo: dicono come gli agricoltori ripensarono la propria origine, non come avvenne."
+    fonti: [genesi, popolvuh, larsen]
+  - parte: Cacciatori-raccoglitori
+    ruolo: terzo
+    sintesi: Perché cambiare, se la terra ci dà già da vivere?
+    racconto: Molti conoscevano la coltivazione e scelsero di non adottarla, o di farlo solo in parte. In Europa il DNA mostra incontri, unioni e in molte zone una sostituzione quasi completa.
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare mobilità, varietà di cibo e tempo."
+      timori: "Perdere le terre di caccia e raccolta."
+      convinzioni: "Per molti popoli attuali la terra si cura insieme, non si possiede. Attribuirlo agli antichi è un’ipotesi."
+    lente: "Li conosciamo da scavi e da testi di società agricole, che spesso li disprezzavano."
+    fonti: [scott, larson]
+  - parte: Studiosi di oggi
+    ruolo: osservatore
+    sintesi: Progresso o trappola? Dipende da chi si guarda.
+    racconto: Un tempo si parlava di rivoluzione e di progresso. Altri l’hanno chiamata il peggior errore della storia. Oggi prevale l’idea di un processo lento, con esiti diversi per luogo e per persona.
+    voce: diretta
+    interessi: "Ogni epoca cerca qui la propria origine: del benessere, della disuguaglianza o della crisi ambientale."
+    fonti: [larson, scott, marciniak]
+intreccio: "Nessuno scelse l’agricoltura sapendo dove portava. Più cibo permise più figli, più figli resero difficile tornare indietro. Chi viveva in altro modo si trovò circondato."
+vociMancanti: Mancano le voci dirette di tutti, soprattutto delle donne, che ebbero probabilmente una parte decisiva nella raccolta e selezione delle piante. Africa, Amazzonia e Nuova Guinea sono state studiate molto meno del Vicino Oriente.
+valutazione:
+  consenso:
+    - {testo: "L’agricoltura nacque in più luoghi in modo indipendente e il passaggio fu graduale.", fonti: [larson, denham]}
+    - {testo: "In molte regioni la salute dei primi agricoltori peggiorò, almeno per un periodo.", fonti: [larsen, marciniak]}
+  contesi:
+    - {testo: "Perché cominciò: clima più stabile, crescita della popolazione, feste e rituali.", fonti: [larson]}
+    - {testo: "Se portò inevitabilmente a disuguaglianza e Stati. Molte società agricole restarono a lungo senza re.", fonti: [scott, larsen]}
+  miti:
+    - {mito: "L’agricoltura fu inventata nella Mezzaluna fertile e da lì arrivò a tutti.", realta: "Ci furono molti centri indipendenti, tra cui Cina, Mesoamerica, Ande e Nuova Guinea.", fonti: [larson, denham]}
+    - {mito: "Coltivare migliorò subito la vita.", realta: "Permise di essere di più, non sempre di stare meglio.", fonti: [marciniak, larsen]}
+certezza: {livello: medio, motivazione: "Luoghi e tempi generali sono solidi. Cause ed effetti sociali variano e restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Villaggi stabili, popolazione in crescita, malattie favorite dall’affollamento e dalla vicinanza agli animali.", fonti: [larsen, scott]}
+  lungo:
+    - {testo: "Scorte e terre diventano ricchezza. In alcune regioni nascono città, tasse, scrittura e lavoro forzato.", fonti: [scott]}
+    - {testo: "Foreste e suoli vengono trasformati su grande scala.", fonti: [larson]}
+lettura:
+  testo:
+    - "Vista dal numero di persone vive, fu un successo enorme. Vista dalle ossa dei primi contadini, fu una fatica. Vista da chi cacciava e raccoglieva, spesso fu l’inizio di una lunga perdita."
+    - "Le tre cose sono vere insieme. Chiamarla solo progresso ripete il racconto di chi possedeva i granai."
+  fonti: [larsen, marciniak, scott]
+collegati:
+  - {id: caral, nota: "Una società complessa nata sulla costa delle Ande."}
+  - {id: bantu, nota: "Coltivatori che si espandono tra popoli della foresta."}
+  - {id: austronesiani, nota: "Agricoltori e navigatori nel Pacifico."}
+fonti:
+  - {id: genesi, tipo: primaria, citazione: "Genesi 3-4", nota: "Testo religioso del I millennio a.C., usato per l’idea di agricoltura e non come cronaca."}
+  - {id: popolvuh, tipo: primaria, citazione: "Popol Vuh, testo maya k’iche’, copia del Settecento da un originale del Cinquecento", nota: "Racconto sacro, usato per l’idea di agricoltura."}
+  - {id: larson, tipo: secondaria, citazione: "G. Larson et al., «Current perspectives and the future of domestication studies», PNAS 111, 2014"}
+  - {id: denham, tipo: secondaria, citazione: "T. P. Denham et al., «Origins of agriculture at Kuk Swamp in the Highlands of New Guinea», Science 301, 2003"}
+  - {id: marciniak, tipo: secondaria, citazione: "S. Marciniak et al., studio su statura e DNA antico in Europa, PNAS 119, 2022", nota: "167 individui, solo europei. Consultato attraverso il riassunto."}
+  - {id: larsen, tipo: secondaria, citazione: "C. S. Larsen et al., «Bioarchaeology of Neolithic Çatalhöyük reveals fundamental transitions in health, mobility, and lifestyle in early farmers», PNAS 116, 2019"}
+  - {id: scott, tipo: secondaria, citazione: "J. C. Scott, Against the Grain: A Deep History of the Earliest States, 2017", nota: "Tesi molto critica verso gli Stati agricoli, contestata in parte da altri studiosi."}

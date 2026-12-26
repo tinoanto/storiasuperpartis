@@ -1,0 +1,112 @@
+id: via-seta
+titolo: Le vie della seta e la guerra dei cavalli
+inizio: -138
+fine: -101
+dataTesto: 138-101 a.C.
+periodoLocale: regno dell’imperatore Wu degli Han; confederazione xiongnu
+luoghi:
+  - {nome: Chang’an, lat: 34.3, lon: 108.9}
+  - {nome: Dunhuang, lat: 40.1, lon: 94.7}
+  - {nome: Fergana (Dayuan), lat: 40.4, lon: 71.8}
+aree: [asia-centrale, asia-orientale]
+temi: [economia, guerre, colonialismo]
+inBreve: La corte cinese cerca alleati contro i nomadi xiongnu e manda Zhang Qian a occidente. Non trova l’alleanza, ma racconta regni ricchi e cavalli straordinari. Seguono scambi, ambascerie e una guerra per quei cavalli. Le vie della seta nascono anche così.
+antefatti:
+  - {quando: "prima del 200 a.C.", testo: "Giada, metalli e tessuti circolano già nella steppa e tra le oasi, molto prima degli ambasciatori.", fonti: [hansen, millward]}
+  - {quando: "200 a.C.", testo: "Gli xiongnu circondano il primo imperatore Han. La corte accetta di inviare principesse, seta e grano in cambio di pace.", fonti: [shiji, dicosmo]}
+  - {quando: "133 a.C.", testo: "Gli Han abbandonano quell’accordo e scelgono la guerra.", fonti: [shiji, dicosmo]}
+fatti:
+  - {testo: "Partito verso il 138 a.C., Zhang Qian fu prigioniero degli xiongnu per circa dieci anni. Tornò intorno al 126 senza l’alleanza degli yuezhi.", fonti: [shiji]}
+  - {testo: "Tra il 104 e il 101 a.C. il generale Li Guangli guidò due spedizioni contro Dayuan, che aveva negato i cavalli e ucciso un inviato.", fonti: [shiji]}
+  - {testo: "Secondo lo Shiji la seconda partì con 60.000 uomini e ne tornarono poco più di 10.000. L’autore dà gran parte della colpa a ufficiali avidi, non alla fame.", fonti: [shiji]}
+  - {testo: "Una città che aveva rifiutato viveri all’esercito, Luntai, fu presa e i suoi abitanti uccisi.", fonti: [shiji]}
+potere:
+  rapporto: "Un impero di decine di milioni di persone contro piccole città-oasi. Gli xiongnu invece erano rivali alla pari, e per decenni i più forti."
+  giustificazione: "Difendere le frontiere e vendicare l’inviato ucciso."
+  riscontro: "La minaccia xiongnu era reale. Dayuan però era a migliaia di chilometri: la guerra servì a ottenere cavalli e obbedienza, e lo scrive lo stesso storico di corte."
+  fonti: [shiji, dicosmo]
+bilancio:
+  vantaggio: "Mercanti e città ben collocate, la corte Han per prestigio e cavalli, più tardi gli intermediari iranici e sogdiani."
+  danno: "Gli abitanti di Luntai e di altre oasi, i soldati e i condannati mandati a morire nel deserto, i contadini cinesi tassati per pagare le campagne."
+  prevale: "Gli Han ebbero circa tremila cavalli, poche decine di prima scelta, e un’influenza che non durò sempre. Gli scambi sopravvissero a tutti."
+  fonti: [shiji, hansen]
+prospettive:
+  - parte: Corte Han
+    ruolo: vincitore
+    sintesi: Se cediamo a Dayuan, tutti i regni d’occidente rideranno di noi.
+    racconto: L’imperatore Wu voleva spezzare gli xiongnu e possedere i «cavalli celesti». Anche a corte molti criticarono spese e morti.
+    voce: diretta
+    motivi:
+      obiettivi: "Alleati, cavalli per la cavalleria, prestigio."
+      timori: "Le incursioni a nord e la perdita di faccia."
+      convinzioni: "Il Figlio del Cielo deve ricevere omaggio da tutti i popoli."
+    lente: "Sima Qian fu punito con la castrazione da questo imperatore: la sua è una voce di corte, ma critica."
+    fonti: [shiji, saleferro]
+  - parte: Xiongnu
+    ruolo: terzo
+    sintesi: La steppa è nostra, e la pace ha un prezzo che voi stessi avete accettato.
+    racconto: Controllavano molte oasi e ne ricevevano tributi. Scavi in Mongolia mostrano una società con campi, artigiani e contatti lontani, non solo predoni.
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare tributi, pascoli e il controllo delle vie."
+      timori: "La divisione interna e l’avanzata dei forti cinesi."
+      convinzioni: "Due imperi pari, uno di chi tira l’arco e uno di chi porta cappello e cintura."
+    lente: "Le loro parole ci arrivano da lettere riportate dai cinesi."
+    fonti: [shiji, dicosmo]
+  - parte: Dayuan e le città delle oasi
+    ruolo: vittima
+    sintesi: I cavalli sono nostri. Perché dovremmo cederli a chi viene armato?
+    racconto: Dayuan contava sulla distanza e sul deserto. Assediata e senza acqua, uccise il proprio re e trattò. Altre oasi dovevano scegliere tra Han e xiongnu, e pagavano comunque.
+    voce: altrui
+    motivi:
+      obiettivi: "Commerciare con tutti senza obbedire a nessuno."
+      timori: "Eserciti da sfamare, assedi, vendette dell’uno o dell’altro."
+      convinzioni: "Un ospite che pretende non è un ospite. È una deduzione dal racconto cinese."
+    fonti: [shiji, millward]
+  - parte: Mercanti e viaggiatori
+    ruolo: protagonista
+    sintesi: Pochi fanno tutta la strada. Ognuno vende al vicino.
+    racconto: Documenti della stazione di Xuanquan, vicino a Dunhuang, registrano ambascerie da Asia centrale e pasti forniti dallo Stato. Gran parte dei commerci era locale; la seta serviva anche da moneta per pagare i soldati.
+    voce: diretta
+    motivi:
+      obiettivi: "Guadagno, doni, protezione sulla strada."
+      timori: "Banditi, dazi, funzionari che pagano meno del dovuto."
+      convinzioni: "Fiducia nella parentela e nei compaesani lungo la via."
+    fonti: [xuanquan, hansen]
+intreccio: "Gli Han cercavano alleati e trovarono mercati. Gli xiongnu volevano tributi, le oasi volevano vendere senza essere governate. Commercio e guerra viaggiarono sulla stessa strada."
+vociMancanti: Non abbiamo testi di Dayuan né degli xiongnu. Restano senza nome le principesse mandate in sposa, i coscritti morti e la popolazione di Luntai.
+valutazione:
+  consenso:
+    - {testo: "La rete di scambi esisteva prima di Zhang Qian; l’espansione Han la rese più intensa e più controllata.", fonti: [hansen, millward]}
+    - {testo: "Le vie erano molte, per terra e per mare, e nessuno le chiamava così.", fonti: [hansen, mertens]}
+  contesi:
+    - {testo: "Le cifre degli eserciti e delle perdite, che vengono da una sola fonte.", fonti: [shiji, dicosmo]}
+    - {testo: "Quanto fosse grande il commercio a lunga distanza rispetto a quello locale e alle spese dello Stato.", fonti: [hansen, millward]}
+  miti:
+    - {mito: "La Via della seta era una strada su cui i mercanti andavano dalla Cina a Roma.", realta: "Era una rete di tratti brevi. Il nome nacque nell’Ottocento tra geografi tedeschi, prima ancora di Richthofen che lo rese noto.", fonti: [mertens, hansen]}
+    - {mito: "Fu sempre un ponte di pace.", realta: "Passò anche attraverso conquiste, coscrizioni e tributi imposti.", fonti: [shiji, millward]}
+certezza: {livello: medio, motivazione: "Spedizioni e scambi sono confermati da documenti e scavi. Cifre e discorsi dipendono da storici cinesi."}
+conseguenze:
+  breve:
+    - {testo: "Gli Han costruiscono forti e colonie militari verso ovest.", fonti: [shiji, millward]}
+  lungo:
+    - {testo: "Lungo quelle vie viaggiano buddhismo, uva, carta, musica e malattie.", fonti: [hansen, millward]}
+    - {testo: "Il nome «Via della seta» è usato oggi anche per progetti politici ed economici.", fonti: [mertens, millward]}
+lettura:
+  testo:
+    - "Per la corte cinese era una frontiera, per gli xiongnu una fonte di tributi, per le oasi casa propria. Per i mercanti era lavoro. L’immagine romantica della Via della seta tiene solo l’ultima parte."
+    - "Lo scambio arricchì molti. La guerra per i cavalli resta l’aggressione di un impero contro chi aveva detto di no, e lo racconta uno storico di quello stesso impero."
+  fonti: [shiji, hansen, dicosmo]
+collegati:
+  - {id: qin, nota: "L’impero unificato da cui nacquero gli Han."}
+  - {id: stampa, nota: "Una tecnica che più tardi circolò tra Asia ed Europa."}
+  - {id: zungari, nota: "Le stesse regioni, conquistate dai Qing."}
+  - {id: peste-nera, nota: "Sulle vie degli scambi viaggiarono anche le epidemie."}
+fonti:
+  - {id: shiji, tipo: primaria, citazione: "Sima Qian, Memorie di uno storico (Shiji), circa 100 a.C., capp. 110 e 123", nota: "Contemporaneo dei fatti e critico verso l’imperatore. Il rapporto tra il cap. 123 e il più tardo Hanshu è discusso."}
+  - {id: saleferro, tipo: primaria, citazione: "Discorsi sul sale e sul ferro (Yantie lun), I secolo a.C.", nota: "Dibattito di corte tra sostenitori e critici dell’espansione."}
+  - {id: xuanquan, tipo: primaria, citazione: "Documenti su legno della stazione di Xuanquan (Dunhuang), circa 111 a.C.-107 d.C."}
+  - {id: dicosmo, tipo: secondaria, citazione: "N. Di Cosmo, Ancient China and Its Enemies, 2002"}
+  - {id: hansen, tipo: secondaria, citazione: "V. Hansen, The Silk Road: A New History, 2012"}
+  - {id: millward, tipo: secondaria, citazione: "J. A. Millward, The Silk Road: A Very Short Introduction, 2013"}
+  - {id: mertens, tipo: secondaria, citazione: "M. Mertens, «Did Richthofen Really Coin “the Silk Road”?», The Silk Road 17, 2019"}

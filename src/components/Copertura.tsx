@@ -1,17 +1,13 @@
-import { CATALOGO_CONFLITTI, copertura } from '../lib/copertura'
+import programma from 'virtual:programma'
 import type { Evento } from '../lib/schema'
 
 export function Copertura({ eventi }: { eventi: Evento[] }) {
-  const { piene, totali, guerre } = copertura(eventi)
+  const totale = programma.reduce((n, p) => n + p.eventi.length, 0)
   return (
     <section className="copertura" aria-label="Quanta storia c’è nell’app">
-      <p className="copertura-numero"><b>{eventi.length}</b> eventi raccontati</p>
-      <p>
-        Una parte minuscola della storia umana. Tra il {CATALOGO_CONFLITTI.da} e il {CATALOGO_CONFLITTI.a} un solo catalogo conta {CATALOGO_CONFLITTI.totale.toLocaleString('it-IT', { useGrouping: 'always' })} conflitti: qui le schede di guerra di quel periodo sono {guerre}.
-      </p>
-      <p className="copertura-vuoti">
-        {totali - piene} combinazioni di area ed epoca su {totali} non hanno ancora nessuna scheda. <a href="#metodo">Che cosa manca</a>
-      </p>
+      <p className="copertura-numero"><b>{eventi.length}</b> dei {totale} principali eventi raccontati</p>
+      <progress value={eventi.length} max={totale} aria-label="Eventi raccontati sul totale in programma" />
+      <p>L’elenco è una nostra scelta: la storia umana è molto più grande. <a href="#epoche">Vedi epoca per epoca</a></p>
     </section>
   )
 }

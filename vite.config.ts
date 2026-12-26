@@ -3,24 +3,29 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import type { Plugin } from 'vite'
 import { defineConfig } from 'vitest/config'
-import { caricaEventi } from './src/lib/carica.ts'
+import { caricaEventi, caricaProgramma } from './src/lib/carica.ts'
 
-const cartella = resolve(import.meta.dirname, 'contenuti/eventi')
+const cartella = resolve(import.meta.dirname, 'contenuti')
+const eventi = () => caricaEventi(resolve(cartella, 'eventi'))
+const MODULI = ['virtual:eventi', 'virtual:programma']
 
-/** Espone le schede YAML, già validate, come modulo `virtual:eventi`. */
+/** Espone schede e programma YAML, già validati, come moduli virtuali. */
 function contenuti(): Plugin {
   return {
     name: 'contenuti',
-    resolveId: (id) => (id === 'virtual:eventi' ? '\0virtual:eventi' : undefined),
+    resolveId: (id) => (MODULI.includes(id) ? `\0${id}` : undefined),
     load(id) {
-      if (id === '\0virtual:eventi') return `export default ${JSON.stringify(caricaEventi(cartella))}`
+      if (id === '\0virtual:eventi') return `export default ${JSON.stringify(eventi())}`
+      if (id === '\0virtual:programma') return `export default ${JSON.stringify(caricaProgramma(resolve(cartella, 'programma.yaml'), eventi()))}`
     },
     configureServer(server) {
       server.watcher.add(cartella)
       server.watcher.on('all', (_evento, file) => {
         if (!file.startsWith(cartella)) return
-        const modulo = server.moduleGraph.getModuleById('\0virtual:eventi')
-        if (modulo) server.moduleGraph.invalidateModule(modulo)
+        for (const nome of MODULI) {
+          const modulo = server.moduleGraph.getModuleById(`\0${nome}`)
+          if (modulo) server.moduleGraph.invalidateModule(modulo)
+        }
         server.ws.send({ type: 'full-reload' })
       })
     },

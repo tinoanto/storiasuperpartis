@@ -1,0 +1,108 @@
+id: maya
+titolo: La crisi delle città maya
+inizio: 750
+fine: 1000
+dataTesto: tra circa 750 e 1000
+periodoLocale: Classico terminale maya
+luoghi:
+  - {nome: Tikal, lat: 17.2, lon: -89.6}
+  - {nome: Calakmul, lat: 18.1, lon: -89.8}
+  - {nome: Chichén Itzá, lat: 20.7, lon: -88.6}
+aree: [mesoamerica-caraibi]
+temi: [guerre, economia]
+inBreve: Nelle pianure del Sud decine di città maya smettono di incidere date, incoronare re e costruire. In un paio di secoli molte si svuotano. Siccità, guerre e sfiducia nei sovrani si intrecciano. I maya però non scompaiono, e oggi sono milioni.
+antefatti:
+  - {quando: "378", testo: "Un gruppo legato a Teotihuacan arriva a Tikal; il re muore lo stesso giorno e la dinastia cambia. Gli scavi confermano una presenza straniera.", fonti: [stele, martin]}
+  - {quando: "562-695", testo: "Tikal e Calakmul si combattono a lungo, con le città minori divise in due reti di alleanze.", fonti: [stele, martin]}
+  - {quando: "600-800", testo: "La popolazione tocca il massimo. Uno studio del 2025 stima tra 9,5 e 16 milioni di abitanti nelle pianure; altre stime sono più basse.", fonti: [estrada]}
+fatti:
+  - {testo: "Le ultime date incise nelle grandi città del Sud si concentrano tra la fine del 700 e l’inizio del 900.", fonti: [stele, martin]}
+  - {testo: "Una stalagmite dello Yucatán registra, tra 871 e 1021, otto siccità di almeno tre anni nella stagione delle piogge, una lunga tredici.", fonti: [james]}
+  - {testo: "Nella zona di Itzan, in Guatemala, i sedimenti non mostrano siccità, eppure la popolazione crollò lo stesso.", fonti: [itzan]}
+  - {testo: "Città del Nord come Chichén Itzá e Uxmal crebbero mentre il Sud si svuotava.", fonti: [martin, demarest]}
+potere:
+  rapporto: "Re considerati sacri e nobili sopra una maggioranza di contadini. Tra le città, poche dominanti e molte tributarie."
+  giustificazione: "Il sovrano garantiva con riti e sangue l’ordine del mondo e la pioggia."
+  riscontro: "Quando raccolti e guerre andarono male, la garanzia non resse. In alcune città i palazzi furono abbandonati o devastati."
+  fonti: [martin, demarest]
+bilancio:
+  vantaggio: "Per un periodo le città del Nord e chi controllava il commercio via mare."
+  danno: "I contadini e le famiglie delle città colpite da guerra, fame e fuga. Nelle guerre finali anche intere case nobili."
+  prevale: "Nessuna città in modo stabile. Le comunità contadine sopravvissero ai re."
+  fonti: [demarest, martin]
+prospettive:
+  - parte: Re e nobili maya
+    ruolo: sconfitto
+    sintesi: I nostri antenati parlano attraverso di noi.
+    racconto: Fecero scrivere nascite, guerre, prigionieri sacrificati e cerimonie. Quasi mai ammisero sconfitte o carestie. Poi le iscrizioni si interrompono.
+    voce: diretta
+    motivi:
+      obiettivi: "Prestigio, tributi, vittoria sulle città rivali."
+      timori: "Cattura e sacrificio, perdita del favore divino."
+      convinzioni: "Il re è il legame tra dèi, antenati e comunità."
+    lente: "Le iscrizioni sono propaganda di chi le pagava."
+    fonti: [stele, martin]
+  - parte: Contadini e artigiani
+    ruolo: vittima
+    sintesi: Il mais non cresce più. Andiamo dove c’è acqua.
+    racconto: Vivevano in case di legno e terra, di cui restano le basi. Scavi e resti di campi mostrano lavoro intenso, terrazze e cisterne, poi l’abbandono. Molti si spostarono a nord, sulla costa e negli altipiani.
+    voce: diretta
+    motivi:
+      obiettivi: "Nutrire la famiglia e sottrarsi a guerre e tributi."
+      timori: "Fame, razzie, lavori forzati."
+      convinzioni: "Se il re non porta la pioggia, perché obbedirgli? È un’ipotesi degli studiosi, non una frase tramandata."
+    lente: "Conosciamo le loro cose, non le loro parole."
+    fonti: [demarest, estrada]
+  - parte: Maya di oggi
+    ruolo: terzo
+    sintesi: Non siamo un popolo scomparso.
+    racconto: Milioni di persone parlano lingue maya in Messico, Guatemala, Belize e Honduras. Gli accordi di pace guatemaltechi del 1995 riconobbero identità e diritti dei popoli maya, dopo una guerra in cui furono le vittime principali.
+    voce: diretta
+    motivi:
+      obiettivi: "Terre, lingue, accesso ai luoghi degli antenati."
+      timori: "Che il «mistero dei maya» faccia dimenticare i vivi."
+      convinzioni: "Il mais, il calendario e i riti sono una continuità."
+    fonti: [accordi]
+  - parte: Studiosi
+    ruolo: osservatore
+    sintesi: Non una causa, ma una catena di cause.
+    racconto: Nel tempo hanno proposto invasioni, epidemie, suoli esauriti, siccità. Oggi si parla di crisi diverse da città a città, legate tra loro da guerre e scambi.
+    voce: diretta
+    interessi: "Ogni epoca vi proietta le proprie paure. Negli anni recenti è il cambiamento del clima."
+    fonti: [james, itzan, demarest]
+intreccio: "I re puntarono su guerre e cerimonie proprio mentre acqua e fiducia diminuivano. Le città dipendevano l’una dall’altra, e così la crisi di una colpì anche chi aveva pioggia."
+vociMancanti: Nessun testo racconta la crisi dal basso. Quasi tutti i libri maya furono bruciati dai missionari spagnoli nel Cinquecento; ne restano quattro.
+valutazione:
+  consenso:
+    - {testo: "Fu un processo di oltre un secolo, diverso da zona a zona, con più cause.", fonti: [demarest, martin, itzan]}
+    - {testo: "Ci furono siccità severe nel periodo, almeno in parte della regione.", fonti: [james]}
+  contesi:
+    - {testo: "Quanto pesò la siccità rispetto a guerra, politica e uso del suolo.", fonti: [james, itzan, demarest]}
+    - {testo: "Quanti abitanti ci fossero: le stime cambiano molto con i metodi.", fonti: [estrada]}
+  miti:
+    - {mito: "I maya sparirono misteriosamente.", realta: "Finirono molte città e i loro re. Il popolo continuò a vivere, costruire e scrivere.", fonti: [martin, accordi]}
+    - {mito: "Erano un popolo pacifico di astronomi.", realta: "Le iscrizioni, una volta decifrate, hanno mostrato guerre e sacrifici frequenti.", fonti: [stele, martin]}
+certezza: {livello: medio, motivazione: "Abbandono e date sono ben documentati. Il peso di ciascuna causa resta discusso."}
+conseguenze:
+  breve:
+    - {testo: "Il potere si sposta verso il Nord e verso la costa.", fonti: [demarest, martin]}
+  lungo:
+    - {testo: "La foresta ricopre gran parte delle città del Sud.", fonti: [estrada, demarest]}
+    - {testo: "Le comunità maya resistono alla conquista spagnola; l’ultimo regno indipendente cade nel 1697.", fonti: [martin]}
+lettura:
+  testo:
+    - "I re raccontarono solo vittorie, e quando smisero di vincere smisero di scrivere. La storia dei contadini va letta nei pozzi, nei campi e nelle case lasciate."
+    - "La siccità fu reale, ma non decise da sola. Contò anche una società in cui chi governava rispondeva alla crisi con altre guerre. E la parola fine vale per i palazzi, non per i maya."
+  fonti: [james, itzan, demarest, accordi]
+collegati:
+  - {id: tenochtitlan, nota: "La conquista spagnola in un’altra parte della Mesoamerica."}
+  - {id: agricoltura, nota: "Il mais, domesticato in questa regione."}
+  - {id: cahokia, nota: "Un’altra grande città americana abbandonata."}
+fonti:
+  - {id: stele, tipo: primaria, citazione: "Iscrizioni di Tikal, Calakmul e altre città maya, secoli IV-X", nota: "Testi ufficiali dei sovrani: attendibili sulle date, di parte sui fatti."}
+  - {id: accordi, tipo: primaria, citazione: "Accordo sull’identità e i diritti dei popoli indigeni, Guatemala, 31 marzo 1995", nota: "Usato per la presenza dei maya di oggi."}
+  - {id: martin, tipo: secondaria, citazione: "S. Martin, N. Grube, Chronicle of the Maya Kings and Queens, 2ª ed., 2008"}
+  - {id: demarest, tipo: secondaria, citazione: "A. A. Demarest, Ancient Maya: The Rise and Fall of a Rainforest Civilization, 2004"}
+  - {id: james, tipo: secondaria, citazione: "D. H. James et al., «Classic Maya response to multiyear seasonal droughts in Northwest Yucatán, Mexico», Science Advances, 2025", nota: "Consultato attraverso comunicati universitari."}
+  - {id: itzan, tipo: secondaria, citazione: "Studio sui sedimenti della laguna di Itzan (Guatemala), Università di Montréal, 2025", nota: "Consultato attraverso il comunicato dell’università."}
+  - {id: estrada, tipo: secondaria, citazione: "F. Estrada-Belli et al., stima della popolazione maya con il lidar, Journal of Archaeological Science: Reports, 2025", nota: "Consultato attraverso il comunicato dell’università."}

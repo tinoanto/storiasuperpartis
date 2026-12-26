@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import eventi from 'virtual:eventi'
+import { Epoche } from './components/Epoche'
 import { Esplora } from './components/Esplora'
 import { Metodo } from './components/Metodo'
 import { Scheda } from './components/Scheda'
@@ -18,8 +19,8 @@ export function App() {
   const precedente = useRef(rotta)
 
   const evento = rotta.startsWith('evento-') ? eventi.find((e) => e.id === rotta.slice(7)) : undefined
-  const vista = evento ? 'scheda' : rotta === 'metodo' ? 'metodo' : 'esplora'
-  const titolo = evento?.titolo ?? (vista === 'metodo' ? 'Metodo' : null)
+  const vista = evento ? 'scheda' : rotta === 'metodo' || rotta === 'epoche' ? rotta : 'esplora'
+  const titolo = evento?.titolo ?? (vista === 'metodo' ? 'Metodo' : vista === 'epoche' ? 'Epoche' : null)
 
   // Alla mappa si torna nel punto lasciato; le altre pagine si aprono dall'inizio.
   useEffect(() => {
@@ -42,12 +43,14 @@ export function App() {
         <a className="marchio" href="#esplora">Storia <b>Superpartis</b></a>
         <nav aria-label="Principale">
           <a href="#esplora" aria-current={vista === 'esplora' ? 'page' : undefined}>Esplora</a>
+          <a href="#epoche" aria-current={vista === 'epoche' ? 'page' : undefined}>Epoche</a>
           <a href="#metodo" aria-current={vista === 'metodo' ? 'page' : undefined}>Metodo</a>
         </nav>
       </header>
       <main ref={main} tabIndex={-1}>
         {evento ? <Scheda key={evento.id} evento={evento} eventi={eventi} />
           : vista === 'metodo' ? <Metodo eventi={eventi} />
+          : vista === 'epoche' ? <Epoche eventi={eventi} />
           : <Esplora eventi={eventi} filtri={filtri} setFiltri={setFiltri} />}
       </main>
     </>

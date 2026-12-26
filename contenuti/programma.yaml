@@ -1,0 +1,279 @@
+# Principali eventi da raccontare, in ordine di tempo per ogni epoca.
+# Un id = scheda già scritta. {quando, titolo} = ancora da scrivere: quando la scheda è pronta, sostituire la voce con il suo id.
+# È una scelta redazionale, non un elenco completo della storia. Ogni scheda deve comparire una sola volta.
+- epoca: Prima del 3000 a.C.
+  eventi:
+    - {quando: "3,3 milioni di anni fa", titolo: "I primi strumenti di pietra"}
+    - {quando: "forse 1 milione di anni fa", titolo: "Il controllo del fuoco"}
+    - {quando: "circa 300.000 anni fa", titolo: "La nascita di Homo sapiens in Africa"}
+    - sahul
+    - uscita-africa
+    - {quando: "da circa 50.000 anni fa", titolo: "Le prime immagini: Sulawesi e Chauvet"}
+    - popolamento-americhe
+    - {quando: "circa 9500 a.C.", titolo: "I santuari di Göbekli Tepe"}
+    - agricoltura
+    - {quando: "circa 5000 a.C.", titolo: "La fusione dei metalli"}
+    - {quando: "circa 3500 a.C.", titolo: "Uruk, le prime città e la schiavitù"}
+    - {quando: "circa 3300 a.C.", titolo: "L’invenzione della scrittura"}
+- epoca: 3000 a.C. – 500
+  eventi:
+    - {quando: "circa 3100 a.C.", titolo: "L’unificazione dell’Egitto"}
+    - caral
+    - austronesiani
+    - bantu
+    - {quando: "circa 3000 a.C.", titolo: "Le migrazioni delle steppe e le lingue indoeuropee"}
+    - {quando: "2600-1900 a.C.", titolo: "Le città della valle dell’Indo"}
+    - {quando: "circa 2560 a.C.", titolo: "Le piramidi e chi le costruì"}
+    - {quando: "circa 2334 a.C.", titolo: "Sargon di Akkad e il primo impero"}
+    - {quando: "circa 1750 a.C.", titolo: "Le leggi di Hammurabi"}
+    - {quando: "circa 1700-1100 a.C.", titolo: "Poverty Point, i terrapieni del Mississippi"}
+    - {quando: "circa 1500 a.C.", titolo: "Kush e l’Egitto, vicini e rivali"}
+    - {quando: "circa 1500-500 a.C.", titolo: "L’età dei Veda e le origini delle caste"}
+    - {quando: "circa 1200 a.C.", titolo: "Gli olmechi"}
+    - qadesh
+    - {quando: "circa 1200 a.C.", titolo: "Il crollo dell’età del bronzo"}
+    - {quando: "circa 1046 a.C.", titolo: "Gli Zhou e il mandato del Cielo"}
+    - {quando: "911-609 a.C.", titolo: "L’impero assiro e le deportazioni"}
+    - {quando: "586 a.C.", titolo: "La distruzione di Gerusalemme e l’esilio a Babilonia"}
+    - {quando: "550-330 a.C.", titolo: "L’impero persiano di Ciro e Dario"}
+    - {quando: "VI-V secolo a.C.", titolo: "Il Buddha e Mahavira"}
+    - {quando: "circa 500 a.C.", titolo: "Confucio, Laozi e le cento scuole"}
+    - {quando: "508-404 a.C.", titolo: "La democrazia ateniese e chi ne era escluso"}
+    - {quando: "499-449 a.C.", titolo: "Le guerre persiane, viste anche dalla Persia"}
+    - {quando: "336-323 a.C.", titolo: "Le conquiste di Alessandro"}
+    - kalinga
+    - qin
+    - {quando: "149-146 a.C.", titolo: "Roma distrugge Cartagine e Corinto"}
+    - via-seta
+    - {quando: "73-71 a.C.", titolo: "La rivolta di Spartaco"}
+    - {quando: "58-50 a.C.", titolo: "Cesare e la conquista della Gallia"}
+    - {quando: "27 a.C.", titolo: "Augusto e la fine della repubblica romana"}
+    - {quando: "circa 30", titolo: "Gesù di Nazaret e i primi cristiani"}
+    - {quando: "66-135", titolo: "Le rivolte ebraiche contro Roma"}
+    - {quando: "circa 100-550", titolo: "Teotihuacan"}
+    - {quando: "I-IV secolo", titolo: "Aksum, potenza del mar Rosso"}
+    - nicea
+    - {quando: "376-476", titolo: "La fine dell’impero romano d’Occidente"}
+- epoca: 500 – 1500
+  eventi:
+    - {quando: "541-549", titolo: "La peste di Giustiniano"}
+    - egira
+    - {quando: "618-907", titolo: "La Cina dei Tang e la rivolta di An Lushan"}
+    - {quando: "632-750", titolo: "Le conquiste arabe"}
+    - {quando: "680", titolo: "Karbala, sunniti e sciiti"}
+    - {quando: "circa 700-1500", titolo: "La tratta transahariana e dell’oceano Indiano"}
+    - {quando: "772-804", titolo: "Carlo Magno e la conversione forzata dei sassoni"}
+    - maya
+    - {quando: "793-1066", titolo: "I vichinghi, mercanti e razziatori"}
+    - traduzioni-baghdad
+    - {quando: "802-1431", titolo: "Angkor"}
+    - {quando: "869-883", titolo: "La rivolta degli Zanj"}
+    - {quando: "988", titolo: "Il battesimo della Rus’ di Kiev"}
+    - {quando: "1000-1027", titolo: "Mahmud di Ghazna e le incursioni in India"}
+    - polinesia
+    - stampa
+    - cahokia
+    - {quando: "1054", titolo: "Lo scisma tra Roma e Costantinopoli"}
+    - gerusalemme-1099
+    - {quando: "circa 1100-1450", titolo: "Grande Zimbabwe"}
+    - {quando: "1181-1220", titolo: "Le chiese scavate di Lalibela"}
+    - {quando: "1192", titolo: "Il Giappone dei samurai"}
+    - {quando: "1204", titolo: "Il saccheggio di Costantinopoli"}
+    - {quando: "1206-1227", titolo: "Gengis Khan"}
+    - {quando: "1209-1229", titolo: "La crociata contro i catari"}
+    - {quando: "1215", titolo: "La Magna Carta"}
+    - {quando: "1235", titolo: "Sundiata e la fondazione del Mali"}
+    - baghdad-1258
+    - mansa-musa
+    - {quando: "1337-1453", titolo: "La guerra dei Cent’anni"}
+    - peste-nera
+    - {quando: "1370-1405", titolo: "Le conquiste di Tamerlano"}
+    - zheng-he
+    - {quando: "1438-1532", titolo: "L’impero inca e i popoli sottomessi"}
+    - {quando: "1453", titolo: "La presa di Costantinopoli"}
+    - {quando: "1492", titolo: "La fine di Granada e l’espulsione degli ebrei"}
+    - {quando: "1492", titolo: "Colombo e la distruzione dei taino"}
+    - {quando: "1498", titolo: "Vasco da Gama e i cannoni nell’oceano Indiano"}
+- epoca: 1500 – 1800
+  eventi:
+    - tratta-atlantica
+    - {quando: "1501-1736", titolo: "La Persia safavide"}
+    - riforma
+    - tenochtitlan
+    - {quando: "1520-1566", titolo: "Solimano e l’impero ottomano"}
+    - {quando: "1526-1605", titolo: "L’India dei Moghul"}
+    - {quando: "1532-1572", titolo: "La conquista dell’impero inca"}
+    - {quando: "1545-1800", titolo: "Potosí, l’argento e il lavoro forzato"}
+    - {quando: "1552", titolo: "La conquista russa di Kazan e la Siberia"}
+    - {quando: "1562-1598", titolo: "Le guerre di religione in Francia"}
+    - {quando: "circa 1560-1650", titolo: "La caccia alle streghe"}
+    - {quando: "1592-1598", titolo: "L’invasione giapponese della Corea"}
+    - {quando: "1609-1614", titolo: "La cacciata dei moriscos"}
+    - banda
+    - galileo
+    - {quando: "1605-1694", titolo: "Palmares, la repubblica dei fuggitivi"}
+    - {quando: "1618-1648", titolo: "La guerra dei Trent’anni"}
+    - {quando: "1637-1638", titolo: "Shimabara e la chiusura del Giappone"}
+    - {quando: "1644", titolo: "La caduta dei Ming"}
+    - {quando: "1649-1653", titolo: "Cromwell in Irlanda"}
+    - {quando: "1648-1657", titolo: "La rivolta cosacca e le stragi di ebrei"}
+    - {quando: "1652", titolo: "Il Capo: olandesi e khoikhoi"}
+    - {quando: "1675-1676", titolo: "La guerra di re Filippo"}
+    - {quando: "1680", titolo: "La rivolta dei pueblo"}
+    - {quando: "1688-1689", titolo: "La rivoluzione inglese"}
+    - {quando: "1701-1896", titolo: "L’impero ashanti"}
+    - {quando: "1739", titolo: "Nadir Shah a Delhi"}
+    - zungari
+    - {quando: "1755-1764", titolo: "La cacciata degli acadiani"}
+    - {quando: "1756-1763", titolo: "La guerra dei Sette anni"}
+    - {quando: "1757-1770", titolo: "La Compagnia inglese e la fame in Bengala"}
+    - {quando: "dal 1760", titolo: "La rivoluzione industriale"}
+    - {quando: "1768-1779", titolo: "Cook e i popoli del Pacifico"}
+    - {quando: "1772-1795", titolo: "Le spartizioni della Polonia"}
+    - {quando: "1775-1783", titolo: "L’indipendenza degli Stati Uniti"}
+    - {quando: "1780-1782", titolo: "Le rivolte andine di Túpac Amaru e Túpac Katari"}
+    - {quando: "1788", titolo: "La colonizzazione dell’Australia"}
+    - {quando: "1789-1799", titolo: "La Rivoluzione francese"}
+    - haiti
+    - vaiolo
+- epoca: 1800 – 1945
+  eventi:
+    - {quando: "1803-1815", titolo: "Napoleone e l’Europa"}
+    - {quando: "1804", titolo: "Il califfato di Sokoto"}
+    - {quando: "1808-1826", titolo: "Le indipendenze dell’America latina"}
+    - {quando: "1816-1828", titolo: "Shaka e il regno zulu"}
+    - tasmania
+    - {quando: "1825-1830", titolo: "La guerra di Giava"}
+    - {quando: "1830-1847", titolo: "La conquista francese dell’Algeria"}
+    - {quando: "1830-1838", titolo: "Il Sentiero delle lacrime"}
+    - {quando: "1833-1888", titolo: "L’abolizione della schiavitù"}
+    - guerra-oppio
+    - {quando: "1845-1852", titolo: "La grande fame irlandese"}
+    - {quando: "1845-1872", titolo: "Le guerre per la terra dei maori"}
+    - {quando: "1846-1873", titolo: "Lo sterminio dei nativi della California"}
+    - {quando: "1848", titolo: "Le rivoluzioni del 1848"}
+    - {quando: "1850-1864", titolo: "La rivolta dei Taiping"}
+    - {quando: "1857-1858", titolo: "La grande rivolta indiana"}
+    - {quando: "1859", titolo: "Darwin e l’evoluzione"}
+    - {quando: "1859-1870", titolo: "L’unità d’Italia e la guerra al brigantaggio"}
+    - circassi
+    - {quando: "1861-1865", titolo: "La guerra civile americana"}
+    - triplice-alleanza
+    - {quando: "1868", titolo: "Il Giappone Meiji"}
+    - {quando: "1871", titolo: "La Comune di Parigi"}
+    - {quando: "1873-1904", titolo: "La guerra di Aceh"}
+    - little-bighorn
+    - {quando: "1878-1885", titolo: "La «conquista del deserto» in Argentina"}
+    - {quando: "circa 1880-1910", titolo: "Lo sterminio dei selk’nam"}
+    - {quando: "1884-1885", titolo: "La conferenza di Berlino e la spartizione dell’Africa"}
+    - congo
+    - suffragio
+    - adua
+    - {quando: "1899-1902", titolo: "La guerra anglo-boera"}
+    - {quando: "1899-1913", titolo: "La guerra americana nelle Filippine"}
+    - {quando: "1899-1901", titolo: "I Boxer e le potenze straniere"}
+    - herero-nama
+    - {quando: "1905-1907", titolo: "La rivolta dei Maji Maji"}
+    - {quando: "1910-1920", titolo: "La rivoluzione messicana"}
+    - {quando: "1910-1945", titolo: "La Corea sotto il Giappone"}
+    - {quando: "1911-1912", titolo: "La fine dell’impero cinese"}
+    - {quando: "1914-1918", titolo: "La prima guerra mondiale"}
+    - armeni
+    - {quando: "1917-1922", titolo: "La rivoluzione russa e la guerra civile"}
+    - mandato-palestina
+    - {quando: "1918-1920", titolo: "L’influenza del 1918"}
+    - {quando: "1919-1923", titolo: "La guerra greco-turca e lo scambio delle popolazioni"}
+    - {quando: "1922-1943", titolo: "Il fascismo italiano"}
+    - {quando: "1919-1947", titolo: "Gandhi e la disobbedienza civile"}
+    - libia
+    - {quando: "1929-1939", titolo: "La grande depressione"}
+    - {quando: "1931-1945", titolo: "La guerra giapponese in Cina e Nanchino"}
+    - holodomor
+    - {quando: "1933-1939", titolo: "L’ascesa del nazismo"}
+    - {quando: "1935-1941", titolo: "L’aggressione italiana all’Etiopia"}
+    - {quando: "1936-1939", titolo: "La guerra civile spagnola"}
+    - {quando: "1936-1938", titolo: "Il Terrore staliniano e i gulag"}
+    - {quando: "1939-1945", titolo: "La seconda guerra mondiale"}
+    - shoah
+    - {quando: "1935-1945", titolo: "Il porrajmos, lo sterminio di rom e sinti"}
+    - {quando: "1941-1944", titolo: "La guerra nazista contro i popoli sovietici"}
+    - {quando: "1932-1945", titolo: "Le donne schiavizzate dall’esercito giapponese"}
+    - bengala-1943
+    - {quando: "1943-1944", titolo: "Le deportazioni di ceceni e tatari di Crimea"}
+    - hiroshima
+- epoca: Dal 1945
+  eventi:
+    - {quando: "1945-1950", titolo: "L’espulsione dei tedeschi dall’Europa orientale"}
+    - {quando: "1945-1949", titolo: "L’indipendenza dell’Indonesia"}
+    - {quando: "1946-1954", titolo: "La guerra d’Indocina"}
+    - spartizione-india
+    - palestina-1948
+    - {quando: "1947-1991", titolo: "La guerra fredda"}
+    - {quando: "1947", titolo: "Le stragi di Taiwan e del Madagascar"}
+    - apartheid
+    - dichiarazione-1948
+    - {quando: "1949", titolo: "La rivoluzione comunista in Cina"}
+    - {quando: "1950-1953", titolo: "La guerra di Corea"}
+    - {quando: "dal 1950", titolo: "La Cina in Tibet"}
+    - {quando: "1952-1960", titolo: "La rivolta dei mau mau"}
+    - {quando: "1953", titolo: "Il colpo di Stato in Iran"}
+    - diritti-civili
+    - {quando: "1954-1996", titolo: "Il colpo di Stato in Guatemala e il genocidio dei maya"}
+    - {quando: "1954-1962", titolo: "La guerra d’Algeria"}
+    - {quando: "1955-1975", titolo: "La guerra del Vietnam"}
+    - {quando: "1956", titolo: "Suez e l’Ungheria"}
+    - {quando: "1957-1975", titolo: "Le indipendenze africane"}
+    - {quando: "1957-1993", titolo: "L’integrazione europea"}
+    - {quando: "1959", titolo: "La rivoluzione cubana"}
+    - {quando: "1959-1962", titolo: "La carestia del Grande balzo in avanti"}
+    - {quando: "1960-1965", titolo: "Lumumba e la crisi del Congo"}
+    - {quando: "1962", titolo: "La crisi dei missili a Cuba"}
+    - indonesia-1965
+    - {quando: "1966-1976", titolo: "La Rivoluzione culturale"}
+    - {quando: "1967-1970", titolo: "Il Biafra"}
+    - occupazione-1967
+    - {quando: "1968", titolo: "Il Sessantotto nel mondo"}
+    - {quando: "1969", titolo: "La Luna"}
+    - {quando: "1960-1980", titolo: "I nuovi diritti delle donne"}
+    - {quando: "1971", titolo: "La nascita del Bangladesh e i suoi massacri"}
+    - cile-1973
+    - {quando: "dal 1975", titolo: "Il Sahara occidentale"}
+    - {quando: "1975-1990", titolo: "La guerra civile libanese"}
+    - {quando: "1975-2002", titolo: "Le guerre di Angola e Mozambico"}
+    - cambogia
+    - timor-est
+    - {quando: "1976-1983", titolo: "I desaparecidos argentini"}
+    - {quando: "1979", titolo: "La rivoluzione iraniana"}
+    - {quando: "1979-1989", titolo: "L’invasione sovietica dell’Afghanistan"}
+    - {quando: "1980-1988", titolo: "La guerra tra Iran e Iraq"}
+    - {quando: "dal 1981", titolo: "L’AIDS"}
+    - {quando: "1982", titolo: "Hama e la Siria degli Assad"}
+    - {quando: "1983-2009", titolo: "La guerra civile in Sri Lanka"}
+    - {quando: "1984", titolo: "Bhopal"}
+    - {quando: "1986", titolo: "Chernobyl"}
+    - {quando: "1986-1989", titolo: "Al-Anfal, lo sterminio dei curdi in Iraq"}
+    - {quando: "1989", titolo: "La caduta del Muro"}
+    - {quando: "1989", titolo: "Piazza Tiananmen"}
+    - {quando: "1991", titolo: "La fine dell’Unione Sovietica"}
+    - {quando: "1991", titolo: "Il web"}
+    - {quando: "1992-1995", titolo: "Le guerre in Jugoslavia"}
+    - ruanda
+    - srebrenica
+    - {quando: "1994-2009", titolo: "Le guerre in Cecenia"}
+    - {quando: "1996-2003", titolo: "Le guerre del Congo"}
+    - {quando: "2001-2021", titolo: "L’11 settembre e la guerra in Afghanistan"}
+    - {quando: "2003", titolo: "L’invasione dell’Iraq"}
+    - {quando: "dal 2003", titolo: "Il Darfur"}
+    - {quando: "2008", titolo: "La crisi finanziaria mondiale"}
+    - {quando: "2010-2012", titolo: "Le rivolte arabe"}
+    - {quando: "2011-2024", titolo: "La guerra in Siria"}
+    - {quando: "2014-2017", titolo: "Il genocidio degli yazidi"}
+    - {quando: "dal 2014", titolo: "La guerra in Yemen"}
+    - {quando: "2015", titolo: "L’accordo di Parigi e la crisi del clima"}
+    - rohingya
+    - {quando: "dal 2017", titolo: "La repressione degli uiguri"}
+    - {quando: "2020-2023", titolo: "La pandemia di Covid-19"}
+    - {quando: "2020-2022", titolo: "La guerra nel Tigray"}
+    - {quando: "dal 2014", titolo: "La guerra in Ucraina"}
+    - {quando: "dal 2023", titolo: "La guerra in Sudan"}
+    - gaza

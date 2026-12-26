@@ -1,0 +1,87 @@
+id: caral
+titolo: Le città di Caral, sulla costa del Perù
+inizio: -3000
+fine: -1800
+dataTesto: tra circa 3000 e 1800 a.C.
+periodoLocale: Arcaico tardo andino
+luoghi:
+  - {nome: Caral, lat: -10.9, lon: -77.5}
+aree: [sud-america]
+temi: [economia, religioni]
+inBreve: Mentre in Egitto si alzano le piramidi, nelle valli aride a nord di Lima sorgono centri con grandi piattaforme, piazze circolari e canali. Non c’è scrittura, quasi non c’è ceramica, e finora non sono emerse prove di guerra. Poi, dopo circa un millennio, i centri vengono lasciati.
+fatti:
+  - {testo: "Le datazioni al radiocarbonio collocano le grandi costruzioni di Caral almeno dal 2627 a.C. circa.", fonti: [shady]}
+  - {testo: "Nella regione ci sono più di 20 grandi centri dello stesso periodo.", fonti: [haas]}
+  - {testo: "Si coltivavano cotone, zucche e altre piante con l’irrigazione. Il pesce arrivava dalla costa.", fonti: [shady, moseley]}
+  - {testo: "A Caral sono stati trovati flauti d’osso e un insieme di corde interpretato come un antico quipu.", fonti: [sito]}
+potere:
+  rapporto: "Opere così grandi richiedevano qualcuno che organizzasse il lavoro di molti. Case di dimensioni diverse fanno pensare a disuguaglianze."
+  giustificazione: "Probabilmente religiosa: le piazze e i focolari sembrano luoghi di cerimonia. È una deduzione."
+  riscontro: "Finora non sono emerse mura, armi o segni di stragi. L’assenza di prove di guerra non dimostra che non ci fossero costrizioni."
+  fonti: [haas, shady, sito]
+bilancio:
+  vantaggio: "Probabilmente i gruppi che dirigevano cerimonie, acqua e scambi."
+  danno: "Non lo sappiamo con certezza. Chi trasportava le pietre fece la fatica maggiore; se per scelta o per obbligo resta ignoto."
+  prevale: "Nessun vincitore noto. I centri furono abbandonati, ma alcune forme, come le piazze circolari, tornarono in società andine successive."
+  fonti: [haas, shady]
+prospettive:
+  - parte: Abitanti dei centri delle valli
+    ruolo: protagonista
+    sintesi: Costruiamo insieme, celebriamo insieme.
+    racconto: Riempivano di pietre reti di fibra e le usavano per alzare le piattaforme, rifatte più volte. Il cotone serviva anche per le reti dei pescatori.
+    voce: diretta
+    motivi:
+      obiettivi: "Governare l’acqua, scambiare cotone e cibo, onorare le divinità. È una deduzione dai resti."
+      timori: "Siccità, terremoti, alluvioni."
+      convinzioni: "Ignote nei contenuti; le cerimonie avevano però un posto centrale."
+    fonti: [sito, shady]
+  - parte: Pescatori della costa
+    ruolo: terzo
+    sintesi: Il mare nutre anche le città.
+    racconto: Resti di acciughe e molluschi si trovano lontano dal mare. Per alcuni studiosi fu la pesca a rendere possibili i grandi centri, e non il contrario.
+    voce: diretta
+    motivi:
+      obiettivi: "Ottenere cotone per reti e lenze, e prodotti dei campi."
+      timori: "Gli anni in cui le correnti cambiano e il pesce sparisce."
+      convinzioni: "Non conosciute."
+    fonti: [moseley, sito]
+  - parte: Archeologi
+    ruolo: osservatore
+    sintesi: Due squadre, una scoperta e una lite.
+    racconto: Ruth Shady, archeologa peruviana, scavava Caral dal 1994. Dopo un articolo comune del 2001 accusò i colleghi statunitensi Haas e Creamer di appropriarsi del suo lavoro. Loro respinsero l’accusa e proseguirono gli scavi in valli vicine.
+    voce: diretta
+    interessi: "Per il Perù Caral è orgoglio nazionale e turismo. Per i ricercatori stranieri era un caso capace di cambiare le teorie sulle origini degli Stati."
+    fonti: [discover, shady, haas]
+intreccio: "Valli e costa avevano bisogno l’una dell’altra: cotone per le reti, pesce per le città. Questa dipendenza può spiegare perché lo scambio contasse più della guerra. Resta un’ipotesi."
+vociMancanti: Non sappiamo come si chiamassero, che lingua parlassero né che cosa credessero. Del lavoro comune ci restano le opere, non le condizioni.
+valutazione:
+  consenso:
+    - {testo: "È tra le società complesse più antiche delle Americhe, nata senza influssi da altri continenti.", fonti: [shady, haas]}
+  contesi:
+    - {testo: "Se la base fosse la pesca o l’agricoltura irrigua.", fonti: [moseley, haas]}
+    - {testo: "Se si possa parlare di Stato, e quale centro guidasse gli altri.", fonti: [haas, shady]}
+    - {testo: "Perché i centri furono lasciati. Il gruppo di Shady indica una lunga siccità intorno al 2200 a.C.; altri invocano terremoti, alluvioni e sabbia.", fonti: [shady, sandweiss]}
+  miti:
+    - {mito: "Le civiltà nascono sempre dalla guerra.", realta: "Qui finora non ce ne sono prove. Ma dire che fossero del tutto pacifici è più di quanto gli scavi permettano.", fonti: [haas, shady]}
+certezza: {livello: medio, motivazione: "Datazioni e costruzioni sono ben documentate. Organizzazione, credenze e fine sono ipotesi."}
+conseguenze:
+  breve:
+    - {testo: "Dopo il 1800 a.C. i grandi centri si svuotano e la popolazione si sposta in altre valli.", fonti: [haas, sandweiss]}
+  lungo:
+    - {testo: "Piazze circolari, piattaforme e forse le corde annodate ritornano nelle civiltà andine, fino agli inca.", fonti: [shady, haas]}
+    - {testo: "Dal 2009 Caral è patrimonio mondiale dell’UNESCO.", fonti: [sito]}
+lettura:
+  testo:
+    - "Caral mostra che città e grandi opere possono nascere anche fuori dai luoghi di cui si parla a scuola. Mostra anche i limiti di una storia senza parole: vediamo ciò che fu costruito, non chi obbediva e perché."
+    - "Pure la scoperta ha avuto parti e interessi, tra una studiosa locale e colleghi con più mezzi. Chi racconta il passato non è fuori dai rapporti di forza."
+  fonti: [shady, haas, discover]
+collegati:
+  - {id: popolamento-americhe, nota: "Gli antenati di chi costruì questi centri."}
+  - {id: agricoltura, nota: "Le Ande come centro indipendente di domesticazione."}
+fonti:
+  - {id: sito, tipo: primaria, citazione: "Città sacra di Caral-Supe: edifici, flauti, corde annodate e resti alimentari; dossier UNESCO, 2009", nota: "Il dossier è preparato dal Perù, che ha interesse a valorizzare il sito."}
+  - {id: shady, tipo: secondaria, citazione: "R. Shady Solis, J. Haas, W. Creamer, «Dating Caral, a Preceramic Site in the Supe Valley on the Central Coast of Peru», Science 292, 2001"}
+  - {id: haas, tipo: secondaria, citazione: "J. Haas, W. Creamer, A. Ruiz, «Dating the Late Archaic occupation of the Norte Chico region in Peru», Nature 432, 2004"}
+  - {id: moseley, tipo: secondaria, citazione: "M. E. Moseley, The Maritime Foundations of Andean Civilization, 1975"}
+  - {id: sandweiss, tipo: secondaria, citazione: "D. H. Sandweiss et al., «Environmental change and economic development in coastal Peru between 5,800 and 3,600 years ago», PNAS 106, 2009"}
+  - {id: discover, tipo: secondaria, citazione: "«Showdown at the O.K. Caral», Discover, 2005", nota: "Inchiesta giornalistica sulla lite tra gli archeologi."}

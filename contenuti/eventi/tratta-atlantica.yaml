@@ -101,6 +101,7 @@ lettura:
 collegati:
   - {id: haiti, nota: "Gli schiavi che si liberarono da soli."}
   - {id: congo, nota: "Dopo la tratta, il lavoro forzato in Africa, in nome della lotta agli schiavisti."}
+  - {id: banda, nota: "Un’altra merce di lusso ottenuta con la schiavitù."}
 fonti:
   - {id: afonso, tipo: primaria, citazione: "Afonso I del Congo, lettere a Giovanni III di Portogallo, 1526"}
   - {id: equiano, tipo: primaria, citazione: "O. Equiano, The Interesting Narrative, 1789"}

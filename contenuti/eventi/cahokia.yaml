@@ -1,0 +1,106 @@
+id: cahokia
+titolo: Cahokia, la città sul Mississippi
+inizio: 1050
+fine: 1350
+dataTesto: tra circa 1050 e 1350
+periodoLocale: cultura del Mississippi
+luoghi:
+  - {nome: Cahokia (Illinois), lat: 38.7, lon: -90.1}
+aree: [nord-america]
+temi: [economia, religioni]
+inBreve: Vicino all’attuale St. Louis nasce una città con oltre cento tumuli di terra e migliaia di abitanti. È il centro più grande a nord del Messico prima degli europei. Alcune sepolture mostrano sacrifici umani. In tre secoli si svuota, e i coloni poi negheranno che l’avessero costruita i nativi.
+antefatti:
+  - {quando: "circa 1700-1100 a.C.", testo: "A Poverty Point, in Louisiana, cacciatori e raccoglitori costruiscono già grandi terrapieni.", fonti: [pauketat]}
+  - {quando: "circa 900-1050", testo: "Il mais diventa un cibo importante e i villaggi della pianura crescono.", fonti: [pauketat, benson]}
+fatti:
+  - {testo: "Intorno al 1050 l’abitato fu ricostruito secondo un nuovo disegno, con piazze e un tumulo alto circa 30 metri.", fonti: [sito, pauketat]}
+  - {testo: "Le stime parlano di 10.000-15.000 abitanti nel centro, di più contando i dintorni.", fonti: [pauketat, benson]}
+  - {testo: "Il Tumulo 72 contiene circa 250 persone. Molte erano giovani donne sepolte in gruppo, con ogni probabilità uccise.", fonti: [sito, emerson]}
+  - {testo: "Verso il 1200 la popolazione era circa dimezzata; verso il 1350 il centro era abbandonato.", fonti: [benson]}
+potere:
+  rapporto: "Un gruppo capace di mobilitare migliaia di persone per costruire, e di decidere la morte di alcune."
+  giustificazione: "Con ogni probabilità religiosa: feste, astri, antenati, fertilità dei campi."
+  riscontro: "Le sepolture di massa mostrano una violenza rituale su persone con poco potere. Non sappiamo se fossero prigioniere, tributi o membri della comunità."
+  fonti: [emerson, pauketat]
+bilancio:
+  vantaggio: "Le famiglie al vertice, uomini e donne, sepolte con migliaia di perline."
+  danno: "Le persone sacrificate, soprattutto giovani donne, e chi lavorava ai tumuli senza che ne conosciamo le condizioni."
+  prevale: "Nessun vincitore noto. La città fu lasciata, i popoli discendenti continuarono altrove."
+  fonti: [emerson, pauketat]
+prospettive:
+  - parte: Abitanti e capi di Cahokia
+    ruolo: protagonista
+    sintesi: Qui la terra tocca il cielo.
+    racconto: Venivano anche da lontano, attratti da feste e cerimonie. Costruirono cerchi di pali allineati al sole e rifecero i tumuli più volte.
+    voce: diretta
+    motivi:
+      obiettivi: "Riunire comunità diverse, celebrare, governare campi e scambi."
+      timori: "Siccità, piene, rivali. Dal 1175 circa il centro fu cinto da una palizzata."
+      convinzioni: "Un mondo a più livelli, collegati dai riti. È dedotto da oggetti e da tradizioni successive."
+    fonti: [sito, pauketat]
+  - parte: Persone sacrificate
+    ruolo: vittima
+    sintesi: Di noi restano le ossa in fila.
+    racconto: Una fossa contiene oltre cinquanta giovani donne disposte in strati. Altre persone furono uccise con violenza. Non hanno lasciato parole né nomi.
+    voce: altrui
+    motivi:
+      obiettivi: "Non li conosciamo."
+      timori: "Non li conosciamo. Attribuire loro un consenso sarebbe un’invenzione."
+      convinzioni: "Non le conosciamo."
+    fonti: [emerson, sito]
+  - parte: Osage e altri popoli discendenti
+    ruolo: terzo
+    sintesi: Quei tumuli sono dei nostri antenati, non un mistero.
+    racconto: Osage, Ponca, Omaha e altri raccontano migrazioni da quella valle. Nel 2009 la nazione Osage ha comprato Sugarloaf Mound, a St. Louis, per proteggerlo.
+    voce: diretta
+    motivi:
+      obiettivi: "Proteggere tumuli e sepolture, essere ascoltati."
+      timori: "Che le tombe restino attrazioni o cantieri."
+      convinzioni: "Il legame non si è interrotto con l’abbandono della città."
+    lente: "Archeologi e tradizioni non concordano sempre su quale popolo discenda da chi."
+    fonti: [osage, pauketat]
+  - parte: Coloni e studiosi dell’Ottocento
+    ruolo: osservatore
+    sintesi: Non possono averli costruiti gli indiani.
+    racconto: Attribuirono i tumuli a tribù perdute d’Israele, fenici o a una razza estinta. Nel 1894 il rapporto di Cyrus Thomas dimostrò che li avevano costruiti gli antenati dei nativi.
+    voce: diretta
+    interessi: "Se i nativi erano arrivati da poco, cacciarli sembrava meno ingiusto. Quel racconto accompagnò le deportazioni."
+    fonti: [thomas]
+intreccio: "Per chi governava la città univa. Per chi fu ucciso nei riti era un’altra cosa. Per i coloni era un fatto scomodo, perché mostrava che quella terra aveva una storia e dei proprietari."
+vociMancanti: Non conosciamo il nome della città né la lingua. «Cahokia» viene da un popolo che vi abitò secoli dopo. Molti tumuli di St. Louis furono spianati nell’Ottocento.
+valutazione:
+  consenso:
+    - {testo: "La costruirono antenati dei popoli nativi, senza interventi esterni.", fonti: [thomas, pauketat]}
+    - {testo: "Lo spopolamento fu graduale, tra il 1200 e il 1350 circa.", fonti: [benson, rankin]}
+  contesi:
+    - {testo: "Perché fu abbandonata: siccità, piene, conflitti, divisioni. L’idea di una rovina causata dal taglio dei boschi non ha trovato conferma negli scavi recenti.", fonti: [benson, rankin]}
+    - {testo: "Se fosse uno Stato, una capitale religiosa o un insieme di comunità.", fonti: [pauketat]}
+    - {testo: "Chi fossero le persone uccise. La sepoltura principale, letta come quella di un capo guerriero, contiene uomini e donne.", fonti: [emerson]}
+  miti:
+    - {mito: "Prima degli europei in Nord America non c’erano città.", realta: "Cahokia aveva migliaia di abitanti, più di molte città europee del tempo.", fonti: [pauketat, sito]}
+    - {mito: "I suoi abitanti svanirono.", realta: "Si spostarono, e altri popoli nativi tornarono a vivere nella zona nel Cinquecento.", fonti: [white, pauketat]}
+certezza: {livello: medio, motivazione: "Città e sepolture sono ben scavate. Governo, credenze e fine sono interpretazioni."}
+conseguenze:
+  breve:
+    - {testo: "La popolazione si disperde verso sud, ovest e lungo i fiumi.", fonti: [pauketat, benson]}
+  lungo:
+    - {testo: "Società con tumuli continuano nel Sudest fino all’arrivo degli europei, che portano epidemie e guerre.", fonti: [pauketat]}
+    - {testo: "Dal 1982 il sito è patrimonio mondiale dell’UNESCO.", fonti: [sito]}
+lettura:
+  testo:
+    - "Cahokia smentisce chi descrisse il Nord America come una terra selvaggia. Non per questo va resa perfetta: le giovani donne del Tumulo 72 furono uccise in un ordine che altri giudicavano sacro."
+    - "Si possono dire entrambe le cose. La violenza di alcuni nel 1100 non dà alcun diritto a chi, sette secoli dopo, usò un falso mistero per prendere la terra."
+  fonti: [emerson, thomas, osage, pauketat]
+collegati:
+  - {id: maya, nota: "Altre città americane svuotate, per cause in parte simili."}
+  - {id: popolamento-americhe, nota: "Un altro caso in cui i nativi furono cancellati dal racconto."}
+  - {id: little-bighorn, nota: "La conquista delle pianure, cinque secoli dopo."}
+fonti:
+  - {id: sito, tipo: primaria, citazione: "Cahokia Mounds: tumuli, palizzata, cerchi di pali e sepolture del Tumulo 72 (scavi di M. Fowler, 1967-1971)"}
+  - {id: osage, tipo: primaria, citazione: "Nazione Osage, dichiarazioni sull’acquisto e la tutela di Sugarloaf Mound, St. Louis, dal 2009", nota: "Voce diretta di una parte. Non è stato possibile rileggerla per questa scheda."}
+  - {id: thomas, tipo: primaria, citazione: "C. Thomas, Report on the Mound Explorations of the Bureau of Ethnology, 1894", nota: "Ente del governo degli Stati Uniti, che smentì una tesi comoda per i coloni."}
+  - {id: pauketat, tipo: secondaria, citazione: "T. R. Pauketat, Cahokia: Ancient America’s Great City on the Mississippi, 2009"}
+  - {id: emerson, tipo: secondaria, citazione: "T. E. Emerson et al., «Paradigms Lost: Reconfiguring Cahokia’s Mound 72 Beaded Burial», American Antiquity 81, 2016"}
+  - {id: benson, tipo: secondaria, citazione: "L. V. Benson, T. R. Pauketat, E. R. Cook, «Cahokia’s Boom and Bust in the Context of Climate Change», American Antiquity 74, 2009"}
+  - {id: rankin, tipo: secondaria, citazione: "C. G. Rankin, C. T. Barrier, T. J. Horsley, «Evaluating Narratives of Ecocide with the Stratigraphic Record at Cahokia Mounds», Geoarchaeology 36, 2021"}
+  - {id: white, tipo: secondaria, citazione: "A. J. White et al., «After Cahokia: Indigenous Repopulation and Depopulation of the Horseshoe Lake Watershed AD 1400–1900», American Antiquity 85, 2020"}
