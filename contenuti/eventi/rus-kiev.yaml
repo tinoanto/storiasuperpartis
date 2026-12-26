@@ -105,6 +105,7 @@ collegati:
   - {id: nicea, nota: "La fede definita dagli imperatori romani."}
   - {id: holodomor, nota: "Un’altra pagina del rapporto tra Mosca e l’Ucraina."}
   - {id: scisma-1054, nota: "La separazione tra Roma e Costantinopoli."}
+  - {id: kazan-siberia, nota: "L’espansione di Mosca."}
 fonti:
   - {id: cronaca, tipo: primaria, citazione: "Racconto degli anni passati (Cronaca di Nestore), circa 1110", nota: "Scritta da monaci di Kiev."}
   - {id: yahya, tipo: primaria, citazione: "Yahya di Antiochia, Storia, XI secolo", nota: "Cristiano arabo. Fonte indipendente da Kiev e da Costantinopoli."}

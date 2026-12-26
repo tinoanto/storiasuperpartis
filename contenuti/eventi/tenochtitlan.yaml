@@ -11,7 +11,7 @@ temi: [guerre, colonialismo, epidemie]
 inBreve: La capitale dei Mexica cade dopo un lungo assedio. A prenderla non sono solo gli spagnoli di Cortés, ma una coalizione in larga maggioranza indigena, mentre il vaiolo devasta la popolazione.
 antefatti:
   - {quando: "Dal 1428", testo: "I Mexica e due città alleate costruiscono un impero fondato sui tributi. Popoli come i Tlaxcaltechi resistono e restano circondati.", fonti: [townsend]}
-  - {quando: "1492-1518", testo: "Gli spagnoli occupano le isole dei Caraibi. In una generazione lavoro forzato, violenze e malattie distruggono gran parte dei taíno. Cuba diventa la base per nuove spedizioni.", fonti: [restall]}
+  - {quando: "1492-1518", testo: "Gli spagnoli occupano le isole dei Caraibi. In una generazione lavoro forzato, violenze e malattie distruggono gran parte dei taíno. Cuba diventa la base per nuove spedizioni.", fonti: [restall], evento: taino}
   - {quando: "Autunno 1519", testo: "Sulla via per la capitale, gli spagnoli e gli alleati tlaxcaltechi massacrano gli abitanti di Cholula.", fonti: [cortes, restall]}
 fatti:
   - {testo: "Nel novembre 1519 Cortés entrò in città, accolto da Moctezuma II, che fu poi tenuto prigioniero.", fonti: [cortes, diaz]}
@@ -90,6 +90,8 @@ collegati:
   - {id: maya, nota: "La crisi delle città maya, secoli prima degli spagnoli."}
   - {id: teotihuacan, nota: "Le rovine che gli aztechi ritenevano sacre."}
   - {id: inca, nota: "L’altro grande impero americano dell’epoca."}
+  - {id: taino, nota: "Le isole devastate da cui partì la conquista."}
+  - {id: conquista-inca, nota: "La conquista che ne ripeté il modello."}
 fonti:
   - {id: cortes, tipo: primaria, citazione: "H. Cortés, Cartas de relación, 1519-1526", nota: "Scritte al re per giustificare un’impresa non autorizzata."}
   - {id: diaz, tipo: primaria, citazione: "B. Díaz del Castillo, Historia verdadera de la conquista de la Nueva España, pubbl. 1632", nota: "Soldato di Cortés, scrive decenni dopo."}

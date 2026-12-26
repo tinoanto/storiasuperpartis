@@ -90,23 +90,23 @@
     - tamerlano
     - zheng-he
     - inca
-    - {quando: "1453", titolo: "La presa di Costantinopoli"}
-    - {quando: "1492", titolo: "La fine di Granada e l’espulsione degli ebrei"}
-    - {quando: "1492", titolo: "Colombo e la distruzione dei taino"}
-    - {quando: "1498", titolo: "Vasco da Gama e i cannoni nell’oceano Indiano"}
+    - costantinopoli-1453
+    - granada-1492
+    - taino
+    - vasco-da-gama
 - epoca: 1500 – 1800
   eventi:
     - tratta-atlantica
-    - {quando: "1501-1736", titolo: "La Persia safavide"}
+    - safavidi
     - riforma
     - tenochtitlan
-    - {quando: "1520-1566", titolo: "Solimano e l’impero ottomano"}
-    - {quando: "1526-1605", titolo: "L’India dei Moghul"}
-    - {quando: "1532-1572", titolo: "La conquista dell’impero inca"}
-    - {quando: "1545-1800", titolo: "Potosí, l’argento e il lavoro forzato"}
-    - {quando: "1552", titolo: "La conquista russa di Kazan e la Siberia"}
-    - {quando: "1562-1598", titolo: "Le guerre di religione in Francia"}
-    - {quando: "circa 1560-1650", titolo: "La caccia alle streghe"}
+    - solimano
+    - moghul
+    - conquista-inca
+    - potosi
+    - kazan-siberia
+    - guerre-religione-francia
+    - streghe
     - {quando: "1592-1598", titolo: "L’invasione giapponese della Corea"}
     - {quando: "1609-1614", titolo: "La cacciata dei moriscos"}
     - banda

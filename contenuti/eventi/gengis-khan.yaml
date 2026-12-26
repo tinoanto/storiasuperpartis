@@ -100,6 +100,7 @@ collegati:
   - {id: samurai, nota: "Il Paese che respinse i mongoli."}
   - {id: tamerlano, nota: "Chi volle imitarlo un secolo e mezzo dopo."}
   - {id: peste-nera, nota: "L’epidemia nell’Eurasia collegata dai mongoli."}
+  - {id: kazan-siberia, nota: "La conquista russa degli eredi dei mongoli."}
 fonti:
   - {id: segreta, tipo: primaria, citazione: "Storia segreta dei mongoli, XIII secolo", nota: "Voce mongola, scritta per la famiglia regnante."}
   - {id: juvayni, tipo: primaria, citazione: "Juvayni, Storia del conquistatore del mondo, circa 1260", nota: "Persiano al servizio dei mongoli."}

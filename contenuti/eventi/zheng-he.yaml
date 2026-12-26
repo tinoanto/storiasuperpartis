@@ -95,6 +95,7 @@ collegati:
   - {id: mansa-musa, nota: "Doni, prestigio e commercio in un altro angolo dello stesso mondo connesso."}
   - {id: tratta-atlantica, nota: "Un altro uso della superiorità navale."}
   - {id: guerra-oppio, nota: "Quattro secoli dopo la forza sul mare stava dall’altra parte."}
+  - {id: vasco-da-gama, nota: "I portoghesi arrivati con i cannoni settant’anni dopo."}
 fonti:
   - {id: galle, tipo: primaria, citazione: "Stele trilingue di Galle, 1409, Museo nazionale di Colombo"}
   - {id: changle, tipo: primaria, citazione: "Iscrizione di Changle, 1431"}

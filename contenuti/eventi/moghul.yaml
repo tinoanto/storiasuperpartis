@@ -1,0 +1,123 @@
+id: moghul
+titolo: L’India dei Moghul
+inizio: 1526
+fine: 1605
+dataTesto: 1526-1605
+periodoLocale: da Babur ad Akbar
+luoghi:
+  - {nome: Panipat, lat: 29.39, lon: 76.97}
+  - {nome: Agra, lat: 27.18, lon: 78.01}
+  - {nome: Fatehpur Sikri, lat: 27.09, lon: 77.66}
+  - {nome: Chittor, lat: 24.89, lon: 74.65}
+aree: [asia-meridionale]
+temi: [guerre, religioni, economia]
+inBreve: "Un principe centroasiatico senza regno conquista Delhi. Il nipote Akbar sottomette gran parte dell’India del nord, poi abolisce la tassa sui non musulmani e fa discutere tra loro sacerdoti di ogni religione. È lo stesso uomo che aveva fatto massacrare la popolazione di Chittor. L’India di oggi litiga su quale dei due ricordare."
+antefatti:
+  - {quando: "1192-1526", testo: "Sultani di origine turca e afghana governano Delhi. La popolazione resta in maggioranza indù.", fonti: [eaton], evento: mahmud-ghazna}
+  - {quando: "1398", testo: "Tamerlano devasta Delhi. Babur discende da lui per parte di padre e da Gengis Khan per parte di madre.", fonti: [baburnama], evento: tamerlano}
+fatti:
+  - {testo: "Nel 1526 Babur vinse a Panipat il sultano musulmano di Delhi, grazie ad artiglieria e cavalleria. Racconta lui stesso di aver fatto innalzare torri con le teste dei vinti.", fonti: [baburnama]}
+  - {testo: "Nel 1564 Akbar abolì la jizya, la tassa sui non musulmani. Sposò principesse rajput e nominò generali e ministri indù.", fonti: [abulfazl, richards]}
+  - {testo: "Nel febbraio 1568 prese Chittor. Le donne della fortezza si uccisero nel fuoco. Akbar ordinò poi una strage di circa 30.000 persone, in gran parte contadini rifugiati, secondo il suo stesso storico.", fonti: [abulfazl, fathnama]}
+  - {testo: "Dal 1575 fece dibattere musulmani, indù, giainisti, zoroastriani e gesuiti. Sostenne il principio della pace con tutti.", fonti: [abulfazl, badauni, monserrate]}
+  - {testo: "Un catasto misurò le terre. Lo Stato chiedeva circa un terzo del raccolto, in denaro.", fonti: [ain, habib]}
+potere:
+  rapporto: "Un esercito con cannoni e un fisco efficiente contro regni locali rivali. Sotto tutti, i contadini."
+  giustificazione: "Portare ordine e giustizia. A Chittor anche la guerra santa."
+  riscontro: "Il comunicato di vittoria celebra la distruzione degli infedeli. Pochi anni dopo Akbar cambiò linguaggio e politica, senza smettere di conquistare."
+  fonti: [fathnama, abulfazl, richards]
+bilancio:
+  vantaggio: "La dinastia, i nobili di ogni fede entrati al suo servizio, mercanti e artisti di corte."
+  danno: "Gli abitanti di Chittor, i regni sottomessi, i contadini tassati fino alla fuga."
+  prevale: "I Moghul, fino al Settecento."
+  fonti: [abulfazl, habib, richards]
+prospettive:
+  - parte: Babur e Akbar
+    ruolo: vincitore
+    sintesi: Presi un paese che non mi piaceva. Mio nipote imparò ad amarlo.
+    racconto: "Babur confessa nostalgia per i meloni e i fiumi di Kabul, e trova l’India senza fascino e piena d’oro. Akbar, che non sapeva leggere, si faceva leggere libri ogni sera e ordinò di tradurre il Mahabharata in persiano."
+    voce: diretta
+    motivi:
+      obiettivi: "Un regno per una famiglia senza patria, poi un impero stabile."
+      timori: "Fratelli, nobili afghani, religiosi ribelli."
+      convinzioni: "Il sovrano è padre di tutti i sudditi e ombra di Dio."
+    lente: "Abu’l Fazl, storico e amico di Akbar, lo esalta."
+    fonti: [baburnama, abulfazl]
+  - parte: Rajput
+    ruolo: terzo
+    sintesi: Alcuni si sposarono con lui, altri mangiarono erba sulle montagne.
+    racconto: "I Kachwaha di Amber si allearono e fecero carriera. Rana Pratap di Mewar rifiutò e combatté a Haldighati nel 1576. Contro di lui c’era un generale indù, Man Singh, e al suo fianco un comandante afghano musulmano."
+    voce: diretta
+    motivi:
+      obiettivi: "Onore, terre, autonomia."
+      timori: "Il disonore della resa, la strage del rifiuto."
+      convinzioni: "La morte vale più della vergogna."
+    lente: "I poemi rajput furono scritti in gran parte più tardi."
+    fonti: [rajput, abulfazl]
+  - parte: Religiosi musulmani ostili
+    ruolo: osservatore
+    sintesi: Il re ha lasciato la fede e ascolta chiunque.
+    racconto: "Badauni, costretto a tradurre testi indù che detestava, tenne una cronaca segreta. Accusa Akbar di farsi quasi adorare. Racconta senza rimorso di aver chiesto di partecipare alla guerra contro gli infedeli."
+    voce: diretta
+    interessi: "Difendere la legge islamica, e i posti perduti a corte."
+    fonti: [badauni]
+  - parte: Contadini
+    ruolo: vittima
+    sintesi: Chiunque regni, viene a misurare il mio campo.
+    racconto: "Il catasto rese la tassa più prevedibile e difficile da evitare. Chi non poteva pagare vendeva bestiame, a volte i figli. Poeti come Tulsidas, che scriveva nella lingua del popolo, nominano fame e miseria."
+    voce: altrui
+    motivi:
+      obiettivi: "Tenere una parte del raccolto."
+      timori: "Monsone scarso, esattore, usuraio."
+      convinzioni: "Il buon re è quello che protegge dalla fame."
+    fonti: [tulsidas, habib]
+  - parte: Politica indiana di oggi
+    ruolo: osservatore
+    sintesi: Invasori, o antenati di tutti?
+    racconto: "Per i nazionalisti indù i Moghul furono dominatori stranieri. Per altri sono parte dell’India. Nel 1992 una folla demolì la moschea detta di Babur ad Ayodhya, e negli scontri morirono circa 2.000 persone. Nel 2023 capitoli sui Moghul sono stati tolti da libri di scuola."
+    voce: altrui
+    interessi: "Voti e identità. Entrambe le versioni scelgono i fatti che servono."
+    fonti: [ayodhya, truschke]
+intreccio: "Una dinastia di pochi stranieri non poteva governare cento milioni di persone solo con la spada. Akbar lo capì dopo averla usata. I Rajput trovarono nell’impero un modo di restare potenti. Il conto passò a chi arava."
+vociMancanti: "Le donne morte nel fuoco di Chittor sono celebrate, mai ascoltate. Mancano i popoli delle foreste e i fuoricasta. Gulbadan, figlia di Babur, è una rara voce femminile di corte."
+valutazione:
+  consenso:
+    - {testo: "Akbar includeva non musulmani al governo più di ogni sovrano islamico dell’India prima di lui.", fonti: [richards, eaton]}
+  contesi:
+    - {testo: "Quanti morirono a Chittor. Il numero 30.000 viene dal cronista di Akbar.", fonti: [abulfazl, eaton]}
+    - {testo: "Se la distruzione di templi fu guidata dalla religione o dalla politica. Eaton ne documenta circa ottanta casi in oltre cinque secoli, spesso legati a guerre. I critici ritengono che siano molti di più.", fonti: [eaton]}
+    - {testo: "Se Babur fece abbattere un tempio ad Ayodhya. La Corte suprema nel 2019 ha assegnato il terreno agli indù. Ha detto che sotto c’era una struttura più antica, senza prova che fosse stata demolita per la moschea.", fonti: [ayodhya]}
+  miti:
+    - {mito: "Fu un unico regno del terrore islamico.", realta: "Le alleanze attraversavano le religioni in entrambi i campi.", fonti: [richards, eaton]}
+    - {mito: "Akbar fu un sovrano tollerante fin dall’inizio.", realta: "Il massacro di Chittor viene dopo l’abolizione della jizya.", fonti: [abulfazl, fathnama]}
+certezza: {livello: alto, motivazione: "Memorie, cronache e atti sono abbondanti e a volte ostili tra loro. Le cifre dei morti vengono dai vincitori."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1606 il figlio Jahangir fa morire Guru Arjan, guida dei sikh. La comunità comincia ad armarsi.", fonti: [richards]}
+  lungo:
+    - {testo: "L’India moghul diventa uno dei maggiori produttori di tessuti del mondo. Attira le compagnie europee.", fonti: [richards, habib]}
+    - {testo: "Nel 1679 Aurangzeb ripristina la jizya.", fonti: [richards]}
+lettura:
+  testo:
+    - "Non c’è bisogno di scegliere tra il macellaio di Chittor e l’uomo che faceva parlare insieme un gesuita e un bramino. Era uno solo, e la seconda cosa non restituì la vita a nessuno."
+    - "Un indù di oggi può ricordare quei morti e un musulmano di oggi non deve risponderne. I contadini che pagarono per tutte quelle corti avevano fedi diverse e lo stesso esattore."
+  fonti: [abulfazl, badauni, habib, eaton]
+collegati:
+  - {id: tamerlano, nota: "L’antenato di Babur."}
+  - {id: mahmud-ghazna, nota: "Le prime conquiste musulmane e la loro memoria."}
+  - {id: safavidi, nota: "L’impero vicino, che aiutò Babur e suo figlio."}
+  - {id: spartizione-india, nota: "La divisione tra indù e musulmani nel 1947."}
+fonti:
+  - {id: baburnama, tipo: primaria, citazione: "Babur, Baburnama, circa 1530", nota: "Autobiografia del conquistatore."}
+  - {id: abulfazl, tipo: primaria, citazione: "Abu’l Fazl, Akbarnama, circa 1596", nota: "Storia ufficiale, ammette la strage di Chittor."}
+  - {id: ain, tipo: primaria, citazione: "Abu’l Fazl, Ain-i Akbari, circa 1595", nota: "Dati amministrativi."}
+  - {id: fathnama, tipo: primaria, citazione: "Fathnama-i Chittor, comunicato di vittoria, marzo 1568"}
+  - {id: badauni, tipo: primaria, citazione: "Abd al-Qadir Badauni, Muntakhab al-tawarikh, circa 1595", nota: "Critico segreto di Akbar."}
+  - {id: monserrate, tipo: primaria, citazione: "Antoni de Montserrat, Commentario della missione alla corte di Akbar, 1580-1582", nota: "Gesuita."}
+  - {id: rajput, tipo: primaria, citazione: "Amrit Rai, Mancarit, 1585, e tradizioni poetiche di Mewar", nota: "Voci rajput, di campi opposti."}
+  - {id: tulsidas, tipo: primaria, citazione: "Tulsidas, Kavitavali, inizio XVII secolo"}
+  - {id: ayodhya, tipo: primaria, citazione: "Corte suprema dell’India, sentenza sul sito di Ayodhya, 9 novembre 2019"}
+  - {id: richards, tipo: secondaria, citazione: "J. F. Richards, The Mughal Empire, 1993"}
+  - {id: eaton, tipo: secondaria, citazione: "R. M. Eaton, India in the Persianate Age, 2019; «Temple Desecration and Indo-Muslim States», 2000"}
+  - {id: habib, tipo: secondaria, citazione: "I. Habib, The Agrarian System of Mughal India, 2ª ed. 1999", nota: "Storico indiano marxista."}
+  - {id: truschke, tipo: secondaria, citazione: "A. Truschke, Culture of Encounters: Sanskrit at the Mughal Court, 2016"}

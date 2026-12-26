@@ -1,0 +1,113 @@
+id: taino
+titolo: Colombo e la distruzione dei taino
+inizio: 1492
+fine: 1542
+dataTesto: 1492-1542
+periodoLocale: Caraibi, prima colonizzazione spagnola
+luoghi:
+  - {nome: Hispaniola (Haiti e Repubblica Dominicana), lat: 18.9, lon: -70.7}
+  - {nome: Guanahani (Bahamas), lat: 24.05, lon: -74.5}
+  - {nome: Cuba, lat: 21.5, lon: -78.5}
+  - {nome: Porto Rico, lat: 18.2, lon: -66.5}
+aree: [mesoamerica-caraibi]
+temi: [colonialismo, epidemie, diritti]
+inBreve: "Colombo cerca l’Asia e sbarca in isole abitate da agricoltori e navigatori. Nel suo diario annota che sono generosi e che con cinquanta uomini si potrebbe sottometterli. In meno di trent’anni, prima ancora della grande epidemia di vaiolo, su Hispaniola ne resta una piccola parte. Alcuni spagnoli lo denunciano subito come un crimine."
+antefatti:
+  - {quando: "da circa 500 a.C.", testo: "Popoli provenienti dal Sudamerica si insediano nelle isole. Da loro si forma la società taino, con villaggi, capi e campi di manioca.", fonti: [rouse, fernandes]}
+  - {quando: "XV secolo", testo: "Portoghesi e castigliani occupano le isole atlantiche. Alle Canarie i guanci sono vinti, resi schiavi e quasi annientati.", fonti: [livibacci]}
+  - {quando: "Gennaio 1492", testo: "Granada si arrende. I re finanziano Colombo e gli promettono una parte delle ricchezze trovate.", fonti: [diario], evento: granada-1492}
+fatti:
+  - {testo: "Il 12 ottobre 1492 Colombo sbarcò nelle Bahamas e prese con sé a forza alcuni abitanti.", fonti: [diario]}
+  - {testo: "Nel 1495 fece catturare circa 1.500 taino. Cinquecento furono spediti in Spagna come schiavi, e molti morirono in viaggio. Agli altri fu imposto un tributo in oro o cotone.", fonti: [cuneo, lascasas]}
+  - {testo: "Nel 1503 il governatore Ovando invitò a una festa i capi di Xaragua e li fece bruciare. La capa Anacaona fu impiccata.", fonti: [lascasas]}
+  - {testo: "Con l’encomienda i taino furono assegnati ai coloni per lavorare in miniera. Nel 1514 un censimento ne contò circa 26.000 su Hispaniola. Il vaiolo arrivò alla fine del 1518.", fonti: [repartimiento, livibacci]}
+potere:
+  rapporto: "Armi d’acciaio, cavalli, cani da guerra e una Corona alle spalle, contro villaggi senza eserciti permanenti."
+  giustificazione: "Portare la fede. Chi rifiutava di sottomettersi al papa e al re diventava schiavo per propria colpa."
+  riscontro: "Un documento con queste condizioni, il requerimiento, veniva letto in spagnolo a persone che non lo capivano. L’oro compare nel diario di Colombo molto più spesso della conversione."
+  fonti: [requerimiento, diario, lascasas]
+bilancio:
+  vantaggio: "Coloni, Corona, mercanti. Più tardi i proprietari delle piantagioni."
+  danno: "I taino e gli abitanti delle Bahamas, deportati e in gran parte morti. Poi gli africani portati a sostituirli."
+  prevale: "La Spagna. I discendenti dei taino vivono ancora nelle isole, spesso senza che si sapesse."
+  fonti: [livibacci, lascasas, schroeder]
+prospettive:
+  - parte: Colombo e la Corona
+    ruolo: responsabile
+    sintesi: Gente mite, che sarà buona a servire.
+    racconto: "Colombo sentiva di compiere una missione divina, e doveva ripagare chi lo aveva finanziato. Non trovando abbastanza oro, propose di vendere le persone. Isabella esitò, poi permise di schiavizzare chi veniva definito cannibale o ribelle."
+    voce: diretta
+    motivi:
+      obiettivi: "Oro, titoli, una rotta per l’Asia, anime da battezzare."
+      timori: "Tornare senza profitto."
+      convinzioni: "Le terre dei non cristiani si possono prendere."
+    fonti: [diario, cuneo]
+  - parte: Taino
+    ruolo: vittima
+    sintesi: Ci chiedono oro che non abbiamo, e campi che non possiamo più seminare.
+    racconto: "Prima accolsero, poi combatterono. Caonabo distrusse il primo forte dopo le violenze dei suoi occupanti. Hatuey portò l’allarme a Cuba e fu bruciato. Enriquillo resistette sulle montagne dal 1519 al 1533 e ottenne un accordo."
+    voce: altrui
+    motivi:
+      obiettivi: "Scambio, poi sopravvivenza e libertà."
+      timori: "La fame, le miniere, la separazione delle famiglie."
+      convinzioni: "Gli spiriti chiamati zemi e gli antenati guidano la comunità."
+    lente: "Il frate Ramón Pané raccolse i loro miti intorno al 1498. È quasi l’unica traccia delle loro parole."
+    fonti: [pane, lascasas]
+  - parte: Frati domenicani
+    ruolo: osservatore
+    sintesi: Questi non sono uomini? Con quale diritto li tenete così?
+    racconto: "Nel 1511 Antonio de Montesinos predicò così davanti ai coloni, che chiesero di cacciarlo. Las Casas, che possedeva lavoratori indigeni, vi rinunciò e denunciò tutto per cinquant’anni. All’inizio propose di usare schiavi africani. Se ne pentì per iscritto."
+    voce: diretta
+    interessi: "Salvare anime e corpi, dentro un impero che non mettevano del tutto in discussione."
+    fonti: [lascasas]
+  - parte: Comunità che oggi si dicono taino
+    ruolo: osservatore
+    sintesi: Siete nei libri come estinti, e noi siamo qui.
+    racconto: "Il confronto con il DNA di una donna vissuta circa mille anni fa mostra una continuità con gli abitanti di Porto Rico. Gruppi organizzati chiedono riconoscimento e la restituzione di resti umani."
+    voce: altrui
+    interessi: "Identità e diritti. La genetica prova un’ascendenza, non da sola un’appartenenza culturale."
+    fonti: [schroeder]
+intreccio: "Un viaggio finanziato a debito doveva rendere. Senza spezie e con poco oro, l’unica ricchezza erano le persone. Costrette nelle miniere, non seminavano e non avevano figli, e i coloni chiedevano altre braccia. Le malattie trovarono corpi già stremati."
+vociMancanti: "Nessun taino di quegli anni ha lasciato un proprio testo. Las Casas denuncia al loro posto. Le donne, violentate secondo gli stessi racconti dei colonizzatori, non parlano mai."
+valutazione:
+  consenso:
+    - {testo: "Lavoro forzato, violenza, fame e spostamenti distrussero gran parte della popolazione prima del vaiolo.", fonti: [livibacci, lascasas]}
+  contesi:
+    - {testo: "Quanti fossero nel 1492. Le proposte vanno da poche decine di migliaia, secondo uno studio genetico, a molti milioni. Livi Bacci pensa a 200-300.000 su Hispaniola.", fonti: [fernandes, livibacci, lascasas]}
+    - {testo: "Se si debba parlare di genocidio. Chi lo sostiene guarda alle stragi e alla distruzione voluta della società. Chi dissente osserva che i coloni volevano lavoratori vivi.", fonti: [livibacci, stone]}
+  miti:
+    - {mito: "Colombo scoprì l’America.", realta: "Era abitata da millenni, e i vichinghi vi erano già arrivati.", fonti: [rouse]}
+    - {mito: "Furono solo le malattie, e nessuno ne ebbe colpa.", realta: "Il crollo comincia prima del vaiolo. Le condizioni imposte resero le malattie più letali.", fonti: [livibacci]}
+    - {mito: "Allora nessuno lo trovava sbagliato.", realta: "Fu denunciato pubblicamente già nel 1511.", fonti: [lascasas]}
+certezza: {livello: medio, motivazione: "Il crollo e le violenze sono documentati dagli stessi spagnoli. La popolazione iniziale resta molto incerta."}
+conseguenze:
+  breve:
+    - {testo: "Cuba diventa la base per la conquista del Messico.", fonti: [livibacci]}
+    - {testo: "Le Leggi di Burgos del 1512 e le Leggi nuove del 1542 limitano gli abusi, e sono in gran parte aggirate.", fonti: [leggi]}
+  lungo:
+    - {testo: "Africani schiavizzati sono portati a milioni nelle Americhe.", fonti: [livibacci]}
+    - {testo: "Parole taino come amaca, uragano, canoa e tabacco sono in tutte le lingue europee.", fonti: [rouse]}
+lettura:
+  testo:
+    - "Colombo fu un navigatore capace e un governante violento, tanto che la stessa Corona lo fece arrestare nel 1500. Le due cose sono vere insieme, e la prima non paga la seconda."
+    - "Discutere se i taino fossero centomila o un milione è un compito serio degli storici. Non cambia la domanda di Montesinos, che era già completa: con quale diritto?"
+  fonti: [diario, lascasas, livibacci, fernandes]
+collegati:
+  - {id: granada-1492, nota: "La guerra finita la quale partì Colombo."}
+  - {id: tratta-atlantica, nota: "Gli africani deportati al posto degli indigeni."}
+  - {id: tenochtitlan, nota: "La conquista successiva, partita da Cuba."}
+  - {id: haiti, nota: "La stessa isola, tre secoli dopo."}
+  - {id: vichinghi, nota: "Gli europei arrivati in America cinque secoli prima."}
+fonti:
+  - {id: diario, tipo: primaria, citazione: "Cristoforo Colombo, Diario di bordo, 1492-1493, nel riassunto di Las Casas"}
+  - {id: cuneo, tipo: primaria, citazione: "Michele da Cuneo, lettera a Gerolamo Annari, 28 ottobre 1495", nota: "Partecipante. Racconta anche una propria violenza su una donna."}
+  - {id: pane, tipo: primaria, citazione: "Ramón Pané, Relación acerca de las antigüedades de los indios, circa 1498"}
+  - {id: lascasas, tipo: primaria, citazione: "Bartolomé de Las Casas, Historia de las Indias e Brevísima relación, 1552", nota: "Testimone e accusatore. Le cifre sono gonfiate, i fatti spesso confermati da altri."}
+  - {id: requerimiento, tipo: primaria, citazione: "Requerimiento, testo di Juan López de Palacios Rubios, 1513"}
+  - {id: repartimiento, tipo: primaria, citazione: "Repartimiento di Albuquerque, Hispaniola, 1514", nota: "Conteggio dei colonizzatori."}
+  - {id: leggi, tipo: primaria, citazione: "Leggi di Burgos, 1512, e Leggi nuove, 1542"}
+  - {id: livibacci, tipo: secondaria, citazione: "M. Livi Bacci, Conquista. La distruzione degli indios americani, 2005"}
+  - {id: fernandes, tipo: secondaria, citazione: "D. M. Fernandes et al., «A genetic history of the pre-contact Caribbean», Nature 590, 2021"}
+  - {id: schroeder, tipo: secondaria, citazione: "H. Schroeder et al., «Origins and genetic legacies of the Caribbean Taino», PNAS 115, 2018"}
+  - {id: rouse, tipo: secondaria, citazione: "I. Rouse, The Tainos: Rise and Decline of the People Who Greeted Columbus, 1992"}
+  - {id: stone, tipo: secondaria, citazione: "E. W. Stone, Captives of Conquest: Slavery in the Early Modern Spanish Caribbean, 2021"}

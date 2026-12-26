@@ -102,6 +102,8 @@ collegati:
   - {id: caral, nota: "Le prime città delle Ande."}
   - {id: tenochtitlan, nota: "Un altro impero abbattuto con l’aiuto dei popoli sottomessi."}
   - {id: assiri, nota: "Un’altra potenza che governò con le deportazioni."}
+  - {id: conquista-inca, nota: "La fine dell’impero."}
+  - {id: potosi, nota: "Il lavoro a turno trasformato in lavoro forzato."}
 fonti:
   - {id: cieza, tipo: primaria, citazione: "Pedro de Cieza de León, Crónica del Perú, 1553", nota: "Spagnolo, raccolse testimonianze andine."}
   - {id: betanzos, tipo: primaria, citazione: "Juan de Betanzos, Suma y narración de los Incas, 1551", nota: "Marito di una nobile inca, voce della famiglia di Atahualpa."}

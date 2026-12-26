@@ -1,0 +1,124 @@
+id: potosi
+titolo: Potosí, l’argento e il lavoro forzato
+inizio: 1545
+fine: 1812
+dataTesto: 1545-1812
+periodoLocale: Alto Perù coloniale
+luoghi:
+  - {nome: Potosí (Bolivia), lat: -19.58, lon: -65.75}
+  - {nome: Huancavelica (Perù), lat: -12.79, lon: -74.97}
+  - {nome: Siviglia, lat: 37.39, lon: -5.99}
+  - {nome: Manila, lat: 14.6, lon: 120.98}
+aree: [sud-america, europa]
+temi: [economia, colonialismo, diritti]
+inBreve: "A quattromila metri, sopra una montagna d’argento, cresce una delle città più grandi del mondo. L’argento paga guerre in Europa e seta in Cina. A scavarlo sono andini, obbligati a turno o pagati a giornata, e africani in schiavitù. La montagna, che i quechua chiamano ricca, ne inghiotte un numero che nessuno contò."
+antefatti:
+  - {quando: "XV secolo", testo: "Lo Stato inca chiede turni di lavoro, la mita, e in cambio nutre e aiuta le comunità.", fonti: [cole], evento: inca}
+  - {quando: "1532-1545", testo: "Gli spagnoli conquistano le Ande. Un andino, Diego Huallpa, trova l’argento e i padroni spagnoli se ne impadroniscono.", fonti: [capoche, bakewell], evento: conquista-inca}
+fatti:
+  - {testo: "Dal 1573 il viceré Toledo obbligò sedici province a mandare ogni anno circa 13.500 uomini, un settimo degli adulti. La paga non bastava per vivere.", fonti: [toledo, cole]}
+  - {testo: "L’argento si separava con il mercurio, estratto a Huancavelica. Polveri e vapori avvelenavano minatori, operai e quartieri.", fonti: [solorzano, robins]}
+  - {testo: "Intorno al 1610 la città contava circa 160.000 abitanti, secondo un censimento del tempo.", fonti: [lane]}
+  - {testo: "La mita fu abolita dalle Cortes di Cadice nel 1812, e del tutto con l’indipendenza della Bolivia nel 1825.", fonti: [cadice, barragan]}
+potere:
+  rapporto: "Uno Stato coloniale e i proprietari di miniere e mulini contro comunità ridotte dalle epidemie."
+  giustificazione: "Gli indigeni sono pigri e vanno abituati al lavoro. Senza argento cade la monarchia che difende la fede."
+  riscontro: "Molti andini lavoravano come salariati quando la paga era giusta. L’obbligo serviva a pagare meno."
+  fonti: [toledo, capoche, bakewell]
+bilancio:
+  vantaggio: "Corona spagnola, padroni delle miniere, banchieri di Genova e Anversa, mercanti fino alla Cina."
+  danno: "I lavoratori forzati e le loro comunità svuotate. Gli africani schiavizzati. La salute di tutta la zona."
+  prevale: "L’interesse dell’argento sopra ogni legge che lo limitava."
+  fonti: [cole, robins, lane]
+prospettive:
+  - parte: Corona e padroni delle miniere
+    ruolo: vincitore
+    sintesi: Tesoro del mondo, re dei monti, invidia dei re.
+    racconto: "È il motto dello stemma della città. Teologi e consiglieri del re ammisero più volte che la mita era ingiusta. Nessuno la tolse, perché la Spagna era sempre in debito. Alcuni padroni incassavano denaro al posto degli uomini."
+    voce: diretta
+    motivi:
+      obiettivi: "Argento, subito e a basso costo."
+      timori: "La bancarotta, che arrivò comunque più volte."
+      convinzioni: "Un male necessario per un bene maggiore."
+    fonti: [toledo, solorzano]
+  - parte: Mitayos e famiglie
+    ruolo: vittima
+    sintesi: Partono con la moglie e il lama, e il villaggio li piange come morti.
+    racconto: "Il gesuita Alfonso Messía descrisse la partenza dalla provincia di Chucuito, con settemila persone tra uomini, donne e bambini. Luis Capoche racconta di minatori che risalivano carichi per scale di cuoio, dal caldo del pozzo al gelo. Molti non tornavano, perché morti o perché fuggiti altrove."
+    voce: altrui
+    motivi:
+      obiettivi: "Finire il turno vivi, tenere la terra della comunità."
+      timori: "Frane, mal di miniera, debiti."
+      convinzioni: "Dentro il monte comanda un altro signore, a cui offrire coca."
+    lente: "Parlano attraverso proprietari, preti e tribunali. Alcuni capi protestarono con petizioni."
+    fonti: [messia, capoche, petizioni]
+  - parte: Lavoratori liberi e donne del mercato
+    ruolo: terzo
+    sintesi: Dal lunedì il monte è dei padroni. Il sabato notte è nostro.
+    racconto: "I kajchas entravano nei fine settimana e lavoravano il minerale per sé. I padroni li chiamavano ladri. Donne andine fondevano argento, vendevano coca, pane e birra, e alcune fecero fortuna."
+    voce: altrui
+    motivi:
+      obiettivi: "Guadagno proprio."
+      timori: "Guardie, prigione."
+      convinzioni: "Chi lavora la vena ha diritto a una parte."
+    fonti: [barragan, lane]
+  - parte: Africani schiavizzati
+    ruolo: vittima
+    sintesi: Tra il fuoco della zecca e il freddo dell’altopiano.
+    racconto: "Furono comprati per la zecca, le case e i mestieri. Un documento della zecca nomina uomini chiusi per anni nell’edificio. Alcuni divennero artigiani e comprarono la libertà."
+    voce: altrui
+    motivi:
+      obiettivi: "Libertà, famiglia."
+      timori: "Fumi, punizioni."
+      convinzioni: "Le confraternite religiose come luogo di aiuto."
+    fonti: [lane]
+  - parte: Religiosi critici
+    ruolo: osservatore
+    sintesi: Una bocca d’inferno che divora gente innocente.
+    racconto: "Lo scrisse già nel 1550 il domenicano Domingo de Santo Tomás. Alla fine degli anni 1650 il frate Francisco de la Cruz, inviato a indagare, ordinò di fermare i pagamenti in denaro imposti alle comunità. Fu trovato morto poco dopo, forse avvelenato."
+    voce: diretta
+    interessi: "Difendere gli indigeni. La stessa Chiesa viveva anche di quell’argento."
+    fonti: [santotomas, cole]
+intreccio: "La Cina chiedeva argento, l’Europa voleva merci cinesi, la Spagna doveva pagare eserciti. Tutto premeva sulla stessa montagna. Toledo prese un dovere andino e ne tolse la parte che il sovrano doveva restituire."
+vociMancanti: "Nessuno registrò i morti con metodo. Mancano le parole dirette dei mitayos, e quelle delle province da cui la gente spariva."
+valutazione:
+  consenso:
+    - {testo: "La mita fu un lavoro coatto sottopagato, che spopolò le province obbligate anche per la fuga.", fonti: [cole, bakewell]}
+    - {testo: "L’argento americano collegò le economie di quattro continenti.", fonti: [lane]}
+  contesi:
+    - {testo: "Quanti morirono. Non c’è un conteggio. Bakewell ritiene che i salariati fossero spesso più dei forzati e che le stragi di massa in miniera non siano provate. Robins insiste sull’avvelenamento, che uccideva lentamente e fuori dai registri.", fonti: [bakewell, robins, cole]}
+  miti:
+    - {mito: "A Potosí morirono otto milioni di persone.", realta: "La cifra, resa celebre da Eduardo Galeano, non si basa su un conteggio. Se ogni quota annuale fosse stata piena, dal 1573 al 1812 i turni sarebbero stati circa 3,2 milioni.", fonti: [galeano, toledo]}
+    - {mito: "La mita era una tradizione inca rimasta uguale.", realta: "Il nome era lo stesso. Mancavano cibo, feste e aiuto dovuti in cambio.", fonti: [cole]}
+certezza: {livello: medio, motivazione: "Lavoro forzato e produzione sono ben documentati. Il numero dei morti è sconosciuto."}
+conseguenze:
+  breve:
+    - {testo: "Le ricchezze finanziano le guerre degli Asburgo e contribuiscono all’aumento dei prezzi in Europa.", fonti: [lane]}
+  lungo:
+    - {testo: "La montagna è ancora scavata da cooperative povere, e rischia di crollare. L’UNESCO la dichiara in pericolo nel 2014.", fonti: [unesco]}
+    - {testo: "La Bolivia resta tra i paesi più poveri del Sudamerica.", fonti: [lane]}
+lettura:
+  testo:
+    - "Dire che gli otto milioni non sono provati non assolve nessuno. I registri che mancano mancano perché chi li teneva contava le barre, non gli uomini."
+    - "Il re, il banchiere, il mercante di seta potevano dire di non avere mai visto la miniera. È il motivo per cui conviene raccontarla dall’alto della scala di cuoio, con il carico sulle spalle."
+  fonti: [capoche, cole, bakewell, robins]
+collegati:
+  - {id: conquista-inca, nota: "La conquista che aprì le miniere."}
+  - {id: inca, nota: "L’origine del lavoro a turno."}
+  - {id: tratta-atlantica, nota: "Gli africani portati nelle Americhe."}
+  - {id: congo, nota: "Un altro territorio svuotato per una materia prima."}
+fonti:
+  - {id: santotomas, tipo: primaria, citazione: "Domingo de Santo Tomás, lettera al Consiglio delle Indie, 1 luglio 1550"}
+  - {id: toledo, tipo: primaria, citazione: "Ordinanze del viceré Francisco de Toledo sulle miniere, 1572-1575"}
+  - {id: capoche, tipo: primaria, citazione: "Luis Capoche, Relación general de la Villa Imperial de Potosí, 1585", nota: "Proprietario di mulini, descrive anche gli abusi."}
+  - {id: messia, tipo: primaria, citazione: "Alfonso Messía Venegas, memoriale al viceré Luis de Velasco, inizio XVII secolo"}
+  - {id: petizioni, tipo: primaria, citazione: "Petizioni di capi andini contro la mita, XVII secolo, Archivo General de Indias"}
+  - {id: solorzano, tipo: primaria, citazione: "Juan de Solórzano Pereira, Política indiana, 1647", nota: "Giurista, governatore di Huancavelica."}
+  - {id: cadice, tipo: primaria, citazione: "Cortes di Cadice, decreto di abolizione della mita, 9 novembre 1812"}
+  - {id: unesco, tipo: primaria, citazione: "UNESCO, iscrizione di Potosí nel Patrimonio mondiale in pericolo, 2014"}
+  - {id: bakewell, tipo: secondaria, citazione: "P. Bakewell, Miners of the Red Mountain, 1984"}
+  - {id: cole, tipo: secondaria, citazione: "J. A. Cole, The Potosí Mita, 1573-1700, 1985"}
+  - {id: robins, tipo: secondaria, citazione: "N. A. Robins, Mercury, Mining, and Empire, 2011"}
+  - {id: barragan, tipo: secondaria, citazione: "R. Barragán, «Working Silver for the World», Hispanic American Historical Review 97, 2017", nota: "Storica boliviana."}
+  - {id: lane, tipo: secondaria, citazione: "K. Lane, Potosí: The Silver City That Changed the World, 2019"}
+  - {id: galeano, tipo: secondaria, citazione: "E. Galeano, Le vene aperte dell’America Latina, 1971", nota: "Saggio politico. Citato qui per la cifra contestata."}

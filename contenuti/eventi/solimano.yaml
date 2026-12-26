@@ -1,0 +1,127 @@
+id: solimano
+titolo: Solimano e l’impero ottomano
+inizio: 1520
+fine: 1566
+dataTesto: 1520-1566
+periodoLocale: impero ottomano, età classica
+luoghi:
+  - {nome: Istanbul, lat: 41.01, lon: 28.97}
+  - {nome: Mohács, lat: 45.99, lon: 18.68}
+  - {nome: Vienna, lat: 48.21, lon: 16.37}
+  - {nome: Rodi, lat: 36.44, lon: 28.22}
+  - {nome: Baghdad, lat: 33.3, lon: 44.4}
+  - {nome: Lipari, lat: 38.47, lon: 14.95}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [guerre, diritti, religioni]
+inBreve: "Per gli europei è il Magnifico, per i suoi sudditi diventerà il Legislatore. Sotto di lui l’impero va dall’Ungheria allo Yemen e vi convivono più fedi che in qualunque regno cristiano. Le conquiste portano anche stragi, schiavi e bambini tolti alle famiglie. Lui stesso fa strangolare due figli."
+antefatti:
+  - {quando: "1453-1517", testo: "Gli Ottomani prendono Costantinopoli, poi Siria ed Egitto con i luoghi santi dell’islam.", fonti: [inalcik], evento: costantinopoli-1453}
+  - {quando: "1501-1519", testo: "A est nasce la Persia safavide. A ovest Carlo d’Asburgo eredita Spagna, Austria e l’impero.", fonti: [inalcik, imber], evento: safavidi}
+fatti:
+  - {testo: "Prese Belgrado nel 1521 e Rodi nel 1522. Nel 1526 distrusse a Mohács l’esercito ungherese. Circa 2.000 prigionieri furono decapitati.", fonti: [diario, brodarics]}
+  - {testo: "Nel 1529 assediò Vienna senza prenderla. Le campagne austriache furono devastate e migliaia di abitanti portati via. Nel 1534 occupò Baghdad.", fonti: [stern, diario]}
+  - {testo: "I suoi giuristi, tra cui Ebussuud, ordinarono leggi fiscali e penali e le accordarono con il diritto islamico.", fonti: [ebussuud, imber]}
+  - {testo: "Famiglie cristiane dei Balcani dovevano consegnare alcuni figli, convertiti e addestrati per l’esercito e il governo.", fonti: [devshirme, inalcik]}
+  - {testo: "Nel 1553 fece strangolare il figlio Mustafa. Nel 1561 ottenne dalla Persia l’uccisione di un altro, Bayezid.", fonti: [busbecq, peirce]}
+potere:
+  rapporto: "Il più forte esercito della regione, con cannoni e fanteria permanente, contro regni divisi."
+  giustificazione: "Guerra santa e sovranità universale: un solo Dio in cielo, un solo sovrano in terra."
+  riscontro: "Il sultano musulmano combatté a lungo altri musulmani e si alleò con il re cattolico di Francia. Anche Carlo V parlava di fede, mentre le sue truppe saccheggiavano Roma."
+  fonti: [lettera, imber, inalcik]
+bilancio:
+  vantaggio: "La dinastia, i soldati con rendite, Istanbul. Per certi aspetti gli ebrei e i cristiani sfuggiti a persecuzioni altrove. I protestanti tedeschi, a cui Carlo V dovette concedere tregue."
+  danno: "Gli ungheresi, i villaggi razziati, le persone vendute come schiave, le famiglie private dei figli, i sudditi sciiti perseguitati."
+  prevale: "Gli Ottomani in Ungheria per un secolo e mezzo, senza superare Vienna."
+  fonti: [brodarics, inalcik, imber]
+prospettive:
+  - parte: Solimano e la corte ottomana
+    ruolo: vincitore
+    sintesi: Io, sultano dei sultani, distributore di corone.
+    racconto: "Così apre la lettera al re di Francia Francesco I, prigioniero che gli chiedeva aiuto. Il diario di campagna annota i prigionieri uccisi e la pioggia con lo stesso tono. Come poeta scrisse che nessuna potenza vale un respiro in salute."
+    voce: diretta
+    motivi:
+      obiettivi: "Dominio, giustizia nell’impero, bottino per l’esercito."
+      timori: "I giannizzeri, i figli, l’eresia persiana."
+      convinzioni: "Il sovrano protegge i sudditi, e i sudditi mantengono il sovrano."
+    fonti: [lettera, diario, imber]
+  - parte: Ungheresi
+    ruolo: sconfitto
+    sintesi: In un’ora e mezza perdemmo il re, i vescovi e il regno.
+    racconto: "Il cancelliere Brodarics era presente a Mohács. Descrive un esercito partito senza aspettare rinforzi. I nobili avevano appena schiacciato una rivolta contadina e legato i contadini alla terra. Poi il paese fu diviso in tre."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere il regno."
+      timori: "I turchi, ma anche gli Asburgo e i propri contadini."
+      convinzioni: "Siamo il bastione della cristianità, lasciato solo."
+    fonti: [brodarics]
+  - parte: Sudditi cristiani ed ebrei
+    ruolo: terzo
+    sintesi: Paghiamo di più, e possiamo restare ciò che siamo.
+    racconto: "Pagavano una tassa speciale e avevano meno diritti dei musulmani. Avevano però tribunali e culto propri. Canti balcanici maledicono il giorno in cui fu preso il figlio. Alcuni di quei figli diventarono gran visir."
+    voce: altrui
+    motivi:
+      obiettivi: "Conservare fede, terra e figli."
+      timori: "La raccolta dei ragazzi, i funzionari corrotti."
+      convinzioni: "Il sultano è lontano, ma gli si può scrivere una petizione."
+    fonti: [devshirme, inalcik]
+  - parte: Persone ridotte in schiavitù
+    ruolo: vittima
+    sintesi: Ci contarono sul molo come bestiame.
+    racconto: "Nel 1544 la flotta di Barbarossa prese quasi tutti gli abitanti di Lipari, forse 9.000. Altri venivano dalle razzie dei tatari di Crimea. Anche nel mondo cristiano c’erano schiavi musulmani, alle galere di Spagna, Malta e Toscana."
+    voce: altrui
+    motivi:
+      obiettivi: "Il riscatto, la fuga, a volte la conversione per vivere meglio."
+      timori: "Il remo e la vendita separata dei parenti."
+      convinzioni: "Che qualcuno a casa pagherà."
+    fonti: [maurand, imber]
+  - parte: Hürrem, già schiava
+    ruolo: terzo
+    sintesi: Da ragazza rapita a moglie del sultano.
+    racconto: "Catturata probabilmente nell’attuale Ucraina, fu liberata e sposata, contro ogni usanza. Fondò scuole e mense. I nemici la chiamarono strega e la incolparono della morte di Mustafa."
+    voce: diretta
+    motivi:
+      obiettivi: "Proteggere i propri figli."
+      timori: "Se regna il figlio di un’altra, i miei saranno uccisi."
+      convinzioni: "La carità rende legittimo il potere."
+    fonti: [hurrem, peirce]
+intreccio: "Lo Stato viveva di conquiste, che davano terre ai soldati e prestigio al sultano. Gli Asburgo erano altrettanto convinti di dover guidare il mondo. La regola di successione metteva i fratelli l’uno contro l’altro, e il sovrano dei giusti tribunali uccideva i figli per paura."
+vociMancanti: "I ragazzi della raccolta quasi non hanno raccontato la propria infanzia. Degli sciiti d’Anatolia uccisi restano soprattutto gli ordini di chi li perseguitava."
+valutazione:
+  consenso:
+    - {testo: "L’impero garantiva alle minoranze religiose più spazio di molti Stati europei, dentro una gerarchia che le teneva in basso.", fonti: [inalcik, imber]}
+  contesi:
+    - {testo: "Quanto le leggi migliorarono la vita dei contadini.", fonti: [inalcik, imber]}
+    - {testo: "Quanti ragazzi furono presi con la raccolta in circa tre secoli. Una stima corrente è di 200.000.", fonti: [inalcik]}
+    - {testo: "Chi volle la morte di Mustafa.", fonti: [peirce, busbecq]}
+  miti:
+    - {mito: "Dopo Solimano cominciò un lungo declino, causato dalle donne dell’harem.", realta: "L’impero si trasformò e durò altri 350 anni. L’accusa alle donne viene da rivali del tempo.", fonti: [peirce, imber]}
+    - {mito: "Fu una guerra tra cristianesimo e islam.", realta: "Francia e protestanti ne approfittarono, e la Persia musulmana cercò l’alleanza degli Asburgo.", fonti: [lettera, imber]}
+certezza: {livello: alto, motivazione: "Archivi ottomani, diari e relazioni europee si controllano a vicenda. Molte cifre di prigionieri restano approssimative."}
+conseguenze:
+  breve:
+    - {testo: "Muore nel 1566 durante l’assedio di Szigetvár, in Ungheria.", fonti: [imber]}
+  lungo:
+    - {testo: "Il Mediterraneo e i Balcani restano per secoli abitati da comunità mescolate, divise poi con violenza dagli Stati nazionali.", fonti: [inalcik]}
+lettura:
+  testo:
+    - "La sua giustizia era ammirata anche dai nemici, e la sua guerra riempiva i mercati di schiavi. L’ambasciatore Busbecq vide entrambe le cose e le scrisse entrambe."
+    - "La storia di un figlio di contadini che diventa gran visir sembra una fiaba solo se si dimentica la madre che lo vide partire. Un sistema può offrire carriere straordinarie e restare fondato su un rapimento."
+  fonti: [busbecq, diario, devshirme, inalcik]
+collegati:
+  - {id: costantinopoli-1453, nota: "La conquista della capitale."}
+  - {id: safavidi, nota: "Il rivale a est."}
+  - {id: riforma, nota: "I protestanti, favoriti dalla pressione ottomana su Carlo V."}
+  - {id: granada-1492, nota: "Gli ebrei espulsi dalla Spagna e accolti nell’impero."}
+fonti:
+  - {id: diario, tipo: primaria, citazione: "Diario di campagna di Solimano, 1521-1535, in Feridun Bey", nota: "Voce ottomana ufficiale."}
+  - {id: lettera, tipo: primaria, citazione: "Solimano, lettera a Francesco I, febbraio 1526"}
+  - {id: ebussuud, tipo: primaria, citazione: "Ebussuud Efendi, raccolta di fatwa, XVI secolo"}
+  - {id: hurrem, tipo: primaria, citazione: "Hürrem Sultan, lettere a Solimano, e atto di fondazione della mensa di Gerusalemme, 1552"}
+  - {id: devshirme, tipo: primaria, citazione: "Registri e ordini ottomani sulla raccolta dei ragazzi, XVI-XVII secolo"}
+  - {id: brodarics, tipo: primaria, citazione: "István Brodarics, De conflictu Hungarorum cum Turcis, 1527", nota: "Testimone ungherese."}
+  - {id: stern, tipo: primaria, citazione: "Peter Stern von Labach, relazione sull’assedio di Vienna, 1529", nota: "Voce austriaca."}
+  - {id: busbecq, tipo: primaria, citazione: "Ogier Ghislain de Busbecq, Lettere turche, 1555-1562", nota: "Ambasciatore asburgico, critico e ammirato."}
+  - {id: maurand, tipo: primaria, citazione: "Jérôme Maurand, Itinerario d’Antibo a Costantinopoli, 1544", nota: "Prete francese a bordo della flotta. Vide i prigionieri di Lipari."}
+  - {id: inalcik, tipo: secondaria, citazione: "H. İnalcık, The Ottoman Empire: The Classical Age 1300-1600, 1973"}
+  - {id: imber, tipo: secondaria, citazione: "C. Imber, The Ottoman Empire, 1300-1650, 3ª ed. 2019"}
+  - {id: peirce, tipo: secondaria, citazione: "L. Peirce, The Imperial Harem, 1993; Empress of the East, 2017"}

@@ -1,0 +1,115 @@
+id: conquista-inca
+titolo: La conquista dell’impero inca
+inizio: 1532
+fine: 1572
+dataTesto: 1532-1572
+periodoLocale: fine del Tawantinsuyu; vicereame del Perù
+luoghi:
+  - {nome: Cajamarca, lat: -7.16, lon: -78.51}
+  - {nome: Cusco, lat: -13.52, lon: -71.98}
+  - {nome: Vilcabamba, lat: -12.9, lon: -73.2}
+  - {nome: "Jauja, terra dei huanca", lat: -11.78, lon: -75.5}
+aree: [sud-america]
+temi: [guerre, colonialismo, epidemie]
+inBreve: "Centosessantotto spagnoli catturano un imperatore con un agguato, incassano il riscatto e lo uccidono. La guerra dura altri quarant’anni. A combatterla sono soprattutto andini, da entrambe le parti. Chi si allea con gli spagnoli per liberarsi degli inca scopre di avere cambiato padrone."
+antefatti:
+  - {quando: "1438-1525", testo: "Gli inca uniscono le Ande con alleanze, guerre e deportazioni. Molti popoli attendono un’occasione.", fonti: [covey], evento: inca}
+  - {quando: "circa 1525-1532", testo: "Muore Huayna Capac, forse per un’epidemia. I figli Huáscar e Atahualpa si combattono. Vince Atahualpa, che fa sterminare la famiglia del fratello.", fonti: [betanzos, covey]}
+  - {quando: "1521", testo: "La caduta di Tenochtitlan mostra agli spagnoli un modello: prendere il sovrano e trovare alleati.", fonti: [restall], evento: tenochtitlan}
+fatti:
+  - {testo: "Il 16 novembre 1532, nella piazza di Cajamarca, gli spagnoli attaccarono il seguito quasi disarmato di Atahualpa. Ne uccisero migliaia in poche ore.", fonti: [xerez, titucusi]}
+  - {testo: "Atahualpa fece consegnare oltre sei tonnellate d’oro e undici d’argento. Fu ucciso lo stesso, nel luglio 1533.", fonti: [xerez, covey]}
+  - {testo: "Nel 1536 Manco Inca, messo sul trono dagli spagnoli e poi umiliato, assediò Cusco. Migliaia di alleati andini aiutarono gli spagnoli a resistere.", fonti: [titucusi, pizarro]}
+  - {testo: "Manco fondò un regno libero a Vilcabamba. Nel 1572 il viceré Toledo lo invase e fece decapitare Túpac Amaru nella piazza di Cusco.", fonti: [covey, guaman]}
+  - {testo: "Secondo lo storico N. D. Cook gli abitanti del Perù passarono da circa 9 milioni nel 1520 a circa 600.000 nel 1620. È una stima.", fonti: [cook]}
+potere:
+  rapporto: "Pochi spagnoli con cavalli e acciaio, sostenuti da decine di migliaia di alleati, contro un impero appena uscito da una guerra civile."
+  giustificazione: "Atahualpa aveva gettato a terra il libro sacro. Gli inca erano tiranni e usurpatori."
+  riscontro: "L’agguato era preparato prima dell’incontro. Lo stesso Carlo V criticò l’uccisione di un sovrano."
+  fonti: [xerez, betanzos, covey]
+bilancio:
+  vantaggio: "Conquistadores e Corona. Alcuni nobili inca e capi alleati, per qualche decennio."
+  danno: "Quasi tutti i popoli andini, compresi gli alleati. Le donne prese come bottino, anche tra la nobiltà."
+  prevale: "La Spagna, per quasi tre secoli. Il quechua ha ancora milioni di parlanti."
+  fonti: [cook, guaman, covey]
+prospettive:
+  - parte: Pizarro e i suoi uomini
+    ruolo: vincitore
+    sintesi: Avevamo paura, e per paura e per oro non ci fermammo.
+    racconto: "Un testimone ricorda che molti si erano orinati addosso prima dell’attacco. Il segretario Xerez presenta la strage come vittoria di Dio. Un altro, Mansio Serra, nel testamento del 1589 chiese perdono per aver distrutto un popolo ben governato."
+    voce: diretta
+    motivi:
+      obiettivi: "Ricchezza e rango, per uomini spesso poveri."
+      timori: "Essere circondati e uccisi."
+      convinzioni: "Il re e il papa ci autorizzano."
+    fonti: [xerez, pizarro, serra]
+  - parte: Gli inca di Vilcabamba
+    ruolo: sconfitto
+    sintesi: Li accogliemmo come figli del creatore. Erano figli del demonio.
+    racconto: "Titu Cusi, figlio di Manco, dettò nel 1570 la propria versione per il re di Spagna. Racconta che Atahualpa gettò il libro degli spagnoli dopo che quelli avevano versato a terra la bevanda offerta. Racconta che suo padre fu incatenato per estorcere oro, e che Cura Ocllo, moglie del padre, fu uccisa a frecciate."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere il regno, o almeno un accordo onorevole."
+      timori: "Tradimenti continui."
+      convinzioni: "La terra è nostra per nascita."
+    lente: "Scrive per ottenere concessioni, e difende il proprio ramo della famiglia."
+    fonti: [titucusi]
+  - parte: Huanca, cañari, chachapoya
+    ruolo: terzo
+    sintesi: Abbiamo dato uomini e grano. Dov’è la ricompensa?
+    racconto: "I capi huanca presentarono ai tribunali spagnoli l’elenco, conservato sui quipu, di tutto ciò che avevano fornito: soldati, lama, mais, sandali. Ottennero uno stemma e qualche privilegio. In pochi decenni morì la maggior parte della loro gente."
+    voce: diretta
+    motivi:
+      obiettivi: "Liberarsi degli inca, riavere terre e autonomia."
+      timori: "La vendetta di Atahualpa."
+      convinzioni: "Un’alleanza è un patto tra pari."
+    fonti: [huanca, covey]
+  - parte: Comunità andine sotto i coloni
+    ruolo: vittima
+    sintesi: Il mondo è alla rovescia, e non c’è rimedio.
+    racconto: "Guaman Poma riempì quasi 1.200 pagine e 400 disegni per spiegare al re di Spagna frustate, stupri di preti, furti di terre. La lettera arrivò in Europa. Fu ritrovata a Copenaghen nel 1908."
+    voce: diretta
+    motivi:
+      obiettivi: "Un buon governo, terre restituite, spagnoli lontani dai villaggi."
+      timori: "L’estinzione del proprio popolo."
+      convinzioni: "Il re, se sapesse, provvederebbe."
+    fonti: [guaman]
+intreccio: "La guerra tra fratelli aveva riempito il paese di vinti in cerca di rivincita. Ogni gruppo pensò di usare gli stranieri contro il proprio nemico. Quando capirono chi usava chi, le malattie avevano già svuotato i villaggi."
+vociMancanti: "Gli africani, schiavi e liberi, che combatterono con Pizarro. Le donne inca date ai conquistadores, come Quispe Sisa, madre di figli di Pizarro e poi sposata a un altro."
+valutazione:
+  consenso:
+    - {testo: "Senza guerra civile e alleati indigeni la conquista non sarebbe riuscita.", fonti: [covey, restall]}
+  contesi:
+    - {testo: "Quanti abitanti c’erano e quanti morirono di malattia, di guerra o di lavoro.", fonti: [cook, covey]}
+    - {testo: "Se il vaiolo fosse arrivato prima degli spagnoli. L’epidemia intorno al 1525 non è identificata con certezza.", fonti: [cook, covey]}
+  miti:
+    - {mito: "Gli andini credettero che gli spagnoli fossero dèi.", realta: "Il termine viracocha compare in racconti posteriori. Atahualpa li fece spiare e pensava di catturarli.", fonti: [restall, betanzos]}
+    - {mito: "Tutto finì a Cajamarca.", realta: "La resistenza durò fino al 1572, e tornò nel 1780 con un altro Túpac Amaru.", fonti: [titucusi, covey]}
+certezza: {livello: alto, motivazione: "Esistono testimoni spagnoli, inca e di altri popoli andini. Le cifre della popolazione sono ricostruzioni."}
+conseguenze:
+  breve:
+    - {testo: "I conquistadores si combattono tra loro. Pizarro è assassinato nel 1541.", fonti: [pizarro]}
+    - {testo: "Toledo concentra gli andini in nuovi villaggi e organizza il lavoro forzato per le miniere.", fonti: [cook, covey]}
+  lungo:
+    - {testo: "Il mito del ritorno dell’Inca accompagna rivolte e identità andine fino a oggi.", fonti: [covey]}
+lettura:
+  testo:
+    - "Gli inca avevano conquistato, deportato e ucciso. I popoli che si ribellarono avevano le loro ragioni. Nulla di questo dava a Pizarro il diritto di essere lì, e nessuno di loro lo aveva chiamato a comandare."
+    - "Il contabile huanca che elenca i sandali forniti e Guaman Poma che disegna le frustate credevano ancora che un sovrano lontano avrebbe fatto giustizia. Le loro carte sono arrivate a noi. Leggerle è il poco che resta da fare."
+  fonti: [titucusi, huanca, guaman, covey]
+collegati:
+  - {id: inca, nota: "L’impero prima della conquista."}
+  - {id: tenochtitlan, nota: "La conquista che fece da modello."}
+  - {id: potosi, nota: "L’argento e il lavoro forzato che seguirono."}
+  - {id: vaiolo, nota: "La malattia che devastò le Americhe."}
+fonti:
+  - {id: xerez, tipo: primaria, citazione: "Francisco de Xerez, Verdadera relación de la conquista del Perú, 1534", nota: "Segretario di Pizarro."}
+  - {id: pizarro, tipo: primaria, citazione: "Pedro Pizarro, Relación del descubrimiento y conquista, 1571", nota: "Partecipante, cugino del capo."}
+  - {id: serra, tipo: primaria, citazione: "Mansio Serra de Leguizamón, testamento, 1589"}
+  - {id: titucusi, tipo: primaria, citazione: "Titu Cusi Yupanqui, Relazione della conquista del Perù, 1570", nota: "Sovrano inca di Vilcabamba."}
+  - {id: betanzos, tipo: primaria, citazione: "Juan de Betanzos, Suma y narración de los Incas, 1551"}
+  - {id: huanca, tipo: primaria, citazione: "Memorie dei capi huanca di Jauja all’Audiencia di Lima, 1558-1561, edite da W. Espinoza Soriano"}
+  - {id: guaman, tipo: primaria, citazione: "Felipe Guaman Poma de Ayala, Nueva corónica y buen gobierno, circa 1615"}
+  - {id: cook, tipo: secondaria, citazione: "N. D. Cook, Demographic Collapse: Indian Peru, 1520-1620, 1981"}
+  - {id: covey, tipo: secondaria, citazione: "R. A. Covey, Inca Apocalypse, 2020"}
+  - {id: restall, tipo: secondaria, citazione: "M. Restall, Seven Myths of the Spanish Conquest, 2003"}

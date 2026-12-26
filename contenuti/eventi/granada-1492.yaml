@@ -1,0 +1,114 @@
+id: granada-1492
+titolo: La fine di Granada e l’espulsione degli ebrei
+inizio: 1482
+fine: 1502
+dataTesto: 1482-1502
+periodoLocale: Spagna dei Re cattolici; fine di al-Andalus
+luoghi:
+  - {nome: Granada, lat: 37.18, lon: -3.6}
+  - {nome: Málaga, lat: 36.72, lon: -4.42}
+  - {nome: Siviglia, lat: 37.39, lon: -5.99}
+  - {nome: Salonicco, lat: 40.64, lon: 22.94}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, religioni, diritti]
+inBreve: "Nel gennaio 1492 si arrende l’ultimo regno musulmano di Spagna, con la promessa scritta che la fede degli abitanti sarà rispettata. Tre mesi dopo gli ebrei devono convertirsi o partire. Dieci anni dopo tocca ai musulmani di Castiglia. Una promessa firmata da due re dura meno di un decennio."
+antefatti:
+  - {quando: "711-1250", testo: "Eserciti musulmani conquistano la penisola. Nei secoli seguenti i regni cristiani la riconquistano a tappe. Le tre comunità convivono, scambiano e a volte si massacrano.", fonti: [harvey], evento: conquiste-arabe}
+  - {quando: "1391", testo: "Folle cristiane assalgono i quartieri ebraici di molte città. Migliaia di ebrei muoiono, decine di migliaia si convertono.", fonti: [baer]}
+  - {quando: "1478-1481", testo: "Nasce l’Inquisizione spagnola per giudicare i convertiti sospettati di essere rimasti ebrei. Iniziano i roghi a Siviglia.", fonti: [kamen]}
+fatti:
+  - {testo: "La guerra contro Granada durò dieci anni. Alla presa di Málaga, nel 1487, quasi tutti gli abitanti furono resi schiavi.", fonti: [pulgar, harvey]}
+  - {testo: "Le capitolazioni del novembre 1491 garantivano ai musulmani moschee, giudici, beni e il divieto di conversioni forzate.", fonti: [capitolazioni]}
+  - {testo: "Il decreto del 31 marzo 1492 ordinò agli ebrei di uscire entro luglio, senza oro né argento. Le stime su quanti partirono vanno da circa 40.000 a 200.000.", fonti: [decreto, kamen, baer]}
+  - {testo: "Dal 1499 il cardinale Cisneros impose battesimi e fece bruciare libri arabi. Alla rivolta seguì l’obbligo di conversione o esilio, esteso alla Castiglia nel 1502.", fonti: [nubdha, harvey]}
+potere:
+  rapporto: "Due corone unite, con artiglieria e tribunali, contro un piccolo regno diviso e una minoranza senza armi."
+  giustificazione: "Recuperare terre cristiane. Impedire agli ebrei di influenzare i convertiti."
+  riscontro: "I musulmani di Granada vi abitavano da quasi otto secoli. Il decreto contro gli ebrei colpì persone a cui non era imputato alcun reato."
+  fonti: [decreto, capitolazioni, harvey]
+bilancio:
+  vantaggio: "La Corona, la nobiltà che ebbe terre, chi comprò case e vigne per un asino o un pezzo di stoffa."
+  danno: "Gli abitanti di Málaga, gli ebrei espulsi, i musulmani convertiti a forza, i conversi processati."
+  prevale: "La monarchia cattolica."
+  fonti: [bernaldez, pulgar, nubdha]
+prospettive:
+  - parte: Isabella e Ferdinando
+    ruolo: vincitore
+    sintesi: Un regno, una fede.
+    racconto: "Presentarono la guerra come restituzione e crociata. Avevano a lungo protetto gli ebrei, che pagavano tasse alla Corona. Nel decreto dicono che l’inquisizione non era bastata a separare i convertiti dai loro parenti."
+    voce: diretta
+    motivi:
+      obiettivi: "Unire i regni, consolidare il trono, avere il favore del papa."
+      timori: "Alleanze di Granada con gli Ottomani, e false conversioni."
+      convinzioni: "L’unità religiosa è un dovere del sovrano."
+    fonti: [decreto, pulgar]
+  - parte: Ebrei di Spagna
+    ruolo: vittima
+    sintesi: Per secoli questa fu casa nostra.
+    racconto: "Isaac Abravanel, che aveva finanziato la guerra dei re, scrive di averli supplicati tre volte. Racconta poi un popolo in cammino a piedi verso porti e confini. Molti morirono in mare, furono derubati o venduti. In Portogallo furono battezzati a forza nel 1497."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare, e restare ebrei."
+      timori: "Il battesimo forzato, la strada, la perdita dei figli."
+      convinzioni: "La Legge vale più della casa."
+    fonti: [abravanel, baer]
+  - parte: Musulmani di Granada
+    ruolo: sconfitto
+    sintesi: Firmarono, giurarono, e ruppero ogni patto a uno a uno.
+    racconto: "L’anonimo autore della Nubdha, forse un soldato, descrive la fame dell’assedio e poi le promesse cancellate una dopo l’altra. Una poesia spedita al sultano ottomano chiede aiuto per chi è stato battezzato con la forza."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare vita, fede e terra."
+      timori: "La sorte di Málaga."
+      convinzioni: "Un trattato giurato va rispettato."
+    fonti: [nubdha, capitolazioni]
+  - parte: Cristiani comuni
+    ruolo: terzo
+    sintesi: Non c’era cristiano che non avesse pietà di loro.
+    racconto: "Il curato Andrés Bernáldez detestava gli ebrei e approvava l’espulsione. Eppure descrive la compassione della gente davanti alle famiglie sulla strada, con le donne che cantavano per farsi coraggio."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, terre, in molti casi beni a poco prezzo."
+      timori: "Essere accusati di avere sangue o amici ebrei."
+      convinzioni: "Chi non è battezzato si perde."
+    fonti: [bernaldez]
+intreccio: "La vittoria su Granada diede ai re la forza per fare ciò che prima non potevano o non volevano fare. Le conversioni imposte creavano nuovi cristiani di cui non ci si fidava. Il sospetto richiedeva altri tribunali."
+vociMancanti: "Gli schiavi di Málaga, distribuiti tra corti e chiese d’Europa. Le donne ebree e musulmane, di cui scrivono quasi solo uomini."
+valutazione:
+  consenso:
+    - {testo: "Le garanzie del 1491 furono violate dalle conversioni forzate del 1499-1501.", fonti: [harvey, capitolazioni, nubdha]}
+  contesi:
+    - {testo: "Quanti ebrei lasciarono la Spagna. Le cifre alte del passato sono state molto ridotte, ma non c’è accordo.", fonti: [kamen, baer]}
+    - {testo: "Perché i re si decisero: fede, pressione dell’inquisizione o calcolo politico.", fonti: [kamen, baer]}
+  miti:
+    - {mito: "Al-Andalus fu un paradiso di tolleranza.", realta: "Ci fu una convivenza fertile e disuguale, con momenti di violenza. Nel 1066 a Granada una folla massacrò gli ebrei della città.", fonti: [harvey, baer]}
+    - {mito: "La Spagna tornò semplicemente a essere ciò che era.", realta: "Tra il 711 e il 1492 passano quasi ottocento anni, e una Spagna unita prima non esisteva.", fonti: [harvey]}
+certezza: {livello: alto, motivazione: "Trattati e decreti si conservano. Incerti sono i numeri e il peso delle motivazioni."}
+conseguenze:
+  breve:
+    - {testo: "Con la guerra finita, i re finanziano il viaggio di Colombo.", fonti: [bernaldez]}
+    - {testo: "Molti ebrei trovano rifugio nell’impero ottomano, in Italia e in Marocco.", fonti: [baer, kamen]}
+  lungo:
+    - {testo: "I discendenti dei musulmani convertiti, i moriscos, sono cacciati tra il 1609 e il 1614.", fonti: [harvey]}
+    - {testo: "Nel 2015 la Spagna offre la cittadinanza ai discendenti degli ebrei espulsi. Non a quelli dei moriscos.", fonti: [legge]}
+lettura:
+  testo:
+    - "I re credevano di rendere sicuro il regno. Ottennero un Paese dove chiunque poteva essere denunciato per ciò che cucinava o per chi era sua nonna."
+    - "Le conquiste musulmane di otto secoli prima erano state conquiste, come questa. Non rendevano colpevole chi nel 1492 coltivava un campo a Granada o cuciva abiti a Toledo."
+  fonti: [decreto, nubdha, bernaldez, harvey]
+collegati:
+  - {id: conquiste-arabe, nota: "L’arrivo dei musulmani nella penisola."}
+  - {id: taino, nota: "La conquista cominciata nello stesso anno."}
+  - {id: solimano, nota: "L’impero che accolse molti degli espulsi."}
+  - {id: catari, nota: "Le origini medievali dell’inquisizione."}
+fonti:
+  - {id: capitolazioni, tipo: primaria, citazione: "Capitolazioni di Granada, 25 novembre 1491"}
+  - {id: decreto, tipo: primaria, citazione: "Decreto dell’Alhambra, 31 marzo 1492"}
+  - {id: abravanel, tipo: primaria, citazione: "Isaac Abravanel, introduzione al commento al Libro dei Re, circa 1493"}
+  - {id: nubdha, tipo: primaria, citazione: "Nubdhat al-ʿasr, cronaca araba anonima, circa 1540", nota: "Voce musulmana di Granada."}
+  - {id: bernaldez, tipo: primaria, citazione: "Andrés Bernáldez, Historia de los Reyes Católicos, inizio XVI secolo", nota: "Ostile agli ebrei."}
+  - {id: pulgar, tipo: primaria, citazione: "Hernando del Pulgar, Crónica de los Reyes Católicos, circa 1490", nota: "Cronista di corte."}
+  - {id: legge, tipo: primaria, citazione: "Spagna, Legge 12/2015 sulla cittadinanza ai sefarditi"}
+  - {id: harvey, tipo: secondaria, citazione: "L. P. Harvey, Islamic Spain, 1250 to 1500, 1990"}
+  - {id: kamen, tipo: secondaria, citazione: "H. Kamen, The Spanish Inquisition: A Historical Revision, 4ª ed. 2014", nota: "Propone cifre basse."}
+  - {id: baer, tipo: secondaria, citazione: "Y. Baer, A History of the Jews in Christian Spain, 1961-1966", nota: "Storico israeliano, propone cifre più alte."}

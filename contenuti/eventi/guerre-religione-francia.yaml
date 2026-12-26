@@ -1,0 +1,113 @@
+id: guerre-religione-francia
+titolo: Le guerre di religione in Francia
+inizio: 1562
+fine: 1598
+dataTesto: 1562-1598
+periodoLocale: Francia degli ultimi Valois
+luoghi:
+  - {nome: Parigi, lat: 48.86, lon: 2.35}
+  - {nome: Wassy, lat: 48.5, lon: 4.95}
+  - {nome: Nîmes, lat: 43.84, lon: 4.36}
+  - {nome: Nantes, lat: 47.22, lon: -1.55}
+aree: [europa]
+temi: [guerre, religioni, diritti]
+inBreve: "Per trentasei anni cattolici e protestanti francesi si combattono, vicini di casa contro vicini di casa. Dietro ci sono anche grandi famiglie in lotta per controllare re giovani e deboli. Nella notte di san Bartolomeo migliaia di ugonotti sono uccisi. Alla fine un re cambia fede e firma un editto che permette a due religioni di vivere nello stesso Stato."
+antefatti:
+  - {quando: "1517-1559", testo: "La Riforma arriva in Francia nella forma di Calvino. I re la reprimono con i roghi. Verso il 1560 i protestanti sono forse un decimo della popolazione.", fonti: [holt], evento: riforma}
+  - {quando: "1559-1560", testo: "Enrico II muore in un torneo. I Guisa, cattolici, e i Borbone, in parte protestanti, si contendono l’influenza sui suoi figli ragazzi.", fonti: [holt, jouanna]}
+fatti:
+  - {testo: "Il 1° marzo 1562 gli uomini del duca di Guisa uccisero a Wassy circa cinquanta protestanti riuniti a pregare. Seguirono otto guerre.", fonti: [wassy, holt]}
+  - {testo: "Nel settembre 1567 protestanti di Nîmes uccisero circa cento cattolici, in gran parte religiosi. In molte città distrussero immagini e chiese.", fonti: [holt]}
+  - {testo: "Dal 24 agosto 1572, a Parigi, l’uccisione dei capi ugonotti decisa a corte divenne strage di popolo. Le stime vanno da 2.000 a 4.000 morti in città e da 3.000 a 7.000 nelle province.", fonti: [goulart, jouanna, diefendorf]}
+  - {testo: "Nel 1589 un frate uccise Enrico III. L’erede era protestante. Durante l’assedio di Parigi del 1590 decine di migliaia di persone morirono di fame.", fonti: [estoile, holt]}
+  - {testo: "Enrico IV si fece cattolico nel 1593. Nel 1598 l’editto di Nantes riconobbe ai protestanti culto limitato, cariche e piazzeforti.", fonti: [editto]}
+potere:
+  rapporto: "Una maggioranza cattolica e una minoranza con molti nobili e città fortificate. Una corona troppo debole per proteggere chiunque."
+  giustificazione: "Per i cattolici, purificare il regno dall’eresia. Per i protestanti, difendersi e distruggere gli idoli."
+  riscontro: "Entrambi uccisero dove erano più forti. Le vittime protestanti furono molte di più, e a san Bartolomeo in gran parte persone comuni."
+  fonti: [diefendorf, holt, goulart]
+bilancio:
+  vantaggio: "La monarchia dei Borbone. Per una generazione, i nobili di entrambi i campi. La Spagna, che pagava la Lega cattolica."
+  danno: "I protestanti di Parigi e delle province, i cattolici delle città ugonotte, i contadini saccheggiati da tutti."
+  prevale: "La Chiesa cattolica come religione di Stato, e una tolleranza limitata, revocata nel 1685."
+  fonti: [editto, holt, jouanna]
+prospettive:
+  - parte: Ugonotti
+    ruolo: vittima
+    sintesi: Pregavamo in francese, e ci uccisero come bestie infette.
+    racconto: "Simon Goulart raccolse testimonianze città per città: donne incinte gettate nella Senna, vicini denunciati per i loro beni. Charlotte d’Arbaleste raccontò la propria fuga in abiti da domestica."
+    voce: diretta
+    motivi:
+      obiettivi: "Pregare liberamente. Per alcuni capi, influenza sul re."
+      timori: "Lo sterminio, e dopo il 1572 nessuna promessa valeva più."
+      convinzioni: "Si obbedisce al re finché non comanda contro Dio."
+    fonti: [goulart, mornay]
+  - parte: Cattolici intransigenti
+    ruolo: responsabile
+    sintesi: Dio ci punirà tutti se tolleriamo l’eresia.
+    racconto: "Predicatori parigini annunciavano castighi. Il curato Claude Haton riferisce di un biancospino fiorito fuori stagione, preso per un segno divino durante la strage. Molti credevano di difendere la propria città da un complotto."
+    voce: diretta
+    motivi:
+      obiettivi: "Un regno di una sola fede."
+      timori: "Colpi di mano protestanti, come nel 1567. Carestie viste come punizioni."
+      convinzioni: "L’eretico inquina il corpo di tutti."
+    fonti: [haton, diefendorf]
+  - parte: Caterina de’ Medici e la corte
+    ruolo: responsabile
+    sintesi: Provai a farli vivere insieme. Poi scelsi i coltelli.
+    racconto: "Aveva promosso colloqui ed editti di pace, e dato la figlia in sposa a un protestante. Quando fallì l’attentato a Coligny, la corte temette la vendetta e decise di eliminare i capi. Carlo IX rivendicò l’ordine davanti al parlamento."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare il trono dei figli."
+      timori: "I Guisa, Coligny, una guerra con la Spagna."
+      convinzioni: "La ragione dello Stato viene prima."
+    lente: "La fama di regina avvelenatrice deve molto a libelli ostili a una donna e a una straniera."
+    fonti: [caterina, jouanna]
+  - parte: Moderati e gente comune
+    ruolo: osservatore
+    sintesi: Uccidere un uomo non è difendere una dottrina. È uccidere un uomo.
+    racconto: "È di Sebastiano Castellione, che nel 1562 consigliò alla Francia di lasciare libere le due Chiese. Ci furono cittadini che nascosero i vicini. Negli anni 1590 contadini detti croquants si armarono contro i soldati di entrambe le parti."
+    voce: diretta
+    interessi: "Pace, raccolti, vita. Alcuni volevano anche salvare l’autorità del re."
+    fonti: [castellione, estoile]
+intreccio: "Un re bambino, due famiglie armate e due idee opposte di purezza. Ogni pace concedeva qualcosa a una parte e convinceva l’altra di essere stata tradita. Si smise quando la stanchezza superò la certezza."
+vociMancanti: "I cattolici uccisi nelle città protestanti sono spesso ridotti a una nota. Dei contadini morti di fame e malattia, forse la grande maggioranza dei caduti, non parla quasi nessuno."
+valutazione:
+  consenso:
+    - {testo: "Religione, politica e violenza popolare si alimentarono a vicenda.", fonti: [holt, diefendorf, jouanna]}
+    - {testo: "La corte decise l’uccisione dei capi. La strage generale non era probabilmente programmata.", fonti: [jouanna, diefendorf]}
+  contesi:
+    - {testo: "Chi volle l’attentato a Coligny: i Guisa, la Spagna o Caterina.", fonti: [jouanna, holt]}
+    - {testo: "Quanti morirono in tutto. Si legge spesso da due a quattro milioni, compresi fame e malattie, ma è un calcolo molto incerto.", fonti: [holt]}
+  miti:
+    - {mito: "La strage fu preparata da anni con il matrimonio come trappola.", realta: "Lo sostennero sia protestanti accusatori sia cattolici ammirati. I documenti indicano una decisione presa in pochi giorni.", fonti: [jouanna]}
+    - {mito: "Enrico IV disse: Parigi val bene una messa.", realta: "Nessuna fonte del tempo gliela attribuisce con sicurezza.", fonti: [holt]}
+certezza: {livello: alto, motivazione: "Memorie e atti di tutte le parti. I bilanci complessivi delle vittime sono stime deboli."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1610 un cattolico fanatico uccide Enrico IV.", fonti: [estoile]}
+  lungo:
+    - {testo: "Nel 1685 Luigi XIV revoca l’editto. Circa 200.000 protestanti fuggono all’estero.", fonti: [holt]}
+    - {testo: "L’idea che lo Stato possa contenere più fedi entra, a fatica, nella politica europea.", fonti: [castellione, holt]}
+lettura:
+  testo:
+    - "Ogni assassino di quella notte conosceva probabilmente il nome della sua vittima. Credeva di salvare la città da Dio stesso, e intanto portava via le lenzuola."
+    - "L’editto di Nantes non nacque da un’illuminazione. Nacque perché nessuno era riuscito a uccidere tutti gli altri. Castellione lo aveva detto trentasei anni prima, gratis."
+  fonti: [goulart, haton, castellione, editto]
+collegati:
+  - {id: riforma, nota: "L’origine della divisione."}
+  - {id: catari, nota: "Un’altra guerra contro eretici in terra francese."}
+  - {id: streghe, nota: "La persecuzione cresciuta negli stessi anni di paura."}
+  - {id: srebrenica, nota: "Vicini uccisi da vicini, quattro secoli dopo."}
+fonti:
+  - {id: goulart, tipo: primaria, citazione: "Simon Goulart, Mémoires de l’estat de France sous Charles IX, 1576-1578", nota: "Raccolta protestante di testimonianze."}
+  - {id: wassy, tipo: primaria, citazione: "Relazioni contrapposte sul massacro di Wassy, 1562", nota: "Una protestante e una dei Guisa."}
+  - {id: mornay, tipo: primaria, citazione: "Charlotte d’Arbaleste (de Mornay), Memorie, circa 1595", nota: "Sopravvissuta."}
+  - {id: haton, tipo: primaria, citazione: "Claude Haton, Mémoires, 1553-1582", nota: "Curato cattolico."}
+  - {id: caterina, tipo: primaria, citazione: "Lettere di Caterina de’ Medici e dichiarazione di Carlo IX del 26-28 agosto 1572"}
+  - {id: estoile, tipo: primaria, citazione: "Pierre de L’Estoile, Diario, 1574-1611", nota: "Cattolico moderato."}
+  - {id: castellione, tipo: primaria, citazione: "Sebastiano Castellione, Contra libellum Calvini, 1554, e Conseil à la France désolée, 1562"}
+  - {id: editto, tipo: primaria, citazione: "Editto di Nantes, aprile 1598"}
+  - {id: holt, tipo: secondaria, citazione: "M. P. Holt, The French Wars of Religion, 1562-1629, 2ª ed. 2005"}
+  - {id: diefendorf, tipo: secondaria, citazione: "B. B. Diefendorf, Beneath the Cross: Catholics and Huguenots in Sixteenth-Century Paris, 1991"}
+  - {id: jouanna, tipo: secondaria, citazione: "A. Jouanna, La Saint-Barthélemy, 2007"}

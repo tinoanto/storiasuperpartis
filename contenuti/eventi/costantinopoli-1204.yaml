@@ -99,6 +99,7 @@ collegati:
   - {id: scisma-1054, nota: "La lite che questa violenza rese profonda."}
   - {id: gerusalemme-1099, nota: "La prima crociata, un secolo prima."}
   - {id: catari, nota: "Pochi anni dopo, una crociata contro altri cristiani."}
+  - {id: costantinopoli-1453, nota: "La fine dell’impero indebolito da questo saccheggio."}
 fonti:
   - {id: villehardouin, tipo: primaria, citazione: "Goffredo di Villehardouin, La conquista di Costantinopoli, circa 1209", nota: "Capo crociato, si difende."}
   - {id: clari, tipo: primaria, citazione: "Roberto di Clari, La conquista di Costantinopoli, circa 1216", nota: "Cavaliere povero, critico verso i ricchi."}

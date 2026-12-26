@@ -1,0 +1,116 @@
+id: kazan-siberia
+titolo: La conquista russa di Kazan e la Siberia
+inizio: 1552
+fine: 1639
+dataTesto: 1552-1639
+periodoLocale: regno di Ivan IV e successori
+luoghi:
+  - {nome: Kazan, lat: 55.8, lon: 49.11}
+  - {nome: Mosca, lat: 55.75, lon: 37.62}
+  - {nome: "Qashliq, capitale del khanato di Sibir", lat: 58.15, lon: 68.52}
+  - {nome: Jakutsk, lat: 62.03, lon: 129.73}
+  - {nome: Ochotsk, lat: 59.36, lon: 143.2}
+aree: [europa, asia-centrale]
+temi: [guerre, colonialismo, religioni]
+inBreve: "Ivan IV prende la capitale dei tatari del Volga, fa uccidere gli uomini e distruggere le moschee. Trent’anni dopo i cosacchi passano gli Urali in cerca di pellicce. In meno di un secolo la Russia arriva al Pacifico. I popoli siberiani pagano un tributo in zibellini, e i loro capi sono tenuti in ostaggio perché arrivi."
+antefatti:
+  - {quando: "1237-1480", testo: "I mongoli sottomettono la Rus’. Mosca cresce raccogliendo il tributo per loro, poi se ne libera.", fonti: [khodarkovsky], evento: gengis-khan}
+  - {quando: "XV-XVI secolo", testo: "Kazan e la Crimea razziano villaggi russi e vendono prigionieri. Mosca interviene nelle successioni di Kazan e vi mette i propri candidati.", fonti: [kazanstoria, khodarkovsky]}
+fatti:
+  - {testo: "Il 2 ottobre 1552, dopo un assedio con mine e cannoni, i russi presero Kazan. Gli uomini in armi furono uccisi, donne e bambini presi come prigionieri. Migliaia di schiavi russi furono liberati.", fonti: [kurbskij, kazanstoria]}
+  - {testo: "Le moschee furono distrutte e i tatari allontanati dalla città. Le rivolte durarono fino al 1557 e furono represse con stragi.", fonti: [kurbskij, romaniello]}
+  - {testo: "Intorno al 1582 i cosacchi di Ermak, pagati dalla famiglia Stroganov, batterono il khan Kuchum. Ermak morì nel 1585 e la conquista riprese con truppe dello zar.", fonti: [cronache, forsyth]}
+  - {testo: "I popoli siberiani dovettero pagare lo jasak in pellicce. Per garantirlo si prendevano ostaggi, gli amanat.", fonti: [atti, slezkine]}
+  - {testo: "Nel 1639 un gruppo di cosacchi raggiunse il mare di Ochotsk. Il vaiolo, dal 1630, uccise in alcuni gruppi più della metà delle persone.", fonti: [forsyth, slezkine]}
+potere:
+  rapporto: "Uno Stato con cannoni e fortezze contro un khanato diviso. Poi armi da fuoco contro cacciatori sparsi in terre immense."
+  giustificazione: "Liberare i prigionieri cristiani e riprendere un’eredità degli antenati."
+  riscontro: "Gli schiavi russi a Kazan c’erano davvero. La città però non era mai stata russa, e in Siberia nessuno aveva attaccato Mosca. Lì il motivo erano le pellicce."
+  fonti: [kazanstoria, atti, khodarkovsky]
+bilancio:
+  vantaggio: "Lo zar, a cui le pellicce davano una parte importante delle entrate. Gli Stroganov, i monasteri, i soldati di frontiera."
+  danno: "I tatari di Kazan. Khanty, mansi, evenki, jacuti e altri popoli siberiani, tra tributi, ostaggi, violenze e malattie."
+  prevale: "La Russia, fino a oggi."
+  fonti: [slezkine, forsyth, romaniello]
+prospettive:
+  - parte: Ivan IV e Mosca
+    ruolo: vincitore
+    sintesi: Un regno cristiano vendicato.
+    racconto: "L’opera detta Storia di Kazan racconta l’assedio come una guerra santa. Loda anche il coraggio dei tatari e piange la regina Söyembikä portata via prigioniera. Ivan fece costruire San Basilio per ricordare la vittoria."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza a est, la via del Volga, il titolo di zar riconosciuto."
+      timori: "Un’alleanza di Kazan, Crimea e Ottomani. Nel 1571 i tatari di Crimea bruciarono Mosca."
+      convinzioni: "Lo zar ortodosso è erede di Roma e dei khan."
+    fonti: [kazanstoria, kurbskij]
+  - parte: Tatari di Kazan
+    ruolo: sconfitto
+    sintesi: Meglio morire tutti che ricevere il suo governatore.
+    racconto: "L’imam Kul Sharif morì combattendo con i suoi studenti. Scrivendo dell’assedio fallito del 1550, l’autore detto Sharifi si affidava ancora a Dio e agli Ottomani. Dopo, i lamenti popolari cantano la città perduta. Ogni ottobre alcuni tatari commemorano i caduti."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare indipendenti e musulmani."
+      timori: "Battesimo forzato, sterminio."
+      convinzioni: "Morire in difesa della città è martirio."
+    lente: "Le élite erano divise. Una parte dei tatari combatteva con Mosca."
+    fonti: [sharifi, kurbskij]
+  - parte: Khan Kuchum
+    ruolo: sconfitto
+    sintesi: La Siberia non l’ho data io. L’avete presa voi.
+    racconto: "Così scrisse allo zar negli anni 1590, cieco e in fuga, rifiutando di trasferirsi a Mosca con una rendita. Anche lui aveva preso il trono con la forza e imposto tributi e islam a khanty e mansi."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere il fiume Irtyš e i figli prigionieri."
+      timori: "Finire da ospite ornamentale dello zar."
+      convinzioni: "Un discendente di Gengis non serve un altro sovrano."
+    fonti: [kuchum]
+  - parte: Popoli della Siberia
+    ruolo: vittima
+    sintesi: Portiamo gli zibellini, e non ci rendono i nostri vecchi.
+    racconto: "Petizioni di jacuti ed evenki, tradotte da scrivani russi, denunciano esattori che prendevano il tributo due volte, picchiavano gli ostaggi e rapivano le donne. Alcuni gruppi usarono i russi contro i vicini. Altri fuggirono o si ribellarono."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere gli ostaggi, cacciare in pace."
+      timori: "La fine degli animali, le malattie."
+      convinzioni: "Lo zar lontano sarà più giusto dei suoi uomini."
+    fonti: [atti, slezkine]
+intreccio: "Kazan e Mosca si razziavano e si temevano da generazioni. La vittoria tolse un ostacolo e aprì una strada. Finiti gli zibellini di una valle, bisognava raggiungere la successiva, e così fino al mare."
+vociMancanti: "Le donne e i bambini di Kazan distribuiti ai soldati. Molte lingue siberiane sono scomparse prima che qualcuno le scrivesse."
+valutazione:
+  consenso:
+    - {testo: "La presa di Kazan segnò il passaggio di Mosca a impero di molti popoli e religioni.", fonti: [khodarkovsky, romaniello, kivelson]}
+  contesi:
+    - {testo: "Quanto contò la religione. I tatari che servivano lo zar restarono a lungo musulmani, e l’islam non fu cancellato.", fonti: [romaniello, kivelson]}
+    - {testo: "Quanti morirono. Le cifre delle cronache su Kazan non sono affidabili. Per la Siberia mancano dati di partenza.", fonti: [forsyth, kivelson]}
+  miti:
+    - {mito: "La Siberia si unì pacificamente alla Russia.", realta: "Ci furono accordi, ma anche guerre, ostaggi e rivolte per più di un secolo.", fonti: [slezkine, forsyth]}
+    - {mito: "Era una terra vuota.", realta: "Vi abitavano oltre duecentomila persone di decine di popoli, secondo le stime.", fonti: [forsyth]}
+certezza: {livello: medio, motivazione: "Conquista e tributo sono documentati. Le cronache su Ermak sono tarde e leggendarie, le voci siberiane passano da scrivani russi."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1556 cade anche Astrachan’. Il Volga è tutto russo.", fonti: [khodarkovsky]}
+  lungo:
+    - {testo: "L’espansione continua verso l’Alaska, il Caucaso e l’Asia centrale.", fonti: [forsyth]}
+    - {testo: "I tatari sono oggi la maggiore minoranza della Russia. Nel 2005 una nuova moschea Kul Sharif è inaugurata nel cremlino di Kazan.", fonti: [romaniello]}
+lettura:
+  testo:
+    - "Chi aveva un figlio schiavo a Kazan vide quel giorno una liberazione. Altri figli, quello stesso giorno, presero la strada opposta. Una razzia subita non diventa giusta quando la si restituisce più grande."
+    - "La parola conquista si usa volentieri per l’America, meno per la Siberia. Eppure ci sono gli stessi elementi: una ricchezza da prendere, un tributo, una malattia, una terra dichiarata vuota."
+  fonti: [kurbskij, kuchum, slezkine, forsyth]
+collegati:
+  - {id: gengis-khan, nota: "L’impero da cui nacquero i khanati."}
+  - {id: rus-kiev, nota: "La Rus’ di cui Mosca si disse erede."}
+  - {id: circassi, nota: "L’espansione russa nel Caucaso."}
+  - {id: tenochtitlan, nota: "Una conquista della stessa epoca in America."}
+fonti:
+  - {id: kurbskij, tipo: primaria, citazione: "Andrej Kurbskij, Storia del gran principe di Mosca, anni 1570", nota: "Comandò a Kazan, poi fuggì da Ivan."}
+  - {id: kazanstoria, tipo: primaria, citazione: "Kazanskaja istorija, circa 1564-1565", nota: "Racconto russo, in parte letterario."}
+  - {id: sharifi, tipo: primaria, citazione: "Sharifi, Zafarname-i vilayet-i Kazan, 1550", nota: "Voce tatara, prima della caduta."}
+  - {id: kuchum, tipo: primaria, citazione: "Lettere del khan Kuchum allo zar e ai governatori russi, anni 1590"}
+  - {id: cronache, tipo: primaria, citazione: "Cronache siberiane (Esipov, Stroganov, Remezov), XVII secolo", nota: "Tarde e celebrative."}
+  - {id: atti, tipo: primaria, citazione: "Registri dello jasak e petizioni di jacuti ed evenki, Ufficio per la Siberia, XVII secolo"}
+  - {id: khodarkovsky, tipo: secondaria, citazione: "M. Khodarkovsky, Russia’s Steppe Frontier, 2002"}
+  - {id: romaniello, tipo: secondaria, citazione: "M. P. Romaniello, The Elusive Empire: Kazan and the Creation of Russia, 2012"}
+  - {id: kivelson, tipo: secondaria, citazione: "V. Kivelson, R. G. Suny, Russia’s Empires, 2017"}
+  - {id: forsyth, tipo: secondaria, citazione: "J. Forsyth, A History of the Peoples of Siberia, 1992"}
+  - {id: slezkine, tipo: secondaria, citazione: "Y. Slezkine, Arctic Mirrors: Russia and the Small Peoples of the North, 1994"}

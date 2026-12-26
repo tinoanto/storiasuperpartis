@@ -1,0 +1,117 @@
+id: safavidi
+titolo: La Persia safavide
+inizio: 1501
+fine: 1736
+dataTesto: 1501-1736
+periodoLocale: impero safavide
+luoghi:
+  - {nome: Isfahan, lat: 32.65, lon: 51.67}
+  - {nome: Tabriz, lat: 38.08, lon: 46.29}
+  - {nome: Cialdiran, lat: 39.02, lon: 44.02}
+  - {nome: Giulfa (Julfa), lat: 38.96, lon: 45.63}
+  - {nome: Cachezia (Georgia), lat: 41.92, lon: 45.47}
+aree: [vicino-oriente-nord-africa, asia-centrale]
+temi: [religioni, guerre, economia]
+inBreve: "Un ragazzo di quattordici anni, capo di un ordine religioso armato, conquista Tabriz e impone lo sciismo a un paese in maggioranza sunnita. I suoi eredi fanno dell’Iran una grande potenza e di Isfahan una delle città più belle del mondo. Per costruirla, lo scià Abbas deporta intere popolazioni dal Caucaso."
+antefatti:
+  - {quando: "680", testo: "La morte di Husayn a Karbala diventa il centro della memoria sciita.", fonti: [abisaab], evento: karbala}
+  - {quando: "XIII-XV secolo", testo: "Mongoli e Timuridi devastano e governano la Persia. L’ordine sufi dei Safavidi raccoglie seguaci tra i nomadi turcomanni.", fonti: [newman], evento: tamerlano}
+fatti:
+  - {testo: "Nel 1501 Ismail si proclamò scià e fece dello sciismo duodecimano la religione di Stato. Chi rifiutava di maledire i primi califfi rischiava la vita.", fonti: [khvandamir, newman]}
+  - {testo: "Nel 1514 il sultano ottomano Selim lo sconfisse a Cialdiran con cannoni e fucili. Prima aveva perseguitato i suoi seguaci in Anatolia. La cifra di 40.000 uccisi viene da cronache ottomane ed è dubbia.", fonti: [selim, newman]}
+  - {testo: "Nel 1604-1605 Abbas I svuotò l’Armenia orientale davanti agli ottomani. Circa 250.000 persone furono deportate, secondo la stima più ripetuta. Molte morirono, anche attraversando il fiume Arasse.", fonti: [arakel, bournoutian]}
+  - {testo: "Negli anni 1614-1617 le campagne di Abbas spopolarono la Cachezia georgiana con stragi e deportazioni.", fonti: [munshi, matthee]}
+  - {testo: "Nel 1722 un esercito afghano affamò e prese Isfahan. L’impero finì formalmente nel 1736.", fonti: [krusinski, matthee]}
+potere:
+  rapporto: "Uno scià venerato come guida sacra sopra popolazioni di fedi e lingue diverse. Ai confini, due potenze sunnite più forti."
+  giustificazione: "Lo scià discende dagli imam e restaura la vera fede."
+  riscontro: "La discendenza fu probabilmente costruita. Lo sciismo distinse l’Iran dai rivali e servì a unirlo sotto la dinastia."
+  fonti: [newman, abisaab, khvandamir]
+bilancio:
+  vantaggio: "La dinastia, i religiosi sciiti chiamati anche dal Libano, i mercanti di seta."
+  danno: "I sunniti costretti a cambiare fede, gli armeni e i georgiani deportati, ebrei e zoroastriani nelle ondate di conversione forzata."
+  prevale: "Lo sciismo, che è ancora la religione dell’Iran."
+  fonti: [arakel, babai, abisaab]
+prospettive:
+  - parte: Scià Ismail e i qizilbash
+    ruolo: vincitore
+    sintesi: Io sono la luce, e i miei soldati non temono la morte.
+    racconto: "Ismail scriveva poesie in turco in cui si paragonava ad Ali e quasi a Dio. I suoi guerrieri dal berretto rosso andavano in battaglia senza corazza. Dopo Cialdiran, si racconta, non sorrise più."
+    voce: diretta
+    motivi:
+      obiettivi: "Un regno, e il trionfo della famiglia del Profeta."
+      timori: "L’accerchiamento di ottomani e uzbechi."
+      convinzioni: "Lo scià è guidato da Dio."
+    fonti: [ismail, khvandamir]
+  - parte: Scià Abbas e la corte
+    ruolo: responsabile
+    sintesi: Una terra bruciata non nutre il nemico, e un artigiano vale una provincia.
+    racconto: "Iskandar Munshi giustifica le deportazioni come necessità di guerra. Abbas affidò ai mercanti armeni la seta, protesse le loro chiese a Nuova Giulfa e punì con ferocia chi si ribellava. Fece uccidere un figlio e accecarne altri."
+    voce: diretta
+    motivi:
+      obiettivi: "Riprendere le province perdute, controllare il commercio, liberarsi dei capi qizilbash."
+      timori: "Colpi di palazzo."
+      convinzioni: "Ordine e splendore dimostrano il diritto a regnare."
+    fonti: [munshi, matthee]
+  - parte: Armeni e georgiani deportati
+    ruolo: vittima
+    sintesi: Tre giorni per lasciare tutto. Poi il fiume.
+    racconto: "Arakel di Tabriz raccolse i ricordi dei superstiti: villaggi bruciati, soldati che spingevano le famiglie nell’acqua, annegati. A Nuova Giulfa alcuni diventarono ricchissimi. La maggioranza finì in campagne malsane. La regina georgiana Ketevan fu torturata a morte nel 1624 per aver rifiutato la conversione."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere, tornare, conservare la fede."
+      timori: "Annegare, perdere i figli presi per il servizio dello scià."
+      convinzioni: "È una prova, come l’esilio di Babilonia."
+    fonti: [arakel, matthee]
+  - parte: Sunniti, ebrei e zoroastriani
+    ruolo: vittima
+    sintesi: Preghiamo in un modo in piazza e in un altro in casa.
+    racconto: "Babai ibn Lutf, ebreo di Kashan, narrò in versi persiani la conversione forzata del 1656 e il ritorno di molti alla propria fede quando la pressione diminuì. Dei sunniti persiani convertiti restano poche voci dirette."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare la propria tradizione."
+      timori: "Multe, espulsioni, morte."
+      convinzioni: "Una fede imposta non tocca il cuore."
+    fonti: [babai, newman]
+intreccio: "Ottomani e Safavidi usarono la religione per distinguersi e per scoprire traditori in casa propria. Ogni persecuzione da una parte giustificava l’altra. Chi viveva sul confine, spesso cristiano, pagò una guerra tra musulmani."
+vociMancanti: "Schiavi e soldati di origine caucasica ressero l’impero e hanno scritto poco delle proprie famiglie. Mancano le contadine che producevano la seta."
+valutazione:
+  consenso:
+    - {testo: "La conversione dell’Iran allo sciismo fu avviata dallo Stato e richiese generazioni.", fonti: [newman, abisaab]}
+  contesi:
+    - {testo: "Quanto contarono la forza e quanto la predicazione, i benefici e il tempo.", fonti: [abisaab, newman]}
+    - {testo: "Quante persone furono deportate. Per gli armeni si propongono da 250.000 a 300.000 e oltre, senza un conteggio.", fonti: [bournoutian, arakel]}
+    - {testo: "Se l’impero declinò lentamente o cadde all’improvviso.", fonti: [matthee, newman]}
+  miti:
+    - {mito: "L’Iran è sciita da sempre.", realta: "Prima del 1501 era in maggioranza sunnita, con forti comunità sciite in alcune città.", fonti: [newman, abisaab]}
+    - {mito: "Sunniti e sciiti si combattono per una guerra antica e continua.", realta: "Lunghi periodi di convivenza sono la norma. Gli Stati rivali resero il confine politico.", fonti: [newman]}
+certezza: {livello: medio, motivazione: "Vicende e deportazioni sono narrate da persiani, armeni e viaggiatori. I numeri sono stime."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1639 un trattato fissa tra ottomani e safavidi un confine vicino a quello attuale tra Iran e Iraq.", fonti: [matthee]}
+  lungo:
+    - {testo: "Il clero sciita acquista un ruolo che durerà fino alla repubblica islamica del 1979.", fonti: [abisaab]}
+    - {testo: "Nuova Giulfa diventa il centro di una rete armena da Amsterdam a Manila.", fonti: [bournoutian]}
+lettura:
+  testo:
+    - "Le moschee azzurre di Isfahan e il ponte sull’Arasse appartengono allo stesso re. Le comunità che arricchirono la città vi erano arrivate a forza, lasciando i morti nel fiume."
+    - "Ismail credeva alla propria missione, e Selim alla propria. Le persone obbligate a maledire o a benedire secondo il lato del confine mostrano quanto poco c’entrasse la fede e quanto l’obbedienza."
+  fonti: [arakel, munshi, khvandamir, newman]
+collegati:
+  - {id: karbala, nota: "L’evento fondante della memoria sciita."}
+  - {id: solimano, nota: "L’impero rivale."}
+  - {id: moghul, nota: "Il terzo grande impero musulmano dell’epoca."}
+  - {id: armeni, nota: "Gli armeni tre secoli dopo, nell’impero ottomano."}
+  - {id: assiri, nota: "Un’altra politica di deportazioni nella stessa regione."}
+fonti:
+  - {id: khvandamir, tipo: primaria, citazione: "Khvandamir, Habib al-siyar, 1524", nota: "Cronaca persiana contemporanea."}
+  - {id: ismail, tipo: primaria, citazione: "Ismail I (Khatai), Divan, inizio XVI secolo"}
+  - {id: selim, tipo: primaria, citazione: "Cronache ottomane su Selim I (Selimname), XVI secolo", nota: "Voce avversaria. Esalta la repressione."}
+  - {id: munshi, tipo: primaria, citazione: "Iskandar Beg Munshi, Storia di scià Abbas il Grande, 1629", nota: "Storico di corte."}
+  - {id: arakel, tipo: primaria, citazione: "Arakel di Tabriz, Libro di storie, 1669", nota: "Religioso armeno, usa testimonianze di superstiti."}
+  - {id: babai, tipo: primaria, citazione: "Babai ibn Lutf, Kitab-i anusi, circa 1660", nota: "Cronaca ebraica in persiano."}
+  - {id: krusinski, tipo: primaria, citazione: "Tadeusz Krusiński, relazione sulla caduta dei Safavidi, 1728", nota: "Gesuita, testimone a Isfahan."}
+  - {id: newman, tipo: secondaria, citazione: "A. J. Newman, Safavid Iran: Rebirth of a Persian Empire, 2006"}
+  - {id: abisaab, tipo: secondaria, citazione: "R. J. Abisaab, Converting Persia: Religion and Power in the Safavid Empire, 2004"}
+  - {id: matthee, tipo: secondaria, citazione: "R. Matthee, Persia in Crisis: Safavid Decline and the Fall of Isfahan, 2012"}
+  - {id: bournoutian, tipo: secondaria, citazione: "G. A. Bournoutian, A Concise History of the Armenian People, 2002", nota: "Storico armeno-iraniano."}

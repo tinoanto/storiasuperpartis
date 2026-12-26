@@ -102,6 +102,8 @@ collegati:
   - {id: gengis-khan, nota: "Il modello che voleva eguagliare."}
   - {id: baghdad-1258, nota: "La stessa città, distrutta un’altra volta."}
   - {id: mahmud-ghazna, nota: "Un altro conquistatore dell’India diventato simbolo."}
+  - {id: costantinopoli-1453, nota: "La conquista ottomana che la sua vittoria ritardò."}
+  - {id: moghul, nota: "L’impero fondato in India da un suo discendente."}
 fonti:
   - {id: yazdi, tipo: primaria, citazione: "Sharaf al-Din Yazdi, Zafarnama, 1425, e Nizam al-Din Shami, Zafarnama, 1404", nota: "Storie di corte."}
   - {id: abru, tipo: primaria, citazione: "Hafiz-i Abru, cronaca, inizio XV secolo", nota: "Testimone a Isfahan, al servizio dei Timuridi."}

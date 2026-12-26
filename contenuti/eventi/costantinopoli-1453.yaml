@@ -1,0 +1,111 @@
+id: costantinopoli-1453
+titolo: La presa di Costantinopoli
+inizio: 1453
+fine: 1453
+dataTesto: 6 aprile - 29 maggio 1453
+periodoLocale: fine dell’impero bizantino; ascesa ottomana
+luoghi:
+  - {nome: Costantinopoli (Istanbul), lat: 41.01, lon: 28.97}
+  - {nome: Edirne, lat: 41.68, lon: 26.56}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, religioni]
+inBreve: "Una città ridotta a poche decine di migliaia di abitanti resiste quasi due mesi a un esercito enorme. Il sultano Mehmed II la prende con cannoni e navi trascinate via terra. Seguono uccisioni e la riduzione in schiavitù di gran parte dei superstiti. Poi il vincitore la ripopola, anche a forza, con cristiani, ebrei e musulmani."
+antefatti:
+  - {quando: "1204-1261", testo: "I crociati latini saccheggiano la città e la governano. L’impero che rinasce è povero e circondato.", fonti: [runciman], evento: costantinopoli-1204}
+  - {quando: "XIV secolo", testo: "Fazioni bizantine in guerra tra loro chiamano truppe ottomane. Gli Ottomani si stabiliscono in Europa e sottomettono i Balcani.", fonti: [inalcik, runciman]}
+  - {quando: "1439", testo: "L’imperatore accetta l’unione con Roma per avere soldati. Gran parte del popolo la rifiuta, e i soldati arrivano in numero minimo.", fonti: [ducas, runciman]}
+fatti:
+  - {testo: "Sfranze, incaricato di contare gli uomini, trovò 4.773 difensori greci. Con gli stranieri si arrivava forse a 7.000. Gli assedianti erano decine di migliaia.", fonti: [sfranze, barbaro, runciman]}
+  - {testo: "Mehmed offrì la vita in cambio della resa. L’imperatore Costantino XI rifiutò di consegnare la città.", fonti: [ducas, critobulo]}
+  - {testo: "Il 29 maggio le mura cedettero e la città fu saccheggiata. Critobulo, che scriveva per il sultano, indica circa 4.000 morti e oltre 50.000 prigionieri. Sono cifre non verificabili.", fonti: [critobulo, barbaro]}
+  - {testo: "Santa Sofia divenne moschea. Nel 1454 il sultano riconobbe un patriarca ortodosso, Gennadio.", fonti: [critobulo, inalcik]}
+potere:
+  rapporto: "Un impero in piena espansione contro una sola città con poche terre."
+  giustificazione: "La conquista era promessa da un detto attribuito al Profeta, e la città era un covo di intrighi."
+  riscontro: "La città ospitava davvero un pretendente ottomano e lo usò come minaccia. Non poteva però mettere in pericolo l’impero. Gli abitanti pagarono con la schiavitù il rifiuto del loro sovrano."
+  fonti: [tursun, ducas, critobulo]
+bilancio:
+  vantaggio: "Mehmed e lo Stato ottomano, i soldati che vendettero i prigionieri, i cristiani contrari a Roma che ebbero cariche."
+  danno: "Gli abitanti, uccisi, stuprati, venduti o separati dalle famiglie. Più tardi le comunità trasferite a forza per ripopolare."
+  prevale: "Gli Ottomani, fino al 1922."
+  fonti: [ducas, critobulo, inalcik]
+prospettive:
+  - parte: Mehmed II e gli Ottomani
+    ruolo: vincitore
+    sintesi: La città promessa, che nessuno prima di noi ha preso.
+    racconto: "Lo storico Tursun Beg descrive la vittoria come un dono di Dio e parla apertamente del bottino. Racconta anche che il sultano, davanti alle rovine del palazzo, recitò versi malinconici sulla caduta dei potenti."
+    voce: diretta
+    motivi:
+      obiettivi: "Una capitale tra due continenti, il controllo dello stretto, la gloria."
+      timori: "Una nuova crociata, il pretendente Orhan, i visir che lo giudicavano troppo giovane."
+      convinzioni: "Chi prende Costantinopoli eredita l’impero dei Romani."
+    fonti: [tursun, critobulo]
+  - parte: Abitanti e difensori
+    ruolo: vittima
+    sintesi: Difesi da pochi, traditi da tutti.
+    racconto: "Sfranze fu ridotto in schiavitù e riscattato. I suoi figli finirono nella casa del sultano, dove morirono. Ducas descrive le famiglie legate con corde e i neonati abbandonati."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la città e la fede."
+      timori: "Schiavitù e conversione. Per molti anche la sottomissione al papa."
+      convinzioni: "La città è protetta dalla Madre di Dio."
+    fonti: [sfranze, ducas]
+  - parte: Veneziani e genovesi
+    ruolo: terzo
+    sintesi: Combattiamo, e intanto pensiamo alle navi e ai conti.
+    racconto: "Il medico di bordo Barbaro elenca i veneziani morti sulle mura e accusa i genovesi. La colonia genovese di Galata si dichiarò neutrale, mentre alcuni suoi uomini combattevano in città. Il giorno dopo consegnò le chiavi."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare quartieri e traffici sul mar Nero."
+      timori: "Perdere tutto scegliendo la parte sbagliata."
+      convinzioni: "Con chiunque vinca bisognerà commerciare."
+    fonti: [barbaro, leonardo]
+  - parte: Comunità trasferite
+    ruolo: vittima
+    sintesi: Vivevamo altrove. Ci ordinarono di riempire una città vuota.
+    racconto: "Greci, armeni, turchi ed ebrei furono spostati da altre città per ordine del sultano. Il rabbino Elia Capsali loda Mehmed. Altri testi ebraici ricordano la deportazione come una sventura."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare nelle proprie case."
+      timori: "Perdere beni e legami."
+      convinzioni: "Obbedire, e ricostruire una comunità."
+    fonti: [capsali, inalcik]
+intreccio: "Ogni potenza cristiana promise aiuto a condizioni che gli abitanti non volevano pagare. Mehmed aveva bisogno di una vittoria per comandare davvero nel proprio palazzo. Costantino non poteva cedere la città senza smettere di essere imperatore."
+vociMancanti: "Mancano le voci delle persone vendute nei mercati, e dei soldati cristiani dei Balcani obbligati a servire nell’esercito ottomano."
+valutazione:
+  consenso:
+    - {testo: "La città era già spopolata e isolata. La sua caduta concluse un declino cominciato molto prima.", fonti: [runciman, inalcik]}
+  contesi:
+    - {testo: "Quanti furono uccisi e quanti resi schiavi.", fonti: [critobulo, barbaro, runciman]}
+    - {testo: "Se i quartieri che si arresero furono risparmiati. Fonti ottomane successive lo affermano.", fonti: [inalcik]}
+  miti:
+    - {mito: "La caduta chiuse le vie d’Oriente e costrinse l’Europa a cercare l’America.", realta: "Le spezie continuarono ad arrivare, soprattutto da Alessandria. Le esplorazioni portoghesi erano cominciate prima.", fonti: [inalcik]}
+    - {mito: "I dotti in fuga dal 1453 fecero nascere il Rinascimento.", realta: "Maestri greci insegnavano in Italia già da decenni.", fonti: [runciman]}
+certezza: {livello: alto, motivazione: "Ci sono testimoni greci, italiani e ottomani. Restano incerte le cifre."}
+conseguenze:
+  breve:
+    - {testo: "Il sultano prende il titolo di Cesare dei Romani e continua le conquiste nei Balcani.", fonti: [critobulo, inalcik]}
+  lungo:
+    - {testo: "Istanbul diventa in un secolo una delle città più grandi e varie del mondo.", fonti: [inalcik]}
+    - {testo: "Santa Sofia, museo dal 1934, torna moschea nel 2020 tra proteste e festeggiamenti.", fonti: [unesco]}
+lettura:
+  testo:
+    - "Mehmed offrì la resa, protesse poi la Chiesa ortodossa e ricostruì la città. Nessuna di queste cose gli dava il diritto di prenderla, né rende minore ciò che accadde alle famiglie legate con le corde."
+    - "Duecentocinquanta anni prima l’avevano saccheggiata dei cristiani, e nel 1453 altri cristiani guardarono da lontano. Raccontarla solo come scontro tra due religioni nasconde metà dei fatti."
+  fonti: [critobulo, ducas, tursun, runciman]
+collegati:
+  - {id: costantinopoli-1204, nota: "Il saccheggio latino da cui la città non si riprese."}
+  - {id: solimano, nota: "L’impero ottomano al suo massimo, un secolo dopo."}
+  - {id: tamerlano, nota: "La vittoria che aveva ritardato la conquista."}
+  - {id: scisma-1054, nota: "La divisione che rese difficile l’aiuto dell’Occidente."}
+fonti:
+  - {id: sfranze, tipo: primaria, citazione: "Giorgio Sfranze, Cronaca minore, circa 1477", nota: "Testimone, funzionario dell’imperatore."}
+  - {id: ducas, tipo: primaria, citazione: "Ducas, Historia turco-byzantina, circa 1462", nota: "Greco favorevole all’unione con Roma. Non era presente."}
+  - {id: critobulo, tipo: primaria, citazione: "Critobulo di Imbro, Storie, circa 1467", nota: "Greco che scrive per Mehmed."}
+  - {id: tursun, tipo: primaria, citazione: "Tursun Beg, Storia di Mehmed il Conquistatore, fine XV secolo", nota: "Funzionario ottomano, presente all’assedio."}
+  - {id: barbaro, tipo: primaria, citazione: "Nicolò Barbaro, Giornale dell’assedio di Costantinopoli, 1453", nota: "Testimone veneziano, ostile ai genovesi."}
+  - {id: leonardo, tipo: primaria, citazione: "Leonardo di Chio, lettera a papa Niccolò V, 16 agosto 1453"}
+  - {id: capsali, tipo: primaria, citazione: "Elia Capsali, Seder Eliyahu Zuta, 1523", nota: "Rabbino di Creta."}
+  - {id: unesco, tipo: primaria, citazione: "UNESCO, dichiarazione su Santa Sofia, 10 luglio 2020"}
+  - {id: runciman, tipo: secondaria, citazione: "S. Runciman, The Fall of Constantinople 1453, 1965"}
+  - {id: inalcik, tipo: secondaria, citazione: "H. İnalcık, «The Policy of Mehmed II toward the Greek Population of Istanbul», Dumbarton Oaks Papers 23, 1969-1970; The Ottoman Empire: The Classical Age, 1973", nota: "Storico turco, lavora sui registri ottomani."}

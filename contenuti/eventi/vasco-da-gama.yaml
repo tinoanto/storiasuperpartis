@@ -1,0 +1,116 @@
+id: vasco-da-gama
+titolo: Vasco da Gama e i cannoni nell’oceano Indiano
+inizio: 1497
+fine: 1515
+dataTesto: 1497-1515
+periodoLocale: Stato portoghese dell’India; regno degli Zamorin
+luoghi:
+  - {nome: Calicut (Kozhikode), lat: 11.26, lon: 75.78}
+  - {nome: Lisbona, lat: 38.71, lon: -9.14}
+  - {nome: Kilwa (Tanzania), lat: -8.96, lon: 39.5}
+  - {nome: Goa, lat: 15.5, lon: 73.91}
+  - {nome: Malacca, lat: 2.19, lon: 102.25}
+aree: [asia-meridionale, africa-subsahariana, europa]
+temi: [colonialismo, economia, guerre]
+inBreve: "Tre navi portoghesi arrivano in India intorno all’Africa. Trovano un oceano dove arabi, gujarati, swahili, ebrei e malesi commerciano da secoli senza che nessuno ne pretenda il possesso. Quattro anni dopo Vasco da Gama torna con una flotta da guerra e brucia una nave di pellegrini. Da allora per navigare serve il permesso dei nuovi venuti."
+antefatti:
+  - {quando: "dal I millennio a.C.", testo: "I monsoni collegano Africa orientale, Arabia, India e Asia sudorientale. I porti vivono di mercanti stranieri.", fonti: [pearson]}
+  - {quando: "1405-1433", testo: "Le grandi flotte cinesi visitano Calicut, poi si ritirano.", fonti: [pearson], evento: zheng-he}
+  - {quando: "XV secolo", testo: "Il Portogallo scende lungo l’Africa in cerca d’oro, schiavi e spezie. Una bolla del 1455 lo autorizza a ridurre in schiavitù i non cristiani.", fonti: [bolla, subrahmanyam]}
+fatti:
+  - {testo: "Nel maggio 1498 Gama raggiunse Calicut con un pilota imbarcato a Malindi. I suoi doni, tra cui stoffe e cappelli, fecero ridere i funzionari dello Zamorin.", fonti: [roteiro]}
+  - {testo: "Nel 1500 Cabral sequestrò una nave a Calicut. Una folla uccise circa cinquanta portoghesi. Cabral fece uccidere equipaggi e bombardò la città.", fonti: [anonimo1500, subrahmanyam]}
+  - {testo: "Nel 1502 Gama fermò la nave Miri, che tornava dalla Mecca. Rifiutò il riscatto e la bruciò con a bordo centinaia di persone, donne e bambini compresi.", fonti: [lopes]}
+  - {testo: "Davanti a Calicut fece impiccare e mutilare decine di pescatori e marinai catturati. Mani e piedi furono spediti allo Zamorin.", fonti: [lopes]}
+  - {testo: "Tra il 1505 e il 1511 i portoghesi saccheggiarono Kilwa e Mombasa e presero Goa e Malacca. A Goa Albuquerque scrisse di non aver lasciato in vita un solo musulmano.", fonti: [albuquerque, malibari]}
+potere:
+  rapporto: "Pochi uomini con navi robuste e molti cannoni, contro mercanti in gran parte disarmati e regni che guardavano alla terra."
+  giustificazione: "I musulmani sono nemici della fede, e il re di Portogallo è signore della navigazione."
+  riscontro: "Calicut li aveva lasciati commerciare. Il re si nominò signore di un mare su cui non aveva alcun diritto. Vendette lasciapassare a chi lo percorreva da secoli."
+  fonti: [lopes, malibari, pearson]
+bilancio:
+  vantaggio: "La Corona portoghese, i mercanti e banchieri d’Europa. In India il re di Cochin, rivale di Calicut."
+  danno: "I passeggeri della Miri, i marinai mutilati, gli abitanti di Goa e delle città swahili, i mercanti musulmani del Malabar."
+  prevale: "Il Portogallo sul mare per circa un secolo, senza mai controllare tutto il commercio."
+  fonti: [lopes, malibari, subrahmanyam]
+prospettive:
+  - parte: Portoghesi
+    ruolo: vincitore
+    sintesi: Veniamo a cercare cristiani e spezie.
+    racconto: "Così rispose il primo uomo sbarcato a due tunisini che gli chiedevano, in castigliano, chi diavolo l’avesse portato lì. Lo scrivano Tomé Lopes racconta la Miri con orrore: le donne alzavano i bambini perché li salvassero, e Gama guardava da un’apertura."
+    voce: diretta
+    motivi:
+      obiettivi: "Pepe senza intermediari, alleati contro l’islam, onori."
+      timori: "Gli inganni dei mercanti rivali, il ritorno a mani vuote."
+      convinzioni: "Con i musulmani la guerra è permanente."
+    lente: "I cronisti ufficiali successivi attenuarono o giustificarono l’episodio."
+    fonti: [roteiro, lopes]
+  - parte: Lo Zamorin di Calicut
+    ruolo: sconfitto
+    sintesi: Il mio porto è aperto a tutti. Non caccerò chi vi abita da sempre.
+    racconto: "Gama pretese che espellesse migliaia di famiglie musulmane. Rifiutò. Per un secolo i suoi ammiragli, i Kunjali, combatterono i portoghesi."
+    voce: altrui
+    motivi:
+      obiettivi: "Tasse sul commercio, prestigio sui re vicini."
+      timori: "Che gli stranieri si alleassero con Cochin."
+      convinzioni: "La protezione dei mercanti è dovere del re."
+    fonti: [lopes, malibari]
+  - parte: Musulmani del Malabar e viaggiatori
+    ruolo: vittima
+    sintesi: Vivevamo bene tra gli indù. Poi vennero i Franchi.
+    racconto: "Zayn al-Din al-Malibari, negli anni 1580, elenca navi bruciate, moschee distrutte, pellegrini impediti. Loda i re indù che proteggevano i musulmani, e chiama alla resistenza."
+    voce: diretta
+    motivi:
+      obiettivi: "Commercio e pellegrinaggio liberi."
+      timori: "Cattura, conversione forzata, morte."
+      convinzioni: "Difendersi è un obbligo religioso."
+    fonti: [malibari]
+  - parte: Città swahili
+    ruolo: vittima
+    sintesi: Pagavamo il tributo, e vennero comunque a prendere tutto.
+    racconto: "La Cronaca di Kilwa ricorda l’inganno di Gama, che minacciò il sultano a bordo della sua nave, e il saccheggio del 1505. Malindi invece si alleò con i portoghesi contro la rivale Mombasa."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare padrone del commercio dell’oro."
+      timori: "Il cannone, e le città vicine."
+      convinzioni: "Il mare appartiene a chi lo sa usare."
+    fonti: [kilwa]
+intreccio: "I portoghesi avevano merci che pochi volevano e un debito da ripagare. Dove non bastava lo scambio, misero i cannoni. Le rivalità tra porti offrirono loro alleati. Così venderono sicurezza da un pericolo che erano soprattutto loro."
+vociMancanti: "Nessuno dei passeggeri della Miri poté scrivere. Dei bambini sottratti alla nave e battezzati in Portogallo restano poche righe."
+valutazione:
+  consenso:
+    - {testo: "I portoghesi introdussero nell’oceano Indiano la pretesa di un monopolio navale armato, con lasciapassare obbligatori.", fonti: [pearson, subrahmanyam]}
+  contesi:
+    - {testo: "Quanto cambiò davvero il commercio asiatico. Molte rotte continuarono, spesso evitando i portoghesi.", fonti: [pearson, subrahmanyam]}
+    - {testo: "Quante persone fossero sulla Miri. I testimoni vanno da circa 200 a oltre 380.", fonti: [lopes, subrahmanyam]}
+  miti:
+    - {mito: "Gama scoprì la via per l’India.", realta: "Aprì ai portoghesi un percorso intorno all’Africa. L’ultimo tratto era noto a tutti i piloti della zona.", fonti: [roteiro, pearson]}
+    - {mito: "Lo guidò il celebre navigatore arabo Ibn Majid.", realta: "Il racconto è di una fonte tarda. Il pilota era probabilmente un gujarati.", fonti: [subrahmanyam]}
+    - {mito: "Prima era un mare di pace.", realta: "Pirati e guerre locali c’erano. Mancava chi pretendesse tutto il mare.", fonti: [pearson]}
+certezza: {livello: alto, motivazione: "Le violenze sono raccontate da testimoni portoghesi. Le fonti indiane e swahili le confermano nel complesso."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1509 la flotta portoghese batte a Diu una coalizione di mamelucchi e gujarati.", fonti: [pearson]}
+  lungo:
+    - {testo: "Olandesi e inglesi riprendono il modello del commercio armato e lo spingono oltre.", fonti: [pearson]}
+    - {testo: "Goa resta portoghese fino al 1961.", fonti: [subrahmanyam]}
+lettura:
+  testo:
+    - "Il viaggio del 1498 fu una prova di coraggio e di abilità. La nave Miri mostra a che cosa servì. A raccontarlo fu un portoghese, e questo dice che anche a bordo qualcuno sapeva di assistere a un delitto."
+    - "Chiamare scoperta l’arrivo in un porto pieno di gente significa guardare solo dal ponte di quelle navi. Dal molo di Calicut si vide arrivare un cliente, e poi un padrone che nessuno aveva chiamato."
+  fonti: [roteiro, lopes, malibari, pearson]
+collegati:
+  - {id: zheng-he, nota: "Le flotte cinesi nello stesso oceano."}
+  - {id: grande-zimbabwe, nota: "L’oro che passava per Kilwa e Sofala."}
+  - {id: banda, nota: "Il commercio armato degli olandesi, un secolo dopo."}
+  - {id: tratta-atlantica, nota: "L’altra impresa portoghese degli stessi decenni."}
+fonti:
+  - {id: roteiro, tipo: primaria, citazione: "Roteiro del primo viaggio di Vasco da Gama, attribuito ad Álvaro Velho, 1497-1499"}
+  - {id: lopes, tipo: primaria, citazione: "Tomé Lopes, Navigazione verso le Indie orientali, 1502-1503, in Ramusio", nota: "Testimone portoghese, critico."}
+  - {id: anonimo1500, tipo: primaria, citazione: "Relazione del pilota anonimo sul viaggio di Cabral, 1500-1501"}
+  - {id: malibari, tipo: primaria, citazione: "Zayn al-Din al-Malibari, Tuhfat al-mujahidin, circa 1583", nota: "Voce musulmana del Malabar."}
+  - {id: kilwa, tipo: primaria, citazione: "Cronaca di Kilwa, circa 1520"}
+  - {id: albuquerque, tipo: primaria, citazione: "Afonso de Albuquerque, lettera al re Manuele, 22 dicembre 1510", nota: "Ammissione del responsabile."}
+  - {id: bolla, tipo: primaria, citazione: "Niccolò V, bolla Romanus Pontifex, 1455"}
+  - {id: subrahmanyam, tipo: secondaria, citazione: "S. Subrahmanyam, The Career and Legend of Vasco da Gama, 1997", nota: "Storico indiano, usa fonti di tutte le parti."}
+  - {id: pearson, tipo: secondaria, citazione: "M. Pearson, The Indian Ocean, 2003"}

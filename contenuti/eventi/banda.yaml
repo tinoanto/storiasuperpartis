@@ -96,6 +96,7 @@ collegati:
   - {id: tasmania, nota: "Un altro popolo di un’isola quasi cancellato."}
   - {id: congo, nota: "Un’altra impresa privata con poteri di Stato."}
   - {id: indonesia-1965, nota: "Una strage nella stessa nazione, tre secoli dopo."}
+  - {id: vasco-da-gama, nota: "Il primo commercio armato europeo in Asia."}
 fonti:
   - {id: voc, tipo: primaria, citazione: "J. P. Coen, lettere ai direttori della VOC, 1614-1623 (ed. H. T. Colenbrander, 1919-1953)", nota: "Documenti del responsabile: ammettono lo scopo, presentano la conquista come legittima."}
   - {id: relazione, tipo: primaria, citazione: "Relazione anonima sulla conquista di Banda, 1621, attribuita a Nicolas van Waert", nota: "Testimone olandese critico. L’attribuzione è incerta."}

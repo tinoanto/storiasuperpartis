@@ -105,6 +105,7 @@ collegati:
   - {id: egira, nota: "La comunità fondata dal nonno di Husayn."}
   - {id: conquiste-arabe, nota: "L’impero che rese il califfato una posta enorme."}
   - {id: baghdad-1258, nota: "La fine del califfato abbaside."}
+  - {id: safavidi, nota: "La dinastia che fece dell’Iran un paese sciita."}
 fonti:
   - {id: abumikhnaf, tipo: primaria, citazione: "Abu Mikhnaf (morto nel 774), racconto dell’uccisione di Husayn, conservato in al-Tabari", nota: "Kufano, con simpatie per gli Alidi."}
   - {id: tabari, tipo: primaria, citazione: "Al-Tabari, Storia dei profeti e dei re, anni 60-66 dell’egira, circa 915", nota: "Sunnita. Riporta versioni diverse."}

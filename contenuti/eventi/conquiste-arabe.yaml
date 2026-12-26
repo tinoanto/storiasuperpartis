@@ -105,6 +105,7 @@ collegati:
   - {id: karbala, nota: "La frattura interna ai vincitori."}
   - {id: gerusalemme-1099, nota: "Un’altra conquista in nome di Dio, nella stessa città."}
   - {id: traduzioni-baghdad, nota: "Il mondo colto che ne nacque."}
+  - {id: granada-1492, nota: "La fine di al-Andalus."}
 fonti:
   - {id: sofronio, tipo: primaria, citazione: "Sofronio di Gerusalemme, omelie di Natale (634) e dell’Epifania", nota: "Contemporaneo, voce dei cristiani assediati."}
   - {id: ishoyahb, tipo: primaria, citazione: "Isho’yahb III, Lettera 14C, metà del VII secolo", nota: "Contemporaneo, vescovo della Chiesa d’Oriente."}

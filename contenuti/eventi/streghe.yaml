@@ -1,0 +1,117 @@
+id: streghe
+titolo: La caccia alle streghe
+inizio: 1560
+fine: 1650
+dataTesto: circa 1560-1650, con casi dal 1430 al 1782
+periodoLocale: Europa della prima età moderna
+luoghi:
+  - {nome: Bamberga, lat: 49.89, lon: 10.89}
+  - {nome: Würzburg, lat: 49.79, lon: 9.95}
+  - {nome: Zugarramurdi (Navarra), lat: 43.27, lon: -1.54}
+  - {nome: Edimburgo, lat: 55.95, lon: -3.19}
+  - {nome: Triora (Liguria), lat: 43.99, lon: 7.76}
+aree: [europa]
+temi: [religioni, diritti]
+inBreve: "Tra quaranta e sessantamila persone sono giustiziate in Europa per un delitto impossibile. Circa tre su quattro sono donne, spesso anziane e povere. Non accade nel Medioevo più buio, ma nell’età di Galileo, e in gran parte davanti a tribunali laici. Le accuse partono quasi sempre dai vicini."
+antefatti:
+  - {quando: "XIII-XV secolo", testo: "Gli strumenti nati contro gli eretici si estendono alla magia. Si forma l’idea di una setta che adora il diavolo.", fonti: [levack], evento: catari}
+  - {quando: "1486", testo: "Esce il Martello delle streghe del domenicano Kramer, che descrive le donne come più inclini al male. La stampa ne moltiplica le copie.", fonti: [kramer], evento: stampa}
+  - {quando: "dal 1560", testo: "Estati fredde, grandinate e carestie colpiscono l’Europa centrale. Guerre di religione e nuove Chiese rendono ovunque urgente la caccia al male.", fonti: [behringer]}
+fatti:
+  - {testo: "Gli storici stimano circa 90-110.000 processi e 40-60.000 esecuzioni. Quasi metà avvenne in terre tedesche.", fonti: [levack, behringer]}
+  - {testo: "La tortura produceva confessioni e altri nomi. A Bamberga e Würzburg, tra il 1626 e il 1631, morirono centinaia di persone, compresi bambini, sacerdoti e magistrati.", fonti: [junius, spee, behringer]}
+  - {testo: "Le donne furono in media il 75-80 per cento. In Islanda e in Normandia furono condannati soprattutto uomini.", fonti: [levack, roper]}
+  - {testo: "In Spagna l’inquisitore Salazar interrogò quasi 2.000 persone. Concluse nel 1612 che non c’erano prove di alcuna stregoneria. Le condanne cessarono quasi del tutto.", fonti: [salazar, henningsen]}
+potere:
+  rapporto: "Un’accusata sola, spesso analfabeta, davanti a un tribunale che poteva torturarla finché confessava."
+  giustificazione: "È un crimine così segreto e grave che le regole normali non valgono."
+  riscontro: "Dove si chiedevano prove e si limitava la tortura, le streghe sparivano. A volte i beni dei condannati finivano ai giudici."
+  fonti: [bodin, spee, salazar]
+bilancio:
+  vantaggio: "Principi e giudici in cerca di autorità, carnefici, accusatori liberati da un debito o da un rancore."
+  danno: "Le persone uccise e torturate, in maggioranza donne, e i loro figli, che portavano il marchio."
+  prevale: "Nel Settecento lo scetticismo dei giudici. Leggi e sentenze spensero i roghi, non la credenza."
+  fonti: [levack, junius, roper]
+prospettive:
+  - parte: Accusate e accusati
+    ruolo: vittima
+    sintesi: Innocente sono venuto in prigione, innocente sono stato torturato, innocente devo morire.
+    racconto: "Lo scrisse nel 1628 Johannes Junius, borgomastro di Bamberga, alla figlia Veronica, con le mani rovinate dalla tortura. Spiega che il boia stesso lo pregò di inventare qualcosa. Delle donne restano quasi solo i verbali."
+    voce: diretta
+    motivi:
+      obiettivi: "Fermare il dolore, salvare l’anima e il nome."
+      timori: "Dover accusare altri innocenti."
+      convinzioni: "Dio conosce la verità. Qualcuna finì per credersi strega."
+    fonti: [junius, spee]
+  - parte: Vicini che accusavano
+    ruolo: responsabile
+    sintesi: Mi guardò, e il giorno dopo il bambino si ammalò.
+    racconto: "Nei processi inglesi e tedeschi ricorre la stessa storia: un’elemosina rifiutata, una maledizione borbottata, poi una disgrazia. Molte accusatrici erano donne. Avevano perso figli e cercavano una causa."
+    voce: diretta
+    motivi:
+      obiettivi: "Spiegare e fermare una sventura."
+      timori: "Fame, malattia, impotenza."
+      convinzioni: "Le parole possono uccidere."
+    fonti: [processi, roper]
+  - parte: Giudici e demonologi
+    ruolo: responsabile
+    sintesi: Chi dubita delle streghe è forse una di loro.
+    racconto: "Jean Bodin, grande giurista e teorico dello Stato, chiese pene feroci e l’uso di bambini come testimoni. Giacomo VI di Scozia assistette a interrogatori, convinto di essere stato colpito da una tempesta magica."
+    voce: diretta
+    motivi:
+      obiettivi: "Un paese puro e obbediente."
+      timori: "Una congiura del demonio alla vigilia della fine."
+      convinzioni: "Le confessioni concordano, dunque sono vere."
+    fonti: [bodin, giacomo, kramer]
+  - parte: Critici del tempo
+    ruolo: osservatore
+    sintesi: Torturate me, e confesserò anch’io.
+    racconto: "Il gesuita Friedrich Spee, confessore dei condannati, scrisse in forma anonima che non ne aveva trovato uno colpevole. Il medico Weyer parlava di donne malate. Salazar osservò che non c’erano streghe finché non se ne parlava."
+    voce: diretta
+    interessi: "Giustizia e fede ragionevole. Quasi tutti credevano comunque al diavolo."
+    fonti: [spee, weyer, salazar]
+intreccio: "Una grandinata, una vicina antipatica, un predicatore, un codice che ammetteva la tortura. Ognuno da solo non bastava. Insieme producevano nomi, e ogni nome ne produceva altri, finché l’accusa arrivava alla famiglia del giudice."
+vociMancanti: "Le parole delle donne passano per la mano dell’uomo che trascriveva, e per la corda. Molti archivi sono perduti. I figli dei condannati non hanno quasi lasciato memoria."
+valutazione:
+  consenso:
+    - {testo: "Il culmine fu tra il 1560 e il 1650, non nel Medioevo. Cattolici e protestanti perseguitarono entrambi.", fonti: [levack, behringer]}
+    - {testo: "Tribunali locali deboli furono più feroci di quelli centrali.", fonti: [levack, henningsen]}
+  contesi:
+    - {testo: "Perché soprattutto donne. Si discutono misoginia, posizione economica, paure legate alla maternità.", fonti: [roper, levack]}
+    - {testo: "Quanto pesò il clima rispetto a religione e politica.", fonti: [behringer, levack]}
+  miti:
+    - {mito: "Furono uccise nove milioni di streghe.", realta: "È un calcolo sbagliato di un erudito tedesco del Settecento, ripetuto poi dalla propaganda, anche nazista.", fonti: [behringer]}
+    - {mito: "Fu opera soprattutto dell’Inquisizione.", realta: "La maggior parte delle condanne venne da tribunali laici. Le inquisizioni spagnola e romana furono più prudenti, pur avendo le loro vittime.", fonti: [levack, henningsen]}
+    - {mito: "Erano guaritrici o sacerdotesse di un’antica religione.", realta: "Alcune curavano, ma la gran parte erano persone comuni. Non ci sono prove di un culto nascosto.", fonti: [levack, roper]}
+certezza: {livello: medio, motivazione: "Migliaia di processi si conservano. Il totale è una stima, perché molti archivi mancano."}
+conseguenze:
+  breve:
+    - {testo: "Dal 1650 giudici e governi limitano tortura e accuse.", fonti: [levack]}
+  lungo:
+    - {testo: "Nel 1782 Anna Göldi è decapitata in Svizzera. Nel 2008 il cantone la riabilita.", fonti: [behringer]}
+    - {testo: "Nel 2021 l’ONU condanna le violenze legate ad accuse di stregoneria, che uccidono ancora in diversi paesi.", fonti: [onu]}
+lettura:
+  testo:
+    - "Chi accusava aveva spesso un dolore vero, e chi giudicava aveva spesso studiato. È questo che dovrebbe inquietare. Non servivano mostri, bastava una spiegazione semplice e una procedura senza difesa."
+    - "Salazar non era un uomo moderno e indossava l’abito dell’Inquisizione. Fece una cosa sola: chiese le prove. Migliaia di persone sono vissute per questo, e altre migliaia sono morte perché altrove nessuno lo fece."
+  fonti: [junius, spee, salazar, processi]
+collegati:
+  - {id: riforma, nota: "Le Chiese divise e in gara di purezza."}
+  - {id: catari, nota: "Dove nacquero le procedure contro l’eresia."}
+  - {id: galileo, nota: "Un altro processo della stessa epoca."}
+  - {id: guerre-religione-francia, nota: "La violenza religiosa degli stessi decenni."}
+  - {id: suffragio, nota: "Il lungo cammino delle donne verso i diritti."}
+fonti:
+  - {id: junius, tipo: primaria, citazione: "Johannes Junius, lettera alla figlia Veronica, 24 luglio 1628, Staatsbibliothek Bamberg"}
+  - {id: spee, tipo: primaria, citazione: "Friedrich Spee, Cautio criminalis, 1631"}
+  - {id: weyer, tipo: primaria, citazione: "Johann Weyer, De praestigiis daemonum, 1563"}
+  - {id: salazar, tipo: primaria, citazione: "Alonso de Salazar Frías, relazioni all’Inquisizione spagnola, 1612-1614"}
+  - {id: kramer, tipo: primaria, citazione: "Heinrich Kramer, Malleus maleficarum, 1486", nota: "Voce dei persecutori."}
+  - {id: bodin, tipo: primaria, citazione: "Jean Bodin, De la démonomanie des sorciers, 1580", nota: "Voce dei persecutori."}
+  - {id: giacomo, tipo: primaria, citazione: "Giacomo VI di Scozia, Daemonologie, 1597, e News from Scotland, 1591"}
+  - {id: processi, tipo: primaria, citazione: "Atti di processi per stregoneria, Augusta ed Essex, XVI-XVII secolo"}
+  - {id: onu, tipo: primaria, citazione: "Consiglio dei diritti umani dell’ONU, risoluzione 47/8, luglio 2021"}
+  - {id: levack, tipo: secondaria, citazione: "B. P. Levack, The Witch-Hunt in Early Modern Europe, 4ª ed. 2016"}
+  - {id: behringer, tipo: secondaria, citazione: "W. Behringer, Witches and Witch-Hunts: A Global History, 2004"}
+  - {id: roper, tipo: secondaria, citazione: "L. Roper, Witch Craze: Terror and Fantasy in Baroque Germany, 2004"}
+  - {id: henningsen, tipo: secondaria, citazione: "G. Henningsen, The Witches’ Advocate, 1980"}
