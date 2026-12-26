@@ -1,0 +1,105 @@
+id: cambogia
+titolo: La Cambogia dei Khmer Rossi
+inizio: 1975
+fine: 1979
+dataTesto: 17 aprile 1975 - 7 gennaio 1979
+periodoLocale: Kampuchea Democratica; guerre d’Indocina
+luoghi:
+  - {nome: Phnom Penh, lat: 11.56, lon: 104.92}
+aree: [asia-sudorientale]
+temi: [diritti, guerre]
+inBreve: "I Khmer Rossi svuotano le città, aboliscono denaro, scuole e religione e trasformano il Paese in un campo di lavoro. In meno di quattro anni muore circa un quinto della popolazione. Un tribunale ha riconosciuto il genocidio di vietnamiti e cham."
+fatti:
+  - {testo: "Morirono tra circa 1,5 e 2 milioni di persone, per esecuzioni, fame, lavoro e malattie.", fonti: [kiernan, chandler]}
+  - {testo: "Nella prigione S-21 di Phnom Penh entrarono almeno 12.000 persone; ne sopravvissero pochissime.", fonti: [vannnath, chandler]}
+  - {testo: "Nel 2018 il tribunale sostenuto dall’ONU condannò Nuon Chea per il genocidio dei cham e dei vietnamiti, Khieu Samphan per quello dei vietnamiti.", fonti: [eccc]}
+potere:
+  rapporto: "Un partito segreto e armato con potere di vita e di morte su un popolo intero, affamato e senza vie di fuga. Prima, un Paese piccolo era stato bombardato e usato da potenze molto più grandi."
+  giustificazione: "Il regime parlò di uguaglianza, indipendenza e di nemici nascosti ovunque, al servizio di Vietnam e CIA."
+  riscontro: "L’uguaglianza fu fame per tutti tranne i capi. Le confessioni di spionaggio erano estorte con la tortura. L’invasione vietnamita, temuta a parole, fu provocata anche dagli attacchi del regime oltre confine."
+  fonti: [polpot, vannnath, chandler]
+prospettive:
+  - parte: Popolazione cambogiana
+    ruolo: vittima
+    sintesi: "Tenerti non è un guadagno, perderti non è una perdita."
+    racconto: "La frase, ripetuta ai deportati dalle città, torna in molte memorie. Raccontano fame, figli separati dai genitori, silenzio per non essere uccisi. Anche i contadini, in nome dei quali si governava, morirono in massa."
+    voce: diretta
+    motivi:
+      obiettivi: "Arrivare vivi al giorno dopo e ritrovare la famiglia."
+      timori: "Essere riconosciuti come istruiti, o denunciati, anche dai figli."
+      convinzioni: "All’inizio molti speravano solo che la guerra fosse finita."
+    fonti: [panh, vannnath]
+  - parte: Cham, vietnamiti e altre minoranze
+    ruolo: vittima
+    sintesi: "Uccisi per ciò che eravamo."
+    racconto: "Ai cham musulmani furono vietati lingua, preghiera e abiti. I vietnamiti rimasti furono cercati e uccisi, spesso famiglie intere."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare la fede e la comunità; fuggire."
+      timori: "Lo sterminio."
+      convinzioni: "Si può essere cambogiani e diversi."
+    lente: "Le testimonianze sono state accolte in tribunale solo trent’anni dopo."
+    fonti: [eccc, kiernan]
+  - parte: Khmer Rossi
+    ruolo: responsabile
+    sintesi: "Ricominciare da zero, senza nessuno."
+    racconto: "Pol Pot proclamò una rivoluzione senza modelli. I capi avevano studiato a Parigi, molti soldati erano ragazzi di campagna cresciuti sotto le bombe. In tribunale i dirigenti negarono o accusarono il Vietnam."
+    voce: diretta
+    motivi:
+      obiettivi: "Un Paese autosufficiente, puro e potente, senza classi."
+      timori: "Il Vietnam e i traditori interni, visti in numero sempre maggiore."
+      convinzioni: "Le città e l’istruzione corrompono; le vite sono sacrificabili."
+    lente: "Il partito nascose la propria identità perfino al Paese."
+    fonti: [polpot, eccc]
+  - parte: Vietnam
+    ruolo: vincitore
+    sintesi: "Ci siamo difesi e abbiamo liberato un popolo."
+    racconto: "Dopo ripetuti massacri nei villaggi di confine, l’esercito vietnamita rovesciò il regime. Restò dieci anni. Molti cambogiani ricordano insieme la liberazione e l’occupazione."
+    voce: altrui
+    motivi:
+      obiettivi: "Fermare gli attacchi e avere un governo amico."
+      timori: "L’accerchiamento da parte della Cina e del suo alleato."
+      convinzioni: "Un intervento era l’unica soluzione."
+    fonti: [kiernan, chandler]
+  - parte: Stati Uniti, Cina e ONU
+    ruolo: terzo
+    sintesi: "Il nemico del mio nemico."
+    racconto: "Gli Stati Uniti avevano bombardato la Cambogia fino al 1973. La Cina armò i Khmer Rossi. Dopo il 1979, per ostilità al Vietnam, entrambi e molti Paesi occidentali appoggiarono il seggio all’ONU del governo rovesciato."
+    voce: altrui
+    motivi:
+      obiettivi: "Vincere la guerra in Vietnam, poi isolare Hanoi e Mosca."
+      timori: "L’influenza sovietica nella regione."
+      convinzioni: "Il crimine di un regime si può mettere da parte se serve alla strategia."
+    fonti: [kiernan, short]
+intreccio: "Una guerra altrui destabilizzò il Paese e diede reclute a un piccolo gruppo estremista. Quel gruppo, al potere, scambiò ogni fallimento per tradimento. Quando fu rovesciato, i grandi guardarono chi l’aveva fatto cadere, non ciò che aveva commesso."
+vociMancanti: "I giovani quadri che furono carnefici e poi vittime delle purghe. Le donne sposate a forza, i cambogiani uccisi dai bombardamenti e mai contati."
+valutazione:
+  consenso:
+    - {testo: "Il regime è responsabile della morte di circa un cambogiano su cinque.", fonti: [kiernan, chandler]}
+  contesi:
+    - {testo: "Se si possa chiamare genocidio l’insieme delle uccisioni. La Convenzione non protegge i gruppi politici; il tribunale lo ha riconosciuto per le minoranze e ha parlato di crimini contro l’umanità per gli altri.", fonti: [eccc]}
+    - {testo: "Quanto i bombardamenti americani aiutarono i Khmer Rossi. Kiernan li ritiene un fattore importante, Short più limitato.", fonti: [kiernan, short]}
+  miti:
+    - {mito: "Fu la follia di un solo uomo.", realta: "Ci furono un partito, ordini, registri e migliaia di esecutori, dentro una guerra internazionale.", fonti: [chandler, eccc]}
+certezza: {livello: alto, motivazione: "Archivi della prigione, fosse, demografia e processi concordano. Il totale resta una stima."}
+conseguenze:
+  breve:
+    - {testo: "Carestia, centinaia di migliaia di profughi e guerra civile fino agli anni Novanta.", fonti: [chandler]}
+  lungo:
+    - {testo: "Solo tre dirigenti sono stati condannati dal tribunale internazionale. Pol Pot morì nel 1998 senza un processo simile.", fonti: [eccc, short]}
+lettura:
+  testo:
+    - "I Khmer Rossi parlavano dei poveri e uccisero soprattutto poveri. La promessa di giustizia non era solo una maschera: qualcuno ci credette davvero, e questo rese più facile non fermarsi. Le bombe americane aiutano a capire da dove vennero le reclute, non chi diede gli ordini."
+    - "Il Vietnam mise fine allo sterminio per ragioni proprie, e per questo il mondo lo punì. Stati che parlavano di diritti umani difesero il seggio dei carnefici. In questa storia nessuna potenza guardò prima di tutto ai cambogiani."
+  fonti: [polpot, panh, eccc, kiernan]
+collegati:
+  - {id: holodomor, nota: "Requisizioni e fame prodotte da un progetto politico."}
+  - {id: ruanda, nota: "Un altro genocidio che le potenze scelsero di non vedere."}
+fonti:
+  - {id: polpot, tipo: primaria, citazione: "Pol Pot, discorso del 27 settembre 1977"}
+  - {id: vannnath, tipo: primaria, citazione: "Vann Nath, A Cambodian Prison Portrait, 1998", nota: "Pittore, uno dei pochi sopravvissuti di S-21."}
+  - {id: panh, tipo: primaria, citazione: "R. Panh, C. Bataille, L’eliminazione, ed. or. 2012"}
+  - {id: eccc, tipo: primaria, citazione: "Camere straordinarie nei tribunali della Cambogia, caso 002/02, sentenza del 16 novembre 2018"}
+  - {id: kiernan, tipo: secondaria, citazione: "B. Kiernan, The Pol Pot Regime, 1996"}
+  - {id: chandler, tipo: secondaria, citazione: "D. Chandler, Voices from S-21, 1999"}
+  - {id: short, tipo: secondaria, citazione: "P. Short, Pol Pot. Anatomia di uno sterminio, ed. or. 2004"}

@@ -52,7 +52,7 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
       <section className="prospettive">
         <h2>Le ragioni di ogni parte</h2>
         <p className="avviso">Sintesi delle fonti, non citazioni. Le colonne hanno la stessa larghezza, le responsabilità no.</p>
-        <div className="colonne" style={{ '--parti': e.prospettive.length, '--righe': approfondita ? 8 : 7 } as React.CSSProperties}>
+        <div className={`colonne ${e.prospettive.length > 5 ? 'due-file' : ''}`} style={{ '--parti': e.prospettive.length > 5 ? 3 : e.prospettive.length, '--righe': approfondita ? 8 : 7 } as React.CSSProperties}>
           {e.prospettive.map((p) => (
             <section key={p.parte} className={`parte ruolo-${p.ruolo}`}>
               <p className="ruolo">{NOMI_RUOLI[p.ruolo]}</p>

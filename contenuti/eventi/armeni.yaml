@@ -86,7 +86,7 @@ lettura:
   fonti: [talat, akcam, suny, ministero]
 collegati:
   - {id: shoah, nota: "Un altro sterminio in cui un gruppo fu dichiarato nemico interno. Contesti e metodi restano diversi."}
-  - {id: gaza, nota: "La stessa parola, genocidio, qui accolta dalla maggior parte degli storici, là ancora davanti a un giudice."}
+  - {id: gaza, nota: "La stessa parola, genocidio, qui accolta dalla maggior parte degli storici, là affermata da un’inchiesta dell’ONU e ancora davanti a un giudice."}
 fonti:
   - {id: legge, tipo: primaria, citazione: "Legge ottomana provvisoria sulle deportazioni, fine maggio 1915"}
   - {id: morgenthau, tipo: primaria, citazione: "H. Morgenthau, Ambassador Morgenthau’s Story, 1918", nota: "L’autore era ambasciatore di un Paese che nel 1917 era entrato in guerra contro la Germania, alleata degli ottomani."}

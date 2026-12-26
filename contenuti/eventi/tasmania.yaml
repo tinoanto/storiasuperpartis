@@ -1,0 +1,88 @@
+id: tasmania
+titolo: La guerra nera in Tasmania
+inizio: 1824
+fine: 1832
+dataTesto: 1824-1832 circa
+periodoLocale: Colonia britannica della Terra di Van Diemen
+luoghi:
+  - {nome: Oatlands, lat: -42.3, lon: 147.37}
+  - {nome: Isola Flinders, lat: -40.0, lon: 148.05}
+aree: [oceania]
+temi: [colonialismo, guerre, diritti]
+inBreve: "I coloni britannici occupano le terre di caccia degli aborigeni della Tasmania. Segue una guerra feroce. In meno di dieci anni la popolazione aborigena dell’isola principale è quasi annientata e i superstiti sono deportati. I discendenti esistono ancora oggi."
+fatti:
+  - {testo: "Dagli anni Venti dell’Ottocento pecore e coloni si moltiplicarono nelle pianure centrali. Aumentarono rapimenti di donne, rappresaglie e attacchi alle fattorie.", fonti: [ryan, clements]}
+  - {testo: "Morirono oltre 200 coloni e un numero molto maggiore di aborigeni, probabilmente centinaia, spesso in assalti notturni ai loro fuochi.", fonti: [clements, ryan]}
+  - {testo: "Nel 1828 il governatore Arthur proclamò la legge marziale. Tra il 1832 e il 1835 quasi tutti i superstiti, poco più di 200, furono portati sull’isola Flinders, dove molti morirono.", fonti: [arthur, robinson, ryan]}
+potere:
+  rapporto: "Migliaia di coloni, soldati e detenuti armati, con un impero alle spalle, contro poche centinaia di persone già colpite dalle malattie. In alcuni anni la guerriglia aborigena mise davvero in difficoltà la colonia."
+  giustificazione: "I coloni parlarono di autodifesa contro selvaggi. Il governo disse di voler proteggere gli aborigeni, anche deportandoli."
+  riscontro: "Gli attacchi ai coloni ci furono, ma nacquero dall’occupazione della terra e dalle violenze sulle donne. Gli assassini di aborigeni non furono praticamente mai puniti. La «protezione» fu un esilio mortale."
+  fonti: [robinson, ryan, reynolds]
+prospettive:
+  - parte: Aborigeni della Tasmania
+    ruolo: vittima
+    sintesi: "Ci hanno preso la terra, le donne e poi l’isola."
+    racconto: "Robinson annotò parole di capi che parlavano di guerra per la terra e per le donne rapite. Nel 1846 gli esuli scrissero alla regina Vittoria: ricordavano di essersi arresi in cambio di promesse non mantenute."
+    voce: diretta
+    motivi:
+      obiettivi: "Cacciare gli invasori dalle terre di caccia e riavere le persone rapite."
+      timori: "La fame e la fine dei propri clan."
+      convinzioni: "La terra era loro; l’accordo con il governo valeva come un trattato."
+    lente: "Le parole dei capi passano dai diari di Robinson. La petizione del 1846 è invece firmata dagli esuli."
+    fonti: [petizione, robinson]
+  - parte: Coloni e pastori
+    ruolo: responsabile
+    sintesi: "O noi o loro."
+    racconto: "I giornali chiesero la rimozione o lo sterminio. Chi viveva isolato temeva davvero lance e incendi. Le uccisioni erano raccontate a mezza voce."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra e pascoli; per molti ex detenuti, una seconda possibilità."
+      timori: "Essere uccisi in capanne lontane da tutti."
+      convinzioni: "La terra non coltivata è libera, e i nativi sono destinati a scomparire."
+    lente: "Le ammissioni sono rare: uccidere aborigeni era formalmente un reato."
+    fonti: [clements, stampa]
+  - parte: Governo coloniale
+    ruolo: responsabile
+    sintesi: "Riportare l’ordine evitando lo sterminio."
+    racconto: "Arthur alternò proclami di protezione, legge marziale e taglie per la cattura. Nel 1830 oltre duemila uomini formarono la «linea nera» per spingere gli aborigeni fuori dalle terre colonizzate: ne presero due."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la colonia e la propria carriera."
+      timori: "La rovina economica e la condanna morale di Londra."
+      convinzioni: "La colonizzazione non si può fermare, si può solo renderla ordinata."
+    lente: "I dispacci sono scritti per superiori che chiedevano umanità e risultati insieme."
+    fonti: [arthur, ryan]
+intreccio: "Due popoli dipendevano dalle stesse pianure per vivere. Uno poteva ricevere rinforzi via mare, l’altro no. Il governo riconobbe il problema e scelse sempre di spostare chi c’era prima."
+vociMancanti: "Le donne rapite dai cacciatori di foche, da cui discendono molte famiglie aborigene di oggi. I clan scomparsi prima che qualcuno ne scrivesse il nome."
+valutazione:
+  consenso:
+    - {testo: "L’occupazione coloniale distrusse in pochi decenni la società aborigena dell’isola.", fonti: [ryan, clements, reynolds]}
+  contesi:
+    - {testo: "Se fu genocidio. Ryan lo sostiene; Reynolds dubita che il governo volesse lo sterminio, anche se molti coloni lo volevano.", fonti: [ryan, reynolds]}
+    - {testo: "Il numero degli uccisi. Windschuttle lo riduce a poco più di cento e nega una guerra; la maggior parte degli specialisti ha respinto il suo metodo.", fonti: [windschuttle, ryan]}
+  miti:
+    - {mito: "Truganini fu l’ultima tasmaniana.", realta: "Morì nel 1876, ma i discendenti di altre donne aborigene formano oggi una comunità viva. L’idea dell’estinzione servì a negarne i diritti.", fonti: [ryan]}
+certezza: {livello: medio, motivazione: "Il crollo della popolazione è certo. Le uccisioni furono in gran parte non registrate."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1847 i 47 superstiti dell’isola Flinders furono trasferiti a Oyster Cove.", fonti: [ryan]}
+  lungo:
+    - {testo: "Il dibattito su questi fatti è diventato una disputa nazionale sulla memoria australiana.", fonti: [windschuttle, reynolds]}
+lettura:
+  testo:
+    - "Un pastore isolato aveva paura, e la sua paura era vera. Ma era seduto sulla terra di qualcun altro. I governatori scrissero parole umane e presero decisioni che portarono alla scomparsa di quasi tutti. La differenza tra volere una fine e accettarla come prezzo conta per i giuristi, molto meno per chi la subì."
+    - "Gli esuli del 1846 non chiesero pietà: ricordarono a una regina che esisteva un accordo. È la voce che smentisce sia chi li voleva selvaggi sia chi li voleva estinti."
+  fonti: [petizione, arthur, clements, reynolds]
+collegati:
+  - {id: sahul, nota: "L’inizio della stessa storia, decine di migliaia di anni prima."}
+  - {id: little-bighorn, nota: "Un’altra resistenza che vinse battaglie e perse la terra."}
+fonti:
+  - {id: petizione, tipo: primaria, citazione: "Petizione degli aborigeni dell’isola Flinders alla regina Vittoria, 17 febbraio 1846"}
+  - {id: robinson, tipo: primaria, citazione: "G. A. Robinson, Friendly Mission. Diari 1829-1834, ed. N. J. B. Plomley, 1966"}
+  - {id: arthur, tipo: primaria, citazione: "G. Arthur, proclami e dispacci, 1824-1831"}
+  - {id: stampa, tipo: primaria, citazione: "Colonial Times, Hobart, articoli sulla guerra, 1826-1830"}
+  - {id: ryan, tipo: secondaria, citazione: "L. Ryan, Tasmanian Aborigines. A History since 1803, 2012"}
+  - {id: clements, tipo: secondaria, citazione: "N. Clements, The Black War, 2014"}
+  - {id: reynolds, tipo: secondaria, citazione: "H. Reynolds, An Indelible Stain?, 2001"}
+  - {id: windschuttle, tipo: secondaria, citazione: "K. Windschuttle, The Fabrication of Aboriginal History, 2002"}

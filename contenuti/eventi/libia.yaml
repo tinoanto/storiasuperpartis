@@ -1,0 +1,95 @@
+id: libia
+titolo: I campi italiani in Cirenaica
+inizio: 1929
+fine: 1933
+dataTesto: 1929-1933
+periodoLocale: Libia coloniale; Italia fascista
+luoghi:
+  - {nome: Soluch, lat: 31.67, lon: 20.25}
+  - {nome: El Agheila, lat: 30.26, lon: 19.2}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [colonialismo, guerre, diritti]
+inBreve: "Per piegare la resistenza guidata da Omar al-Mukhtar, l’Italia fascista deporta circa 100.000 persone della Cirenaica in campi di concentramento. Decine di migliaia muoiono. In Italia se n’è parlato pochissimo per decenni."
+fatti:
+  - {testo: "Dal 1930 quasi tutta la popolazione seminomade del Gebel fu costretta a marciare verso campi recintati sulla costa e nel deserto.", fonti: [badoglio, rochat]}
+  - {testo: "Le stime dei morti nei campi e nella repressione vanno in genere da 40.000 a 70.000, per fame, malattie, marce ed esecuzioni. Fu ucciso anche gran parte del bestiame.", fonti: [rochat, delboca, ahmida]}
+  - {testo: "Omar al-Mukhtar, che aveva circa settant’anni, fu catturato, processato in poche ore e impiccato a Soluch il 16 settembre 1931 davanti ai deportati.", fonti: [graziani, delboca]}
+potere:
+  rapporto: "Uno Stato con aerei, autoblindo, gas già impiegati in precedenza e un reticolato di circa 270 chilometri contro poche migliaia di combattenti a cavallo e le loro famiglie."
+  giustificazione: "Il regime parlò di pacificazione, di ribelli e del ritorno di Roma in Africa."
+  riscontro: "I ribelli combattevano nella propria terra. Badoglio scrisse che la via andava seguita anche se avesse dovuto perire tutta la popolazione della Cirenaica. La terra liberata fu destinata a coloni italiani."
+  fonti: [badoglio, rochat, labanca]
+prospettive:
+  - parte: Popolazioni della Cirenaica
+    ruolo: vittima
+    sintesi: "Non ho altro male che il campo di El Agheila."
+    racconto: "La poesia composta nel campo da Rajab Buhwaish, ancora recitata in Libia, elenca umiliazioni, fame e perdita degli animali. I sopravvissuti parlarono a storici libici molti anni dopo."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere con le greggi e restare liberi di muoversi."
+      timori: "La fame, la perdita degli animali e il disonore."
+      convinzioni: "Terra, fede e vita nomade sono una cosa sola."
+    lente: "Le testimonianze orali sono state raccolte anche in epoca di Gheddafi, che le usò politicamente."
+    fonti: [poesia, ahmida]
+  - parte: Resistenza senussita
+    ruolo: sconfitto
+    sintesi: "Non ci arrendiamo: vinciamo o moriamo."
+    racconto: "Legata alla confraternita della Senussia, resistette vent’anni grazie al sostegno della popolazione. È la ragione per cui la popolazione fu deportata. La frase celebre di al-Mukhtar è tramandata, non documentata."
+    voce: altrui
+    motivi:
+      obiettivi: "Cacciare gli occupanti e conservare l’autonomia."
+      timori: "La fine della comunità e della confraternita."
+      convinzioni: "La lotta contro un invasore è un dovere religioso."
+    lente: "Gli atti del processo e i resoconti sono italiani."
+    fonti: [graziani, evans]
+  - parte: Governo fascista e comandi italiani
+    ruolo: responsabile
+    sintesi: "Separare i ribelli dalla popolazione, a qualunque costo."
+    racconto: "Graziani difese il proprio operato in libri e articoli, vantandolo come opera di civiltà. I documenti d’archivio mostrano che la deportazione fu una scelta discussa e voluta ai vertici."
+    voce: diretta
+    motivi:
+      obiettivi: "Una vittoria rapida, prestigio per il regime e terre per i coloni."
+      timori: "Apparire deboli come i governi liberali prima di loro."
+      convinzioni: "Un popolo superiore ha diritto alla terra e a imporre l’ordine."
+    lente: "Graziani scriveva per la propria gloria; nel dopoguerra per difendersi."
+    fonti: [graziani, badoglio]
+  - parte: Italia del dopoguerra
+    ruolo: osservatore
+    sintesi: "Italiani brava gente."
+    racconto: "Nessuno fu processato per questi fatti. Gli archivi restarono a lungo difficili da consultare, e il film su al-Mukhtar, Il leone del deserto, non ebbe il permesso di circolare nelle sale."
+    voce: diretta
+    interessi: "Evitare risarcimenti e conservare l’immagine di un colonialismo mite. Nel 2008 il trattato con la Libia riconobbe la ferita, dentro un accordo anche su petrolio e migranti."
+    fonti: [delboca, labanca]
+intreccio: "La resistenza viveva grazie alla popolazione, quindi la popolazione divenne il bersaglio. Chi comandava lo capì con chiarezza e lo scrisse. La stessa logica giustificherà altre deportazioni nel Novecento."
+vociMancanti: "I bambini e le donne dei campi, che furono la maggioranza. Gli ascari eritrei usati nella repressione. Gli italiani che videro e non parlarono."
+valutazione:
+  consenso:
+    - {testo: "Fu una deportazione punitiva di civili con mortalità altissima, decisa consapevolmente.", fonti: [rochat, delboca, labanca]}
+  contesi:
+    - {testo: "Se fu genocidio. Ahmida lo sostiene, e Rochat e Del Boca usarono parole vicine; altri parlano di repressione coloniale estrema, volta a sottomettere più che a distruggere.", fonti: [ahmida, rochat, labanca]}
+    - {testo: "Il numero dei morti, perché i censimenti coloniali sono imprecisi.", fonti: [rochat, ahmida]}
+  miti:
+    - {mito: "Il colonialismo italiano fu più umano degli altri.", realta: "Campi, deportazioni, esecuzioni pubbliche e gas in Libia e in Etiopia lo smentiscono.", fonti: [delboca, labanca]}
+certezza: {livello: alto, motivazione: "La deportazione è provata dagli stessi documenti italiani. Il numero dei morti resta una stima."}
+conseguenze:
+  breve:
+    - {testo: "Fine della resistenza e arrivo di migliaia di coloni italiani.", fonti: [labanca]}
+  lungo:
+    - {testo: "Al-Mukhtar è l’eroe nazionale libico. La memoria della deportazione ha segnato i rapporti con l’Italia.", fonti: [ahmida, delboca]}
+lettura:
+  testo:
+    - "I generali italiani avevano un problema militare e lo risolsero colpendo le famiglie. Non fu un eccesso: fu il metodo, messo per iscritto. La parola «pacificazione» indicava un territorio reso silenzioso."
+    - "La poesia di un deportato e la lettera di un maresciallo dicono la stessa cosa dai due lati del reticolato. Per chi legge in Italia è una prova utile: è facile riconoscere i crimini degli altri. Una storia superpartes comincia dai propri."
+  fonti: [poesia, badoglio, graziani, rochat]
+collegati:
+  - {id: adua, nota: "L’inizio del colonialismo italiano in Africa, dove fu sconfitto."}
+  - {id: congo, nota: "Un altro sistema coloniale di violenza a lungo negato in patria."}
+fonti:
+  - {id: poesia, tipo: primaria, citazione: "Rajab Buhwaish al-Minifi, Ma bi marad (Non ho altro male), poesia composta nel campo di El Agheila"}
+  - {id: badoglio, tipo: primaria, citazione: "P. Badoglio, lettera a R. Graziani, 20 giugno 1930"}
+  - {id: graziani, tipo: primaria, citazione: "R. Graziani, Cirenaica pacificata, 1932"}
+  - {id: evans, tipo: secondaria, citazione: "E. E. Evans-Pritchard, The Sanusi of Cyrenaica, 1949"}
+  - {id: rochat, tipo: secondaria, citazione: "G. Rochat, Guerre italiane in Libia e in Etiopia, 1991"}
+  - {id: delboca, tipo: secondaria, citazione: "A. Del Boca, Gli italiani in Libia, 1986-1988"}
+  - {id: labanca, tipo: secondaria, citazione: "N. Labanca, Oltremare. Storia dell’espansione coloniale italiana, 2002"}
+  - {id: ahmida, tipo: secondaria, citazione: "A. A. Ahmida, Genocide in Libya, 2020"}

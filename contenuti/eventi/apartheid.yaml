@@ -1,0 +1,98 @@
+id: apartheid
+titolo: L’apartheid in Sudafrica
+inizio: 1948
+fine: 1994
+dataTesto: 1948-1994
+periodoLocale: Unione, poi Repubblica del Sudafrica
+luoghi:
+  - {nome: Sharpeville, lat: -26.69, lon: 27.87}
+  - {nome: Città del Capo, lat: -33.92, lon: 18.42}
+aree: [africa-subsahariana]
+temi: [diritti, colonialismo]
+inBreve: "Una minoranza bianca governa per legge sulla maggioranza della popolazione, separata per razza in ogni aspetto della vita. Resistenza interna e isolamento internazionale portano nel 1994 alle prime elezioni per tutti."
+fatti:
+  - {testo: "Dal 1948 le leggi classificarono ogni persona per razza e stabilirono dove potesse vivere, studiare, lavorare e chi potesse sposare.", fonti: [dubow]}
+  - {testo: "Tra il 1960 e il 1983 circa 3,5 milioni di persone furono trasferite con la forza.", fonti: [surplus]}
+  - {testo: "La polizia uccise 69 manifestanti a Sharpeville nel 1960 e centinaia di persone, molti studenti, nelle proteste iniziate a Soweto nel 1976.", fonti: [trc, dubow]}
+potere:
+  rapporto: "Meno di un quinto della popolazione aveva quasi tutta la terra, il voto, l’esercito e i tribunali. La maggioranza aveva i numeri e il lavoro, che divennero la sua arma."
+  giustificazione: "Il governo lo chiamò sviluppo separato, buon vicinato tra popoli diversi, e difesa dal comunismo."
+  riscontro: "I popoli «separati» non scelsero nulla: le aree loro assegnate erano piccole e povere, mentre l’economia dipendeva dal loro lavoro. L’Assemblea dell’ONU definì l’apartheid crimine contro l’umanità."
+  fonti: [verwoerd, surplus, convenzione]
+prospettive:
+  - parte: Maggioranza nera, meticcia e indiana
+    ruolo: vittima
+    sintesi: "Stranieri nel nostro Paese."
+    racconto: "Le testimonianze parlano di lasciapassare, arresti, case abbattute, famiglie divise dal lavoro. Davanti alla commissione per la verità migliaia di persone raccontarono torture e scomparse."
+    voce: diretta
+    motivi:
+      obiettivi: "Voto, terra, scuola e il diritto di muoversi."
+      timori: "L’arresto, lo sgombero, la scomparsa dei figli."
+      convinzioni: "Il Sudafrica appartiene a tutti quelli che ci vivono."
+    fonti: [carta, trc]
+  - parte: Governo e nazionalisti afrikaner
+    ruolo: responsabile
+    sintesi: "Un piccolo popolo che vuole sopravvivere."
+    racconto: "Verwoerd presentò la separazione come giustizia verso ogni popolo. Gli afrikaner ricordavano i campi britannici della guerra boera, dove erano morte decine di migliaia di donne e bambini."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare potere, terra, privilegi e identità."
+      timori: "Essere travolti dalla maggioranza; il comunismo; la povertà conosciuta pochi decenni prima."
+      convinzioni: "Le razze devono vivere separate, per natura o per volontà di Dio."
+    lente: "Il ricordo di un’oppressione subita servì a giustificarne un’altra."
+    fonti: [verwoerd, giliomee]
+  - parte: ANC e movimenti di liberazione
+    ruolo: vincitore
+    sintesi: "Un ideale per cui vivere e, se occorre, morire."
+    racconto: "Dopo decenni di protesta pacifica e dopo Sharpeville, una parte scelse la lotta armata. Al processo del 1964 Mandela spiegò perché. La commissione attribuì gravi violazioni anche all’ANC, tra attentati e torture nei propri campi."
+    voce: diretta
+    motivi:
+      obiettivi: "Una democrazia senza distinzioni di razza; per altri movimenti, la terra agli africani."
+      timori: "Essere distrutti, e una guerra civile."
+      convinzioni: "Quando ogni via pacifica è chiusa, resistere è legittimo."
+    lente: "Il racconto dei vincitori mette in ombra altri gruppi e i propri abusi."
+    fonti: [mandela, trc]
+  - parte: Paesi occidentali
+    ruolo: terzo
+    sintesi: "Condanniamo, ma restiamo in affari."
+    racconto: "Stati Uniti e Gran Bretagna criticarono il regime e per anni frenarono le sanzioni all’ONU. Studenti, chiese, sportivi e sindacati spinsero in senso opposto, fino alle sanzioni degli anni Ottanta."
+    voce: altrui
+    motivi:
+      obiettivi: "Oro, minerali, rotte marittime e un alleato nella guerra fredda."
+      timori: "Un Sudafrica vicino all’Unione Sovietica."
+      convinzioni: "Il dialogo con il governo avrebbe portato riforme."
+    fonti: [dubow]
+intreccio: "La minoranza temeva che la libertà degli altri fosse la propria fine, e ogni protesta repressa rendeva quella paura più credibile. Negli anni Ottanta nessuno poteva più vincere: né lo Stato governare, né l’opposizione rovesciarlo. Per questo si trattò."
+vociMancanti: "Le lavoratrici domestiche, i minatori venuti dai Paesi vicini, le vittime delle guerre che il Sudafrica combatté o alimentò in Angola, Mozambico e Namibia."
+valutazione:
+  consenso:
+    - {testo: "Fu un sistema legale di dominio razziale. La commissione indicò lo Stato come principale responsabile delle violazioni.", fonti: [trc, dubow]}
+  contesi:
+    - {testo: "Che cosa lo fece cadere: rivolta interna, sanzioni, crisi economica o fine della guerra fredda.", fonti: [dubow, giliomee]}
+    - {testo: "Se la commissione fece giustizia. Offrì amnistia in cambio di verità, e pochi furono poi processati.", fonti: [trc, dubow]}
+  miti:
+    - {mito: "I bianchi arrivarono in una terra vuota.", realta: "Popolazioni khoisan e bantu vi abitavano da molti secoli.", fonti: [dubow]}
+    - {mito: "Finì grazie alla bontà di due uomini.", realta: "Mandela e de Klerk contarono, ma dopo decenni di scioperi, rivolte e pressioni.", fonti: [dubow, giliomee]}
+certezza: {livello: alto, motivazione: "Leggi, archivi e migliaia di testimonianze concordano. Si discute sulle cause della fine."}
+conseguenze:
+  breve:
+    - {testo: "Elezioni del 1994 e presidenza Mandela. La transizione costò comunque migliaia di morti.", fonti: [trc]}
+  lungo:
+    - {testo: "Diritti uguali per legge, ma terra e ricchezza ancora distribuite in modo molto diseguale.", fonti: [dubow]}
+lettura:
+  testo:
+    - "La paura degli afrikaner aveva una storia vera: guerra, campi, povertà. Ne trassero la conclusione che per non essere dominati bisognasse dominare. È un passaggio frequente nella storia, e non è mai obbligato: c’erano anche afrikaner che lo rifiutarono."
+    - "La causa della maggioranza era giusta, e proprio la commissione voluta dal nuovo governo ebbe il coraggio di elencare anche le sue colpe. Gli Stati che contavano sapevano, e misurarono a lungo la giustizia con il prezzo dell’oro."
+  fonti: [mandela, verwoerd, trc, giliomee]
+collegati:
+  - {id: palestina-1948, nota: "Iniziò nello stesso anno. Il confronto tra le due situazioni è oggi molto discusso."}
+  - {id: ruanda, nota: "Nella stessa primavera del 1994, due esiti opposti della politica etnica."}
+fonti:
+  - {id: carta, tipo: primaria, citazione: "Freedom Charter, Kliptown, 26 giugno 1955"}
+  - {id: mandela, tipo: primaria, citazione: "N. Mandela, dichiarazione al processo di Rivonia, 20 aprile 1964"}
+  - {id: verwoerd, tipo: primaria, citazione: "H. F. Verwoerd, discorsi e dichiarazioni, anni Cinquanta e Sessanta"}
+  - {id: convenzione, tipo: primaria, citazione: "Assemblea generale dell’ONU, Convenzione sul crimine di apartheid, 30 novembre 1973"}
+  - {id: trc, tipo: primaria, citazione: "Truth and Reconciliation Commission, rapporto finale, 1998-2003"}
+  - {id: surplus, tipo: secondaria, citazione: "L. Platzky, C. Walker, The Surplus People, 1985"}
+  - {id: dubow, tipo: secondaria, citazione: "S. Dubow, Apartheid 1948-1994, 2014"}
+  - {id: giliomee, tipo: secondaria, citazione: "H. Giliomee, The Afrikaners, 2003"}

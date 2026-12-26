@@ -1,0 +1,98 @@
+id: srebrenica
+titolo: Il genocidio di Srebrenica
+inizio: 1995
+fine: 1995
+dataTesto: Luglio 1995
+periodoLocale: Guerra in Bosnia ed Erzegovina (1992-1995)
+luoghi:
+  - {nome: Srebrenica, lat: 44.1, lon: 19.3}
+aree: [europa]
+temi: [guerre, diritti, religioni]
+inBreve: "Le forze serbo-bosniache conquistano una città che l’ONU aveva dichiarato zona protetta e uccidono circa 8.000 uomini e ragazzi musulmani. Donne e bambini sono espulsi. Due tribunali internazionali l’hanno riconosciuto come genocidio."
+fatti:
+  - {testo: "L’11 luglio 1995 le truppe di Ratko Mladić entrarono a Srebrenica. Nei giorni seguenti furono uccisi oltre 7.000, circa 8.000 uomini e ragazzi bosgnacchi.", fonti: [krstic, irmct]}
+  - {testo: "I corpi furono spostati con mezzi pesanti in altre fosse per nascondere le prove. L’identificazione con il DNA ha confermato la scala della strage.", fonti: [krstic, irmct]}
+  - {testo: "Poche centinaia di caschi blu olandesi non opposero resistenza armata. Il sostegno aereo fu tardivo e minimo.", fonti: [onu1999, niod]}
+potere:
+  rapporto: "Un esercito con carri e artiglieria contro un’enclave affamata da tre anni, con pochi armati. L’ONU aveva promesso protezione senza mandare i mezzi per garantirla."
+  giustificazione: "I comandanti parlarono di risposta agli attacchi partiti da Srebrenica e di vendetta storica contro i «turchi»."
+  riscontro: "Attacchi e uccisioni di civili serbi ci furono e sono documentati. Ma gli uomini uccisi in luglio erano prigionieri, compresi adolescenti e anziani. L’operazione richiese autobus, scavatori e ordini: non fu uno sfogo."
+  fonti: [krstic, mladic, niod]
+prospettive:
+  - parte: Bosgnacchi di Srebrenica
+    ruolo: vittima
+    sintesi: "Ci avevano detto che lì eravamo al sicuro."
+    racconto: "Hasan Nuhanović, interprete dell’ONU, vide la famiglia mandata fuori dalla base, verso la morte. Le madri hanno passato decenni a cercare i resti di figli e mariti."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere all’assedio, poi verità e una tomba."
+      timori: "Di essere abbandonati dal mondo, come avvenne."
+      convinzioni: "La promessa dell’ONU era una promessa."
+    fonti: [nuhanovic, irmct]
+  - parte: Comando e dirigenza serbo-bosniaci
+    ruolo: responsabile
+    sintesi: "Restituire questa città al popolo serbo."
+    racconto: "Davanti alle telecamere Mladić parlò di vendetta sui turchi. Una direttiva di marzo ordinava di rendere la vita impossibile agli abitanti. In tribunale gli accusati parlarono di caduti in combattimento."
+    voce: diretta
+    motivi:
+      obiettivi: "Un territorio continuo e solo serbo lungo la Drina."
+      timori: "Vivere da minoranza in uno Stato bosniaco; il ricordo dei massacri ustascia della seconda guerra mondiale."
+      convinzioni: "Serbi e musulmani non possono vivere insieme."
+    lente: "Chi parla prepara la conquista o si difende da un’accusa."
+    fonti: [direttiva, mladic]
+  - parte: Civili serbi della zona
+    ruolo: vittima
+    sintesi: "Anche i nostri villaggi bruciarono, e nessuno lo dice."
+    racconto: "Tra il 1992 e il 1993 incursioni partite dall’enclave colpirono villaggi serbi, uccidendo combattenti e civili. Il comandante Naser Orić fu assolto in appello. Le famiglie si sentono ignorate."
+    voce: altrui
+    motivi:
+      obiettivi: "Riconoscimento e giustizia per i propri morti."
+      timori: "Essere tutti giudicati colpevoli."
+      convinzioni: "La storia è stata raccontata da una parte sola."
+    lente: "Il loro lutto è vero. Politici nazionalisti gonfiano i numeri per pareggiare i conti con il genocidio."
+    fonti: [niod, onu1999]
+  - parte: ONU, Paesi Bassi e grandi potenze
+    ruolo: terzo
+    sintesi: "Non avevamo i mezzi, e non volevamo una guerra."
+    racconto: "Il rapporto di Kofi Annan ammise che l’ONU aveva trattato con neutralità una situazione che non la permetteva. Il governo olandese si dimise nel 2002. Un tribunale riconobbe una responsabilità parziale dello Stato olandese."
+    voce: diretta
+    motivi:
+      obiettivi: "Aiuti umanitari e un accordo di pace senza coinvolgersi."
+      timori: "Perdere soldati o vederli presi in ostaggio."
+      convinzioni: "Essere imparziali significa non schierarsi."
+    fonti: [onu1999, niod]
+intreccio: "Un progetto di separazione etnica incontrò una protezione solo dichiarata. Gli attaccanti misurarono passo dopo passo la reazione internazionale. Quando capirono che non sarebbe arrivata, fecero ciò che prima avevano soltanto preparato."
+vociMancanti: "Le donne violentate durante l’espulsione, i serbi che aiutarono i vicini, i ragazzi serbi mandati a combattere. Le vittime del resto della Bosnia, circa centomila in tutta la guerra."
+valutazione:
+  consenso:
+    - {testo: "Fu genocidio: lo hanno stabilito il Tribunale per l’ex Jugoslavia e la Corte internazionale di giustizia.", fonti: [krstic, cig]}
+    - {testo: "La Serbia non fu giudicata autrice, ma responsabile di non aver prevenuto né punito.", fonti: [cig]}
+  contesi:
+    - {testo: "Se altri massacri della guerra di Bosnia furono genocidio. I tribunali internazionali hanno risposto no, alcuni giudici e studiosi dissentono.", fonti: [cig, irmct]}
+    - {testo: "Quanto le potenze sapessero dell’attacco e del rischio di strage.", fonti: [niod, onu1999]}
+  miti:
+    - {mito: "I morti furono soldati caduti in battaglia.", realta: "Alcuni morirono negli scontri durante la fuga, ma migliaia furono uccisi da prigionieri: molti corpi avevano mani legate e occhi bendati.", fonti: [krstic]}
+certezza: {livello: alto, motivazione: "Sentenze, DNA, intercettazioni e testimoni concordano. La negazione è politica, non storica."}
+conseguenze:
+  breve:
+    - {testo: "Intervento aereo della NATO e accordi di Dayton, alla fine del 1995.", fonti: [onu1999]}
+  lungo:
+    - {testo: "Karadžić e Mladić condannati, il secondo all’ergastolo in via definitiva nel 2021.", fonti: [irmct]}
+    - {testo: "Srebrenica si trova oggi nell’entità serba della Bosnia, dove molti leader negano il genocidio.", fonti: [irmct]}
+lettura:
+  testo:
+    - "Le famiglie serbe dei villaggi colpiti hanno diritto al loro lutto. Quel lutto fu usato prima per eccitare gli assassini, poi per negare ciò che avevano fatto. Riconoscere quelle vittime toglie forza alla propaganda, non al genocidio."
+    - "L’ONU scambiò l’imparzialità con l’equidistanza e non volle nominare un aggressore. Anche questa applicazione deve ricordarlo: ascoltare tutti è necessario, fingere che tutti abbiano fatto la stessa cosa è un altro modo di abbandonare chi subisce."
+  fonti: [nuhanovic, mladic, onu1999, krstic]
+collegati:
+  - {id: ruanda, nota: "Un anno prima, un’altra protezione dell’ONU venuta meno."}
+  - {id: gaza, nota: "Un altro caso in cui si discute di intento e di prevenzione mancata."}
+fonti:
+  - {id: direttiva, tipo: primaria, citazione: "Comando supremo serbo-bosniaco, Direttiva 7, marzo 1995"}
+  - {id: mladic, tipo: primaria, citazione: "R. Mladić, dichiarazione filmata a Srebrenica, 11 luglio 1995"}
+  - {id: nuhanovic, tipo: primaria, citazione: "H. Nuhanović, Under the UN Flag, 2007"}
+  - {id: onu1999, tipo: primaria, citazione: "K. Annan, rapporto del Segretario generale dell’ONU sulla caduta di Srebrenica, 15 novembre 1999"}
+  - {id: krstic, tipo: primaria, citazione: "Tribunale per l’ex Jugoslavia, caso Krstić, sentenze del 2001 e del 2004"}
+  - {id: cig, tipo: primaria, citazione: "Corte internazionale di giustizia, Bosnia ed Erzegovina c. Serbia e Montenegro, 26 febbraio 2007"}
+  - {id: irmct, tipo: secondaria, citazione: "Meccanismo residuale per i tribunali penali internazionali, Srebrenica 1995, dossier"}
+  - {id: niod, tipo: secondaria, citazione: "NIOD, Srebrenica. Rapporto dell’istituto olandese per la documentazione di guerra, 2002"}

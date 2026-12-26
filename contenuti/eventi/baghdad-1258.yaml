@@ -1,0 +1,87 @@
+id: baghdad-1258
+titolo: La caduta di Baghdad
+inizio: 1258
+fine: 1258
+dataTesto: Febbraio 1258
+periodoLocale: Fine del califfato abbaside; espansione mongola
+luoghi:
+  - {nome: Baghdad, lat: 33.31, lon: 44.37}
+aree: [vicino-oriente-nord-africa, asia-centrale]
+temi: [guerre, religioni]
+inBreve: "L’esercito mongolo di Hülegü assedia Baghdad, uccide il califfo e fa strage degli abitanti. Finisce un’istituzione vecchia di cinque secoli. Il numero dei morti e la distruzione delle biblioteche sono tra i racconti più ripetuti e meno sicuri."
+fatti:
+  - {testo: "Dopo il rifiuto di sottomettersi la città fu assediata e si arrese in circa due settimane. Seguirono giorni di saccheggio e uccisioni.", fonti: [rashid, tusi]}
+  - {testo: "Il califfo al-Musta‘sim fu messo a morte; secondo il racconto più accettato fu avvolto in un tappeto, per non versarne il sangue a terra.", fonti: [jackson]}
+  - {testo: "Hülegü stesso, in una lettera al re di Francia, parlò di oltre 200.000 uccisi. Fonti musulmane più tarde arrivano a 800.000 e oltre.", fonti: [lettera, ibnkathir]}
+potere:
+  rapporto: "L’esercito più potente del tempo contro una città ricca ma mal difesa. Il califfo conservava prestigio religioso, non una forza militare capace di resistere."
+  giustificazione: "I Mongoli sostenevano di avere dal Cielo il mandato di governare il mondo. Chi rifiutava la resa era un ribelle."
+  riscontro: "La strage fu anche un messaggio alle altre città: il terrore faceva risparmiare assedi. Gli abitanti pagarono la scelta di un sovrano che non avevano eletto e l’ambizione di uno che non li conosceva."
+  fonti: [lettera, rashid, jackson]
+prospettive:
+  - parte: Mongoli di Hülegü
+    ruolo: vincitore
+    sintesi: "Il Cielo ci ha dato il mondo. Chi si ribella perisce."
+    racconto: "Le lettere e le cronache scritte alla loro corte presentano la conquista come punizione di un califfo arrogante, avvisato più volte."
+    voce: diretta
+    motivi:
+      obiettivi: "Sottomettere il Vicino Oriente e chi non riconosceva il Gran Khan."
+      timori: "Lasciare alle spalle un’autorità capace di unire i musulmani."
+      convinzioni: "Esiste un solo impero legittimo sotto il Cielo."
+    lente: "Nella lettera a Luigi IX Hülegü cerca un alleato e si vanta."
+    fonti: [lettera, rashid]
+  - parte: Califfo e abitanti di Baghdad
+    ruolo: sconfitto
+    sintesi: "È caduto il centro del nostro mondo."
+    racconto: "Poeti e cronisti piansero la fine del califfato come una catastrofe cosmica. Accusarono anche il visir di tradimento e il califfo di debolezza."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare la dignità del califfato e salvare la città."
+      timori: "La sottomissione a pagani e la fine dell’ordine islamico."
+      convinzioni: "Nessuno avrebbe osato colpire la guida dei credenti."
+    lente: "Ibn Kathir scrive un secolo dopo, a Damasco. L’accusa al visir sciita riflette anche tensioni religiose."
+    fonti: [ibnkathir, jackson]
+  - parte: Alleati e funzionari dei Mongoli
+    ruolo: terzo
+    sintesi: "Stare dalla parte del più forte e salvare il salvabile."
+    racconto: "Truppe georgiane e armene presero parte all’assedio. Studiosi persiani come al-Tusi e Juvayni servirono Hülegü: il secondo governò poi Baghdad e ne avviò la ripresa. I cristiani della città furono in gran parte risparmiati."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, ottenere favore e protezione per i propri."
+      timori: "La sorte delle città che avevano resistito."
+      convinzioni: "Un ordine nuovo è meglio della rovina totale."
+    lente: "Scrivono da servitori dei vincitori."
+    fonti: [tusi, biran]
+intreccio: "Per i Mongoli la richiesta di resa era un ordine, per il califfo un’offesa. Ciascuno rispose secondo un’idea universale del proprio potere. I consiglieri, divisi, litigarono mentre l’esercito si avvicinava."
+vociMancanti: "La gente comune di Baghdad, gli artigiani deportati, le donne ridotte in schiavitù, i contadini delle campagne irrigue."
+valutazione:
+  consenso:
+    - {testo: "La strage fu enorme e il califfato di Baghdad finì. I numeri tramandati sono simbolici.", fonti: [jackson, morgan]}
+    - {testo: "La città si riprese in parte: già negli anni successivi vi si insegnava e si copiavano libri.", fonti: [biran]}
+  contesi:
+    - {testo: "Se la caduta causò il declino della civiltà islamica. Molti storici lo negano: i centri si spostarono, e sotto i Mongoli fiorirono scienze e arti in Iran.", fonti: [jackson, biran]}
+  miti:
+    - {mito: "Il Tigri diventò nero per l’inchiostro dei libri.", realta: "È un’immagine di fonti tarde. Libri andarono persi, ma altri furono salvati o portati altrove, e le biblioteche tornarono a funzionare.", fonti: [biran]}
+certezza: {livello: medio, motivazione: "L’evento è certo. Morti e danni alle biblioteche dipendono da fonti di parte o tarde."}
+conseguenze:
+  breve:
+    - {testo: "Baghdad divenne una città di provincia; nel 1260 i Mamelucchi fermarono i Mongoli ad ‘Ayn Jalut.", fonti: [morgan]}
+  lungo:
+    - {testo: "I discendenti di Hülegü si convertirono all’Islam entro la fine del secolo.", fonti: [jackson]}
+    - {testo: "Il 1258 è rimasto un simbolo, richiamato anche durante l’invasione dell’Iraq del 2003.", fonti: [jackson]}
+lettura:
+  testo:
+    - "Hülegü si vantò dei morti perché per lui dimostravano un mandato divino; i musulmani li moltiplicarono perché misuravano un dolore. Le due esagerazioni vanno nella stessa direzione per ragioni opposte, e nascondono entrambe le persone vere."
+    - "I conquistatori erano capaci di massacrare una città e poi di ricostruirne le scuole: la seconda cosa non cancella la prima. Chi collaborò salvò libri e vite, e insieme servì i vincitori. La storia di Baghdad non è la fine di una civiltà, ma lo fu per decine o centinaia di migliaia di abitanti."
+  fonti: [lettera, ibnkathir, tusi, biran]
+collegati:
+  - {id: gerusalemme-1099, nota: "Un’altra città santa o simbolica, con morti contati per simboli."}
+  - {id: peste-nera, nota: "I collegamenti creati dall’Impero mongolo unirono l’Eurasia, un secolo prima della peste."}
+fonti:
+  - {id: lettera, tipo: primaria, citazione: "Hülegü, lettera a Luigi IX di Francia, 1262"}
+  - {id: tusi, tipo: primaria, citazione: "Resoconto della presa di Baghdad attribuito a Nasir al-Din al-Tusi, aggiunto all’opera di Juvayni"}
+  - {id: rashid, tipo: primaria, citazione: "Rashid al-Din, Jami‘ al-tawarikh, inizi del XIV secolo"}
+  - {id: ibnkathir, tipo: primaria, citazione: "Ibn Kathir, al-Bidaya wa-l-nihaya, XIV secolo"}
+  - {id: jackson, tipo: secondaria, citazione: "P. Jackson, The Mongols and the Islamic World, 2017"}
+  - {id: morgan, tipo: secondaria, citazione: "D. Morgan, The Mongols, 1986"}
+  - {id: biran, tipo: secondaria, citazione: "M. Biran, «Libraries, Books, and Transmission of Knowledge in Ilkhanid Baghdad», JESHO, 2019"}

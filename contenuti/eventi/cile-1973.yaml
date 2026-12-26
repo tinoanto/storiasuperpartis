@@ -1,0 +1,108 @@
+id: cile-1973
+titolo: Il colpo di Stato in Cile
+inizio: 1973
+fine: 1990
+dataTesto: 11 settembre 1973; dittatura fino al 1990
+periodoLocale: Presidenza Allende e dittatura di Pinochet; guerra fredda
+luoghi:
+  - {nome: Santiago del Cile, lat: -33.45, lon: -70.67}
+aree: [sud-america]
+temi: [diritti, economia]
+inBreve: "I militari rovesciano il presidente socialista Salvador Allende, eletto democraticamente. Seguono diciassette anni di dittatura, con migliaia di uccisi e scomparsi e decine di migliaia di torturati. Gli Stati Uniti avevano lavorato per destabilizzare Allende."
+fatti:
+  - {testo: "Allende fu eletto nel 1970 con circa il 36% dei voti e confermato dal Parlamento. Nazionalizzò il rame e accelerò la riforma agraria, in un’economia che andò in grave crisi.", fonti: [harmer, stern]}
+  - {testo: "L’11 settembre 1973 i militari bombardarono il palazzo presidenziale. Allende vi morì, suicida secondo le perizie.", fonti: [allende, stern]}
+  - {testo: "Le commissioni ufficiali hanno riconosciuto circa 3.200 morti e scomparsi e oltre 40.000 vittime in totale, compresi torturati e prigionieri politici.", fonti: [rettig, valech]}
+potere:
+  rapporto: "Forze armate contro un governo senza una propria forza militare e poi contro cittadini detenuti. Fuori, la maggiore potenza mondiale contro un Paese di dieci milioni di abitanti."
+  giustificazione: "La giunta disse di salvare la patria dal marxismo e dal caos. Washington disse di difendere la democrazia."
+  riscontro: "La crisi era reale, ma la giunta non ripristinò la democrazia: sciolse il Parlamento e governò diciassette anni. L’inchiesta del Senato americano documentò milioni di dollari spesi contro Allende. Non provò un ruolo diretto nell’esecuzione del colpo."
+  fonti: [bando, church, rettig]
+prospettive:
+  - parte: Allende e i suoi sostenitori
+    ruolo: sconfitto
+    sintesi: "Il socialismo con il voto, non con le armi."
+    racconto: "Nell’ultimo discorso alla radio Allende disse che la storia è dei popoli. Per i sostenitori il governo fu strozzato da nemici interni ed esterni. Altri, a sinistra, riconobbero anche errori e divisioni."
+    voce: diretta
+    motivi:
+      obiettivi: "Redistribuire terra e ricchezza restando nella legge."
+      timori: "Il sabotaggio, un golpe, la guerra civile."
+      convinzioni: "Il Cile può aprire una strada nuova."
+    lente: "La morte di Allende ha reso difficile una critica serena del suo governo."
+    fonti: [allende, harmer]
+  - parte: Militari golpisti
+    ruolo: responsabile
+    sintesi: "Abbiamo salvato il Paese da una seconda Cuba."
+    racconto: "La giunta accusò il governo di illegalità e giustificò la repressione come guerra contro un esercito clandestino. La commissione Rettig non trovò traccia di una guerra: i più furono uccisi da prigionieri."
+    voce: diretta
+    motivi:
+      obiettivi: "Eliminare la sinistra e rifondare lo Stato e l’economia."
+      timori: "Milizie armate e divisioni dentro l’esercito."
+      convinzioni: "Il marxismo è una malattia della nazione."
+    lente: "Il piano segreto di Allende denunciato dalla giunta non è mai stato provato."
+    fonti: [bando, rettig]
+  - parte: Opposizione civile e ceti medi
+    ruolo: terzo
+    sintesi: "Code, inflazione, paura: qualcuno doveva intervenire."
+    racconto: "Camionisti, commercianti e partiti di centro e destra protestarono contro scarsità ed espropri. Molti approvarono il golpe credendolo breve. Una parte, soprattutto democristiana, passò poi all’opposizione."
+    voce: diretta
+    motivi:
+      obiettivi: "Fermare gli espropri e tornare alla normalità."
+      timori: "Perdere tutto e finire sotto una dittatura comunista."
+      convinzioni: "I militari avrebbero restituito presto il potere."
+    fonti: [stern]
+  - parte: Governo degli Stati Uniti
+    ruolo: terzo
+    sintesi: "Nessun’altra Cuba nel nostro emisfero."
+    racconto: "Nel 1970 Nixon ordinò di impedire l’insediamento di Allende. Seguirono fondi segreti a stampa e opposizione e pressione economica. Dopo il golpe Washington sostenne la giunta conoscendone gli abusi."
+    voce: diretta
+    motivi:
+      obiettivi: "Contenere l’influenza sovietica e proteggere gli interessi delle imprese."
+      timori: "Che un socialismo eletto diventasse un esempio, anche in Europa."
+      convinzioni: "La sicurezza americana vale più della scelta degli elettori cileni."
+    lente: "Molti documenti sono stati resi pubblici solo decenni dopo, e con parti oscurate."
+    fonti: [church, kornbluh]
+  - parte: Vittime e familiari
+    ruolo: vittima
+    sintesi: "Dove sono?"
+    racconto: "Le donne che cercavano i parenti scomparsi sfidarono il regime con foto e marce. I sopravvissuti alla tortura furono ascoltati ufficialmente solo nel 2004."
+    voce: diretta
+    motivi:
+      obiettivi: "Verità, corpi da seppellire e giustizia."
+      timori: "Di sparire a loro volta, e poi l’oblio."
+      convinzioni: "Senza verità non c’è riconciliazione."
+    fonti: [valech, stern]
+intreccio: "Una società divisa a metà, un’economia in caduta e una guerra fredda che trasformava ogni voto in una questione mondiale. Il golpe fu fatto da cileni, ma chi poteva aiutare una soluzione politica aveva lavorato per impedirla."
+vociMancanti: "I mapuche colpiti dopo la riforma agraria, i soldati che rifiutarono di sparare e furono puniti, i figli dell’esilio."
+valutazione:
+  consenso:
+    - {testo: "Lo Stato uccise, fece scomparire e torturò in modo sistematico.", fonti: [rettig, valech]}
+    - {testo: "Gli Stati Uniti intervennero di nascosto contro Allende prima del golpe.", fonti: [church, kornbluh]}
+  contesi:
+    - {testo: "Quanto pesò Washington. Per Kornbluh creò le condizioni del golpe, Harmer dà più peso agli attori cileni e al Brasile.", fonti: [kornbluh, harmer]}
+    - {testo: "Quanto la crisi dipese dalle scelte del governo e quanto dal boicottaggio.", fonti: [stern, harmer]}
+  miti:
+    - {mito: "La dittatura fu il prezzo necessario del miracolo economico.", realta: "L’economia crebbe a tratti, ma con due recessioni gravissime e forte disuguaglianza. Nessun dato economico richiedeva la tortura.", fonti: [stern, valech]}
+certezza: {livello: alto, motivazione: "Commissioni ufficiali e documenti declassificati concordano sui fatti principali. Il peso delle cause resta discusso."}
+conseguenze:
+  breve:
+    - {testo: "Repressione, esilio di massa e riforme economiche liberiste.", fonti: [rettig, stern]}
+  lungo:
+    - {testo: "Nel 1988 un plebiscito disse no a Pinochet. Il suo arresto a Londra nel 1998 segnò la giustizia internazionale.", fonti: [kornbluh, stern]}
+lettura:
+  testo:
+    - "Chi stava in coda per il pane non era un golpista, e chi votava Allende non era un agente di Mosca. La paura della classe media era sincera, la speranza dei poveri anche. Una crisi politica si poteva risolvere con un voto; i militari e chi li appoggiava scelsero di no."
+    - "Il punto di vista di Washington spiega le sue mosse e insieme le condanna: una potenza che parlava di libertà lavorò contro un governo eletto. Le donne con le fotografie dei figli hanno mostrato, meglio di ogni documento, che cosa significava la parola «ordine»."
+  fonti: [allende, bando, church, stern]
+collegati:
+  - {id: triplice-alleanza, nota: "Altri interessi più grandi del Paese che ne pagò il prezzo."}
+  - {id: cambogia, nota: "Gli stessi anni e la stessa guerra fredda, con carnefici di segno politico opposto."}
+fonti:
+  - {id: allende, tipo: primaria, citazione: "S. Allende, ultimo discorso a Radio Magallanes, 11 settembre 1973"}
+  - {id: bando, tipo: primaria, citazione: "Giunta militare, Bando n. 5, 11 settembre 1973"}
+  - {id: church, tipo: primaria, citazione: "Senato degli Stati Uniti, commissione Church, Covert Action in Chile 1963-1973, 1975"}
+  - {id: rettig, tipo: primaria, citazione: "Commissione nazionale per la verità e la riconciliazione (Rettig), rapporto, 1991"}
+  - {id: valech, tipo: primaria, citazione: "Commissione sulla prigionia politica e la tortura (Valech), rapporti, 2004 e 2011"}
+  - {id: kornbluh, tipo: secondaria, citazione: "P. Kornbluh, The Pinochet File, 2003"}
+  - {id: harmer, tipo: secondaria, citazione: "T. Harmer, Allende’s Chile and the Inter-American Cold War, 2011"}
+  - {id: stern, tipo: secondaria, citazione: "S. J. Stern, Remembering Pinochet’s Chile, 2004"}

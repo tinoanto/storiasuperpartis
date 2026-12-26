@@ -1,0 +1,104 @@
+id: tratta-atlantica
+titolo: La tratta atlantica
+inizio: 1501
+fine: 1867
+dataTesto: Dal XVI secolo al 1867 circa
+periodoLocale: Espansione coloniale europea nelle Americhe
+luoghi:
+  - {nome: Luanda, lat: -8.84, lon: 13.23}
+  - {nome: Ouidah, lat: 6.36, lon: 2.09}
+  - {nome: Salvador de Bahia, lat: -12.97, lon: -38.5}
+  - {nome: Liverpool, lat: 53.41, lon: -2.99}
+aree: [africa-subsahariana, europa, sud-america, mesoamerica-caraibi, nord-america]
+temi: [economia, colonialismo, diritti, migrazioni]
+inBreve: "Per oltre tre secoli navi europee e americane trasportano circa 12,5 milioni di africani verso la schiavitù nelle Americhe. Quasi due milioni muoiono in mare. È una delle più grandi deportazioni della storia, e fu un commercio legale."
+fatti:
+  - {testo: "Le stime più usate parlano di circa 12,5 milioni di persone imbarcate e 10,7 milioni sbarcate vive.", fonti: [voyages]}
+  - {testo: "Le navi portoghesi e brasiliane ne trasportarono circa 5,8 milioni, quelle britanniche circa 3,3 milioni. La maggior parte finì in Brasile e nei Caraibi.", fonti: [voyages]}
+  - {testo: "La Gran Bretagna vietò la tratta nel 1807, ma il traffico atlantico continuò fino agli anni Sessanta del secolo.", fonti: [voyages, eltis]}
+potere:
+  rapporto: "Mercanti e Stati con navi, capitali e leggi contro persone in catene, private anche del nome. Sulla costa africana, però, comandavano regni forti: gli europei per lungo tempo comprarono i prigionieri più che catturarli."
+  giustificazione: "Si disse che erano prigionieri legittimi, che sarebbero diventati cristiani, che gli africani erano inferiori e che senza di loro l’economia sarebbe crollata."
+  riscontro: "La domanda europea alimentò guerre e rapimenti. L’idea di inferiorità razziale crebbe insieme al profitto e servì a difenderlo. Alla fine, quando la schiavitù fu abolita, in molti casi furono risarciti i proprietari, non gli schiavi."
+  fonti: [equiano, williams, eltis]
+prospettive:
+  - parte: Africani deportati
+    ruolo: vittima
+    sintesi: "Rapiti, venduti, contati come merce."
+    racconto: "Le autobiografie, come quella attribuita a Equiano, raccontano la cattura, la stiva, la separazione dalle famiglie. Le rivolte a bordo furono centinaia, e nelle Americhe nacquero comunità di fuggiaschi."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare liberi, restare insieme, conservare lingua e fede."
+      timori: "La morte in mare e la vendita dei figli; molti temevano di essere mangiati dai bianchi."
+      convinzioni: "Nessuno li aveva privati a ragione della libertà."
+    lente: "Le voci scritte sono poche rispetto a milioni di vite. Su dove sia nato Equiano gli storici discutono."
+    fonti: [equiano, rediker]
+  - parte: Mercanti e Stati europei
+    ruolo: responsabile
+    sintesi: "Un commercio come gli altri, necessario alla nazione."
+    racconto: "Registri e memorie di capitani annotano persone, perdite e guadagni con lo stesso tono di ogni altro carico. I difensori sostenevano che la schiavitù africana fosse peggiore."
+    voce: diretta
+    motivi:
+      obiettivi: "Profitto, zucchero, tabacco, cotone e potenza navale."
+      timori: "Perdere le colonie a favore dei rivali; le rivolte."
+      convinzioni: "Le persone comprate erano proprietà."
+    lente: "Snelgrave era un mercante di schiavi e scriveva per difendere il proprio mestiere."
+    fonti: [snelgrave, eltis]
+  - parte: Regni e mercanti africani
+    ruolo: responsabile
+    sintesi: "Vendevamo prigionieri di altri popoli, non «fratelli»."
+    racconto: "Alcuni regni si arricchirono con la tratta, altri cercarono di limitarla. Nel 1526 re Afonso del Congo scrisse al re del Portogallo che i mercanti rapivano perfino i nobili e spopolavano il Paese."
+    voce: diretta
+    motivi:
+      obiettivi: "Armi, merci e vantaggio sui vicini."
+      timori: "Essere attaccati da chi le armi le aveva già ottenute, e finire venduti."
+      convinzioni: "I prigionieri di guerra si potevano vendere. Un’identità africana comune ancora non esisteva."
+    lente: "Il loro ruolo è reale, ma è spesso usato per alleggerire quello di chi creò la domanda."
+    fonti: [afonso, thornton]
+  - parte: Abolizionisti
+    ruolo: terzo
+    sintesi: "Un crimine che la legge chiama commercio."
+    racconto: "Ex schiavi, quaccheri, donne che boicottavano lo zucchero e parlamentari fecero campagne per decenni. Le rivolte degli schiavi, soprattutto a Haiti, pesarono quanto i discorsi."
+    voce: diretta
+    motivi:
+      obiettivi: "Vietare la tratta, poi la schiavitù."
+      timori: "Che l’interesse economico rinviasse tutto per sempre."
+      convinzioni: "Ogni essere umano è uguale davanti a Dio o per natura."
+    lente: "La memoria britannica celebra l’abolizione più di quanto ricordi il lungo primato nella tratta."
+    fonti: [equiano, williams]
+intreccio: "Le Americhe chiedevano braccia dopo il crollo delle popolazioni indigene, l’Europa voleva zucchero, alcuni regni africani volevano armi. Ogni passaggio aveva un prezzo e un guadagno. Solo chi veniva venduto non aveva niente da trattare."
+vociMancanti: "I morti gettati in mare senza nome, le donne violentate a bordo, i villaggi svuotati dell’interno. Anche le vittime delle tratte verso il Sahara e l’oceano Indiano, qui non trattate."
+valutazione:
+  consenso:
+    - {testo: "Fu una deportazione di massa voluta per profitto, con mortalità altissima e conseguenze durature su tre continenti.", fonti: [voyages, eltis]}
+    - {testo: "Élite africane vi parteciparono; la domanda, le navi e il sistema delle piantagioni furono europei e americani.", fonti: [thornton, eltis]}
+  contesi:
+    - {testo: "Quanto contribuì alla rivoluzione industriale. Per Williams fu decisiva, altri ne riducono il peso.", fonti: [williams, eltis]}
+    - {testo: "Quanto danneggiò lo sviluppo dell’Africa. Rodney la ritiene una causa centrale, Thornton sottolinea l’autonomia degli Stati africani.", fonti: [rodney, thornton]}
+  miti:
+    - {mito: "Gli africani si vendevano tra loro, quindi la responsabilità è uguale.", realta: "Alcune élite vendettero prigionieri, anche con violenza. Non crearono però la schiavitù ereditaria e razziale delle piantagioni.", fonti: [thornton, eltis]}
+    - {mito: "Gli schiavi si rassegnarono.", realta: "Rivolte, fughe, sabotaggi e suicidi sono documentati per tutto il periodo.", fonti: [rediker]}
+certezza: {livello: alto, motivazione: "Decine di migliaia di viaggi sono documentati. Meno certi sono i morti in Africa prima dell’imbarco."}
+conseguenze:
+  breve:
+    - {testo: "Spopolamento e insicurezza in molte regioni africane; ricchezza per porti come Liverpool, Nantes e Bahia.", fonti: [rodney, eltis]}
+  lungo:
+    - {testo: "Razzismo e disuguaglianze nelle società delle Americhe, insieme a culture nuove nate dalla diaspora africana.", fonti: [eltis, williams]}
+lettura:
+  testo:
+    - "Il mercante che annotava le perdite, il re che vendeva i nemici, il cliente che zuccherava il tè: quasi nessuno si considerava crudele. Ciascuno vedeva solo il proprio pezzo, e il pezzo sembrava normale. È così che un crimine enorme può durare secoli dentro la legge."
+    - "Le responsabilità furono di molti, ma non uguali: pesano di più su chi organizzò la domanda, incassò i profitti e scrisse le leggi. La lettera di Afonso e le parole di Equiano mostrano che anche allora si poteva capire. Chi vuole assolvere l’epoca deve prima ignorare chi, in quell’epoca, protestava."
+  fonti: [afonso, equiano, snelgrave, eltis]
+collegati:
+  - {id: haiti, nota: "Gli schiavi che si liberarono da soli."}
+  - {id: congo, nota: "Dopo la tratta, il lavoro forzato in Africa, in nome della lotta agli schiavisti."}
+fonti:
+  - {id: afonso, tipo: primaria, citazione: "Afonso I del Congo, lettere a Giovanni III di Portogallo, 1526"}
+  - {id: equiano, tipo: primaria, citazione: "O. Equiano, The Interesting Narrative, 1789"}
+  - {id: snelgrave, tipo: primaria, citazione: "W. Snelgrave, A New Account of Some Parts of Guinea, 1734"}
+  - {id: voyages, tipo: secondaria, citazione: "SlaveVoyages, Trans-Atlantic Slave Trade Database, stime"}
+  - {id: eltis, tipo: secondaria, citazione: "D. Eltis, D. Richardson, Atlas of the Transatlantic Slave Trade, 2010"}
+  - {id: thornton, tipo: secondaria, citazione: "J. Thornton, Africa and Africans in the Making of the Atlantic World, 1992"}
+  - {id: rediker, tipo: secondaria, citazione: "M. Rediker, La nave negriera, ed. or. 2007"}
+  - {id: williams, tipo: secondaria, citazione: "E. Williams, Capitalismo e schiavitù, ed. or. 1944", nota: "Storico, poi primo ministro di Trinidad e Tobago."}
+  - {id: rodney, tipo: secondaria, citazione: "W. Rodney, How Europe Underdeveloped Africa, 1972"}

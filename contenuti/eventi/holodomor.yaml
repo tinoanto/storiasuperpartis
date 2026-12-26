@@ -1,0 +1,101 @@
+id: holodomor
+titolo: Holodomor e carestia sovietica
+inizio: 1932
+fine: 1933
+dataTesto: 1932-1933; in Kazakistan dal 1930
+periodoLocale: Unione Sovietica, collettivizzazione delle campagne
+luoghi:
+  - {nome: Charkiv, lat: 49.99, lon: 36.23}
+  - {nome: Steppa kazaka, lat: 48.0, lon: 68.0}
+aree: [europa, asia-centrale]
+temi: [diritti, economia]
+inBreve: "La collettivizzazione forzata e le requisizioni di grano provocano una carestia in cui muoiono milioni di sovietici. Le più colpite sono Ucraina e Kazakistan. Per l’Ucraina e molti Stati è un genocidio; tra gli storici il termine è discusso."
+fatti:
+  - {testo: "In tutta l’URSS morirono di fame tra circa 5,7 e 8,7 milioni di persone. Per l’Ucraina uno studio demografico stima circa 3,9 milioni di morti.", fonti: [wheatcroft, demografi]}
+  - {testo: "In Kazakistan morirono circa un milione e mezzo di persone, in gran parte kazaki: più di un terzo di quel popolo.", fonti: [cameron]}
+  - {testo: "Mentre la gente moriva lo Stato requisiva ed esportava grano. Nel gennaio 1933 fu vietato ai contadini di lasciare l’Ucraina e il Kuban.", fonti: [direttiva, applebaum]}
+potere:
+  rapporto: "Uno Stato di polizia che controllava cibo, treni e notizie contro contadini e pastori disarmati, già privati dei più capaci con le deportazioni."
+  giustificazione: "Il governo parlò di sabotatori, di kulaki che nascondevano il grano e di nazionalisti al servizio di nemici stranieri."
+  riscontro: "Gran parte del grano nascosto era il cibo delle famiglie. Al vertice arrivavano rapporti sulla fame. Si concessero alcuni aiuti, tardivi, ma si bloccarono le fughe e si negò tutto al mondo."
+  fonti: [stalin, direttiva, wheatcroft, applebaum]
+prospettive:
+  - parte: Contadini dell’Ucraina
+    ruolo: vittima
+    sintesi: "Ci hanno tolto anche l’ultimo sacco."
+    racconto: "Le testimonianze raccontano squadre che perquisivano le case, villaggi muti, bambini lasciati in città perché qualcuno li sfamasse. Parlarne fu proibito fino agli anni Ottanta."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere la terra, sfamare i figli, conservare lingua e chiesa."
+      timori: "La fame, la deportazione, la denuncia dei vicini."
+      convinzioni: "Il grano è di chi lo coltiva."
+    lente: "Molte testimonianze furono raccolte tra gli emigrati o dopo l’indipendenza."
+    fonti: [testimoni, applebaum]
+  - parte: Pastori del Kazakistan
+    ruolo: vittima
+    sintesi: "Senza bestie, il nomade muore."
+    racconto: "Il sequestro degli animali e l’obbligo di diventare sedentari distrussero in pochi anni una vita millenaria. Centinaia di migliaia fuggirono, anche in Cina. È una tragedia molto meno conosciuta."
+    voce: altrui
+    motivi:
+      obiettivi: "Salvare le mandrie e i percorsi stagionali."
+      timori: "La fame e la fine del proprio modo di vivere."
+      convinzioni: "La steppa si abita muovendosi."
+    lente: "In Kazakistan il tema è trattato con prudenza anche per i rapporti con la Russia."
+    fonti: [cameron]
+  - parte: Stalin e la dirigenza sovietica
+    ruolo: responsabile
+    sintesi: "Il piano va rispettato. Chi non consegna è un nemico."
+    racconto: "Nelle lettere Stalin scrisse di temere di perdere l’Ucraina. Il governo ricondusse la crisi al sabotaggio, epurò comunisti e intellettuali ucraini e negò la carestia all’estero."
+    voce: diretta
+    motivi:
+      obiettivi: "Grano per nutrire le città ed esportare, e industrializzare in fretta."
+      timori: "Una guerra, rivolte contadine e il nazionalismo ucraino."
+      convinzioni: "La storia giustifica i sacrifici, soprattutto se li fanno i contadini «arretrati»."
+    lente: "I documenti interni sono più sinceri delle dichiarazioni, ma non contengono un ordine di sterminio."
+    fonti: [stalin, direttiva]
+  - parte: Governi e giornalisti stranieri
+    ruolo: terzo
+    sintesi: "Si sapeva, e conveniva tacere."
+    racconto: "Il giornalista Gareth Jones raccontò ciò che aveva visto e fu smentito da colleghi più famosi. Il console italiano a Charkiv descrisse la fame nei rapporti, rimasti segreti."
+    voce: diretta
+    motivi:
+      obiettivi: "Commercio e buoni rapporti con Mosca; per i giornalisti, il permesso di restare."
+      timori: "Perdere accesso, affari o un possibile alleato."
+      convinzioni: "Per alcuni l’esperimento sovietico valeva un prezzo."
+    fonti: [jones, gradenigo]
+intreccio: "Il regime voleva industria e controllo, i contadini volevano terra. Ogni resistenza confermò a Stalin l’idea del complotto, e ogni requisizione aumentò la fame. In Ucraina la guerra ai contadini si saldò con quella contro la nazione."
+vociMancanti: "I morti senza registrazione, le famiglie kazake disperse, i contadini russi del Volga, anch’essi colpiti. E i funzionari locali che persero la vita per aver chiesto meno requisizioni."
+valutazione:
+  consenso:
+    - {testo: "La carestia fu causata soprattutto dalle scelte del governo, non dal clima. Stalin ne porta la principale responsabilità.", fonti: [applebaum, wheatcroft, graziosi]}
+    - {testo: "In Ucraina e nel Kuban alla fine del 1932 furono prese misure più dure che altrove.", fonti: [graziosi, applebaum]}
+  contesi:
+    - {testo: "Se fu genocidio. Applebaum la vede come attacco deliberato alla nazione ucraina, che rientra nell’idea originaria di Lemkin più che nella definizione giuridica; Davies e Wheatcroft parlano di politiche criminali senza intento di sterminio.", fonti: [applebaum, wheatcroft]}
+    - {testo: "Se la definizione valga per il Kazakistan. Cameron la esclude in senso stretto, ma parla di distruzione di una società.", fonti: [cameron]}
+  miti:
+    - {mito: "La carestia è un’invenzione della propaganda occidentale.", realta: "La documentano gli stessi archivi sovietici, aperti dagli anni Novanta.", fonti: [direttiva, wheatcroft]}
+certezza: {livello: medio, motivazione: "Carestia, cause politiche e ordine di grandezza sono provati. L’intento è discusso, e oggi pesa anche la guerra tra Russia e Ucraina."}
+conseguenze:
+  breve:
+    - {testo: "Fine della resistenza contadina ed epurazione dell’élite ucraina.", fonti: [applebaum]}
+  lungo:
+    - {testo: "È al centro della memoria nazionale ucraina, e molti Stati l’hanno riconosciuta come genocidio. La Russia rifiuta il termine e parla di una tragedia comune.", fonti: [graziosi, applebaum]}
+lettura:
+  testo:
+    - "Il governo russo ha ragione quando ricorda che morirono anche russi e kazaki; usa quella verità per non rispondere sulla parte ucraina. L’Ucraina ha ragione quando indica misure rivolte contro di lei; a volte il suo racconto lascia in ombra i kazaki, che in proporzione persero di più."
+    - "Sulla parola gli storici si dividono, sui fatti molto meno: chi aveva il grano sapeva che altri morivano e chiuse le strade. Il silenzio degli stranieri, per convenienza o per ideale, fece il resto."
+  fonti: [stalin, testimoni, cameron, applebaum, wheatcroft]
+collegati:
+  - {id: armeni, nota: "Un altro dibattito sulla parola genocidio pesato dalla politica degli Stati."}
+  - {id: cambogia, nota: "Un’altra rivoluzione che sacrificò i contadini in nome dei contadini."}
+fonti:
+  - {id: stalin, tipo: primaria, citazione: "I. Stalin, lettera a L. Kaganovič, 11 agosto 1932"}
+  - {id: direttiva, tipo: primaria, citazione: "Partito e governo sovietici, direttiva sul blocco degli spostamenti dei contadini, 22 gennaio 1933"}
+  - {id: jones, tipo: primaria, citazione: "G. Jones, articoli sulla carestia, marzo-aprile 1933"}
+  - {id: gradenigo, tipo: primaria, citazione: "S. Gradenigo, rapporti consolari, in A. Graziosi (a cura di), Lettere da Kharkov, 1991"}
+  - {id: testimoni, tipo: primaria, citazione: "Commissione del Congresso degli Stati Uniti sulla carestia ucraina, testimonianze orali, 1988-1990"}
+  - {id: demografi, tipo: secondaria, citazione: "O. Rudnytskyi et al., «Demography of a man-made human catastrophe», Canadian Studies in Population, 2015"}
+  - {id: applebaum, tipo: secondaria, citazione: "A. Applebaum, La grande carestia, ed. or. 2017"}
+  - {id: wheatcroft, tipo: secondaria, citazione: "R. W. Davies, S. G. Wheatcroft, The Years of Hunger, 2004"}
+  - {id: cameron, tipo: secondaria, citazione: "S. Cameron, The Hungry Steppe, 2018"}
+  - {id: graziosi, tipo: secondaria, citazione: "A. Graziosi, studi sulle carestie sovietiche e l’Holodomor, 2004-2009"}

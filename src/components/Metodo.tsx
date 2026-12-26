@@ -26,7 +26,7 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
             <li>Le stesse domande valgono per ogni parte: che cosa voleva, che cosa temeva, quali prove ci sono, che cosa tace.</li>
             <li>Ogni scheda dice chi era più forte, come giustificò ciò che fece e se le prove reggono quella giustificazione. Quasi ogni crimine è stato presentato come difesa o necessità.</li>
             <li>I civili uccisi contano allo stesso modo, chiunque li abbia uccisi. Una causa giusta non cancella un crimine, e un crimine subito non ne giustifica un altro.</li>
-            <li>Una parola come genocidio ha un significato giuridico. La scheda dice chi la usa, chi la rifiuta, con quali argomenti e se un tribunale ha deciso.</li>
+            <li>La parola genocidio è nel titolo quando lo concludono un tribunale, un’inchiesta internazionale indipendente o la maggior parte degli storici. Un veto o il rifiuto di uno Stato non bastano a toglierla. La scheda dice sempre chi la contesta, con quali argomenti, e se un tribunale ha deciso.</li>
             <li>Ascoltare tutti non significa dividere la colpa in parti uguali: quando potere e responsabilità sono diversi, la scheda lo scrive.</li>
           </ul>
         </section>

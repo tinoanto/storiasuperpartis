@@ -1,0 +1,98 @@
+id: rohingya
+titolo: Il genocidio dei rohingya
+inizio: 2016
+fine: 2017
+dataTesto: Ottobre 2016 - 2017
+periodoLocale: Myanmar, transizione tra governo militare e civile
+luoghi:
+  - {nome: Maungdaw (Rakhine), lat: 20.82, lon: 92.37}
+  - {nome: "Cox’s Bazar", lat: 21.43, lon: 92.0}
+aree: [asia-sudorientale, asia-meridionale]
+temi: [diritti, religioni, migrazioni]
+inBreve: "Dopo attacchi di un gruppo armato, l’esercito del Myanmar uccide migliaia di rohingya, minoranza musulmana senza cittadinanza, e brucia i villaggi. Oltre 700.000 fuggono in Bangladesh. Nel novembre 2026 la Corte dell’Aia ha stabilito che fu genocidio."
+fatti:
+  - {testo: "Il 25 agosto 2017 il gruppo armato ARSA attaccò circa trenta posti di polizia. L’esercito rispose colpendo l’intera popolazione rohingya del nord del Rakhine.", fonti: [ffm, amnesty]}
+  - {testo: "Medici Senza Frontiere stimò almeno 6.700 uccisi nel primo mese. Oltre 740.000 persone passarono in Bangladesh.", fonti: [msf]}
+  - {testo: "Il 19 novembre 2026 la Corte internazionale di giustizia ha dichiarato il Myanmar responsabile di genocidio, con nove voti contro sei.", fonti: [cig]}
+potere:
+  rapporto: "Uno degli eserciti più grandi dell’Asia sudorientale contro una minoranza senza cittadinanza, senza voto e senza libertà di spostarsi. L’ARSA aveva poche armi, in gran parte coltelli e ordigni artigianali."
+  giustificazione: "Operazioni di sgombero contro terroristi, e difesa del Paese da «immigrati bengalesi»."
+  riscontro: "Gli attacchi dell’ARSA ci furono, e il gruppo uccise anche civili indù. Ma furono bruciati centinaia di villaggi e uccisi bambini. Truppe erano state spostate nella zona prima degli attacchi, e la cittadinanza era stata negata da decenni."
+  fonti: [ffm, cig, amnesty]
+prospettive:
+  - parte: Rohingya
+    ruolo: vittima
+    sintesi: "Siamo di qui, e ci chiamano stranieri."
+    racconto: "I sopravvissuti raccontarono uccisioni, stupri di gruppo e case incendiate con le persone dentro. Molti vivono ancora nel più grande campo profughi del mondo."
+    voce: diretta
+    motivi:
+      obiettivi: "Cittadinanza, sicurezza e ritorno a casa."
+      timori: "Di essere cancellati, o rimandati indietro senza garanzie."
+      convinzioni: "Un popolo ha diritto al proprio nome."
+    fonti: [ffm, msf]
+  - parte: Forze armate del Myanmar
+    ruolo: responsabile
+    sintesi: "Abbiamo risposto a terroristi stranieri."
+    racconto: "Il comandante in capo parlò di un lavoro lasciato incompiuto. Un’inchiesta interna ammise pochi casi di abusi e assolse l’istituzione."
+    voce: altrui
+    motivi:
+      obiettivi: "Controllare il confine e affermarsi come difensori della nazione buddhista."
+      timori: "Separatismo, islamismo e perdita di potere verso i civili."
+      convinzioni: "I rohingya non sono un popolo del Myanmar."
+    lente: "Agli investigatori dell’ONU fu vietato l’ingresso; le dichiarazioni sono note attraverso rapporti."
+    fonti: [ffm, wade]
+  - parte: Governo civile di Aung San Suu Kyi
+    ruolo: responsabile
+    sintesi: "Un quadro incompleto e fuorviante."
+    racconto: "La premio Nobel per la pace difese il Paese all’Aia nel 2019: ammise possibili eccessi, negò l’intento di genocidio. Nel 2021 lo stesso esercito la arrestò con un golpe."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare il fragile governo civile e il consenso popolare."
+      timori: "Uno scontro con i militari, che controllavano ministeri e armi."
+      convinzioni: "La questione andava risolta in patria, senza pressioni."
+    lente: "Non comandava l’esercito, ma scelse di difenderlo in pubblico."
+    fonti: [suukyi, wade]
+  - parte: Buddhisti rakhine e indù della regione
+    ruolo: terzo
+    sintesi: "Poveri anche noi, e ignorati."
+    racconto: "I rakhine lamentano a loro volta l’oppressione del governo centrale. Alcuni parteciparono alle violenze. Secondo Amnesty l’ARSA uccise fino a 99 indù, tra cui donne e bambini."
+    voce: diretta
+    motivi:
+      obiettivi: "Autonomia, terra e sicurezza."
+      timori: "Diventare minoranza nella propria regione."
+      convinzioni: "Il mondo parla solo dei rohingya."
+    lente: "La propaganda dell’esercito ha usato le vittime indù per coprire le proprie stragi."
+    fonti: [amnesty, wade]
+intreccio: "Decenni di leggi avevano trasformato i rohingya in stranieri. Social network e predicatori diffusero odio, un piccolo gruppo armato offrì l’occasione. L’esercito fece in poche settimane ciò che la legge preparava da tempo."
+vociMancanti: "Le donne violentate e i loro figli, i rohingya rimasti nei campi interni, chi tra i birmani si oppose e tacque per paura."
+valutazione:
+  consenso:
+    - {testo: "L’esercito compì uccisioni, stupri e incendi su vasta scala contro civili.", fonti: [ffm, msf, cig]}
+    - {testo: "Anche l’ARSA commise crimini contro civili. Non spiegano la distruzione di una popolazione.", fonti: [amnesty, ffm]}
+  contesi:
+    - {testo: "Come si prova l’intento. Per la maggioranza dei giudici l’insieme dei fatti si spiega solo con quello; sei giudici hanno dissentito, e i giuristi discutono se la soglia sia stata abbassata.", fonti: [cig, commenti]}
+  miti:
+    - {mito: "I rohingya sono immigrati illegali recenti.", realta: "Comunità musulmane vivono nella regione da secoli. Altre arrivarono in epoca coloniale. Una legge del 1982 le escluse quasi tutte dalla cittadinanza.", fonti: [ibrahim, ffm]}
+certezza: {livello: alto, motivazione: "Immagini satellitari, testimonianze e una sentenza internazionale concordano. Le cifre sono stime, perché l’accesso fu vietato. Scheda aggiornata al dicembre 2026."}
+conseguenze:
+  breve:
+    - {testo: "Circa un milione di rohingya vive nei campi del Bangladesh.", fonti: [msf, ffm]}
+  lungo:
+    - {testo: "È la prima volta che la Corte dichiara uno Stato autore di un genocidio. La sentenza peserà su altri processi.", fonti: [cig, commenti]}
+lettura:
+  testo:
+    - "Il Myanmar aveva davanti un attacco armato vero e lo usò per risolvere un «problema» che era un popolo. Perfino una donna simbolo dei diritti umani scelse la nazione prima delle vittime. L’esercito che difese la travolse poco dopo."
+    - "Rakhine e indù hanno ragioni proprie e morti propri, e meritano di essere ascoltati per sé, non come alibi. Per anni il nome genocidio fu negato in attesa di un giudice; quando il giudice ha parlato, i fatti erano gli stessi di nove anni prima."
+  fonti: [ffm, suukyi, amnesty, cig]
+collegati:
+  - {id: gaza, nota: "La stessa Convenzione e la stessa Corte. I due casi restano distinti."}
+  - {id: srebrenica, nota: "Allora la Corte condannò uno Stato per non aver prevenuto, qui per aver commesso."}
+fonti:
+  - {id: suukyi, tipo: primaria, citazione: "Aung San Suu Kyi, intervento alla Corte internazionale di giustizia, 11 dicembre 2019"}
+  - {id: ffm, tipo: primaria, citazione: "Missione d’inchiesta dell’ONU sul Myanmar, rapporto, 2018"}
+  - {id: cig, tipo: primaria, citazione: "Corte internazionale di giustizia, Gambia c. Myanmar, sentenza del 19 novembre 2026"}
+  - {id: msf, tipo: primaria, citazione: "Medici Senza Frontiere, indagini sulla mortalità nei campi del Bangladesh, dicembre 2017"}
+  - {id: amnesty, tipo: secondaria, citazione: "Amnesty International, indagine sulle uccisioni di indù da parte dell’ARSA, maggio 2018"}
+  - {id: ibrahim, tipo: secondaria, citazione: "A. Ibrahim, The Rohingyas. Inside Myanmar’s Hidden Genocide, 2016"}
+  - {id: wade, tipo: secondaria, citazione: "F. Wade, Myanmar’s Enemy Within, 2017"}
+  - {id: commenti, tipo: secondaria, citazione: "Just Security e Lawfare, analisi della sentenza Gambia c. Myanmar, 2026"}
