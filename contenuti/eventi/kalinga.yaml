@@ -1,0 +1,61 @@
+id: kalinga
+titolo: La guerra del Kalinga
+inizio: -261
+fine: -261
+dataTesto: 261 a.C. circa
+periodoLocale: Impero maurya
+luoghi:
+  - {nome: Dhauli (Odisha), lat: 20.19, lon: 85.84}
+aree: [asia-meridionale]
+temi: [guerre, religioni]
+stato: bozza-ai
+inBreve: L’imperatore Ashoka conquista il Kalinga, sulla costa orientale dell’India. Poi fa incidere sulla roccia il numero delle vittime e il proprio rimorso, un gesto quasi unico tra i sovrani antichi. La voce dei vinti non ci è arrivata.
+fatti:
+  - {testo: "Ashoka conquistò il Kalinga nell’ottavo anno dopo la consacrazione.", fonti: [editto13]}
+  - {testo: "Il suo editto parla di 150.000 deportati, 100.000 uccisi e molti altri morti.", fonti: [editto13]}
+  - {testo: "A Dhauli e Jaugada, nel territorio conquistato, gli editti dall’XI al XIII mancano. Al loro posto ci sono due editti separati.", fonti: [separati]}
+prospettive:
+  - parte: Ashoka e l’amministrazione maurya
+    ruolo: vincitore
+    sintesi: Ho vinto, ma il dolore causato mi pesa; la vera conquista è quella del dhamma.
+    racconto: L’imperatore dichiara rimorso per morti, deportazioni e famiglie spezzate, e invita i discendenti a preferire la conquista morale. Non restituisce però la regione. Nello stesso editto avverte i popoli della foresta che, pur nel rimorso, conserva il potere di punire.
+    interessi: Il pentimento può essere sincero e insieme utile a consolidare un impero vasto e diverso.
+    fonti: [editto13, thapar, olivelle]
+  - parte: Popolazione del Kalinga
+    ruolo: sconfitto
+    sintesi: Nessun racconto diretto; restano le cifre scritte dal vincitore.
+    racconto: Gli editti separati, rivolti ai funzionari locali, raccomandano giustizia e parlano dei sudditi come figli. Segnalano implicitamente un territorio inquieto da rassicurare. Un’iscrizione di un sovrano successivo, Kharavela, mostra che il Kalinga tornò poi a essere una potenza autonoma.
+    interessi: Ignoti nelle parole dei protagonisti. Il controllo di coste e commerci è un’ipotesi moderna sulle ragioni del conflitto.
+    fonti: [separati, kharavela]
+  - parte: Tradizione buddhista
+    ruolo: osservatore
+    sintesi: Il re crudele diventa il sovrano giusto grazie al Buddha.
+    racconto: Le cronache e le leggende buddhiste insistono sul contrasto tra l’Ashoka violento e quello convertito. Collegano la svolta ad altri episodi e, secondo Olivelle, tacciono del tutto la guerra del Kalinga.
+    interessi: Presentare Ashoka come modello di re protettore della comunità monastica.
+    fonti: [mahavamsa, thapar, olivelle]
+vociMancanti: Mancano i vinti, i deportati e gli abitanti delle foreste minacciati nell’editto. Non sappiamo nemmeno con certezza chi governasse il Kalinga al momento dell’invasione.
+valutazione:
+  consenso:
+    - {testo: "La guerra avvenne e fu molto sanguinosa. Che sia il vincitore a dichiararne i costi ne rafforza la credibilità generale.", fonti: [editto13, thapar]}
+    - {testo: "Il rimorso non significò rinuncia all’impero né alla forza.", fonti: [editto13, thapar]}
+  contesi:
+    - {testo: "Le cifre sono tonde e potrebbero essere simboliche.", fonti: [thapar]}
+    - {testo: "Perché l’editto XIII manchi proprio in Kalinga. Si pensa a prudenza politica, ma esistono spiegazioni diverse.", fonti: [separati, olivelle]}
+  miti:
+    - {mito: "Ashoka si convertì al buddhismo da un giorno all’altro sul campo di battaglia.", realta: "Le iscrizioni suggeriscono un avvicinamento graduale; la scena della conversione improvvisa è una semplificazione.", fonti: [thapar, olivelle]}
+certezza: {livello: medio, motivazione: "La fonte principale è contemporanea e diretta, ma è una sola e appartiene al vincitore."}
+conseguenze:
+  breve:
+    - {testo: "Annessione del Kalinga e diffusione degli editti sul dhamma nell’impero.", fonti: [editto13, separati]}
+  lungo:
+    - {testo: "Il patronato di Ashoka favorì la crescita del buddhismo in Asia meridionale e oltre.", fonti: [thapar, mahavamsa]}
+    - {testo: "Il Kalinga riemerse come regno autonomo sotto Kharavela, in data discussa.", fonti: [kharavela]}
+collegati:
+  - {id: qadesh, nota: "Due re raccontano la propria guerra nella pietra, uno vantandosi e l’altro pentendosi."}
+fonti:
+  - {id: editto13, tipo: primaria, riscontrata: true, citazione: "Ashoka, Editto maggiore su roccia XIII"}
+  - {id: separati, tipo: primaria, riscontrata: true, citazione: "Ashoka, Editti separati di Dhauli e Jaugada"}
+  - {id: kharavela, tipo: primaria, riscontrata: false, citazione: "Iscrizione di Hathigumpha del re Kharavela", nota: "Datazione e lettura di vari passi sono discusse."}
+  - {id: mahavamsa, tipo: primaria, riscontrata: false, citazione: "Mahavamsa (cronaca di Sri Lanka) e Ashokavadana", nota: "Testi religiosi composti secoli dopo i fatti."}
+  - {id: thapar, tipo: secondaria, riscontrata: true, citazione: "R. Thapar, Aśoka and the Decline of the Mauryas, 1961"}
+  - {id: olivelle, tipo: secondaria, riscontrata: true, citazione: "P. Olivelle, Ashoka. Portrait of a Philosopher King, 2023"}

@@ -1,0 +1,69 @@
+id: shoah
+titolo: La Shoah
+inizio: 1941
+fine: 1945
+dataTesto: 1941-1945 (persecuzione dal 1933)
+periodoLocale: Seconda guerra mondiale; Europa occupata dalla Germania nazista
+luoghi:
+  - {nome: Auschwitz-Birkenau, lat: 50.03, lon: 19.18}
+  - {nome: Treblinka, lat: 52.63, lon: 22.05}
+  - {nome: Babyn Jar (Kiev), lat: 50.47, lon: 30.45}
+aree: [europa]
+temi: [diritti, guerre]
+stato: bozza-ai
+inBreve: La Germania nazista e i suoi collaboratori assassinano circa sei milioni di ebrei europei. Qui le prospettive non hanno lo stesso valore di verità. La versione dei responsabili è riportata come propaganda e come prova, non come una ragione tra le altre.
+fatti:
+  - {testo: "Dal giugno 1941, con l’invasione dell’URSS, unità tedesche e collaboratori locali fucilarono in massa la popolazione ebraica.", fonti: [hilberg, browning]}
+  - {testo: "Il 20 gennaio 1942 la conferenza di Wannsee coordinò tra i ministeri la «soluzione finale», già in corso.", fonti: [wannsee]}
+  - {testo: "Circa sei milioni di ebrei furono uccisi con fucilazioni, camere a gas, fame, malattie e lavoro forzato.", fonti: [hilberg, friedlander]}
+  - {testo: "Dall’Italia furono deportate migliaia di ebrei. Agli arresti parteciparono anche autorità e polizia della Repubblica Sociale Italiana.", fonti: [picciotto]}
+prospettive:
+  - parte: Ebrei perseguitati
+    ruolo: vittima
+    sintesi: Scriviamo perché il mondo sappia che cosa è accaduto.
+    racconto: Nel ghetto di Varsavia il gruppo Oyneg Shabes raccolse e nascose documenti sulla vita e la morte della comunità. Diari, lettere e memorie come quella di Primo Levi raccontano persecuzione, fame, scelte impossibili, aiuto reciproco e anche rivolte armate.
+    interessi: Testimoniare, resistere alla cancellazione e ottenere giustizia.
+    fonti: [ringelblum, levi, kassow]
+  - parte: Regime nazista
+    ruolo: responsabile
+    sintesi: Propaganda che accusa le vittime e nasconde il crimine dietro parole burocratiche.
+    racconto: I nazisti descrivevano gli ebrei come una minaccia mondiale, un’invenzione antisemita senza fondamento. Nei documenti usavano termini come «evacuazione». A Posen, nell’ottobre 1943, Himmler parlò però apertamente alle SS dello sterminio. Dopo la guerra molti imputati si dissero semplici esecutori di ordini.
+    interessi: Dominio razziale, rapina dei beni, poi occultamento delle prove e difesa personale nei processi.
+    fonti: [wannsee, himmler, browning]
+  - parte: Collaboratori, spettatori e soccorritori
+    ruolo: terzo
+    sintesi: Tra chi denunciò, chi guardò altrove e chi rischiò la vita.
+    racconto: Governi alleati o sottomessi emanarono leggi antiebraiche; l’Italia fascista lo fece nel 1938, prima dell’occupazione tedesca. Una parte della popolazione approfittò dei beni o denunciò, molti rimasero passivi, una minoranza nascose i perseguitati.
+    interessi: Antisemitismo, paura, vantaggio economico; nel dopoguerra, il desiderio di presentarsi solo come vittime.
+    fonti: [friedlander, picciotto]
+vociMancanti: La maggioranza delle vittime non poté lasciare testimonianze, soprattutto chi fu ucciso all’arrivo nei campi e i bambini. Per molto tempo sono rimaste ai margini anche le altre vittime del nazismo, tra cui rom e sinti, persone con disabilità, prigionieri sovietici, polacchi e omosessuali.
+valutazione:
+  consenso:
+    - {testo: "Fu un genocidio pianificato e attuato dallo Stato nazista con la partecipazione di molti. Le prove sono schiaccianti e di origine diversa.", fonti: [wannsee, himmler, hilberg]}
+    - {testo: "Gli esecutori non furono solo fanatici. Contarono anche conformismo, carriera, abitudine e antisemitismo diffuso.", fonti: [browning, friedlander]}
+  contesi:
+    - {testo: "Quando e come maturò la decisione dello sterminio totale. Gli storici discutono tempi e peso di centro e periferia, non la realtà del crimine.", fonti: [hilberg, friedlander]}
+    - {testo: "Il peso relativo di ideologia e pressione del gruppo tra gli esecutori.", fonti: [browning]}
+  miti:
+    - {mito: "La Shoah è un’invenzione o le cifre sono state gonfiate.", realta: "È falso. Documenti nazisti, dati demografici, siti, confessioni e testimonianze convergono. Il negazionismo è propaganda, non una corrente storiografica.", fonti: [hilberg, wannsee]}
+    - {mito: "In Italia la persecuzione fu solo opera dei tedeschi.", realta: "Le leggi razziali furono italiane, e italiani parteciparono a censimenti, arresti e internamento.", fonti: [picciotto]}
+certezza: {livello: alto, motivazione: "È uno degli eventi meglio documentati della storia. Le discussioni riguardano processi decisionali e cifre di dettaglio."}
+conseguenze:
+  breve:
+    - {testo: "Distruzione di gran parte delle comunità ebraiche europee e della loro cultura, in particolare yiddish.", fonti: [friedlander, kassow]}
+    - {testo: "Processi ad alcuni responsabili; molti altri non furono mai giudicati.", fonti: [hilberg]}
+  lungo:
+    - {testo: "Contribuì all’adozione, nel 1948, della Convenzione sul genocidio e della Dichiarazione universale dei diritti umani.", fonti: [convenzione]}
+collegati:
+  - {id: peste-nera, nota: "Persecuzioni antiebraiche precedenti e lunga storia dei pregiudizi."}
+fonti:
+  - {id: wannsee, tipo: primaria, riscontrata: false, citazione: "Protocollo della conferenza di Wannsee, 20 gennaio 1942"}
+  - {id: himmler, tipo: primaria, riscontrata: false, citazione: "H. Himmler, discorso di Posen, 4 ottobre 1943"}
+  - {id: ringelblum, tipo: primaria, riscontrata: false, citazione: "Archivio Ringelblum (Oyneg Shabes), Varsavia, 1940-1943"}
+  - {id: levi, tipo: primaria, riscontrata: false, citazione: "P. Levi, Se questo è un uomo, 1947"}
+  - {id: convenzione, tipo: primaria, riscontrata: false, citazione: "Nazioni Unite, Convenzione per la prevenzione e la repressione del delitto di genocidio, 9 dicembre 1948"}
+  - {id: hilberg, tipo: secondaria, riscontrata: false, citazione: "R. Hilberg, La distruzione degli ebrei d’Europa, ed. or. 1961", nota: "La sua stima è di circa 5,1 milioni di vittime ebree; altri studi arrivano a circa 6."}
+  - {id: friedlander, tipo: secondaria, riscontrata: false, citazione: "S. Friedländer, The Years of Extermination. Nazi Germany and the Jews, 1939-1945, 2007"}
+  - {id: browning, tipo: secondaria, riscontrata: false, citazione: "C. R. Browning, Uomini comuni, ed. or. 1992"}
+  - {id: kassow, tipo: secondaria, riscontrata: false, citazione: "S. D. Kassow, Who Will Write Our History?, 2007"}
+  - {id: picciotto, tipo: secondaria, riscontrata: true, citazione: "L. Picciotto, Il libro della memoria. Gli ebrei deportati dall’Italia (1943-1945), 1991, nuova ed. 2002"}

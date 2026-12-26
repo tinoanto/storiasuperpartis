@@ -1,0 +1,64 @@
+id: tenochtitlan
+titolo: La caduta di Tenochtitlan
+inizio: 1519
+fine: 1521
+dataTesto: 1519 - 13 agosto 1521
+periodoLocale: Postclassico tardo mesoamericano
+luoghi:
+  - {nome: Tenochtitlan (Città del Messico), lat: 19.43, lon: -99.13}
+aree: [mesoamerica-caraibi]
+temi: [guerre, colonialismo, epidemie]
+stato: bozza-ai
+inBreve: La capitale dei Mexica cade dopo un lungo assedio. A prenderla non sono solo gli spagnoli di Cortés, ma una coalizione in larga maggioranza indigena, mentre il vaiolo devasta la popolazione.
+fatti:
+  - {testo: "Nel novembre 1519 Cortés entrò in città, accolto da Moctezuma II, che fu poi tenuto prigioniero.", fonti: [cortes, diaz]}
+  - {testo: "Nel maggio 1520 gli uomini di Pedro de Alvarado massacrarono nobili mexica durante la festa di Toxcatl. Seguì la rivolta e la cacciata degli spagnoli.", fonti: [fiorentino, diaz]}
+  - {testo: "Dopo un’epidemia di vaiolo e un assedio di circa due mesi e mezzo, la città si arrese il 13 agosto 1521 con la cattura di Cuauhtémoc.", fonti: [fiorentino, cortes]}
+prospettive:
+  - parte: Conquistadores spagnoli
+    ruolo: vincitore
+    sintesi: Pochi uomini valorosi sconfiggono un impero per il re e per la fede.
+    racconto: Cortés scrive a Carlo V presentando la spedizione come servizio alla Corona e i Mexica come sudditi ribelli. Decenni dopo, il veterano Bernal Díaz rivendica il merito dei soldati. Entrambi ammirano la città e insistono sui sacrifici umani.
+    interessi: Cortés aveva agito contro gli ordini del governatore di Cuba e doveva giustificarsi; i veterani chiedevano ricompense.
+    fonti: [cortes, diaz]
+  - parte: Mexica
+    ruolo: sconfitto
+    sintesi: Un massacro a tradimento, poi la malattia, la fame e la città in rovina.
+    racconto: I testi in nahuatl ricordano la strage durante la festa, i corpi coperti di pustole, l’acqua salmastra e il cibo impossibile da trovare. Il tono degli Annali di Tlatelolco è quello del lutto e della rivendicazione della propria resistenza.
+    interessi: Il Codice Fiorentino raccoglie soprattutto informatori di Tlatelolco, che tendono a dare la colpa a Moctezuma e ai vicini di Tenochtitlan.
+    fonti: [fiorentino, tlatelolco, townsend]
+  - parte: Tlaxcaltechi e altri alleati indigeni
+    ruolo: vincitore
+    sintesi: Abbiamo vinto anche noi, da alleati e non da sudditi.
+    racconto: Tlaxcala, nemica di lunga data dei Mexica, prima combatté gli spagnoli e poi si alleò con loro. Il Lienzo de Tlaxcala mostra i propri guerrieri protagonisti della guerra. Anche Texcoco e altre città contribuirono in modo decisivo.
+    interessi: Liberarsi dalla pressione mexica e, in seguito, difendere privilegi ed esenzioni davanti alla Corona.
+    fonti: [lienzo, restall]
+vociMancanti: Rare sono le voci delle donne, degli schiavi e dei portatori. Malintzin, l’interprete senza cui la spedizione sarebbe stata muta, non ha lasciato parole proprie. Molti libri indigeni andarono distrutti.
+valutazione:
+  consenso:
+    - {testo: "Vinse una coalizione in larga maggioranza indigena. Gli spagnoli ebbero un ruolo importante ma non bastavano da soli.", fonti: [restall, lienzo]}
+    - {testo: "Epidemia, divisioni politiche, assedio e armi in acciaio agirono insieme; nessun fattore unico spiega l’esito.", fonti: [townsend, restall]}
+  contesi:
+    - {testo: "Come morì Moctezuma. Le fonti spagnole parlano di sassi lanciati dai suoi, quelle indigene spesso accusano gli spagnoli.", fonti: [cortes, fiorentino]}
+    - {testo: "La scala dei sacrifici umani. La pratica è confermata dall’archeologia, ma le cifre coloniali più alte sono ritenute esagerate.", fonti: [restall]}
+  miti:
+    - {mito: "I Mexica credettero che Cortés fosse il dio Quetzalcoatl.", realta: "Il racconto si sviluppa in testi successivi alla conquista ed è considerato in gran parte una costruzione a posteriori.", fonti: [townsend2003, restall]}
+certezza: {livello: medio, motivazione: "Gli eventi principali sono attestati da più parti. Quasi tutti i testi, però, furono scritti dopo e in un contesto coloniale."}
+conseguenze:
+  breve:
+    - {testo: "Distruzione della città e nascita della capitale della Nuova Spagna sulle sue rovine.", fonti: [cortes, townsend]}
+  lungo:
+    - {testo: "Crollo demografico delle popolazioni indigene nel corso del Cinquecento per epidemie, lavoro forzato e violenza.", fonti: [townsend]}
+    - {testo: "Lingue, comunità e istituzioni nahua continuarono a esistere e ad adattarsi; il mondo mexica non sparì in un giorno.", fonti: [townsend]}
+collegati:
+  - {id: haiti, nota: "Dal lavoro forzato indigeno alla tratta africana nelle Americhe coloniali."}
+  - {id: peste-nera, nota: "Epidemie e potere in due mondi diversi."}
+fonti:
+  - {id: cortes, tipo: primaria, riscontrata: false, citazione: "H. Cortés, Cartas de relación, 1519-1526"}
+  - {id: diaz, tipo: primaria, riscontrata: false, citazione: "B. Díaz del Castillo, Historia verdadera de la conquista de la Nueva España, pubbl. 1632"}
+  - {id: fiorentino, tipo: primaria, riscontrata: false, citazione: "Codice Fiorentino, Libro XII, completato negli anni 1570", nota: "Redatto da autori nahua sotto la guida del frate Bernardino de Sahagún."}
+  - {id: tlatelolco, tipo: primaria, riscontrata: false, citazione: "Annali di Tlatelolco, XVI secolo", nota: "La data di redazione è discussa."}
+  - {id: lienzo, tipo: primaria, riscontrata: false, citazione: "Lienzo de Tlaxcala, metà del XVI secolo", nota: "Noto da copie."}
+  - {id: restall, tipo: secondaria, riscontrata: false, citazione: "M. Restall, When Montezuma Met Cortés, 2018"}
+  - {id: townsend, tipo: secondaria, riscontrata: false, citazione: "C. Townsend, Fifth Sun. A New History of the Aztecs, 2019"}
+  - {id: townsend2003, tipo: secondaria, riscontrata: true, citazione: "C. Townsend, «Burying the White Gods», American Historical Review 108, 2003"}

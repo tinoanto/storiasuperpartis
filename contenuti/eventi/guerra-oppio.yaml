@@ -1,0 +1,62 @@
+id: guerra-oppio
+titolo: La prima guerra dell’oppio
+inizio: 1839
+fine: 1842
+dataTesto: 1839 - 29 agosto 1842
+periodoLocale: Cina Qing, regno di Daoguang
+luoghi:
+  - {nome: Humen, lat: 22.82, lon: 113.67}
+  - {nome: Nanchino, lat: 32.06, lon: 118.78}
+aree: [asia-orientale]
+temi: [guerre, economia, colonialismo]
+stato: bozza-ai
+inBreve: La Cina sequestra e distrugge l’oppio dei mercanti stranieri. La Gran Bretagna risponde con la guerra e impone un trattato che apre porti e cede Hong Kong. Per Londra era una questione di onore e commercio, per la Cina un’aggressione in difesa della droga.
+fatti:
+  - {testo: "Nel 1839 il commissario Lin Zexu fece distruggere a Humen circa 20.000 casse di oppio, oltre mille tonnellate.", fonti: [lin, lovell]}
+  - {testo: "L’oppio, vietato in Cina, era prodotto in gran parte nell’India controllata dalla Compagnia delle Indie orientali e venduto da mercanti privati.", fonti: [platt, bauer]}
+  - {testo: "Il trattato di Nanchino del 29 agosto 1842 impose un’indennità, cinque porti aperti e la cessione dell’isola di Hong Kong.", fonti: [nanchino]}
+prospettive:
+  - parte: Governo e mercanti britannici
+    ruolo: vincitore
+    sintesi: Difendiamo i nostri sudditi, le loro proprietà e il libero commercio.
+    racconto: Il governo insistette sulla sicurezza dei cittadini, sul risarcimento e sul rifiuto cinese di relazioni alla pari. I mercanti fecero pressione per la guerra. Non tutti erano d’accordo; alla Camera dei Comuni Gladstone definì ingiusta la guerra e il governo si salvò per pochi voti.
+    interessi: Entrate fiscali dell’India, pagamento del tè, accesso al mercato cinese.
+    fonti: [hansard, platt]
+  - parte: Corte Qing e Lin Zexu
+    ruolo: sconfitto
+    sintesi: Vendete a noi un veleno che proibite in casa vostra.
+    racconto: In una lettera alla regina Vittoria, Lin chiese con quale coscienza si danneggiassero altri per profitto. A corte si discusse se vietare o legalizzare. Rapporti militari falsati nascosero a lungo all’imperatore la gravità delle sconfitte.
+    interessi: Salute pubblica, uscita di argento, autorità imperiale e controllo del commercio.
+    fonti: [lin, mao]
+  - parte: Popolazione delle coste cinesi
+    ruolo: vittima
+    sintesi: Tra truppe straniere, soldati imperiali e saccheggi.
+    racconto: Diverse città subirono assalti e saccheggi, e a Zhenjiang molte famiglie manciù si uccisero o furono uccise prima della resa. A Sanyuanli, presso Canton, milizie locali affrontarono i britannici; l’episodio diventò poi un simbolo patriottico.
+    interessi: La sopravvivenza; alcuni commerciavano o collaboravano con gli stranieri, altri resistevano.
+    fonti: [mao, lovell]
+vociMancanti: I consumatori di oppio compaiono quasi solo come vizio da correggere. Poco ascoltati anche i contadini indiani che coltivavano il papavero, spesso a condizioni sfavorevoli, e i soldati indiani dell’esercito britannico.
+valutazione:
+  consenso:
+    - {testo: "L’oppio non fu l’unica causa ma fu quella scatenante. La guerra servì interessi commerciali che includevano un traffico illegale in Cina.", fonti: [lovell, platt]}
+    - {testo: "Il divario militare e la cattiva informazione della corte resero l’esito molto squilibrato.", fonti: [mao]}
+  contesi:
+    - {testo: "Quanto l’oppio abbia davvero danneggiato società ed economia cinesi, e quanto pesassero altri problemi interni.", fonti: [lovell]}
+    - {testo: "Se la guerra fosse evitabile. Alcuni storici sottolineano errori e scelte individuali da entrambe le parti.", fonti: [platt, mao]}
+  miti:
+    - {mito: "Il trattato di Nanchino legalizzò l’oppio.", realta: "Il testo tace sul futuro del commercio di oppio e prevede solo un pagamento per quello distrutto. La legalizzazione di fatto venne alla fine degli anni 1850.", fonti: [nanchino, lovell]}
+certezza: {livello: alto, motivazione: "Archivi britannici e cinesi documentano bene i fatti. Il dibattito riguarda cause, responsabilità e significato."}
+conseguenze:
+  breve:
+    - {testo: "Apertura di cinque porti e cessione di Hong Kong. Seguirono trattati simili con altre potenze.", fonti: [nanchino, lovell]}
+  lungo:
+    - {testo: "Nella memoria cinese segna l’inizio del «secolo delle umiliazioni», tema centrale dell’educazione patriottica contemporanea.", fonti: [lovell]}
+collegati:
+  - {id: adua, nota: "Trattati diseguali e contese sul loro significato."}
+fonti:
+  - {id: lin, tipo: primaria, riscontrata: false, citazione: "Lin Zexu, lettera alla regina Vittoria, 1839", nota: "Pubblicata, ma probabilmente mai ricevuta dalla regina."}
+  - {id: hansard, tipo: primaria, riscontrata: false, citazione: "Dibattiti alla Camera dei Comuni sulla guerra con la Cina, aprile 1840 (Hansard)"}
+  - {id: nanchino, tipo: primaria, riscontrata: true, citazione: "Trattato di Nanchino, 29 agosto 1842"}
+  - {id: lovell, tipo: secondaria, riscontrata: false, citazione: "J. Lovell, The Opium War, 2011"}
+  - {id: mao, tipo: secondaria, riscontrata: false, citazione: "Mao Haijian, The Qing Empire and the Opium War, trad. ingl. 2016"}
+  - {id: platt, tipo: secondaria, riscontrata: false, citazione: "S. R. Platt, Imperial Twilight, 2018"}
+  - {id: bauer, tipo: secondaria, riscontrata: false, citazione: "R. Bauer, The Peasant Production of Opium in Nineteenth-Century India, 2019"}

@@ -1,0 +1,60 @@
+id: sahul
+titolo: L’arrivo degli esseri umani in Sahul
+inizio: -65000
+fine: -45000
+dataTesto: tra circa 65.000 e 45.000 anni fa
+periodoLocale: Pleistocene; per molti popoli aborigeni, il tempo del Dreaming
+luoghi:
+  - {nome: Madjedbebe (Australia settentrionale), lat: -12.5, lon: 132.9}
+aree: [oceania, asia-sudorientale]
+temi: [migrazioni]
+stato: bozza-ai
+inBreve: Gruppi umani attraversano tratti di mare e raggiungono Sahul, il continente che allora univa Australia e Nuova Guinea. I loro discendenti costruiscono alcune delle tradizioni culturali più lunghe del pianeta. Sulla data dell’arrivo gli studiosi non concordano.
+fatti:
+  - {testo: "Con il mare più basso di oggi, Australia, Nuova Guinea e Tasmania formavano un’unica terra. Per raggiungerla dall’Asia serviva comunque attraversare il mare.", fonti: [oconnell]}
+  - {testo: "Nel riparo di Madjedbebe sono stati trovati utensili e pigmenti che gli scavatori datano a circa 65.000 anni fa.", fonti: [clarkson]}
+  - {testo: "La maggior parte degli altri siti antichi del continente è datata a meno di 55.000 anni fa circa.", fonti: [oconnell]}
+prospettive:
+  - parte: Popoli aborigeni e delle isole dello Stretto di Torres
+    ruolo: protagonista
+    sintesi: Non siamo arrivati da altrove; apparteniamo a questa terra da sempre.
+    racconto: Molte tradizioni raccontano di antenati che hanno dato forma al paesaggio, alle leggi e alle parentele. L’origine non è una data ma un legame con il Paese, trasmesso con canti, cerimonie e luoghi. Le tradizioni sono centinaia e diverse tra loro. Alcune sembrano conservare il ricordo dell’innalzamento del mare di oltre 7.000 anni fa.
+    interessi: Il riconoscimento di una presenza antica e continua ha peso culturale e giuridico, anche nelle rivendicazioni sulla terra.
+    fonti: [nunn, mabo]
+  - parte: Archeologi e genetisti
+    ruolo: osservatore
+    sintesi: Fu una colonizzazione via mare, tra le più antiche conosciute; resta da stabilire quando avvenne.
+    racconto: Una parte degli studiosi accetta la data di 65.000 anni. Un’altra la ritiene troppo antica rispetto agli altri siti e alla cronologia genetica dell’uscita dall’Africa, e propone meno di 50.000 anni circa.
+    interessi: Le date record attirano attenzione e finanziamenti; anche per questo il confronto sui metodi è serrato.
+    fonti: [clarkson, oconnell, malaspinas]
+  - parte: Coloni britannici, dal 1788
+    ruolo: terzo
+    sintesi: La terra fu trattata come se non appartenesse a nessuno.
+    racconto: Per gran parte del periodo coloniale i popoli originari furono descritti come pochi, erranti e senza storia. Il diritto coloniale non riconobbe i loro titoli sulla terra. Nel 1992 l’Alta Corte australiana respinse questa impostazione nella sentenza Mabo.
+    interessi: Negare un possesso precedente rendeva legittima l’occupazione.
+    fonti: [mabo]
+vociMancanti: Non conosciamo i nomi, le lingue né le intenzioni di chi fece la traversata. Le coste su cui sbarcò sono oggi sommerse. Le tradizioni orali sono state in parte interrotte dalla colonizzazione, e alcune conoscenze non sono destinate al pubblico.
+valutazione:
+  consenso:
+    - {testo: "La presenza umana risale ad almeno 45.000-50.000 anni fa e richiese traversate marittime.", fonti: [oconnell, clarkson]}
+    - {testo: "I dati genetici indicano una lunga continuità tra le popolazioni antiche e gli aborigeni australiani di oggi.", fonti: [malaspinas]}
+  contesi:
+    - {testo: "La data di 65.000 anni. I critici discutono il possibile spostamento dei reperti nei sedimenti; gli scavatori difendono la stratigrafia.", fonti: [clarkson, oconnell]}
+    - {testo: "Quanto a lungo una tradizione orale possa conservare il ricordo di un evento reale.", fonti: [nunn]}
+  miti:
+    - {mito: "Prima degli europei l’Australia era una terra vuota e senza storia.", realta: "Era abitata da decine di millenni da centinaia di popoli con leggi, lingue e legami territoriali propri.", fonti: [mabo, malaspinas]}
+certezza: {livello: conteso, motivazione: "Il fatto dell’arrivo via mare è solido; la data varia di oltre 15.000 anni secondo gli studi."}
+conseguenze:
+  breve:
+    - {testo: "Popolamento di ambienti molto diversi, dai tropici alle zone aride interne.", fonti: [malaspinas]}
+  lungo:
+    - {testo: "Formazione di una grande varietà di popoli e di lingue, con una continuità culturale eccezionale.", fonti: [malaspinas, nunn]}
+    - {testo: "Dal 1992 il diritto australiano riconosce che i titoli nativi possono essere sopravvissuti alla colonizzazione.", fonti: [mabo]}
+collegati:
+  - {id: little-bighorn, nota: "Un altro caso in cui il diritto sulla terra dei popoli originari arriva in tribunale un secolo dopo."}
+fonti:
+  - {id: clarkson, tipo: secondaria, riscontrata: true, citazione: "C. Clarkson et al., «Human occupation of northern Australia by 65,000 years ago», Nature 547, 2017"}
+  - {id: oconnell, tipo: secondaria, riscontrata: true, citazione: "J. F. O’Connell, J. Allen et al., «When did Homo sapiens first reach Southeast Asia and Sahul?», PNAS 115, 2018"}
+  - {id: malaspinas, tipo: secondaria, riscontrata: true, citazione: "A.-S. Malaspinas et al., «A genomic history of Aboriginal Australia», Nature 538, 2016"}
+  - {id: nunn, tipo: secondaria, riscontrata: true, citazione: "P. D. Nunn, N. J. Reid, «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago», Australian Geographer 47, 2016"}
+  - {id: mabo, tipo: primaria, riscontrata: false, citazione: "High Court of Australia, Mabo v Queensland (No 2), 1992", nota: "Fonte giuridica sul riconoscimento dei titoli nativi, non sull’arrivo preistorico."}

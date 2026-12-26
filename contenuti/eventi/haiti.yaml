@@ -1,0 +1,69 @@
+id: haiti
+titolo: La rivoluzione haitiana
+inizio: 1791
+fine: 1804
+dataTesto: agosto 1791 - 1° gennaio 1804
+periodoLocale: Saint-Domingue coloniale; età delle rivoluzioni atlantiche
+luoghi:
+  - {nome: Cap-Français (Cap-Haïtien), lat: 19.76, lon: -72.2}
+aree: [mesoamerica-caraibi]
+temi: [diritti, colonialismo, guerre]
+stato: bozza-ai
+inBreve: Nella più ricca colonia francese le persone ridotte in schiavitù insorgono, ottengono l’abolizione e sconfiggono l’esercito di Napoleone. Nasce Haiti, primo Stato fondato da ex schiavi, che pagherà la libertà con isolamento e debito.
+fatti:
+  - {testo: "Nell’agosto 1791 una grande insurrezione di schiavi travolse le piantagioni del nord.", fonti: [dubois, geggus]}
+  - {testo: "La schiavitù fu abolita nella colonia nel 1793 e la Convenzione estese l’abolizione nel febbraio 1794.", fonti: [geggus]}
+  - {testo: "Nel 1802 Napoleone inviò una spedizione per riprendere il controllo. Toussaint Louverture fu deportato e morì in Francia; l’esercito francese fu sconfitto nel 1803.", fonti: [dubois, james]}
+  - {testo: "Il 1° gennaio 1804 Jean-Jacques Dessalines proclamò l’indipendenza.", fonti: [dichiarazione]}
+prospettive:
+  - parte: Insorti ed ex schiavi
+    ruolo: vincitore
+    sintesi: Libertà o morte; non torneremo mai schiavi.
+    racconto: La Dichiarazione d’indipendenza ricorda le crudeltà subite e rifiuta ogni ritorno della Francia. Per molti la libertà significava anche terra propria. Toussaint e i successori imposero invece il lavoro nelle piantagioni, e questo creò conflitti interni.
+    interessi: Fine della schiavitù per tutti; per i capi militari, anche la costruzione di uno Stato e di un’economia d’esportazione.
+    fonti: [dichiarazione, geggus, dubois]
+  - parte: Coloni bianchi e proprietari
+    ruolo: sconfitto
+    sintesi: Una rivolta barbara ha distrutto proprietà e famiglie.
+    racconto: Memorie e petizioni degli esuli descrivono incendi e uccisioni, e quasi mai la violenza quotidiana della schiavitù. Nel 1804 Dessalines ordinò l’uccisione della maggior parte dei francesi rimasti, inclusi donne e bambini; le stime più citate sono di alcune migliaia di vittime.
+    interessi: Recuperare beni o ottenere un indennizzo.
+    fonti: [geggus, dubois]
+  - parte: Liberi di colore
+    ruolo: terzo
+    sintesi: Chiedevamo l’uguaglianza promessa dalla Rivoluzione.
+    racconto: Spesso proprietari, a volte anche di schiavi, reclamarono i diritti civili negati dai bianchi. Combatterono su fronti diversi, contro e poi insieme agli ex schiavi.
+    interessi: Pari diritti e tutela delle proprie posizioni economiche.
+    fonti: [dubois, james]
+  - parte: Governo di Napoleone
+    ruolo: sconfitto
+    sintesi: Una colonia ribelle da riportare all’obbedienza.
+    racconto: La spedizione fu presentata come ristabilimento dell’ordine. Nel 1802 la Francia mantenne o ripristinò la schiavitù in altre colonie, e la notizia convinse molti a riprendere le armi. La febbre gialla decimò le truppe.
+    interessi: Zucchero, caffè e un progetto imperiale nelle Americhe.
+    fonti: [dubois, geggus]
+vociMancanti: Gran parte degli insorti non sapeva scrivere, e li conosciamo da verbali e nemici. Quasi assenti le donne e i nati in Africa, che erano probabilmente la maggioranza degli schiavi adulti.
+valutazione:
+  consenso:
+    - {testo: "Fu una rivoluzione antischiavista di portata mondiale, e la sola rivolta di schiavi che portò a uno Stato indipendente duraturo.", fonti: [dubois, trouillot]}
+    - {testo: "La violenza fu di più parti. Quella della schiavitù era strutturale e precedente; ciò spiega il contesto, ma non cancella i massacri di civili del 1804.", fonti: [dubois, geggus]}
+  contesi:
+    - {testo: "Il peso delle idee francesi rispetto alle esperienze politiche e religiose africane.", fonti: [james, geggus]}
+    - {testo: "Che cosa accadde davvero alla cerimonia di Bois Caïman, conosciuta da racconti successivi.", fonti: [geggus]}
+  miti:
+    - {mito: "La libertà fu un dono della Francia rivoluzionaria.", realta: "L’abolizione del 1793-94 arrivò sotto la pressione dell’insurrezione e della guerra.", fonti: [dubois, james]}
+certezza: {livello: alto, motivazione: "La documentazione è ampia. È però squilibrata a favore di chi scriveva, e per molto tempo la storiografia occidentale ha ignorato l’evento."}
+conseguenze:
+  breve:
+    - {testo: "Fine della schiavitù ad Haiti e isolamento diplomatico del nuovo Stato.", fonti: [dubois]}
+  lungo:
+    - {testo: "Nel 1825 la Francia pretese 150 milioni di franchi in cambio del riconoscimento, poi ridotti nel 1838. Il debito pesò a lungo sul Paese.", fonti: [ordinanza]}
+    - {testo: "Ispirò schiavi e abolizionisti e spaventò le società schiaviste, che reagirono con il silenzio o la repressione.", fonti: [trouillot, dubois]}
+collegati:
+  - {id: tenochtitlan, nota: "Le origini del sistema coloniale nelle Americhe."}
+  - {id: adua, nota: "Un’altra vittoria su un esercito europeo diventata simbolo internazionale."}
+fonti:
+  - {id: dichiarazione, tipo: primaria, riscontrata: false, citazione: "Dichiarazione d’indipendenza di Haiti, Gonaïves, 1° gennaio 1804"}
+  - {id: ordinanza, tipo: primaria, riscontrata: true, citazione: "Ordinanza di Carlo X sull’indennità di Haiti, 1825"}
+  - {id: geggus, tipo: secondaria, riscontrata: false, citazione: "D. Geggus (a cura di), The Haitian Revolution. A Documentary History, 2014", nota: "Raccolta commentata di documenti."}
+  - {id: dubois, tipo: secondaria, riscontrata: true, citazione: "L. Dubois, Avengers of the New World, 2004"}
+  - {id: james, tipo: secondaria, riscontrata: false, citazione: "C. L. R. James, The Black Jacobins, 1938"}
+  - {id: trouillot, tipo: secondaria, riscontrata: false, citazione: "M.-R. Trouillot, Silencing the Past, 1995"}

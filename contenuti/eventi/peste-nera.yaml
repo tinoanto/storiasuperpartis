@@ -1,0 +1,67 @@
+id: peste-nera
+titolo: La peste nera
+inizio: 1346
+fine: 1353
+dataTesto: 1346-1353
+periodoLocale: Tardo Medioevo europeo; Egitto mamelucco; khanati mongoli
+luoghi:
+  - {nome: Messina, lat: 38.19, lon: 15.55}
+  - {nome: Il Cairo, lat: 30.04, lon: 31.24}
+  - {nome: Valle del Chu (Kirghizistan), lat: 42.8, lon: 74.8}
+aree: [europa, vicino-oriente-nord-africa, asia-centrale]
+temi: [epidemie, religioni, economia]
+stato: bozza-ai
+inBreve: Una pandemia di peste attraversa Asia centrale, Mediterraneo ed Europa e uccide una parte enorme della popolazione. Non ci sono vincitori. Ci sono però capri espiatori, massacrati per una colpa inesistente.
+fatti:
+  - {testo: "La malattia era causata dal batterio Yersinia pestis, identificato nel DNA di sepolture dell’epoca.", fonti: [spyrou]}
+  - {testo: "Dal 1347 si diffuse nei porti del Mediterraneo e poi verso l’interno.", fonti: [benedictow, dols]}
+  - {testo: "Tra il 1348 e il 1351 molte comunità ebraiche europee, accusate di avvelenare i pozzi, furono assalite e distrutte.", fonti: [cohn, clemente]}
+prospettive:
+  - parte: Cristiani d’Europa
+    ruolo: vittima
+    sintesi: Un castigo divino, o un’aria corrotta, che scioglie ogni legame umano.
+    racconto: Boccaccio descrive Firenze con i malati abbandonati e le regole sociali sospese. Le spiegazioni mescolavano peccato, astri e aria malsana. Seguirono processioni, regole sanitarie e movimenti di flagellanti.
+    interessi: Dare un senso alla catastrofe; per le autorità, conservare ordine e lavoro.
+    fonti: [boccaccio, benedictow]
+  - parte: Musulmani del Mediterraneo e del Vicino Oriente
+    ruolo: vittima
+    sintesi: Una prova mandata da Dio, che svuota città e villaggi.
+    racconto: Ibn al-Wardi, che ne morì, segue il cammino della peste da oriente. Per molti giuristi chi moriva di peste era un martire, ma i medici e i giuristi discutevano anche di contagio. Ibn Khaldun, che perse i genitori, vi lesse la fine di un’epoca.
+    interessi: Conciliare dottrina religiosa ed esperienza, e difendere l’economia agricola colpita.
+    fonti: [alwardi, dols]
+  - parte: Comunità ebraiche
+    ruolo: vittima
+    sintesi: Morivamo come gli altri, e per questo ci accusarono.
+    racconto: Confessioni estorte con la tortura alimentarono la voce dei pozzi avvelenati. A Strasburgo e in altre città gli ebrei furono bruciati o espulsi. Papa Clemente VI respinse l’accusa, notando che anche gli ebrei morivano di peste.
+    interessi: Per gli accusatori contarono odio religioso, conflitti politici cittadini e, almeno in alcuni luoghi, i debiti da cancellare.
+    fonti: [clemente, cohn]
+vociMancanti: Parlano soprattutto uomini istruiti delle città. Contadini, donne e bambini compaiono di rado. Per l’Asia centrale restano lapidi e resti umani, mentre per l’Africa subsahariana le prove sono frammentarie.
+valutazione:
+  consenso:
+    - {testo: "Fu una delle peggiori catastrofi demografiche conosciute. Per l’Europa le stime vanno di solito da un terzo a oltre metà della popolazione.", fonti: [benedictow, izdebski]}
+    - {testo: "L’accusa agli ebrei era falsa. I massacri furono persecuzioni, non una reazione comprensibile a un pericolo reale.", fonti: [clemente, cohn]}
+  contesi:
+    - {testo: "L’origine. Il DNA di sepolture del 1338-39 in Kirghizistan indica quell’area, ma il percorso verso il Mar Nero resta da ricostruire.", fonti: [spyrou]}
+    - {testo: "L’uniformità della strage. Lo studio dei pollini suggerisce forti differenze da regione a regione.", fonti: [izdebski, benedictow]}
+  miti:
+    - {mito: "La peste arrivò in Europa perché i Mongoli lanciarono cadaveri dentro Caffa.", realta: "Il racconto viene da un autore che probabilmente non era presente; navi, merci, pulci e roditori bastano a spiegare la diffusione.", fonti: [benedictow]}
+certezza: {livello: alto, motivazione: "Causa e gravità sono solide. Numero dei morti, origine esatta e vie di diffusione sono ancora oggetto di ricerca."}
+conseguenze:
+  breve:
+    - {testo: "Crollo della popolazione, terre abbandonate, tensioni su salari e obblighi dei lavoratori.", fonti: [benedictow, dols]}
+    - {testo: "Distruzione di molte comunità ebraiche dell’area tedesca e spostamento di superstiti.", fonti: [cohn]}
+  lungo:
+    - {testo: "La peste tornò a ondate per secoli. Gli effetti economici furono diversi in Europa occidentale e in Egitto.", fonti: [dols, benedictow]}
+collegati:
+  - {id: stampa, nota: "Il mondo in cui si diffonde la stampa europea è quello uscito dalla peste."}
+  - {id: tenochtitlan, nota: "Un’altra epidemia, il vaiolo, pesa sull’esito della conquista."}
+  - {id: shoah, nota: "Le accuse medievali agli ebrei furono riprese dalla propaganda antisemita moderna."}
+fonti:
+  - {id: boccaccio, tipo: primaria, riscontrata: false, citazione: "G. Boccaccio, Decameron, introduzione alla Prima giornata", nota: "Testimonianza letteraria, debitrice di modelli precedenti."}
+  - {id: alwardi, tipo: primaria, riscontrata: false, citazione: "Ibn al-Wardi, Risalat al-naba’ ‘an al-waba’, 1348 circa"}
+  - {id: clemente, tipo: primaria, riscontrata: false, citazione: "Clemente VI, bolle in difesa degli ebrei, 1348"}
+  - {id: spyrou, tipo: secondaria, riscontrata: true, citazione: "M. A. Spyrou et al., «The source of the Black Death in fourteenth-century central Eurasia», Nature 606, 2022"}
+  - {id: izdebski, tipo: secondaria, riscontrata: true, citazione: "A. Izdebski et al., studio palinologico sulla mortalità della peste nera, Nature Ecology & Evolution, 2022"}
+  - {id: benedictow, tipo: secondaria, riscontrata: false, citazione: "O. J. Benedictow, The Black Death 1346-1353. The Complete History, 2004", nota: "Propone stime di mortalità tra le più alte."}
+  - {id: dols, tipo: secondaria, riscontrata: false, citazione: "M. W. Dols, The Black Death in the Middle East, 1977"}
+  - {id: cohn, tipo: secondaria, riscontrata: true, citazione: "S. K. Cohn Jr., «The Black Death and the Burning of Jews», Past & Present 196, 2007"}

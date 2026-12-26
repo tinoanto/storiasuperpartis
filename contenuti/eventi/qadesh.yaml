@@ -1,0 +1,60 @@
+id: qadesh
+titolo: La battaglia di Qadesh
+inizio: -1274
+fine: -1274
+dataTesto: 1274 a.C. circa
+periodoLocale: Nuovo Regno egizio, XIX dinastia; Impero ittita
+luoghi:
+  - {nome: Qadesh sull’Oronte (Siria), lat: 34.56, lon: 36.52}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre]
+stato: bozza-ai
+inBreve: Ramses II e il re ittita Muwatalli II si scontrano per il controllo della Siria. Entrambe le parti si dichiarano vincitrici. Sul campo l’esito è incerto; sul piano politico la regione resta agli Ittiti.
+fatti:
+  - {testo: "L’esercito egizio avanzò verso Qadesh diviso in più corpi e fu sorpreso dai carri ittiti dopo aver ricevuto informazioni false.", fonti: [poema, kitchen]}
+  - {testo: "Ramses evitò la disfatta e ripiegò verso l’Egitto senza conquistare la città.", fonti: [kitchen, bryce]}
+  - {testo: "Circa quindici anni dopo, Ramses II e Hattusili III conclusero un trattato di pace, noto da versioni di entrambe le parti.", fonti: [trattato]}
+prospettive:
+  - parte: Egitto di Ramses II
+    ruolo: protagonista
+    sintesi: Il faraone, abbandonato dai suoi, salva la giornata da solo con l’aiuto di Amon.
+    racconto: Testi e rilievi replicati in diversi templi mostrano Ramses che travolge i nemici quasi senza aiuto, mentre il re ittita chiede la pace. Gli stessi testi ammettono però la sorpresa iniziale e il panico delle truppe.
+    interessi: Il racconto celebra il re come garante dell’ordine divino e scarica gli errori su ufficiali e informatori.
+    fonti: [poema, kitchen]
+  - parte: Impero ittita
+    ruolo: protagonista
+    sintesi: Il re d’Egitto è stato respinto e la Siria è rimasta nostra.
+    racconto: Le fonti ittite sono più brevi. Un testo di Hattusili III ricorda che il fratello Muwatalli sconfisse il re d’Egitto e avanzò verso sud. Il regno di Amurru, passato con l’Egitto, tornò sotto controllo ittita.
+    interessi: Hattusili aveva tolto il trono al nipote; ricordare i successi della famiglia e le proprie imprese lo legittimava.
+    fonti: [hattusili, bryce]
+  - parte: Amurru e i regni siriani
+    ruolo: terzo
+    sintesi: Tra due imperi, scegliere la parte sbagliata costa il trono.
+    racconto: Il re Benteshina di Amurru era passato dalla parte egizia. Dopo la battaglia fu deposto dagli Ittiti, e in seguito rimesso sul trono da Hattusili. Per i regni minori la posta era la sopravvivenza.
+    interessi: Cercavano autonomia e protezione alternando le alleanze.
+    fonti: [bryce]
+vociMancanti: Quasi nulla resta dei soldati comuni, dei contingenti alleati e degli abitanti di Qadesh. L’abbondanza di fonti egizie, scolpite nella pietra, ha a lungo orientato il racconto moderno.
+valutazione:
+  consenso:
+    - {testo: "Non fu il trionfo raccontato da Ramses. Sul terreno fu vicina a un pareggio; strategicamente favorì gli Ittiti.", fonti: [bryce, kitchen]}
+    - {testo: "La pace successiva nacque dalla convenienza reciproca, non dalla resa di una delle due parti.", fonti: [trattato, bryce]}
+  contesi:
+    - {testo: "Il numero dei combattenti. Le cifre sui carri e sui fanti ittiti vengono dai testi egizi e non sono controllabili.", fonti: [poema, bryce]}
+    - {testo: "Il ruolo dei rinforzi egizi arrivati durante lo scontro, visibili nei rilievi ma poco valorizzati nel testo celebrativo.", fonti: [poema, kitchen]}
+  miti:
+    - {mito: "Il trattato di pace fu firmato subito dopo la battaglia.", realta: "Passarono circa quindici anni, con altri scontri e un diverso re ittita.", fonti: [trattato, kitchen]}
+certezza: {livello: medio, motivazione: "Sede, protagonisti ed esito politico sono ben documentati. Lo svolgimento dipende soprattutto da fonti egizie celebrative."}
+conseguenze:
+  breve:
+    - {testo: "Amurru e Qadesh rimasero nella sfera ittita.", fonti: [bryce]}
+  lungo:
+    - {testo: "Il trattato stabilì pace, aiuto reciproco e restituzione dei fuggitivi, seguito da un matrimonio dinastico.", fonti: [trattato, kitchen]}
+collegati:
+  - {id: kalinga, nota: "Altro caso in cui la guerra è nota quasi solo dalle iscrizioni di un re."}
+  - {id: adua, nota: "Anche qui una vittoria si misura sul risultato politico."}
+fonti:
+  - {id: poema, tipo: primaria, riscontrata: false, citazione: "Poema, Bollettino e rilievi di Qadesh, templi di Abido, Luxor, Karnak, Abu Simbel e Ramesseum", nota: "Propaganda regale: preziosa, ma scritta per celebrare."}
+  - {id: hattusili, tipo: primaria, riscontrata: false, citazione: "Testo di Hattusili III sulle campagne del fratello Muwatalli (KUB XXI 17)", nota: "Collocazione da ricontrollare."}
+  - {id: trattato, tipo: primaria, riscontrata: true, citazione: "Trattato tra Ramses II e Hattusili III, 1259 a.C. circa", nota: "Versione egizia nei templi di Tebe, versione in accadico su tavolette da Hattusa."}
+  - {id: kitchen, tipo: secondaria, riscontrata: false, citazione: "K. A. Kitchen, Pharaoh Triumphant. The Life and Times of Ramesses II, 1982"}
+  - {id: bryce, tipo: secondaria, riscontrata: false, citazione: "T. Bryce, The Kingdom of the Hittites, nuova ed. 2005"}

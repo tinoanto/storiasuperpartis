@@ -1,0 +1,71 @@
+import { resolve } from 'node:path'
+import { describe, expect, it } from 'vitest'
+import { caricaEventi } from './carica.ts'
+import { filtra, SENZA_FILTRI } from './filtri'
+import { schemaEvento } from './schema.ts'
+import { formattaAnno, posizione, sposta, tacche, TUTTO, zoom } from './tempo'
+
+const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi'))
+const copia = () => structuredClone(eventi[0])
+
+describe('contenuti', () => {
+  it('ha 12 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(12)
+    const aree = new Set(eventi.flatMap((e) => e.aree))
+    for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
+      expect(aree.has(a), a).toBe(true)
+  })
+  it('rifiuta schede che violano le regole editoriali', () => {
+    const casi = [
+      { ...copia(), prospettive: copia().prospettive.slice(0, 1) },
+      { ...copia(), fonti: copia().fonti.filter((f) => f.tipo === 'secondaria') },
+      { ...copia(), fatti: [{ testo: 'x', fonti: ['inesistente'] }, copia().fatti[0]] },
+      { ...copia(), fatti: [{ testo: 'x', fonti: [] }, copia().fatti[0]] },
+      { ...copia(), stato: 'revisionata' },
+      { ...copia(), inizio: 0 },
+    ]
+    for (const c of casi) expect(schemaEvento.safeParse(c).success).toBe(false)
+    expect(schemaEvento.safeParse(copia()).success).toBe(true)
+  })
+})
+
+describe('tempo', () => {
+  it('posiziona gli estremi e conserva l’ordine', () => {
+    expect(posizione(TUTTO.da, TUTTO)).toBeCloseTo(0)
+    expect(posizione(TUTTO.a, TUTTO)).toBeCloseTo(1)
+    const x = eventi.map((e) => posizione(e.inizio, TUTTO))
+    expect(x).toEqual([...x].sort((a, b) => a - b))
+  })
+  it('zoom e spostamento restano nei limiti', () => {
+    expect(zoom(TUTTO, 2)).toEqual(TUTTO)
+    expect(sposta(TUTTO, -1)).toEqual(TUTTO)
+    let i = TUTTO
+    for (let n = 0; n < 30; n++) i = zoom(i, 0.5)
+    expect(i.da).toBeLessThan(i.a)
+    for (let n = 0; n < 1000; n++) i = sposta(i, 0.5)
+    expect(i.a).toBe(TUTTO.a)
+  })
+  it('formatta gli anni', () => {
+    expect([-65000, -1274, 0, 1521].map(formattaAnno)).toEqual(['65.000 a.C.', '1274 a.C.', '1', '1521'])
+  })
+  it('non sovrappone le tacche', () => {
+    for (const i of [TUTTO, { da: 1800, a: 2000 }, { da: -3000, a: 500 }]) {
+      const x = tacche(i, 800).map((y) => posizione(y, i) * 800)
+      expect(x.length).toBeGreaterThan(3)
+      x.slice(1).forEach((v, n) => expect(v - x[n]).toBeGreaterThanOrEqual(74))
+    }
+  })
+})
+
+describe('filtri', () => {
+  const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
+  it('combina i gruppi', () => {
+    expect(ids({})).toHaveLength(12)
+    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['adua'])
+    expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['peste-nera'])
+    expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['guerra-oppio', 'triplice-alleanza'])
+  })
+  it('include gli eventi che toccano il periodo', () => {
+    expect(ids({ periodo: { da: 1350, a: 1500 } })).toEqual(['stampa', 'peste-nera'])
+  })
+})

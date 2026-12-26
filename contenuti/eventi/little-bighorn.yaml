@@ -1,0 +1,62 @@
+id: little-bighorn
+titolo: La battaglia di Little Bighorn
+inizio: 1876
+fine: 1876
+dataTesto: 25-26 giugno 1876
+periodoLocale: Guerre delle Grandi Pianure
+luoghi:
+  - {nome: Little Bighorn (Montana), lat: 45.57, lon: -107.43}
+aree: [nord-america]
+temi: [guerre, colonialismo, diritti]
+stato: bozza-ai
+inBreve: Lakota, Cheyenne e Arapaho annientano il reparto di George A. Custer. Vincono la battaglia ma perdono la guerra. Per decenni il racconto dominante è stato quello degli sconfitti sul campo, che avevano vinto tutto il resto.
+fatti:
+  - {testo: "Il trattato di Fort Laramie del 1868 aveva riservato ai Sioux le Black Hills. La scoperta dell’oro portò un afflusso illegale di cercatori.", fonti: [laramie, ostler]}
+  - {testo: "Il 25 giugno 1876 il 7° cavalleria attaccò un grande accampamento sul fiume Little Bighorn e fu sconfitto.", fonti: [utley, legno]}
+  - {testo: "Morirono circa 260-270 uomini al seguito dell’esercito. Per lakota e cheyenne le stime vanno da poche decine a oltre cento morti.", fonti: [utley, fox]}
+prospettive:
+  - parte: Lakota, Cheyenne del Nord e Arapaho
+    ruolo: vincitore
+    sintesi: I soldati attaccarono il nostro campo e noi difendemmo le famiglie.
+    racconto: I testimoni ricordano la sorpresa, donne e bambini in fuga e una reazione rapida guidata tra gli altri da Cavallo Pazzo e Gall. Toro Seduto aveva avuto una visione di soldati che cadevano nel campo. Wooden Leg descrive un combattimento confuso, non un’ultima resistenza eroica.
+    interessi: Conservare terra, caccia e libertà di movimento garantite dal trattato. Alcune testimonianze furono date a militari, con comprensibile prudenza.
+    fonti: [legno, ostler]
+  - parte: Esercito e opinione pubblica degli Stati Uniti
+    ruolo: sconfitto
+    sintesi: Un eroe e i suoi uomini massacrati da un nemico soverchiante.
+    racconto: La notizia arrivò intorno al centenario dell’indipendenza. Stampa, quadri e spettacoli trasformarono Custer in martire, opera sostenuta a lungo dalla vedova Elizabeth. Altri, già allora, lo accusarono di imprudenza.
+    interessi: Giustificare la campagna militare e l’acquisizione delle Black Hills; all’interno dell’esercito, attribuire la colpa.
+    fonti: [utley, inchiesta]
+  - parte: Esploratori crow e arikara
+    ruolo: terzo
+    sintesi: Combattemmo con l’esercito contro nemici che minacciavano il nostro popolo.
+    racconto: Per i Crow i Lakota erano rivali che avevano occupato le loro terre. Allearsi con gli Stati Uniti sembrava il modo migliore per salvarsi. Gli esploratori avvertirono Custer della dimensione del campo.
+    interessi: Difesa del proprio territorio e di un rapporto favorevole con Washington, che poi ridusse anche le terre crow.
+    fonti: [utley, ostler]
+vociMancanti: Le testimonianze indigene furono spesso tradotte, abbreviate o scartate perché contraddicevano la leggenda. Poco presenti le donne del campo, che pure videro e in parte combatterono.
+valutazione:
+  consenso:
+    - {testo: "Fu una vittoria netta della coalizione indigena contro un’operazione offensiva dell’esercito.", fonti: [utley, ostler]}
+    - {testo: "La guerra nacque dalla violazione statunitense degli impegni del 1868. Nel 1980 la Corte Suprema riconobbe il diritto a un indennizzo per le Black Hills.", fonti: [laramie, corte, ostler]}
+  contesi:
+    - {testo: "Le ultime ore di Custer. L’archeologia indica una resistenza che si sfalda, in accordo con molte testimonianze indigene; altri studiosi vedono una difesa più ordinata.", fonti: [fox, legno]}
+    - {testo: "Le responsabilità di Custer, Reno e Benteen, discusse già nell’inchiesta del 1879.", fonti: [inchiesta, utley]}
+  miti:
+    - {mito: "Custer cadde nell’ultima, ordinata resistenza raffigurata nei quadri.", realta: "Non sopravvisse nessuno del suo reparto diretto. L’immagine è una costruzione artistica, poco compatibile con i resti e le testimonianze.", fonti: [fox, legno]}
+certezza: {livello: medio, motivazione: "Cause ed esito sono chiari. I movimenti dell’ultimo reparto si ricostruiscono da indizi e testimonianze parziali."}
+conseguenze:
+  breve:
+    - {testo: "Offensiva militare, resa di molti gruppi e cessione forzata delle Black Hills nel 1877.", fonti: [ostler, utley]}
+  lungo:
+    - {testo: "I Sioux hanno rifiutato il denaro stabilito nel 1980 e continuano a chiedere la terra.", fonti: [corte, ostler]}
+collegati:
+  - {id: adua, nota: "Due vittorie contro eserciti coloniali con esiti politici opposti."}
+  - {id: sahul, nota: "Terra, diritto e popoli originari."}
+fonti:
+  - {id: laramie, tipo: primaria, riscontrata: false, citazione: "Trattato di Fort Laramie, 1868"}
+  - {id: legno, tipo: primaria, riscontrata: false, citazione: "Wooden Leg, in T. B. Marquis, A Warrior Who Fought Custer, 1931", nota: "Testimonianza cheyenne raccolta e tradotta decenni dopo."}
+  - {id: inchiesta, tipo: primaria, riscontrata: false, citazione: "Reno Court of Inquiry, atti, 1879"}
+  - {id: corte, tipo: primaria, riscontrata: false, citazione: "Corte Suprema degli Stati Uniti, United States v. Sioux Nation of Indians, 1980"}
+  - {id: utley, tipo: secondaria, riscontrata: false, citazione: "R. M. Utley, The Lance and the Shield. The Life and Times of Sitting Bull, 1993"}
+  - {id: ostler, tipo: secondaria, riscontrata: false, citazione: "J. Ostler, The Plains Sioux and U.S. Colonialism from Lewis and Clark to Wounded Knee, 2004"}
+  - {id: fox, tipo: secondaria, riscontrata: false, citazione: "R. A. Fox, Archaeology, History, and Custer’s Last Battle, 1993"}

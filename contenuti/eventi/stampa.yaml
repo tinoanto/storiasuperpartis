@@ -1,0 +1,64 @@
+id: stampa
+titolo: La stampa a caratteri mobili
+inizio: 1040
+fine: 1455
+dataTesto: dal 1040 circa al 1455 circa
+periodoLocale: Cina Song; Corea Goryeo; tardo Medioevo europeo
+luoghi:
+  - {nome: Cheongju (Corea), lat: 36.64, lon: 127.49}
+  - {nome: Magonza (Germania), lat: 50.0, lon: 8.27}
+aree: [asia-orientale, europa]
+temi: [scienza, religioni, economia]
+stato: bozza-ai
+inBreve: In Cina, in Corea e poi in Europa si impara a comporre testi con caratteri riutilizzabili. Non c’è un solo inventore. Cambiano lingue, materiali, committenti e mercati, e con essi gli effetti sulla società.
+fatti:
+  - {testo: "Shen Kuo descrive i caratteri mobili in argilla cotta realizzati da Bi Sheng negli anni 1040.", fonti: [shenkuo]}
+  - {testo: "Il Jikji, testo buddhista coreano del 1377, è il più antico libro conservato stampato con caratteri mobili metallici.", fonti: [jikji]}
+  - {testo: "Intorno al 1455 la bottega di Gutenberg a Magonza completa la Bibbia a 42 linee.", fonti: [bibbia]}
+prospettive:
+  - parte: Artigiani e istituzioni di Cina e Corea
+    ruolo: protagonista
+    sintesi: La stampa esisteva già da secoli; i caratteri mobili furono una tecnica tra le altre.
+    racconto: In Asia orientale la stampa con matrici di legno produceva libri in quantità ben prima di Gutenberg. Con migliaia di caratteri, incidere una tavola era spesso più pratico che comporre. In Corea i caratteri metallici servirono soprattutto a monasteri e corte.
+    interessi: Conservare e diffondere testi religiosi, amministrativi e di studio; oggi il primato è anche motivo di orgoglio nazionale.
+    fonti: [shenkuo, jikji, tsien]
+  - parte: Stampatori europei
+    ruolo: protagonista
+    sintesi: Un’arte nuova che moltiplica i libri e li rende un commercio.
+    racconto: Gutenberg combinò lega metallica, fusione dei caratteri, inchiostro oleoso e torchio in un sistema adatto a un alfabeto con pochi segni. Le officine si diffusero in poche decine di anni, spinte da università, Chiesa e mercanti.
+    interessi: Il profitto, prima di tutto; la stessa officina poteva stampare Bibbie, indulgenze e pamphlet polemici.
+    fonti: [bibbia, eisenstein]
+  - parte: Autorità e critici della stampa
+    ruolo: terzo
+    sintesi: Uno strumento utile, ma che diffonde errori e disordine.
+    racconto: Chiese e governi usarono la stampa e insieme cercarono di controllarla con privilegi, licenze e indici. Anche alcuni dotti temevano testi scorretti e troppi libri. L’affidabilità della pagina stampata fu costruita lentamente.
+    interessi: Difendere ortodossia, ordine pubblico e, per alcuni, il valore del lavoro dei copisti.
+    fonti: [johns, eisenstein]
+vociMancanti: Conosciamo pochissimo degli operai, dei fonditori coreani e delle donne che lavoravano nelle botteghe. Di Bi Sheng sappiamo quasi solo quanto scrive Shen Kuo.
+valutazione:
+  consenso:
+    - {testo: "I caratteri mobili nacquero in Cina, quelli metallici sono attestati in Corea prima che in Europa.", fonti: [shenkuo, jikji, tsien]}
+    - {testo: "In Europa la nuova tecnica ridusse i costi e ampliò molto la circolazione dei testi.", fonti: [eisenstein]}
+  contesi:
+    - {testo: "Se Gutenberg abbia avuto notizia delle tecniche asiatiche. Non ci sono prove dirette di una trasmissione.", fonti: [tsien]}
+    - {testo: "Quanto la stampa abbia causato da sola Riforma e scienza moderna. Eisenstein ne sottolinea la forza, Johns il ruolo delle persone e delle istituzioni.", fonti: [eisenstein, johns]}
+  miti:
+    - {mito: "Gutenberg inventò la stampa.", realta: "Creò un sistema efficace di stampa a caratteri metallici in Europa; stampa e caratteri mobili esistevano già in Asia.", fonti: [tsien, jikji]}
+    - {mito: "I sultani ottomani proibirono la stampa con la pena di morte.", realta: "Le prove di un divieto generale sono molto deboli e risalgono in gran parte a racconti di viaggiatori europei.", fonti: [schwartz]}
+certezza: {livello: alto, motivazione: "Oggetti e testi conservati fissano bene la sequenza. Restano aperti i contatti tra le due aree e il peso sociale della tecnica."}
+conseguenze:
+  breve:
+    - {testo: "Rapida diffusione di officine tipografiche in Europa nella seconda metà del Quattrocento.", fonti: [eisenstein]}
+  lungo:
+    - {testo: "Accesso più ampio ai testi, nuove forme di autore, mercato e censura.", fonti: [eisenstein, johns]}
+collegati:
+  - {id: peste-nera, nota: "La Magonza di Gutenberg viveva ancora in un’Europa segnata dal calo demografico della peste."}
+  - {id: tenochtitlan, nota: "Le lettere di Cortés, stampate in Europa, diffusero presto la versione dei conquistatori."}
+fonti:
+  - {id: shenkuo, tipo: primaria, riscontrata: false, citazione: "Shen Kuo, Mengxi bitan (Appunti dal ruscello dei sogni), 1088 circa"}
+  - {id: jikji, tipo: primaria, riscontrata: false, citazione: "Jikji, tempio Heungdeoksa di Cheongju, 1377", nota: "L’unico volume superstite è alla Bibliothèque nationale de France."}
+  - {id: bibbia, tipo: primaria, riscontrata: false, citazione: "Bibbia a 42 linee, Magonza, 1455 circa"}
+  - {id: tsien, tipo: secondaria, riscontrata: false, citazione: "Tsien Tsuen-hsuin, Paper and Printing, in J. Needham (a cura di), Science and Civilisation in China, vol. 5, parte 1, 1985"}
+  - {id: eisenstein, tipo: secondaria, riscontrata: false, citazione: "E. L. Eisenstein, The Printing Press as an Agent of Change, 1979"}
+  - {id: johns, tipo: secondaria, riscontrata: false, citazione: "A. Johns, The Nature of the Book, 1998"}
+  - {id: schwartz, tipo: secondaria, riscontrata: true, citazione: "K. A. Schwartz, «Did Ottoman Sultans Ban Print?», Book History 20, 2017"}
