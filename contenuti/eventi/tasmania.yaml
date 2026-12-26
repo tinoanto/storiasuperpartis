@@ -87,6 +87,7 @@ collegati:
   - {id: little-bighorn, nota: "Un’altra resistenza che vinse battaglie e perse la terra."}
   - {id: herero-nama, nota: "Un altro popolo quasi distrutto da una colonia di insediamento."}
   - {id: australia-1788, nota: "La colonizzazione del continente vicino."}
+  - {id: selknam, nota: "Un destino simile all’altro capo dell’oceano."}
 fonti:
   - {id: petizione, tipo: primaria, citazione: "Petizione degli aborigeni dell’isola Flinders alla regina Vittoria, 17 febbraio 1846"}
   - {id: robinson, tipo: primaria, citazione: "G. A. Robinson, Friendly Mission. Diari 1829-1834, ed. N. J. B. Plomley, 1966", nota: "Funzionario coloniale incaricato di trasferire gli aborigeni."}

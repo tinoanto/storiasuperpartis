@@ -1,0 +1,115 @@
+id: selknam
+titolo: "Lo sterminio dei selk’nam"
+inizio: 1880
+fine: 1910
+dataTesto: "circa 1880-1910"
+periodoLocale: "Terra del Fuoco"
+luoghi:
+  - {nome: "Bahía Inútil", lat: -53.5, lon: -69.5}
+  - {nome: "Río Grande", lat: -53.79, lon: -67.7}
+  - {nome: "Isola Dawson", lat: -53.99, lon: -70.56}
+aree: [sud-america]
+temi: [colonialismo, economia, diritti]
+inBreve: "In un’isola fredda ai confini del mondo vivono circa quattromila persone che cacciano il guanaco e raccontano l’origine del cielo. Arrivano l’oro e le pecore. Le compagnie pagano una sterlina per ogni indigeno ucciso. In trent’anni ne restano poche centinaia. Nel 2023 il Cile riconosce che i loro discendenti sono ancora vivi."
+antefatti:
+  - {quando: "da oltre 8.000 anni fa", testo: "Cacciatori abitano la Terra del Fuoco. I selk’nam si dividono il territorio in circa ottanta gruppi familiari.", fonti: [gusinde]}
+  - {quando: "1879-1883", testo: "Una spedizione cilena trova oro. I governi di Cile e Argentina danno in concessione la terra a compagnie di allevatori, con capitali anche britannici.", fonti: [marinovic, harambour]}
+fatti:
+  - {testo: "Nel 1886 l’avventuriero Julius Popper guidò una spedizione armata e si fece fotografare accanto a un selk’nam ucciso.", fonti: [popper]}
+  - {testo: "Le compagnie recintarono i pascoli e il guanaco sparì. I selk’nam cacciarono le pecore. Uomini come Alexander MacLennan organizzarono cacce all’uomo.", fonti: [sumario, bridges]}
+  - {testo: "Dal 1890 i salesiani raccolsero sopravvissuti sull’isola Dawson. Ne morirono centinaia, soprattutto di tubercolosi.", fonti: [salesiani]}
+  - {testo: "Tra il 1895 e il 1904 un giudice cileno indagò sulle uccisioni e sulla vendita di persone a Punta Arenas. Nessun grande responsabile fu condannato.", fonti: [sumario]}
+  - {testo: "Da circa 4.000 persone verso il 1880 si passò a meno di 300 nel 1919, secondo il conto dell’etnologo Gusinde.", fonti: [gusinde]}
+potere:
+  rapporto: "Società quotate, due Stati e fucili contro famiglie con archi."
+  giustificazione: "Difendere il bestiame."
+  riscontro: "Le concessioni ignoravano gli abitanti. Le stesse autorità sapevano delle uccisioni e lasciarono fare."
+  fonti: [sumario, marinovic]
+bilancio:
+  vantaggio: "Le famiglie Menéndez, Braun e Nogueira, e gli azionisti della Sociedad Explotadora de Tierra del Fuego."
+  danno: "I selk’nam e i vicini haush, yagán e kawésqar."
+  prevale: "Le compagnie, fino alle riforme agrarie del Novecento."
+  fonti: [marinovic, harambour]
+prospettive:
+  - parte: "Selk’nam"
+    ruolo: vittima
+    sintesi: "Ero bambina quando venivano i cacciatori."
+    racconto: "Lola Kiepja, nata verso il 1874, registrò i canti sciamanici poco prima di morire nel 1966. Federico Echelaite e altri descrissero fughe di notte e corpi senza orecchie."
+    voce: diretta
+    motivi:
+      obiettivi: "Il guanaco, il proprio territorio."
+      timori: "I cavalli, i cani, il sacco di carne avvelenata."
+      convinzioni: "Il cielo ci guarda e giudica."
+    fonti: [kiepja, gusinde]
+  - parte: "Allevatori e amministratori"
+    ruolo: responsabile
+    sintesi: "Se rubano le pecore, vanno eliminati."
+    racconto: "MacLennan, detto Maiale rosso, ricevette in dono un orologio per i servizi. Mauricio Braun ammise in giudizio di avere trasferito indigeni e negò di aver ordinato uccisioni. Altri dissero che era una guerra."
+    voce: diretta
+    motivi:
+      obiettivi: "Rendita, terre pulite."
+      timori: "La perdita delle greggi."
+      convinzioni: "Sono un resto della preistoria."
+    fonti: [sumario, bridges]
+  - parte: "Missionari salesiani"
+    ruolo: terzo
+    sintesi: "Vengono a noi per non essere uccisi, e muoiono tra le nostre mani."
+    racconto: "Il governo cileno diede loro l’isola per vent’anni. Vestirono, battezzarono e fecero lavorare la lana. I diari segnano le morti una a una. Denunciarono le cacce, e ricevettero donazioni dagli allevatori."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare le anime, e qualche vita."
+      timori: "Che non restasse nessuno."
+      convinzioni: "La civiltà cristiana protegge."
+    fonti: [salesiani]
+  - parte: "Lucas Bridges e altri coloni"
+    ruolo: osservatore
+    sintesi: "Erano miei amici, e sapevo chi li uccideva."
+    racconto: "Figlio di missionari anglicani, visse tra i selk’nam, ne imparò la lingua e diede loro lavoro nella propria fattoria. Nei ricordi indica gli assassini con nomi coperti."
+    voce: diretta
+    interessi: "Raccontare, proteggere i propri lavoratori."
+    fonti: [bridges]
+  - parte: "Discendenti"
+    ruolo: osservatore
+    sintesi: "Siamo vivi e siamo qui."
+    racconto: "In Cile per un secolo si insegnò che erano estinti. L’associazione Covadonga Ona ha ricostruito le famiglie."
+    voce: diretta
+    interessi: "Riconoscimento e verità."
+    fonti: [legge]
+intreccio: "La carta geografica diceva terra libera, e le azioni si vendettero a Londra e a Valparaíso. Una pecora valeva più di una persona, perché della pecora si teneva il conto."
+vociMancanti: "Le donne vendute ai cercatori d’oro. Le undici persone esposte a Parigi nel 1889 in una gabbia come cannibali. I kawésqar e gli yagán, ancora meno ricordati."
+valutazione:
+  consenso:
+    - {testo: "Fu l’annientamento quasi completo di un popolo in una generazione, con uccisioni pagate e deportazione.", fonti: [marinovic, harambour, gusinde]}
+  contesi:
+    - {testo: "Quanti furono uccisi e quanti morirono di malattia. Il totale non è conosciuto.", fonti: [gusinde, marinovic]}
+    - {testo: "Quanto le compagnie abbiano ordinato e quanto tollerato.", fonti: [harambour, marinovic]}
+  miti:
+    - {mito: "I selk’nam sono estinti.", realta: "Persone di ascendenza selk’nam vivono in Cile e Argentina e lo hanno dimostrato.", fonti: [legge]}
+    - {mito: "Erano giganti e cannibali.", realta: "Era un racconto di marinai. Le fiere europee lo vendettero.", fonti: [gusinde]}
+certezza: {livello: alto, motivazione: "Un processo giudiziario, diari di missionari, foto e testimoni concordano. Mancano i numeri esatti."}
+conseguenze:
+  breve:
+    - {testo: "L’isola conta presto più di un milione di pecore.", fonti: [harambour]}
+  lungo:
+    - {testo: "Nel 2023 il Cile riconosce per legge i selk’nam come popolo vivo.", fonti: [legge]}
+    - {testo: "Gli eredi degli allevatori possiedono ancora grandi patrimoni nella regione.", fonti: [marinovic]}
+lettura:
+  testo:
+    - "Non fu una guerra tra Stati, né l’odio di una folla. Ci furono contabili, ricevute, un orologio in regalo. È lo sterminio come voce di spesa."
+    - "Lola Kiepja cantò da sola davanti a un registratore, perché non c’era più nessuno che potesse risponderle. Poi si scoprì che i pronipoti c’erano. Bastava averli cercati."
+  fonti: [sumario, kiepja, salesiani, marinovic]
+collegati:
+  - {id: conquista-deserto, nota: "La campagna appena conclusa sul continente."}
+  - {id: tasmania, nota: "Un’isola, le pecore e un popolo dichiarato estinto."}
+  - {id: california, nota: "Le uccisioni pagate, nel nord."}
+  - {id: popolamento-americhe, nota: "Gli antenati, arrivati fino all’ultima isola."}
+fonti:
+  - {id: popper, tipo: primaria, citazione: "Julius Popper, conferenza all’Instituto Geográfico Argentino, 5 marzo 1887, e album fotografico", nota: "Responsabile."}
+  - {id: sumario, tipo: primaria, citazione: "Archivio nazionale del Cile, Sumario sobre vejámenes inferidos a indígenas de Tierra del Fuego, 1895-1904", nota: "Atti giudiziari."}
+  - {id: salesiani, tipo: primaria, citazione: "Diari e registri della missione di San Rafael, isola Dawson, 1889-1911"}
+  - {id: bridges, tipo: primaria, citazione: "E. Lucas Bridges, Uttermost Part of the Earth, 1948"}
+  - {id: kiepja, tipo: primaria, citazione: "Lola Kiepja, canti e testimonianze raccolti da A. Chapman, 1965-1966", nota: "Voce selk’nam."}
+  - {id: legge, tipo: primaria, citazione: "Cile, Legge 21.606 sul riconoscimento del popolo selk’nam, 2023"}
+  - {id: gusinde, tipo: secondaria, citazione: "M. Gusinde, Die Feuerland-Indianer: Die Selk’nam, 1931", nota: "Etnologo e sacerdote, visse con i superstiti."}
+  - {id: marinovic, tipo: secondaria, citazione: "J. L. Alonso Marchante, Menéndez, rey de la Patagonia, 2014"}
+  - {id: harambour, tipo: secondaria, citazione: "A. Harambour, Soberanías fronterizas, 2019", nota: "Storico cileno."}

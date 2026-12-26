@@ -1,0 +1,111 @@
+id: guerra-boera
+titolo: "La guerra anglo-boera"
+inizio: 1899
+fine: 1902
+dataTesto: "1899-1902"
+periodoLocale: "Transvaal, Stato libero d’Orange, colonie britanniche"
+luoghi:
+  - {nome: "Pretoria", lat: -25.75, lon: 28.19}
+  - {nome: "Mafikeng", lat: -25.85, lon: 25.64}
+  - {nome: "Bloemfontein", lat: -29.12, lon: 26.21}
+aree: [africa-subsahariana]
+temi: [guerre, economia, diritti]
+inBreve: "Due piccole repubbliche di contadini bianchi stanno sopra il più grande giacimento d’oro del mondo. La Gran Bretagna le conquista bruciando le fattorie e chiudendo donne e bambini in campi dove muoiono a migliaia. Nella guerra tra bianchi combattono e muoiono decine di migliaia di africani. La pace li sacrifica tutti in un articolo."
+antefatti:
+  - {quando: "1835-1880", testo: "I boeri lasciano il Capo britannico, che ha abolito la schiavitù, e fondano repubbliche su terre africane.", fonti: [pakenham, warwick], evento: capo-khoikhoi}
+  - {quando: "1886-1899", testo: "Si trova l’oro a Johannesburg. Migliaia di stranieri vi lavorano senza voto. Un’incursione organizzata da Cecil Rhodes fallisce.", fonti: [pakenham, hobson]}
+fatti:
+  - {testo: "L’11 ottobre 1899 i boeri, vedendo arrivare truppe, dichiararono guerra per primi e vinsero diverse battaglie.", fonti: [reitz, pakenham]}
+  - {testo: "Arrivati a quasi 450.000 uomini, i britannici presero le città. I boeri passarono alla guerriglia.", fonti: [pakenham]}
+  - {testo: "Kitchener fece bruciare circa 30.000 fattorie e divise il paese con filo spinato e fortini.", fonti: [pakenham, hobhouse]}
+  - {testo: "Nei campi morirono circa 28.000 boeri, quasi l’80 per cento bambini.", fonti: [fawcett, vanheyningen]}
+  - {testo: "Nei campi separati per africani i morti registrati furono 14.154, stimati oggi in almeno 20.000.", fonti: [kessler]}
+potere:
+  rapporto: "Un impero mondiale contro repubbliche con 90.000 combattenti. Entrambi sopra la maggioranza nera."
+  giustificazione: "Londra: diritti per gli stranieri bianchi. I boeri: indipendenza."
+  riscontro: "Pochi mesi prima il governatore Milner aveva scritto di voler provocare la crisi. I boeri negavano ogni diritto agli africani."
+  fonti: [milner, plaatje]
+bilancio:
+  vantaggio: "Le società minerarie, che ottennero manodopera a basso costo. Poi la minoranza bianca unita."
+  danno: "Donne e bambini boeri. Africani, nei campi e dopo la pace."
+  prevale: "La Gran Bretagna, e a lungo termine i nazionalisti afrikaner."
+  fonti: [hobson, warwick, vereeniging]
+prospettive:
+  - parte: "Governo britannico"
+    ruolo: vincitore
+    sintesi: "Quando una guerra non è una guerra? Quando si fa con metodi di barbarie."
+    racconto: "Lo chiese in patria il capo dell’opposizione, Campbell-Bannerman. Milner voleva un’Africa australe britannica dal Capo allo Zambesi. Kitchener ammirava i nemici e bruciava le loro case."
+    voce: diretta
+    motivi:
+      obiettivi: "Oro, supremazia, prestigio."
+      timori: "Tedeschi e boeri alleati."
+      convinzioni: "L’impero porta uguaglianza ai bianchi."
+    fonti: [milner, campbell]
+  - parte: "Boeri"
+    ruolo: sconfitto
+    sintesi: "Abbiamo perso tutto, tranne il ricordo."
+    racconto: "Deneys Reitz combatté a diciassette anni e finì vestito di sacchi. Nei campi le madri segnavano le date dei figli. I bittereinders volevano continuare, altri combatterono con gli inglesi."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza, fede, terra."
+      timori: "Sparire come popolo."
+      convinzioni: "Dio ci ha dato questo paese."
+    fonti: [reitz, hobhouse]
+  - parte: "Africani"
+    ruolo: vittima
+    sintesi: "Ci diranno che è una guerra di bianchi, dopo averci usati."
+    racconto: "Sol Plaatje, interprete africano, tenne un diario dell’assedio di Mafeking. Racconta soldati neri armati e poi negati, e gente nera che moriva di fame perché il cibo andava ai bianchi."
+    voce: diretta
+    motivi:
+      obiettivi: "Diritti dopo la vittoria britannica."
+      timori: "I boeri, che fucilavano chi serviva il nemico."
+      convinzioni: "La regina manterrà la parola."
+    fonti: [plaatje, warwick]
+  - parte: "Emily Hobhouse"
+    ruolo: osservatore
+    sintesi: "È uno sterminio di bambini."
+    racconto: "Quacchera nello spirito e testarda, visitò i campi e ne scrisse. La chiamarono traditrice e la espulsero. Una commissione di donne, guidata da Millicent Fawcett, confermò quasi tutto. Per i campi degli africani disse di non aver avuto il tempo."
+    voce: diretta
+    interessi: "Sapone, latte, vergogna. Ottenne miglioramenti e la mortalità crollò."
+    fonti: [hobhouse, fawcett]
+intreccio: "L’oro rese intollerabile una repubblica che nessuno voleva quando era solo erba. La guerriglia rese nemici i civili. Per ottenere la pace con i boeri, Londra diede loro l’unica cosa che poteva togliere ad altri."
+vociMancanti: "I bambini africani morti nei campi non hanno monumento a Bloemfontein, dove dal 1913 sorge quello per le vittime boere. Gli indiani di Gandhi, che portavano le barelle."
+valutazione:
+  consenso:
+    - {testo: "I campi non nacquero per uccidere. L’incuria e il disprezzo provocarono una strage che si poteva evitare.", fonti: [vanheyningen, fawcett, pakenham]}
+  contesi:
+    - {testo: "Quanto contò l’oro rispetto alla strategia imperiale.", fonti: [hobson, pakenham]}
+    - {testo: "Quanti africani morirono.", fonti: [kessler, warwick]}
+  miti:
+    - {mito: "Furono i primi campi di concentramento.", realta: "La Spagna li aveva usati a Cuba dal 1896, con forse 150.000 morti o più.", fonti: [vanheyningen]}
+    - {mito: "Fu una guerra tra bianchi.", realta: "Oltre 100.000 africani vi lavorarono o combatterono.", fonti: [warwick]}
+certezza: {livello: alto, motivazione: "Registri, inchieste e diari sono conservati. Meno completi quelli dei campi per africani."}
+conseguenze:
+  breve:
+    - {testo: "La pace del 1902 rinvia il voto degli africani a dopo l’autogoverno dei bianchi. Non arriva.", fonti: [vereeniging]}
+  lungo:
+    - {testo: "Nel 1910 nasce l’Unione Sudafricana. Nel 1913 una legge riserva agli africani il 7 per cento della terra.", fonti: [plaatje1916]}
+    - {testo: "La memoria dei campi alimenta il nazionalismo che creerà l’apartheid.", fonti: [vanheyningen]}
+lettura:
+  testo:
+    - "I boeri furono vittime vere di un’ingiustizia vera, e la ricordarono per cinquant’anni. Il ricordo servì loro a non vedere quella che commettevano. Emily Hobhouse li aveva avvertiti, nel discorso che le chiesero per il monumento."
+    - "Il suo testo invitava a non negare ad altri la libertà appena pianta. Quella parte non fu stampata per molto tempo."
+  fonti: [hobhouse, plaatje, reitz, warwick]
+collegati:
+  - {id: capo-khoikhoi, nota: "L’origine della comunità boera."}
+  - {id: apartheid, nota: "Il regime costruito dai vinti di allora."}
+  - {id: herero-nama, nota: "I campi nella colonia tedesca accanto, due anni dopo."}
+fonti:
+  - {id: milner, tipo: primaria, citazione: "Alfred Milner, dispaccio degli iloti, 4 maggio 1899, e lettere a J. Chamberlain"}
+  - {id: campbell, tipo: primaria, citazione: "Henry Campbell-Bannerman, discorso, 14 giugno 1901"}
+  - {id: hobhouse, tipo: primaria, citazione: "Emily Hobhouse, Report of a Visit to the Camps, 1901, e discorso per il monumento di Bloemfontein, 1913"}
+  - {id: fawcett, tipo: primaria, citazione: "Concentration Camps Commission, Report, 1902", nota: "Commissione governativa di sole donne."}
+  - {id: reitz, tipo: primaria, citazione: "Deneys Reitz, Commando, 1929", nota: "Voce boera."}
+  - {id: plaatje, tipo: primaria, citazione: "Sol T. Plaatje, Mafeking Diary, 1899-1900", nota: "Voce africana."}
+  - {id: plaatje1916, tipo: primaria, citazione: "Sol T. Plaatje, Native Life in South Africa, 1916"}
+  - {id: vereeniging, tipo: primaria, citazione: "Trattato di Vereeniging, 31 maggio 1902, articolo 8"}
+  - {id: hobson, tipo: secondaria, citazione: "J. A. Hobson, The War in South Africa, 1900; Imperialism, 1902"}
+  - {id: pakenham, tipo: secondaria, citazione: "T. Pakenham, The Boer War, 1979"}
+  - {id: warwick, tipo: secondaria, citazione: "P. Warwick, Black People and the South African War, 1983"}
+  - {id: vanheyningen, tipo: secondaria, citazione: "E. van Heyningen, The Concentration Camps of the Anglo-Boer War, 2013"}
+  - {id: kessler, tipo: secondaria, citazione: "S. V. Kessler, The Black Concentration Camps of the Anglo-Boer War, 2012"}

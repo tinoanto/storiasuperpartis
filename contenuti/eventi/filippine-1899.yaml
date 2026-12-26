@@ -1,0 +1,114 @@
+id: filippine-1899
+titolo: "La guerra americana nelle Filippine"
+inizio: 1899
+fine: 1913
+dataTesto: "1899-1913"
+periodoLocale: "Prima Repubblica filippina, sultanati moro"
+luoghi:
+  - {nome: "Manila", lat: 14.6, lon: 120.98}
+  - {nome: "Balangiga (Samar)", lat: 11.11, lon: 125.39}
+  - {nome: "Bud Dajo (Jolo)", lat: 6.01, lon: 121.06}
+  - {nome: "Batangas", lat: 13.76, lon: 121.06}
+aree: [asia-sudorientale, nord-america]
+temi: [guerre, colonialismo, epidemie]
+inBreve: "I filippini hanno quasi vinto la loro rivoluzione contro la Spagna, con gli americani come alleati. La Spagna vende il paese a Washington per venti milioni di dollari. Una repubblica nata contro un impero diventa impero. Muoiono circa 200.000 civili, molti di colera. Un generale ordina di trasformare un’isola in un deserto urlante."
+antefatti:
+  - {quando: "1872-1896", testo: "Studenti filippini chiedono riforme. Lo scrittore José Rizal è fucilato. Il Katipunan di Andrés Bonifacio insorge.", fonti: [constantino, bonifacio]}
+  - {quando: "1898", testo: "Guerra tra Stati Uniti e Spagna per Cuba. Aguinaldo torna con navi americane e il 12 giugno proclama l’indipendenza.", fonti: [aguinaldo, kramer]}
+fatti:
+  - {testo: "Il 10 dicembre 1898 la Spagna cedette le Filippine agli Stati Uniti. I delegati filippini non furono ammessi.", fonti: [parigi1898]}
+  - {testo: "Il 4 febbraio 1899 soldati americani spararono per primi a una pattuglia. Due giorni dopo il Senato approvò il trattato.", fonti: [kramer, senato1902]}
+  - {testo: "Contro la guerriglia si usarono incendi, tortura dell’acqua e campi di concentramento. A Batangas furono rinchiuse circa 300.000 persone.", fonti: [senato1902, bell]}
+  - {testo: "A Balangiga, nel 1901, i filippini uccisero 48 soldati. Il generale Smith ordinò di uccidere chiunque avesse più di dieci anni. L’ordine fu eseguito solo in parte.", fonti: [smith]}
+  - {testo: "Morirono circa 4.200 americani e 20.000 combattenti filippini. I civili, tra violenza, fame e colera, furono almeno 200.000.", fonti: [debevoise, kramer]}
+  - {testo: "Nel sud musulmano la guerra continuò. A Bud Dajo, nel 1906, furono uccise da 800 a 1.000 persone, donne e bambini compresi.", fonti: [buddajo]}
+potere:
+  rapporto: "Una potenza industriale contro un paese senza riconoscimento né armi."
+  giustificazione: "Educare e cristianizzare."
+  riscontro: "Le Filippine erano in maggioranza cattoliche da tre secoli e avevano una costituzione."
+  fonti: [mckinley, aguinaldo, kramer]
+bilancio:
+  vantaggio: "Gli Stati Uniti, con una base verso la Cina. I grandi proprietari filippini che collaborarono."
+  danno: "I contadini di Luzon e Samar, i moro."
+  prevale: "Gli Stati Uniti, fino al 1946."
+  fonti: [constantino, kramer, debevoise]
+prospettive:
+  - parte: "Governo degli Stati Uniti"
+    ruolo: responsabile
+    sintesi: "Non c’era altro da fare che prenderle tutte ed educarle."
+    racconto: "McKinley raccontò di averlo capito pregando di notte. Il senatore Beveridge parlò di mercati cinesi e di una razza padrona. Il governatore Taft diceva i nostri piccoli fratelli bruni."
+    voce: diretta
+    motivi:
+      obiettivi: "Commercio con l’Asia, prestigio."
+      timori: "Che le prendessero tedeschi o giapponesi."
+      convinzioni: "Un popolo libero può governarne un altro per il suo bene."
+    fonti: [mckinley]
+  - parte: "Filippini"
+    ruolo: vittima
+    sintesi: "La mia nazione non può restare indifferente a chi usurpa il nome di campione delle nazioni oppresse."
+    racconto: "Aguinaldo lo scrisse nel gennaio 1899. Apolinario Mabini, paralizzato, fu esiliato a Guam perché non giurava. Molti villaggi pagavano entrambe le parti."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza riconosciuta."
+      timori: "I campi, il colera, i delatori."
+      convinzioni: "Siamo una nazione."
+    fonti: [aguinaldo, mabini]
+  - parte: "Moro"
+    ruolo: vittima
+    sintesi: "Non fummo mai spagnoli, come possono averci venduti?"
+    racconto: "Il sultano di Sulu aveva firmato un trattato con gli americani nel 1899. In inglese diceva sovranità, in tausug protezione. Fu annullato nel 1904."
+    voce: altrui
+    motivi:
+      obiettivi: "Le proprie leggi e la propria fede."
+      timori: "Il disarmo."
+      convinzioni: "Un sultanato non si compra."
+    fonti: [buddajo, kramer]
+  - parte: "Antimperialisti e soldati"
+    ruolo: osservatore
+    sintesi: "Siamo diventati quelli contro cui avevamo combattuto."
+    racconto: "Mark Twain propose una bandiera con teschio e ossa. Lettere di soldati descrissero incendi e uccisioni di prigionieri. David Fagen, soldato nero, passò con i filippini. Alcuni contrari lo erano per razzismo, perché non volevano nuovi cittadini."
+    voce: diretta
+    interessi: "Restare fedeli alla Dichiarazione del 1776."
+    fonti: [twain, lettere]
+intreccio: "Una guerra breve per Cuba lasciò a Washington un arcipelago che molti non sapevano trovare sulla carta. Chi cercava mercati, chi cercava gloria e chi cercava anime furono d’accordo per un momento. Le élite filippine, stanche, firmarono."
+vociMancanti: "I morti di colera, che i medici spesso non registravano. Le campane di Balangiga, tenute come trofeo fino al 2018, più note dei nomi degli abitanti."
+valutazione:
+  consenso:
+    - {testo: "Fu una guerra di conquista coloniale, con crimini ammessi in un’inchiesta del Senato.", fonti: [kramer, senato1902]}
+  contesi:
+    - {testo: "Quanti civili morirono. Si va da 200.000 a un milione. Debevoise calcola molte centinaia di migliaia di morti in più del normale, colera compreso.", fonti: [debevoise, constantino]}
+    - {testo: "Quanto la reclusione e la guerra abbiano favorito il colera.", fonti: [debevoise]}
+  miti:
+    - {mito: "Fu un’insurrezione.", realta: "È il termine ufficiale usato per decenni. Dal 1999 la Biblioteca del Congresso la chiama guerra.", fonti: [kramer]}
+certezza: {livello: alto, motivazione: "Inchieste, ordini scritti e lettere confermano le violenze. I morti civili sono stimati."}
+conseguenze:
+  breve:
+    - {testo: "Scuole in inglese e un parlamento limitato, con il voto ai ricchi.", fonti: [constantino]}
+  lungo:
+    - {testo: "Il paese diventa indipendente il 4 luglio 1946. Le basi americane restano fino al 1992.", fonti: [constantino]}
+    - {testo: "La tortura dell’acqua torna nelle cronache un secolo dopo, in Iraq e a Guantánamo.", fonti: [mccoy]}
+lettura:
+  testo:
+    - "Aguinaldo citava agli americani le loro stesse parole del 1776. Era un argomento forte. Al Senato passò il trattato per un solo voto oltre il necessario."
+    - "Il generale Smith fu processato e ammonito. L’ordine sulle persone sopra i dieci anni non fu negato. Gli costò il pensionamento, e a Samar costò case, raccolti e un numero di morti che nessuno ha saputo dire."
+  fonti: [aguinaldo, mckinley, senato1902, kramer]
+collegati:
+  - {id: indipendenza-usa, nota: "La repubblica che citavano gli insorti."}
+  - {id: guerra-boera, nota: "I campi per civili, negli stessi mesi."}
+  - {id: aceh, nota: "Un’altra guerra coloniale nella regione."}
+fonti:
+  - {id: bonifacio, tipo: primaria, citazione: "Documenti del Katipunan, 1892-1897"}
+  - {id: aguinaldo, tipo: primaria, citazione: "Emilio Aguinaldo, manifesto, 5 gennaio 1899, e Dichiarazione d’indipendenza, 12 giugno 1898"}
+  - {id: mabini, tipo: primaria, citazione: "Apolinario Mabini, La Revolución Filipina, circa 1903"}
+  - {id: parigi1898, tipo: primaria, citazione: "Trattato di Parigi, 10 dicembre 1898"}
+  - {id: mckinley, tipo: primaria, citazione: "William McKinley, colloquio con pastori metodisti, 1899, edito nel 1903, e Albert Beveridge, discorso al Senato, 9 gennaio 1900"}
+  - {id: senato1902, tipo: primaria, citazione: "Senato degli Stati Uniti, commissione Lodge, Affairs in the Philippine Islands, 1902", nota: "Ammissioni di ufficiali e soldati."}
+  - {id: bell, tipo: primaria, citazione: "J. Franklin Bell, circolari telegrafiche, dicembre 1901"}
+  - {id: smith, tipo: primaria, citazione: "Atti della corte marziale del generale Jacob H. Smith, 1902"}
+  - {id: buddajo, tipo: primaria, citazione: "Leonard Wood, rapporti su Bud Dajo, marzo 1906, e trattato Bates, 20 agosto 1899"}
+  - {id: twain, tipo: primaria, citazione: "Mark Twain, To the Person Sitting in Darkness, 1901"}
+  - {id: lettere, tipo: primaria, citazione: "Anti-Imperialist League, Soldiers’ Letters, 1899", nota: "Raccolte da oppositori."}
+  - {id: kramer, tipo: secondaria, citazione: "P. A. Kramer, The Blood of Government, 2006"}
+  - {id: constantino, tipo: secondaria, citazione: "R. Constantino, A History of the Philippines, 1975", nota: "Storico nazionalista filippino."}
+  - {id: debevoise, tipo: secondaria, citazione: "K. De Bevoise, Agents of Apocalypse, 1995"}
+  - {id: mccoy, tipo: secondaria, citazione: "A. W. McCoy, Policing America’s Empire, 2009"}

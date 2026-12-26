@@ -96,6 +96,7 @@ lettura:
 collegati:
   - {id: haiti, nota: "Schiavitù e servizio militare nelle Americhe dell’Ottocento."}
   - {id: indipendenze-latinoamericane, nota: "La nascita degli Stati poi in guerra."}
+  - {id: conquista-deserto, nota: "L’esercito argentino si volge a sud."}
 fonti:
   - {id: trattato, tipo: primaria, citazione: "Trattato della Triplice Alleanza, 1° maggio 1865", nota: "Le clausole segrete furono rese pubbliche nel 1866."}
   - {id: centurion, tipo: primaria, citazione: "J. C. Centurión, Memorias, o reminiscencias históricas sobre la guerra del Paraguay, dal 1894", nota: "Memorie di un ufficiale paraguaiano. I repertori divergono: tre volumi fino al 1897 o quattro fino al 1901."}

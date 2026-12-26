@@ -98,6 +98,7 @@ collegati:
   - {id: guerra-oppio, nota: "La sconfitta che scosse l’impero."}
   - {id: caduta-ming, nota: "Come i manciù erano arrivati al potere."}
   - {id: tang-an-lushan, nota: "Un’altra guerra civile dai morti incalcolabili."}
+  - {id: boxer, nota: "Un’altra rivolta contadina, contro i cristiani."}
 fonti:
   - {id: terre, tipo: primaria, citazione: "Sistema della terra della dinastia celeste, 1853"}
   - {id: decreti, tipo: primaria, citazione: "Proclami dei re orientale e occidentale contro i manciù, 1852"}

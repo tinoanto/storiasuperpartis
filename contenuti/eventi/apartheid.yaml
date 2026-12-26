@@ -99,6 +99,7 @@ collegati:
   - {id: bantu, nota: "La storia che il regime deformò per dire che la terra era vuota."}
   - {id: homo-sapiens, nota: "Che cosa dice la scienza dell’idea di razza."}
   - {id: capo-khoikhoi, nota: "Le origini della colonia."}
+  - {id: guerra-boera, nota: "La pace che escluse gli africani."}
 fonti:
   - {id: carta, tipo: primaria, citazione: "Freedom Charter, Kliptown, 26 giugno 1955"}
   - {id: mandela, tipo: primaria, citazione: "N. Mandela, dichiarazione al processo di Rivonia, 20 aprile 1964", nota: "Dichiarazione dell’imputato."}

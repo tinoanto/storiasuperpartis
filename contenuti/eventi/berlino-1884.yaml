@@ -1,0 +1,111 @@
+id: berlino-1884
+titolo: "La conferenza di Berlino e la spartizione dell’Africa"
+inizio: 1884
+fine: 1914
+dataTesto: "1884-1885, spartizione fino al 1914"
+periodoLocale: "Africa, potenze europee"
+luoghi:
+  - {nome: "Berlino", lat: 52.52, lon: 13.4}
+  - {nome: "Lagos", lat: 6.45, lon: 3.39}
+  - {nome: "Zanzibar", lat: -6.16, lon: 39.19}
+  - {nome: "Fashoda (Kodok)", lat: 9.88, lon: 32.11}
+aree: [africa-subsahariana, europa, vicino-oriente-nord-africa]
+temi: [colonialismo, economia]
+inBreve: "Quattordici potenze si siedono intorno a un tavolo con una grande carta dell’Africa. Nessun africano è stato invitato, e il sultano di Zanzibar, che aveva chiesto di venire, riceve un rifiuto. Non tracciano lì tutti i confini, come si dice spesso. Stabiliscono le regole del gioco. In trent’anni nove decimi del continente hanno un padrone europeo."
+antefatti:
+  - {quando: "fino al 1870", testo: "Gli europei controllano solo coste e punte. All’interno ci sono imperi, città, regni commerciali.", fonti: [wesseling], evento: sokoto}
+  - {quando: "1870-1884", testo: "Chinino, fucili a ripetizione e vapori cambiano i rapporti di forza. Leopoldo II del Belgio fa firmare trattati sul Congo. La Germania entra nella gara.", fonti: [wesseling, headrick], evento: congo}
+fatti:
+  - {testo: "La conferenza durò dal 15 novembre 1884 al 26 febbraio 1885.", fonti: [attogenerale]}
+  - {testo: "L’Atto generale proclamò libero commercio nel bacino del Congo, lotta alla tratta e obbligo di avvisare gli altri prima di prendere una costa.", fonti: [attogenerale]}
+  - {testo: "Riconobbe di fatto il Congo personale di Leopoldo II, dove negli anni seguenti morirono milioni di persone.", fonti: [attogenerale, wesseling]}
+  - {testo: "I confini furono decisi in gran parte dopo, con centinaia di accordi a due e con la guerra.", fonti: [wesseling, craven]}
+  - {testo: "Etiopia e Liberia restarono indipendenti. L’Etiopia sconfiggendo l’Italia nel 1896.", fonti: [wesseling]}
+potere:
+  rapporto: "Stati industriali che trattavano tra loro il destino di chi non era nella stanza."
+  giustificazione: "Civiltà, commercio, fine della tratta degli schiavi."
+  riscontro: "La schiavitù era reale, e quasi ovunque la sostituì il lavoro forzato."
+  fonti: [attogenerale, lagos, wesseling]
+bilancio:
+  vantaggio: "Leopoldo II, compagnie concessionarie, militari in cerca di gloria. Per molti Stati le colonie costarono più di quanto resero."
+  danno: "Le popolazioni africane, con conquiste, lavoro forzato ed epidemie."
+  prevale: "Francia e Gran Bretagna, per superficie."
+  fonti: [wesseling, lobengula, mbembe]
+prospettive:
+  - parte: "Governi europei"
+    ruolo: responsabile
+    sintesi: "La mia carta dell’Africa è in Europa."
+    racconto: "Lo disse Bismarck. Qui è la Russia, qui la Francia, e noi stiamo nel mezzo. Il francese Ferry parlò apertamente del dovere delle razze superiori. Clemenceau gli rispose che da quando sentiva quelle parole guardava il francese due volte."
+    voce: diretta
+    motivi:
+      obiettivi: "Mercati, prestigio, scambi diplomatici."
+      timori: "Arrivare ultimi."
+      convinzioni: "L’Europa ha un compito."
+    fonti: [bismarck, ferry]
+  - parte: "Sovrani africani"
+    ruolo: sconfitto
+    sintesi: "Inghilterra e mosche. Il camaleonte sta dietro la mosca, poi scatta la lingua."
+    racconto: "Lobengula, re dei ndebele, lo disse a un missionario dopo aver firmato un trattato che gli era stato letto in modo falso. Altri, come Menelik e Samori, comprarono fucili e trattarono con più potenze insieme."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere la propria terra."
+      timori: "Trovarsi firmatari di ciò che non si era detto."
+      convinzioni: "Un patto vale per ciò che si è capito."
+    fonti: [lobengula]
+  - parte: "Stampa e intellettuali africani"
+    ruolo: osservatore
+    sintesi: "Il mondo non ha mai visto un furto su così larga scala."
+    racconto: "Lo scrisse il Lagos Observer nel febbraio 1885. L’Africa, aggiunse, è impotente a impedirlo."
+    voce: diretta
+    interessi: "Far sapere che gli interessati sapevano leggere."
+    fonti: [lagos]
+  - parte: "Missionari e antischiavisti"
+    ruolo: terzo
+    sintesi: "Commercio e cristianesimo cacceranno gli schiavisti."
+    racconto: "Molti ci credevano. Livingstone aveva commosso l’Inghilterra. Più tardi alcuni di loro, come gli Harris in Congo, denunciarono i crimini coloniali."
+    voce: altrui
+    motivi:
+      obiettivi: "Fine della tratta araba."
+      timori: "Che il continente fosse abbandonato agli schiavisti."
+      convinzioni: "Dio ha aperto una porta."
+    fonti: [attogenerale, wesseling]
+intreccio: "Ognuno dei governi temeva che un altro prendesse ciò che lui non aveva ancora chiesto. Avventurieri e ufficiali sul posto firmavano e sparavano, e le capitali approvavano poi. Una gara europea si giocò con le vite altrui."
+vociMancanti: "I portatori morti lungo le piste. I popoli divisi da un confine, come somali, ewe, masai. Le donne, che i nuovi codici privarono spesso di diritti sulla terra."
+valutazione:
+  consenso:
+    - {testo: "La spartizione fu rapida, violenta e decisa senza gli africani.", fonti: [wesseling, craven]}
+    - {testo: "La conferenza fissò princìpi e non divise la carta del continente.", fonti: [craven, wesseling]}
+  contesi:
+    - {testo: "Perché avvenne così in fretta: economia, rivalità, nazionalismo o tecnica.", fonti: [wesseling, headrick]}
+    - {testo: "Quanto i confini coloniali spieghino i conflitti di oggi.", fonti: [mbembe, wesseling]}
+  miti:
+    - {mito: "A Berlino si divise l’Africa con il righello.", realta: "Le linee vennero dopo, zona per zona. La conferenza rese normale farlo.", fonti: [craven]}
+certezza: {livello: alto, motivazione: "Verbali e trattati sono pubblici. Le risposte africane sono state raccolte solo in parte."}
+conseguenze:
+  breve:
+    - {testo: "Francia e Gran Bretagna arrivano vicine alla guerra a Fashoda nel 1898.", fonti: [wesseling]}
+  lungo:
+    - {testo: "Quasi tutti gli Stati africani indipendenti nel 1963-1964 mantengono quei confini, per evitare nuove guerre.", fonti: [oua]}
+    - {testo: "Le rivalità coloniali avvelenano l’Europa fino al 1914.", fonti: [wesseling]}
+lettura:
+  testo:
+    - "Sul tavolo c’era una carta alta cinque metri con molto bianco. Il bianco indicava ciò che gli europei non sapevano. Loro lo lessero come ciò che non era di nessuno."
+    - "Alcuni di quei diplomatici volevano sinceramente fermare gli schiavisti. Nel territorio riconosciuto quella settimana si sarebbero tagliate mani per la gomma. Le intenzioni erano nel preambolo, gli interessi negli articoli."
+  fonti: [attogenerale, lobengula, lagos, wesseling]
+collegati:
+  - {id: congo, nota: "Il territorio riconosciuto a Leopoldo II."}
+  - {id: adua, nota: "La vittoria africana contro la spartizione."}
+  - {id: herero-nama, nota: "Il genocidio nella colonia tedesca."}
+  - {id: ashanti, nota: "Uno Stato africano travolto in quegli anni."}
+  - {id: egitto-1882, nota: "L’occupazione che accelerò la corsa."}
+fonti:
+  - {id: attogenerale, tipo: primaria, citazione: "Atto generale della conferenza di Berlino, 26 febbraio 1885"}
+  - {id: bismarck, tipo: primaria, citazione: "Otto von Bismarck, colloquio con Eugen Wolf, 5 dicembre 1888"}
+  - {id: ferry, tipo: primaria, citazione: "Jules Ferry e Georges Clemenceau, discorsi alla Camera francese, 28 e 30 luglio 1885"}
+  - {id: lobengula, tipo: primaria, citazione: "Lobengula, parole al missionario C. D. Helm, e lettera alla regina Vittoria, 1889"}
+  - {id: lagos, tipo: primaria, citazione: "Lagos Observer, 19 febbraio 1885", nota: "Stampa africana."}
+  - {id: oua, tipo: primaria, citazione: "Organizzazione dell’unità africana, risoluzione del Cairo sui confini, 21 luglio 1964"}
+  - {id: wesseling, tipo: secondaria, citazione: "H. L. Wesseling, Divide and Rule: The Partition of Africa, 1880-1914, 1996"}
+  - {id: craven, tipo: secondaria, citazione: "M. Craven, «Between Law and History: the Berlin Conference of 1884-1885», London Review of International Law 3, 2015"}
+  - {id: headrick, tipo: secondaria, citazione: "D. R. Headrick, The Tools of Empire, 1981"}
+  - {id: mbembe, tipo: secondaria, citazione: "A. Mbembe, On the Postcolony, 2001", nota: "Storico camerunese."}

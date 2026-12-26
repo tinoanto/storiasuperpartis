@@ -1,0 +1,122 @@
+id: boxer
+titolo: "I Boxer e le potenze straniere"
+inizio: 1899
+fine: 1901
+dataTesto: "1899-1901"
+periodoLocale: "Cina dei Qing"
+luoghi:
+  - {nome: "Shandong (Guan)", lat: 36.48, lon: 115.44}
+  - {nome: "Pechino", lat: 39.9, lon: 116.4}
+  - {nome: "Tianjin", lat: 39.13, lon: 117.2}
+  - {nome: "Taiyuan", lat: 37.87, lon: 112.55}
+aree: [asia-orientale]
+temi: [guerre, religioni, colonialismo]
+inBreve: "Contadini rovinati dalla siccità credono che un rito li renda invulnerabili ai proiettili. Uccidono missionari, e molti più cinesi cristiani. Otto potenze mandano un esercito. Dopo aver liberato gli assediati di Pechino, saccheggiano la città e i villaggi intorno. Poi presentano il conto, più alto di quanto la Cina incassi in quattro anni."
+antefatti:
+  - {quando: "1842-1897", testo: "Dopo le guerre dell’oppio i trattati proteggono i missionari, e i convertiti si appoggiano a loro nelle liti. Il Giappone sconfigge la Cina nel 1895. La Germania occupa un porto dello Shandong.", fonti: [esherick, cohen], evento: guerra-oppio}
+  - {quando: "1898-1899", testo: "Alluvioni e poi siccità nel nord. L’imperatrice Cixi ferma le riforme dell’imperatore Guangxu.", fonti: [esherick]}
+fatti:
+  - {testo: "Gruppi detti Pugni della giustizia e dell’armonia si diffusero nei villaggi con riti di possessione. Il loro motto era sostenere i Qing, distruggere lo straniero.", fonti: [manifesti, esherick]}
+  - {testo: "Furono uccisi circa 200 missionari e familiari e un numero di cinesi cristiani che molte stime mettono intorno a 30.000.", fonti: [cohen, fei]}
+  - {testo: "Le navi alleate attaccarono i forti di Dagu. Il 21 giugno 1900 la corte dichiarò guerra. Per 55 giorni le legazioni di Pechino furono assediate.", fonti: [editto, morrison]}
+  - {testo: "Circa 20.000 soldati di otto paesi presero Pechino il 14 agosto. Seguirono saccheggi, stupri e uccisioni, e spedizioni punitive nella provincia.", fonti: [zhongfang, loti, cohen]}
+  - {testo: "Alla frontiera, a Blagoveščensk, i russi annegarono nell’Amur migliaia di cinesi.", fonti: [cohen]}
+  - {testo: "Il protocollo del 1901 impose 450 milioni di once d’argento in 39 anni.", fonti: [protocollo]}
+potere:
+  rapporto: "Otto potenze industriali contro un impero in crisi e contadini con spade. Nei villaggi, folle contro famiglie cristiane isolate."
+  giustificazione: "Per i Boxer, scacciare i demoni che bloccano la pioggia. Per le potenze, salvare la civiltà."
+  riscontro: "L’assedio e gli assassini furono veri. Le spedizioni punitive colpirono in gran parte chi non c’entrava."
+  fonti: [loti, cohen, esherick]
+bilancio:
+  vantaggio: "Il Giappone e la Russia, che si presero spazio in Manciuria. Le banche che riscossero l’indennità."
+  danno: "I contadini del nord, di ogni fede."
+  prevale: "Le potenze, senza riuscire a spartirsi la Cina."
+  fonti: [protocollo, cohen]
+prospettive:
+  - parte: "Boxer"
+    ruolo: sconfitto
+    sintesi: "Non piove, la terra si secca, perché le chiese hanno chiuso il cielo."
+    racconto: "Era scritto sui manifesti. Erano per lo più ragazzi. Anni dopo, vecchi intervistati ricordavano la fame prima di ogni altra cosa. Le ragazze avevano un proprio gruppo, le Lanterne rosse."
+    voce: diretta
+    motivi:
+      obiettivi: "Pioggia, cibo, dignità."
+      timori: "I treni e i pali che ferivano la terra."
+      convinzioni: "Gli dèi scendono in noi."
+    fonti: [manifesti, interviste]
+  - parte: "Cinesi cristiani"
+    ruolo: vittima
+    sintesi: "Mi chiesero di rinnegare, e vidi morire mia madre."
+    racconto: "Fei Qihao raccontò la strage nello Shanxi. Alcuni si erano convertiti per fede, altri per riso o protezione. Ai cattolici si imputava di vincere i processi con l’aiuto del vescovo."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, restare fedeli."
+      timori: "Il vicino con la spada."
+      convinzioni: "Il martirio apre il cielo."
+    fonti: [fei]
+  - parte: "La corte e i funzionari"
+    ruolo: terzo
+    sintesi: "Oggi hanno iniziato l’aggressione, e l’estinzione della nostra nazione è imminente."
+    racconto: "Cixi oscillò, poi scommise sui Boxer. I governatori del sud ignorarono la dichiarazione di guerra e salvarono metà del paese. Alcuni ministri contrari furono decapitati."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare il trono."
+      timori: "La spartizione."
+      convinzioni: "Il sentimento del popolo è la nostra forza."
+    fonti: [editto, zhongfang]
+  - parte: "Le otto potenze"
+    ruolo: responsabile
+    sintesi: "Non si darà quartiere."
+    racconto: "Guglielmo II lo gridò ai soldati in partenza, citando gli unni. Lo scrittore Pierre Loti, ufficiale francese, descrisse un paese di teste mozzate e case vuote. Ufficiali di vari paesi si accusarono a vicenda del saccheggio."
+    voce: diretta
+    motivi:
+      obiettivi: "Vendetta, concessioni, non lasciare spazio agli altri."
+      timori: "Che un rivale prendesse più degli altri."
+      convinzioni: "La Cina va punita per capire."
+    fonti: [guglielmo, loti]
+  - parte: "Critici occidentali"
+    ruolo: osservatore
+    sintesi: "Il boxer è un patriota, gli auguro successo."
+    racconto: "Così Mark Twain. L’ispettore delle dogane Robert Hart, assediato a Pechino, scrisse che quei contadini sarebbero stati milioni entro cinquant’anni."
+    voce: diretta
+    interessi: "Capire, e fermare la rapina."
+    fonti: [twain, hart]
+intreccio: "I trattati ineguali fecero di ogni chiesa un’ambasciata. In un anno di siccità bastò cercare il colpevole. La corte pensò di usare la rabbia, le potenze di approfittarne. A pagare furono gli stessi villaggi che non avevano da mangiare."
+vociMancanti: "Le donne violentate a Tongzhou, che si gettarono nei pozzi a centinaia. I convertiti più poveri. Gli stessi soldati indiani e vietnamiti mandati a combattere per altri."
+valutazione:
+  consenso:
+    - {testo: "La rivolta nacque da crisi locale, siccità e pressione straniera insieme.", fonti: [esherick, cohen]}
+  contesi:
+    - {testo: "Quanti cinesi morirono in tutto. Si parla di circa 100.000, senza conteggi.", fonti: [cohen]}
+    - {testo: "Se i Boxer fossero patrioti o superstiziosi. In Cina il giudizio è cambiato con ogni governo.", fonti: [cohen]}
+  miti:
+    - {mito: "I Boxer volevano abbattere la dinastia.", realta: "Volevano sostenerla. Il nome di ribelli fu dato dopo la sconfitta.", fonti: [esherick]}
+certezza: {livello: alto, motivazione: "Diari, manifesti, interviste raccolte negli anni 1960 e fonti straniere. I totali mancano."}
+conseguenze:
+  breve:
+    - {testo: "Gli Stati Uniti e altri useranno poi parte dell’indennità per borse di studio.", fonti: [cohen]}
+  lungo:
+    - {testo: "La corte tenta riforme troppo tardi. L’impero cade nel 1911.", fonti: [esherick]}
+    - {testo: "La rivalità in Manciuria porta alla guerra tra Russia e Giappone.", fonti: [protocollo]}
+lettura:
+  testo:
+    - "I giornali europei raccontarono i 55 giorni dell’assedio. Nelle settimane successive morirono nei dintorni molte più persone, e per quelle ci furono poche corrispondenze."
+    - "I Boxer uccisero vicini di casa che non avevano firmato nessun trattato. Le potenze uccisero contadini che non avevano mai visto una legazione. La siccità aveva colpito tutti, cristiani e no."
+  fonti: [manifesti, fei, loti, cohen]
+collegati:
+  - {id: guerra-oppio, nota: "I trattati da cui tutto cominciò."}
+  - {id: taiping, nota: "Una rivolta precedente, che invece era cristiana."}
+  - {id: meiji, nota: "Una delle otto potenze, nata trent’anni prima."}
+fonti:
+  - {id: manifesti, tipo: primaria, citazione: "Manifesti e canti dei Boxer, 1899-1900"}
+  - {id: interviste, tipo: primaria, citazione: "Interviste a ex Boxer raccolte dall’università dello Shandong, 1960 e 1965-1966", nota: "Fatte sotto il governo comunista."}
+  - {id: editto, tipo: primaria, citazione: "Editto imperiale, 21 giugno 1900"}
+  - {id: fei, tipo: primaria, citazione: "Fei Qihao, racconto in L. Miner, Two Heroes of Cathay, 1903", nota: "Cristiano cinese."}
+  - {id: zhongfang, tipo: primaria, citazione: "Zhong Fangshi, Gengzi jishi (Cronaca dell’anno 1900)", nota: "Abitante di Pechino."}
+  - {id: morrison, tipo: primaria, citazione: "G. E. Morrison, corrispondenze per il Times, 1900"}
+  - {id: loti, tipo: primaria, citazione: "Pierre Loti, Les derniers jours de Pékin, 1902"}
+  - {id: guglielmo, tipo: primaria, citazione: "Guglielmo II, discorso di Bremerhaven, 27 luglio 1900"}
+  - {id: twain, tipo: primaria, citazione: "Mark Twain, discorso al Berkeley Lyceum, 23 novembre 1900"}
+  - {id: hart, tipo: primaria, citazione: "Robert Hart, These from the Land of Sinim, 1901"}
+  - {id: protocollo, tipo: primaria, citazione: "Protocollo dei Boxer, 7 settembre 1901"}
+  - {id: esherick, tipo: secondaria, citazione: "J. W. Esherick, The Origins of the Boxer Uprising, 1987"}
+  - {id: cohen, tipo: secondaria, citazione: "P. A. Cohen, History in Three Keys, 1997"}

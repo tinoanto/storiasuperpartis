@@ -108,6 +108,8 @@ collegati:
   - {id: tasmania, nota: "Un altro popolo quasi distrutto da una colonia di insediamento."}
   - {id: shoah, nota: "Se vi sia un legame tra i due crimini tedeschi è discusso dagli storici."}
   - {id: apartheid, nota: "Il sistema che il Sudafrica estese poi anche alla Namibia."}
+  - {id: berlino-1884, nota: "La corsa in cui nacque la colonia tedesca."}
+  - {id: maji-maji, nota: "L’altra guerra coloniale tedesca, a est."}
 fonti:
   - {id: ordine, tipo: primaria, citazione: "L. von Trotha, proclama agli herero, 2 ottobre 1904", nota: "Parole del responsabile. Copia tedesca al Bundesarchiv, testo in otjiherero negli archivi del Botswana. Consultato attraverso edizioni e studi."}
   - {id: maharero, tipo: primaria, citazione: "S. Maharero, lettera al governatore T. Leutwein, 6 marzo 1904", nota: "Voce del capo herero, a guerra iniziata."}

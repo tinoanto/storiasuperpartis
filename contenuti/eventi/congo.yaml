@@ -97,6 +97,7 @@ collegati:
   - {id: ruanda, nota: "Il dominio belga nella regione dei Grandi Laghi e le sue eredità."}
   - {id: herero-nama, nota: "Negli stessi anni, lo sterminio nella colonia tedesca vicina."}
   - {id: bantu, nota: "Come si formarono i popoli che Leopoldo sottomise."}
+  - {id: berlino-1884, nota: "La conferenza che riconobbe lo Stato di Leopoldo II."}
 fonti:
   - {id: berlino, tipo: primaria, citazione: "Atto generale della conferenza di Berlino, 26 febbraio 1885"}
   - {id: williams, tipo: primaria, citazione: "G. W. Williams, lettera aperta a Leopoldo II, 18 luglio 1890"}

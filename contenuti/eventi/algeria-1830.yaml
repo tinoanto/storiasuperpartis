@@ -95,6 +95,7 @@ collegati:
   - {id: napoleone, nota: "La precedente invasione francese, in Egitto."}
   - {id: libia, nota: "La conquista italiana della terra vicina."}
   - {id: tratta-transahariana, nota: "Schiavitù e corsari nel Nord Africa."}
+  - {id: egitto-1882, nota: "La Francia a ovest, la Gran Bretagna in Egitto."}
 fonti:
   - {id: capitolazione, tipo: primaria, citazione: "Convenzione tra il generale de Bourmont e il dey di Algeri, 5 luglio 1830"}
   - {id: commissione, tipo: primaria, citazione: "Rapporto della Commissione d’Africa, 7 luglio 1833", nota: "Ammissione ufficiale francese."}

@@ -1,0 +1,108 @@
+id: egitto-1882
+titolo: "L’occupazione britannica dell’Egitto"
+inizio: 1882
+fine: 1922
+dataTesto: "1882-1922"
+periodoLocale: "Egitto khediviale, impero ottomano"
+luoghi:
+  - {nome: "Alessandria", lat: 31.2, lon: 29.92}
+  - {nome: "Tell el-Kebir", lat: 30.55, lon: 31.78}
+  - {nome: "Il Cairo", lat: 30.04, lon: 31.24}
+  - {nome: "Dinshawai", lat: 30.6, lon: 30.87}
+aree: [vicino-oriente-nord-africa]
+temi: [colonialismo, economia, diritti]
+inBreve: "L’Egitto si indebita per un canale che arricchisce altri. Quando un colonnello figlio di contadini chiede un parlamento che controlli il bilancio, le navi britanniche bombardano Alessandria. Londra promette di andarsene presto. Lo prometterà decine di volte. Resterà fino al 1956."
+antefatti:
+  - {quando: "1859-1869", testo: "Si scava il canale di Suez. Decine di migliaia di contadini lavorano a forza, in molti muoiono.", fonti: [owen, cole]}
+  - {quando: "1875-1880", testo: "Il khedivé Ismail, strozzato dagli interessi, vende le azioni del canale a Londra. Due controllori, uno francese e uno britannico, gestiscono le finanze. Metà delle entrate va ai creditori.", fonti: [owen, blunt]}
+fatti:
+  - {testo: "Nel settembre 1881 il colonnello Ahmad Urabi portò le truppe davanti al palazzo e chiese un parlamento. Nel 1882 divenne ministro.", fonti: [urabi, cole]}
+  - {testo: "L’11 giugno 1882, ad Alessandria, una rissa divenne strage. Morirono circa 50 europei e un numero superiore di egiziani.", fonti: [cole, blunt]}
+  - {testo: "L’11 luglio la flotta britannica bombardò la città, accusando Urabi di rinforzare i forti. Il 13 settembre l’esercito egiziano fu sconfitto a Tell el-Kebir.", fonti: [seymour, hopkins]}
+  - {testo: "Londra lasciò sul trono il khedivé e governò attraverso il console Evelyn Baring, poi Lord Cromer.", fonti: [cromer]}
+  - {testo: "Nel 1906, a Dinshawai, un incidente di caccia ai piccioni finì con quattro contadini impiccati.", fonti: [dinshawai]}
+potere:
+  rapporto: "La prima potenza navale del mondo contro un paese in bancarotta."
+  giustificazione: "Proteggere il canale, gli europei e l’ordine."
+  riscontro: "Il canale non fu minacciato prima dell’invasione. L’ammiraglio aveva esagerato il pericolo nei telegrammi."
+  fonti: [hopkins, seymour, blunt]
+bilancio:
+  vantaggio: "I possessori di titoli egiziani, tra cui il primo ministro Gladstone, che vi aveva investito parte importante del suo patrimonio. Le filande inglesi."
+  danno: "I contadini egiziani, gli uomini di Urabi esiliati, i sudanesi."
+  prevale: "La Gran Bretagna."
+  fonti: [hopkins, owen, cole]
+prospettive:
+  - parte: "Urabi e i nazionalisti"
+    ruolo: sconfitto
+    sintesi: "Dio ci ha creati liberi, non ci ha creati eredità o proprietà."
+    racconto: "Così ricordò di aver risposto al khedivé, che chiamava gli egiziani schiavi della propria beneficenza. Lo sostennero ulema, copti, ebrei, notabili. Promise di onorare il debito."
+    voce: diretta
+    motivi:
+      obiettivi: "Parlamento, parità con gli ufficiali turchi."
+      timori: "L’intervento straniero."
+      convinzioni: "L’Egitto agli egiziani."
+    fonti: [urabi, cole]
+  - parte: "Governo britannico"
+    ruolo: responsabile
+    sintesi: "Restiamo solo il tempo necessario."
+    racconto: "Gladstone era arrivato al potere criticando l’imperialismo. Si convinse di combattere un dittatore militare. Cromer rimise in ordine conti e irrigazione, e spese pochissimo per le scuole."
+    voce: diretta
+    motivi:
+      obiettivi: "Canale, debito, equilibrio con la Francia."
+      timori: "Il caos sulla via dell’India."
+      convinzioni: "Certi popoli non sono pronti."
+    fonti: [cromer, seymour]
+  - parte: "Wilfrid Blunt e i critici"
+    ruolo: osservatore
+    sintesi: "È una guerra per gli usurai."
+    racconto: "Poeta e proprietario terriero, amico di Urabi, pagò gli avvocati che gli salvarono la vita. Il ministro John Bright si dimise dal governo dopo il bombardamento."
+    voce: diretta
+    interessi: "Un Egitto indipendente e amico."
+    fonti: [blunt]
+  - parte: "Contadini"
+    ruolo: vittima
+    sintesi: "Zappiamo per il pascià, per il creditore e per l’inglese."
+    racconto: "L’abolizione della frusta e l’acqua regolare portarono qualche sollievo. La terra passò ai grandi proprietari e alle banche. A Dinshawai la sentenza fu eseguita davanti alle famiglie."
+    voce: altrui
+    motivi:
+      obiettivi: "Terra senza debiti."
+      timori: "Le tasse, la leva per il Sudan."
+      convinzioni: "L’ingiustizia dura poco, se Dio vuole."
+    fonti: [dinshawai, owen]
+intreccio: "Il prestito servì a modernizzare, l’interesse a comandare. Un parlamento avrebbe potuto discutere il pagamento. Per i creditori quella era l’anarchia. La paura per gli europei crebbe dopo l’arrivo delle navi mandate a proteggerli."
+vociMancanti: "I morti dello scavo del canale. Gli egiziani uccisi l’11 giugno, che i giornali di Londra non contarono. Le donne che lavoravano nei campi di cotone."
+valutazione:
+  consenso:
+    - {testo: "L’occupazione, detta temporanea, trasformò l’Egitto in un possesso di fatto.", fonti: [cole, owen]}
+  contesi:
+    - {testo: "Se fu decisa per il canale o per i creditori. Robinson e Gallagher insistevano sulla strategia, Hopkins sulla finanza di Londra.", fonti: [robinson, hopkins]}
+    - {testo: "Chi iniziò la strage di Alessandria.", fonti: [blunt, cole]}
+  miti:
+    - {mito: "Gli inglesi portarono l’Egitto dal medioevo alla modernità.", realta: "Ferrovie, scuole superiori e stampa erano nate prima, sotto Muhammad Ali e Ismail. Furono anche la causa del debito.", fonti: [owen, cole]}
+certezza: {livello: alto, motivazione: "Documenti diplomatici, conti e memorie di entrambe le parti."}
+conseguenze:
+  breve:
+    - {testo: "La Francia, esclusa, cerca compensi altrove in Africa.", fonti: [robinson]}
+  lungo:
+    - {testo: "In Sudan il Mahdi caccia gli egiziani e gli inglesi, che nel 1898 lo riconquistano uccidendo 10.000 uomini in una mattina.", fonti: [cromer, robinson]}
+    - {testo: "Nel 1956 l’Egitto nazionalizza il canale.", fonti: [owen]}
+lettura:
+  testo:
+    - "Urabi chiese ciò che i parlamentari inglesi avevano ottenuto due secoli prima: decidere come spendere i soldi dello Stato. Glielo negò un governo liberale, che si diceva dispiaciuto."
+    - "Cromer era onesto, competente e convinto di fare del bene. Il paese che governò aveva i conti in ordine e nove abitanti su dieci che non sapevano leggere. Lo annotò lui stesso, come un dato."
+  fonti: [urabi, cromer, blunt, hopkins]
+collegati:
+  - {id: napoleone, nota: "La prima occupazione europea del paese."}
+  - {id: guerra-oppio, nota: "Il commercio imposto con le navi."}
+  - {id: algeria-1830, nota: "La conquista francese vicina."}
+  - {id: berlino-1884, nota: "La gara che seguì."}
+fonti:
+  - {id: urabi, tipo: primaria, citazione: "Ahmad Urabi, memorie, 1910, e documenti del processo, 1882", nota: "Voce egiziana."}
+  - {id: blunt, tipo: primaria, citazione: "W. S. Blunt, Secret History of the English Occupation of Egypt, 1907", nota: "Inglese favorevole a Urabi."}
+  - {id: seymour, tipo: primaria, citazione: "Parlamento britannico, corrispondenza sugli affari d’Egitto, 1882"}
+  - {id: cromer, tipo: primaria, citazione: "Lord Cromer, Modern Egypt, 1908", nota: "Voce dell’amministratore."}
+  - {id: dinshawai, tipo: primaria, citazione: "Atti del tribunale speciale di Dinshawai, giugno 1906, in documenti parlamentari britannici"}
+  - {id: hopkins, tipo: secondaria, citazione: "A. G. Hopkins, «The Victorians and Africa», Journal of African History 27, 1986"}
+  - {id: robinson, tipo: secondaria, citazione: "R. Robinson, J. Gallagher, Africa and the Victorians, 1961"}
+  - {id: cole, tipo: secondaria, citazione: "J. R. I. Cole, Colonialism and Revolution in the Middle East, 1993"}
+  - {id: owen, tipo: secondaria, citazione: "R. Owen, The Middle East in the World Economy, 1800-1914, 1981"}

@@ -1,0 +1,108 @@
+id: conquista-deserto
+titolo: "La «conquista del deserto» in Argentina"
+inizio: 1878
+fine: 1885
+dataTesto: "1878-1885"
+periodoLocale: "pampa e Patagonia"
+luoghi:
+  - {nome: "Río Negro (Choele Choel)", lat: -39.29, lon: -65.65}
+  - {nome: "Isola Martín García", lat: -34.18, lon: -58.25}
+  - {nome: "Buenos Aires", lat: -34.6, lon: -58.38}
+aree: [sud-america]
+temi: [colonialismo, guerre, diritti]
+inBreve: "Lo chiamano deserto, e ci vivono mapuche, ranqueles, tehuelche con villaggi, mandrie e commerci. L’esercito argentino li sconfigge con telegrafo e fucili nuovi. Le terre finiscono in mano a poche centinaia di famiglie. Le madri e i figli sono distribuiti come domestici nelle case di Buenos Aires."
+antefatti:
+  - {quando: "XVI-XIX secolo", testo: "Spagnoli e argentini combattono, commerciano e firmano decine di trattati con i popoli del sud. Le incursioni indigene portano via bestiame e prigioniere cristiane.", fonti: [mansilla, delrio]}
+  - {quando: "1833-1877", testo: "Prima campagna di Rosas. Il capo Calfucurá unisce una grande confederazione. Lo Stato scava una trincea di centinaia di chilometri.", fonti: [delrio, briones]}
+fatti:
+  - {testo: "Nel 1878 una legge finanziò la conquista vendendo in anticipo le terre a quattrocento pesos il lotto.", fonti: [legge947]}
+  - {testo: "Nel 1879 Julio Argentino Roca arrivò al Río Negro con 6.000 uomini. Dichiarò 1.313 guerrieri uccisi e oltre 12.000 prigionieri, per lo più donne e bambini.", fonti: [roca]}
+  - {testo: "Migliaia furono portati a Buenos Aires, nello zucchero di Tucumán, nella marina, o chiusi sull’isola Martín García, dove il vaiolo ne uccise centinaia.", fonti: [martingarcia, nagy]}
+  - {testo: "L’ultimo grande capo, Sayhueque, si arrese il 1° gennaio 1885.", fonti: [delrio]}
+potere:
+  rapporto: "Un esercito moderno arricchito dalla lana contro gruppi già colpiti dal vaiolo e dalle campagne precedenti."
+  giustificazione: "Estendere la civiltà, liberare le prigioniere, arrivare prima del Cile."
+  riscontro: "Le terre erano state vendute prima della campagna. La costituzione del 1853 impegnava a trattati pacifici."
+  fonti: [legge947, roca, delrio]
+bilancio:
+  vantaggio: "I sottoscrittori del prestito: 1.843 persone ottennero oltre 40 milioni di ettari. Roca, che diventò presidente."
+  danno: "Mapuche, ranqueles, tehuelche."
+  prevale: "Lo Stato argentino e i latifondisti."
+  fonti: [legge947, bayer]
+prospettive:
+  - parte: "Roca e il governo"
+    ruolo: responsabile
+    sintesi: "Il miglior sistema con gli indiani è estinguerli, sottometterli o spingerli oltre il Río Negro."
+    racconto: "Lo scrisse nel 1875. Al parlamento presentò la campagna come la fine di un’umiliazione di tre secoli."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra per lana e grano, confini con il Cile."
+      timori: "Le incursioni e il ridicolo."
+      convinzioni: "Una nazione moderna è europea."
+    fonti: [roca]
+  - parte: "Popoli della pampa e della Patagonia"
+    ruolo: vittima
+    sintesi: "Mi hanno preso la terra, il bestiame, i figli. A chi devo chiedere?"
+    racconto: "Il capo Namuncurá e altri scrissero decine di lettere ai governi ricordando i trattati. Nei racconti mapuche raccolti dai nipoti ci sono marce a piedi con chi non riusciva a camminare mutilato o ucciso."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare con i trattati."
+      timori: "La separazione dalle famiglie."
+      convinzioni: "La terra ci ha, noi non la possediamo."
+    fonti: [namuncura, briones]
+  - parte: "Coloni di frontiera e prigionieri cristiani"
+    ruolo: vittima
+    sintesi: "Aspettavo ogni notte il rumore dei cavalli."
+    racconto: "Migliaia di persone furono rapite nelle incursioni. Alcune donne tornarono, altre preferirono restare con i figli nati lì."
+    voce: altrui
+    motivi:
+      obiettivi: "Vivere senza paura."
+      timori: "Il fuoco e il rapimento."
+      convinzioni: "Lo Stato deve difenderci."
+    fonti: [mansilla]
+  - parte: "Voci contrarie"
+    ruolo: osservatore
+    sintesi: "Si strappa il figlio alla madre in sua presenza."
+    racconto: "Il giornale La Nación, di opposizione, descrisse la distribuzione di persone alla Società di beneficenza e parlò di crimine contro l’umanità. Il colonnello Mansilla anni prima aveva vissuto tra i ranqueles e aveva chiesto chi fosse più barbaro."
+    voce: diretta
+    interessi: "Denunciare. Quasi nessuno chiedeva però di restituire le terre."
+    fonti: [lanacion, mansilla]
+intreccio: "La lana e la carne valevano sempre di più in Europa. Le incursioni erano un problema vero, e offrivano una ragione presentabile. Chi aveva già pagato il lotto non poteva più accettare un trattato."
+vociMancanti: "I bambini a cui fu cambiato nome. I resti di capi come Inacayal, esposti nel museo di La Plata. I soldati poveri, gauchos arruolati a forza, che non ebbero terra."
+valutazione:
+  consenso:
+    - {testo: "Fu una campagna militare con deportazione e divisione delle famiglie, che spezzò le società indigene.", fonti: [delrio, nagy]}
+  contesi:
+    - {testo: "Quanti morirono e quanti furono deportati. Le stime degli sfollati arrivano a 20.000 e oltre.", fonti: [delrio, bayer]}
+    - {testo: "Se si debba parlare di genocidio. Delrio, Bayer e altri lo sostengono. Altri storici parlano di guerra e assimilazione forzata.", fonti: [delrio, bayer, luna]}
+  miti:
+    - {mito: "I mapuche erano invasori cileni.", realta: "I popoli delle due parti delle Ande si muovevano e si mescolavano da secoli prima che esistesse un confine.", fonti: [briones, delrio]}
+certezza: {livello: alto, motivazione: "Bilanci, rapporti e stampa confermano i fatti. Il totale delle vittime è stimato."}
+conseguenze:
+  breve:
+    - {testo: "In dieci anni l’Argentina diventa uno dei grandi esportatori di grano e carne.", fonti: [bayer]}
+  lungo:
+    - {testo: "I mapuche rivendicano ancora territori posseduti da grandi società straniere.", fonti: [briones]}
+    - {testo: "Dal 1994 la costituzione riconosce la preesistenza dei popoli indigeni.", fonti: [costituzione]}
+lettura:
+  testo:
+    - "Un deserto dove si facevano prigionieri a migliaia non era un deserto. La parola serviva a chi aveva comprato sulla carta e voleva trovare vuoto."
+    - "Le famiglie dei rapiti dalle incursioni avevano diritto a protezione. Per proteggerle non occorreva distribuire bambini in un salotto. Lo scrisse un giornale della capitale, quella settimana stessa."
+  fonti: [roca, namuncura, lanacion, delrio]
+collegati:
+  - {id: triplice-alleanza, nota: "L’esercito cresciuto in quella guerra."}
+  - {id: little-bighorn, nota: "Lo stesso schema nelle pianure del nord."}
+  - {id: california, nota: "Un’altra campagna finanziata dallo Stato."}
+fonti:
+  - {id: roca, tipo: primaria, citazione: "Julio A. Roca, lettera al ministro Alsina, 1875, e messaggio al Congresso, 1878-1879", nota: "Ammissione del responsabile."}
+  - {id: legge947, tipo: primaria, citazione: "Argentina, Legge 947 sulla frontiera, 5 ottobre 1878, e registri delle terre"}
+  - {id: namuncura, tipo: primaria, citazione: "Lettere di Manuel Namuncurá e altri capi, in J. Pávez (a cura di), Cartas mapuche, 2008", nota: "Voce indigena."}
+  - {id: mansilla, tipo: primaria, citazione: "Lucio V. Mansilla, Una excursión a los indios ranqueles, 1870"}
+  - {id: lanacion, tipo: primaria, citazione: "La Nación, cronache del 1878 e 1885 sui prigionieri"}
+  - {id: martingarcia, tipo: primaria, citazione: "Registri dei medici e del cappellano dell’isola Martín García, 1879-1886"}
+  - {id: costituzione, tipo: primaria, citazione: "Costituzione argentina, articolo 75, comma 17, 1994"}
+  - {id: delrio, tipo: secondaria, citazione: "W. Delrio, Memorias de expropiación, 2005"}
+  - {id: nagy, tipo: secondaria, citazione: "M. Nagy, A. Papazian, «El campo de concentración de Martín García», Corpus 1, 2011"}
+  - {id: briones, tipo: secondaria, citazione: "C. Briones, W. Delrio, «The “Conquest of the Desert” as a Trope», in Manifest Destinies and Indigenous Peoples, 2009"}
+  - {id: bayer, tipo: secondaria, citazione: "O. Bayer (a cura di), Historia de la crueldad argentina, 2010"}
+  - {id: luna, tipo: secondaria, citazione: "F. Luna, Soy Roca, 1989", nota: "Lettura più favorevole a Roca."}

@@ -165,18 +165,18 @@
     - comune-parigi
     - aceh
     - little-bighorn
-    - {quando: "1878-1885", titolo: "La «conquista del deserto» in Argentina"}
-    - {quando: "circa 1880-1910", titolo: "Lo sterminio dei selk’nam"}
-    - {quando: "1882", titolo: "L’occupazione britannica dell’Egitto"}
-    - {quando: "1884-1885", titolo: "La conferenza di Berlino e la spartizione dell’Africa"}
+    - conquista-deserto
+    - selknam
+    - egitto-1882
+    - berlino-1884
     - congo
     - suffragio
     - adua
-    - {quando: "1899-1902", titolo: "La guerra anglo-boera"}
-    - {quando: "1899-1913", titolo: "La guerra americana nelle Filippine"}
-    - {quando: "1899-1901", titolo: "I Boxer e le potenze straniere"}
+    - guerra-boera
+    - filippine-1899
+    - boxer
     - herero-nama
-    - {quando: "1905-1907", titolo: "La rivolta dei Maji Maji"}
+    - maji-maji
     - {quando: "1910-1920", titolo: "La rivoluzione messicana"}
     - {quando: "1910-1945", titolo: "La Corea sotto il Giappone"}
     - {quando: "1911-1912", titolo: "La fine dell’impero cinese"}

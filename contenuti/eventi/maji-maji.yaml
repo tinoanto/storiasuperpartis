@@ -1,0 +1,104 @@
+id: maji-maji
+titolo: "La rivolta dei Maji Maji"
+inizio: 1905
+fine: 1907
+dataTesto: "1905-1907"
+periodoLocale: "Africa orientale tedesca, oggi Tanzania"
+luoghi:
+  - {nome: "Matumbi (Nandete)", lat: -8.45, lon: 38.9}
+  - {nome: "Mahenge", lat: -8.68, lon: 36.72}
+  - {nome: "Songea", lat: -10.68, lon: 35.65}
+aree: [africa-subsahariana]
+temi: [guerre, colonialismo, economia]
+inBreve: "Un uomo di fede distribuisce un’acqua che trasforma i proiettili in gocce. Venti popoli che non avevano mai combattuto insieme insorgono contro il cotone obbligatorio. Le mitragliatrici li falciano. Poi i tedeschi scelgono la fame come arma, e lo scrivono. Muoiono forse un quarto di milione di persone."
+antefatti:
+  - {quando: "1885-1902", testo: "La Germania conquista la regione con avventurieri e truppe africane. Impone tasse e lavoro.", fonti: [iliffe], evento: berlino-1884}
+  - {quando: "1902-1905", testo: "Il governatore Götzen obbliga i villaggi a coltivare cotone per l’esportazione. Il compenso è quasi nulla, le frustate molte.", fonti: [interviste, iliffe]}
+fatti:
+  - {testo: "Nel luglio 1905 gli abitanti delle colline Matumbi strapparono le piante di cotone. Kinjikitile Ngwale, che distribuiva l’acqua sacra, fu impiccato il 4 agosto.", fonti: [interviste]}
+  - {testo: "Migliaia di guerrieri assalirono i forti. A Mahenge, il 30 agosto, due mitragliatrici ne uccisero centinaia.", fonti: [gotzen, iliffe]}
+  - {testo: "Ricevuti rinforzi, le colonne tedesche bruciarono campi, granai e pozzi.", fonti: [wangenheim, gotzen]}
+  - {testo: "Morirono 15 europei e alcune centinaia di soldati africani. I morti tra la popolazione vanno da 75.000, cifra tedesca, a 250-300.000 secondo lo storico tanzaniano Gwassa.", fonti: [gwassa, iliffe]}
+potere:
+  rapporto: "Una potenza industriale contro contadini con lance e vecchi moschetti."
+  giustificazione: "Fermare una rivolta di superstiziosi."
+  riscontro: "L’amministrazione sapeva che il cotone forzato era la causa. Una commissione tedesca lo riconobbe."
+  fonti: [gotzen, iliffe]
+bilancio:
+  vantaggio: "Per poco i piantatori. I popoli rimasti fedeli, che ebbero terre e cariche."
+  danno: "I popoli del sud: ngoni, matumbi, pangwa, vidunda e altri."
+  prevale: "La Germania, fino al 1916-1918."
+  fonti: [gwassa, iliffe]
+prospettive:
+  - parte: "Gli insorti"
+    ruolo: sconfitto
+    sintesi: "Era una frusta che ci chiamò alla guerra."
+    racconto: "Nel 1967-1968 studenti di Dar es Salaam raccolsero le voci degli ultimi testimoni. Raccontano donne picchiate nei campi di cotone, e il messaggio passato in segreto: siamo tutti figli di Dio, l’acqua ci renderà uno."
+    voce: diretta
+    motivi:
+      obiettivi: "Coltivare per sé, cacciare gli europei."
+      timori: "La frusta, la fame."
+      convinzioni: "Gli antenati e Hongo stanno con noi."
+    fonti: [interviste, gwassa]
+  - parte: "Governatore e ufficiali tedeschi"
+    ruolo: responsabile
+    sintesi: "Solo la fame e la miseria possono portare alla sottomissione definitiva."
+    racconto: "Lo scrisse il capitano Wangenheim nell’ottobre 1905. Le azioni militari, aggiunse, sono gocce nel mare. Götzen approvò il metodo e lo spiegò in un libro."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine con poche truppe, cotone."
+      timori: "Una rivolta in tutta la colonia."
+      convinzioni: "L’africano capisce solo la forza."
+    fonti: [wangenheim, gotzen]
+  - parte: "Soldati africani e popoli alleati dei tedeschi"
+    ruolo: terzo
+    sintesi: "Combattevo per la paga, in un paese che non era il mio."
+    racconto: "Gli askari venivano dal Sudan, dal Mozambico, dalle stesse regioni. Gli hehe, sconfitti dai tedeschi pochi anni prima, stavolta scelsero di stare con loro."
+    voce: altrui
+    motivi:
+      obiettivi: "Paga, bestiame, sicurezza."
+      timori: "Finire come i ribelli."
+      convinzioni: "Il più forte protegge."
+    fonti: [iliffe]
+  - parte: "Missionari e critici tedeschi"
+    ruolo: osservatore
+    sintesi: "Non c’è più un villaggio tra qui e il lago."
+    racconto: "Missionari benedettini raccontarono la carestia e i leoni che tornavano nei campi vuoti. Anche loro erano stati attaccati e alcuni uccisi. Al Reichstag socialisti e cattolici chiesero conto delle colonie."
+    voce: diretta
+    interessi: "Aiutare i superstiti, riformare le colonie."
+    fonti: [missionari, iliffe]
+intreccio: "Una pianta imposta a tutti diede a popoli diversi la stessa umiliazione. L’acqua diede loro lo stesso coraggio. Quando si vide che non fermava i proiettili era tardi. I tedeschi, pochi e spaventati, scelsero l’arma che non costava soldati."
+vociMancanti: "Le donne, che lavoravano il cotone e poi videro morire i figli di fame. I bambini nati dopo: in alcune zone la fertilità restò bassa per anni. I capi ngoni impiccati a Songea, i cui resti sono forse ancora in musei tedeschi."
+valutazione:
+  consenso:
+    - {testo: "La grande maggioranza morì per la fame prodotta dalla distruzione dei campi.", fonti: [gwassa, iliffe]}
+  contesi:
+    - {testo: "Quanti morirono.", fonti: [gwassa, iliffe]}
+    - {testo: "Quanto la rivolta fosse unita e quanto una somma di guerre locali. Studi recenti insistono sulla varietà.", fonti: [giblin, gwassa]}
+  miti:
+    - {mito: "Fu solo fanatismo religioso.", realta: "L’acqua unì, il cotone e la frusta spinsero.", fonti: [interviste, iliffe]}
+certezza: {livello: medio, motivazione: "Voci africane raccolte sessant’anni dopo e documenti tedeschi espliciti. Il numero dei morti è stimato."}
+conseguenze:
+  breve:
+    - {testo: "Berlino manda un nuovo governatore, che limita il cotone forzato.", fonti: [iliffe]}
+  lungo:
+    - {testo: "Il sud della Tanzania resta tra le zone più povere. Foreste e animali coprono i villaggi, poi diventati riserva.", fonti: [giblin, iliffe]}
+    - {testo: "Julius Nyerere indica nei Maji Maji le radici della nazione. Nel 2023 il presidente tedesco chiede perdono a Songea.", fonti: [steinmeier]}
+lettura:
+  testo:
+    - "Il capitano Wangenheim ragionò come un ingegnere. Non odiava nessuno in particolare. Propose la fame perché funzionava, e fu ascoltato perché costava poco."
+    - "L’acqua di Kinjikitile non fermava i proiettili. Aveva però convinto venti popoli di essere uno solo, in un paese che ancora non esisteva. È l’unica parte della profezia che si è avverata."
+  fonti: [interviste, wangenheim, gwassa, iliffe]
+collegati:
+  - {id: herero-nama, nota: "Il genocidio tedesco nella colonia occidentale, negli stessi mesi."}
+  - {id: berlino-1884, nota: "Le regole della spartizione."}
+  - {id: boxer, nota: "Un’altra rivolta che contava su un rito contro i proiettili."}
+fonti:
+  - {id: interviste, tipo: primaria, citazione: "Maji Maji Research Project, testimonianze raccolte dall’università di Dar es Salaam, 1968", nota: "Voci africane."}
+  - {id: wangenheim, tipo: primaria, citazione: "Capitano von Wangenheim, rapporto, 22 ottobre 1905", nota: "Ammissione del responsabile."}
+  - {id: gotzen, tipo: primaria, citazione: "G. A. von Götzen, Deutsch-Ostafrika im Aufstand 1905/06, 1909", nota: "Il governatore si difende."}
+  - {id: missionari, tipo: primaria, citazione: "Cronache delle missioni benedettine di Peramiho, 1905-1908"}
+  - {id: steinmeier, tipo: primaria, citazione: "Frank-Walter Steinmeier, discorso al museo Maji Maji di Songea, 1 novembre 2023"}
+  - {id: gwassa, tipo: secondaria, citazione: "G. C. K. Gwassa, The Outbreak and Development of the Maji Maji War, tesi 1973, edita 2005", nota: "Storico tanzaniano."}
+  - {id: iliffe, tipo: secondaria, citazione: "J. Iliffe, A Modern History of Tanganyika, 1979"}
+  - {id: giblin, tipo: secondaria, citazione: "J. Giblin, J. Monson (a cura di), Maji Maji: Lifting the Fog of War, 2010"}
