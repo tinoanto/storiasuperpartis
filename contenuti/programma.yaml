@@ -128,12 +128,12 @@
     - sette-anni
     - bengala-1770
     - rivoluzione-industriale
-    - {quando: "1768-1779", titolo: "Cook e i popoli del Pacifico"}
-    - {quando: "1772-1795", titolo: "Le spartizioni della Polonia"}
-    - {quando: "1775-1783", titolo: "L’indipendenza degli Stati Uniti"}
-    - {quando: "1780-1782", titolo: "Le rivolte andine di Túpac Amaru e Túpac Katari"}
-    - {quando: "1788", titolo: "La colonizzazione dell’Australia"}
-    - {quando: "1789-1799", titolo: "La Rivoluzione francese"}
+    - cook-pacifico
+    - spartizioni-polonia
+    - indipendenza-usa
+    - tupac-amaru
+    - australia-1788
+    - rivoluzione-francese
     - haiti
     - vaiolo
 - epoca: 1800 – 1945

@@ -1,0 +1,110 @@
+id: australia-1788
+titolo: "La colonizzazione dell’Australia"
+inizio: 1788
+fine: 1930
+dataTesto: "1788-1930"
+periodoLocale: "colonie britanniche"
+luoghi:
+  - {nome: "Sydney", lat: -33.87, lon: 151.21}
+  - {nome: "Myall Creek", lat: -29.78, lon: 150.71}
+  - {nome: "Coniston", lat: -22.04, lon: 132.49}
+aree: [oceania]
+temi: [colonialismo, epidemie, diritti]
+inBreve: "Undici navi scaricano nel porto di Sydney centinaia di condannati, puniti spesso per un furto. La colonia si allarga in fretta sulle terre intorno. Gli abitanti, lì da oltre cinquantamila anni, non esistono per la legge. Le malattie, le stragi e i bambini portati via dureranno fino al Novecento."
+antefatti:
+  - {quando: "circa 65.000-50.000 anni fa", testo: "Gli antenati degli aborigeni arrivano in Australia. Nel 1788 parlano più di 250 lingue.", fonti: [griffiths], evento: sahul}
+  - {quando: "1770-1783", testo: "Cook dichiara britannica la costa. Persa l’America, Londra cerca un altro luogo dove mandare i condannati.", fonti: [phillip], evento: cook-pacifico}
+fatti:
+  - {testo: "Nel gennaio 1788 arrivarono circa 1.000 persone, di cui oltre 700 condannati.", fonti: [phillip, tench]}
+  - {testo: "Nell’aprile 1789 un’epidemia, probabilmente vaiolo, uccise forse metà degli aborigeni intorno a Sydney.", fonti: [tench, collins]}
+  - {testo: "Un progetto dell’università di Newcastle ha documentato oltre 400 massacri fino al 1930, con almeno 10.000 aborigeni uccisi. Le vittime tra i coloni di stragi analoghe sono poche centinaia.", fonti: [ryan]}
+  - {testo: "Nel 1838 a Myall Creek furono uccise almeno 28 persone disarmate. Per la prima volta sette coloni furono impiccati.", fonti: [myall]}
+  - {testo: "Fino agli anni 1970 le autorità tolsero bambini aborigeni alle famiglie.", fonti: [bringing]}
+potere:
+  rapporto: "Uno Stato con fucili, cavalli e polizia contro centinaia di piccoli popoli senza esercito."
+  giustificazione: "La terra non era di nessuno."
+  riscontro: "Il governatore aveva ordine di vivere in amicizia con i nativi, dunque Londra sapeva che c’erano. La Corte suprema ha riconosciuto l’errore nel 1992."
+  fonti: [phillip, mabo]
+bilancio:
+  vantaggio: "Allevatori, governo coloniale, mercanti di lana. Molti condannati e poveri europei, che ebbero una vita migliore."
+  danno: "I popoli aborigeni e delle isole dello Stretto di Torres."
+  prevale: "La Gran Bretagna e poi l’Australia."
+  fonti: [ryan, mabo, griffiths]
+prospettive:
+  - parte: "Governatori e coloni"
+    ruolo: responsabile
+    sintesi: "Vivere in amicizia e gentilezza con loro."
+    racconto: "Era l’ordine dato a Phillip, che provò a seguirlo e fece anche rapire Bennelong per farne un interprete. Molti allevatori scrivevano di disperdere i nativi. Significava sparare."
+    voce: diretta
+    motivi:
+      obiettivi: "Una prigione lontana, poi lana e terra."
+      timori: "Fame, vendette, bestiame ucciso."
+      convinzioni: "Chi non coltiva non possiede."
+    fonti: [phillip, tench]
+  - parte: "Popoli aborigeni"
+    ruolo: vittima
+    sintesi: "Questa terra è mia. L’uomo bianco ci spinge via."
+    racconto: "Così il wiradjuri Windradyne e altri resistenti secondo i racconti. Pemulwuy guidò attacchi per dodici anni. Fu ucciso nel 1802 e la sua testa spedita a Londra. Non è mai stata ritrovata."
+    voce: diretta
+    motivi:
+      obiettivi: "Cacciare chi restava senza permesso."
+      timori: "Fame, donne rapite, veleno nella farina."
+      convinzioni: "Il paese è un antenato."
+    fonti: [collins, petizione1938, mabo]
+  - parte: "Condannati"
+    ruolo: terzo
+    sintesi: "Sette anni per un formaggio, e poi mai più a casa."
+    racconto: "Mary Bryant fuggì in barca con i figli e li perse. Molti, liberati, ebbero terra. Alcuni assassini di Myall Creek erano ex condannati, frustati loro stessi."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, ricominciare."
+      timori: "La frusta, l’isola di Norfolk."
+      convinzioni: "Nessuno è più in basso di noi, tranne loro."
+    fonti: [tench, myall]
+  - parte: "Governi e comunità di oggi"
+    ruolo: osservatore
+    sintesi: "Chiediamo scusa. Non è bastato."
+    racconto: "Nel 2008 il primo ministro Rudd si scusò per i bambini sottratti. Nel 2023 gli elettori respinsero la proposta di una voce aborigena consultiva nella costituzione. Il 26 gennaio è festa nazionale per molti e giorno dell’invasione per altri."
+    voce: diretta
+    interessi: "Unità del paese per gli uni, trattati e riconoscimento per gli altri."
+    fonti: [rudd, bringing]
+intreccio: "L’Inghilterra industriale produceva poveri e poi li puniva. Li mandò dove, da punire, trovarono altri più deboli di loro. Le pecore aprirono la strada, perché ogni sorgente recintata era una sorgente tolta."
+vociMancanti: "I nomi dei popoli scomparsi prima di essere scritti. Le vittime dell’epidemia del 1789. Le donne aborigene tenute nelle fattorie, di cui parlano figli e canzoni."
+valutazione:
+  consenso:
+    - {testo: "La colonizzazione avvenne senza trattati e con violenze diffuse.", fonti: [ryan, mabo]}
+  contesi:
+    - {testo: "Quanti aborigeni vivevano nel 1788. Le stime vanno da 300.000 a un milione o più.", fonti: [griffiths]}
+    - {testo: "Quanti ne furono uccisi. I massacri accertati sono solo una parte. Alcuni storici, come Windschuttle, contestano le fonti e negano la dimensione.", fonti: [ryan, windschuttle]}
+    - {testo: "Se l’epidemia del 1789 venne dalle navi, da pescatori indonesiani o da fiale portate dai medici.", fonti: [collins, tench]}
+  miti:
+    - {mito: "L’Australia fu colonizzata in pace.", realta: "I documenti della polizia e dei coloni raccontano una guerra.", fonti: [ryan]}
+    - {mito: "Gli aborigeni non resistettero.", realta: "Combatterono per oltre un secolo, da Sydney al Kimberley.", fonti: [ryan, collins]}
+certezza: {livello: medio, motivazione: "Occupazione e stragi sono documentate. Totali e origine dell’epidemia restano incerti."}
+conseguenze:
+  breve:
+    - {testo: "La popolazione aborigena scende verso il 1930 a circa 70-80.000 persone.", fonti: [griffiths]}
+  lungo:
+    - {testo: "Nel 1967 un referendum conta gli aborigeni nella popolazione. Nel 1992 cade la dottrina della terra di nessuno.", fonti: [mabo]}
+lettura:
+  testo:
+    - "Chi arrivò in catene non aveva scelto. Chi stava sulla riva nemmeno. L’impero mise l’uno contro l’altro due gruppi di persone che considerava entrambi di scarto."
+    - "Una fotografia della costa nel 1788 mostrerebbe fuochi ovunque. Tutti i diari li descrivono. Eppure la legge disse per duecento anni che non c’era nessuno."
+  fonti: [phillip, tench, mabo, ryan]
+collegati:
+  - {id: cook-pacifico, nota: "La dichiarazione di possesso del 1770."}
+  - {id: tasmania, nota: "Lo stesso processo nell’isola a sud."}
+  - {id: sahul, nota: "I primi abitanti, decine di migliaia di anni prima."}
+  - {id: vaiolo, nota: "La malattia dell’epidemia del 1789."}
+fonti:
+  - {id: phillip, tipo: primaria, citazione: "Istruzioni reali al governatore Arthur Phillip, 25 aprile 1787, e lettere, 1788-1792"}
+  - {id: tench, tipo: primaria, citazione: "Watkin Tench, A Complete Account of the Settlement at Port Jackson, 1793", nota: "Ufficiale, osservatore attento."}
+  - {id: collins, tipo: primaria, citazione: "David Collins, An Account of the English Colony in New South Wales, 1798-1802"}
+  - {id: myall, tipo: primaria, citazione: "Atti dei processi per Myall Creek, novembre 1838"}
+  - {id: petizione1938, tipo: primaria, citazione: "Aborigines Progressive Association, Aborigines Claim Citizen Rights!, 26 gennaio 1938", nota: "Voce aborigena."}
+  - {id: mabo, tipo: primaria, citazione: "Corte suprema d’Australia, Mabo contro Queensland (n. 2), 3 giugno 1992"}
+  - {id: bringing, tipo: primaria, citazione: "Commissione australiana per i diritti umani, Bringing Them Home, 1997", nota: "Organo pubblico indipendente, 535 testimonianze."}
+  - {id: rudd, tipo: primaria, citazione: "Kevin Rudd, scuse al parlamento, 13 febbraio 2008"}
+  - {id: ryan, tipo: secondaria, citazione: "L. Ryan et al., Colonial Frontier Massacres in Australia 1788-1930, Università di Newcastle, 2017-2022"}
+  - {id: griffiths, tipo: secondaria, citazione: "B. Griffiths, Deep Time Dreaming, 2018"}
+  - {id: windschuttle, tipo: secondaria, citazione: "K. Windschuttle, The Fabrication of Aboriginal History, 2002", nota: "Posizione minoritaria, molto contestata."}

@@ -1,0 +1,117 @@
+id: cook-pacifico
+titolo: "Cook e i popoli del Pacifico"
+inizio: 1768
+fine: 1779
+dataTesto: "1768-1779"
+periodoLocale: "esplorazioni europee; Polinesia e Australia"
+luoghi:
+  - {nome: "Tahiti", lat: -17.65, lon: -149.45}
+  - {nome: "Turanganui-a-Kiwa (Gisborne)", lat: -38.67, lon: 178.02}
+  - {nome: "Botany Bay", lat: -34, lon: 151.22}
+  - {nome: "Kealakekua (Hawaii)", lat: 19.48, lon: -155.93}
+aree: [oceania]
+temi: [scienza, colonialismo, epidemie]
+inBreve: "Tre viaggi disegnano la carta del Pacifico e riportano piante, stelle, vocabolari. Le isole che Cook «scopre» sono abitate da secoli da navigatori forse migliori di lui. Un sacerdote tahitiano gli fa da guida e disegna una mappa che gli europei non capiscono. Le navi portano anche fucili, malattie e bandiere."
+antefatti:
+  - {quando: "circa 1000 a.C.-1300", testo: "I polinesiani popolano le isole del Pacifico navigando senza strumenti.", fonti: [salmond], evento: polinesia}
+  - {quando: "1767", testo: "Gli inglesi del Dolphin arrivano a Tahiti e uccidono molte persone a cannonate per ottenere acqua e viveri.", fonti: [salmond]}
+fatti:
+  - {testo: "Il primo viaggio partì per osservare il passaggio di Venere a Tahiti. Ordini segreti chiedevano poi di cercare il continente australe e prenderne possesso con il consenso degli abitanti.", fonti: [istruzioni]}
+  - {testo: "Nell’ottobre 1769, al primo sbarco in Aotearoa, gli uomini di Cook uccisero in due giorni almeno nove maori.", fonti: [cook, banks]}
+  - {testo: "Nel 1770 Cook dichiarò britannica la costa orientale dell’Australia. Non chiese il consenso di nessuno.", fonti: [cook, istruzioni]}
+  - {testo: "Il sacerdote e navigatore Tupaia fece da interprete e disegnò una carta con oltre settanta isole. Morì a Batavia nel 1770.", fonti: [tupaia, salmond]}
+  - {testo: "Nel febbraio 1779, alle Hawaii, Cook tentò di prendere in ostaggio il capo Kalani’opu’u per riavere una barca. Fu ucciso con quattro marinai e molti hawaiani.", fonti: [king, samwell]}
+potere:
+  rapporto: "Poche decine di uomini, ma con cannoni e la possibilità di tornare in più."
+  giustificazione: "Scienza e commercio per il bene di tutti."
+  riscontro: "Le osservazioni scientifiche erano vere. Gli ordini sulle terre pure."
+  fonti: [istruzioni, cook]
+bilancio:
+  vantaggio: "La marina britannica, la scienza europea, in seguito balenieri, missionari e coloni."
+  danno: "Hawaiani, tahitiani, maori, aborigeni, soprattutto per le malattie e le colonie successive."
+  prevale: "La Gran Bretagna, anche se Cook ne morì."
+  fonti: [salmond, kamakau]
+prospettive:
+  - parte: "James Cook e gli scienziati"
+    ruolo: protagonista
+    sintesi: "Portiamo loro malattie e bisogni che non conoscevano."
+    racconto: "Lo scrisse nel 1773 sui maori, e aggiunse di dirgli qualcuno che cosa avessero guadagnato gli indigeni d’America. Cercò di evitare violenze. Nel terzo viaggio, malato, fece bruciare case e tagliare orecchie per furti."
+    voce: diretta
+    motivi:
+      obiettivi: "Mappe, fama, obbedienza agli ordini."
+      timori: "Perdere navi e uomini."
+      convinzioni: "La conoscenza è un bene."
+    fonti: [cook]
+  - parte: "Tupaia e i tahitiani"
+    ruolo: terzo
+    sintesi: "Conosco le isole, e nessuno mi chiede come."
+    racconto: "Nobile di Raiatea in esilio, trattava per gli inglesi con popoli lontani migliaia di chilometri che capivano la sua lingua. I maori ricordarono il suo nome più di quello di Cook."
+    voce: diretta
+    motivi:
+      obiettivi: "Alleati contro Bora Bora, vedere il mondo."
+      timori: "Morire lontano, e così fu."
+      convinzioni: "I legami tra le isole sono parentela."
+    lente: "Restano la mappa, alcuni disegni e parole annotate da altri."
+    fonti: [tupaia, banks]
+  - parte: "Maori e aborigeni australiani"
+    ruolo: vittima
+    sintesi: "Vennero, spararono, e chiamarono baia della Povertà la nostra terra."
+    racconto: "Te Maro fu il primo ucciso, mentre forse compiva un rito di sfida. A Botany Bay due uomini gwegal si opposero allo sbarco con le lance e furono feriti. Cook scrisse poi che gli aborigeni gli parevano più felici degli europei."
+    voce: altrui
+    motivi:
+      obiettivi: "Difendere la terra, capire chi fossero."
+      timori: "Spiriti, nemici, ladri di cibo."
+      convinzioni: "Chi sbarca deve chiedere."
+    fonti: [cook, banks, gisborne]
+  - parte: "Hawaiani"
+    ruolo: terzo
+    sintesi: "Lo onorammo come si onora un grande capo."
+    racconto: "Lo storico hawaiano Kamakau racconta che fu accolto nei giorni del dio Lono e che portò la sifilide. Le ossa furono trattate con il rispetto riservato ai re e in parte restituite."
+    voce: diretta
+    motivi:
+      obiettivi: "Ferro, prestigio, pace."
+      timori: "Che il re fosse portato via."
+      convinzioni: "Un capo ospitato non prende ostaggi."
+    fonti: [kamakau, king]
+intreccio: "Un viaggio per misurare la distanza dal Sole portava in tasca una bandiera. Cook preferiva parlare, ma aveva pochi giorni, poca acqua e molti fucili. Il ferro spingeva a scambi e furti, e ogni furto a una punizione."
+vociMancanti: "Le donne del Pacifico, descritte dai marinai come offerte e quasi mai ascoltate. I giovani presi a bordo e morti in viaggio. I nomi dei maori uccisi, tramandati dai discendenti e ignorati per due secoli nei libri."
+valutazione:
+  consenso:
+    - {testo: "I viaggi di Cook trasformarono la conoscenza europea del Pacifico e aprirono la strada alla colonizzazione.", fonti: [salmond, thomas]}
+  contesi:
+    - {testo: "Se gli hawaiani lo credessero davvero il dio Lono. Sahlins lo sostenne, Obeyesekere rispose che era un mito europeo.", fonti: [sahlins, obeyesekere]}
+    - {testo: "Quanto le malattie portate dalle navi ridussero le popolazioni.", fonti: [kamakau, salmond]}
+  miti:
+    - {mito: "Cook scoprì l’Australia.", realta: "Era abitata da almeno 50.000 anni, e gli olandesi vi erano sbarcati nel 1606.", fonti: [thomas]}
+    - {mito: "Fu mangiato dagli hawaiani.", realta: "Il corpo fu trattato secondo il rito dei capi.", fonti: [king, kamakau]}
+certezza: {livello: alto, motivazione: "Diari di molti testimoni, a cui si aggiungono tradizioni maori e hawaiane."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1788 la Gran Bretagna manda i primi deportati in Australia.", fonti: [thomas]}
+  lungo:
+    - {testo: "La popolazione delle Hawaii crolla in un secolo, da alcune centinaia di migliaia a circa 40.000 nativi.", fonti: [kamakau, thomas]}
+    - {testo: "Nel 2019 la rappresentante britannica esprime rammarico ai maori per le uccisioni del 1769.", fonti: [gisborne]}
+lettura:
+  testo:
+    - "Cook capì, e scrisse, che cosa avrebbe portato la sua scia. Continuò a tracciarla con precisione. È forse il più onesto e il meno innocente degli esploratori."
+    - "La carta di Tupaia rimase per due secoli un mistero. Gli studiosi la credevano piena di errori. L’errore era leggerla come una carta europea."
+  fonti: [cook, tupaia, kamakau, salmond]
+collegati:
+  - {id: polinesia, nota: "I navigatori che avevano popolato quelle isole."}
+  - {id: sahul, nota: "I primi abitanti dell’Australia."}
+  - {id: tasmania, nota: "Che cosa seguì in un’isola vicina."}
+  - {id: vaiolo, nota: "Le epidemie portate dalle navi."}
+  - {id: australia-1788, nota: "L’arrivo dei coloni diciotto anni dopo."}
+fonti:
+  - {id: cook, tipo: primaria, citazione: "James Cook, diari dei tre viaggi, 1768-1779"}
+  - {id: istruzioni, tipo: primaria, citazione: "Ammiragliato britannico, istruzioni segrete a Cook, 30 luglio 1768"}
+  - {id: banks, tipo: primaria, citazione: "Joseph Banks, diario dell’Endeavour, 1768-1771"}
+  - {id: tupaia, tipo: primaria, citazione: "Tupaia, carta delle isole della Società e oltre, 1769, British Library", nota: "Voce polinesiana, in copia europea."}
+  - {id: king, tipo: primaria, citazione: "James King, relazione sulla morte di Cook, 1779"}
+  - {id: samwell, tipo: primaria, citazione: "David Samwell, A Narrative of the Death of Captain James Cook, 1786"}
+  - {id: kamakau, tipo: primaria, citazione: "Samuel Kamakau, Ruling Chiefs of Hawaii, 1866-1871", nota: "Storico hawaiano cristiano, usa tradizioni orali."}
+  - {id: gisborne, tipo: primaria, citazione: "Dichiarazione di rammarico dell’alta commissaria britannica Laura Clarke, Gisborne, 2 ottobre 2019"}
+  - {id: salmond, tipo: secondaria, citazione: "A. Salmond, The Trial of the Cannibal Dog, 2003"}
+  - {id: thomas, tipo: secondaria, citazione: "N. Thomas, Cook: The Extraordinary Voyages, 2003"}
+  - {id: sahlins, tipo: secondaria, citazione: "M. Sahlins, How “Natives” Think, 1995"}
+  - {id: obeyesekere, tipo: secondaria, citazione: "G. Obeyesekere, The Apotheosis of Captain Cook, 1992"}

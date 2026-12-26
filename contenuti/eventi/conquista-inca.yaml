@@ -102,6 +102,7 @@ collegati:
   - {id: tenochtitlan, nota: "La conquista che fece da modello."}
   - {id: potosi, nota: "L’argento e il lavoro forzato che seguirono."}
   - {id: vaiolo, nota: "La malattia che devastò le Americhe."}
+  - {id: tupac-amaru, nota: "Un altro Túpac Amaru, due secoli dopo."}
 fonti:
   - {id: xerez, tipo: primaria, citazione: "Francisco de Xerez, Verdadera relación de la conquista del Perú, 1534", nota: "Segretario di Pizarro."}
   - {id: pizarro, tipo: primaria, citazione: "Pedro Pizarro, Relación del descubrimiento y conquista, 1571", nota: "Partecipante, cugino del capo."}

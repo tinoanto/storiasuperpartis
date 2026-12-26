@@ -79,6 +79,7 @@ lettura:
 collegati:
   - {id: little-bighorn, nota: "Un altro caso in cui il diritto sulla terra dei popoli originari arriva in tribunale un secolo dopo."}
   - {id: uscita-africa, nota: "La dispersione da cui parte il viaggio verso Sahul."}
+  - {id: australia-1788, nota: "Che cosa accadde ai loro discendenti dopo il 1788."}
 fonti:
   - {id: clarkson, tipo: secondaria, citazione: "C. Clarkson et al., «Human occupation of northern Australia by 65,000 years ago», Nature 547, 2017"}
   - {id: oconnell, tipo: secondaria, citazione: "J. F. O’Connell, J. Allen et al., «When did Homo sapiens first reach Southeast Asia and Sahul?», PNAS 115, 2018"}

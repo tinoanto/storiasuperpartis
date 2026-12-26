@@ -107,6 +107,7 @@ collegati:
   - {id: inca, nota: "L’origine del lavoro a turno."}
   - {id: tratta-atlantica, nota: "Gli africani portati nelle Americhe."}
   - {id: congo, nota: "Un altro territorio svuotato per una materia prima."}
+  - {id: tupac-amaru, nota: "La rivolta contro la mita."}
 fonti:
   - {id: santotomas, tipo: primaria, citazione: "Domingo de Santo Tomás, lettera al Consiglio delle Indie, 1 luglio 1550"}
   - {id: toledo, tipo: primaria, citazione: "Ordinanze del viceré Francisco de Toledo sulle miniere, 1572-1575"}

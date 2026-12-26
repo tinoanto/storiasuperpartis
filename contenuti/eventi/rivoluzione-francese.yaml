@@ -1,0 +1,126 @@
+id: rivoluzione-francese
+titolo: "La Rivoluzione francese"
+inizio: 1789
+fine: 1799
+dataTesto: "1789-1799"
+periodoLocale: "Francia"
+luoghi:
+  - {nome: "Parigi", lat: 48.86, lon: 2.35}
+  - {nome: "Versailles", lat: 48.8, lon: 2.13}
+  - {nome: "Nantes", lat: 47.22, lon: -1.55}
+  - {nome: "Cholet (Vandea)", lat: 47.06, lon: -0.88}
+aree: [europa]
+temi: [diritti, guerre]
+inBreve: "Un re senza soldi convoca i suoi sudditi per avere tasse, e quelli scrivono i diritti dell’uomo. In quattro anni cadono i privilegi, la monarchia e la testa del re. La repubblica, assediata, uccide i nemici e poi gli amici. Ne escono idee che nessuno riuscirà a rimettere via, e un generale che si fa imperatore."
+antefatti:
+  - {quando: "1778-1788", testo: "La Francia si indebita per aiutare gli americani. Nobili e clero rifiutano di pagare tasse.", fonti: [doyle], evento: indipendenza-usa}
+  - {quando: "1788-1789", testo: "Un raccolto disastroso raddoppia il prezzo del pane. I villaggi scrivono i propri lamenti in decine di migliaia di quaderni.", fonti: [cahiers]}
+fatti:
+  - {testo: "Il 14 luglio 1789 la folla prese la Bastiglia. In agosto l’Assemblea abolì i privilegi feudali e approvò la Dichiarazione dei diritti dell’uomo e del cittadino.", fonti: [dichiarazione]}
+  - {testo: "Nel 1791 gli ebrei ottennero la piena cittadinanza. Nel 1794, dopo la rivolta di Haiti, fu abolita la schiavitù.", fonti: [decreti]}
+  - {testo: "Nel 1792 cominciò la guerra con Austria e Prussia. Il re, scoperto a trattare con il nemico, fu ghigliottinato nel gennaio 1793.", fonti: [luigi, doyle]}
+  - {testo: "Durante il Terrore, tra il 1793 e il 1794, circa 17.000 persone furono condannate a morte. Con prigioni ed esecuzioni sommarie si arriva a circa 35-40.000.", fonti: [greer]}
+  - {testo: "In Vandea la guerra civile fece, secondo le stime correnti, circa 200.000 morti, tra insorti, civili e soldati repubblicani. Colonne di truppe bruciarono villaggi interi.", fonti: [turreau, martin]}
+potere:
+  rapporto: "Prima una minoranza privilegiata sopra quasi tutti. Poi un governo rivoluzionario sopra chiunque fosse sospetto."
+  giustificazione: "Per il re, l’ordine voluto da Dio. Per la repubblica, la salvezza della nazione."
+  riscontro: "La minaccia straniera era vera. Il Terrore però crebbe anche quando la guerra andava meglio."
+  fonti: [robespierre, doyle, martin]
+bilancio:
+  vantaggio: "Borghesi e contadini che comprarono le terre della Chiesa. Le minoranze religiose."
+  danno: "Vandeani, nobili e preti, ma soprattutto gente comune: la maggior parte dei ghigliottinati era del popolo."
+  prevale: "La borghesia, e poi Napoleone."
+  fonti: [greer, doyle, martin]
+prospettive:
+  - parte: "Contadini e popolo di Parigi"
+    ruolo: protagonista
+    sintesi: "Al tempo delle tasse siamo tutto, e poi non siamo niente."
+    racconto: "I quaderni chiedono la fine di decime, corvée e del diritto dei signori di cacciare nei campi. Nell’ottobre 1789 migliaia di donne marciarono su Versailles per il pane e riportarono il re a Parigi."
+    voce: diretta
+    motivi:
+      obiettivi: "Pane, terra, rispetto."
+      timori: "Fame, un complotto dei nobili."
+      convinzioni: "Se il re sapesse, e poi: il re sapeva."
+    fonti: [cahiers, doyle]
+  - parte: "Luigi XVI e l’antico regime"
+    ruolo: sconfitto
+    sintesi: "Muoio innocente dei crimini di cui mi accusano."
+    racconto: "Mite e indeciso, accettò le riforme in pubblico e le condannò per iscritto prima di fuggire a Varennes. Molti nobili avevano davvero sostenuto le riforme nel 1789."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la corona e la Chiesa."
+      timori: "La plebe armata."
+      convinzioni: "Il re è padre per diritto divino."
+    fonti: [luigi]
+  - parte: "Robespierre e i giacobini"
+    ruolo: responsabile
+    sintesi: "Il terrore non è che giustizia pronta, severa, inflessibile."
+    racconto: "Anni prima aveva chiesto l’abolizione della pena di morte e difeso ebrei e neri. Fu ghigliottinato dai suoi stessi colleghi, che temevano di essere i prossimi."
+    voce: diretta
+    motivi:
+      obiettivi: "Uguaglianza, vittoria, virtù."
+      timori: "Tradimento dappertutto."
+      convinzioni: "Il popolo è buono, i corrotti lo ingannano."
+    fonti: [robespierre]
+  - parte: "Vandeani e cattolici"
+    ruolo: vittima
+    sintesi: "Volevamo i nostri preti e restare a casa nostra."
+    racconto: "La rivolta scoppiò contro la leva obbligatoria. La marchesa de La Rochejaquelein racconta la fuga con i figli tra villaggi in fiamme. All’inizio i ribelli uccisero centinaia di repubblicani a Machecoul."
+    voce: diretta
+    motivi:
+      obiettivi: "Religione, non partire soldati."
+      timori: "Le colonne infernali."
+      convinzioni: "Dio e il re stanno insieme."
+    fonti: [larochejaquelein, turreau]
+  - parte: "Donne, neri, esclusi"
+    ruolo: sconfitto
+    sintesi: "La donna ha il diritto di salire sul patibolo. Deve avere anche quello di salire sulla tribuna."
+    racconto: "Olympe de Gouges riscrisse la Dichiarazione al femminile. Fu ghigliottinata nel 1793. I club delle donne furono chiusi."
+    voce: diretta
+    motivi:
+      obiettivi: "Che tutti significasse tutti."
+      timori: "Il silenzio."
+      convinzioni: "Le leggi della natura non hanno sesso né colore."
+    fonti: [gouges]
+intreccio: "La monarchia non poteva pagare i debiti senza toccare i privilegi, né toccarli senza cambiare tutto. Ogni rinvio del re rafforzava chi non si fidava. La guerra, voluta sia dalla corte sia da molti rivoluzionari, trasformò il dissenso in tradimento."
+vociMancanti: "Gli annegati di Nantes, legati e affondati con le barche. I soldati contadini di entrambi i fronti. I servitori ghigliottinati insieme ai padroni."
+valutazione:
+  consenso:
+    - {testo: "La Rivoluzione abolì i privilegi giuridici e diffuse l’idea di cittadini con uguali diritti.", fonti: [doyle]}
+  contesi:
+    - {testo: "Quanti morirono in Vandea. Le stime vanno da poco più di 100.000 a cifre molto più alte.", fonti: [martin, secher]}
+    - {testo: "Se in Vandea ci fu un genocidio. Secher lo sostiene. Martin e la maggior parte degli storici parlano di crimini di guerra di massa, non dell’intento di distruggere un popolo.", fonti: [secher, martin]}
+    - {testo: "Se il Terrore fosse inevitabile.", fonti: [doyle, martin]}
+  miti:
+    - {mito: "Maria Antonietta disse: che mangino brioche.", realta: "La frase circolava già su altre principesse.", fonti: [doyle]}
+    - {mito: "La ghigliottina colpì soprattutto i nobili.", realta: "I nobili furono meno di un decimo dei condannati.", fonti: [greer]}
+certezza: {livello: alto, motivazione: "Atti, processi e testimonianze sono immensi. I morti della Vandea sono stimati."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1799 Bonaparte prende il potere con un colpo di Stato.", fonti: [doyle]}
+  lungo:
+    - {testo: "Napoleone ristabilisce la schiavitù nel 1802. La Francia la abolisce di nuovo nel 1848.", fonti: [decreti]}
+    - {testo: "Destra e sinistra prendono nome da come sedevano i deputati.", fonti: [doyle]}
+lettura:
+  testo:
+    - "La Dichiarazione e la ghigliottina vengono dallo stesso posto. Chi ricorda solo la prima tace sui morti. Chi ricorda solo la seconda dimentica quanti morivano prima, senza processo e senza che nessuno ne facesse un quadro."
+    - "Olympe de Gouges chiese diritti per le donne, si oppose alla morte del re e fu uccisa dalla repubblica. Aveva preso alla lettera le parole di tutti."
+  fonti: [dichiarazione, gouges, robespierre, larochejaquelein, doyle]
+collegati:
+  - {id: indipendenza-usa, nota: "La rivoluzione finanziata dal re di Francia."}
+  - {id: haiti, nota: "Gli schiavi che ne pretesero i princìpi."}
+  - {id: guerre-religione-francia, nota: "Le guerre civili di due secoli prima."}
+  - {id: suffragio, nota: "Il lungo seguito delle parole di Olympe de Gouges."}
+fonti:
+  - {id: cahiers, tipo: primaria, citazione: "Quaderni di doglianze, primavera 1789"}
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione dei diritti dell’uomo e del cittadino, 26 agosto 1789"}
+  - {id: gouges, tipo: primaria, citazione: "Olympe de Gouges, Dichiarazione dei diritti della donna e della cittadina, 1791"}
+  - {id: decreti, tipo: primaria, citazione: "Decreti sugli ebrei, 27 settembre 1791, sulla schiavitù, 4 febbraio 1794, 20 maggio 1802, 27 aprile 1848"}
+  - {id: luigi, tipo: primaria, citazione: "Luigi XVI, dichiarazione lasciata prima della fuga, 20 giugno 1791, e testamento, 25 dicembre 1792"}
+  - {id: robespierre, tipo: primaria, citazione: "Maximilien Robespierre, discorsi, 30 maggio 1791 e 5 febbraio 1794"}
+  - {id: turreau, tipo: primaria, citazione: "Generale Turreau, lettere e ordini alle colonne, gennaio-febbraio 1794", nota: "Ammissione del responsabile."}
+  - {id: larochejaquelein, tipo: primaria, citazione: "Marchesa de La Rochejaquelein, Memorie, 1814", nota: "Voce vandeana."}
+  - {id: doyle, tipo: secondaria, citazione: "W. Doyle, The Oxford History of the French Revolution, 3ª ed. 2018"}
+  - {id: greer, tipo: secondaria, citazione: "D. Greer, The Incidence of the Terror, 1935", nota: "Calcolo basato sulle sentenze."}
+  - {id: martin, tipo: secondaria, citazione: "J.-C. Martin, La Vendée et la France, 1987; Violence et Révolution, 2006"}
+  - {id: secher, tipo: secondaria, citazione: "R. Secher, La Vendée-Vengé, 1986", nota: "Sostiene la tesi del genocidio."}

@@ -98,6 +98,7 @@ collegati:
   - {id: acadiani, nota: "La deportazione cominciata all’inizio del conflitto."}
   - {id: vaiolo, nota: "La malattia usata a Fort Pitt."}
   - {id: moghul, nota: "L’impero indiano ormai conteso dalle compagnie."}
+  - {id: indipendenza-usa, nota: "La rivolta nata dai debiti di quella guerra."}
 fonti:
   - {id: federico, tipo: primaria, citazione: "Federico II, Storia della guerra dei Sette anni, 1763, e lettere"}
   - {id: pitt, tipo: primaria, citazione: "William Pitt, discorso alla Camera dei Comuni, 13 novembre 1761"}

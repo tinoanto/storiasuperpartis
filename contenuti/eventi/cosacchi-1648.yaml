@@ -99,6 +99,7 @@ collegati:
   - {id: rus-kiev, nota: "Le origini contese della regione."}
   - {id: shoah, nota: "Gli stessi luoghi, tre secoli dopo."}
   - {id: holodomor, nota: "Un’altra tragedia della stessa terra."}
+  - {id: spartizioni-polonia, nota: "La fine dello Stato indebolito da quelle guerre."}
 fonti:
   - {id: hannover, tipo: primaria, citazione: "Nathan Hannover, Yeven Metzulah (L’abisso della disperazione), 1653", nota: "Testimone ebreo."}
   - {id: chmelnyckyj, tipo: primaria, citazione: "Documenti e lettere di Bohdan Chmel’nyc’kyj, 1648-1657"}

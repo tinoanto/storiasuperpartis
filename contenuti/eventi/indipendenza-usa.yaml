@@ -1,0 +1,125 @@
+id: indipendenza-usa
+titolo: "L’indipendenza degli Stati Uniti"
+inizio: 1775
+fine: 1791
+dataTesto: "1775-1791"
+periodoLocale: "colonie britanniche del Nord America"
+luoghi:
+  - {nome: "Filadelfia", lat: 39.95, lon: -75.17}
+  - {nome: "Boston", lat: 42.36, lon: -71.06}
+  - {nome: "Yorktown", lat: 37.24, lon: -76.51}
+  - {nome: "Onondaga (New York)", lat: 42.95, lon: -76.15}
+aree: [nord-america, europa]
+temi: [diritti, guerre, colonialismo]
+inBreve: "Tredici colonie si ribellano a tasse decise senza di loro e dichiarano che tutti gli uomini sono creati uguali. Chi lo scrive possiede centinaia di persone. Migliaia di schiavi cercano la libertà dall’altra parte, con gli inglesi. I popoli indigeni perdono le terre in un trattato a cui non sono invitati."
+antefatti:
+  - {quando: "1763", testo: "Vinta la guerra contro la Francia, Londra è indebitata. Impone tasse alle colonie e vieta di occupare le terre indigene oltre gli Appalachi.", fonti: [taylor], evento: sette-anni}
+  - {quando: "1770-1774", testo: "Boicottaggi, cinque morti a Boston, tè gettato in mare. Il parlamento chiude il porto di Boston.", fonti: [taylor]}
+fatti:
+  - {testo: "Il 4 luglio 1776 il Congresso proclamò l’indipendenza.", fonti: [dichiarazione]}
+  - {testo: "Nel novembre 1775 il governatore Dunmore promise la libertà agli schiavi dei ribelli che combattevano per il re. Nel corso della guerra ne fuggirono forse 20.000 o più.", fonti: [dunmore, taylor]}
+  - {testo: "Nel 1779 Washington ordinò la distruzione totale dei villaggi irochesi. Quaranta furono bruciati, con i raccolti.", fonti: [sullivan]}
+  - {testo: "Truppe, navi e denaro francesi resero possibile la vittoria di Yorktown nel 1781. La pace è del 1783.", fonti: [taylor, parigi1783]}
+  - {testo: "La costituzione del 1787 contava ogni schiavo come tre quinti di persona per dare più seggi ai padroni. Nel 1791 dieci emendamenti garantirono libertà di parola, fede e processo.", fonti: [costituzione]}
+potere:
+  rapporto: "Un impero lontano contro élite coloniali. Entrambi più forti di schiavi e popoli indigeni."
+  giustificazione: "Nessuna tassa senza rappresentanza. Vita, libertà, ricerca della felicità."
+  riscontro: "La Dichiarazione accusa il re di aver istigato gli indiani, che chiama selvaggi spietati. Una frase contro la tratta fu tolta."
+  fonti: [dichiarazione, jefferson]
+bilancio:
+  vantaggio: "Coloni bianchi proprietari, speculatori di terre, la Francia per poco."
+  danno: "Popoli indigeni, schiavi restati tali, lealisti espropriati e in fuga."
+  prevale: "Gli Stati Uniti."
+  fonti: [taylor, parigi1783]
+prospettive:
+  - parte: "Patrioti"
+    ruolo: vincitore
+    sintesi: "I governi derivano il giusto potere dal consenso dei governati."
+    racconto: "Artigiani e contadini combatterono anni senza paga. Adams, avvocato, difese in tribunale i soldati inglesi della strage di Boston per rispetto della legge."
+    voce: diretta
+    motivi:
+      obiettivi: "Autogoverno, terra a ovest, fine delle tasse."
+      timori: "Essere ridotti a schiavi, dicevano, del parlamento."
+      convinzioni: "I diritti vengono dalla natura."
+    fonti: [dichiarazione, jefferson]
+  - parte: "Lealisti e governo britannico"
+    ruolo: sconfitto
+    sintesi: "Come mai le grida più forti per la libertà vengono da chi guida i negri?"
+    racconto: "Lo scrisse Samuel Johnson a Londra. Forse un quinto dei coloni restò fedele al re. Alcuni furono coperti di pece, circa 60.000 partirono."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, unità dell’impero."
+      timori: "La folla."
+      convinzioni: "Chi è protetto deve contribuire."
+    fonti: [johnson, taylor]
+  - parte: "Africani e afroamericani"
+    ruolo: terzo
+    sintesi: "Fui felice di trovarmi libero, e a lungo temetti di essere ripreso."
+    racconto: "Boston King fuggì verso gli inglesi e finì in Nuova Scozia e Sierra Leone. Altri combatterono con Washington. Harry Washington, suo schiavo, scelse gli inglesi."
+    voce: diretta
+    motivi:
+      obiettivi: "Libertà, da chiunque venisse."
+      timori: "Essere restituiti."
+      convinzioni: "La Dichiarazione vale anche per noi."
+    fonti: [king, petizione]
+  - parte: "Irochesi, cherokee e altri popoli"
+    ruolo: vittima
+    sintesi: "Ti chiamiamo Distruttore di città."
+    racconto: "Il capo seneca Cornplanter lo disse a Washington nel 1790: al tuo nome le nostre donne guardano indietro e impallidiscono. La confederazione irochese si spezzò, e fratelli si uccisero tra loro."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare fuori, o scegliere il male minore."
+      timori: "I coloni, più del re."
+      convinzioni: "Eravamo alleati, non sudditi."
+    fonti: [cornplanter, sullivan]
+  - parte: "Donne"
+    ruolo: osservatore
+    sintesi: "Ricordatevi delle signore, tutti gli uomini sarebbero tiranni se potessero."
+    racconto: "Abigail Adams lo scrisse al marito nel 1776. Lui rispose di non poter fare altro che ridere."
+    voce: diretta
+    interessi: "Leggi più giuste nel matrimonio e nell’istruzione."
+    fonti: [adams]
+intreccio: "Londra chiese denaro per una guerra già vinta e protesse, per risparmiare, terre che i coloni volevano. Le parole scritte per convincere il mondo erano più grandi di chi le scrisse. Altri le presero sul serio."
+vociMancanti: "I soldati tedeschi venduti dai loro principi. I circa 11.000 prigionieri morti nelle navi carcere di New York. Le persone schiavizzate da Jefferson a Monticello."
+valutazione:
+  consenso:
+    - {testo: "Fu la prima ribellione coloniale moderna a creare una repubblica.", fonti: [taylor]}
+  contesi:
+    - {testo: "Quanto pesò la difesa della schiavitù tra i motivi dei coloni. Il tema divide duramente gli storici.", fonti: [taylor, horne, wood]}
+    - {testo: "Quanti schiavi fuggirono verso gli inglesi.", fonti: [taylor]}
+  miti:
+    - {mito: "Fu un popolo unito contro gli inglesi.", realta: "Fu anche una guerra civile tra coloni.", fonti: [taylor]}
+    - {mito: "Cominciò per tasse altissime.", realta: "I coloni pagavano meno degli inglesi. Contestavano chi le decideva.", fonti: [taylor]}
+certezza: {livello: alto, motivazione: "Le fonti sono vastissime e di tutte le parti. Le motivazioni sono molto discusse."}
+conseguenze:
+  breve:
+    - {testo: "La Francia vince la guerra e finisce in bancarotta.", fonti: [taylor]}
+  lungo:
+    - {testo: "La Dichiarazione ispira rivoluzioni ad Haiti, in America latina, in Vietnam nel 1945.", fonti: [dichiarazione]}
+    - {testo: "La schiavitù rimasta porta alla guerra civile.", fonti: [costituzione]}
+lettura:
+  testo:
+    - "Quella frase sull’uguaglianza è vera anche se chi la scrisse non la rispettava. Lo capirono per primi gli schiavi del Massachusetts, che la citarono nelle petizioni un anno dopo."
+    - "I vincitori ebbero ragione contro il parlamento e torto contro quasi tutti gli altri. Una rivoluzione può essere insieme una liberazione e una conquista. Dipende da dove si abitava."
+  fonti: [dichiarazione, petizione, cornplanter, taylor]
+collegati:
+  - {id: sette-anni, nota: "La guerra che lasciò i debiti."}
+  - {id: rivoluzione-inglese, nota: "Le idee e il Bill of Rights ripresi dai coloni."}
+  - {id: haiti, nota: "La rivoluzione che applicò l’uguaglianza agli schiavi."}
+  - {id: little-bighorn, nota: "L’espansione verso ovest che seguì."}
+  - {id: rivoluzione-francese, nota: "La rivoluzione che seguì in Francia."}
+fonti:
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione d’indipendenza, 4 luglio 1776"}
+  - {id: jefferson, tipo: primaria, citazione: "Thomas Jefferson, bozza della Dichiarazione, giugno 1776"}
+  - {id: dunmore, tipo: primaria, citazione: "Proclama di Lord Dunmore, 7 novembre 1775"}
+  - {id: sullivan, tipo: primaria, citazione: "George Washington, ordini al generale Sullivan, 31 maggio 1779"}
+  - {id: parigi1783, tipo: primaria, citazione: "Trattato di Parigi, 3 settembre 1783"}
+  - {id: costituzione, tipo: primaria, citazione: "Costituzione degli Stati Uniti, 1787, e Bill of Rights, 1791"}
+  - {id: petizione, tipo: primaria, citazione: "Prince Hall e altri, petizione al Massachusetts, 13 gennaio 1777"}
+  - {id: king, tipo: primaria, citazione: "Boston King, Memoirs of the Life of Boston King, 1798"}
+  - {id: cornplanter, tipo: primaria, citazione: "Cornplanter e altri capi seneca, lettera a Washington, 1 dicembre 1790"}
+  - {id: johnson, tipo: primaria, citazione: "Samuel Johnson, Taxation No Tyranny, 1775"}
+  - {id: adams, tipo: primaria, citazione: "Abigail e John Adams, lettere, 31 marzo e 14 aprile 1776"}
+  - {id: taylor, tipo: secondaria, citazione: "A. Taylor, American Revolutions, 2016"}
+  - {id: horne, tipo: secondaria, citazione: "G. Horne, The Counter-Revolution of 1776, 2014", nota: "Dà molto peso alla schiavitù."}
+  - {id: wood, tipo: secondaria, citazione: "G. S. Wood, The Radicalism of the American Revolution, 1992", nota: "Insiste sugli effetti egualitari."}

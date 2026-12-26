@@ -80,6 +80,7 @@ collegati:
   - {id: sahul, nota: "Un’altra traversata, decine di migliaia di anni prima."}
   - {id: zheng-he, nota: "Navigazione di Stato e navigazione di famiglie, a un secolo di distanza."}
   - {id: austronesiani, nota: "I viaggi da cui discendono i polinesiani."}
+  - {id: cook-pacifico, nota: "Gli europei arrivano nelle stesse isole."}
 fonti:
   - {id: tradizioni, tipo: primaria, citazione: "Tradizioni orali di Aotearoa e Hawaii, in Te Rangi Hiroa (P. Buck), Vikings of the Sunrise, 1938"}
   - {id: tupaia, tipo: primaria, citazione: "Carta di Tupaia, 1769, copia conservata alla British Library"}

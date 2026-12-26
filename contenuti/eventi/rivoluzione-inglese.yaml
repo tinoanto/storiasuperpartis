@@ -99,6 +99,7 @@ collegati:
   - {id: cromwell-irlanda, nota: "L’altra faccia della repubblica inglese."}
   - {id: tratta-atlantica, nota: "Il commercio che crebbe con la nuova libertà."}
   - {id: suffragio, nota: "Il voto, due secoli dopo."}
+  - {id: indipendenza-usa, nota: "Le colonie che ne ripresero le idee."}
 fonti:
   - {id: putney, tipo: primaria, citazione: "Verbali dei dibattiti di Putney, trascritti da William Clarke, ottobre-novembre 1647"}
   - {id: processo, tipo: primaria, citazione: "Atti del processo e ultime parole di Carlo I, gennaio 1649"}

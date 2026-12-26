@@ -1,0 +1,111 @@
+id: spartizioni-polonia
+titolo: "Le spartizioni della Polonia"
+inizio: 1772
+fine: 1795
+dataTesto: "1772, 1793, 1795"
+periodoLocale: "Confederazione polacco-lituana"
+luoghi:
+  - {nome: "Varsavia", lat: 52.23, lon: 21.01}
+  - {nome: "Cracovia", lat: 50.06, lon: 19.94}
+  - {nome: "San Pietroburgo", lat: 59.94, lon: 30.31}
+aree: [europa]
+temi: [guerre, diritti]
+inBreve: "Tre sovrani vicini prendono in tre volte uno dei paesi più grandi d’Europa, fino a cancellarlo. La prima volta dicono che è ingovernabile. Quando i polacchi scrivono una costituzione per governarlo meglio, dicono che è pericolosa. Per centoventitré anni la Polonia sparisce dalle carte."
+antefatti:
+  - {quando: "XVII secolo", testo: "Guerre cosacche, svedesi e russe indeboliscono la Confederazione. Ogni deputato può bloccare la dieta con un solo veto.", fonti: [butterwick], evento: cosacchi-1648}
+  - {quando: "1764-1772", testo: "Caterina II impone come re l’ex amante Poniatowski e obbliga la dieta a cedere arrestando i senatori contrari. Una rivolta di nobili è sconfitta.", fonti: [lukowski]}
+fatti:
+  - {testo: "Nel 1772 Russia, Prussia e Austria presero circa un terzo del territorio.", fonti: [trattato1772]}
+  - {testo: "Il 3 maggio 1791 la Polonia approvò una costituzione scritta, la prima d’Europa. Rafforzava il governo, dava diritti ai borghesi e una vaga protezione ai contadini.", fonti: [costituzione]}
+  - {testo: "Nobili contrari chiamarono la Russia. Nel 1793 Russia e Prussia presero altre province.", fonti: [targowica, lukowski]}
+  - {testo: "Nel 1794 Kościuszko guidò un’insurrezione e promise ai contadini libertà personale. A Praga, sobborgo di Varsavia, le truppe di Suvorov uccisero migliaia di abitanti, forse oltre 10.000.", fonti: [polaniec, engelhardt]}
+  - {testo: "Nel 1795 la terza spartizione cancellò lo Stato.", fonti: [trattato1797]}
+potere:
+  rapporto: "Tre grandi eserciti contro un paese con pochi soldati e molti nobili comprati."
+  giustificazione: "Riportare ordine nell’anarchia. Difendere le minoranze religiose."
+  riscontro: "Le stesse potenze avevano protetto il veto che produceva l’anarchia. Lo scrissero nei loro accordi segreti."
+  fonti: [trattato1772, lukowski]
+bilancio:
+  vantaggio: "Russia, Prussia, Austria. Alcuni grandi proprietari polacchi."
+  danno: "L’indipendenza dei polacchi e lituani. Gli abitanti di Praga. I contadini, legati a una servitù spesso più dura in Russia."
+  prevale: "I tre imperi, fino al 1918."
+  fonti: [butterwick, engelhardt]
+prospettive:
+  - parte: "Caterina II, Federico II, Maria Teresa"
+    ruolo: responsabile
+    sintesi: "Piangeva, e prendeva."
+    racconto: "Così Federico su Maria Teresa, che scrisse davvero di provare vergogna. Lui chiamava l’operazione una comunione a tre sullo stesso corpo. Caterina si diceva protettrice degli ortodossi."
+    voce: diretta
+    motivi:
+      obiettivi: "Terre, confini comodi, equilibrio tra rivali."
+      timori: "Che un vicino prendesse tutto da solo."
+      convinzioni: "Il più debole è un vuoto da riempire."
+    fonti: [federico, mariateresa]
+  - parte: "Riformatori polacchi"
+    ruolo: sconfitto
+    sintesi: "Tutto il potere viene dalla volontà della nazione."
+    racconto: "La costituzione univa idee inglesi, francesi e proprie. Fu letta in una dieta riunita quasi di sorpresa, perché i contrari erano in vacanza."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato capace di difendersi."
+      timori: "Restare una provincia russa."
+      convinzioni: "La libertà dei nobili deve diventare quella della nazione."
+    fonti: [costituzione]
+  - parte: "Nobili di Targowica"
+    ruolo: responsabile
+    sintesi: "Difendiamo le antiche libertà."
+    racconto: "Chiesero aiuto a Caterina in buona fede o per interesse, credendo che li avrebbe solo protetti. Alcuni furono impiccati a Varsavia nel 1794."
+    voce: diretta
+    motivi:
+      obiettivi: "Il vecchio ordine."
+      timori: "Una monarchia forte e i diritti ai borghesi."
+      convinzioni: "Il veto è la pupilla della libertà."
+    fonti: [targowica]
+  - parte: "Contadini, ebrei e altri popoli"
+    ruolo: terzo
+    sintesi: "Cambia il padrone, resta la corvée."
+    racconto: "Contadini con falci vinsero a Racławice. Berek Joselewicz formò un reparto di cavalleria ebraica. Molti ucraini e bielorussi, servi di nobili polacchi, non avevano ragione di rimpiangere lo Stato."
+    voce: altrui
+    motivi:
+      obiettivi: "Meno giornate di lavoro forzato."
+      timori: "La leva, il saccheggio."
+      convinzioni: "La patria è dei signori, finché non offre qualcosa."
+    fonti: [polaniec, butterwick]
+intreccio: "Un sistema pensato per impedire la tirannia rese facile comprare un voto. I vicini vollero la Polonia debole, poi la punirono perché lo era. La riforma arrivò quando chi guadagnava dal disordine era già in casa."
+vociMancanti: "I civili di Praga. I servi della gleba, che erano la maggioranza degli abitanti e che la costituzione nominava appena."
+valutazione:
+  consenso:
+    - {testo: "La causa immediata fu la decisione delle tre potenze. La debolezza interna la rese possibile.", fonti: [lukowski, butterwick]}
+  contesi:
+    - {testo: "Quanto la Confederazione potesse riformarsi da sola.", fonti: [butterwick]}
+    - {testo: "Quanti civili morirono a Praga. Le cifre vanno da 7.000 a 20.000.", fonti: [engelhardt, butterwick]}
+  miti:
+    - {mito: "La Polonia cadde per colpa della propria anarchia.", realta: "È la tesi dei vincitori. Lo Stato fu attaccato proprio mentre si riformava.", fonti: [lukowski, butterwick]}
+certezza: {livello: alto, motivazione: "Trattati, lettere dei sovrani e atti polacchi concordano."}
+conseguenze:
+  breve:
+    - {testo: "Molti polacchi combattono con Napoleone, che promette e mantiene poco.", fonti: [butterwick]}
+  lungo:
+    - {testo: "L’inno nazionale comincia con le parole: la Polonia non è ancora morta finché noi viviamo.", fonti: [inno]}
+    - {testo: "Nel 1939 Germania e Unione Sovietica si dividono di nuovo il paese.", fonti: [butterwick]}
+lettura:
+  testo:
+    - "Nel trattato del 1797 i tre sovrani si impegnarono a non usare mai più nemmeno il nome di Polonia. Si vieta di nominare solo ciò che si teme esista ancora."
+    - "Maria Teresa sapeva di commettere un’ingiustizia e la commise per non restare indietro. Quando tutti ragionano così, nessuno è costretto e nessuno si ferma."
+  fonti: [mariateresa, trattato1797, costituzione, butterwick]
+collegati:
+  - {id: cosacchi-1648, nota: "L’inizio della crisi della Confederazione."}
+  - {id: sette-anni, nota: "I tre sovrani, prima nemici."}
+  - {id: kazan-siberia, nota: "L’espansione dell’impero russo."}
+fonti:
+  - {id: trattato1772, tipo: primaria, citazione: "Convenzioni di San Pietroburgo, 5 agosto 1772"}
+  - {id: costituzione, tipo: primaria, citazione: "Costituzione del 3 maggio 1791"}
+  - {id: targowica, tipo: primaria, citazione: "Atto della Confederazione di Targowica, 1792"}
+  - {id: polaniec, tipo: primaria, citazione: "Tadeusz Kościuszko, Manifesto di Połaniec, 7 maggio 1794"}
+  - {id: engelhardt, tipo: primaria, citazione: "Lev Engelhardt, Memorie", nota: "Ufficiale russo, descrive la strage di Praga."}
+  - {id: trattato1797, tipo: primaria, citazione: "Convenzione segreta di San Pietroburgo, 26 gennaio 1797"}
+  - {id: mariateresa, tipo: primaria, citazione: "Maria Teresa, lettere a Kaunitz e a Mercy, 1772"}
+  - {id: federico, tipo: primaria, citazione: "Federico II, lettere sulla prima spartizione, 1772"}
+  - {id: inno, tipo: primaria, citazione: "Józef Wybicki, Mazurka di Dąbrowski, 1797"}
+  - {id: lukowski, tipo: secondaria, citazione: "J. Lukowski, The Partitions of Poland, 1999"}
+  - {id: butterwick, tipo: secondaria, citazione: "R. Butterwick, The Polish-Lithuanian Commonwealth, 1733-1795, 2020"}
