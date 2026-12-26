@@ -85,6 +85,7 @@ lettura:
 collegati:
   - {id: sahul, nota: "L’inizio della stessa storia, decine di migliaia di anni prima."}
   - {id: little-bighorn, nota: "Un’altra resistenza che vinse battaglie e perse la terra."}
+  - {id: herero-nama, nota: "Un altro popolo quasi distrutto da una colonia di insediamento."}
 fonti:
   - {id: petizione, tipo: primaria, citazione: "Petizione degli aborigeni dell’isola Flinders alla regina Vittoria, 17 febbraio 1846"}
   - {id: robinson, tipo: primaria, citazione: "G. A. Robinson, Friendly Mission. Diari 1829-1834, ed. N. J. B. Plomley, 1966", nota: "Funzionario coloniale incaricato di trasferire gli aborigeni."}

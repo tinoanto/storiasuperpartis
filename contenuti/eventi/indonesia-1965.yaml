@@ -1,0 +1,119 @@
+id: indonesia-1965
+titolo: I massacri in Indonesia
+inizio: 1965
+fine: 1966
+dataTesto: 1965-1966
+periodoLocale: Fine del governo di Sukarno; guerra fredda
+luoghi:
+  - {nome: Giacarta, lat: -6.2, lon: 106.85}
+  - {nome: Bali, lat: -8.4, lon: 115.2}
+aree: [asia-sudorientale]
+temi: [guerre, diritti]
+inBreve: "Dopo l’uccisione di sei generali l’esercito indonesiano accusa il Partito comunista e ne guida la distruzione. In pochi mesi soldati e milizie uccidono circa mezzo milione di persone disarmate, forse molte di più. Washington e Londra sanno e aiutano. Nessuno è stato punito."
+antefatti:
+  - {quando: "1945-1949", testo: "L’Indonesia proclama l’indipendenza e la difende contro il ritorno degli olandesi. Nel 1948, a Madiun, uno scontro armato tra comunisti e Repubblica lascia migliaia di morti e odi duraturi.", fonti: [robinson, fealy]}
+  - {quando: "1955-1965", testo: "Il Partito comunista diventa uno dei più grandi del mondo e agisce legalmente, con milioni di iscritti e simpatizzanti. Sukarno si regge in equilibrio tra comunisti, esercito e gruppi islamici.", fonti: [robinson, roosa]}
+  - {quando: "1963-1965", testo: "Militanti comunisti occupano terre per far applicare la riforma agraria. Proprietari e organizzazioni musulmane reagiscono, con morti da entrambe le parti. Stati Uniti e Gran Bretagna sperano in uno scontro tra esercito e comunisti.", fonti: [fealy, robinson]}
+fatti:
+  - {testo: "Nella notte tra il 30 settembre e il 1° ottobre 1965 un gruppo di militari uccise sei generali e un tenente. Il generale Suharto stroncò il movimento in un giorno e ne attribuì la colpa all’intero Partito comunista.", fonti: [roosa, ufficiale]}
+  - {testo: "La stampa controllata dall’esercito raccontò che donne comuniste avevano mutilato i generali. Le autopsie, tenute nascoste, non mostravano mutilazioni.", fonti: [autopsie, robinson]}
+  - {testo: "Tra ottobre 1965 e i primi mesi del 1966 iscritti, sindacalisti, contadini, insegnanti e loro parenti furono arrestati e uccisi, soprattutto a Giava, Bali e Sumatra. Documenti militari trovati ad Aceh mostrano ordini e coordinamento dell’esercito.", fonti: [melvin, robinson]}
+  - {testo: "La stima più usata è di circa 500.000 morti, ma non fu mai fatto un conteggio attendibile. Le cifre proposte vanno da meno di 100.000 a oltre un milione, e anche militari coinvolti ne indicarono di più alte.", fonti: [cribb, robinson]}
+  - {testo: "Oltre un milione di persone fu incarcerato, quasi sempre senza processo. Migliaia furono deportate per anni nell’isola di Buru.", fonti: [robinson, pramoedya]}
+potere:
+  rapporto: "Un esercito armato, con milizie addestrate da esso, contro un partito di massa quasi del tutto disarmato e colto di sorpresa."
+  giustificazione: "L’esercito parlò di salvare la nazione da un colpo di Stato comunista, e descrisse gli omicidi come furia spontanea del popolo."
+  riscontro: "L’uccisione dei generali fu un crimine, e alcuni dirigenti comunisti ne erano al corrente. Milioni di iscritti no. I documenti mostrano una campagna organizzata, non uno scoppio di rabbia."
+  fonti: [melvin, roosa, robinson]
+bilancio:
+  vantaggio: "Suharto, che prese il potere e lo tenne fino al 1998, l’esercito e gli investitori stranieri. Per Washington e Londra fu una vittoria nella guerra fredda."
+  danno: "Le persone di sinistra, vere o presunte, e le loro famiglie, escluse per decenni da lavoro pubblico e studi."
+  prevale: "Chi uccise. Molti responsabili hanno avuto cariche e onori, e nel 2025 Suharto è stato proclamato eroe nazionale."
+  fonti: [robinson, eroe, komnas]
+prospettive:
+  - parte: Vittime e sopravvissuti
+    ruolo: vittima
+    sintesi: "Non ci hanno mai detto di che cosa eravamo colpevoli."
+    racconto: "Molti aderivano a sindacati, leghe contadine o gruppi di donne allora legali. Lo scrittore Pramoedya passò anni a Buru senza processo. Figli e nipoti hanno taciuto a lungo per paura."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, salari e diritti; poi soltanto salvarsi."
+      timori: "Essere denunciati dai vicini e trascinare con sé la famiglia."
+      convinzioni: "Un partito legale non ha bisogno di nascondersi."
+    lente: "Le testimonianze sono state raccolte soprattutto dopo la caduta di Suharto, nel 1998."
+    fonti: [pramoedya, marching]
+  - parte: Esercito e Suharto
+    ruolo: responsabile
+    sintesi: "Il comunismo va estirpato dalle radici."
+    racconto: "La versione ufficiale parla di un tradimento comunista e di una reazione popolare. Un film su questa versione fu mostrato ogni anno a scuole e televisioni. Nelle carte interne l’esercito parlava di operazione di annientamento."
+    voce: diretta
+    motivi:
+      obiettivi: "Eliminare il rivale più forte e prendere lo Stato."
+      timori: "Che Sukarno e i comunisti armassero contadini e operai."
+      convinzioni: "L’esercito è il vero custode della nazione."
+    lente: "La versione ufficiale fu scritta da storici dell’esercito e per trent’anni fu vietato contestarla."
+    fonti: [ufficiale, melvin]
+  - parte: Milizie e gruppi religiosi
+    ruolo: responsabile
+    sintesi: "Ucciderli o essere uccisi."
+    racconto: "Giovani dell’organizzazione musulmana Ansor, milizie nazionaliste a Bali e gruppi cristiani in altre isole parteciparono alle uccisioni, spesso con armi, liste e trasporti forniti dai militari. Alcuni leader religiosi, più tardi, hanno chiesto perdono."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere fede, terre e posizione locale."
+      timori: "Che i comunisti colpissero per primi, come ricordavano di Madiun."
+      convinzioni: "Gli atei sono nemici di Dio e del Paese."
+    fonti: [fealy, robinson]
+  - parte: Stati Uniti e Gran Bretagna
+    ruolo: terzo
+    sintesi: "Aiutare, senza farsi vedere."
+    racconto: "Le carte dell’ambasciata americana mostrano che sapeva delle uccisioni di massa e che incoraggiava l’esercito. Un funzionario passò liste di dirigenti comunisti. Propagandisti britannici diffusero testi anonimi contro i comunisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Togliere al comunismo il Paese più popoloso del Sud-est asiatico."
+      timori: "Un’altra Cina, mentre cresceva la guerra in Vietnam."
+      convinzioni: "Ogni avversario dei comunisti è un alleato."
+    lente: "Sono documenti riservati, resi pubblici decenni dopo: per questo pesano."
+    fonti: [ambasciata, frus, propaganda]
+intreccio: "La paura di Madiun, i conflitti per la terra e la guerra fredda erano già lì. L’esercito diede a tutti un nemico, una menzogna e il permesso di uccidere. Chi all’estero avrebbe potuto protestare considerò il risultato un successo."
+vociMancanti: "I sepolti in fosse mai aperte. Le donne violentate in prigione. Chi uccise e non riuscì più a parlarne. I cinesi d’Indonesia, colpiti in alcune zone, anche se non furono il bersaglio principale."
+valutazione:
+  consenso:
+    - {testo: "L’esercito promosse e diresse gran parte della campagna; le vittime erano in grandissima maggioranza disarmate.", fonti: [melvin, robinson, cribb]}
+  contesi:
+    - {testo: "Chi ideò il Movimento del 30 settembre. Roosa indica alcuni ufficiali e una cerchia ristretta di dirigenti comunisti, all’insaputa del partito; altri sospettano manovre interne all’esercito.", fonti: [roosa, ufficiale]}
+    - {testo: "Se fu genocidio. La Convenzione dell’ONU non protegge i gruppi politici. Melvin e un tribunale di opinione all’Aia lo sostengono; altri preferiscono sterminio politico o crimini contro l’umanità.", fonti: [melvin, tribunale, cribb]}
+  miti:
+    - {mito: "Fu un’esplosione spontanea di odio popolare.", realta: "I massacri cominciarono di solito quando arrivavano le truppe, e i documenti di Aceh mostrano una catena di comando.", fonti: [melvin, robinson]}
+certezza: {livello: medio, motivazione: "Massacri e ruolo dell’esercito sono provati. Il numero dei morti e l’origine del movimento restano incerti; gli archivi militari sono in gran parte chiusi."}
+conseguenze:
+  breve:
+    - {testo: "Partito comunista vietato nel 1966, Sukarno messo da parte e Suharto al potere.", fonti: [robinson, roosa]}
+  lungo:
+    - {testo: "Nel 2012 la commissione indonesiana per i diritti umani parlò di crimini contro l’umanità; la procura non aprì processi. Nel 2023 il presidente Widodo espresse rammarico, senza scuse formali.", fonti: [komnas, widodo]}
+    - {testo: "Lo stesso regime invase Timor Est dieci anni dopo.", fonti: [robinson]}
+lettura:
+  testo:
+    - "Le paure di chi uccise non erano tutte inventate: c’erano stati Madiun, le terre occupate, i generali assassinati. Ma furono gonfiate con menzogne che chi comandava sapeva false, e usate contro persone che non avevano fatto nulla."
+    - "Questo massacro è poco conosciuto in Occidente anche perché l’Occidente era dalla parte di chi lo compiva. Quando la vittima è un avversario, il silenzio è la forma più comoda di partigianeria. Vale per ogni blocco e per ogni epoca."
+  fonti: [autopsie, ambasciata, melvin, pramoedya]
+collegati:
+  - {id: timor-est, nota: "Dieci anni dopo, lo stesso esercito invade il Paese vicino."}
+  - {id: cambogia, nota: "Un altro sterminio politico in Asia, compiuto questa volta da comunisti."}
+  - {id: cile-1973, nota: "Un altro colpo di Stato contro la sinistra sostenuto da Washington."}
+fonti:
+  - {id: autopsie, tipo: primaria, citazione: "Referti delle autopsie sui generali, 4-5 ottobre 1965, in B. Anderson, «How Did the Generals Die?», Indonesia 43, 1987", nota: "Referti ordinati da Suharto stesso, che smentiscono la sua propaganda."}
+  - {id: ambasciata, tipo: primaria, citazione: "Ambasciata degli Stati Uniti a Giacarta, documenti 1964-1968, desecretati nel 2017", nota: "Carte riservate di uno Stato che sosteneva l’esercito. Pubblicate dal National Security Archive, consultate attraverso sintesi."}
+  - {id: frus, tipo: primaria, citazione: "Dipartimento di Stato, Foreign Relations of the United States 1964-1968, vol. XXVI, 2001", nota: "Raccolta ufficiale americana. Tratta anche delle liste di dirigenti comunisti."}
+  - {id: ufficiale, tipo: primaria, citazione: "N. Notosusanto, I. Saleh, The Coup Attempt of the «September 30 Movement» in Indonesia, 1968", nota: "Versione ufficiale dell’esercito indonesiano."}
+  - {id: pramoedya, tipo: primaria, citazione: "Pramoedya Ananta Toer, The Mute’s Soliloquy, ed. inglese 1999", nota: "Memorie di uno scrittore deportato a Buru."}
+  - {id: marching, tipo: primaria, citazione: "Soe Tjen Marching, The End of Silence, 2017", nota: "Testimonianze di sopravvissuti e familiari."}
+  - {id: komnas, tipo: primaria, citazione: "Komnas HAM, dichiarazione sull’inchiesta sui fatti del 1965-1966, 2012", nota: "Commissione dello Stato indonesiano; oltre 350 interviste."}
+  - {id: widodo, tipo: primaria, citazione: "J. Widodo, dichiarazione sulle gravi violazioni dei diritti umani, 11 gennaio 2023", nota: "Consultata attraverso la stampa."}
+  - {id: tribunale, tipo: secondaria, citazione: "International People’s Tribunal 1965, rapporto dei giudici, 2016", nota: "Tribunale di opinione, promosso da attivisti e studiosi: non ha valore giuridico."}
+  - {id: melvin, tipo: secondaria, citazione: "J. Melvin, The Army and the Indonesian Genocide, 2018", nota: "Storica australiana; usa circa 3.000 pagine di documenti militari di Aceh."}
+  - {id: robinson, tipo: secondaria, citazione: "G. B. Robinson, The Killing Season, 2018", nota: "Storico, già collaboratore di Amnesty International e dell’ONU."}
+  - {id: roosa, tipo: secondaria, citazione: "J. Roosa, Pretext for Mass Murder, 2006"}
+  - {id: cribb, tipo: secondaria, citazione: "R. Cribb (a cura di), The Indonesian Killings of 1965-1966, 1990"}
+  - {id: fealy, tipo: secondaria, citazione: "G. Fealy, K. McGregor, «Nahdlatul Ulama and the Killings of 1965-66», Indonesia 89, 2010"}
+  - {id: propaganda, tipo: secondaria, citazione: "Propaganda Archive, «Lubang Buaya, 1965», studio sulla propaganda dell’esercito e britannica", nota: "Consultato attraverso una sintesi."}
+  - {id: eroe, tipo: secondaria, citazione: "Human Rights Watch e agenzie di stampa, su Suharto eroe nazionale, 10 novembre 2025", nota: "Organizzazione non governativa, contraria alla decisione."}

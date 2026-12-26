@@ -1,0 +1,124 @@
+id: herero-nama
+titolo: Lo sterminio degli herero e dei nama
+inizio: 1904
+fine: 1908
+dataTesto: 1904-1908
+periodoLocale: Africa tedesca del Sud-Ovest, oggi Namibia; Germania imperiale
+luoghi:
+  - {nome: Waterberg, lat: -20.42, lon: 17.23}
+  - {nome: Shark Island, lat: -26.64, lon: 15.15}
+aree: [africa-subsahariana, europa]
+temi: [colonialismo, guerre, diritti]
+inBreve: "Nella colonia tedesca dell’attuale Namibia gli herero, e poi i nama, si ribellano alla perdita di terra e bestiame. L’esercito li sconfigge, li spinge nel deserto e rinchiude i superstiti in campi. Muoiono decine di migliaia di persone. È spesso chiamato il primo genocidio del Novecento."
+antefatti:
+  - {quando: "1884-1885", testo: "La Germania proclama un protettorato su terre abitate da herero, nama e altri popoli. Le potenze europee si accordano a Berlino sulle regole per prendersi l’Africa.", fonti: [gewald, zimmerer], evento: congo}
+  - {quando: "1893", testo: "I soldati tedeschi attaccano di sorpresa il campo nama di Hornkranz e uccidono molte donne e bambini. Hendrik Witbooi è poi costretto a un trattato.", fonti: [witbooi, gewald]}
+  - {quando: "1897-1903", testo: "La peste bovina distrugge gran parte delle mandrie herero. Commercianti che vendono a credito si prendono bestiame, e coloni e ferrovia avanzano sulla terra.", fonti: [maharero, gewald]}
+fatti:
+  - {testo: "Nel gennaio 1904 gli herero insorsero e uccisero oltre cento coloni e soldati, in grande maggioranza uomini.", fonti: [gewald, hull]}
+  - {testo: "Dopo la battaglia del Waterberg, nell’agosto 1904, i superstiti fuggirono nel deserto dell’Omaheke. Le truppe ne sbarrarono i margini e i pozzi: moltissimi morirono di sete.", fonti: [generalstab, hull]}
+  - {testo: "Il 2 ottobre 1904 il generale von Trotha ordinò che ogni herero trovato entro i confini tedeschi, armato o no, fosse fucilato, e che non si accogliessero più donne e bambini. Berlino fece ritirare l’ordine in dicembre.", fonti: [ordine, bundestag]}
+  - {testo: "I superstiti herero, e i nama insorti dall’ottobre 1904, finirono in campi e al lavoro forzato. Le stesse autorità tedesche contarono 7.682 morti nei campi, circa la metà dei prigionieri.", fonti: [erichsen, zimmerer]}
+  - {testo: "Le stime dei morti vanno da circa 24.000 a 100.000 herero e intorno a 10.000 nama. L’incertezza dipende soprattutto da quanti fossero prima della guerra, perché nessuno li aveva contati.", fonti: [zimmerer, lau, hull]}
+potere:
+  rapporto: "Un impero industriale mandò migliaia di soldati con mitragliatrici e artiglieria contro popoli di allevatori, che combattevano con le famiglie e le mandrie al seguito."
+  giustificazione: "Berlino parlò di ribellione, di vendetta per i coloni uccisi e di sicurezza della colonia. Trotha parlò di una lotta tra razze."
+  riscontro: "La colonia sorgeva su terra altrui. L’uccisione di coloni non spiega l’ordine di sparare su chi non era armato, né i campi quando la guerra era già vinta. Terra e bestiame dei vinti furono confiscati."
+  fonti: [ordine, maharero, zimmerer]
+bilancio:
+  vantaggio: "I coloni e lo Stato tedesco, che ebbero terre, bestiame e lavoro forzato."
+  danno: "Gli herero, che persero forse più della metà del popolo e quasi tutta la terra, e i nama. Anche i san furono perseguitati negli anni seguenti."
+  prevale: "La Germania, che però perse la colonia nel 1915. Gran parte della terra agricola commerciale è rimasta a lungo a proprietari bianchi."
+  fonti: [zimmerer, gewald, dichiarazione]
+prospettive:
+  - parte: Herero
+    ruolo: vittima
+    sintesi: "Ci hanno preso il bestiame, la terra e la dignità."
+    racconto: "Samuel Maharero scrisse al governatore che la guerra era nata dai commercianti e dalle violenze impunite. I sopravvissuti raccontarono la sete, i pozzi sorvegliati e i campi. La memoria vive ancora nelle cerimonie e nelle famiglie."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare terra, mandrie e autonomia."
+      timori: "Finire in riserve, indebitati e senza bestiame."
+      convinzioni: "Il bestiame è il legame con gli antenati, non solo ricchezza."
+    lente: "Molte testimonianze furono raccolte nel 1918 dai britannici, che volevano tenersi la colonia. Studi successivi le hanno in gran parte confermate."
+    fonti: [maharero, bluebook, gewald]
+  - parte: Nama
+    ruolo: vittima
+    sintesi: "Questa terra è nostra, e non ne siamo padroni per vostra concessione."
+    racconto: "Witbooi aveva scritto per anni in difesa dell’indipendenza dei capi africani. Dopo il trattato combatté a fianco dei tedeschi, anche contro gli herero. Nell’ottobre 1904 insorse; morì in battaglia nel 1905."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare liberi sulla propria terra."
+      timori: "Subire la sorte vista toccare agli herero."
+      convinzioni: "Ogni capo è signore del suo Paese, come i re d’Europa."
+    fonti: [witbooi, erichsen]
+  - parte: Comandi militari tedeschi
+    ruolo: responsabile
+    sintesi: "La nazione herero deve sparire o andarsene."
+    racconto: "Trotha difese il terrore come metodo. La storia ufficiale dello Stato maggiore descrisse con orgoglio il deserto che completava l’opera delle armi."
+    voce: diretta
+    motivi:
+      obiettivi: "Una vittoria totale e il prestigio dell’esercito."
+      timori: "Una guerriglia lunga e costosa."
+      convinzioni: "Tra razze non c’è pace possibile, vince la più forte."
+    lente: "La storia ufficiale fu scritta per celebrare la campagna: proprio per questo le sue ammissioni pesano."
+    fonti: [ordine, generalstab, hull]
+  - parte: Coloni e governo civile
+    ruolo: responsabile
+    sintesi: "Vogliamo la terra, ma anche la manodopera."
+    racconto: "I coloni piangevano parenti uccisi e chiedevano punizioni dure. Il governatore Leutwein si oppose allo sterminio, soprattutto perché privava la colonia di braccia. In patria socialdemocratici come Bebel denunciarono la guerra in Parlamento."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, bestiame e lavoratori."
+      timori: "Un’altra rivolta e altri familiari uccisi."
+      convinzioni: "La colonizzazione è un diritto dei popoli civili."
+    fonti: [zimmerer, hull]
+  - parte: Germania e Namibia di oggi
+    ruolo: osservatore
+    sintesi: "Genocidio, ma senza la parola risarcimento."
+    racconto: "Nel 2021 i due governi hanno siglato una dichiarazione che riconosce un genocidio «dalla prospettiva odierna» e promette 1,1 miliardi di euro in trent’anni. Molte organizzazioni herero e nama la rifiutano, perché escluse dal negoziato."
+    voce: diretta
+    interessi: "Berlino vuole evitare un precedente giuridico; Windhoek cerca fondi e buoni rapporti; i discendenti chiedono di trattare in prima persona."
+    fonti: [dichiarazione, tribunale]
+intreccio: "Gli herero combattevano per conservare un modo di vita, i coloni per crearne uno nuovo sulla stessa terra. L’esercito trasformò lo scontro in una guerra di annientamento. Quando Berlino fermò l’ordine, il sistema dei campi continuò a uccidere."
+vociMancanti: "I san e i damara, coinvolti e quasi mai nominati. Le donne costrette a servire nei campi e a ripulire teschi spediti in Germania per studi razziali."
+valutazione:
+  consenso:
+    - {testo: "L’ordine di Trotha è autentico, e le morti nel deserto e nei campi furono di massa.", fonti: [ordine, hull, zimmerer]}
+    - {testo: "La maggior parte degli storici parla di genocidio.", fonti: [zimmerer, gewald, bundestag]}
+  contesi:
+    - {testo: "Le cifre e l’intenzione. Brigitte Lau contestò numeri e parola genocidio; la maggioranza degli studiosi ha respinto la sua tesi, pur riconoscendo che le cifre sono incerte.", fonti: [lau, zimmerer]}
+    - {testo: "Se vi sia una linea diretta verso i crimini nazisti. Zimmerer vede continuità; Hull insiste sulla cultura militare; altri invitano alla prudenza.", fonti: [zimmerer, hull]}
+  miti:
+    - {mito: "L’ordine fu solo una minaccia, senza effetti.", realta: "Le truppe chiusero davvero il deserto e spararono su chi tornava. La maggior parte delle morti avvenne prima e intorno a quei mesi, e continuò nei campi.", fonti: [generalstab, hull, erichsen]}
+certezza: {livello: alto, motivazione: "I fatti sono provati dagli stessi documenti tedeschi. Il numero dei morti resta una stima molto ampia."}
+conseguenze:
+  breve:
+    - {testo: "Confisca di quasi tutta la terra e del bestiame di herero e nama, obbligo di lavoro e controllo degli spostamenti.", fonti: [zimmerer, gewald]}
+  lungo:
+    - {testo: "Dopo la conquista del 1915 il Sudafrica governò il Paese ed estese qui l’apartheid. La Namibia è indipendente dal 1990.", fonti: [gewald]}
+    - {testo: "La dichiarazione del 2021 è contestata davanti all’Alta corte di Windhoek. Nel novembre 2025 i giudici hanno rifiutato, per ora, di chiamare in causa la Germania.", fonti: [tribunale]}
+lettura:
+  testo:
+    - "La paura e il lutto dei coloni erano reali. Ma vivevano su una terra presa ad altri, e la risposta alla rivolta non fu fermare chi aveva ucciso: fu cancellare un popolo e tenersi ciò che possedeva."
+    - "Qui non serve scegliere a chi credere. L’ordine, i conteggi dei morti e il vanto della vittoria vengono dai responsabili. Anche dove il numero esatto manca, il fatto è scritto da chi lo compì."
+  fonti: [ordine, generalstab, maharero, zimmerer]
+collegati:
+  - {id: congo, nota: "Negli stessi anni, un altro sistema coloniale di violenza in Africa."}
+  - {id: tasmania, nota: "Un altro popolo quasi distrutto da una colonia di insediamento."}
+  - {id: shoah, nota: "Se vi sia un legame tra i due crimini tedeschi è discusso dagli storici."}
+  - {id: apartheid, nota: "Il sistema che il Sudafrica estese poi anche alla Namibia."}
+fonti:
+  - {id: ordine, tipo: primaria, citazione: "L. von Trotha, proclama agli herero, 2 ottobre 1904", nota: "Parole del responsabile. Copia tedesca al Bundesarchiv, testo in otjiherero negli archivi del Botswana. Consultato attraverso edizioni e studi."}
+  - {id: maharero, tipo: primaria, citazione: "S. Maharero, lettera al governatore T. Leutwein, 6 marzo 1904", nota: "Voce del capo herero, a guerra iniziata."}
+  - {id: witbooi, tipo: primaria, citazione: "H. Witbooi, diari e lettere, 1884-1905", nota: "Voce del capo nama."}
+  - {id: generalstab, tipo: primaria, citazione: "Grande stato maggiore tedesco, Die Kämpfe der deutschen Truppen in Südwestafrika, 1906-1907", nota: "Storia ufficiale di chi condusse la guerra."}
+  - {id: bluebook, tipo: primaria, citazione: "Union of South Africa, Report on the Natives of South-West Africa and Their Treatment by Germany, 1918", nota: "Raccolto dai britannici, interessati a tenersi la colonia. Contiene testimonianze giurate di africani."}
+  - {id: dichiarazione, tipo: primaria, citazione: "Governi di Germania e Namibia, dichiarazione congiunta, maggio 2021", nota: "Siglata, non ratificata. Posizione di due Stati, contestata da molti discendenti."}
+  - {id: tribunale, tipo: secondaria, citazione: "The Namibian e altri giornali, sulla causa davanti all’Alta corte di Windhoek, 2023-2026", nota: "Stampa namibiana."}
+  - {id: bundestag, tipo: secondaria, citazione: "Servizi scientifici del Bundestag, WD 1 - 018/21, 2021", nota: "Ufficio studi del Parlamento tedesco."}
+  - {id: gewald, tipo: secondaria, citazione: "J.-B. Gewald, Herero Heroes, 1999", nota: "Storico olandese, lavora anche su fonti herero."}
+  - {id: zimmerer, tipo: secondaria, citazione: "J. Zimmerer, J. Zeller (a cura di), Völkermord in Deutsch-Südwestafrika, 2003", nota: "Storici tedeschi."}
+  - {id: hull, tipo: secondaria, citazione: "I. V. Hull, Absolute Destruction, 2005", nota: "Storica americana, sulla cultura dell’esercito tedesco."}
+  - {id: erichsen, tipo: secondaria, citazione: "C. W. Erichsen, «The angel of death has descended violently among them», 2005", nota: "Sui campi di concentramento."}
+  - {id: lau, tipo: secondaria, citazione: "B. Lau, «Uncertain Certainties», 1989", nota: "Contesta la tesi del genocidio; posizione minoritaria."}

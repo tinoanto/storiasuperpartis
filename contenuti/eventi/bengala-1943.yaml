@@ -1,0 +1,114 @@
+id: bengala-1943
+titolo: La carestia del Bengala
+inizio: 1943
+fine: 1944
+dataTesto: 1943-1944
+periodoLocale: India britannica; seconda guerra mondiale
+luoghi:
+  - {nome: Calcutta, lat: 22.57, lon: 88.36}
+  - {nome: Midnapore, lat: 22.42, lon: 87.32}
+aree: [asia-meridionale, europa]
+temi: [colonialismo, economia, epidemie, guerre]
+inBreve: "Durante la guerra contro il Giappone, nel Bengala governato dai britannici muoiono di fame e malattie forse due o tre milioni di persone. Non fu uno sterminio voluto. Ma chi governava mise altre priorità davanti a quelle vite, e per mesi negò la carestia."
+antefatti:
+  - {quando: "1770 e dopo", testo: "Pochi anni dopo la conquista della Compagnia delle Indie una carestia uccide milioni di persone in Bengala. Altre seguono nell’Ottocento. Nel 1880 nascono i codici per affrontarle.", fonti: [ograda, mukherjee]}
+  - {quando: "1942", testo: "Il Giappone occupa la Birmania, da cui arrivava riso. Le autorità britanniche tolgono riso e decine di migliaia di barche dalle coste, perché non cadano in mano al nemico: pescatori e trasporti sono rovinati.", fonti: [commissione, mukherjee]}
+  - {quando: "Agosto-ottobre 1942", testo: "Il movimento «Lasciate l’India» è represso e i capi del Congresso incarcerati. In ottobre un ciclone devasta la costa e una malattia colpisce il riso.", fonti: [commissione, mukherjee, tauger]}
+fatti:
+  - {testo: "Nel 1943 il prezzo del riso si moltiplicò. Lavoratori senza terra, pescatori e artigiani non poterono più comprarlo, mentre a Calcutta il cibo era riservato a industrie di guerra, uffici ed esercito.", fonti: [sen, commissione]}
+  - {testo: "Il governo provinciale non dichiarò mai ufficialmente la carestia prevista dai codici. In agosto le fotografie del giornale The Statesman la resero innegabile.", fonti: [statesman, commissione, ograda]}
+  - {testo: "Il 4 agosto 1943 il gabinetto di guerra di Londra concesse molto meno grano di quanto chiesto dal governo dell’India: 150.000 tonnellate tra orzo e frumento. Altre partite seguirono fino al 1944, dopo ripetute richieste.", fonti: [amery, wavell, masani, mukerjee]}
+  - {testo: "La commissione ufficiale stimò un milione e mezzo di morti. Gli studi successivi vanno da 0,8 a 3,8 milioni; molti si collocano tra 2 e 3. Gran parte morì di malaria, colera e vaiolo su corpi indeboliti.", fonti: [commissione, ograda, sen]}
+potere:
+  rapporto: "Il Bengala dipendeva da un governo nominato a Londra. Un ministero locale eletto gestiva parte del cibo, ma guerra, navi, moneta ed esportazioni erano decise dai britannici."
+  giustificazione: "Londra invocò la guerra, la mancanza di navi e gli speculatori indiani."
+  riscontro: "La penuria di navi era reale. Ma le navi si assegnavano per priorità, e i bengalesi contarono poco. Anche commercianti, politici locali e altre province aggravarono la fame."
+  fonti: [amery, wavell, ograda, commissione]
+bilancio:
+  vantaggio: "Lo sforzo bellico britannico, e chi aveva scorte di riso o terre da comprare a poco."
+  danno: "I braccianti, i pescatori, le caste basse e i poveri delle campagne. Molte donne furono abbandonate o costrette a prostituirsi."
+  prevale: "Nessuno sul momento. L’autorità morale del dominio britannico ne uscì distrutta, quattro anni prima dell’indipendenza."
+  fonti: [mukherjee, sen, ograda]
+prospettive:
+  - parte: Poveri delle campagne bengalesi
+    ruolo: vittima
+    sintesi: "Dateci almeno l’acqua del riso."
+    racconto: "Chi arrivava a Calcutta mendicava l’acqua di cottura del riso. Il disegnatore Chittaprosad percorse Midnapore e ritrasse gli affamati con i loro nomi. Quasi tutte le copie del suo opuscolo furono distrutte dalle autorità."
+    voce: altrui
+    motivi:
+      obiettivi: "Mangiare e tenere unita la famiglia."
+      timori: "Vendere la terra, gli attrezzi, infine i figli."
+      convinzioni: "Il padrone e il governo hanno il dovere di nutrire chi lavora."
+    lente: "Le parole dei morti ci arrivano da artisti, giornalisti e inchieste."
+    fonti: [chittaprosad, mukherjee]
+  - parte: Gabinetto di guerra di Londra
+    ruolo: responsabile
+    sintesi: "Prima la guerra, le navi non bastano."
+    racconto: "I verbali mostrano rinvii e invii ridotti. Il ministro per l’India Amery annotò frasi sprezzanti di Churchill sugli indiani. Nell’aprile 1944 Churchill chiese navi a Roosevelt, che rifiutò."
+    voce: diretta
+    motivi:
+      obiettivi: "Vincere la guerra e nutrire la Gran Bretagna e i fronti europei."
+      timori: "Perdere navi e indebolire gli sbarchi in preparazione."
+      convinzioni: "Gli indiani esagerano e in parte sono responsabili della propria fame."
+    lente: "Amery e Wavell erano in contrasto con Churchill, ma scrivevano dall’interno del suo stesso governo."
+    fonti: [amery, wavell, masani]
+  - parte: Viceré e amministrazione in India
+    ruolo: responsabile
+    sintesi: "Abbiamo chiesto grano, ce lo hanno negato."
+    racconto: "Linlithgow non visitò mai le zone colpite. Il successore Wavell impiegò l’esercito per distribuire cibo, minacciò le dimissioni e scrisse che Londra aveva trattato l’India con trascuratezza, ostilità e disprezzo."
+    voce: diretta
+    motivi:
+      obiettivi: "Mantenere l’ordine, l’esercito e la produzione di guerra."
+      timori: "Il panico, nuove rivolte e un’invasione giapponese."
+      convinzioni: "Ammettere la mancanza di riso peggiorerebbe l’accaparramento."
+    fonti: [wavell, commissione, ograda]
+  - parte: Politici e commercianti del Bengala
+    ruolo: responsabile
+    sintesi: "La colpa è del governo, dei rivali, dell’altra comunità."
+    racconto: "Il ministero della Lega musulmana, guidato da Nazimuddin, sostenne che il riso c’era. Le grandi ditte incaricate degli acquisti guadagnarono, e i partiti si accusarono a vicenda anche su base religiosa."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare potere e profitti."
+      timori: "Essere additati come responsabili."
+      convinzioni: "Il mercato e la propria comunità vengono prima."
+    fonti: [commissione, mukherjee]
+intreccio: "La guerra tolse riso, barche e navi. Chi aveva denaro comprò di più per paura, e i prezzi salirono. Ogni livello di governo temette il panico più della fame e scaricò la colpa sull’altro. Il conto fu pagato da chi non aveva voce né voto."
+vociMancanti: "I milioni di morti senza nome. Le donne scomparse nei bordelli delle città. I soldati, indiani e stranieri, che divisero le razioni con gli affamati."
+valutazione:
+  consenso:
+    - {testo: "La carestia non fu un effetto inevitabile della natura: scelte di guerra, prezzi e ritardi del governo furono decisivi.", fonti: [sen, ograda, mishra]}
+  contesi:
+    - {testo: "Se il cibo mancasse davvero. Per Sen ce n’era a sufficienza, ma i poveri non potevano comprarlo. Per Tauger e altri il raccolto era stato molto scarso; Ó Gráda vede una penuria reale che il governo negò.", fonti: [sen, tauger, ograda]}
+    - {testo: "Quanto pesò Churchill. Mukerjee lo ritiene tra i principali responsabili; Masani risponde che la guerra limitava le navi e che oltre un milione di tonnellate arrivò entro la fine del 1944.", fonti: [mukerjee, masani]}
+  miti:
+    - {mito: "Fu colpa della siccità.", realta: "Uno studio sull’umidità dei suoli mostra che, a differenza di altre carestie indiane, quella del 1943 non coincise con una grave siccità.", fonti: [mishra]}
+    - {mito: "Churchill provocò la carestia per sterminare i bengalesi.", realta: "Nessun documento prova un piano di sterminio. I documenti provano disprezzo, ritardi e priorità che costarono molte vite.", fonti: [amery, ograda, masani]}
+certezza: {livello: medio, motivazione: "La catastrofe è certa e ben documentata. Numero dei morti e peso di ciascuna causa restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Epidemie fino al 1944 e oltre, vendite forzate di terre e famiglie disperse.", fonti: [sen, commissione]}
+  lungo:
+    - {testo: "La fame inasprì l’odio tra comunità che esplose a Calcutta nel 1946 e poi nella spartizione.", fonti: [mukherjee]}
+    - {testo: "Gli studi di Sen, che da bambino ne fu testimone, cambiarono il modo di capire le carestie nel mondo.", fonti: [sen, ograda]}
+lettura:
+  testo:
+    - "Paragonare questa carestia a uno sterminio deciso a tavolino sarebbe falso. Chiamarla sfortuna di guerra lo sarebbe altrettanto. Chi governava senza consenso aveva il potere di far arrivare cibo e di dire la verità, e fece l’una e l’altra cosa tardi."
+    - "La stessa domanda vale per ogni impero: chi conta quando le risorse non bastano? La guerra contro il Giappone e la Germania nazista aveva ragioni forti. Chi ne pagò il prezzo in Bengala non era stato interpellato."
+  fonti: [amery, wavell, commissione, ograda]
+collegati:
+  - {id: spartizione-india, nota: "Quattro anni dopo il Bengala fu diviso."}
+  - {id: holodomor, nota: "Un’altra carestia in cui contarono le scelte di governo, con responsabilità diverse."}
+  - {id: hiroshima, nota: "La guerra contro il Giappone, che qui fece da sfondo e da giustificazione."}
+fonti:
+  - {id: commissione, tipo: primaria, citazione: "Famine Inquiry Commission, Report on Bengal, 1945", nota: "Commissione nominata dal governo coloniale. Criticò le autorità locali e fu più cauta su Londra."}
+  - {id: amery, tipo: primaria, citazione: "L. Amery, The Empire at Bay. Diaries 1929-1945, 1988", nota: "Ministro per l’India: testimone interno, spesso in contrasto con Churchill. Consultato attraverso studi."}
+  - {id: wavell, tipo: primaria, citazione: "A. Wavell, The Viceroy’s Journal, 1973", nota: "Viceré britannico, critico verso il proprio governo. Consultato attraverso studi."}
+  - {id: statesman, tipo: primaria, citazione: "The Statesman, Calcutta, fotografie e articoli, dal 22 agosto 1943", nota: "Giornale di proprietà britannica."}
+  - {id: chittaprosad, tipo: primaria, citazione: "Chittaprosad, Hungry Bengal, 1943", nota: "Artista vicino al Partito comunista indiano."}
+  - {id: sen, tipo: secondaria, citazione: "A. Sen, Poverty and Famines, 1981", nota: "Economista indiano, premio Nobel."}
+  - {id: ograda, tipo: secondaria, citazione: "C. Ó Gráda, «Sufficiency and Sufficiency and Sufficiency», University College Dublin, 2010, e Eating People Is Wrong, 2015", nota: "Storico irlandese dell’economia, specialista di carestie."}
+  - {id: tauger, tipo: secondaria, citazione: "M. Tauger, «Entitlement, Shortage and the 1943 Bengal Famine», Journal of Peasant Studies, 2003", nota: "Sostiene che il raccolto fosse molto scarso."}
+  - {id: mukherjee, tipo: secondaria, citazione: "J. Mukherjee, Hungry Bengal, 2015", nota: "Molto critico verso il governo britannico e le élite locali."}
+  - {id: mukerjee, tipo: secondaria, citazione: "M. Mukerjee, Churchill’s Secret War, 2010", nota: "Atto d’accusa contro Churchill."}
+  - {id: masani, tipo: secondaria, citazione: "Z. Masani, «Churchill and the Genocide Myth», The Critic, 2020", nota: "Difesa di Churchill."}
+  - {id: mishra, tipo: secondaria, citazione: "V. Mishra et al., «Drought and Famine in India, 1870-2016», Geophysical Research Letters, 2019", nota: "Studio scientifico, consultato attraverso la stampa."}

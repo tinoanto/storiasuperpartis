@@ -95,6 +95,7 @@ collegati:
   - {id: haiti, nota: "Altro lavoro forzato per un prodotto richiesto in Europa."}
   - {id: adua, nota: "Negli stessi anni l’Etiopia riuscì a evitare la spartizione."}
   - {id: ruanda, nota: "Il dominio belga nella regione dei Grandi Laghi e le sue eredità."}
+  - {id: herero-nama, nota: "Negli stessi anni, lo sterminio nella colonia tedesca vicina."}
 fonti:
   - {id: berlino, tipo: primaria, citazione: "Atto generale della conferenza di Berlino, 26 febbraio 1885"}
   - {id: williams, tipo: primaria, citazione: "G. W. Williams, lettera aperta a Leopoldo II, 18 luglio 1890"}

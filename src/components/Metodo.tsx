@@ -1,7 +1,9 @@
 import { NOMI_AREE } from '../lib/etichette'
-import { AREE, type Evento } from '../lib/schema'
+import { CATALOGO_CONFLITTI, copertura, EPOCHE } from '../lib/copertura'
+import type { Evento } from '../lib/schema'
 
 export function Metodo({ eventi }: { eventi: Evento[] }) {
+  const { griglia, guerre } = copertura(eventi)
   return (
     <article className="scheda metodo">
       <header>
@@ -51,17 +53,23 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
         </section>
         <section>
           <h2>Che cosa manca</h2>
-          <p>La raccolta è molto parziale. Mostrare le lacune aiuta a non scambiare le schede presenti per tutta la storia.</p>
-          <table>
-            <thead><tr><th scope="col">Area</th><th scope="col">Schede</th></tr></thead>
-            <tbody>
-              {AREE.map((a) => {
-                const n = eventi.filter((e) => e.aree.includes(a)).length
-                return <tr key={a}><th scope="row">{NOMI_AREE[a]}</th><td><span className="quota" style={{ width: `${n * 0.8}rem` }} />{n}</td></tr>
-              })}
-            </tbody>
-          </table>
-          <p>Un evento può appartenere a più aree. Le schede su eventi in corso indicano la data dell’ultimo aggiornamento.</p>
+          <p>La raccolta è molto parziale: {eventi.length} eventi. Nessuno ha mai contato tutti gli eventi storici, perché non esiste una regola condivisa su che cosa sia un evento. Una percentuale sul totale sarebbe inventata.</p>
+          <p>Per farsi un’idea basta un solo genere di eventi. Il Conflict Catalog dello studioso americano P. Brecke elenca {CATALOGO_CONFLITTI.totale.toLocaleString('it-IT', { useGrouping: 'always' })} conflitti con almeno 32 morti tra il 1400 e il 2000, e il suo autore lo considera incompleto. Le schede di guerra iniziate in quegli anni sono qui {guerre}.</p>
+          <p>La tabella mostra dove ci sono schede e dove no. Una casella vuota non vuol dire che lì non sia successo nulla.</p>
+          <div className="scorri" tabIndex={0} role="region" aria-label="Schede per area ed epoca">
+            <table className="griglia-copertura">
+              <thead><tr><th scope="col">Area</th>{EPOCHE.map((p) => <th key={p.nome} scope="col">{p.nome}</th>)}</tr></thead>
+              <tbody>
+                {griglia.map((r) => (
+                  <tr key={r.area}>
+                    <th scope="row">{NOMI_AREE[r.area]}</th>
+                    {r.conteggi.map((n, i) => <td key={EPOCHE[i].nome} className={n ? 'piena' : ''}>{n || <span aria-label="nessuna scheda">–</span>}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p>Un evento può appartenere a più aree ed epoche. Le schede su eventi in corso indicano la data dell’ultimo aggiornamento.</p>
         </section>
       </div>
     </article>

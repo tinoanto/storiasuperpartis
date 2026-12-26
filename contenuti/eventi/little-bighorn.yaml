@@ -86,6 +86,7 @@ lettura:
 collegati:
   - {id: adua, nota: "Due vittorie contro eserciti coloniali con esiti politici opposti."}
   - {id: sahul, nota: "Terra, diritto e popoli originari."}
+  - {id: circassi, nota: "Negli stessi anni l’Impero russo svuota il Caucaso."}
 fonti:
   - {id: laramie, tipo: primaria, citazione: "Trattato di Fort Laramie, 1868"}
   - {id: legno, tipo: primaria, citazione: "Wooden Leg, in T. B. Marquis, A Warrior Who Fought Custer, 1931", nota: "Testimonianza cheyenne raccolta decenni dopo, soprattutto nella lingua dei segni delle Pianure."}

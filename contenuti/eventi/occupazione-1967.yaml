@@ -111,6 +111,7 @@ collegati:
   - {id: palestina-1948, nota: "Da dove vengono i profughi e la paura."}
   - {id: gaza, nota: "Che cosa è accaduto dopo."}
   - {id: apartheid, nota: "Il termine di paragone usato, e contestato, per la Cisgiordania."}
+  - {id: timor-est, nota: "Un’altra occupazione respinta dall’ONU, finita con un voto."}
 fonti:
   - {id: onu242, tipo: primaria, citazione: "Consiglio di sicurezza dell’ONU, risoluzione 242, 22 novembre 1967", nota: "Se chieda il ritiro da tutti i territori o solo da alcuni è discusso, per una differenza tra testo inglese e francese."}
   - {id: onu3743, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 37/43, 3 dicembre 1982"}

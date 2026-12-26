@@ -4,6 +4,7 @@ import { filtra, SENZA_FILTRI, type Filtri } from '../lib/filtri'
 import type { Evento } from '../lib/schema'
 import { TUTTO } from '../lib/tempo'
 import { Certezza } from './Certezza'
+import { Copertura } from './Copertura'
 import { LineaTempo } from './LineaTempo'
 import { Mappa } from './Mappa'
 
@@ -39,6 +40,7 @@ export function Esplora({ eventi, filtri, setFiltri }: Props) {
   return (
     <div className="esplora">
       <h1 className="solo-lettore">Esplora la storia</h1>
+      <Copertura eventi={eventi} />
       <details className="filtri" open={matchMedia('(min-width: 760px)').matches || undefined}>
         <summary>Filtri{scelti ? ` (${scelti})` : ''}</summary>
         {gruppo('aree', 'Area', NOMI_AREE, (a) => eventi.filter((e) => e.aree.includes(a)).length)}

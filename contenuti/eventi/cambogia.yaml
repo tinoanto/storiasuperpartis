@@ -104,6 +104,8 @@ lettura:
 collegati:
   - {id: holodomor, nota: "Requisizioni e fame prodotte da un progetto politico."}
   - {id: ruanda, nota: "Un altro genocidio che le potenze scelsero di non vedere."}
+  - {id: indonesia-1965, nota: "Uno sterminio politico di segno opposto, dieci anni prima."}
+  - {id: timor-est, nota: "Negli stessi anni, una tragedia molto meno raccontata in Occidente."}
 fonti:
   - {id: polpot, tipo: primaria, citazione: "Pol Pot, discorso del 27 settembre 1977", nota: "Parole del principale responsabile."}
   - {id: vannnath, tipo: primaria, citazione: "Vann Nath, A Cambodian Prison Portrait, 1998", nota: "Pittore, uno dei pochi sopravvissuti di S-21."}

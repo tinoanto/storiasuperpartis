@@ -13,7 +13,7 @@ inBreve: "La Gran Bretagna lascia l’India e la divide in due Stati, India e Pa
 antefatti:
   - {quando: "1757-1858", testo: "Prima la Compagnia delle Indie, poi la Corona britannica prendono il controllo dell’India.", fonti: [khan]}
   - {quando: "1909", testo: "La riforma coloniale crea elettori separati per religione. L’appartenenza diventa una regola della politica.", fonti: [talbot, jalal]}
-  - {quando: "1943", testo: "Sotto il governo britannico, in guerra, una carestia uccide da due a tre milioni di persone o più in Bengala. Il cibo c’era, dicono molti studi, ma prezzi e scelte politiche lo resero irraggiungibile.", fonti: [mukherjee, ograda]}
+  - {quando: "1943", testo: "Sotto il governo britannico, in guerra, una carestia uccide da due a tre milioni di persone o più in Bengala. Il cibo c’era, dicono molti studi, ma prezzi e scelte politiche lo resero irraggiungibile.", fonti: [mukherjee, ograda], evento: bengala-1943}
   - {quando: "Agosto 1946", testo: "A Calcutta migliaia di persone muoiono in pochi giorni di scontri tra indù e musulmani. La violenza si estende ad altre regioni.", fonti: [khan, talbot]}
 fatti:
   - {testo: "L’indipendenza arrivò il 14 e 15 agosto 1947. Il confine, tracciato in poche settimane da Cyril Radcliffe, fu reso pubblico solo il 17.", fonti: [radcliffe, khan]}
@@ -99,6 +99,7 @@ lettura:
 collegati:
   - {id: palestina-1948, nota: "Un’altra divisione lasciata dalla Gran Bretagna negli stessi mesi."}
   - {id: kalinga, nota: "Lo Stato indiano scelse come emblema un capitello di Ashoka, simbolo di convivenza."}
+  - {id: bengala-1943, nota: "La carestia che precedette di quattro anni la spartizione."}
 fonti:
   - {id: lahore, tipo: primaria, citazione: "Lega musulmana, risoluzione di Lahore, marzo 1940", nota: "Il testo non contiene la parola Pakistan."}
   - {id: jinnah, tipo: primaria, citazione: "M. A. Jinnah, discorso all’Assemblea costituente del Pakistan, 11 agosto 1947"}

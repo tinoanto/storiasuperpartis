@@ -1,0 +1,109 @@
+id: circassi
+titolo: La cacciata dei circassi
+inizio: 1860
+fine: 1867
+dataTesto: 1860-1867
+periodoLocale: Fine della guerra del Caucaso; Impero russo e Impero ottomano
+luoghi:
+  - {nome: Krasnaja Poljana, lat: 43.68, lon: 40.21}
+  - {nome: Trebisonda, lat: 41.0, lon: 39.72}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, migrazioni, colonialismo]
+inBreve: "Dopo decenni di guerra la Russia svuota le montagne del Caucaso nordoccidentale. Incendia i villaggi e impone ai circassi di trasferirsi in pianura o partire per l’Impero ottomano. Centinaia di migliaia si imbarcano; moltissimi muoiono di fame, malattie e naufragi. In Occidente è quasi sconosciuto."
+antefatti:
+  - {quando: "1763-1829", testo: "La Russia costruisce fortezze e avanza verso il Caucaso. Con il trattato di Adrianopoli gli ottomani le cedono la costa circassa, che non controllavano davvero. Nessuno consulta gli abitanti.", fonti: [richmond, kreiten]}
+  - {quando: "1830-1859", testo: "I circassi resistono con incursioni e guerriglia. I russi rispondono bruciando villaggi e raccolti. Nel 1859 cade la resistenza nel Caucaso orientale, e l’esercito si concentra su di loro.", fonti: [richmond, holquist]}
+  - {quando: "1857-1860", testo: "Il generale Miljutin propone di allontanare i montanari e mettere coloni cosacchi al loro posto. Il piano diventa politica dello Stato.", fonti: [miljutin, holquist]}
+fatti:
+  - {testo: "Dal 1860 al 1864 le truppe del generale Evdokimov avanzarono valle per valle, distrussero gli insediamenti e fondarono villaggi cosacchi.", fonti: [berze, richmond, holquist]}
+  - {testo: "Ai circassi fu data una scelta: trasferirsi in pianura sotto controllo russo o partire per l’Impero ottomano. La grande maggioranza partì, spesso senza cibo né navi sufficienti.", fonti: [berze, kreiten]}
+  - {testo: "Il 21 maggio 1864, calendario giuliano, l’esercito celebrò la fine della guerra con una parata nella valle dell’attuale Krasnaja Poljana.", fonti: [richmond]}
+  - {testo: "Lo storico imperiale Berže contò circa 493.000 partiti tra il 1858 e il 1864, compresi altri popoli del Caucaso. Studi recenti stimano fino a un milione di musulmani giunti dal Caucaso del Nord fino alla prima guerra mondiale.", fonti: [berze, hamed]}
+  - {testo: "I morti non furono contati. Le stime vanno da circa 150.000 a oltre un milione, secondo chi si include e quale popolazione di partenza si accetta. Le più alte sono contestate.", fonti: [richmond, hamed]}
+potere:
+  rapporto: "Un impero con uno dei più grandi eserciti d’Europa contro comunità di montagna senza Stato né artiglieria adeguata, divise tra loro."
+  giustificazione: "La Russia parlò di sicurezza della frontiera e della costa, di incursioni e del commercio di schiavi praticato anche da circassi."
+  riscontro: "Incursioni e tratta erano reali. Ma i piani russi parlano di svuotare la terra e darla ad altri, e la cacciata colpì tutti, donne e bambini compresi. L’Impero ottomano invitò i musulmani, poi non seppe accoglierli."
+  fonti: [miljutin, berze, holquist, hamed]
+bilancio:
+  vantaggio: "L’Impero russo, che ebbe la costa del mar Nero, e i coloni che si insediarono. Il governo ottomano sperò di ricavarne soldati e contadini."
+  danno: "I circassi: persero quasi tutta la terra, e una parte enorme del popolo morì o fu dispersa. Gli ubykh persero infine anche la lingua."
+  prevale: "La Russia, in modo duraturo. Oggi la maggior parte dei circassi vive fuori dal Caucaso, soprattutto in Turchia."
+  fonti: [richmond, hamed, holquist]
+prospettive:
+  - parte: Circassi
+    ruolo: vittima
+    sintesi: "Ci tolgono la terra che i nostri padri hanno sempre avuto."
+    racconto: "Nel 1864 i capi scrissero alla regina Vittoria che i russi uccidevano anche donne e bambini, e chiesero aiuto. I canti e i racconti della diaspora ricordano le navi e la costa coperta di morti."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare liberi nelle proprie valli."
+      timori: "Perdere terra, fede e onore; finire dispersi in pianura."
+      convinzioni: "Nessun sultano poteva cedere ad altri una terra che non era sua."
+    lente: "La petizione era rivolta a una potenza rivale della Russia. Le memorie della diaspora sono state scritte in gran parte più tardi."
+    fonti: [petizione, richmond]
+  - parte: Comandi e governo russi
+    ruolo: responsabile
+    sintesi: "La costa deve essere russa, con abitanti russi."
+    racconto: "Generali e funzionari descrissero il piano nei loro scritti con franchezza. Fadeev spiegò che la terra serviva allo Stato, gli abitanti no. Berže, che lavorava per l’amministrazione, descrisse con orrore i corpi sulla spiaggia di Novorossijsk."
+    voce: diretta
+    motivi:
+      obiettivi: "Chiudere una guerra costosa e controllare il mar Nero."
+      timori: "Un nuovo sbarco di potenze straniere, dopo la sconfitta in Crimea."
+      convinzioni: "I montanari sono un ostacolo alla civiltà e non saranno mai fedeli."
+    lente: "Scrivevano tra colleghi, quando la conquista era motivo di vanto."
+    fonti: [miljutin, fadeev, berze]
+  - parte: Impero ottomano
+    ruolo: terzo
+    sintesi: "Accogliamo i fratelli musulmani, e ci servono."
+    racconto: "Aprì le porte e assegnò terre in Anatolia, nei Balcani e nelle province arabe. L’accoglienza fu travolta: nei porti si moriva di tifo e vaiolo, e famiglie disperate vendettero figli come schiavi. Alcuni gruppi armati circassi compirono poi violenze contro cristiani dei Balcani."
+    voce: diretta
+    motivi:
+      obiettivi: "Popolare le frontiere e rafforzare l’esercito."
+      timori: "Epidemie, disordini e nuove pressioni russe."
+      convinzioni: "Il sultano è protettore dei musulmani."
+    fonti: [hamed]
+  - parte: Gran Bretagna
+    ruolo: osservatore
+    sintesi: "Commozione in Parlamento, nessun intervento."
+    racconto: "Consoli e deputati descrissero la strage dei profughi. Per anni agenti britannici avevano incoraggiato la resistenza contro la Russia; al momento decisivo il governo non agì."
+    voce: diretta
+    interessi: "Frenare la Russia verso l’India e il Mediterraneo, senza una nuova guerra."
+    fonti: [hansard, petizione]
+intreccio: "La Russia voleva la costa senza chi la abitava. Gli ottomani volevano abitanti senza poterli mantenere. I britannici volevano un ostacolo alla Russia, non un impegno. I circassi rimasero stretti tra tre interessi che non erano il loro."
+vociMancanti: "I contadini e gli schiavi delle stesse comunità circasse, che non firmarono petizioni. Le donne vendute. I soldati e i cosacchi mandati a occupare villaggi vuoti."
+valutazione:
+  consenso:
+    - {testo: "Fu un’espulsione di massa pianificata, accompagnata da distruzioni e da una mortalità altissima. La formula dell’emigrazione volontaria non regge ai documenti russi.", fonti: [holquist, kreiten, richmond]}
+  contesi:
+    - {testo: "Se fu genocidio. Richmond lo sostiene; altri parlano di pulizia etnica, perché lo scopo provato era svuotare la terra più che uccidere tutti.", fonti: [richmond, holquist, kreiten]}
+    - {testo: "Quanti fossero e quanti morirono: non esisteva alcun censimento affidabile.", fonti: [richmond, berze]}
+  miti:
+    - {mito: "I circassi se ne andarono per scelta religiosa.", realta: "La religione e gli inviti ottomani pesarono, ma la partenza avvenne sotto la minaccia dell’esercito e con i villaggi in fiamme.", fonti: [berze, kreiten, hamed]}
+certezza: {livello: medio, motivazione: "La cacciata e il suo scopo sono provati da fonti russe. Il numero dei partiti è approssimativo, quello dei morti molto incerto."}
+conseguenze:
+  breve:
+    - {testo: "La costa e le montagne restarono quasi vuote, e furono ripopolate con coloni russi, ucraini, armeni, greci e altri.", fonti: [holquist, richmond]}
+  lungo:
+    - {testo: "I profughi furono usati anche come coloni di frontiera, e nuovi rancori nacquero nei Balcani e in Anatolia.", fonti: [hamed]}
+    - {testo: "La Georgia nel 2011 e l’Ucraina nel 2025 hanno riconosciuto il genocidio. La Russia non lo riconosce. Le Olimpiadi invernali del 2014 si tennero a Sochi, in parte proprio a Krasnaja Poljana.", fonti: [parlamenti, richmond]}
+lettura:
+  testo:
+    - "I motivi russi si capiscono: una guerra infinita, una costa esposta, la memoria della Crimea. Spiegano perché l’Impero volesse vincere. Non spiegano perché un popolo intero dovesse sparire dalla propria terra per far posto ad altri."
+    - "I Parlamenti che hanno usato la parola genocidio erano in conflitto con Mosca, e questo va detto. Ma i fatti non dipendono da loro: li scrissero i generali e i funzionari dell’Impero. Una memoria può essere usata per interesse e restare vera."
+  fonti: [miljutin, berze, petizione, parlamenti]
+collegati:
+  - {id: armeni, nota: "Mezzo secolo dopo, un’altra deportazione. Bande in cui c’erano anche figli di profughi caucasici furono tra gli esecutori."}
+  - {id: little-bighorn, nota: "Negli stessi anni, un’altra potenza in espansione svuota terre abitate."}
+  - {id: palestina-1948, nota: "Un altro popolo rimasto in gran parte profugo."}
+fonti:
+  - {id: petizione, tipo: primaria, citazione: "Capi circassi, petizione alla regina Vittoria, 1864", nota: "Appello di una parte a una potenza rivale della Russia."}
+  - {id: miljutin, tipo: primaria, citazione: "D. Miljutin, proposte sul Caucaso, 1857, e memorie", nota: "Futuro ministro della Guerra russo: descrive il proprio piano. Consultato attraverso studi."}
+  - {id: fadeev, tipo: primaria, citazione: "R. Fadeev, Lettere dal Caucaso, 1865", nota: "Ufficiale russo, favorevole alla cacciata."}
+  - {id: berze, tipo: primaria, citazione: "A. Berže, «L’esodo dei montanari dal Caucaso», Russkaja starina, 1882", nota: "Storico al servizio dell’amministrazione russa: giustificava la conquista, ma non nascose le morti."}
+  - {id: hansard, tipo: primaria, citazione: "Camera dei Comuni, dibattito sull’emigrazione dei circassi, 19 maggio 1864 (Hansard)", nota: "Parlamento di una potenza rivale della Russia."}
+  - {id: parlamenti, tipo: primaria, citazione: "Risoluzioni dei Parlamenti di Georgia, 20 maggio 2011, e Ucraina, 9 gennaio 2025", nota: "Votate da Stati in conflitto con la Russia: attestano una posizione politica, non sono una prova storica."}
+  - {id: richmond, tipo: secondaria, citazione: "W. Richmond, The Circassian Genocide, 2013", nota: "Storico americano, sostiene la tesi del genocidio."}
+  - {id: holquist, tipo: secondaria, citazione: "P. Holquist, «To Count, to Extract, and to Exterminate», in A State of Nations, 2001", nota: "Storico americano, su documenti militari russi."}
+  - {id: kreiten, tipo: secondaria, citazione: "I. Kreiten, «A colonial experiment in cleansing», Journal of Genocide Research, 2009"}
+  - {id: hamed, tipo: secondaria, citazione: "V. Hamed-Troyansky, Empire of Refugees, 2024", nota: "Usa archivi ottomani, russi e di altri Paesi."}

@@ -1,6 +1,7 @@
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { caricaEventi } from './carica.ts'
+import { copertura } from './copertura'
 import { filtra, SENZA_FILTRI } from './filtri'
 import { schemaEvento } from './schema.ts'
 import { formattaAnno, posizione, sposta, tacche, TUTTO, zoom } from './tempo'
@@ -9,8 +10,8 @@ const eventi = caricaEventi(resolve(import.meta.dirname, '../../contenuti/eventi
 const copia = () => structuredClone(eventi[0])
 
 describe('contenuti', () => {
-  it('ha 44 schede valide in tutti i continenti abitati', () => {
-    expect(eventi).toHaveLength(44)
+  it('ha 49 schede valide in tutti i continenti abitati', () => {
+    expect(eventi).toHaveLength(49)
     const aree = new Set(eventi.flatMap((e) => e.aree))
     for (const a of ['europa', 'africa-subsahariana', 'asia-orientale', 'nord-america', 'sud-america', 'oceania'] as const)
       expect(aree.has(a), a).toBe(true)
@@ -20,7 +21,7 @@ describe('contenuti', () => {
     expect(gaza.antefatti?.flatMap((a) => a.evento ?? [])).toEqual(['mandato-palestina', 'palestina-1948', 'occupazione-1967'])
   })
   it('fa cominciare dagli antefatti gli eventi con una storia lunga', () => {
-    for (const id of ['shoah', 'armeni', 'ruanda', 'srebrenica', 'rohingya', 'cile-1973', 'cambogia', 'haiti', 'tenochtitlan', 'gaza'])
+    for (const id of ['shoah', 'armeni', 'ruanda', 'srebrenica', 'rohingya', 'cile-1973', 'cambogia', 'haiti', 'tenochtitlan', 'gaza', 'herero-nama', 'circassi', 'bengala-1943', 'indonesia-1965', 'timor-est'])
       expect(eventi.find((e) => e.id === id)!.antefatti?.length, id).toBeGreaterThanOrEqual(3)
   })
   it('rifiuta schede che violano le regole editoriali', () => {
@@ -35,6 +36,17 @@ describe('contenuti', () => {
     ]
     for (const c of casi) expect(schemaEvento.safeParse(c).success).toBe(false)
     expect(schemaEvento.safeParse(copia()).success).toBe(true)
+  })
+})
+
+describe('copertura', () => {
+  it('conta le caselle area per epoca senza doppioni sui confini', () => {
+    const c = copertura(eventi)
+    expect(c.totali).toBe(66)
+    expect(c.piene).toBe(c.griglia.flatMap((r) => r.conteggi).filter((n) => n > 0).length)
+    const una = copertura([{ ...copia(), aree: ['oceania'], inizio: 1500, fine: 1500, temi: ['guerre'] }])
+    expect([una.piene, una.guerre]).toEqual([1, 1])
+    expect(copertura([]).piene).toBe(0)
   })
 })
 
@@ -69,9 +81,9 @@ describe('tempo', () => {
 describe('filtri', () => {
   const ids = (f: object) => filtra(eventi, { ...SENZA_FILTRI, ...f }).map((e) => e.id)
   it('combina i gruppi', () => {
-    expect(ids({})).toHaveLength(44)
-    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'apartheid', 'ruanda'])
-    expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['peste-nera', 'vaiolo'])
+    expect(ids({})).toHaveLength(49)
+    expect(ids({ aree: ['africa-subsahariana'] })).toEqual(['mansa-musa', 'zheng-he', 'tratta-atlantica', 'vaiolo', 'congo', 'adua', 'herero-nama', 'apartheid', 'ruanda'])
+    expect(ids({ aree: ['europa'], temi: ['epidemie'] })).toEqual(['peste-nera', 'vaiolo', 'bengala-1943'])
     expect(ids({ aree: ['asia-orientale', 'sud-america'], temi: ['guerre'] })).toEqual(['guerra-oppio', 'triplice-alleanza', 'hiroshima'])
   })
   it('include gli eventi che toccano il periodo', () => {

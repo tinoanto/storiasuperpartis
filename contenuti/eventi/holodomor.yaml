@@ -97,6 +97,7 @@ lettura:
 collegati:
   - {id: armeni, nota: "Un altro dibattito sulla parola genocidio pesato dalla politica degli Stati."}
   - {id: cambogia, nota: "Un’altra rivoluzione che sacrificò i contadini in nome dei contadini."}
+  - {id: bengala-1943, nota: "Un’altra carestia aggravata da chi governava, con responsabilità diverse."}
 fonti:
   - {id: stalin, tipo: primaria, citazione: "I. Stalin, lettera a L. Kaganovič, 11 agosto 1932", nota: "Documento interno del responsabile."}
   - {id: direttiva, tipo: primaria, citazione: "Partito e governo sovietici, direttiva sul blocco degli spostamenti dei contadini, 22 gennaio 1933", nota: "Documento interno, non destinato al pubblico."}

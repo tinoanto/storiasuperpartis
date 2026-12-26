@@ -106,6 +106,7 @@ lettura:
 collegati:
   - {id: triplice-alleanza, nota: "Altri interessi più grandi del Paese che ne pagò il prezzo."}
   - {id: cambogia, nota: "Gli stessi anni e la stessa guerra fredda, con carnefici di segno politico opposto."}
+  - {id: indonesia-1965, nota: "Un altro colpo di forza contro la sinistra sostenuto da Washington."}
 fonti:
   - {id: allende, tipo: primaria, citazione: "S. Allende, ultimo discorso a Radio Magallanes, 11 settembre 1973"}
   - {id: bando, tipo: primaria, citazione: "Giunta militare, Bando n. 5, 11 settembre 1973", nota: "Versione dei golpisti."}

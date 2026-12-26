@@ -1,0 +1,116 @@
+id: timor-est
+titolo: L’occupazione di Timor Est
+inizio: 1975
+fine: 1999
+dataTesto: 1975-1999
+periodoLocale: Fine dell’impero portoghese; regime di Suharto
+luoghi:
+  - {nome: Dili, lat: -8.56, lon: 125.57}
+  - {nome: Matebian, lat: -8.6, lon: 126.6}
+aree: [asia-sudorientale, oceania]
+temi: [guerre, colonialismo, diritti]
+inBreve: "L’Indonesia invade una ex colonia portoghese che ha appena dichiarato l’indipendenza e la occupa per ventiquattro anni. Muoiono almeno 100.000 persone, soprattutto di fame e malattie, su circa 650.000 abitanti. Stati Uniti e Australia lo sanno e lasciano fare. Nel 1999 i timoresi votano per la libertà."
+antefatti:
+  - {quando: "Dal Cinquecento al 1974", testo: "Il Portogallo domina la metà orientale dell’isola, gli olandesi l’altra. Sotto l’occupazione giapponese, nella seconda guerra mondiale, muoiono decine di migliaia di timoresi.", fonti: [cavr, dunn]}
+  - {quando: "1965-1966", testo: "In Indonesia l’esercito di Suharto prende il potere dopo il massacro dei comunisti.", fonti: [robinson], evento: indonesia-1965}
+  - {quando: "Agosto-novembre 1975", testo: "Il Portogallo in rivoluzione lascia l’isola. Una breve guerra tra i partiti timoresi UDT e Fretilin uccide forse da 1.500 a 3.000 persone, con esecuzioni di prigionieri da entrambe le parti. Vince la Fretilin, che il 28 novembre proclama l’indipendenza.", fonti: [cavr, dunn]}
+fatti:
+  - {testo: "Il 7 dicembre 1975 l’Indonesia invase il Paese. Il giorno prima, a Giacarta, il presidente americano Ford aveva detto a Suharto che avrebbe capito e non avrebbe fatto pressioni.", fonti: [telegramma, cavr]}
+  - {testo: "Il Consiglio di sicurezza chiese all’unanimità il ritiro delle truppe. L’Indonesia non obbedì e nel 1976 annesse il territorio; l’ONU non riconobbe mai l’annessione.", fonti: [onu384, cavr]}
+  - {testo: "La commissione per la verità stimò almeno 102.800 morti legati al conflitto: circa 18.600 uccisi o scomparsi e almeno 84.200 per fame e malattie, soprattutto alla fine degli anni Settanta. Il totale potrebbe arrivare a circa 180.000 o più.", fonti: [cavr, hrdag]}
+  - {testo: "Il 12 novembre 1991 i soldati spararono su un corteo al cimitero di Santa Cruz, a Dili. Le stime vanno da decine a oltre 250 morti. Le riprese di Max Stahl fecero il giro del mondo.", fonti: [stahl, icj]}
+  - {testo: "Il 30 agosto 1999, in un voto organizzato dall’ONU, il 78,5% scelse l’indipendenza. Milizie create dall’esercito indonesiano uccisero più di mille persone nell’anno, ne cacciarono centinaia di migliaia e distrussero circa il 70% degli edifici.", fonti: [voto, robinson, ctf]}
+potere:
+  rapporto: "Un Paese di oltre 130 milioni di abitanti, con aerei e armi in gran parte americane, contro meno di 700.000 persone e una guerriglia di montagna."
+  giustificazione: "Giacarta parlò di caos, di minaccia comunista e di una richiesta di annessione venuta da partiti timoresi."
+  riscontro: "La richiesta, la dichiarazione di Balibo, fu preparata sotto controllo indonesiano. La guerra civile era già finita. Quando i timoresi poterono votare, più di tre su quattro rifiutarono l’Indonesia."
+  fonti: [balibo, cavr, voto, telegramma]
+bilancio:
+  vantaggio: "I militari indonesiani, che controllarono anche il commercio del caffè. L’Australia, che trattò con Giacarta sul petrolio del mare di Timor. Gli Stati Uniti, che tennero un alleato."
+  danno: "I timoresi: forse un abitante su sei o più morì, e quasi tutti furono sfollati almeno una volta."
+  prevale: "Per ventiquattro anni l’Indonesia; alla fine i timoresi, indipendenti dal 2002. I principali comandanti non sono mai stati puniti."
+  fonti: [cavr, hrdag, australia]
+prospettive:
+  - parte: Popolazione timorese
+    ruolo: vittima
+    sintesi: "Basta. Mai più."
+    racconto: "Migliaia di testimoni parlarono alla commissione, il cui rapporto si intitola Chega!, basta. Raccontarono la fuga sui monti, i bombardamenti, i campi dove si moriva di fame, gli stupri e le sparizioni."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere, tornare a coltivare e decidere da sé."
+      timori: "La fame, i soldati e le spie tra i vicini."
+      convinzioni: "Siamo un popolo, anche se piccolo. La Chiesa cattolica divenne un rifugio."
+    lente: "Le testimonianze furono raccolte dopo l’indipendenza, da una commissione creata con l’ONU."
+    fonti: [cavr, hrdag]
+  - parte: Fretilin e guerriglia
+    ruolo: vincitore
+    sintesi: "Resistere è vincere."
+    racconto: "Guidarono la resistenza prima sui monti, poi nelle città e all’estero. La commissione attribuisce loro quasi metà delle uccisioni documentate nel 1975, tra cui circa 200 prigionieri giustiziati, e poi una parte molto minore."
+    voce: diretta
+    motivi:
+      obiettivi: "L’indipendenza completa."
+      timori: "Un nuovo padrone dopo il Portogallo, e i traditori interni."
+      convinzioni: "Un popolo colonizzato ha diritto a governarsi."
+    lente: "Gli ex combattenti governano il Paese: le loro colpe sono state ammesse, ma raramente discusse."
+    fonti: [cavr, dunn]
+  - parte: Regime indonesiano
+    ruolo: responsabile
+    sintesi: "Un territorio fratello torna a casa."
+    racconto: "Descrisse l’invasione come aiuto di volontari e l’annessione come decolonizzazione. Indicò scuole e strade costruite. Nel 2008 una commissione comune ha attribuito a militari, polizia e governo civile indonesiani responsabilità per i crimini del 1999."
+    voce: diretta
+    motivi:
+      obiettivi: "Impedire uno Stato indipendente dentro l’arcipelago."
+      timori: "Una «Cuba» vicina e altre regioni in cerca di indipendenza."
+      convinzioni: "L’unità della nazione vale più dei diritti dei singoli."
+    lente: "La stampa indonesiana era censurata: molti cittadini seppero la verità solo dopo il 1998."
+    fonti: [balibo, ctf]
+  - parte: Stati Uniti e Australia
+    ruolo: terzo
+    sintesi: "Un alleato grande conta più di un popolo piccolo."
+    racconto: "Washington continuò a fornire armi. Nel 1979 l’Australia riconobbe pienamente l’annessione, mentre trattava sui fondali, e nel 1989 firmò un accordo per dividersi il petrolio. Nel 1999 guidò però la forza internazionale che fermò le milizie."
+    voce: diretta
+    motivi:
+      obiettivi: "Buoni rapporti con Giacarta, rotte e risorse."
+      timori: "L’avanzata comunista dopo la caduta di Saigon."
+      convinzioni: "Timor Est non può reggersi da sola."
+    lente: "I documenti furono tenuti segreti per decenni; Kissinger negò a lungo che se ne fosse parlato."
+    fonti: [telegramma, australia]
+intreccio: "La paura del comunismo e dell’unità spezzata spinse Giacarta; il calcolo tenne in silenzio gli alleati. La fame nacque dalla strategia militare: togliere ai guerriglieri la popolazione. Alla fine contarono la tenacia dei timoresi, una telecamera e la caduta di Suharto."
+vociMancanti: "I bambini portati in Indonesia e mai tornati. Le donne costrette a vivere con i soldati. I timoresi arruolati nelle milizie, molti rimasti a Timor Ovest. I soldati indonesiani morti in una guerra tenuta nascosta."
+valutazione:
+  consenso:
+    - {testo: "La maggior parte dei morti fu causata dalla politica militare indonesiana, soprattutto attraverso fame e trasferimenti forzati.", fonti: [cavr, hrdag, robinson]}
+  contesi:
+    - {testo: "Il numero dei morti. Il minimo di 102.800 è calcolato con metodi statistici; la cifra di 200.000, molto diffusa, è possibile ma meno documentata.", fonti: [hrdag, cavr]}
+    - {testo: "Se fu genocidio. Alcuni studiosi lo sostengono; altri, come Saul, dubitano che la definizione giuridica si applichi. La commissione parlò di crimini contro l’umanità.", fonti: [saul, cavr]}
+  miti:
+    - {mito: "Furono i timoresi a chiedere l’annessione.", realta: "Alcuni partiti sconfitti firmarono, sotto controllo indonesiano. Nel 1999 la popolazione rispose con il voto.", fonti: [balibo, cavr, voto]}
+certezza: {livello: alto, motivazione: "Testimonianze, documenti desecretati e studi demografici convergono. Il totale dei morti resta una stima con un margine ampio."}
+conseguenze:
+  breve:
+    - {testo: "Una forza internazionale guidata dall’Australia e un’amministrazione dell’ONU, dal 1999 all’indipendenza del 20 maggio 2002.", fonti: [robinson, cavr]}
+  lungo:
+    - {testo: "I tribunali indonesiani hanno assolto quasi tutti gli accusati, anche in appello. La commissione comune del 2008 accertò le responsabilità, ma non chiese processi.", fonti: [ctf, robinson]}
+lettura:
+  testo:
+    - "L’Indonesia aveva combattuto contro un impero per la propria libertà. Trent’anni dopo negò la stessa libertà a un vicino più debole, con parole simili a quelle dei vecchi padroni. Essere stati oppressi non dà il diritto di opprimere."
+    - "Anche la resistenza uccise prigionieri, e il rapporto lo scrive. Questo non mette le parti sullo stesso piano: una invase, affamò e occupò, l’altra viveva lì. Chi vendette le armi e firmò accordi sul petrolio sapeva abbastanza da non potersi dire neutrale."
+  fonti: [cavr, telegramma, australia, onu384]
+collegati:
+  - {id: indonesia-1965, nota: "Lo stesso esercito, dieci anni prima, contro i propri cittadini."}
+  - {id: cambogia, nota: "Negli stessi anni, un’altra tragedia asiatica, molto più raccontata in Occidente."}
+  - {id: occupazione-1967, nota: "Un’altra occupazione che l’ONU dichiara inammissibile, ancora in corso."}
+fonti:
+  - {id: cavr, tipo: primaria, citazione: "Commissione per l’accoglienza, la verità e la riconciliazione di Timor Est (CAVR), Chega!, 2005", nota: "Commissione creata dall’amministrazione dell’ONU, composta da timoresi. Documenta anche i crimini della resistenza. Consultata attraverso sintesi ed estratti."}
+  - {id: telegramma, tipo: primaria, citazione: "Ambasciata degli Stati Uniti a Giacarta, telegramma 14946, colloquio Ford-Kissinger-Suharto, 6 dicembre 1975", nota: "Documento segreto americano, reso pubblico per intero nel 2001."}
+  - {id: onu384, tipo: primaria, citazione: "Consiglio di sicurezza dell’ONU, risoluzione 384, 22 dicembre 1975", nota: "Votata anche dagli Stati Uniti."}
+  - {id: balibo, tipo: primaria, citazione: "Dichiarazione di Balibo, 30 novembre 1975", nota: "Firmata da partiti timoresi sotto controllo indonesiano."}
+  - {id: stahl, tipo: primaria, citazione: "M. Stahl, riprese del cimitero di Santa Cruz, 12 novembre 1991"}
+  - {id: voto, tipo: primaria, citazione: "ONU, risultato della consultazione popolare a Timor Est, settembre 1999"}
+  - {id: ctf, tipo: primaria, citazione: "Commissione per la verità e l’amicizia Indonesia-Timor Est, rapporto finale, 2008", nota: "Creata dai due governi: lo Stato accusato vi ammette responsabilità proprie."}
+  - {id: hrdag, tipo: secondaria, citazione: "R. Silva, P. Ball, The Profile of Human Rights Violations in Timor-Leste, 1974-1999, HRDAG, 2006", nota: "Gruppo indipendente di statistici, che lavorò per la commissione."}
+  - {id: icj, tipo: secondaria, citazione: "International Commission of Jurists, Blaming the Victims, 1992", nota: "Organizzazione internazionale non governativa di giuristi."}
+  - {id: robinson, tipo: secondaria, citazione: "G. Robinson, «If You Leave Us Here, We Will Die», 2010", nota: "Storico, era a Dili nel 1999 con la missione dell’ONU."}
+  - {id: dunn, tipo: secondaria, citazione: "J. Dunn, East Timor. A Rough Passage to Independence, 2003", nota: "Ex console australiano, critico verso il proprio governo."}
+  - {id: australia, tipo: secondaria, citazione: "Senato dell’Australia, East Timor. Final Report, 2000", nota: "Il Parlamento australiano esamina la politica del proprio Paese."}
+  - {id: saul, tipo: secondaria, citazione: "B. Saul, «Was the Conflict in East Timor “Genocide” and Why Does It Matter?», Melbourne Journal of International Law, 2001"}
