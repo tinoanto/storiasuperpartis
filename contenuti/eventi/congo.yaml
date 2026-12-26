@@ -1,0 +1,97 @@
+id: congo
+titolo: Il Congo di Leopoldo II
+inizio: 1885
+fine: 1908
+dataTesto: 1885-1908
+periodoLocale: Stato Libero del Congo
+luoghi:
+  - {nome: Boma, lat: -5.85, lon: 13.05}
+  - {nome: Équateur, lat: 0.05, lon: 18.26}
+aree: [africa-subsahariana, europa]
+temi: [colonialismo, economia, diritti]
+inBreve: "Il re dei Belgi possiede a titolo personale un territorio immenso e lo sfrutta per avorio e gomma. Lavoro forzato, ostaggi, uccisioni, fame e malattie devastano la popolazione. Una campagna internazionale lo costringe a cederlo al Belgio."
+fatti:
+  - {testo: "Dal 1885 le potenze riconobbero Leopoldo II sovrano dello Stato Libero del Congo, che si presentava come impresa umanitaria e contro la tratta.", fonti: [berlino, hochschild]}
+  - {testo: "I villaggi dovevano consegnare quote di gomma. Chi non bastava subiva frustate, presa di ostaggi, incendi e uccisioni; sono documentate mani mozzate.", fonti: [casement, commissione]}
+  - {testo: "Nel 1908 il Belgio annesse il territorio come colonia.", fonti: [hochschild, vansina]}
+potere:
+  rapporto: "Uno Stato armato, proprietà privata di un re, contro villaggi privati di terra, tempo e diritti. I congolesi non avevano voce a Bruxelles né a Berlino."
+  giustificazione: "Civilizzare, abolire la tratta, insegnare il lavoro."
+  riscontro: "Le testimonianze e la stessa commissione del re descrivono un’estorsione organizzata. Gli ideali umanitari servirono a ottenere il territorio, la forza a renderlo redditizio."
+  fonti: [commissione, deposizioni, hochschild]
+prospettive:
+  - parte: Popolazioni del Congo
+    ruolo: vittima
+    sintesi: "La gomma è la morte."
+    racconto: "Davanti a Casement e alla commissione del 1904-05 testimoni congolesi raccontarono villaggi svuotati, mogli in ostaggio e figli uccisi. Ci furono fughe e rivolte, anche dei soldati africani. I verbali restarono a lungo inaccessibili."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere, coltivare e commerciare senza essere costretti; per i capi, difendere la propria autorità."
+      timori: "I soldati, la fame e malattie nuove come la malattia del sonno."
+      convinzioni: "Gli accordi firmati con gli stranieri non davano loro la terra."
+    lente: "Le parole ci arrivano tradotte e scritte da europei."
+    fonti: [deposizioni, casement, vansina]
+  - parte: Leopoldo II e la sua amministrazione
+    ruolo: responsabile
+    sintesi: "Portiamo civiltà e combattiamo gli schiavisti."
+    racconto: "La propaganda dello Stato esaltò ferrovie, missioni e lotta alla tratta araba. Gli abusi erano presentati come colpe di singoli e la campagna di denuncia come manovra dei rivali britannici."
+    voce: diretta
+    motivi:
+      obiettivi: "Ricchezza e grandezza personale, e una colonia per il Belgio."
+      timori: "La bancarotta e che altre potenze si prendessero il territorio."
+      convinzioni: "Gli africani dovevano essere educati al lavoro, anche con la forza."
+    lente: "Pubblicazioni finanziate dal re. Prima di cedere il Congo fece distruggere molti archivi."
+    fonti: [verite, hochschild]
+  - parte: Agenti e soldati africani
+    ruolo: responsabile
+    sintesi: "Eseguivamo ordini: gomma o punizione."
+    racconto: "Pochi europei, pagati con premi sulla produzione, comandavano migliaia di soldati africani della Force Publique e guardie armate. Tra i soldati c’erano riscattati dalla schiavitù e arruolati a forza. Alcuni si ammutinarono."
+    voce: altrui
+    motivi:
+      obiettivi: "Guadagno e carriera per gli europei; per molti soldati, sopravvivere e avere uno status."
+      timori: "Le punizioni per chi non raggiungeva le quote."
+      convinzioni: "Per molti agenti la violenza era il modo normale di governare."
+    fonti: [commissione, vansina]
+  - parte: Missionari e riformatori
+    ruolo: osservatore
+    sintesi: "Questo non è commercio, è rapina."
+    racconto: "Già nel 1890 l’afroamericano George Washington Williams denunciò il sistema in una lettera al re. Missionari, Casement ed Edmund Morel ne fecero una campagna mondiale."
+    voce: diretta
+    interessi: "Sdegno sincero, ma anche interessi del commercio britannico. Quasi tutti criticavano il metodo di Leopoldo, non il colonialismo in sé."
+    fonti: [williams, casement]
+intreccio: "Il re aveva debiti e un territorio da far rendere; il mercato mondiale chiedeva gomma; gli agenti erano pagati a premio. Il sistema non aveva bisogno di ordini di sterminio per distruggere: bastava che nessuno, dall’alto, volesse sapere come arrivava la gomma."
+vociMancanti: "Donne tenute in ostaggio, popoli delle foreste, villaggi scomparsi senza un testimone. Le deposizioni congolesi non furono pubblicate con il rapporto del 1905."
+valutazione:
+  consenso:
+    - {testo: "Il lavoro forzato e la violenza erano parte del sistema, non eccessi isolati. Lo riconobbe in larga misura anche la commissione nominata dal re.", fonti: [commissione, hochschild]}
+    - {testo: "Le malattie furono la causa principale di morte, ma fame, fughe e violenze le resero molto più letali.", fonti: [vansina, hochschild]}
+  contesi:
+    - {testo: "Quante persone morirono. Non esistevano censimenti. Hochschild parla di circa dieci milioni di abitanti in meno; Vansina, che prima condivideva stime simili, le ha poi giudicate fondate su basi deboli.", fonti: [hochschild, vansina]}
+    - {testo: "Se usare la parola genocidio. Lo scopo era il profitto, non eliminare un popolo; l’effetto fu comunque devastante.", fonti: [hochschild, vansina]}
+  miti:
+    - {mito: "Leopoldo portò almeno la civiltà e la fine della schiavitù.", realta: "Combatté alcuni mercanti di schiavi, spesso rivali, e impose un lavoro forzato su scala enorme.", fonti: [hochschild, casement]}
+certezza: {livello: medio, motivazione: "Il sistema di violenze è provato da fonti diverse. Il numero dei morti non è determinabile con precisione."}
+conseguenze:
+  breve:
+    - {testo: "Passaggio al Belgio nel 1908. Gli abusi peggiori diminuirono, il lavoro obbligatorio continuò in altre forme.", fonti: [vansina]}
+  lungo:
+    - {testo: "Una delle prime campagne internazionali per i diritti umani.", fonti: [hochschild]}
+    - {testo: "In Belgio la memoria del re è ancora discussa; molte statue sono state contestate dal 2020.", fonti: [hochschild]}
+lettura:
+  testo:
+    - "Leopoldo non si vedeva come un mostro: si raccontava come un benefattore frainteso, e una parte dei belgi gli credette. I suoi critici britannici dicevano la verità sul Congo e meno volentieri sulle proprie colonie. Che un accusatore abbia interessi non rende falsa l’accusa; obbliga però a chiedersi che cosa tace."
+    - "La voce decisiva è quella dei congolesi, e fu raccolta e poi chiusa in archivio. Messa accanto alle altre, mostra che il disastro nacque da un sistema costruito per il guadagno, in cui ognuno poteva dirsi innocente. Il numero dei morti è incerto, la responsabilità di chi lo creò no."
+  fonti: [deposizioni, verite, casement, vansina]
+collegati:
+  - {id: haiti, nota: "Altro lavoro forzato per un prodotto richiesto in Europa."}
+  - {id: adua, nota: "Negli stessi anni l’Etiopia riuscì a evitare la spartizione."}
+  - {id: ruanda, nota: "Il dominio belga nella regione dei Grandi Laghi e le sue eredità."}
+fonti:
+  - {id: berlino, tipo: primaria, citazione: "Atto generale della conferenza di Berlino, 26 febbraio 1885"}
+  - {id: williams, tipo: primaria, citazione: "G. W. Williams, lettera aperta a Leopoldo II, 18 luglio 1890"}
+  - {id: casement, tipo: primaria, citazione: "R. Casement, rapporto sul Congo, pubblicato nel 1904"}
+  - {id: commissione, tipo: primaria, citazione: "Commissione d’inchiesta sullo Stato Libero del Congo, rapporto, 1905"}
+  - {id: deposizioni, tipo: primaria, citazione: "Deposizioni di testimoni congolesi alla commissione, 1904-1905", nota: "Conservate negli archivi belgi, a lungo non consultabili."}
+  - {id: verite, tipo: primaria, citazione: "La Vérité sur le Congo, periodico di propaganda dello Stato Libero, dal 1903"}
+  - {id: hochschild, tipo: secondaria, citazione: "A. Hochschild, Gli spettri del Congo, ed. or. 1998"}
+  - {id: vansina, tipo: secondaria, citazione: "J. Vansina, Being Colonized. The Kuba Experience in Rural Congo, 1880-1960, 2010"}

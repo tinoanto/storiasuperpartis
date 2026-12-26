@@ -13,6 +13,11 @@ fatti:
   - {testo: "L’esercito egizio avanzò verso Qadesh diviso in più corpi e fu sorpreso dai carri ittiti dopo aver ricevuto informazioni false.", fonti: [poema, kitchen]}
   - {testo: "Ramses evitò la disfatta e ripiegò verso l’Egitto senza conquistare la città.", fonti: [kitchen, bryce]}
   - {testo: "Circa quindici anni dopo, Ramses II e Hattusili III conclusero un trattato di pace, noto da versioni di entrambe le parti.", fonti: [trattato]}
+potere:
+  rapporto: "Due imperi di forza simile. I deboli erano i regni della Siria, contesi, tassati e obbligati a scegliere un padrone."
+  giustificazione: "Entrambi i re parlarono di alleati traditori e del favore degli dèi."
+  riscontro: "Lottavano per tributi e vie commerciali in terre di altri. Il trattato protesse i due troni e previde la riconsegna dei fuggiaschi."
+  fonti: [poema, trattato, bryce]
 prospettive:
   - parte: Egitto di Ramses II
     ruolo: protagonista

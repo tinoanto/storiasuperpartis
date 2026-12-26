@@ -1,0 +1,107 @@
+id: palestina-1948
+titolo: La guerra del 1948 in Palestina
+inizio: 1947
+fine: 1949
+dataTesto: Novembre 1947 - luglio 1949
+periodoLocale: Fine del mandato britannico; per gli israeliani guerra d’indipendenza, per i palestinesi Nakba
+luoghi:
+  - {nome: Haifa, lat: 32.82, lon: 34.99}
+  - {nome: Lidda, lat: 31.95, lon: 34.89}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, migrazioni, diritti]
+inBreve: "Dopo il voto dell’ONU per dividere la Palestina scoppia una guerra tra comunità, poi tra Stati. Nasce Israele. Circa 700.000 palestinesi fuggono o sono espulsi e non possono tornare. Un popolo ricorda la salvezza, l’altro la catastrofe."
+fatti:
+  - {testo: "Il 29 novembre 1947 l’ONU raccomandò due Stati, uno ebraico e uno arabo. I leader ebraici accettarono, quelli arabo-palestinesi e i Paesi arabi rifiutarono.", fonti: [onu181, morris2008]}
+  - {testo: "Il 14 maggio 1948 fu proclamato Israele. Il giorno dopo entrarono in guerra eserciti di Paesi arabi vicini.", fonti: [dichiarazione, lega]}
+  - {testo: "Circa 700.000 palestinesi divennero profughi e centinaia di villaggi furono svuotati, in gran parte poi distrutti. Morirono circa 6.000 israeliani e un numero di arabi meno certo, probabilmente superiore.", fonti: [morris2004, khalidi, morris2008]}
+  - {testo: "Civili furono massacrati da entrambe le parti: circa cento o più palestinesi a Deir Yassin, decine di ebrei nel convoglio medico di Hadassah e a Kfar Etzion.", fonti: [morris2008]}
+potere:
+  rapporto: "All’inizio la guerra fu incerta. Dalla primavera del 1948 le forze ebraiche, poi israeliane, furono meglio organizzate e presto più numerose; la società palestinese, già spezzata dalla repressione britannica degli anni Trenta, era quasi senza difesa."
+  giustificazione: "Israele parlò di sopravvivenza e attribuì la fuga agli ordini arabi. Gli Stati arabi dissero di intervenire per i palestinesi."
+  riscontro: "Il pericolo fu sentito come reale, ma non spiega l’espulsione di civili né il divieto di tornare a guerra finita. La tesi dell’ordine generale di fuga non regge ai documenti. Anche gli Stati arabi usarono i palestinesi per i propri scopi."
+  fonti: [morris2004, khalidi, shlaim]
+prospettive:
+  - parte: Palestinesi
+    ruolo: vittima
+    sintesi: "Abbiamo perso case, villaggi e patria, e non ci hanno lasciati tornare."
+    racconto: "Zureiq chiamò l’evento Nakba, catastrofe. I profughi raccontano assedi, espulsioni, paura dei massacri e chiavi di casa conservate. Molti fuggirono pensando di tornare dopo pochi giorni."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare maggioranza nel proprio Paese e ottenere l’indipendenza promessa ad altri popoli."
+      timori: "Diventare stranieri in casa propria."
+      convinzioni: "È ingiusto che la nostra terra paghi per persecuzioni avvenute in Europa."
+    lente: "Gran parte degli archivi palestinesi andò dispersa. Molte testimonianze furono raccolte decenni dopo."
+    fonti: [zureiq, khalidi]
+  - parte: Ebrei di Palestina e nuovo Stato di Israele
+    ruolo: vincitore
+    sintesi: "Tre anni dopo la Shoah abbiamo difeso l’unico rifugio possibile."
+    racconto: "La Dichiarazione d’indipendenza richiama il legame storico con la terra, la Shoah e il voto dell’ONU, e promette uguaglianza a tutti gli abitanti. La memoria nazionale parla di pochi contro molti; per anni tacque le espulsioni."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato con una solida maggioranza ebraica, aperto ai sopravvissuti e ai perseguitati."
+      timori: "Un nuovo sterminio, dopo i discorsi minacciosi e la guerra dei Paesi arabi."
+      convinzioni: "Un popolo senza Stato è indifeso; un ritorno dei profughi avrebbe messo in pericolo quello appena nato."
+    lente: "L’apertura degli archivi israeliani dagli anni Ottanta ha smentito parti importanti del racconto ufficiale."
+    fonti: [dichiarazione, morris2008, morris2004]
+  - parte: Governi arabi
+    ruolo: sconfitto
+    sintesi: "Siamo entrati per proteggere i palestinesi e l’ordine della regione."
+    racconto: "La Lega araba giustificò l’intervento con la sicurezza degli abitanti e il diritto della maggioranza a decidere. Dietro l’unità c’erano rivalità profonde: Abdullah di Transgiordania mirava alla Cisgiordania e aveva trattato in segreto con i leader sionisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Impedire la spartizione; per alcuni, ottenere territori o bloccare i rivali arabi."
+      timori: "La rabbia delle proprie piazze e il rafforzamento dei vicini."
+      convinzioni: "La spartizione era un’imposizione coloniale."
+    lente: "I comunicati nascondono divisioni che gli archivi e gli storici hanno poi mostrato."
+    fonti: [lega, shlaim]
+  - parte: Gran Bretagna
+    ruolo: terzo
+    sintesi: "Un mandato ormai impossibile: ce ne andiamo."
+    racconto: "Aveva promesso un focolare ebraico e insieme la tutela degli abitanti arabi. Dopo la guerra mondiale, sotto gli attacchi e senza risorse, passò la questione all’ONU e si ritirò senza organizzare un passaggio di poteri."
+    voce: altrui
+    motivi:
+      obiettivi: "Uscire con poche perdite e conservare influenza nel mondo arabo."
+      timori: "Altri attentati, costi e la rottura con gli alleati arabi."
+      convinzioni: "Le due promesse non erano più conciliabili."
+    fonti: [shlaim, morris2008]
+intreccio: "Due popoli volevano la sicurezza di essere maggioranza nello stesso territorio, e l’Impero che aveva fatto promesse a entrambi se ne andò. Per gli uni perdere significava temere lo sterminio, per gli altri perdere la patria. Il secondo timore si avverò."
+vociMancanti: "Contadini e donne dei villaggi scomparsi, palestinesi rimasti in Israele sotto governo militare, ebrei dei Paesi arabi che negli anni successivi dovettero o vollero lasciare le loro case."
+valutazione:
+  consenso:
+    - {testo: "I profughi non partirono per un ordine generale dei leader arabi. Contarono attacchi, paura, crollo della società ed espulsioni in molte località.", fonti: [morris2004]}
+    - {testo: "Israele impedì il ritorno, che l’Assemblea generale dell’ONU aveva chiesto nel dicembre 1948 per chi volesse vivere in pace.", fonti: [onu194, morris2004]}
+  contesi:
+    - {testo: "Se ci fosse un piano generale di espulsione. Khalidi e Pappé lo vedono nel Piano Dalet e parlano di pulizia etnica; per Morris il problema nacque dalla guerra, non da un progetto unico; Karsh attribuisce la responsabilità ai leader arabi.", fonti: [khalidi, pappe, morris2004, karsh]}
+    - {testo: "Quanto fosse reale il pericolo di distruzione per la comunità ebraica, viste le divisioni e i limiti degli eserciti arabi.", fonti: [shlaim, morris2008]}
+  miti:
+    - {mito: "La Palestina era una terra senza popolo.", realta: "Alla fine del 1947 vi abitavano circa due milioni di persone, per circa due terzi arabe, con città, campagne coltivate e una vita politica propria.", fonti: [khalidi, morris2008]}
+    - {mito: "Gli ebrei erano solo coloni senza legami con quella terra.", realta: "Una presenza ebraica esisteva da secoli e il legame religioso è antichissimo. Molti immigrati erano profughi. Questo non annulla i diritti di chi vi abitava.", fonti: [morris2008, dichiarazione]}
+certezza: {livello: medio, motivazione: "Fatti e numeri principali sono ben studiati. Intenzioni e responsabilità restano contese, e parte degli archivi arabi e israeliani è chiusa."}
+conseguenze:
+  breve:
+    - {testo: "Israele controllò più territorio di quello previsto dall’ONU; la Cisgiordania passò alla Giordania, Gaza all’Egitto. Lo Stato arabo non nacque.", fonti: [morris2008, shlaim]}
+  lungo:
+    - {testo: "Nei decenni seguenti circa 800.000 ebrei lasciarono i Paesi arabi, tra persecuzioni, espulsioni e scelta di emigrare. Il peso di ciascuna causa è discusso.", fonti: [bpb]}
+    - {testo: "La questione dei profughi palestinesi è ancora aperta, e molti abitanti di Gaza ne discendono.", fonti: [onu194, khalidi]}
+lettura:
+  testo:
+    - "Per gli israeliani il 1948 è la prova che senza uno Stato non si sopravvive; per i palestinesi è la prova che quello Stato è nato cacciandoli. Le due memorie sembrano escludersi, ma descrivono gli stessi mesi. Una parte aveva ragioni vere per cercare rifugio, l’altra per non volere pagarne il prezzo."
+    - "Riconoscere la paura degli uni non rende accettabile il divieto di ritorno; riconoscere l’espulsione degli altri non rende illegittima la vita di chi oggi abita in Israele. I governi arabi, che parlavano in nome dei palestinesi, seguirono spesso i propri interessi. Chi perse di più fu chi poté decidere di meno."
+  fonti: [dichiarazione, zureiq, morris2004, shlaim]
+collegati:
+  - {id: shoah, nota: "Lo sterminio rese urgente, per molti sopravvissuti, avere uno Stato."}
+  - {id: gaza, nota: "Una parte della popolazione di Gaza discende dai profughi del 1948."}
+  - {id: spartizione-india, nota: "Negli stessi mesi, un’altra partenza britannica e un’altra divisione con milioni di profughi."}
+fonti:
+  - {id: onu181, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 181, 29 novembre 1947"}
+  - {id: dichiarazione, tipo: primaria, citazione: "Dichiarazione d’indipendenza dello Stato di Israele, 14 maggio 1948"}
+  - {id: lega, tipo: primaria, citazione: "Lega araba, dichiarazione sull’intervento in Palestina, 15 maggio 1948"}
+  - {id: onu194, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione 194, 11 dicembre 1948"}
+  - {id: zureiq, tipo: primaria, citazione: "C. Zureiq, Ma‘na al-Nakba (Il significato della catastrofe), 1948"}
+  - {id: khalidi, tipo: secondaria, citazione: "W. Khalidi (a cura di), All That Remains, 1992"}
+  - {id: morris2004, tipo: secondaria, citazione: "B. Morris, The Birth of the Palestinian Refugee Problem Revisited, 2004"}
+  - {id: morris2008, tipo: secondaria, citazione: "B. Morris, 1948. A History of the First Arab-Israeli War, 2008"}
+  - {id: pappe, tipo: secondaria, citazione: "I. Pappé, La pulizia etnica della Palestina, ed. or. 2006"}
+  - {id: karsh, tipo: secondaria, citazione: "E. Karsh, Palestine Betrayed, 2010"}
+  - {id: shlaim, tipo: secondaria, citazione: "A. Shlaim, Collusion Across the Jordan, 1988"}
+  - {id: bpb, tipo: secondaria, citazione: "Bundeszentrale für politische Bildung, dossier su fuga ed espulsione degli ebrei dai Paesi arabi"}

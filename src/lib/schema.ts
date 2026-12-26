@@ -26,6 +26,8 @@ export const schemaEvento = z
     inizio: z.int().refine((n) => n !== 0),
     fine: z.int().refine((n) => n !== 0),
     dataTesto: testo,
+    /** Solo per eventi in corso: data dell'ultimo aggiornamento della scheda. */
+    aggiornataAl: testo.optional(),
     periodoLocale: testo,
     luoghi: z
       .array(z.strictObject({ nome: testo, lat: z.number().min(-90).max(90), lon: z.number().min(-180).max(180) }))
@@ -34,6 +36,8 @@ export const schemaEvento = z
     temi: z.array(z.enum(TEMI)).min(1),
     inBreve: testo,
     fatti: z.array(affermazione).min(2),
+    /** Chi era più forte, come giustificò ciò che fece e che cosa mostrano le prove. Stesse domande per ogni evento. */
+    potere: z.strictObject({ rapporto: testo, giustificazione: testo, riscontro: testo, fonti: z.array(testo).min(1) }),
     prospettive: z
       .array(
         z.strictObject({
@@ -89,7 +93,7 @@ export const schemaEvento = z
     for (const tipo of ['primaria', 'secondaria'])
       if (!e.fonti.some((f) => f.tipo === tipo)) errore(`manca una fonte ${tipo}`)
     const citate = new Set([
-      ...e.fatti, ...e.prospettive, e.lettura, ...e.valutazione.consenso, ...e.valutazione.contesi,
+      ...e.fatti, e.potere, ...e.prospettive, e.lettura, ...e.valutazione.consenso, ...e.valutazione.contesi,
       ...e.valutazione.miti, ...e.conseguenze.breve, ...e.conseguenze.lungo,
     ].flatMap((a) => a.fonti))
     for (const id of citate) if (!ids.includes(id)) errore(`fonte inesistente "${id}"`)

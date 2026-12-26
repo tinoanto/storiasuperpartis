@@ -16,6 +16,11 @@ fatti:
   - {testo: "Il 20 gennaio 1942 la conferenza di Wannsee coordinò tra i ministeri la «soluzione finale», già in corso.", fonti: [wannsee]}
   - {testo: "Circa sei milioni di ebrei furono uccisi con fucilazioni, camere a gas, fame, malattie e lavoro forzato.", fonti: [hilberg, friedlander]}
   - {testo: "Dall’Italia furono deportate migliaia di ebrei. Agli arresti parteciparono anche autorità e polizia della Repubblica Sociale Italiana.", fonti: [picciotto]}
+potere:
+  rapporto: "Uno Stato con esercito, polizia, leggi e industria contro civili di ogni età, privati prima dei diritti, poi dei beni, infine della vita."
+  giustificazione: "Il regime si disse costretto a difendersi da una congiura ebraica mondiale."
+  riscontro: "La congiura non esisteva. La finta autodifesa servì a uccidere anche neonati e anziani, lontano da ogni fronte. Le vittime si opposero come poterono, anche con le armi e con gli archivi."
+  fonti: [himmler, friedlander, ringelblum]
 prospettive:
   - parte: Ebrei perseguitati
     ruolo: vittima
@@ -74,6 +79,8 @@ lettura:
     - "Il punto di vista più scomodo è quello di chi stava intorno. Paura e pericolo erano reali, ma c’era chi aiutò e chi approfittò nelle stesse condizioni. La lettura d’insieme dice che lo sterminio ebbe bisogno di fanatici, ma anche di molte persone comuni che obbedirono, guadagnarono o tacquero."
   fonti: [ringelblum, levi, himmler, browning, friedlander]
 collegati:
+  - {id: palestina-1948, nota: "La nascita di Israele e la perdita della patria palestinese, tre anni dopo."}
+  - {id: armeni, nota: "Un genocidio precedente, a lungo negato."}
   - {id: peste-nera, nota: "Persecuzioni antiebraiche precedenti e lunga storia dei pregiudizi."}
 fonti:
   - {id: wannsee, tipo: primaria, citazione: "Protocollo della conferenza di Wannsee, 20 gennaio 1942", nota: "Verbale rielaborato, non trascrizione. Ne resta una sola copia su trenta."}

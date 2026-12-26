@@ -1,0 +1,99 @@
+id: armeni
+titolo: Il genocidio degli armeni
+inizio: 1915
+fine: 1917
+dataTesto: 1915-1917
+periodoLocale: Ultimi anni dell’Impero ottomano, prima guerra mondiale
+luoghi:
+  - {nome: Costantinopoli, lat: 41.01, lon: 28.98}
+  - {nome: Van, lat: 38.5, lon: 43.38}
+  - {nome: Deir ez-Zor, lat: 35.33, lon: 40.14}
+aree: [vicino-oriente-nord-africa]
+temi: [diritti, guerre, migrazioni]
+inBreve: "Durante la prima guerra mondiale il governo ottomano deporta e fa uccidere gran parte dei suoi cittadini armeni. La maggioranza degli storici parla di genocidio. Lo Stato turco riconosce molte morti ma rifiuta il termine."
+fatti:
+  - {testo: "Il 24 aprile 1915 furono arrestati a Costantinopoli centinaia di intellettuali e notabili armeni. A fine maggio una legge provvisoria autorizzò le deportazioni.", fonti: [legge, kevorkian]}
+  - {testo: "Uomini uccisi, colonne di donne, vecchi e bambini spinte verso il deserto siriano, conversioni forzate e rapimenti. Le vittime stimate vanno da 600.000 a 1,5 milioni.", fonti: [morgenthau, kevorkian, suny]}
+  - {testo: "Nel 1919-1920 tribunali militari ottomani processarono e condannarono alcuni responsabili, molti in contumacia.", fonti: [akcam]}
+potere:
+  rapporto: "Lo Stato ottomano aveva esercito, polizia e bande armate. Gli armeni erano una minoranza sparsa; molti uomini, arruolati, erano già stati disarmati."
+  giustificazione: "Il governo parlò di rivolta, tradimento a favore dei russi e necessità militare."
+  riscontro: "Rivolte locali ci furono, ma furono deportati anche donne, vecchi e bambini di regioni lontane dal fronte. Un pericolo reale in alcuni luoghi divenne il pretesto per eliminare una popolazione."
+  fonti: [akcam, kevorkian, suny]
+prospettive:
+  - parte: Armeni ottomani
+    ruolo: vittima
+    sintesi: "Eravamo cittadini dell’Impero. Ci hanno cancellati dalla nostra terra."
+    racconto: "I sopravvissuti raccontano marce senza cibo, stragi e bambini tolti alle famiglie. La memoria si è conservata soprattutto nella diaspora, per decenni quasi senza ascolto."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza e riforme nelle province orientali; una minoranza politica puntava all’autonomia o all’aiuto russo."
+      timori: "Il ripetersi dei massacri del 1894-96 e del 1909."
+      convinzioni: "La grande maggioranza era leale o voleva solo vivere in pace."
+    lente: "Molte memorie furono scritte in esilio, anche per chiedere un riconoscimento negato."
+    fonti: [balakian, kevorkian]
+  - parte: Governo dei Giovani Turchi
+    ruolo: responsabile
+    sintesi: "Una misura di guerra contro una popolazione ribelle."
+    racconto: "Talat sostenne nelle memorie che la deportazione era necessaria e che gli eccessi furono opera di altri. I documenti e i testimoni mostrano invece ordini coordinati, uccisioni lontano dal fronte e donne e bambini tra le vittime."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare l’Impero rendendo l’Anatolia sicura e in maggioranza turca e musulmana."
+      timori: "L’avanzata russa e una nuova spartizione, dopo la perdita dei Balcani."
+      convinzioni: "Gli armeni nel loro insieme erano un nemico interno."
+    lente: "Talat scrive da ricercato, per difendersi."
+    fonti: [talat, akcam]
+  - parte: Popolazioni musulmane dell’Anatolia
+    ruolo: terzo
+    sintesi: "Anche noi siamo morti in quella guerra."
+    racconto: "Moltissimi civili turchi e curdi morirono per guerra, fame, malattie e anche per violenze di truppe russe e bande armene. Alcuni parteciparono alle stragi o presero i beni degli armeni; altri li nascosero, rischiando la vita."
+    voce: altrui
+    motivi:
+      obiettivi: "Sopravvivere; per alcuni ottenere terre e beni."
+      timori: "L’occupazione russa e le vendette. Tra loro c’erano profughi già cacciati dai Balcani e dal Caucaso."
+      convinzioni: "Per molti la guerra era una difesa della fede e della casa."
+    lente: "La loro sofferenza è reale, ma è spesso usata per negare quella armena."
+    fonti: [suny, reynolds]
+  - parte: Stato turco di oggi
+    ruolo: osservatore
+    sintesi: "Una tragedia comune, non un genocidio."
+    racconto: "Il ministero degli Esteri parla di trasferimento in tempo di guerra e di rivolta armena, contesta le cifre e propone una commissione mista di storici. In Turchia un numero crescente di studiosi riconosce il genocidio."
+    voce: diretta
+    interessi: "Proteggere l’immagine dei fondatori della Repubblica ed evitare richieste di risarcimento o di territorio."
+    fonti: [ministero]
+intreccio: "Un impero che aveva perso quasi tutto cercò salvezza nell’omogeneità. La paura di un’alleanza tra armeni e russi si appoggiava ad alcuni casi veri, e fu estesa a un popolo intero, compresi i neonati."
+vociMancanti: "Bambini e donne assorbiti in famiglie musulmane, che spesso tacquero la propria origine. Anche gli assiri e i greci dell’Impero, colpiti negli stessi anni."
+valutazione:
+  consenso:
+    - {testo: "Le deportazioni furono decise dal centro e accompagnate da uccisioni di massa. Per la grande maggioranza degli storici fu genocidio.", fonti: [akcam, kevorkian, suny]}
+    - {testo: "Le rivolte armene, come a Van, furono limitate e non spiegano la deportazione di popolazioni lontane dal fronte.", fonti: [suny, kevorkian]}
+  contesi:
+    - {testo: "Quando maturò la decisione. Per alcuni il piano è precedente alla guerra, per altri si radicalizzò con le sconfitte del 1915.", fonti: [akcam, suny]}
+    - {testo: "Il numero delle vittime, perché le stime della popolazione armena prima della guerra divergono.", fonti: [kevorkian]}
+  miti:
+    - {mito: "Fu solo una guerra civile tra turchi e armeni.", realta: "Ci furono scontri e vittime musulmane, ma da una parte c’era uno Stato con esercito e polizia, dall’altra soprattutto civili disarmati.", fonti: [suny, akcam]}
+certezza: {livello: alto, motivazione: "Documenti ottomani, tedeschi e americani e testimonianze convergono. Il disaccordo è soprattutto politico; tra gli storici riguarda tempi e cifre."}
+conseguenze:
+  breve:
+    - {testo: "La presenza armena in Anatolia, antica di millenni, quasi scomparve. I superstiti formarono una vasta diaspora.", fonti: [kevorkian]}
+  lungo:
+    - {testo: "Raphael Lemkin, che coniò la parola genocidio, si interessò anche al destino degli armeni.", fonti: [suny]}
+    - {testo: "Il riconoscimento resta un problema diplomatico tra Turchia, Armenia e altri Stati.", fonti: [ministero]}
+lettura:
+  testo:
+    - "La paura del governo ottomano aveva cause reali: guerra su più fronti, province perdute, profughi musulmani in arrivo. Anche i lutti turchi e curdi sono veri e meritano memoria. Ma una paura non dimostra una colpa, e nessuna rivolta locale spiega bambini fatti marciare nel deserto."
+    - "Il rifiuto di oggi nasce meno dai documenti che dall’identità di uno Stato. Dire genocidio non accusa i turchi di oggi, e i giusti che salvarono armeni sono parte della stessa storia. Riconoscere tutte le vittime è possibile; usarne alcune per cancellarne altre no."
+  fonti: [talat, akcam, suny, ministero]
+collegati:
+  - {id: shoah, nota: "Un altro sterminio in cui un gruppo fu dichiarato nemico interno. Contesti e metodi restano diversi."}
+  - {id: gaza, nota: "La stessa parola, genocidio, qui accolta dalla maggior parte degli storici, là ancora davanti a un giudice."}
+fonti:
+  - {id: legge, tipo: primaria, citazione: "Legge ottomana provvisoria sulle deportazioni, fine maggio 1915"}
+  - {id: morgenthau, tipo: primaria, citazione: "H. Morgenthau, Ambassador Morgenthau’s Story, 1918", nota: "L’autore era ambasciatore di un Paese che nel 1917 era entrato in guerra contro la Germania, alleata degli ottomani."}
+  - {id: talat, tipo: primaria, citazione: "Talat Pascià, memorie postume, 1921"}
+  - {id: balakian, tipo: primaria, citazione: "G. Balakian, Armenian Golgotha, memorie di un sacerdote deportato, 1922"}
+  - {id: ministero, tipo: primaria, citazione: "Ministero degli Affari esteri della Turchia, The Events of 1915 and the Turkish-Armenian Controversy over History"}
+  - {id: akcam, tipo: secondaria, citazione: "T. Akçam, The Young Turks’ Crime Against Humanity, 2012", nota: "Storico turco che lavora su documenti ottomani."}
+  - {id: kevorkian, tipo: secondaria, citazione: "R. Kévorkian, The Armenian Genocide. A Complete History, ed. or. 2006, trad. 2011"}
+  - {id: suny, tipo: secondaria, citazione: "R. G. Suny, They Can Live in the Desert but Nowhere Else, 2015"}
+  - {id: reynolds, tipo: secondaria, citazione: "M. A. Reynolds, Shattering Empires. The Clash and Collapse of the Ottoman and Russian Empires, 2011"}

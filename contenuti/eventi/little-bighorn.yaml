@@ -13,6 +13,11 @@ fatti:
   - {testo: "Il trattato di Fort Laramie del 1868 aveva riservato ai Sioux le Black Hills. La scoperta dell’oro portò un afflusso illegale di cercatori.", fonti: [laramie, ostler]}
   - {testo: "Il 25 giugno 1876 il 7° cavalleria attaccò un grande accampamento sul fiume Little Bighorn e fu sconfitto.", fonti: [utley, legno]}
   - {testo: "Morirono circa 260-270 uomini al seguito dell’esercito. Per lakota e cheyenne le stime vanno da poche decine a oltre cento morti.", fonti: [utley, fox]}
+potere:
+  rapporto: "I Lakota e i Cheyenne vinsero quel giorno. Ma gli Stati Uniti avevano popolazione, industria, ferrovie ed esercito senza confronto."
+  giustificazione: "Il governo dichiarò «ostili» i gruppi che non rientravano nelle riserve e parlò di civiltà e sicurezza dei coloni."
+  riscontro: "L’ultimatum seguiva la scoperta dell’oro nelle Black Hills, garantite per trattato. Nel 1980 la Corte Suprema riconobbe che furono prese senza un giusto compenso."
+  fonti: [laramie, corte, ostler]
 prospettive:
   - parte: Lakota, Cheyenne del Nord e Arapaho
     ruolo: vincitore

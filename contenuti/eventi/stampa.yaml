@@ -14,6 +14,11 @@ fatti:
   - {testo: "Shen Kuo descrive i caratteri mobili in argilla cotta realizzati da Bi Sheng negli anni 1040.", fonti: [shenkuo]}
   - {testo: "Il Jikji, testo buddhista coreano del 1377, è il più antico libro conservato stampato con caratteri mobili metallici.", fonti: [jikji]}
   - {testo: "Intorno al 1455 la bottega di Gutenberg a Magonza completa la Bibbia a 42 linee.", fonti: [bibbia]}
+potere:
+  rapporto: "Lo squilibrio era tra chi poteva stampare, vietare e leggere e la grande maggioranza, che spesso non sapeva leggere."
+  giustificazione: "Chi censurava parlava di difesa della fede, dell’ordine e della verità."
+  riscontro: "Il controllo proteggeva anche il potere di chi lo esercitava. Ma la stampa non fu di per sé liberatrice: diffuse sapere e propaganda, a seconda di chi la usava."
+  fonti: [johns, eisenstein]
 prospettive:
   - parte: Artigiani e istituzioni di Cina e Corea
     ruolo: protagonista

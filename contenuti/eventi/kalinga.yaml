@@ -13,6 +13,11 @@ fatti:
   - {testo: "Ashoka conquistò il Kalinga nell’ottavo anno dopo la consacrazione.", fonti: [editto13]}
   - {testo: "Il suo editto parla di 150.000 deportati, 100.000 uccisi e molti altri morti.", fonti: [editto13]}
   - {testo: "A Dhauli e Jaugada, nel territorio conquistato, gli editti dall’XI al XIII mancano. Al loro posto ci sono due editti separati.", fonti: [separati]}
+potere:
+  rapporto: "Un impero che controllava gran parte del subcontinente contro un solo territorio non ancora sottomesso."
+  giustificazione: "L’editto non dà alcun motivo per l’attacco. Presenta invece il rimorso e il governo secondo il dharma."
+  riscontro: "Il vincitore stesso parla di 100.000 uccisi e 150.000 deportati, ma tiene il territorio. Il pentimento è vero o utile, forse entrambe le cose; la conquista non fu annullata."
+  fonti: [editto13, thapar]
 prospettive:
   - parte: Ashoka e l’amministrazione maurya
     ruolo: vincitore

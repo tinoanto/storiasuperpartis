@@ -14,6 +14,11 @@ fatti:
   - {testo: "Dopo l’intervento brasiliano in Uruguay, López attaccò il Mato Grosso alla fine del 1864 e la provincia argentina di Corrientes nel 1865.", fonti: [doratioto, whigham]}
   - {testo: "Il 1° maggio 1865 Brasile, Argentina e Uruguay firmarono l’alleanza. Clausole segrete fissavano pretese territoriali e la caduta di López.", fonti: [trattato]}
   - {testo: "La guerra finì con l’uccisione di López a Cerro Corá il 1° marzo 1870.", fonti: [doratioto, whigham]}
+potere:
+  rapporto: "Brasile e Argentina avevano popolazione e risorse molto maggiori del Paraguay, che pure attaccò per primo i loro territori. Dentro il Paraguay, López aveva un potere senza limiti."
+  giustificazione: "Gli alleati dissero di combattere un tiranno e non il suo popolo. López disse di difendere l’equilibrio della regione."
+  riscontro: "Le clausole segrete prevedevano annessioni, e la guerra proseguì quando il Paraguay era già distrutto. López, da parte sua, mandò a morire anche ragazzi e fece giustiziare molti dei suoi."
+  fonti: [trattato, doratioto, whigham]
 prospettive:
   - parte: Paraguay
     ruolo: sconfitto

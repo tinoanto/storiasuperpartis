@@ -1,0 +1,100 @@
+id: gerusalemme-1099
+titolo: La presa di Gerusalemme
+inizio: 1099
+fine: 1099
+dataTesto: 15 luglio 1099
+periodoLocale: Prima crociata; califfato fatimide
+luoghi:
+  - {nome: Gerusalemme, lat: 31.78, lon: 35.23}
+aree: [vicino-oriente-nord-africa, europa]
+temi: [guerre, religioni]
+inBreve: "Dopo tre anni di marcia i crociati conquistano Gerusalemme e uccidono gran parte degli abitanti musulmani ed ebrei. Per loro è il compimento di un pellegrinaggio armato. Nel mondo islamico diventerà, col tempo, il simbolo di un’offesa da riparare."
+fatti:
+  - {testo: "La città, tolta l’anno prima ai turchi dai Fatimidi d’Egitto, cadde dopo circa cinque settimane di assedio.", fonti: [gesta, hirschler]}
+  - {testo: "All’ingresso dei crociati seguì un massacro di musulmani ed ebrei. Una parte degli abitanti si salvò, fuggì o fu riscattata.", fonti: [gesta, geniza, kedar]}
+  - {testo: "La cifra di 70.000 morti, data da Ibn al-Athir oltre un secolo dopo, è ritenuta molto esagerata.", fonti: [ibnathir, kedar, hirschler]}
+potere:
+  rapporto: "Dentro la città, a mura cadute, uomini armati contro abitanti senza più difesa. Prima dell’assalto i crociati erano invece un esercito assetato e decimato."
+  giustificazione: "Liberare il Sepolcro e purificare la città per volontà di Dio."
+  riscontro: "Nessuna minaccia veniva da chi fu ucciso dopo la resa delle difese. La cronaca lo racconta come gloria: la giustificazione fu scritta dagli stessi che colpirono."
+  fonti: [gesta, raimondo, geniza]
+prospettive:
+  - parte: Crociati
+    ruolo: vincitore
+    sintesi: "Dio ci ha restituito la sua città."
+    racconto: "I cronisti al seguito descrissero la strage con orgoglio e parole della Bibbia. Raimondo di Aguilers scrisse di sangue fino alle ginocchia, un’immagine ripresa dall’Apocalisse. Poi raccontano pianti di gioia al Santo Sepolcro."
+    voce: diretta
+    motivi:
+      obiettivi: "Pregare sul Santo Sepolcro e tenerlo; per alcuni, anche terre e fama."
+      timori: "Morire di sete sotto le mura, l’arrivo di un esercito egiziano e la dannazione."
+      convinzioni: "Combattere per Cristo cancella i peccati, e i luoghi santi erano profanati."
+    lente: "Le iperboli servono a mostrare un miracolo, non a contare i morti."
+    fonti: [gesta, raimondo]
+  - parte: Musulmani di Gerusalemme e del Levante
+    ruolo: sconfitto
+    sintesi: "Hanno ucciso nella moschea, e nessuno ci ha soccorso."
+    racconto: "Le prime fonti arabe sono brevi e divise per regione. Pochi anni dopo al-Sulami, a Damasco, rimproverò ai principi la disunione. Solo più tardi, con Ibn al-Athir, la strage divenne il racconto centrale."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la vita e la terza città santa dell’Islam; per i Fatimidi, conservare la Palestina."
+      timori: "La schiavitù e l’abbandono da parte di principi rivali tra loro."
+      convinzioni: "All’inizio molti presero i franchi per mercenari bizantini, non per una guerra di religione."
+    lente: "Ibn al-Athir scrive in un’epoca di riscossa contro i crociati."
+    fonti: [sulami, ibnathir, hirschler]
+  - parte: Ebrei di Gerusalemme
+    ruolo: vittima
+    sintesi: "Vendiamo tutto per riscattare i vivi e i libri."
+    racconto: "Una lettera degli anziani caraiti di Ascalona, scritta l’anno dopo, racconta collette per riscattare prigionieri e rotoli sacri. Conferma uccisioni e saccheggio, e mostra anche che non tutti morirono."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendersi con gli altri abitanti, poi liberare i prigionieri."
+      timori: "La morte, la conversione forzata e la perdita dei libri sacri."
+      convinzioni: "Riscattare un prigioniero è tra i doveri più alti."
+    lente: "È una richiesta di fondi: insiste sui bisogni, ma fu scritta a pochi mesi dai fatti."
+    fonti: [geniza, kedar]
+  - parte: Cristiani orientali
+    ruolo: terzo
+    sintesi: "Liberati, ma non padroni."
+    racconto: "Molti erano stati allontanati dalla città prima dell’assedio. Dopo la conquista il clero latino prese il posto di quello greco al vertice della Chiesa locale."
+    voce: altrui
+    motivi:
+      obiettivi: "Vivere e pregare in sicurezza."
+      timori: "Essere creduti spie da entrambe le parti."
+      convinzioni: "Per molti la convivenza sotto governi musulmani, con obblighi e limiti, era la normalità."
+    fonti: [asbridge]
+intreccio: "I crociati credevano di liberare; gli abitanti videro arrivare estranei di cui non capivano lo scopo. I principi musulmani, in guerra tra loro, sottovalutarono la minaccia. La fede dava ai conquistatori forza, e insieme toglieva un volto a chi stava dentro le mura."
+vociMancanti: "Donne, bambini e schiavi della città, e i poveri della crociata, che morirono in gran numero lungo la strada."
+valutazione:
+  consenso:
+    - {testo: "Il massacro avvenne ed è narrato con orgoglio dai vincitori stessi.", fonti: [gesta, raimondo, kedar]}
+    - {testo: "Le cifre più alte, latine e arabe, non sono attendibili.", fonti: [kedar, hirschler]}
+  contesi:
+    - {testo: "Quanto fu eccezionale. Per Kedar superò quelli di altre città; per Hirschler le prime fonti arabe non lo indicano.", fonti: [kedar, hirschler]}
+    - {testo: "Se i crociati cercassero soprattutto ricchezza. Molti studiosi danno oggi più peso alla fede; partire costava caro.", fonti: [asbridge]}
+  miti:
+    - {mito: "Il sangue arrivava davvero alle ginocchia.", realta: "È un’immagine biblica, dell’Apocalisse. Dice come i vincitori volevano ricordare la strage.", fonti: [raimondo, kedar]}
+    - {mito: "Da allora Islam e cristianesimo furono in guerra ininterrotta.", realta: "Seguirono guerre, ma anche commerci, tregue e alleanze tra cristiani e musulmani.", fonti: [asbridge]}
+certezza: {livello: medio, motivazione: "La conquista e il massacro sono certi. Numeri e dimensione dipendono da fonti simboliche o tarde."}
+conseguenze:
+  breve:
+    - {testo: "Nascita del Regno latino di Gerusalemme.", fonti: [asbridge]}
+  lungo:
+    - {testo: "Saladino riprese la città nel 1187, accettando riscatti invece di un massacro generale.", fonti: [asbridge]}
+    - {testo: "Le crociate sono state riusate in epoca moderna, sia dalla propaganda coloniale sia da quella jihadista.", fonti: [asbridge]}
+lettura:
+  testo:
+    - "I crociati non fingevano di credere, e proprio questo rende il racconto più inquietante: uomini capaci di piangere di devozione uccisero persone inermi lo stesso giorno. Musulmani ed ebrei difesero insieme la città in cui vivevano, e insieme ne pagarono la caduta."
+    - "Ciascuna memoria ha ingrandito l’evento per i propri scopi: i vincitori per lodare Dio, i vinti di un secolo dopo per chiamare alla riscossa. La lettera di Ascalona, che chiede soldi per liberare persone, riporta tutto a misura umana. Il massacro fu reale; lo scontro eterno tra fedi è una costruzione successiva."
+  fonti: [raimondo, ibnathir, geniza, hirschler]
+collegati:
+  - {id: tenochtitlan, nota: "Un’altra conquista raccontata dai vincitori come volontà di Dio."}
+  - {id: palestina-1948, nota: "La stessa città, contesa da altri popoli e con altre ragioni."}
+fonti:
+  - {id: gesta, tipo: primaria, citazione: "Gesta Francorum, cronaca anonima, circa 1100"}
+  - {id: raimondo, tipo: primaria, citazione: "Raimondo di Aguilers, Historia Francorum, inizi del XII secolo"}
+  - {id: geniza, tipo: primaria, citazione: "Lettera degli anziani caraiti di Ascalona, estate 1100, Geniza del Cairo"}
+  - {id: sulami, tipo: primaria, citazione: "Al-Sulami, Kitab al-Jihad, circa 1105"}
+  - {id: ibnathir, tipo: primaria, citazione: "Ibn al-Athir, al-Kamil fi al-tarikh, inizi del XIII secolo"}
+  - {id: kedar, tipo: secondaria, citazione: "B. Z. Kedar, «The Jerusalem Massacre of July 1099 in the Western Historiography of the Crusades», Crusades 3, 2004"}
+  - {id: hirschler, tipo: secondaria, citazione: "K. Hirschler, «The Jerusalem Conquest of 492/1099 in the Medieval Arabic Historiography of the Crusades», Crusades 13, 2014"}
+  - {id: asbridge, tipo: secondaria, citazione: "T. Asbridge, The First Crusade. A New History, 2004"}

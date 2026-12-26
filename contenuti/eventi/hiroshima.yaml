@@ -1,0 +1,100 @@
+id: hiroshima
+titolo: Hiroshima e Nagasaki
+inizio: 1945
+fine: 1945
+dataTesto: 6 e 9 agosto 1945
+periodoLocale: Fine della guerra del Pacifico; Giappone Showa
+luoghi:
+  - {nome: Hiroshima, lat: 34.39, lon: 132.45}
+  - {nome: Nagasaki, lat: 32.75, lon: 129.88}
+aree: [asia-orientale]
+temi: [guerre, scienza]
+inBreve: "Gli Stati Uniti sganciano due bombe atomiche su due città giapponesi. Negli stessi giorni l’Unione Sovietica entra in guerra e il Giappone si arrende. Per alcuni salvarono vite, per altri furono un crimine evitabile."
+fatti:
+  - {testo: "Le due bombe uccisero entro la fine del 1945 tra circa 110.000 e 210.000 persone, in grande maggioranza civili. Molti altri si ammalarono negli anni seguenti.", fonti: [comitato, hersey]}
+  - {testo: "L’8 agosto l’Unione Sovietica dichiarò guerra al Giappone e il giorno dopo invase la Manciuria.", fonti: [hasegawa]}
+  - {testo: "Il 15 agosto l’imperatore annunciò via radio la fine della guerra, citando una «nuova e crudelissima bomba».", fonti: [rescritto]}
+potere:
+  rapporto: "Nell’agosto 1945 gli Stati Uniti dominavano cielo e mare; gli abitanti delle due città non potevano difendersi. Fino ad allora, in Asia, il Giappone era stato la potenza che schiacciava altri popoli."
+  giustificazione: "Washington parlò di basi militari colpite e di vite risparmiate. Tokyo aveva chiamato liberazione dell’Asia la propria conquista."
+  riscontro: "Morirono soprattutto civili, e tra loro molti coreani già vittime del dominio giapponese. Le atrocità giapponesi sono certe, ma non erano colpa di quegli abitanti."
+  fonti: [hersey, comitato, frank]
+prospettive:
+  - parte: Abitanti delle due città
+    ruolo: vittima
+    sintesi: "Un lampo, e la città non c’era più."
+    racconto: "Gli hibakusha, i sopravvissuti, raccontano corpi ustionati, sete, malattie sconosciute e poi discriminazione. Molti hanno dedicato la vita a chiedere l’abolizione delle armi nucleari."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, ritrovare i propri cari e, dopo, che non accadesse più a nessuno."
+      timori: "Le malattie da radiazioni e l’esclusione dal lavoro e dal matrimonio."
+      convinzioni: "Nessuno scopo militare giustifica questo."
+    lente: "Sotto l’occupazione americana foto e testimonianze furono censurate."
+    fonti: [hersey, comitato]
+  - parte: Governo degli Stati Uniti
+    ruolo: vincitore
+    sintesi: "La via più rapida per finire la guerra e salvare vite."
+    racconto: "Stimson spiegò nel 1947 che l’alternativa era un’invasione costosissima. I documenti mostrano anche altri elementi: l’effetto sull’Unione Sovietica, il costo del progetto e l’abitudine, ormai, a bombardare città."
+    voce: diretta
+    motivi:
+      obiettivi: "Resa rapida e senza condizioni, con meno caduti americani; per alcuni, anche peso maggiore nel dopoguerra."
+      timori: "Un’invasione sanguinosa come Okinawa, moltiplicata."
+      convinzioni: "Il nemico aveva cominciato e non si sarebbe arreso altrimenti."
+    lente: "Stimson scrive dopo le prime critiche, per rispondere. Le stime sui caduti evitati crebbero negli anni."
+    fonti: [stimson, frank, alperovitz]
+  - parte: Governo e militari giapponesi
+    ruolo: sconfitto
+    sintesi: "Sopportare l’insopportabile per salvare la nazione."
+    racconto: "Il vertice era diviso: alcuni cercavano la mediazione sovietica, altri volevano la battaglia finale. Il messaggio di resa presentò il Giappone come vittima e non parlò di aggressione né di sconfitta."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare l’imperatore e ottenere condizioni migliori."
+      timori: "La fine della monarchia, l’occupazione sovietica e una rivolta interna."
+      convinzioni: "Una battaglia decisiva poteva ancora costringere il nemico a trattare."
+    lente: "Dare la colpa a un’arma nuova permetteva di arrendersi senza ammettere errori."
+    fonti: [rescritto, hasegawa]
+  - parte: Popoli occupati dal Giappone
+    ruolo: terzo
+    sintesi: "Ogni giorno di guerra in più costava altre vite nostre."
+    racconto: "In Cina, Corea e Asia sudorientale milioni di persone erano morte sotto l’occupazione. Per molti la resa fu liberazione. Tra i morti delle due città ci furono anche decine di migliaia di coreani secondo le loro associazioni, molti portati lì come lavoratori forzati."
+    voce: altrui
+    motivi:
+      obiettivi: "La fine immediata dell’occupazione e l’indipendenza."
+      timori: "Altre stragi, fame e lavoro forzato."
+      convinzioni: "La memoria giapponese ricorda le bombe e dimentica le proprie vittime."
+    fonti: [frank, coreani]
+intreccio: "Washington voleva la resa senza condizioni, Tokyo una garanzia per l’imperatore, Mosca una parte del bottino. Ciascuno aspettava la mossa dell’altro. Nessuno mise al primo posto gli abitanti delle città, che erano già da mesi un bersaglio."
+vociMancanti: "I coreani e i cinesi presenti nelle due città, i prigionieri alleati uccisi, i bambini nati malati. Anche i morti dei bombardamenti incendiari, come quello di Tokyo, meno ricordati."
+valutazione:
+  consenso:
+    - {testo: "La scelta non fu solo tra bomba e invasione. C’erano altre possibilità, dal chiarire la sorte dell’imperatore all’attesa dell’intervento sovietico. Se sarebbero bastate non è certo.", fonti: [hasegawa, alperovitz, frank]}
+    - {testo: "La resa seguì due colpi ravvicinati, le bombe e l’attacco sovietico.", fonti: [hasegawa, frank]}
+  contesi:
+    - {testo: "Che cosa convinse Tokyo. Per Hasegawa contò di più l’Unione Sovietica, per Frank e Asada le bombe.", fonti: [hasegawa, frank]}
+    - {testo: "Se fu un crimine di guerra. Le città avevano obiettivi militari, ma l’arma colpì indistintamente i civili.", fonti: [comitato, stimson]}
+  miti:
+    - {mito: "Le bombe evitarono con certezza un milione di morti americani.", realta: "La cifra si diffuse dopo la guerra. Le stime militari del 1945 erano varie e spesso molto più basse; il pericolo di grandi perdite era comunque reale.", fonti: [frank, alperovitz]}
+certezza: {livello: alto, motivazione: "I fatti sono documentatissimi. Il giudizio morale e il peso delle bombe nella resa restano aperti."}
+conseguenze:
+  breve:
+    - {testo: "Fine della seconda guerra mondiale e occupazione alleata del Giappone.", fonti: [rescritto, hasegawa]}
+  lungo:
+    - {testo: "Inizio dell’era nucleare e della corsa agli armamenti.", fonti: [alperovitz]}
+    - {testo: "I coreani sopravvissuti dovettero lottare per decenni per cure e riconoscimento.", fonti: [coreani]}
+lettura:
+  testo:
+    - "Un soldato americano in partenza per il Giappone, un contadino cinese sotto occupazione e una madre di Hiroshima non potevano vedere quel giorno allo stesso modo, e nessuno dei tre mentiva. Il Giappone aveva condotto una guerra di aggressione terribile; i suoi bambini no."
+    - "Che l’intento fosse finire la guerra è credibile, ma non unico. Che fosse necessario non è dimostrato, e nemmeno il contrario. Resta un criterio valido per tutti: una causa giusta non trasforma i civili in bersagli. Applicarlo ai vincitori è la prova che lo si prende sul serio."
+  fonti: [hersey, stimson, rescritto, frank, hasegawa]
+collegati:
+  - {id: guerra-oppio, nota: "La superiorità tecnica usata per imporre la resa."}
+  - {id: gaza, nota: "Fino a che punto una guerra di difesa può colpire le città? La domanda ritorna."}
+fonti:
+  - {id: rescritto, tipo: primaria, citazione: "Imperatore Hirohito, rescritto sulla fine della guerra, 15 agosto 1945"}
+  - {id: stimson, tipo: primaria, citazione: "H. L. Stimson, «The Decision to Use the Atomic Bomb», Harper’s, febbraio 1947"}
+  - {id: hersey, tipo: primaria, citazione: "J. Hersey, Hiroshima, 1946", nota: "Racconto di sei sopravvissuti raccolto da un giornalista americano."}
+  - {id: comitato, tipo: secondaria, citazione: "Comitato per i danni delle bombe atomiche, Hiroshima and Nagasaki. The Physical, Medical, and Social Effects, 1979, trad. 1981"}
+  - {id: hasegawa, tipo: secondaria, citazione: "T. Hasegawa, Racing the Enemy, 2005"}
+  - {id: frank, tipo: secondaria, citazione: "R. B. Frank, Downfall, 1999"}
+  - {id: alperovitz, tipo: secondaria, citazione: "G. Alperovitz, The Decision to Use the Atomic Bomb, 1995"}
+  - {id: coreani, tipo: secondaria, citazione: "Stime sulle vittime coreane, associazioni delle vittime e storici", nota: "Per Hiroshima vanno da circa 5.000 a 30.000 morti."}

@@ -1,0 +1,100 @@
+id: spartizione-india
+titolo: La spartizione dell’India
+inizio: 1947
+fine: 1948
+dataTesto: Agosto 1947 e mesi successivi
+periodoLocale: Fine dell’Impero britannico in India
+luoghi:
+  - {nome: Lahore, lat: 31.55, lon: 74.34}
+  - {nome: Calcutta, lat: 22.57, lon: 88.36}
+aree: [asia-meridionale]
+temi: [migrazioni, religioni, colonialismo]
+inBreve: "La Gran Bretagna lascia l’India e la divide in due Stati, India e Pakistan. Circa 15 milioni di persone cambiano Paese. Centinaia di migliaia, forse molti di più, vengono uccise in violenze tra indù, musulmani e sikh."
+fatti:
+  - {testo: "L’indipendenza arrivò il 14 e 15 agosto 1947. Il confine, tracciato in poche settimane da Cyril Radcliffe, fu reso pubblico solo il 17.", fonti: [radcliffe, khan]}
+  - {testo: "Si spostarono circa 12-15 milioni di persone o più. Le stime dei morti vanno da 200.000 a 2 milioni.", fonti: [talbot, khan]}
+  - {testo: "Decine di migliaia di donne, circa 75.000 secondo una stima diffusa, furono rapite e violentate da uomini di ogni comunità.", fonti: [butalia]}
+potere:
+  rapporto: "Un impero che aveva dominato per quasi due secoli decise tempi e confine. I leader indiani e musulmani trattarono; contadini, donne e poveri non furono consultati."
+  giustificazione: "Londra disse che le comunità non potevano convivere e che la fretta evitava una guerra civile."
+  riscontro: "Il dominio coloniale aveva reso le divisioni religiose una regola politica. La fretta lasciò senza protezione chi era minoranza. Nei villaggi, poi, chi era più numeroso colpì chi lo era meno, da ogni parte."
+  fonti: [khan, butalia, radcliffe]
+prospettive:
+  - parte: Lega musulmana
+    ruolo: vincitore
+    sintesi: "Senza uno Stato nostro saremmo rimasti una minoranza per sempre."
+    racconto: "Nel 1940 chiese Stati per le regioni a maggioranza musulmana. Jinnah parlò di due nazioni, ma nell’agosto 1947 promise uguaglianza a ogni fede. Ottenne un Paese più piccolo di quanto sperasse."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere garantito per i musulmani; secondo alcuni storici, all’inizio anche dentro un’India federale."
+      timori: "Un governo centrale dominato dalla maggioranza indù."
+      convinzioni: "I musulmani sono una nazione, non solo una minoranza."
+    lente: "La storia ufficiale pakistana presenta il 1947 come esito inevitabile."
+    fonti: [lahore, jinnah, jalal]
+  - parte: Congresso nazionale indiano
+    ruolo: vincitore
+    sintesi: "La libertà, a un prezzo che non volevamo."
+    racconto: "Nehru celebrò l’appuntamento col destino. I capi del Congresso accettarono la divisione per avere uno Stato forte e subito. Gandhi vi si oppose e passò quei giorni cercando di fermare le violenze."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza immediata e un governo centrale forte."
+      timori: "Una guerra civile, o un Paese paralizzato dai veti."
+      convinzioni: "L’India è una sola nazione di molte fedi."
+    lente: "Il racconto indiano attribuisce spesso la divisione solo a Jinnah e ai britannici."
+    fonti: [nehru, khan]
+  - parte: Governo britannico
+    ruolo: terzo
+    sintesi: "Un trasferimento ordinato di poteri."
+    racconto: "Mountbatten anticipò la partenza di quasi un anno. Londra presentò il ritiro come un successo. Le truppe britanniche ricevettero poche istruzioni per proteggere i civili."
+    voce: diretta
+    motivi:
+      obiettivi: "Uscire presto, con onore e buoni rapporti con entrambi gli Stati."
+      timori: "Restare coinvolti in una guerra civile senza soldi né soldati."
+      convinzioni: "Il conflitto era tra indiani, non un’eredità del dominio coloniale."
+    lente: "La fretta fu spiegata come necessità; la responsabilità sul confine fu nascosta fino a dopo le feste."
+    fonti: [radcliffe, khan]
+  - parte: Profughi indù, musulmani e sikh
+    ruolo: vittima
+    sintesi: "Il confine ci è passato in casa."
+    racconto: "Le storie orali parlano di vicini che aiutano e vicini che uccidono, treni pieni di morti, donne uccise dai parenti «per onore». Vittime e assassini si trovano in tutte le comunità."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la famiglia, la terra e l’onore."
+      timori: "Essere la minoranza dalla parte sbagliata del confine."
+      convinzioni: "Molti pensavano di tornare a casa dopo poche settimane."
+    lente: "Per decenni si tacque; le testimonianze sono state raccolte soprattutto dagli anni Novanta."
+    fonti: [butalia, khan]
+intreccio: "Ogni leader cercava garanzie prima della partenza britannica, e la partenza fu anticipata. Garanzie politiche discusse nei palazzi diventarono, nei villaggi, la domanda su chi dovesse andarsene. Milizie locali risposero con le armi."
+vociMancanti: "Donne rapite e poi «restituite» senza essere ascoltate, dalit, abitanti del Bengala, meno raccontati di quelli del Punjab, e chi nascose i vicini di un’altra fede."
+valutazione:
+  consenso:
+    - {testo: "Le violenze ebbero spesso capi, armi e obiettivi territoriali. Non furono solo follia improvvisa.", fonti: [talbot, khan]}
+    - {testo: "La fretta e la segretezza sul confine aggravarono il disastro.", fonti: [khan]}
+  contesi:
+    - {testo: "Se Jinnah volesse davvero uno Stato separato o usasse la richiesta per trattare. Jalal sostiene la seconda ipotesi, molti altri la contestano.", fonti: [jalal, talbot]}
+    - {testo: "Quanto contò la politica coloniale, che aveva diviso gli elettori per religione, e quanto le scelte dei leader indiani.", fonti: [khan, talbot]}
+  miti:
+    - {mito: "Indù e musulmani si odiavano da sempre.", realta: "Conflitti c’erano stati, ma anche secoli di vita comune. L’odio di massa crebbe negli ultimi anni, con la lotta per il potere.", fonti: [khan, butalia]}
+certezza: {livello: medio, motivazione: "Le vicende politiche sono ben documentate. I morti non furono mai contati e le stime variano di dieci volte."}
+conseguenze:
+  breve:
+    - {testo: "Prima guerra tra India e Pakistan per il Kashmir, già nell’ottobre 1947.", fonti: [talbot]}
+  lungo:
+    - {testo: "Rivalità tra due Stati oggi nucleari; nel 1971 il Pakistan orientale divenne Bangladesh.", fonti: [talbot]}
+lettura:
+  testo:
+    - "La paura dei musulmani di restare senza peso era fondata, e lo era il timore del Congresso di uno Stato ingovernabile. Entrambi ottennero qualcosa e nessuno ciò che aveva immaginato. I britannici se ne andarono in fretta e chiamarono ordine quello che per milioni di persone fu un crollo."
+    - "In questa storia quasi nessuna comunità può dirsi solo vittima o solo colpevole: è forse il motivo per cui se n’è parlato così poco. Le voci dei profughi mostrano ciò che i discorsi ufficiali di Delhi, Karachi e Londra tacciono: la stessa ferita, raccontata due volte con il colpevole scambiato."
+  fonti: [jinnah, nehru, butalia, khan]
+collegati:
+  - {id: palestina-1948, nota: "Un’altra divisione lasciata dalla Gran Bretagna negli stessi mesi."}
+  - {id: kalinga, nota: "Lo Stato indiano scelse come emblema un capitello di Ashoka, simbolo di convivenza."}
+fonti:
+  - {id: lahore, tipo: primaria, citazione: "Lega musulmana, risoluzione di Lahore, marzo 1940", nota: "Il testo non contiene la parola Pakistan."}
+  - {id: jinnah, tipo: primaria, citazione: "M. A. Jinnah, discorso all’Assemblea costituente del Pakistan, 11 agosto 1947"}
+  - {id: nehru, tipo: primaria, citazione: "J. Nehru, discorso «Tryst with Destiny», 14-15 agosto 1947"}
+  - {id: radcliffe, tipo: primaria, citazione: "C. Radcliffe, decisione sul confine, pubblicata il 17 agosto 1947"}
+  - {id: khan, tipo: secondaria, citazione: "Y. Khan, The Great Partition, 2007"}
+  - {id: butalia, tipo: secondaria, citazione: "U. Butalia, The Other Side of Silence, 1998", nota: "Basato su interviste a testimoni."}
+  - {id: jalal, tipo: secondaria, citazione: "A. Jalal, The Sole Spokesman, 1985"}
+  - {id: talbot, tipo: secondaria, citazione: "I. Talbot, G. Singh, The Partition of India, 2009"}

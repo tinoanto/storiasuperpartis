@@ -4,8 +4,8 @@
  */
 export interface Intervallo { da: number; a: number }
 
-const RIFERIMENTO = 2025
-export const TUTTO: Intervallo = { da: -70000, a: 2000 }
+const RIFERIMENTO = 2052
+export const TUTTO: Intervallo = { da: -70000, a: 2027 }
 const MINIMO = 0.03
 
 const u = (anno: number) => -Math.log(RIFERIMENTO - anno)

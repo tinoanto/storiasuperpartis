@@ -13,6 +13,11 @@ fatti:
   - {testo: "Il trattato di Uccialli del 1889 aveva due versioni diverse. Quella italiana obbligava l’Etiopia a usare Roma per la politica estera, quella amarica lo rendeva una possibilità.", fonti: [uccialli]}
   - {testo: "Il 1° marzo 1896 le colonne del generale Baratieri, separate tra loro, furono battute da un esercito etiope molto più numeroso.", fonti: [jonas, labanca]}
   - {testo: "Morirono alcune migliaia di soldati italiani e ascari, circa 6.000 secondo molte stime. Le perdite etiopi sono stimate tra 4.000 e 7.000 morti.", fonti: [jonas, labanca]}
+potere:
+  rapporto: "Uno Stato europeo industriale, padrone dell’Eritrea, contro un regno africano che però aveva armi moderne e un esercito più numeroso. In questo caso l’aggredito poté difendersi."
+  giustificazione: "L’Italia si richiamò al trattato di Uccialli e alla missione di portare civiltà."
+  riscontro: "L’obbligo esisteva solo nella versione italiana del testo. Il protettorato era una conquista. A pagare senza decidere furono i contadini del Tigray e gli ascari."
+  fonti: [uccialli, bahru, labanca]
 prospettive:
   - parte: Impero d’Etiopia
     ruolo: vincitore

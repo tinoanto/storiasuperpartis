@@ -13,6 +13,11 @@ fatti:
   - {testo: "Nel novembre 1519 Cortés entrò in città, accolto da Moctezuma II, che fu poi tenuto prigioniero.", fonti: [cortes, diaz]}
   - {testo: "Nel maggio 1520 gli uomini di Pedro de Alvarado massacrarono nobili mexica durante la festa di Toxcatl. Seguì la rivolta e la cacciata degli spagnoli.", fonti: [fiorentino, diaz]}
   - {testo: "Dopo un’epidemia di vaiolo e un assedio di circa due mesi e mezzo, la città si arrese il 13 agosto 1521 con la cattura di Cuauhtémoc.", fonti: [fiorentino, cortes]}
+potere:
+  rapporto: "All’inizio gli spagnoli erano pochi e dipendevano dagli alleati. I Mexica erano a loro volta dominatori, che imponevano tributi e guerre ai vicini. Vaiolo, alleanze e armi rovesciarono il rapporto."
+  giustificazione: "Cortés invocò la fede, l’obbedienza al re di Spagna e la fine dei sacrifici umani."
+  riscontro: "I sacrifici erano reali, ma non spiegano il massacro di Toxcatl, le spartizioni di lavoro forzato e la perdita di potere anche per gli alleati. L’abuso di un impero non dava diritto a un altro."
+  fonti: [cortes, fiorentino, restall]
 prospettive:
   - parte: Conquistadores spagnoli
     ruolo: vincitore

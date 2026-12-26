@@ -14,6 +14,11 @@ fatti:
   - {testo: "Nel 1839 il commissario Lin Zexu fece distruggere a Humen circa 20.000 casse di oppio, oltre mille tonnellate.", fonti: [lin, lovell]}
   - {testo: "L’oppio, vietato in Cina, era prodotto in gran parte nell’India controllata dalla Compagnia delle Indie orientali e venduto da mercanti privati.", fonti: [platt, bauer]}
   - {testo: "Il trattato di Nanchino del 29 agosto 1842 impose un’indennità, cinque porti aperti e la cessione dell’isola di Hong Kong.", fonti: [nanchino]}
+potere:
+  rapporto: "La marina britannica era molto superiore a quella cinese. La corte Qing era a sua volta un impero che dominava altri popoli, ma qui fu la parte aggredita."
+  giustificazione: "Londra parlò di sudditi minacciati, beni distrutti e libertà di commercio."
+  riscontro: "I beni distrutti erano oppio, vietato dalla legge cinese. Il trattato impose porti, denaro e territorio con la forza: molto più della protezione dei sudditi."
+  fonti: [hansard, nanchino, lovell]
 prospettive:
   - parte: Governo e mercanti britannici
     ruolo: vincitore

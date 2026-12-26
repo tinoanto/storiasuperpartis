@@ -31,6 +31,7 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
       <header>
         <p className="data">{e.dataTesto}</p>
         <h1>{e.titolo}</h1>
+        {e.aggiornataAl && <p className="incorso">Evento in corso. Scheda aggiornata al {e.aggiornataAl}: cifre e giudizi possono cambiare.</p>}
         <p className="attacco">{e.inBreve}</p>
         <p className="meta">{e.periodoLocale}. {e.aree.map((a) => NOMI_AREE[a]).join(', ')}. {e.temi.map((t) => NOMI_TEMI[t]).join(', ')}.</p>
         <div className="livelli" role="group" aria-label="Livello di lettura">
@@ -39,9 +40,18 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
         </div>
       </header>
 
+      <section className="potere">
+        <h2>Chi aveva la forza, chi la subì</h2>
+        <dl>
+          <div><dt>Il rapporto di forza</dt><dd>{e.potere.rapporto}</dd></div>
+          <div><dt>La giustificazione data</dt><dd>{e.potere.giustificazione}</dd></div>
+          <div><dt>Che cosa mostrano i fatti</dt><dd>{e.potere.riscontro} <Note ids={e.potere.fonti} /></dd></div>
+        </dl>
+      </section>
+
       <section className="prospettive">
         <h2>Le ragioni di ogni parte</h2>
-        <p className="avviso">Sintesi delle fonti, non citazioni. Capire un motivo non significa giustificarlo.</p>
+        <p className="avviso">Sintesi delle fonti, non citazioni. Le colonne hanno la stessa larghezza, le responsabilità no.</p>
         <div className="colonne" style={{ '--parti': e.prospettive.length, '--righe': approfondita ? 8 : 7 } as React.CSSProperties}>
           {e.prospettive.map((p) => (
             <section key={p.parte} className={`parte ruolo-${p.ruolo}`}>

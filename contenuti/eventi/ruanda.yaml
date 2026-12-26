@@ -1,0 +1,112 @@
+id: ruanda
+titolo: Il genocidio dei tutsi in Ruanda
+inizio: 1994
+fine: 1994
+dataTesto: Aprile - luglio 1994
+periodoLocale: Guerra civile ruandese (1990-1994)
+luoghi:
+  - {nome: Kigali, lat: -1.95, lon: 30.06}
+aree: [africa-subsahariana]
+temi: [diritti, guerre]
+inBreve: "In circa cento giorni il governo ad interim, l’esercito, le milizie e molti civili uccidono la maggior parte dei tutsi del Ruanda e gli hutu che si oppongono. Le potenze straniere non intervengono. Il genocidio finisce con la vittoria militare del Fronte patriottico ruandese."
+fatti:
+  - {testo: "Il 6 aprile 1994 fu abbattuto l’aereo del presidente Habyarimana. Nelle ore successive iniziarono uccisioni organizzate di oppositori hutu e di tutsi.", fonti: [desforges]}
+  - {testo: "Furono uccisi tra circa 500.000 e 800.000 tutsi, secondo le stime più citate dagli studiosi. Il governo ruandese parla di oltre un milione di vittime.", fonti: [desforges, verpoorten]}
+  - {testo: "Il 21 aprile il Consiglio di sicurezza ridusse i caschi blu, invece di rafforzarli.", fonti: [onu912]}
+potere:
+  rapporto: "Governo, esercito e milizie contro una minoranza disarmata. Nella guerra il Fronte patriottico era invece una forza militare capace, e dopo la vittoria ebbe a sua volta potere sui civili hutu."
+  giustificazione: "Gli estremisti parlarono di autodifesa contro un nemico interno."
+  riscontro: "Uccisero neonati, malati e persone rifugiate nelle chiese. L’avanzata del Fronte patriottico era reale, il complotto di tutti i tutsi no."
+  fonti: [desforges, kangura, straus]
+prospettive:
+  - parte: Tutsi
+    ruolo: vittima
+    sintesi: "Ci uccidevano i vicini, con le liste in mano."
+    racconto: "I sopravvissuti raccontano fughe nelle paludi e nelle chiese, tradimenti e stupri sistematici. Dopo hanno dovuto vivere accanto agli assassini, in un Paese che chiedeva riconciliazione."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, poi ottenere giustizia e verità."
+      timori: "Le stragi già vissute dal 1959 in poi."
+      convinzioni: "Prima di tutto eravamo ruandesi, con la stessa lingua e gli stessi villaggi."
+    fonti: [hatzfeld2000, desforges]
+  - parte: Estremisti hutu al potere
+    ruolo: responsabile
+    sintesi: "Uccidere prima di essere dominati di nuovo."
+    racconto: "Giornali e radio descrissero i tutsi come complici del nemico e «scarafaggi». Nelle interviste in carcere molti esecutori parlano di ordini, paura della guerra, pressione del gruppo e saccheggio, più che di un odio antico."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare il potere e far fallire gli accordi di pace."
+      timori: "Il ritorno del dominio tutsi, agitato dalla propaganda e reso credibile dall’avanzata del Fronte patriottico."
+      convinzioni: "Il Paese appartiene alla maggioranza hutu e ogni tutsi è un nemico."
+    lente: "Gli imputati tendono a scaricare la colpa sui superiori o sulla radio."
+    fonti: [kangura, hatzfeld2003, straus]
+  - parte: Fronte patriottico ruandese
+    ruolo: vincitore
+    sintesi: "Abbiamo fermato il genocidio che il mondo guardava."
+    racconto: "Nato tra i profughi tutsi in Uganda, sconfisse l’esercito e prese il potere. È la versione ufficiale di oggi. Le uccisioni di civili hutu da parte delle sue truppe, stimate in decine di migliaia, restano difficili da discutere in Ruanda."
+    voce: altrui
+    motivi:
+      obiettivi: "Far tornare i profughi e prendere o condividere il potere."
+      timori: "Restare per sempre senza patria."
+      convinzioni: "L’esilio era frutto di uno Stato fondato sulla discriminazione."
+    lente: "Chi vince scrive la memoria ufficiale: questa è vera sul genocidio, reticente sui propri crimini."
+    fonti: [desforges, mamdani]
+  - parte: Hutu che non uccisero
+    ruolo: vittima
+    sintesi: "Oppositori, coniugi, vicini che dissero no."
+    racconto: "Migliaia di hutu furono uccisi perché moderati o perché protessero tutsi. Molti altri tacquero per paura. In seguito furono spesso guardati con sospetto come gruppo intero."
+    voce: altrui
+    motivi:
+      obiettivi: "Salvare la famiglia, i vicini o un’idea di Paese comune."
+      timori: "Essere uccisi come traditori; più tardi, le rappresaglie."
+      convinzioni: "Per alcuni un dovere religioso o di amicizia."
+    fonti: [desforges, straus]
+  - parte: Francia, ONU e altre potenze
+    ruolo: terzo
+    sintesi: "Una guerra civile lontana, in cui non farsi coinvolgere."
+    racconto: "La Francia aveva sostenuto il governo hutu; il Belgio ritirò le truppe dopo l’uccisione di suoi soldati; gli Stati Uniti evitarono la parola genocidio. Nel 2021 una commissione di storici riconobbe alla Francia responsabilità «pesanti e schiaccianti», ma non complicità."
+    voce: diretta
+    motivi:
+      obiettivi: "Evitare perdite; per Parigi, conservare influenza nell’Africa francofona."
+      timori: "Un’altra Somalia, dove nel 1993 erano morti soldati americani."
+      convinzioni: "Si trattava di violenza tribale, impossibile da fermare."
+    fonti: [onu912, duclert]
+intreccio: "La guerra del Fronte patriottico, la crisi economica e gli accordi di pace minacciavano il potere di un gruppo. Quel gruppo trasformò una rivalità politica in una scelta tra uccidere ed essere uccisi. Chi poteva fermarlo preferì vedere il caos invece dell’organizzazione."
+vociMancanti: "I twa, minoranza anch’essa colpita. Le donne violentate e i figli nati da quelle violenze. Le vittime hutu del Fronte patriottico e delle guerre successive in Congo."
+valutazione:
+  consenso:
+    - {testo: "Fu un genocidio, accertato anche da un tribunale internazionale. Fu organizzato attraverso Stato, esercito e amministrazioni locali.", fonti: [tpir, desforges]}
+    - {testo: "Anche il Fronte patriottico uccise civili. Fu un crimine grave, diverso per scopo e scala dal genocidio.", fonti: [desforges, straus]}
+  contesi:
+    - {testo: "Chi abbatté l’aereo presidenziale. Le indagini hanno indicato sia estremisti hutu sia il Fronte patriottico, senza un verdetto definitivo.", fonti: [desforges, straus]}
+    - {testo: "Quanto pesarono l’eredità coloniale, che irrigidì le identità, la guerra e la radio. Straus riduce il ruolo della radio, Mamdani insiste sul passato coloniale.", fonti: [straus, mamdani]}
+  miti:
+    - {mito: "Fu un’esplosione di odi tribali millenari.", realta: "Hutu e tutsi condividevano lingua, religione e villaggi. La divisione fu irrigidita in epoca coloniale e usata dalla politica.", fonti: [mamdani, desforges]}
+    - {mito: "Ci furono due genocidi equivalenti.", realta: "I crimini del Fronte patriottico sono documentati, ma questa formula serve spesso a negare o ridurre lo sterminio dei tutsi.", fonti: [desforges]}
+certezza: {livello: alto, motivazione: "Processi, inchieste e testimonianze sono abbondanti. Restano discussi il numero esatto delle vittime e l’attentato all’aereo."}
+conseguenze:
+  breve:
+    - {testo: "Circa due milioni di hutu, tra cui molti responsabili, fuggirono nei Paesi vicini.", fonti: [desforges]}
+    - {testo: "Nascita del Tribunale penale internazionale per il Ruanda.", fonti: [tpir]}
+  lungo:
+    - {testo: "Le guerre in Congo dal 1996, con enormi perdite civili, sono in parte legate a quell’esodo.", fonti: [mamdani]}
+lettura:
+  testo:
+    - "Gli estremisti sfruttarono una paura che aveva appigli reali: una guerra in corso e la memoria del vecchio dominio tutsi. Ma scelsero loro di trasformarla in sterminio, e lo prepararono. Molti esecutori erano persone comuni, il che spiega come accadde senza assolverle."
+    - "Il Fronte patriottico fermò il genocidio e insieme commise crimini: le due cose sono vere e la prima non cancella la seconda. Le potenze straniere avevano informazioni sufficienti e interessi per non vedere. Anche l’indifferenza è un punto di vista, e ha avuto conseguenze."
+  fonti: [desforges, hatzfeld2003, onu912, duclert]
+collegati:
+  - {id: congo, nota: "Un altro caso in cui il dominio europeo trasformò le società dell’Africa centrale."}
+  - {id: shoah, nota: "Persone comuni che uccidono: una domanda che ritorna."}
+  - {id: gaza, nota: "Riconoscere un genocidio mentre avviene, o solo dopo."}
+fonti:
+  - {id: hatzfeld2000, tipo: primaria, citazione: "J. Hatzfeld, Dans le nu de la vie, 2000", nota: "Testimonianze di sopravvissuti raccolte da un giornalista."}
+  - {id: hatzfeld2003, tipo: primaria, citazione: "J. Hatzfeld, Une saison de machettes, 2003", nota: "Racconti di un gruppo di assassini in carcere."}
+  - {id: kangura, tipo: primaria, citazione: "Kangura n. 6, «Appello alla coscienza degli hutu», dicembre 1990"}
+  - {id: onu912, tipo: primaria, citazione: "Consiglio di sicurezza dell’ONU, risoluzione 912, 21 aprile 1994"}
+  - {id: tpir, tipo: primaria, citazione: "Tribunale penale internazionale per il Ruanda, sentenza Nahimana e altri, 2003", nota: "Il cosiddetto processo ai media."}
+  - {id: desforges, tipo: secondaria, citazione: "A. Des Forges, Leave None to Tell the Story, Human Rights Watch, 1999"}
+  - {id: straus, tipo: secondaria, citazione: "S. Straus, The Order of Genocide, 2006"}
+  - {id: mamdani, tipo: secondaria, citazione: "M. Mamdani, When Victims Become Killers, 2001"}
+  - {id: verpoorten, tipo: secondaria, citazione: "M. Verpoorten, studi demografici sul numero delle vittime tutsi, KU Leuven e Anversa"}
+  - {id: duclert, tipo: secondaria, citazione: "Commissione Duclert, La France, le Rwanda et le génocide des Tutsi (1990-1994), 2021"}

@@ -1,0 +1,133 @@
+id: gaza
+titolo: La distruzione di Gaza
+inizio: 2023
+fine: 2026
+dataTesto: Dal 7 ottobre 2023, in corso
+aggiornataAl: 26 dicembre 2026
+periodoLocale: Occupazione e blocco dei territori palestinesi; conflitto israelo-palestinese
+luoghi:
+  - {nome: Striscia di Gaza, lat: 31.42, lon: 34.36}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, diritti]
+inBreve: "Il 7 ottobre 2023 Hamas e altri gruppi uccidono circa 1.200 persone in Israele e ne rapiscono 251. La risposta israeliana uccide oltre 70.000 palestinesi, sfolla quasi tutta la popolazione e distrugge gran parte di Gaza. Una commissione d’inchiesta dell’ONU e molte organizzazioni la definiscono genocidio; Israele nega e la Corte internazionale di giustizia non ha ancora deciso."
+fatti:
+  - {testo: "Il 7 ottobre 2023 furono uccise in Israele circa 1.200 persone, in maggioranza civili, e 251 furono portate a Gaza come ostaggi. I resti dell’ultimo ostaggio sono stati restituiti nel gennaio 2026.", fonti: [coi2024, amnesty2025, ostaggi]}
+  - {testo: "Il ministero della Sanità di Gaza conta quasi 75.000 palestinesi uccisi a dicembre 2026. Il conteggio non distingue civili e combattenti. Nel gennaio 2026 un responsabile militare israeliano ha accettato la cifra di circa 70.000; studi indipendenti ritengono i conteggi inferiori al vero.", fonti: [ministero, idf70, lancet]}
+  - {testo: "Secondo le immagini satellitari dell’ONU, a giugno 2026 circa l’82% degli edifici era danneggiato o distrutto.", fonti: [ocha]}
+  - {testo: "Israele ha più volte limitato gli aiuti e dal 2 marzo 2025 li ha bloccati del tutto per settimane. Nell’agosto 2025 l’organismo IPC ha accertato la carestia nel governatorato di Gaza; a dicembre non era più in corso. Israele contesta quei dati.", fonti: [hrwaiuti, ipc]}
+  - {testo: "La tregua è in vigore dal 10 ottobre 2025, ma le uccisioni sono continuate: oltre 1.800 palestinesi morti da allora, secondo il ministero di Gaza.", fonti: [ministero]}
+potere:
+  rapporto: "Israele ha uno degli eserciti più potenti del mondo, il sostegno militare degli Stati Uniti e il controllo di confini, cielo e aiuti. La popolazione di Gaza non può difendersi né uscire. Il 7 ottobre, per alcune ore, uomini armati ebbero lo stesso potere assoluto su civili israeliani, e lo usarono per uccidere e rapire."
+  giustificazione: "Israele invoca il 7 ottobre, la difesa e l’uso di scudi umani da parte di Hamas. Hamas invoca l’occupazione."
+  riscontro: "Difendersi da Hamas è un motivo reale, ma non spiega il blocco del cibo né la distruzione di gran parte del territorio. L’occupazione è reale, ma non spiega l’uccisione di famiglie nelle case. In entrambi i casi un torto subito è diventato la giustificazione per colpire chi non ne aveva colpa, con una scala immensamente maggiore a Gaza."
+  fonti: [coi2024, coi2025, ocha, netanyahu, hamas]
+prospettive:
+  - parte: Palestinesi di Gaza
+    ruolo: vittima
+    sintesi: "Ci tolgono la vita, le case e la possibilità di restare."
+    racconto: "Diari e testimonianze raccontano famiglie intere uccise, sfollamenti ripetuti, fame e ospedali distrutti. Per molti è una nuova Nakba, la perdita della terra del 1948. Le opinioni su Hamas sono divise: nel 2025 ci furono proteste contro il movimento, e i sondaggi ne mostrano il calo."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, proteggere i figli e restare sulla propria terra; per molti, uno Stato e la fine dell’occupazione."
+      timori: "Essere uccisi o cacciati per sempre, e che il mondo si abitui."
+      convinzioni: "Nessun attacco può giustificare la punizione di un’intera popolazione."
+    lente: "Israele non ha permesso l’ingresso libero dei giornalisti stranieri: raccontano soprattutto giornalisti e scrittori palestinesi, molti dei quali uccisi. Sotto Hamas criticare il governo è pericoloso."
+    fonti: [abusaif, amnesty2024, pcpsr]
+  - parte: Israeliani colpiti il 7 ottobre
+    ruolo: vittima
+    sintesi: "Ci hanno massacrati nelle case e a una festa, e hanno portato via i nostri cari."
+    racconto: "Sopravvissuti e famiglie raccontano uccisioni nei kibbutz, al festival Nova e sulle strade, violenze sessuali e mesi di prigionia. Molti familiari degli ostaggi chiesero un accordo che fermasse la guerra; altri sostennero la pressione militare."
+    voce: diretta
+    motivi:
+      obiettivi: "Riavere gli ostaggi e tornare a vivere al sicuro."
+      timori: "Che accada di nuovo; per molti la strage ha riaperto la memoria delle persecuzioni antiebraiche."
+      convinzioni: "Lo Stato doveva proteggerci. Su che cosa fare dopo, le opinioni sono divise."
+    lente: "Le testimonianze sono molte e verificate da più inchieste. Sono state usate anche nella propaganda di guerra, e questo non le rende meno vere."
+    fonti: [coi2024, amnesty2025]
+  - parte: Governo e forze armate di Israele
+    ruolo: responsabile
+    sintesi: "È una guerra di difesa contro Hamas, non contro i palestinesi."
+    racconto: "Il governo afferma di aver avvisato i civili, fatto entrare aiuti e colpito un nemico che opera tra la popolazione e sotto le case. Chiama l’accusa di genocidio una menzogna. Le inchieste oppongono la scala delle uccisioni, il blocco degli aiuti e dichiarazioni pubbliche di ministri e comandanti."
+    voce: diretta
+    motivi:
+      obiettivi: "Distruggere Hamas e liberare gli ostaggi. Alcuni ministri hanno chiesto apertamente anche l’uscita dei palestinesi e nuovi insediamenti."
+      timori: "Un altro 7 ottobre e la perdita della capacità di dissuadere i nemici; per i governanti, anche il giudizio sul fallimento di quel giorno."
+      convinzioni: "Solo la forza garantisce la sicurezza; la responsabilità delle vittime civili è di Hamas."
+    lente: "Chi parla è sotto accusa davanti a tribunali internazionali e agli elettori. Il governo non coincide con tutti gli israeliani: gruppi israeliani per i diritti umani lo accusano di genocidio."
+    fonti: [netanyahu, besa, btselem]
+  - parte: Hamas e gli altri gruppi armati
+    ruolo: responsabile
+    sintesi: "Un atto di resistenza all’occupazione e al blocco."
+    racconto: "In un documento del 2024 Hamas presentò l’attacco come risposta all’occupazione, al blocco e alle minacce ad al-Aqsa. Negò di aver preso di mira i civili e parlò di «errori». Le inchieste dell’ONU e di Amnesty lo smentiscono: i civili furono uccisi e rapiti deliberatamente."
+    voce: diretta
+    motivi:
+      obiettivi: "Riportare la causa palestinese al centro, scambiare ostaggi con prigionieri e guidare la lotta contro Israele."
+      timori: "Diventare irrilevante mentre altri Paesi arabi si avvicinavano a Israele."
+      convinzioni: "La lotta armata è legittima e Israele non ha diritto alla terra; il prezzo pagato dai civili è presentato come sacrificio."
+    lente: "Il documento si rivolge al pubblico internazionale e tace o nega i crimini documentati anche dai video degli attaccanti."
+    fonti: [hamas, coi2024, amnesty2025]
+  - parte: Chi indaga e giudica
+    ruolo: osservatore
+    sintesi: "Stessi fatti, una parola contesa: genocidio."
+    racconto: "Lo affermano la commissione d’inchiesta dell’ONU, Amnesty, B’Tselem e, con un voto a cui partecipò il 28% dei membri, l’associazione internazionale degli studiosi di genocidio. Lo negano altri studiosi, per i quali l’intento non è dimostrato. La Corte penale internazionale ha emesso mandati di arresto per crimini di guerra e contro l’umanità, non per genocidio."
+    voce: diretta
+    interessi: "Tribunali e organizzazioni applicano il diritto, ma sono anch’essi accusati di parzialità, da una parte e dall’altra. Contano le prove che portano, non solo la firma."
+    fonti: [coi2025, iags, cpi, bernstein]
+intreccio: "Ogni parte vede nell’altra la prova delle proprie paure: per molti israeliani il 7 ottobre è lo sterminio che ritorna, per molti palestinesi Gaza è la Nakba che continua. Intorno pesano interessi più freddi: la sopravvivenza politica dei governanti, il potere di Hamas, le alleanze. Gli Stati Uniti, primi fornitori di armi a Israele, fecero anche da mediatori."
+vociMancanti: "I morti sotto le macerie non ancora contati, i bambini rimasti soli, i giornalisti palestinesi uccisi, i detenuti palestinesi. Poco ascoltati anche i lavoratori stranieri uccisi o rapiti il 7 ottobre, i beduini d’Israele e chi, da entrambe le parti, rifiuta la guerra."
+valutazione:
+  consenso:
+    - {testo: "Il 7 ottobre furono commessi crimini di guerra, e secondo Amnesty anche crimini contro l’umanità. L’occupazione non li giustifica.", fonti: [coi2024, amnesty2025]}
+    - {testo: "Le morti e la distruzione a Gaza hanno una scala eccezionale. Il 7 ottobre non le giustifica: il diritto di guerra vale anche per chi si difende.", fonti: [coi2025, ocha, lancet]}
+  contesi:
+    - {testo: "Se sia genocidio. Il diritto richiede l’intento di distruggere il gruppo in quanto tale. La commissione dell’ONU lo ritiene la sola conclusione ragionevole, per le dichiarazioni dei leader e la condotta sul campo.", fonti: [coi2025, bartov, btselem]}
+    - {testo: "Chi lo nega sostiene che lo scopo era sconfiggere Hamas, che avvisi e aiuti contraddicono quell’intento e che i dati sulla fame sono inaffidabili.", fonti: [besa, herf, bernstein]}
+    - {testo: "Quanti fossero combattenti. Il governo israeliano parla di circa un combattente ogni uno o due civili; dati militari riservati, riportati dalla stampa, indicavano circa l’83% di civili a maggio 2025. È un calcolo, non un conteggio diretto.", fonti: [idf70, dati972]}
+    - {testo: "Come cambierà il giudizio. Nel novembre 2026 la Corte ha stabilito, nove voti contro sei, che il Myanmar commise genocidio contro i rohingya. Se così abbia abbassato la soglia della prova è discusso.", fonti: [myanmar]}
+  miti:
+    - {mito: "La Corte dell’Aia ha già condannato Israele per genocidio.", realta: "Non ancora. Nel gennaio 2024 ha ordinato misure di protezione, riconoscendo plausibile il diritto dei palestinesi a essere protetti. Il processo prosegue: la replica del Sudafrica è attesa a novembre 2027.", fonti: [cig, scadenze]}
+    - {mito: "I morti di Gaza sono un’invenzione di Hamas.", realta: "L’ONU considera affidabili quei dati, studi indipendenti indicano cifre più alte e un responsabile militare israeliano ne ha accettato l’ordine di grandezza.", fonti: [lancet, idf70]}
+    - {mito: "Il 7 ottobre i civili furono uccisi per errore o dagli stessi israeliani.", realta: "Alcune vittime furono colpite da fuoco israeliano, ma le inchieste dell’ONU e di Amnesty attribuiscono ai gruppi palestinesi l’uccisione deliberata di centinaia di civili.", fonti: [coi2024, amnesty2025]}
+certezza: {livello: conteso, motivazione: "Uccisioni, distruzione e crimini del 7 ottobre sono ampiamente documentati. Restano contesi la qualifica di genocidio e la quota di combattenti. L’evento è in corso e gli archivi sono chiusi."}
+conseguenze:
+  breve:
+    - {testo: "Quasi tutta la popolazione ha bisogno di riparo. Israele controlla oltre metà della Striscia e la forza internazionale prevista non è arrivata.", fonti: [ocha, ministero]}
+    - {testo: "Mandati di arresto della Corte penale internazionale per Netanyahu, Gallant e il capo militare di Hamas Deif, quest’ultimo poi annullato perché morto.", fonti: [cpi]}
+  lungo:
+    - {testo: "È troppo presto per dirlo. Il processo all’Aia durerà probabilmente ancora anni.", fonti: [scadenze]}
+lettura:
+  testo:
+    - "La paura degli israeliani dopo il 7 ottobre è vera, e così la disperazione dei palestinesi. Nessuna delle due cancella l’altra. Uccidere e rapire civili non è resistenza; affamare e radere al suolo un territorio con chi ci abita non è difesa. Chi accetta una di queste frasi e rifiuta l’altra sta scegliendo un’appartenenza, non un criterio."
+    - "Le responsabilità non sono però uguali per scala e potere: una parte controllava cielo, confini e aiuti, e i morti palestinesi sono decine di volte più numerosi. Sulla parola genocidio, chi ha indagato per l’ONU e grandi organizzazioni, anche israeliane, risponde sì; Israele e altri studiosi no; il giudice competente deve ancora decidere. L’incertezza riguarda il nome giuridico, non la catastrofe."
+  fonti: [coi2025, coi2024, amnesty2025, btselem, bernstein]
+collegati:
+  - {id: palestina-1948, nota: "La guerra da cui discendono i profughi di Gaza e le paure di entrambi i popoli."}
+  - {id: shoah, nota: "Eventi diversi. Dalla Shoah nacque la Convenzione del 1948, la stessa legge invocata oggi all’Aia."}
+  - {id: ruanda, nota: "Che cosa serve, e quanto tempo passa, perché un tribunale riconosca un genocidio."}
+fonti:
+  - {id: abusaif, tipo: primaria, citazione: "A. Abu Saif, Don’t Look Left. A Diary of Genocide, 2024", nota: "Diario dei primi mesi. L’autore è stato ministro dell’Autorità Palestinese."}
+  - {id: hamas, tipo: primaria, citazione: "Hamas, Our Narrative… Operation Al-Aqsa Flood, 21 gennaio 2024"}
+  - {id: netanyahu, tipo: primaria, citazione: "B. Netanyahu, discorsi all’Assemblea generale dell’ONU, settembre 2025 e settembre 2026"}
+  - {id: coi2024, tipo: primaria, citazione: "Commissione d’inchiesta dell’ONU, rapporto e allegati sul 7 ottobre e su Gaza, giugno 2024", nota: "Accerta crimini sia dei gruppi armati palestinesi sia di Israele."}
+  - {id: coi2025, tipo: primaria, citazione: "Commissione d’inchiesta dell’ONU, analisi della condotta di Israele a Gaza secondo la Convenzione sul genocidio, 16 settembre 2025", nota: "Israele ha respinto il rapporto e non ha collaborato."}
+  - {id: cig, tipo: primaria, citazione: "Corte internazionale di giustizia, Sudafrica c. Israele, ordinanza del 26 gennaio 2024", nota: "La presidente di allora, J. Donoghue, ha poi chiarito che la Corte non dichiarò plausibile il genocidio."}
+  - {id: scadenze, tipo: primaria, citazione: "Corte internazionale di giustizia, Sudafrica c. Israele, ordinanza sui termini, 21 maggio 2026"}
+  - {id: myanmar, tipo: primaria, citazione: "Corte internazionale di giustizia, Gambia c. Myanmar, sentenza del 19 novembre 2026"}
+  - {id: cpi, tipo: primaria, citazione: "Corte penale internazionale, mandati di arresto per Netanyahu, Gallant e Deif, 21 novembre 2024", nota: "Tra le accuse ai due israeliani c’è l’uso della fame come metodo di guerra. Israele le respinge."}
+  - {id: ministero, tipo: primaria, citazione: "Ministero della Sanità di Gaza, conteggi delle vittime, dicembre 2026", nota: "Consultati attraverso agenzie di stampa. Il ministero dipende dal governo di Hamas."}
+  - {id: ocha, tipo: primaria, citazione: "ONU, OCHA, rapporto sulla situazione umanitaria, 7 agosto 2026, con dati satellitari UNOSAT"}
+  - {id: ipc, tipo: primaria, citazione: "IPC, analisi sulla sicurezza alimentare a Gaza, agosto e dicembre 2025"}
+  - {id: amnesty2024, tipo: secondaria, citazione: "Amnesty International, «You Feel Like You Are Subhuman», dicembre 2024"}
+  - {id: amnesty2025, tipo: secondaria, citazione: "Amnesty International, Targeting Civilians, dicembre 2025", nota: "Sui crimini di Hamas e degli altri gruppi armati palestinesi."}
+  - {id: btselem, tipo: secondaria, citazione: "B’Tselem, Our Genocide, luglio 2025", nota: "Organizzazione israeliana per i diritti umani."}
+  - {id: hrwaiuti, tipo: secondaria, citazione: "Human Rights Watch, Israel Again Blocks Gaza Aid, 5 marzo 2025"}
+  - {id: iags, tipo: secondaria, citazione: "International Association of Genocide Scholars, risoluzione su Gaza, 31 agosto 2025", nota: "Approvata dall’86% dei votanti; critici interni ne contestano la procedura."}
+  - {id: bartov, tipo: secondaria, citazione: "O. Bartov, «I’m a Genocide Scholar. I Know It When I See It», New York Times, 15 luglio 2025", nota: "Storico israeliano-americano della Shoah. Nel 2023 non riteneva ancora provato il genocidio."}
+  - {id: herf, tipo: secondaria, citazione: "J. Herf, «What Went Wrong with Omer Bartov», Commentary, 2026", nota: "Storico della Germania nazista, critico verso l’accusa di genocidio."}
+  - {id: bernstein, tipo: secondaria, citazione: "D. E. Bernstein, «When “Genocide” Loses Its Meaning. Law, War, and the Case of Gaza», George Mason University, 2026"}
+  - {id: besa, tipo: secondaria, citazione: "D. Orbach, J. Boxman, Y. Henkin, J. Braverman, Debunking the Genocide Allegations, BESA Center, 2025", nota: "Studio di un centro israeliano di studi strategici."}
+  - {id: lancet, tipo: secondaria, citazione: "Studi sulla mortalità a Gaza, The Lancet, 2025, e The Lancet Global Health, 2026", nota: "Stimano le morti violente circa un terzo o più sopra i conteggi ufficiali del periodo studiato."}
+  - {id: idf70, tipo: secondaria, citazione: "Stampa israeliana e internazionale sulla stima militare di circa 70.000 morti, gennaio 2026"}
+  - {id: dati972, tipo: secondaria, citazione: "+972 Magazine, Local Call e The Guardian, inchiesta sui dati riservati dei servizi militari israeliani, 21 agosto 2025", nota: "Confronta circa 8.900 combattenti registrati come morti o probabilmente morti con circa 53.000 vittime totali."}
+  - {id: ostaggi, tipo: secondaria, citazione: "Washington Post, sul ritorno dei resti di Ran Gvili, 26 gennaio 2026"}
+  - {id: pcpsr, tipo: secondaria, citazione: "Palestinian Center for Policy and Survey Research, sondaggi 2025-2026"}

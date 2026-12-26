@@ -13,6 +13,11 @@ fatti:
   - {testo: "Con il mare più basso di oggi, Australia, Nuova Guinea e Tasmania formavano un’unica terra. Per raggiungerla dall’Asia serviva comunque attraversare il mare.", fonti: [oconnell]}
   - {testo: "Nel riparo di Madjedbebe sono stati trovati utensili e pigmenti che gli scavatori datano a circa 65.000 anni fa.", fonti: [clarkson]}
   - {testo: "La maggior parte degli altri siti antichi del continente è datata a meno di 55.000 anni fa circa.", fonti: [oconnell]}
+potere:
+  rapporto: "I primi arrivi non risultano una conquista: non c’erano altri abitanti. Lo squilibrio nasce nel 1788, tra colonizzatori armati e popoli colpiti anche da nuove malattie."
+  giustificazione: "La terra fu trattata come se non appartenesse a nessuno."
+  riscontro: "Era abitata da decine di migliaia di anni. L’Alta Corte australiana respinse quella finzione nel 1992, due secoli dopo che era servita a prendere la terra."
+  fonti: [mabo, clarkson]
 prospettive:
   - parte: Popoli aborigeni e delle isole dello Stretto di Torres
     ruolo: protagonista

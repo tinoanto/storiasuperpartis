@@ -21,6 +21,16 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
           </ul>
         </section>
         <section>
+          <h2>Un solo metro per tutti</h2>
+          <ul className="voci">
+            <li>Le stesse domande valgono per ogni parte: che cosa voleva, che cosa temeva, quali prove ci sono, che cosa tace.</li>
+            <li>Ogni scheda dice chi era più forte, come giustificò ciò che fece e se le prove reggono quella giustificazione. Quasi ogni crimine è stato presentato come difesa o necessità.</li>
+            <li>I civili uccisi contano allo stesso modo, chiunque li abbia uccisi. Una causa giusta non cancella un crimine, e un crimine subito non ne giustifica un altro.</li>
+            <li>Una parola come genocidio ha un significato giuridico. La scheda dice chi la usa, chi la rifiuta, con quali argomenti e se un tribunale ha deciso.</li>
+            <li>Ascoltare tutti non significa dividere la colpa in parti uguali: quando potere e responsabilità sono diversi, la scheda lo scrive.</li>
+          </ul>
+        </section>
+        <section>
           <h2>Da dove vengono i testi</h2>
           <p>Le sintesi sono scritte con l’intelligenza artificiale. Le opere citate esistono, ma non sono state consultate per intero: possono esserci errori o semplificazioni. Per studio o pubblicazioni risali alle fonti elencate in fondo a ogni scheda.</p>
         </section>
@@ -36,7 +46,7 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
               })}
             </tbody>
           </table>
-          <p>Un evento può appartenere a più aree. Per ora la raccolta si ferma al 2000 e l’evento più recente è del 1945.</p>
+          <p>Un evento può appartenere a più aree. Le schede su eventi in corso indicano la data dell’ultimo aggiornamento.</p>
         </section>
       </div>
     </article>

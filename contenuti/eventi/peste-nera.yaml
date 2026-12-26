@@ -15,6 +15,11 @@ fatti:
   - {testo: "La malattia era causata dal batterio Yersinia pestis, identificato nel DNA di sepolture dell’epoca.", fonti: [spyrou]}
   - {testo: "Dal 1347 si diffuse nei porti del Mediterraneo e poi verso l’interno.", fonti: [benedictow, dols]}
   - {testo: "Tra il 1348 e il 1351 molte comunità ebraiche europee, accusate di avvelenare i pozzi, furono assalite e distrutte.", fonti: [cohn, clemente]}
+potere:
+  rapporto: "Davanti al batterio nessuno era forte. Davanti alla folla e ai tribunali le comunità ebraiche erano una minoranza senza difese, legata alla protezione dei signori."
+  giustificazione: "Furono accusate di avvelenare i pozzi, con confessioni ottenute sotto tortura."
+  riscontro: "L’accusa era falsa, e lo si poteva capire anche allora: gli ebrei morivano come gli altri. In più luoghi chi li uccise ne prese i beni o cancellò i propri debiti."
+  fonti: [clemente, cohn]
 prospettive:
   - parte: Cristiani d’Europa
     ruolo: vittima

@@ -14,6 +14,11 @@ fatti:
   - {testo: "La schiavitù fu abolita nella colonia nel 1793 e la Convenzione estese l’abolizione nel febbraio 1794.", fonti: [geggus]}
   - {testo: "Nel 1802 Napoleone inviò una spedizione per riprendere il controllo. Toussaint Louverture fu deportato e morì in Francia; l’esercito francese fu sconfitto nel 1803.", fonti: [dubois, james]}
   - {testo: "Il 1° gennaio 1804 Jean-Jacques Dessalines proclamò l’indipendenza.", fonti: [dichiarazione]}
+potere:
+  rapporto: "Poche decine di migliaia di proprietari e funzionari tenevano in schiavitù circa mezzo milione di persone, con frusta, tortura e legge dalla loro parte."
+  giustificazione: "La schiavitù fu difesa come diritto di proprietà, necessità economica e ordine naturale tra le razze."
+  riscontro: "Era ricchezza ottenuta con la violenza. Anche dopo la vittoria degli schiavi il più forte ebbe l’ultima parola: nel 1825 la Francia pretese un’indennità per i beni perduti dai coloni."
+  fonti: [ordinanza, dubois, trouillot]
 prospettive:
   - parte: Insorti ed ex schiavi
     ruolo: vincitore
