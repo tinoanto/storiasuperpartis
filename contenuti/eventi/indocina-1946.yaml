@@ -1,0 +1,118 @@
+id: indocina-1946
+titolo: "La guerra d’Indocina"
+inizio: 1946
+fine: 1954
+dataTesto: "1946-1954"
+periodoLocale: "Vietnam, Laos e Cambogia francesi"
+luoghi:
+  - {nome: "Hanoi", lat: 21.03, lon: 105.85}
+  - {nome: "Haiphong", lat: 20.86, lon: 106.68}
+  - {nome: "Dien Bien Phu", lat: 21.39, lon: 103.02}
+  - {nome: "Ginevra", lat: 46.2, lon: 6.14}
+aree: [asia-sudorientale]
+temi: [guerre, colonialismo]
+inBreve: "Ho Chi Minh proclama l’indipendenza del Vietnam citando la Dichiarazione americana. La Francia torna a riprendersi la colonia con soldati marocchini, senegalesi e tedeschi. Gli Stati Uniti finiscono per pagare quasi tutto. Otto anni dopo, in una valle che i generali credevano imprendibile, contadini che hanno trascinato i cannoni a mano sconfiggono un esercito europeo."
+antefatti:
+  - {quando: "1858-1940", testo: "La Francia conquista l’Indocina. Riso, gomma e carbone partono, le rivolte sono represse.", fonti: [brocheux, goscha]}
+  - {quando: "1940-1945", testo: "Il Giappone occupa il paese lasciando in piedi l’amministrazione francese. Una carestia uccide tra uno e due milioni di persone nel nord.", fonti: [brocheux, dichiarazione45], evento: seconda-guerra}
+fatti:
+  - {testo: "Il 2 settembre 1945 Ho Chi Minh dichiarò l’indipendenza ad Hanoi.", fonti: [dichiarazione45]}
+  - {testo: "Il 23 novembre 1946 la marina francese bombardò Haiphong. I morti furono migliaia.", fonti: [haiphong, goscha]}
+  - {testo: "A My Trach, nel 1947, soldati francesi uccisero circa 200 civili. Il Viet Minh assassinò trotskisti, cattolici e nazionalisti rivali.", fonti: [goscha]}
+  - {testo: "Dal 1950 la Cina armò il Viet Minh. Gli Stati Uniti coprirono fino all’80 per cento dei costi francesi.", fonti: [goscha, pentagono]}
+  - {testo: "A Dien Bien Phu la guarnigione si arrese il 7 maggio 1954. Dei circa 10.000 prigionieri ne tornarono poco più di 3.000.", fonti: [giap, goscha]}
+  - {testo: "Gli accordi di Ginevra divisero il paese al 17° parallelo, in attesa di elezioni nel 1956 che non si tennero.", fonti: [ginevra]}
+potere:
+  rapporto: "Un esercito con aerei e soldi americani contro un movimento radicato nei villaggi, che costringeva anche chi non voleva."
+  giustificazione: "Difendere il mondo libero, poi. All’inizio, ripristinare la sovranità."
+  riscontro: "Il bilancio francese e la Banca d’Indocina guadagnavano ancora dal traffico di moneta."
+  fonti: [haiphong, pentagono, brocheux]
+bilancio:
+  vantaggio: "Il partito comunista nel nord. La Cina. Speculatori della piastra."
+  danno: "I contadini vietnamiti. I soldati coloniali."
+  prevale: "Il Viet Minh, con mezzo paese."
+  fonti: [goscha, ginevra]
+prospettive:
+  - parte: "Viet Minh"
+    ruolo: vincitore
+    sintesi: "Voi ucciderete dieci dei nostri, noi uno dei vostri, e sarete voi a stancarvi."
+    racconto: "La frase è riferita a Ho Chi Minh. Aveva cercato un accordo a Parigi nel 1946. Il generale Giap era professore di storia. La riforma agraria portò anche esecuzioni di massa."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza, unità, socialismo."
+      timori: "Una nuova dominazione, anche cinese."
+      convinzioni: "Niente è più prezioso dell’indipendenza."
+    fonti: [dichiarazione45, giap]
+  - parte: "Governo francese e coloni"
+    ruolo: sconfitto
+    sintesi: "L’Unione francese non si abbandona."
+    racconto: "Appena uscita dall’occupazione, la Francia voleva tornare grande. Il comandante Leclerc aveva consigliato di trattare e non fu ascoltato."
+    voce: diretta
+    motivi:
+      obiettivi: "Grandezza, gomma, esempio per l’Algeria."
+      timori: "L’effetto domino nell’impero."
+      convinzioni: "Senza di noi verrà il caos."
+    fonti: [haiphong]
+  - parte: "Vietnamiti non comunisti"
+    ruolo: sconfitto
+    sintesi: "Volevo l’indipendenza, senza il partito."
+    racconto: "L’ex imperatore Bao Dai tornò come capo di uno Stato con poteri minimi. Quasi un milione di persone, molte cattoliche, fuggì al sud nel 1954."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato libero dai francesi e dai comunisti."
+      timori: "Essere presi in mezzo."
+      convinzioni: "Esiste una terza via."
+    fonti: [goscha, baodai]
+  - parte: "Soldati coloniali"
+    ruolo: terzo
+    sintesi: "Il commissario mi chiese perché combattevo contro uomini come me. Non sapevo rispondere."
+    racconto: "Marocchini, algerini, senegalesi formavano gran parte delle truppe. Diversi prigionieri tornarono a casa e entrarono nei movimenti di liberazione."
+    voce: diretta
+    motivi:
+      obiettivi: "Paga, pensione."
+      timori: "Morire per la Francia di altri."
+      convinzioni: "La prossima volta sarà a casa nostra."
+    fonti: [coloniali]
+  - parte: "Oppositori in Francia"
+    ruolo: osservatore
+    sintesi: "La sporca guerra."
+    racconto: "Così Le Monde e i comunisti. Raymonde Dien si sdraiò davanti a un treno di carri armati. Pierre Mendès France promise la pace in trenta giorni e la firmò."
+    voce: diretta
+    interessi: "Finirla."
+    fonti: [mendes]
+intreccio: "La Francia riprese ciò che non aveva saputo difendere. Il Viet Minh aveva sfamato e organizzato villaggi. Quando la Cina diventò comunista, una guerra coloniale poté essere venduta a Washington come guerra al comunismo."
+vociMancanti: "I montanari alleati dei francesi, abbandonati. I portatori, uomini e donne, 250.000 a Dien Bien Phu. Le vittime della riforma agraria."
+valutazione:
+  consenso:
+    - {testo: "Fu una guerra di riconquista coloniale, diventata uno scontro della guerra fredda.", fonti: [goscha, pentagono]}
+  contesi:
+    - {testo: "Quanti morirono. Tra 400.000 e un milione, in maggioranza vietnamiti.", fonti: [goscha, brocheux]}
+    - {testo: "Se nel 1945-1946 un accordo fosse possibile.", fonti: [haiphong, goscha]}
+  miti:
+    - {mito: "Dien Bien Phu fu persa per pochi uomini.", realta: "Il comando francese aveva sottovalutato l’artiglieria e la logistica nemiche. Il capo dell’artiglieria si uccise.", fonti: [giap, goscha]}
+certezza: {livello: alto, motivazione: "Archivi francesi e americani aperti, quelli vietnamiti in parte."}
+conseguenze:
+  breve:
+    - {testo: "Il Sud Vietnam, appoggiato dagli Stati Uniti, rifiuta le elezioni. Eisenhower scrisse che Ho avrebbe avuto forse l’80 per cento.", fonti: [pentagono, ginevra]}
+  lungo:
+    - {testo: "Sei mesi dopo Dien Bien Phu comincia la guerra d’Algeria.", fonti: [coloniali, goscha]}
+lettura:
+  testo:
+    - "Ho Chi Minh cominciò con le parole di Jefferson e scrisse più volte al presidente Truman. Nessuno gli rispose. Le lettere furono ritrovate negli archivi americani quando ormai si combatteva da anni."
+    - "I vincitori avevano il diritto di non essere una colonia. Lo usarono anche per eliminare chi immaginava un altro Vietnam libero. Un contadino poteva avere ragione due volte, contro i francesi e contro il commissario."
+  fonti: [dichiarazione45, giap, baodai, coloniali, goscha]
+collegati:
+  - {id: seconda-guerra, nota: "L’occupazione giapponese e la carestia."}
+  - {id: indipendenza-usa, nota: "Il testo citato ad Hanoi nel 1945."}
+  - {id: indonesia-1945, nota: "L’altra riconquista coloniale fallita."}
+fonti:
+  - {id: dichiarazione45, tipo: primaria, citazione: "Ho Chi Minh, dichiarazione d’indipendenza, 2 settembre 1945, e lettere a Truman, 1945-1946"}
+  - {id: giap, tipo: primaria, citazione: "Vo Nguyen Giap, Dien Bien Phu, 1964", nota: "Voce del vincitore."}
+  - {id: haiphong, tipo: primaria, citazione: "Telegrammi del generale Valluy e del colonnello Dèbes, novembre 1946", nota: "Ordine del bombardamento."}
+  - {id: baodai, tipo: primaria, citazione: "Bao Dai, Le dragon d’Annam, 1980"}
+  - {id: coloniali, tipo: primaria, citazione: "Testimonianze di reduci marocchini e algerini, raccolte da N. Delanoë, Poussières d’empires, 2002"}
+  - {id: mendes, tipo: primaria, citazione: "Pierre Mendès France, discorso d’investitura, 17 giugno 1954"}
+  - {id: ginevra, tipo: primaria, citazione: "Dichiarazione finale della conferenza di Ginevra, 21 luglio 1954"}
+  - {id: pentagono, tipo: primaria, citazione: "Pentagon Papers, parte II, redatti nel 1967-1969", nota: "Studio interno americano, reso pubblico nel 1971."}
+  - {id: goscha, tipo: secondaria, citazione: "C. Goscha, Vietnam: A New History, 2016"}
+  - {id: brocheux, tipo: secondaria, citazione: "P. Brocheux, D. Hémery, Indochine, la colonisation ambiguë, 1995"}

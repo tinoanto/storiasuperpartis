@@ -1,0 +1,121 @@
+id: deportazioni-1944
+titolo: "Le deportazioni di ceceni e tatari di Crimea"
+inizio: 1943
+fine: 1957
+dataTesto: "1943-1944, ritorno dal 1957 o dal 1989"
+periodoLocale: "Caucaso, Crimea, Asia centrale sovietica"
+luoghi:
+  - {nome: "Groznyj", lat: 43.32, lon: 45.69}
+  - {nome: "Bachčisaraj", lat: 44.75, lon: 33.86}
+  - {nome: "Chajbach", lat: 42.88, lon: 45.35}
+  - {nome: "Taškent", lat: 41.31, lon: 69.24}
+aree: [europa, asia-centrale]
+temi: [migrazioni, diritti, religioni]
+inBreve: "Mentre i loro uomini combattono nell’Armata Rossa, interi popoli sono caricati su vagoni merci in pochi giorni. L’accusa è di avere aiutato i tedeschi. I ceceni non erano quasi mai stati occupati. Muore forse un quarto dei deportati. Spariscono anche i nomi dalle carte e le lapidi dai cimiteri. I tatari di Crimea potranno tornare solo quarantacinque anni dopo."
+antefatti:
+  - {quando: "XVIII-XIX secolo", testo: "La Russia conquista la Crimea nel 1783 e il Caucaso con una lunga guerra. Molti musulmani sono cacciati verso l’impero ottomano.", fonti: [uehling, dunlop], evento: circassi}
+  - {quando: "1920-1941", testo: "Collettivizzazione, rivolte e Terrore colpiscono montanari e tatari. Nel 1937 sono deportati i coreani e altri popoli di confine.", fonti: [dunlop, pohl], evento: terrore-staliniano}
+fatti:
+  - {testo: "Dal 1941 furono deportati oltre 400.000 tedeschi del Volga. Nel 1943 calmucchi e karačai, nel 1944 balcari.", fonti: [pohl, berija]}
+  - {testo: "Dal 23 febbraio 1944 furono portati via circa 496.000 ceceni e ingusci in una settimana.", fonti: [berija]}
+  - {testo: "Dal 18 maggio 1944, in tre giorni, toccò a oltre 180.000 tatari di Crimea.", fonti: [berija, uehling]}
+  - {testo: "Nei registri della polizia i morti tra i popoli del Caucaso settentrionale furono circa 145.000 entro il 1948. Per ceceni e ingusci si stimano da 100.000 a 200.000 morti.", fonti: [registri, pohl]}
+  - {testo: "Per i tatari i registri indicano circa il 20 per cento di morti. Un’inchiesta del movimento tataro indicò il 46.", fonti: [registri, nazionale]}
+potere:
+  rapporto: "Lo Stato con 100.000 uomini della polizia contro famiglie svegliate all’alba."
+  giustificazione: "Punire il tradimento."
+  riscontro: "Collaboratori ci furono, come tra russi e ucraini. Furono puniti anche neonati, comunisti e soldati decorati."
+  fonti: [berija, decreto1967, dunlop]
+bilancio:
+  vantaggio: "I coloni mandati nelle case vuote, spesso poveri a loro volta. I militari premiati."
+  danno: "Ceceni, ingusci, tatari di Crimea, calmucchi, karačai, balcari, tedeschi del Volga, turchi mescheti."
+  prevale: "Stalin. Le terre passarono ad altre repubbliche."
+  fonti: [uehling, pohl, dunlop]
+prospettive:
+  - parte: "Stalin e Berija"
+    ruolo: responsabile
+    sintesi: "L’operazione procede normalmente."
+    racconto: "Berija inviò telegrammi con il numero dei vagoni e chiese medaglie. Il decreto parlò di tradimento di massa. Storici indicano anche il desiderio di svuotare i confini con la Turchia."
+    voce: diretta
+    motivi:
+      obiettivi: "Frontiere sicure, Crimea russa."
+      timori: "Popoli musulmani vicini alla Turchia."
+      convinzioni: "Un popolo intero può essere colpevole."
+    fonti: [berija, dunlop]
+  - parte: "Ceceni e ingusci"
+    ruolo: vittima
+    sintesi: "Ci diedero un’ora. Mia nonna prese il Corano e un sacco di mais."
+    racconto: "Molti raccontano dei morti lasciati nella neve accanto ai binari. A Chajbach, secondo testimoni, centinaia di malati e vecchi furono bruciati in una stalla."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare a casa."
+      timori: "Che i bambini dimenticassero la lingua."
+      convinzioni: "Un giorno scenderemo da questo treno."
+    fonti: [testceceni]
+  - parte: "Tatari di Crimea"
+    ruolo: vittima
+    sintesi: "Mio marito era al fronte, e noi eravamo traditori."
+    racconto: "In Uzbekistan furono accolti a sassate, perché si era detto che arrivavano mostri. Poi molti uzbechi li aiutarono. Mustafa Dzhemilev, deportato a sei mesi, passò quindici anni in carcere per chiedere il ritorno."
+    voce: diretta
+    motivi:
+      obiettivi: "La Crimea."
+      timori: "Essere cancellati dai censimenti."
+      convinzioni: "La patria non si sceglie due volte."
+    fonti: [testtatari, nazionale]
+  - parte: "Vicini e nuovi abitanti"
+    ruolo: terzo
+    sintesi: "La zuppa era ancora calda sul tavolo."
+    racconto: "Contadini russi e ucraini furono trasferiti nelle case vuote. Altri vicini nascosero oggetti e bestie per restituirli."
+    voce: altrui
+    motivi:
+      obiettivi: "Un tetto."
+      timori: "Che tornassero."
+      convinzioni: "Lo ha deciso il governo."
+    fonti: [uehling]
+  - parte: "Dissidenti sovietici"
+    ruolo: osservatore
+    sintesi: "La vostra lotta è la nostra."
+    racconto: "Il generale Petro Hryhorenko, ucraino, difese i tatari e fu chiuso in manicomio. Il poeta Aleksandr Tvardovskij e altri ruppero il silenzio con cautela."
+    voce: diretta
+    interessi: "Uguaglianza tra i popoli sovietici."
+    fonti: [hryhorenko]
+intreccio: "Il sospetto verso i musulmani di frontiera era più vecchio di Stalin. La guerra diede il pretesto e i treni. Chi aveva imparato a deportare i contadini applicò lo stesso metodo ai popoli."
+vociMancanti: "I greci, gli armeni e i bulgari di Crimea, deportati un mese dopo. I soldati congedati a guerra finita e mandati direttamente in esilio. Gli sfollati di oggi."
+valutazione:
+  consenso:
+    - {testo: "La deportazione colpì interi popoli per origine. Lo Stato sovietico la dichiarò illegale nel 1989.", fonti: [berija, decreto1989, pohl]}
+  contesi:
+    - {testo: "Quanti morirono, soprattutto tra i tatari.", fonti: [registri, nazionale, pohl]}
+    - {testo: "Se fu genocidio. Lo hanno dichiarato il Parlamento europeo per i ceceni e l’Ucraina e altri Stati per i tatari. Alcuni storici parlano di pulizia etnica con mortalità prevista.", fonti: [ucraina2015, pohl, dunlop]}
+    - {testo: "Che cosa accadde a Chajbach. Un’inchiesta del 1990 la confermò, altri storici russi la contestano.", fonti: [testceceni, dunlop]}
+  miti:
+    - {mito: "I ceceni accolsero i tedeschi.", realta: "Il fronte arrivò solo al margine del loro territorio. Migliaia combatterono con l’Armata Rossa.", fonti: [dunlop]}
+certezza: {livello: alto, motivazione: "I telegrammi e i registri sono conservati. Le cifre dei morti sono parziali."}
+conseguenze:
+  breve:
+    - {testo: "Moschee chiuse, cimiteri usati per le strade, villaggi rinominati.", fonti: [uehling]}
+  lungo:
+    - {testo: "I ceceni tornano dal 1957 e trovano le case occupate. Nel 1994 l’esilio è ancora memoria viva.", fonti: [dunlop, testceceni]}
+    - {testo: "Dopo il 2014, con la Crimea occupata dalla Russia, molti tatari sono di nuovo arrestati o partono.", fonti: [ucraina2015, uehling]}
+lettura:
+  testo:
+    - "Un tribunale chiede che cosa ha fatto una persona. Il decreto chiedeva dove era nata. I soldati tatari tornati da Berlino con le medaglie trovarono la casa abitata da altri, e un foglio di via."
+    - "Lo Stato riconobbe l’errore nel 1967, spiegando che i tatari avevano messo radici in Uzbekistan. Loro risposero con petizioni firmate da oltre centomila persone. Volevano tornare, non essere perdonati."
+  fonti: [berija, testceceni, testtatari, pohl, uehling]
+collegati:
+  - {id: circassi, nota: "L’espulsione precedente dei musulmani del Caucaso."}
+  - {id: terrore-staliniano, nota: "Il sistema che la rese possibile."}
+  - {id: popoli-sovietici, nota: "L’occupazione tedesca usata come accusa."}
+fonti:
+  - {id: berija, tipo: primaria, citazione: "Telegrammi di L. Berija a Stalin, febbraio-maggio 1944, e decreto n. 5859 del Comitato di difesa, 11 maggio 1944", nota: "Ordini dei responsabili."}
+  - {id: registri, tipo: primaria, citazione: "NKVD-MVD, relazioni sui coloni speciali, 1944-1953"}
+  - {id: decreto1967, tipo: primaria, citazione: "Soviet supremo, decreto sui tatari già residenti in Crimea, 5 settembre 1967"}
+  - {id: decreto1989, tipo: primaria, citazione: "Soviet supremo, dichiarazione sull’illegalità delle deportazioni, 14 novembre 1989"}
+  - {id: testceceni, tipo: primaria, citazione: "Testimonianze di deportati ceceni e ingusci, raccolte da S. Gaev e altri, La punizione, 1991-2007"}
+  - {id: testtatari, tipo: primaria, citazione: "Testimonianze di tatari di Crimea, Istituto ucraino della memoria nazionale, dal 2009"}
+  - {id: nazionale, tipo: primaria, citazione: "Movimento nazionale dei tatari di Crimea, autocensimento, 1966-1971", nota: "Fonte delle vittime."}
+  - {id: hryhorenko, tipo: primaria, citazione: "Petro Hryhorenko, discorso, 17 marzo 1968, e memorie, 1982"}
+  - {id: ucraina2015, tipo: primaria, citazione: "Parlamento ucraino, risoluzione, 12 novembre 2015, e Parlamento europeo, raccomandazione, 26 febbraio 2004"}
+  - {id: pohl, tipo: secondaria, citazione: "J. O. Pohl, Ethnic Cleansing in the USSR, 1937-1949, 1999"}
+  - {id: dunlop, tipo: secondaria, citazione: "J. B. Dunlop, Russia Confronts Chechnya, 1998"}
+  - {id: uehling, tipo: secondaria, citazione: "G. L. Uehling, Beyond Memory: The Crimean Tatars’ Deportation and Return, 2004"}

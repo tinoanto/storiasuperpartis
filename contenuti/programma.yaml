@@ -199,19 +199,19 @@
     - etiopia-1935
     - guerra-spagna
     - terrore-staliniano
-    - {quando: "1939-1945", titolo: "La seconda guerra mondiale"}
+    - seconda-guerra
     - shoah
-    - {quando: "1935-1945", titolo: "Il porrajmos, lo sterminio di rom e sinti"}
-    - {quando: "1941-1944", titolo: "La guerra nazista contro i popoli sovietici"}
-    - {quando: "1932-1945", titolo: "Le donne schiavizzate dall’esercito giapponese"}
+    - porrajmos
+    - popoli-sovietici
+    - donne-comfort
     - bengala-1943
-    - {quando: "1943-1944", titolo: "Le deportazioni di ceceni e tatari di Crimea"}
+    - deportazioni-1944
     - hiroshima
 - epoca: Dal 1945
   eventi:
-    - {quando: "1945-1950", titolo: "L’espulsione dei tedeschi dall’Europa orientale"}
-    - {quando: "1945-1949", titolo: "L’indipendenza dell’Indonesia"}
-    - {quando: "1946-1954", titolo: "La guerra d’Indocina"}
+    - espulsione-tedeschi
+    - indonesia-1945
+    - indocina-1946
     - spartizione-india
     - palestina-1948
     - {quando: "1947-1991", titolo: "La guerra fredda"}

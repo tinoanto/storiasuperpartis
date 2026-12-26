@@ -1,0 +1,135 @@
+id: seconda-guerra
+titolo: "La seconda guerra mondiale"
+inizio: 1939
+fine: 1945
+dataTesto: "1939-1945, in Asia dal 1937"
+periodoLocale: "tutti i continenti"
+luoghi:
+  - {nome: "Varsavia", lat: 52.23, lon: 21.01}
+  - {nome: "Stalingrado (Volgograd)", lat: 48.71, lon: 44.51}
+  - {nome: "Dresda", lat: 51.05, lon: 13.74}
+  - {nome: "Pearl Harbor", lat: 21.36, lon: -157.95}
+  - {nome: "Manila", lat: 14.6, lon: 120.98}
+aree: [europa, asia-orientale, asia-sudorientale, vicino-oriente-nord-africa]
+temi: [guerre, colonialismo, economia]
+inBreve: "Muoiono tra 60 e 80 milioni di persone, più civili che soldati. A cominciarla sono Germania, Giappone, Italia e, nell’Europa orientale, anche l’Unione Sovietica alleata di Hitler per due anni. A vincerla sono imperi coloniali, una dittatura e una democrazia segregata, insieme. Sconfiggono un progetto di sterminio. Bruciano anche città piene di gente, e di questo parleranno poco."
+antefatti:
+  - {quando: "1919-1938", testo: "Una pace fragile, la crisi, regimi che vogliono espandersi. Il Giappone invade la Cina, l’Italia l’Etiopia, la Germania prende Austria e Cecoslovacchia.", fonti: [weinberg, overy], evento: nazismo}
+fatti:
+  - {testo: "Il 23 agosto 1939 Germania e Unione Sovietica si divisero in segreto l’Europa orientale. La Germania invase la Polonia il 1° settembre, l’Unione Sovietica il 17.", fonti: [patto, weinberg]}
+  - {testo: "Nel 1940 la Germania occupò Francia, Belgio, Paesi Bassi, Danimarca e Norvegia. Nella primavera i sovietici fucilarono a Katyn e altrove circa 22.000 polacchi.", fonti: [katyn, weinberg]}
+  - {testo: "Nel 1941 la Germania invase l’Unione Sovietica e il Giappone attaccò gli Stati Uniti. L’Asse cominciò lo sterminio degli ebrei d’Europa.", fonti: [weinberg, overy]}
+  - {testo: "L’Armata Rossa inflisse all’esercito tedesco la maggior parte delle perdite. Nel giugno 1944 gli Alleati sbarcarono in Normandia.", fonti: [overy]}
+  - {testo: "I bombardamenti alleati uccisero forse 350-500.000 civili tedeschi e oltre 300.000 giapponesi. A Dresda morirono fino a 25.000 persone.", fonti: [dresda, bombe]}
+  - {testo: "La Germania si arrese l’8 maggio 1945, il Giappone il 2 settembre, dopo due bombe atomiche e l’attacco sovietico.", fonti: [weinberg]}
+potere:
+  rapporto: "All’inizio potenze riarmate contro Stati più piccoli. Dal 1942 una coalizione con molte più risorse."
+  giustificazione: "Asse: spazio vitale e ordine nuovo. Alleati: libertà dei popoli."
+  riscontro: "L’Asse perseguiva conquista e sterminio. Gli Alleati negarono la stessa libertà alle colonie e consegnarono l’Europa orientale a Stalin."
+  fonti: [atlantico, patto, overy]
+bilancio:
+  vantaggio: "Gli Stati Uniti, con metà dell’industria del mondo. L’Unione Sovietica, con un impero a caro prezzo."
+  danno: "Ebrei, rom, sovietici, polacchi, cinesi. Gli abitanti delle città bombardate. Le donne violentate da quasi tutti gli eserciti."
+  prevale: "Gli Alleati."
+  fonti: [overy, berlino, weinberg]
+prospettive:
+  - parte: "Germania, Italia e Giappone"
+    ruolo: responsabile
+    sintesi: "Il mondo è di chi se lo prende."
+    racconto: "Ognuno parlò di popoli giovani soffocati da potenze vecchie. L’accusa agli imperi altrui conteneva del vero, e serviva a costruirne di peggiori."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, risorse, dominio razziale."
+      timori: "L’accerchiamento, la decadenza."
+      convinzioni: "Il diritto è del più forte."
+    fonti: [tripartito, weinberg]
+  - parte: "Unione Sovietica"
+    ruolo: vincitore
+    sintesi: "Non un passo indietro."
+    racconto: "Persero circa 27 milioni di persone. L’ordine di Stalin puniva chi si ritirava. Per moltissimi fu una guerra di sopravvivenza. Fino al 1941 il governo aveva rifornito la Germania."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere, vincere, poi un’ampia fascia di Stati amici."
+      timori: "Un altro 1941."
+      convinzioni: "Abbiamo salvato il mondo."
+    fonti: [ordine227, grossman, patto]
+  - parte: "Gran Bretagna e Stati Uniti"
+    ruolo: vincitore
+    sintesi: "Combatteremo sulle spiagge, non ci arrenderemo mai."
+    racconto: "Churchill disse poi che la libertà promessa non riguardava l’impero. Gli americani combatterono il razzismo con un esercito segregato, e internarono 120.000 persone di origine giapponese."
+    voce: diretta
+    motivi:
+      obiettivi: "Resa incondizionata."
+      timori: "Hitler padrone d’Europa."
+      convinzioni: "È la guerra giusta."
+    fonti: [atlantico, internati]
+  - parte: "Popoli delle colonie"
+    ruolo: terzo
+    sintesi: "Ci hanno insegnato a combattere per la libertà. Ora la vogliamo."
+    racconto: "Oltre due milioni di indiani e centinaia di migliaia di africani combatterono. A Thiaroye, nel 1944, l’esercito francese sparò sui propri soldati senegalesi che chiedevano la paga."
+    voce: diretta
+    motivi:
+      obiettivi: "Paga, indipendenza."
+      timori: "Cambiare solo padrone."
+      convinzioni: "Quello che vale per la Francia vale per noi."
+    fonti: [thiaroye, atlantico]
+  - parte: "Civili e resistenti"
+    ruolo: vittima
+    sintesi: "Dopo le bombe sapevamo distinguere gli aerei dal rumore, non le ragioni."
+    racconto: "Una donna di Berlino tenne un diario degli stupri dell’Armata Rossa. A Varsavia, insorta nel 1944, i sovietici rimasero fermi sull’altra riva e i tedeschi rasero al suolo la città."
+    voce: diretta
+    motivi:
+      obiettivi: "Cibo, rifugio, dignità."
+      timori: "Chi arriva dopo chi se ne va."
+      convinzioni: "Un giorno chiederemo conto a tutti."
+    fonti: [berlino, varsavia]
+intreccio: "Chi voleva rifare il mondo con la forza trovò a lungo solo cessioni. Una volta in guerra, ognuno accettò mezzi che prima aveva condannato. La coalizione si reggeva sul nemico comune e finì con lui."
+vociMancanti: "I due milioni di vietnamiti morti di fame nel 1945. I coreani a Hiroshima. I prigionieri sovietici, trattati da traditori al ritorno. I civili di Manila."
+valutazione:
+  consenso:
+    - {testo: "Le potenze dell’Asse cominciarono la guerra per conquistare. L’Unione Sovietica vi partecipò da aggressore in Polonia, Finlandia e Paesi baltici.", fonti: [patto, tripartito, weinberg]}
+    - {testo: "Il fronte orientale fu il teatro decisivo in Europa.", fonti: [overy]}
+  contesi:
+    - {testo: "Se i bombardamenti sulle città fossero utili o fossero crimini. Nessun tribunale dei vincitori li giudicò.", fonti: [dresda, overy, bombe]}
+    - {testo: "Quanti morirono in tutto. Le perdite cinesi e sovietiche sono stimate.", fonti: [weinberg, overy]}
+  miti:
+    - {mito: "Cominciò il 1° settembre 1939.", realta: "In Europa. In Cina si combatteva già dal 1937.", fonti: [weinberg]}
+    - {mito: "A Dresda morirono 200.000 persone.", realta: "Il numero fu gonfiato dalla propaganda nazista. Una commissione di storici ne ha contate fino a 25.000.", fonti: [dresda]}
+certezza: {livello: alto, motivazione: "È la guerra più documentata. Le responsabilità dell’inizio sono chiare, i totali dei morti approssimati."}
+conseguenze:
+  breve:
+    - {testo: "I processi di Norimberga e Tokyo giudicano gli sconfitti.", fonti: [norimberga46]}
+  lungo:
+    - {testo: "Nascono le Nazioni Unite, con un diritto di veto per i vincitori.", fonti: [weinberg]}
+    - {testo: "Stati Uniti e Unione Sovietica si dividono l’influenza sul mondo. Gli imperi europei cominciano a cadere.", fonti: [overy]}
+lettura:
+  testo:
+    - "Fermare l’Asse fu necessario, e lo dicono le fosse e i campi trovati dagli eserciti. Chi lo fermò aveva altri morti a cui rispondere. Le due frasi non si annullano. La prima non è cancellata dalla seconda, e non serve a nasconderla."
+    - "A Norimberga non si parlò di Katyn come di un delitto sovietico, né di città bruciate dal cielo. Un giudice indiano a Tokyo, Radhabinod Pal, lo mise per iscritto. La sua sentenza fu usata in Giappone da chi voleva assolversi. Anche una critica giusta può servire a chi mente."
+  fonti: [grossman, berlino, thiaroye, pal, overy]
+collegati:
+  - {id: nazismo, nota: "Il regime che la cominciò in Europa."}
+  - {id: cina-nanchino, nota: "La guerra già in corso in Asia."}
+  - {id: shoah, nota: "Lo sterminio compiuto durante la guerra."}
+  - {id: hiroshima, nota: "Le bombe che la chiusero."}
+  - {id: bengala-1943, nota: "La fame in una colonia degli Alleati."}
+  - {id: popoli-sovietici, nota: "Il fronte con più vittime."}
+  - {id: espulsione-tedeschi, nota: "L’espulsione dopo la vittoria."}
+  - {id: indocina-1946, nota: "La Francia torna in Asia."}
+fonti:
+  - {id: patto, tipo: primaria, citazione: "Patto tedesco-sovietico e protocollo segreto, 23 agosto e 28 settembre 1939"}
+  - {id: tripartito, tipo: primaria, citazione: "Patto tripartito tra Germania, Italia e Giappone, 27 settembre 1940"}
+  - {id: atlantico, tipo: primaria, citazione: "Carta atlantica, 14 agosto 1941, e W. Churchill, discorso ai Comuni, 9 settembre 1941"}
+  - {id: katyn, tipo: primaria, citazione: "Risoluzione del Politburo, 5 marzo 1940, resa pubblica nel 1992", nota: "Ammissione russa."}
+  - {id: ordine227, tipo: primaria, citazione: "Stalin, ordine n. 227, 28 luglio 1942"}
+  - {id: grossman, tipo: primaria, citazione: "Vasilij Grossman, taccuini di guerra, 1941-1945"}
+  - {id: berlino, tipo: primaria, citazione: "Una donna a Berlino, diario, aprile-giugno 1945", nota: "Anonimo, poi attribuito a Marta Hillers."}
+  - {id: varsavia, tipo: primaria, citazione: "Rapporti dell’Armia Krajowa e testimonianze dell’insurrezione di Varsavia, 1944"}
+  - {id: thiaroye, tipo: primaria, citazione: "Rapporti militari francesi su Thiaroye, dicembre 1944, e riconoscimento francese come massacro, novembre 2024"}
+  - {id: internati, tipo: primaria, citazione: "Commission on Wartime Relocation and Internment of Civilians, Personal Justice Denied, 1983"}
+  - {id: norimberga46, tipo: primaria, citazione: "Tribunale militare internazionale, sentenza, 1 ottobre 1946"}
+  - {id: pal, tipo: primaria, citazione: "Radhabinod Pal, opinione dissenziente al processo di Tokyo, 1948"}
+  - {id: dresda, tipo: secondaria, citazione: "Commissione storica di Dresda, rapporto finale, 2010", nota: "Conteggio indipendente."}
+  - {id: bombe, tipo: secondaria, citazione: "R. Overy, The Bombing War, 2013"}
+  - {id: weinberg, tipo: secondaria, citazione: "G. L. Weinberg, A World at Arms, 1994"}
+  - {id: overy, tipo: secondaria, citazione: "R. Overy, Blood and Ruins: The Great Imperial War, 1931-1945, 2021"}

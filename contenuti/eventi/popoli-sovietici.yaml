@@ -1,0 +1,126 @@
+id: popoli-sovietici
+titolo: "La guerra nazista contro i popoli sovietici"
+inizio: 1941
+fine: 1944
+dataTesto: "1941-1944"
+periodoLocale: "Bielorussia, Ucraina, Russia, Paesi baltici"
+luoghi:
+  - {nome: "Leningrado (San Pietroburgo)", lat: 59.94, lon: 30.31}
+  - {nome: "Chatyn’", lat: 54.77, lon: 27.94}
+  - {nome: "Kiev", lat: 50.45, lon: 30.52}
+  - {nome: "Smolensk", lat: 54.78, lon: 32.05}
+aree: [europa]
+temi: [guerre, colonialismo, epidemie]
+inBreve: "I pianificatori tedeschi mettono per iscritto che decine di milioni di persone moriranno di fame, e che è previsto. Leningrado è assediata per quasi novecento giorni. Tre milioni di prigionieri di guerra sono lasciati morire dentro recinti di filo spinato. In Bielorussia si bruciano villaggi con gli abitanti dentro. È la più grande strage di civili in Europa, e in Occidente se ne parla poco."
+antefatti:
+  - {quando: "1925-1941", testo: "Hitler cerca spazio vitale a est e considera gli slavi inferiori. Per due anni è alleato di Stalin.", fonti: [hitler, snyder], evento: nazismo}
+  - {quando: "1932-1938", testo: "I popoli sovietici escono da carestia e Terrore. Alcuni ucraini e baltici sperano nei tedeschi.", fonti: [snyder], evento: terrore-staliniano}
+fatti:
+  - {testo: "Il 22 giugno 1941 tre milioni di soldati tedeschi, con romeni, finlandesi, italiani, ungheresi e altri, invasero l’Unione Sovietica.", fonti: [snyder, streit]}
+  - {testo: "Una riunione del 2 maggio 1941 concluse che molti milioni di persone sarebbero morte di fame se si prendeva il necessario per l’esercito.", fonti: [fame]}
+  - {testo: "Su circa 5,7 milioni di prigionieri sovietici ne morirono circa 3,3 milioni.", fonti: [streit]}
+  - {testo: "L’assedio di Leningrado, dal settembre 1941 al gennaio 1944, causò la morte di 800.000-1.000.000 di civili.", fonti: [mucina, reid]}
+  - {testo: "In Bielorussia furono distrutti oltre 5.000 villaggi, più di 600 con tutti gli abitanti. Morì circa un quarto della popolazione.", fonti: [chatyn, gerlach]}
+  - {testo: "Circa tre milioni di sovietici furono portati in Germania a lavorare.", fonti: [arbeiter, snyder]}
+potere:
+  rapporto: "Un esercito invasore che aveva sospeso le leggi di guerra contro civili e prigionieri."
+  giustificazione: "Crociata contro il bolscevismo, necessità alimentare."
+  riscontro: "Gli ordini parlavano apertamente di annientare e di colonizzare."
+  fonti: [fame, ordini1941, gerlach]
+bilancio:
+  vantaggio: "L’industria tedesca, con manodopera schiava. I coloni destinati alle terre, per poco."
+  danno: "Bielorussi, ucraini, russi, ebrei, rom, prigionieri di guerra."
+  prevale: "L’Unione Sovietica, distrutta e vincitrice."
+  fonti: [arbeiter, snyder, streit]
+prospettive:
+  - parte: "Comandi tedeschi e nazisti"
+    ruolo: responsabile
+    sintesi: "Non è un compagno, né prima né dopo."
+    racconto: "Così Hitler ai generali parlando del soldato sovietico. L’ordine sui commissari imponeva di fucilarli. Molti generali firmarono e poi, nelle memorie, accusarono solo le SS."
+    voce: diretta
+    motivi:
+      obiettivi: "Terre, grano, petrolio."
+      timori: "Il numero dei russi."
+      convinzioni: "L’Est è la nostra India."
+    fonti: [ordini1941, fame, hitler]
+  - parte: "Civili sovietici"
+    ruolo: vittima
+    sintesi: "Sono rimasta solo Tanja."
+    racconto: "Tanja Saviceva, undici anni, segnò su un taccuino le morti della famiglia a Leningrado. Lidija Ginzburg descrisse come la fame cambia i pensieri. Si mangiò colla, cuoio, e in alcuni casi i morti."
+    voce: diretta
+    motivi:
+      obiettivi: "125 grammi di pane."
+      timori: "Perdere la tessera."
+      convinzioni: "La città deve vivere."
+    fonti: [mucina, ginzburgl]
+  - parte: "Prigionieri e lavoratori deportati"
+    ruolo: vittima
+    sintesi: "Eravamo in diecimila in un campo senza un tetto."
+    racconto: "In inverno mangiavano erba e corteccia. Le ragazze ucraine portavano la scritta Ost cucita sulla giacca. Al ritorno Stalin li interrogò come sospetti."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Le guardie, poi i propri."
+      convinzioni: "La patria ci capirà."
+    fonti: [arbeiter, streit]
+  - parte: "Partigiani e villaggi"
+    ruolo: protagonista
+    sintesi: "Di giorno arrivavano i tedeschi, di notte i nostri."
+    racconto: "I partigiani colpivano e la popolazione pagava la rappresaglia. Alcuni reparti requisivano il cibo con le armi. Iosif Kaminskij uscì vivo dal fienile di Chatyn’ con il figlio morente in braccio."
+    voce: diretta
+    motivi:
+      obiettivi: "Cacciare l’occupante."
+      timori: "Il rastrellamento."
+      convinzioni: "Nel bosco si è liberi."
+    fonti: [chatyn, gerlach]
+  - parte: "Collaborazionisti e nazionalisti"
+    ruolo: terzo
+    sintesi: "Credevo che peggio di Stalin non ci fosse nulla."
+    racconto: "Il battaglione che bruciò Chatyn’ era formato in gran parte da ucraini e altri ex prigionieri. Nazionalisti ucraini sperarono in uno Stato e massacrarono decine di migliaia di polacchi in Volinia."
+    voce: altrui
+    motivi:
+      obiettivi: "Indipendenza, o un rancio."
+      timori: "Il ritorno dei sovietici."
+      convinzioni: "Il nemico del mio nemico mi aiuterà."
+    fonti: [snyder, gerlach]
+intreccio: "La Germania voleva fare in Europa ciò che gli europei avevano fatto altrove, e lo disse. L’ideologia razziale tolse ogni freno, la fretta di vincere ne tolse altri. Il disprezzo di Stalin per i propri soldati prigionieri aggiunse una seconda condanna."
+vociMancanti: "Gli internati degli ospedali psichiatrici, tra i primi uccisi. I bambini usati per dare sangue. Le contadine sole che ricostruirono i villaggi."
+valutazione:
+  consenso:
+    - {testo: "La fame e lo sterminio dei prigionieri furono il risultato di decisioni prese prima dell’invasione.", fonti: [fame, ordini1941, streit]}
+  contesi:
+    - {testo: "Quanti civili morirono. Le perdite sovietiche totali sono stimate in 26-27 milioni, di cui circa due terzi civili.", fonti: [krivosheev, snyder]}
+    - {testo: "Se si debba parlare di genocidio per i popoli slavi. La Russia lo afferma dal 2020 in propri tribunali. Molti storici riservano il termine a ebrei e rom e parlano di politica di sterminio per fame.", fonti: [gerlach, snyder]}
+  miti:
+    - {mito: "L’esercito regolare era pulito, i crimini furono delle SS.", realta: "I prigionieri erano nelle mani dell’esercito. Gli ordini di comando sono conservati.", fonti: [ordini1941, streit]}
+    - {mito: "Morirono di freddo.", realta: "I tedeschi ne attribuirono la morte all’inverno. Mancavano per scelta cibo e tetti.", fonti: [streit, fame]}
+certezza: {livello: alto, motivazione: "I piani tedeschi e gli archivi sovietici concordano. I numeri dei civili restano stimati."}
+conseguenze:
+  breve:
+    - {testo: "L’Armata Rossa avanza verso ovest e molti soldati si vendicano sui civili tedeschi.", fonti: [snyder]}
+  lungo:
+    - {testo: "In Occidente la guerra fredda fa dimenticare i prigionieri sovietici. In Russia il ricordo è usato oggi per giustificare altre guerre.", fonti: [reid, snyder]}
+lettura:
+  testo:
+    - "A Leningrado una bambina scrisse su sette fogli chi moriva e a che ora. A Berlino alcuni funzionari avevano scritto prima quante persone sarebbero morte. I due documenti parlano della stessa cosa."
+    - "Le vittime sovietiche furono usate dopo la guerra dal loro governo, che tacque sugli ebrei e punì i prigionieri. Furono ignorate a ovest per non dare meriti al nemico. Restano le più numerose d’Europa."
+  fonti: [fame, mucina, chatyn, streit, gerlach]
+collegati:
+  - {id: nazismo, nota: "Il regime che la progettò."}
+  - {id: terrore-staliniano, nota: "La violenza subita prima dallo stesso popolo."}
+  - {id: shoah, nota: "Le fucilazioni di ebrei negli stessi mesi."}
+  - {id: holodomor, nota: "L’altra fame, dieci anni prima."}
+  - {id: deportazioni-1944, nota: "Che cosa toccò poi ad alcuni di quei popoli."}
+fonti:
+  - {id: hitler, tipo: primaria, citazione: "Adolf Hitler, discorso ai generali, 30 marzo 1941, nel diario di F. Halder"}
+  - {id: fame, tipo: primaria, citazione: "Verbale della riunione dei segretari di Stato, 2 maggio 1941, e direttive economiche, 23 maggio 1941", nota: "I pianificatori lo mettono per iscritto."}
+  - {id: ordini1941, tipo: primaria, citazione: "Decreto sulla giurisdizione Barbarossa, 13 maggio 1941, e ordine sui commissari, 6 giugno 1941"}
+  - {id: mucina, tipo: primaria, citazione: "Tanja Saviceva, taccuino, 1941-1942, e diari di Elena Muchina, 1941-1942"}
+  - {id: ginzburgl, tipo: primaria, citazione: "Lidija Ginzburg, Leningrado. Memorie di un assedio, 1942-1984"}
+  - {id: chatyn, tipo: primaria, citazione: "Testimonianza di Iosif Kaminskij e atti dei processi di Minsk, 1973 e 1986"}
+  - {id: arbeiter, tipo: primaria, citazione: "Memorial, lettere e interviste di lavoratori dell’Est, dal 1990"}
+  - {id: krivosheev, tipo: secondaria, citazione: "Accademia russa delle scienze, stima delle perdite della popolazione sovietica, 1993"}
+  - {id: streit, tipo: secondaria, citazione: "C. Streit, Keine Kameraden, 1978", nota: "Storico tedesco."}
+  - {id: gerlach, tipo: secondaria, citazione: "C. Gerlach, Kalkulierte Morde, 1999"}
+  - {id: reid, tipo: secondaria, citazione: "A. Reid, Leningrad: Tragedy of a City under Siege, 2011"}
+  - {id: snyder, tipo: secondaria, citazione: "T. Snyder, Bloodlands, 2010"}

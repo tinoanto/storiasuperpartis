@@ -106,6 +106,9 @@ collegati:
   - {id: steppe, nota: "La storia che il mito della razza ariana deformò."}
   - {id: rivolte-ebraiche, nota: "Una storia più antica di distruzione e sopravvivenza."}
   - {id: nazismo, nota: "Come arrivò al potere chi la compì."}
+  - {id: seconda-guerra, nota: "La guerra durante la quale fu compiuta."}
+  - {id: porrajmos, nota: "Lo sterminio di rom e sinti negli stessi campi."}
+  - {id: popoli-sovietici, nota: "Lo stesso esercito e gli stessi luoghi."}
 fonti:
   - {id: wannsee, tipo: primaria, citazione: "Protocollo della conferenza di Wannsee, 20 gennaio 1942", nota: "Verbale rielaborato, non trascrizione. Ne resta una sola copia su trenta."}
   - {id: himmler, tipo: primaria, citazione: "H. Himmler, discorso di Posen, 4 ottobre 1943"}

@@ -106,6 +106,7 @@ collegati:
   - {id: hiroshima, nota: "Le bombe che uccisero anche decine di migliaia di coreani."}
   - {id: trattati-1919, nota: "La delusione di Parigi."}
   - {id: cina-nanchino, nota: "L’espansione successiva, in Cina."}
+  - {id: donne-comfort, nota: "Le donne prese dalla colonia."}
 fonti:
   - {id: gojong, tipo: primaria, citazione: "Appelli dell’imperatore Gojong contro il trattato del 1905, 1905-1907"}
   - {id: annessione, tipo: primaria, citazione: "Trattato di annessione della Corea, 22 agosto 1910, e rescritto imperiale"}

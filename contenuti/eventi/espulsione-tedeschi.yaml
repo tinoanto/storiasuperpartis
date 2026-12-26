@@ -1,0 +1,125 @@
+id: espulsione-tedeschi
+titolo: "L’espulsione dei tedeschi dall’Europa orientale"
+inizio: 1944
+fine: 1950
+dataTesto: "1945-1950"
+periodoLocale: "Polonia, Cecoslovacchia, Ungheria, Jugoslavia, Romania"
+luoghi:
+  - {nome: "Breslavia (Wrocław)", lat: 51.11, lon: 17.03}
+  - {nome: "Ústí nad Labem", lat: 50.66, lon: 14.03}
+  - {nome: "Brno", lat: 49.2, lon: 16.61}
+  - {nome: "Königsberg (Kaliningrad)", lat: 54.71, lon: 20.51}
+aree: [europa]
+temi: [migrazioni, guerre, diritti]
+inBreve: "Dopo anni di occupazione feroce la Germania perde, e dodici milioni di tedeschi pagano per tutti. Fuggono davanti all’Armata Rossa o sono cacciati da case abitate da secoli. Churchill parla di fare pulizia. Negli stessi treni vuoti viaggiano polacchi a loro volta espulsi. È il più grande trasferimento forzato d’Europa, e a lungo ne hanno parlato solo quelli che volevano farne un pareggio."
+antefatti:
+  - {quando: "XII-XX secolo", testo: "Comunità tedesche vivono in Boemia, Slesia, Prussia, Transilvania.", fonti: [douglas]}
+  - {quando: "1938-1945", testo: "Hitler usa le minoranze per smembrare la Cecoslovacchia. Gli occupanti espellono polacchi e uccidono milioni di persone.", fonti: [douglas, frommer], evento: nazismo}
+fatti:
+  - {testo: "Dall’autunno 1944 milioni fuggirono verso ovest in pieno inverno.", fonti: [douglas, schieder]}
+  - {testo: "Prima di ogni accordo, nella primavera del 1945, polacchi e cechi cacciarono centinaia di migliaia di persone con marce e violenze. A Brno partirono circa 20.000, almeno 1.700 morirono.", fonti: [frommer, brno]}
+  - {testo: "Il 31 luglio 1945 a Ústí nad Labem folla e soldati uccisero decine di civili tedeschi o più.", fonti: [frommer]}
+  - {testo: "La conferenza di Potsdam autorizzò trasferimenti ordinati e umani.", fonti: [potsdam]}
+  - {testo: "In tutto furono spostati circa 12 milioni di tedeschi.", fonti: [douglas, schieder]}
+  - {testo: "I morti accertati per violenza, fame e freddo sono circa 500-600.000. Il governo tedesco occidentale calcolò due milioni, con un metodo oggi contestato.", fonti: [haar, schieder]}
+potere:
+  rapporto: "Nel 1945 gli Stati vincitori e milizie contro vecchi, donne e bambini. Pochi anni prima il rapporto era rovesciato."
+  giustificazione: "Giustizia, e fine delle minoranze che portano guerre."
+  riscontro: "Si colpì per lingua, non per colpa. Furono cacciati anche antifascisti ed ebrei di lingua tedesca."
+  fonti: [potsdam, benes, frommer]
+bilancio:
+  vantaggio: "I nuovi governi, che distribuirono case e terre. I comunisti, che se ne servirono."
+  danno: "I civili tedeschi. I polacchi dell’Est, spostati a loro volta."
+  prevale: "Gli Stati nazionali omogenei."
+  fonti: [douglas, benes, prawda]
+prospettive:
+  - parte: "Espulsi tedeschi"
+    ruolo: vittima
+    sintesi: "Avevo dieci minuti e una valigia di trenta chili."
+    racconto: "Una bambina di Slesia ricorda la bambola consegnata a un soldato. Molti avevano applaudito Hitler, altri no. In Germania furono chiamati zingari e mal sopportati."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "Il campo di Łambinowice, il fiume."
+      convinzioni: "La patria è dove sono sepolti i miei."
+    fonti: [schieder]
+  - parte: "Polacchi e cechi"
+    ruolo: responsabile
+    sintesi: "Abbiamo contato i nostri morti. Che se ne vadano."
+    racconto: "Il presidente Beneš aveva promesso di liquidare la questione tedesca. La Polonia aveva perso quasi un abitante su cinque. Molti che cacciavano erano stati in campo."
+    voce: diretta
+    motivi:
+      obiettivi: "Sicurezza, terra."
+      timori: "Un’altra quinta colonna."
+      convinzioni: "Non si può più vivere insieme."
+    fonti: [benes, prawda]
+  - parte: "Polacchi dell’Est"
+    ruolo: vittima
+    sintesi: "Entrai in una casa con i piatti di un’altra."
+    racconto: "Circa un milione e mezzo di polacchi dovette lasciare le terre passate all’Unione Sovietica. Alcuni convissero per mesi con la famiglia tedesca che aspettava il treno."
+    voce: altrui
+    motivi:
+      obiettivi: "Una casa."
+      timori: "Che i tedeschi tornassero."
+      convinzioni: "Non l’ho scelto io."
+    fonti: [douglas]
+  - parte: "Alleati"
+    ruolo: terzo
+    sintesi: "Si farà piazza pulita."
+    racconto: "Churchill lo disse nel dicembre 1944. Citò con favore lo scambio tra Grecia e Turchia. Funzionari britannici, vedendo i treni a Berlino, scrissero che somigliava a ciò che si processava a Norimberga."
+    voce: diretta
+    motivi:
+      obiettivi: "Confini stabili, accordo con Stalin."
+      timori: "Minoranze scontente."
+      convinzioni: "È doloroso e risolve."
+    fonti: [churchill, potsdam]
+  - parte: "Chi protestò"
+    ruolo: osservatore
+    sintesi: "Se si perde il senso di quello che si fa, abbiamo perso la guerra."
+    racconto: "L’editore ebreo inglese Victor Gollancz raccolse aiuti per i bambini tedeschi. Il ceco Přemysl Pitter accolse insieme bambini ebrei e tedeschi."
+    voce: diretta
+    interessi: "Trattare da persone anche i figli dei nemici."
+    fonti: [gollancz, pitter]
+intreccio: "Il nazismo aveva insegnato che un popolo si può spostare come un mobile. Chi lo aveva subito lo applicò. Le potenze volevano un ordine semplice e lo chiamarono umano."
+vociMancanti: "Le donne violentate durante la fuga, molte centinaia di migliaia. I bambini soli, i figli del lupo, rimasti nei boschi lituani. Gli antifascisti espulsi."
+valutazione:
+  consenso:
+    - {testo: "Fu un’espulsione collettiva, con violenze gravi, approvata dagli Alleati.", fonti: [potsdam, douglas, frommer]}
+    - {testo: "Fu preceduta e provocata dalla guerra di sterminio tedesca. Questo la spiega.", fonti: [douglas, frommer]}
+  contesi:
+    - {testo: "Quanti morirono. La commissione storica ceco-tedesca indica per la Cecoslovacchia tra 15.000 e 30.000 morti, non i 250.000 a lungo dichiarati.", fonti: [commissione, haar]}
+  miti:
+    - {mito: "Morirono due milioni di tedeschi.", realta: "La cifra viene da un bilancio demografico degli anni 1950, che contava anche i dispersi per altre cause.", fonti: [haar, commissione]}
+    - {mito: "I trasferimenti furono ordinati e umani.", realta: "Lo diceva Potsdam. I treni arrivavano con morti assiderati.", fonti: [gollancz, douglas]}
+certezza: {livello: medio, motivazione: "L’evento è ben documentato. Il numero dei morti è stato discusso anche per ragioni politiche."}
+conseguenze:
+  breve:
+    - {testo: "Le città cambiano nome e abitanti in due anni.", fonti: [douglas]}
+  lungo:
+    - {testo: "Nel 1950 le associazioni di espulsi rinunciano per iscritto alla vendetta, senza nominare i crimini nazisti.", fonti: [carta1950]}
+    - {testo: "Nel 1965 i vescovi polacchi scrivono a quelli tedeschi: perdoniamo e chiediamo perdono.", fonti: [vescovi1965]}
+lettura:
+  testo:
+    - "Che cosa fece la Germania va detto per primo, perché viene prima. Non rende colpevole una nonna di Brno. Pitter, nella sua casa vicino a Praga, mise a tavola insieme bambini usciti dai campi nazisti e figli di tedeschi internati."
+    - "Chi usò queste vittime per pareggiare Auschwitz fece loro un torto. Chi ne tacque per non dare argomenti a quelli ne fece un altro. I vescovi polacchi trovarono parole più brevi. In patria furono accusati di tradimento."
+  fonti: [schieder, benes, gollancz, douglas, commissione]
+collegati:
+  - {id: nazismo, nota: "L’uso delle minoranze tedesche da parte di Hitler."}
+  - {id: greco-turca, nota: "Il precedente citato da Churchill."}
+  - {id: seconda-guerra, nota: "La guerra che la provocò."}
+  - {id: shoah, nota: "Il crimine con cui alcuni cercarono un pareggio."}
+fonti:
+  - {id: potsdam, tipo: primaria, citazione: "Accordi di Potsdam, articolo XII, 2 agosto 1945"}
+  - {id: churchill, tipo: primaria, citazione: "Winston Churchill, discorso ai Comuni, 15 dicembre 1944"}
+  - {id: benes, tipo: primaria, citazione: "Edvard Beneš, discorsi, maggio 1945, e decreti presidenziali, 1945"}
+  - {id: prawda, tipo: primaria, citazione: "Direttive dell’esercito polacco, giugno 1945, e bilancio delle perdite polacche"}
+  - {id: schieder, tipo: primaria, citazione: "T. Schieder (a cura di), Dokumentation der Vertreibung, 1953-1961", nota: "Testimonianze di espulsi raccolte dal governo tedesco, con autori compromessi con il nazismo."}
+  - {id: gollancz, tipo: primaria, citazione: "Victor Gollancz, Our Threatened Values, 1946"}
+  - {id: pitter, tipo: primaria, citazione: "Přemysl Pitter, memorie e documenti sull’Azione castelli, 1945-1947"}
+  - {id: carta1950, tipo: primaria, citazione: "Carta degli espulsi tedeschi, 5 agosto 1950"}
+  - {id: vescovi1965, tipo: primaria, citazione: "Lettera dei vescovi polacchi ai vescovi tedeschi, 18 novembre 1965"}
+  - {id: brno, tipo: primaria, citazione: "Città di Brno, dichiarazione sulla marcia del 1945, 19 maggio 2015"}
+  - {id: commissione, tipo: secondaria, citazione: "Commissione degli storici ceco-tedesca, dichiarazione sui morti dell’espulsione, 1996"}
+  - {id: haar, tipo: secondaria, citazione: "I. Haar, studi sulle perdite dell’espulsione, 2006-2009"}
+  - {id: douglas, tipo: secondaria, citazione: "R. M. Douglas, Orderly and Humane, 2012"}
+  - {id: frommer, tipo: secondaria, citazione: "B. Frommer, National Cleansing, 2005"}

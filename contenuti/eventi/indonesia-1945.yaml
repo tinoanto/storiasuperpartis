@@ -1,0 +1,124 @@
+id: indonesia-1945
+titolo: "L’indipendenza dell’Indonesia"
+inizio: 1945
+fine: 1949
+dataTesto: "1945-1949"
+periodoLocale: "Repubblica d’Indonesia, Indie olandesi"
+luoghi:
+  - {nome: "Giacarta", lat: -6.2, lon: 106.85}
+  - {nome: "Surabaya", lat: -7.25, lon: 112.75}
+  - {nome: "Rawagede", lat: -6.24, lon: 107.33}
+  - {nome: "Makassar", lat: -5.15, lon: 119.43}
+aree: [asia-sudorientale]
+temi: [guerre, colonialismo, diritti]
+inBreve: "Due giorni dopo la resa giapponese un ingegnere legge due frasi davanti a casa sua, e l’Indonesia è indipendente. L’Olanda, appena liberata dai nazisti, manda oltre centomila soldati a riprenderla. Chiama la guerra azione di polizia. I suoi uomini uccidono prigionieri e abitanti di interi villaggi. Uno Stato olandese ammetterà la violenza sistematica nel 2022."
+antefatti:
+  - {quando: "1600-1942", testo: "Gli olandesi dominano con spezie, caffè e coltivazioni forzate. Arrestano i capi nazionalisti.", fonti: [vickers], evento: giava-1825}
+  - {quando: "1942-1945", testo: "Il Giappone occupa le isole. Prima acclamato, porta lavori forzati e fame, e addestra giovani indonesiani. Molti olandesi muoiono nei campi.", fonti: [vickers, odgoi], evento: seconda-guerra}
+fatti:
+  - {testo: "Il 17 agosto 1945 Sukarno e Hatta proclamarono l’indipendenza.", fonti: [proclama]}
+  - {testo: "Nei mesi seguenti gruppi armati uccisero circa 6.000 tra olandesi, euroasiatici, cinesi e altri, secondo le stime più recenti.", fonti: [odgoi]}
+  - {testo: "A novembre, a Surabaya, le truppe britanniche bombardarono la città. Morirono migliaia di indonesiani.", fonti: [vickers, sutomo]}
+  - {testo: "Nel 1947 e nel 1948 l’Olanda lanciò due offensive. A Rawagede i soldati uccisero quasi tutti gli uomini, 431 secondo il villaggio. A Celebes il capitano Westerling fece giustiziare migliaia di persone.", fonti: [rawagede, westerling]}
+  - {testo: "Morirono circa 100.000 indonesiani e 5.300 soldati olandesi, metà dei quali per malattia o incidenti.", fonti: [odgoi, vickers]}
+  - {testo: "Sotto la pressione degli Stati Uniti e dell’ONU l’Olanda cedette la sovranità il 27 dicembre 1949.", fonti: [onu, vickers]}
+potere:
+  rapporto: "Un esercito moderno armato da americani e britannici contro guerriglieri, che però avevano dalla loro il territorio."
+  giustificazione: "Ristabilire ordine e proteggere i civili."
+  riscontro: "L’Olanda voleva piantagioni e petrolio per ricostruirsi. I comandi sapevano delle esecuzioni e le coprirono."
+  fonti: [odgoi, eccessi, westerling]
+bilancio:
+  vantaggio: "La nuova classe dirigente indonesiana. L’Olanda si fece riconoscere un debito di 4,5 miliardi di fiorini."
+  danno: "I contadini di Giava, Sumatra e Celebes. Gli euroasiatici e i cinesi."
+  prevale: "L’Indonesia."
+  fonti: [onu, odgoi, vickers]
+prospettive:
+  - parte: "Repubblicani indonesiani"
+    ruolo: vincitore
+    sintesi: "Il trasferimento dei poteri avverrà con ordine e nel più breve tempo possibile."
+    racconto: "Il testo fu battuto a macchina di notte. Sukarno e Hatta preferivano trattare. I giovani, i pemuda, rapirono i due per convincerli a proclamare subito."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato unico."
+      timori: "Il ritorno del governatore."
+      convinzioni: "Libertà o morte."
+    fonti: [proclama, sutomo]
+  - parte: "Governo e militari olandesi"
+    ruolo: responsabile
+    sintesi: "Indie perdute, rovina venuta."
+    racconto: "Era un detto diffuso. Molti credevano di avere ancora un compito. Il primo ministro parlò di eccessi. Un rapporto del 1969 li dichiarò rari."
+    voce: diretta
+    motivi:
+      obiettivi: "Risorse e rango."
+      timori: "Diventare piccoli come la Danimarca."
+      convinzioni: "Ci vogliono, i ribelli sono pochi."
+    fonti: [eccessi, westerling]
+  - parte: "Soldati olandesi"
+    ruolo: terzo
+    sintesi: "Eravamo stati occupati, e ora gli occupanti eravamo noi."
+    racconto: "Alcuni lo scrissero nelle lettere a casa. Joop Hueting raccontò i crimini in televisione nel 1969 e ricevette minacce. Poncke Princen passò con gli indonesiani."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare."
+      timori: "L’imboscata, la giungla."
+      convinzioni: "Mi avevano parlato di liberazione."
+    fonti: [hueting]
+  - parte: "Villaggi e vedove"
+    ruolo: vittima
+    sintesi: "Li misero in fila nel campo. Mio marito aveva appena seminato."
+    racconto: "Le vedove di Rawagede fecero causa allo Stato e vinsero nel 2011."
+    voce: diretta
+    motivi:
+      obiettivi: "Riconoscimento."
+      timori: "L’elicottero e la pattuglia."
+      convinzioni: "Non era un combattente."
+    fonti: [rawagede]
+  - parte: "Olandesi, euroasiatici e molucchesi"
+    ruolo: vittima
+    sintesi: "Usciti dal campo giapponese, avevamo paura della strada."
+    racconto: "Il periodo detto Bersiap, stai pronto, lasciò ferite. Oltre 300.000 persone lasciarono un paese dove erano nate. I soldati molucchesi rimasero in Olanda in baracche."
+    voce: diretta
+    motivi:
+      obiettivi: "Protezione."
+      timori: "Il coltello di bambù."
+      convinzioni: "Questa era casa nostra."
+    fonti: [odgoi]
+intreccio: "Tre anni e mezzo di occupazione giapponese avevano mostrato che i bianchi si potevano sconfiggere. L’Olanda non lo capì. Washington, che temeva i comunisti, finì per preferire un’Indonesia libera e anticomunista a una guerra senza fine."
+vociMancanti: "I romusha, forse centinaia di migliaia di indonesiani morti nel lavoro forzato giapponese. I papua, rimasti all’Olanda e poi consegnati all’Indonesia senza una scelta vera."
+valutazione:
+  consenso:
+    - {testo: "Le forze olandesi usarono violenza estrema in modo sistematico e tollerato dai vertici. Lo conclude la ricerca pubblica olandese del 2022.", fonti: [odgoi]}
+  contesi:
+    - {testo: "Quanti indonesiani morirono. Sono note soprattutto le cifre militari olandesi.", fonti: [odgoi, vickers]}
+    - {testo: "Come chiamare il Bersiap. In Indonesia il termine è ritenuto razzista, per molti sopravvissuti è un ricordo di terrore.", fonti: [odgoi]}
+  miti:
+    - {mito: "L’indipendenza fu un dono giapponese.", realta: "Il Giappone l’aveva promessa. Il movimento nazionale esisteva da decenni, e la ottenne combattendo contro gli olandesi.", fonti: [proclama, vickers]}
+certezza: {livello: alto, motivazione: "Archivi olandesi, diari e testimonianze indonesiane. Il totale dei morti è stimato."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1949 l’Indonesia assume il debito della colonia, comprese le spese della guerra contro di sé.", fonti: [onu]}
+  lungo:
+    - {testo: "Nel 1955 a Bandung si riuniscono 29 Stati d’Asia e Africa.", fonti: [vickers]}
+    - {testo: "Nel 2020 il re e nel 2022 il primo ministro olandese chiedono scusa.", fonti: [rutte]}
+lettura:
+  testo:
+    - "Molti soldati olandesi avevano passato la guerra nascosti dai tedeschi. Mandati a Giava, bruciarono case e chiesero dove fossero i terroristi. Qualcuno riconobbe la scena, e lo scrisse a sua madre."
+    - "Le uccisioni di civili olandesi ed euroasiatici furono crimini. Per mezzo secolo in Olanda servirono a spiegare gli altri. La ricerca del 2022 le racconta e conclude che la guerra coloniale aveva altre ragioni."
+  fonti: [proclama, rawagede, hueting, odgoi, vickers]
+collegati:
+  - {id: giava-1825, nota: "La prima grande guerra contro gli olandesi."}
+  - {id: aceh, nota: "Un’altra conquista olandese."}
+  - {id: indonesia-1965, nota: "I massacri vent’anni dopo."}
+  - {id: seconda-guerra, nota: "L’occupazione giapponese che aprì la strada."}
+  - {id: indocina-1946, nota: "La guerra parallela della Francia."}
+fonti:
+  - {id: proclama, tipo: primaria, citazione: "Sukarno e Hatta, proclama d’indipendenza, 17 agosto 1945"}
+  - {id: sutomo, tipo: primaria, citazione: "Bung Tomo (Sutomo), discorsi radiofonici, novembre 1945"}
+  - {id: westerling, tipo: primaria, citazione: "Raymond Westerling, Mijn memoires, 1952", nota: "Il responsabile rivendica i metodi."}
+  - {id: eccessi, tipo: primaria, citazione: "Governo olandese, Excessennota, 1969"}
+  - {id: hueting, tipo: primaria, citazione: "Joop Hueting, intervista televisiva, 17 gennaio 1969, e lettere di soldati"}
+  - {id: rawagede, tipo: primaria, citazione: "Tribunale dell’Aia, sentenza sul caso Rawagede, 14 settembre 2011, e testimonianze delle vedove"}
+  - {id: onu, tipo: primaria, citazione: "Consiglio di sicurezza ONU, risoluzione 67, 28 gennaio 1949, e accordi della Tavola rotonda, 1949"}
+  - {id: rutte, tipo: primaria, citazione: "Mark Rutte, scuse, 17 febbraio 2022"}
+  - {id: odgoi, tipo: secondaria, citazione: "KITLV, NIMH, NIOD, Over de grens (Beyond the Pale), 2022", nota: "Ricerca finanziata dallo Stato olandese, con studiosi indonesiani."}
+  - {id: vickers, tipo: secondaria, citazione: "A. Vickers, A History of Modern Indonesia, 2005"}

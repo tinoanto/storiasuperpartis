@@ -104,6 +104,8 @@ collegati:
   - {id: meiji, nota: "La nascita della potenza giapponese."}
   - {id: hiroshima, nota: "Come finì la guerra."}
   - {id: cina-1911, nota: "La repubblica debole che fu invasa."}
+  - {id: seconda-guerra, nota: "Quando il conflitto divenne mondiale."}
+  - {id: donne-comfort, nota: "La risposta del comando agli stupri."}
 fonti:
   - {id: lytton, tipo: primaria, citazione: "Commissione Lytton della Società delle Nazioni, rapporto, 2 ottobre 1932", nota: "Inchiesta internazionale."}
   - {id: vautrin, tipo: primaria, citazione: "Minnie Vautrin, diario, 1937-1940", nota: "Missionaria americana."}

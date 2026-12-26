@@ -113,6 +113,7 @@ collegati:
   - {id: trattati-1919, nota: "Le decisioni prese a Parigi."}
   - {id: spartizione-india, nota: "Un’altra divisione secondo la religione."}
   - {id: costantinopoli-1453, nota: "La città al centro dei due sogni."}
+  - {id: espulsione-tedeschi, nota: "L’esempio imitato nel 1945."}
 fonti:
   - {id: commissione, tipo: primaria, citazione: "Commissione interalleata d’inchiesta sull’occupazione greca di Smirne, rapporto, 12 ottobre 1919", nota: "Indipendente dalle due parti."}
   - {id: gehri, tipo: primaria, citazione: "Maurice Gehri, relazione per il Comitato internazionale della Croce Rossa sulla penisola di Yalova, luglio 1921"}

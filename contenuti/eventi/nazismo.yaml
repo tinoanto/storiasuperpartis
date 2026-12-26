@@ -124,6 +124,9 @@ collegati:
   - {id: fascismo, nota: "Il modello italiano."}
   - {id: shoah, nota: "Dove portò la persecuzione."}
   - {id: guerra-spagna, nota: "L’aiuto a Franco."}
+  - {id: seconda-guerra, nota: "La guerra che il regime scatenò."}
+  - {id: porrajmos, nota: "L’altra persecuzione razziale."}
+  - {id: popoli-sovietici, nota: "La guerra di sterminio a est."}
 fonti:
   - {id: hitler, tipo: primaria, citazione: "Adolf Hitler, Mein Kampf, 1925-1926, e memorandum sul piano quadriennale, agosto 1936", nota: "Il responsabile dichiara i propri scopi."}
   - {id: goebbels, tipo: primaria, citazione: "Joseph Goebbels, diari e articoli, 1928-1939"}

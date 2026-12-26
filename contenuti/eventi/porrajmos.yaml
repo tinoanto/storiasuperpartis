@@ -1,0 +1,120 @@
+id: porrajmos
+titolo: "Il porrajmos, lo sterminio di rom e sinti"
+inizio: 1935
+fine: 1945
+dataTesto: "1935-1945"
+periodoLocale: "Europa occupata dalla Germania e dai suoi alleati"
+luoghi:
+  - {nome: "Auschwitz-Birkenau", lat: 50.03, lon: 19.18}
+  - {nome: "Lety", lat: 49.52, lon: 14.1}
+  - {nome: "Jasenovac", lat: 45.27, lon: 16.91}
+  - {nome: "Agnone", lat: 41.81, lon: 14.38}
+aree: [europa]
+temi: [diritti, guerre]
+inBreve: "Uno psicologo misura nasi e disegna alberi genealogici, promettendo caramelle ai bambini. Le sue schede serviranno a scegliere chi deportare. Rom e sinti sono fucilati nei boschi dell’Est e uccisi con il gas ad Auschwitz. Nessun superstite è chiamato a testimoniare a Norimberga. La Germania riconosce il genocidio nel 1982."
+antefatti:
+  - {quando: "XV-XX secolo", testo: "Rom e sinti vivono in Europa da secoli tra mestieri itineranti ed espulsioni. In Romania furono schiavi fino al 1856.", fonti: [hancock, fraser]}
+  - {quando: "1899-1933", testo: "A Monaco un ufficio di polizia scheda gli zingari. La Baviera nel 1926 prevede per loro i lavori forzati.", fonti: [zimmermann]}
+fatti:
+  - {testo: "Dal 1935 le leggi razziali furono applicate anche a rom e sinti. Sorsero campi comunali.", fonti: [zimmermann, himmler]}
+  - {testo: "Robert Ritter e Eva Justin schedarono circa 24.000 persone.", fonti: [ritter, zimmermann]}
+  - {testo: "Il 16 dicembre 1942 Himmler ordinò la deportazione ad Auschwitz. Vi furono portate circa 23.000 persone, ne morirono circa 21.000.", fonti: [himmler, auschwitz]}
+  - {testo: "Nella notte del 2 agosto 1944 furono uccise nel gas le ultime 4.300 persone circa del campo delle famiglie.", fonti: [auschwitz]}
+  - {testo: "In Unione Sovietica e in Serbia furono fucilati insieme agli ebrei. In Croazia gli ustascia ne uccisero migliaia a Jasenovac. La Romania ne deportò 25.000, circa 11.000 morirono.", fonti: [zimmermann, wiesel]}
+potere:
+  rapporto: "Uno Stato in guerra contro famiglie povere, senza protettori."
+  giustificazione: "Combattere la criminalità e la mescolanza di razze."
+  riscontro: "Erano deportati neonati, soldati decorati della Wehrmacht e persone con lavoro fisso."
+  fonti: [himmler, ritter, stojka]
+bilancio:
+  vantaggio: "I comuni che si liberarono di loro. Gli istituti che ebbero cattedre e dati."
+  danno: "Rom e sinti. In Boemia ne sopravvisse una minima parte."
+  prevale: "I persecutori rimasero quasi tutti impuniti."
+  fonti: [zimmermann, hancock]
+prospettive:
+  - parte: "Rom e sinti"
+    ruolo: vittima
+    sintesi: "Ho paura che Auschwitz stia solo dormendo."
+    racconto: "Ceija Stojka, bambina a Birkenau e Bergen-Belsen, dormiva tra i morti per ripararsi dal vento. Il sinto Otto Rosenberg era stato schedato da Eva Justin, che gli era sembrata gentile."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare insieme come famiglia."
+      timori: "Essere separati dai figli."
+      convinzioni: "Siamo tedeschi, siamo austriaci, da secoli."
+    fonti: [stojka, rosenberg]
+  - parte: "Nazisti e alleati"
+    ruolo: responsabile
+    sintesi: "La questione zingara va risolta sulla base della razza."
+    racconto: "Himmler voleva conservare qualche gruppo ritenuto puro come curiosità. Gli ordini locali furono spesso più radicali di quelli di Berlino."
+    voce: diretta
+    motivi:
+      obiettivi: "Eliminare i considerati asociali e stranieri."
+      timori: "La contaminazione."
+      convinzioni: "Il crimine è ereditario."
+    fonti: [himmler, zimmermann]
+  - parte: "Scienziati e polizia"
+    ruolo: responsabile
+    sintesi: "Le mie indagini sono solo scienza."
+    racconto: "Justin si laureò con uno studio su bambini sinti in un orfanotrofio, poi mandati ad Auschwitz. Dopo la guerra fece la psicologa per la città di Francoforte. L’indagine fu archiviata."
+    voce: diretta
+    motivi:
+      obiettivi: "Carriera, dati."
+      timori: "Perdere i fondi."
+      convinzioni: "La razza spiega il comportamento."
+    fonti: [ritter]
+  - parte: "Vicini e autorità del dopoguerra"
+    ruolo: terzo
+    sintesi: "Furono perseguitati perché asociali, non per razza."
+    racconto: "Così scrisse la Corte federale tedesca nel 1956, negando gli indennizzi. Nel 2016 la sua presidente disse di vergognarsene."
+    voce: diretta
+    motivi:
+      obiettivi: "Non pagare, non ricordare."
+      timori: "Una colpa più larga del previsto."
+      convinzioni: "Con loro era diverso."
+    fonti: [corte1956]
+  - parte: "Attivisti"
+    ruolo: osservatore
+    sintesi: "Non c’è memoria senza di noi."
+    racconto: "Nel 1980 un gruppo di sinti fece lo sciopero della fame a Dachau. Romani Rose, che vi perse tredici familiari, ottenne il riconoscimento."
+    voce: diretta
+    interessi: "Riconoscimento e fine delle discriminazioni."
+    fonti: [rose]
+intreccio: "Un pregiudizio vecchio di secoli, condiviso da quasi tutti, non sollevò proteste. La scienza gli diede tabelle e la guerra gli diede i treni. Dopo il 1945 il pregiudizio era ancora lì, e giudicò i sopravvissuti."
+vociMancanti: "I fucilati nei boschi di Volinia, senza lista. Le donne sterilizzate a Ravensbrück. I rom internati in Italia, ad Agnone e altrove, tornati e mai ascoltati."
+valutazione:
+  consenso:
+    - {testo: "Fu una persecuzione razziale, riconosciuta come genocidio dalla Germania nel 1982 e dal Parlamento europeo nel 2015.", fonti: [rose, zimmermann, himmler]}
+  contesi:
+    - {testo: "Quanti morirono. Il museo americano dell’Olocausto indica almeno 250.000 e fino a 500.000. Yad Vashem circa 200.000. Hancock pensa a molti di più. Mancano censimenti.", fonti: [ushmm, zimmermann, hancock]}
+    - {testo: "Se vi fosse un unico piano, come per gli ebrei, o decisioni diverse da luogo a luogo.", fonti: [zimmermann, hancock]}
+    - {testo: "Il nome. Porrajmos significa divoramento, e per alcuni rom è una parola offensiva. Altri usano Samudaripen, uccisione di tutti.", fonti: [hancock]}
+  miti:
+    - {mito: "Furono presi perché rubavano.", realta: "Le schede parlano di sangue. Tra i deportati c’erano musicisti, artigiani e soldati.", fonti: [ritter, himmler, rosenberg]}
+certezza: {livello: medio, motivazione: "Ordini e registri di Auschwitz sono conservati. I morti dell’Est e dei paesi alleati sono poco contati."}
+conseguenze:
+  breve:
+    - {testo: "A Norimberga il tema è quasi assente.", fonti: [hancock]}
+  lungo:
+    - {testo: "Dal 2015 il 2 agosto è giorno europeo di memoria.", fonti: [rose]}
+    - {testo: "A Lety, in Boemia, un allevamento di maiali è rimasto sul campo fino al 2018.", fonti: [ushmm, rose]}
+lettura:
+  testo:
+    - "La Corte che nel 1956 negò il risarcimento usò quasi le stesse parole della polizia di Monaco. Lo sterminio era stato possibile perché quelle parole sembravano normali. Lo sembravano ancora undici anni dopo."
+    - "Ricordare i rom accanto agli ebrei non toglie nulla a nessuno. Morirono negli stessi campi, spesso per mano degli stessi uomini. Gli uni ebbero, a fatica, dei testimoni ascoltati. Gli altri attesero trent’anni in più."
+  fonti: [stojka, rosenberg, himmler, zimmermann, ushmm]
+collegati:
+  - {id: shoah, nota: "Lo sterminio degli ebrei, negli stessi luoghi."}
+  - {id: nazismo, nota: "Le leggi che lo prepararono."}
+fonti:
+  - {id: himmler, tipo: primaria, citazione: "Heinrich Himmler, circolare dell’8 dicembre 1938 e decreto di Auschwitz, 16 dicembre 1942", nota: "Ordine del responsabile."}
+  - {id: ritter, tipo: primaria, citazione: "Rapporti di Robert Ritter e tesi di Eva Justin, 1936-1944"}
+  - {id: auschwitz, tipo: primaria, citazione: "Registro principale del campo zingaro di Birkenau, 1943-1944", nota: "Sepolto e salvato da prigionieri."}
+  - {id: stojka, tipo: primaria, citazione: "Ceija Stojka, Forse sogno di vivere, 1988-2005", nota: "Voce rom."}
+  - {id: rosenberg, tipo: primaria, citazione: "Otto Rosenberg, La lente focale, 1995", nota: "Voce sinta."}
+  - {id: corte1956, tipo: primaria, citazione: "Corte federale tedesca, sentenza del 7 gennaio 1956"}
+  - {id: rose, tipo: primaria, citazione: "Romani Rose e Consiglio centrale dei sinti e rom tedeschi, documenti, dal 1980"}
+  - {id: wiesel, tipo: secondaria, citazione: "Commissione internazionale sull’Olocausto in Romania, rapporto, 2004"}
+  - {id: zimmermann, tipo: secondaria, citazione: "M. Zimmermann, Rassenutopie und Genozid, 1996"}
+  - {id: hancock, tipo: secondaria, citazione: "I. Hancock, We Are the Romani People, 2002", nota: "Linguista rom."}
+  - {id: fraser, tipo: secondaria, citazione: "A. Fraser, The Gypsies, 1992"}
+  - {id: ushmm, tipo: secondaria, citazione: "United States Holocaust Memorial Museum, Genocide of European Roma, 1939-1945"}

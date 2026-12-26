@@ -1,0 +1,121 @@
+id: donne-comfort
+titolo: "Le donne schiavizzate dall’esercito giapponese"
+inizio: 1932
+fine: 1945
+dataTesto: "1932-1945"
+periodoLocale: "impero giapponese e territori occupati"
+luoghi:
+  - {nome: "Shanghai", lat: 31.23, lon: 121.47}
+  - {nome: "Seul", lat: 37.57, lon: 126.98}
+  - {nome: "Semarang", lat: -6.97, lon: 110.42}
+  - {nome: "Manila", lat: 14.6, lon: 120.98}
+aree: [asia-orientale, asia-sudorientale]
+temi: [diritti, guerre, colonialismo]
+inBreve: "L’esercito giapponese organizza bordelli in tutta l’Asia e li chiama stazioni di conforto. Dentro ci sono ragazze ingannate con la promessa di un lavoro, vendute o prese con la forza. Alcune hanno dodici anni. Dopo la guerra nessuno chiede di loro. Nel 1991, a sessantasette anni, una donna coreana dice il proprio nome in televisione."
+antefatti:
+  - {quando: "1910-1931", testo: "La Corea è colonia. Nelle campagne povere mediatori comprano ragazze per la prostituzione, legale in Giappone.", fonti: [soh, yoshimi], evento: corea-giappone}
+  - {quando: "1932-1937", testo: "Prime stazioni a Shanghai. Dopo gli stupri di Nanchino il comando le moltiplica, per evitare malattie e rivolte.", fonti: [okamura, yoshimi], evento: cina-nanchino}
+fatti:
+  - {testo: "Documenti militari trovati nel 1992 provano che l’esercito creò, regolò e controllò le stazioni.", fonti: [documenti, yoshimi]}
+  - {testo: "Le donne erano coreane, cinesi, taiwanesi, filippine, indonesiane, olandesi, giapponesi e di altri popoli.", fonti: [kono, coomaraswamy]}
+  - {testo: "Molte subirono decine di stupri al giorno, botte, malattie. Alla fine della guerra diverse furono abbandonate o uccise.", fonti: [kimhs, henson, coomaraswamy]}
+  - {testo: "Nel 1948 un tribunale olandese condannò ufficiali per le donne olandesi di Semarang. Delle indonesiane si parlò appena.", fonti: [batavia]}
+  - {testo: "Nel 1993 il governo giapponese ammise la coercizione.", fonti: [kono]}
+potere:
+  rapporto: "Un esercito occupante e reti di trafficanti contro ragazze povere."
+  giustificazione: "Impedire stupri e malattie, prostitute volontarie pagate."
+  riscontro: "Gli stupri continuarono. Chi aveva firmato un contratto non poteva andarsene."
+  fonti: [documenti, kono, yoshimi]
+bilancio:
+  vantaggio: "I comandi, i gestori e i mediatori, tra cui anche coreani e cinesi."
+  danno: "Le donne, per tutta la vita."
+  prevale: "Per cinquant’anni il silenzio. Poi le superstiti, sulla memoria."
+  fonti: [yoshimi, soh, kimhs]
+prospettive:
+  - parte: "Donne superstiti"
+    ruolo: vittima
+    sintesi: "Non è il denaro. Voglio che ammettano che ci hanno prese."
+    racconto: "Kim Hak-sun parlò per prima in Corea. Maria Rosa Henson nelle Filippine. L’olandese Jan Ruff-O’Herne lo aveva taciuto ai figli per mezzo secolo."
+    voce: diretta
+    motivi:
+      obiettivi: "Scuse ufficiali, storia nei manuali."
+      timori: "Morire prima."
+      convinzioni: "La vergogna non è mia."
+    fonti: [kimhs, henson, ruff]
+  - parte: "Comandi militari"
+    ruolo: responsabile
+    sintesi: "Mi vergogno di dire che fui io a istituirle."
+    racconto: "Il generale Okamura lo scrisse nelle memorie. Un medico militare, Asō, visitò le prime ragazze coreane e capì che molte erano bambine."
+    voce: diretta
+    motivi:
+      obiettivi: "Disciplina e salute dei soldati."
+      timori: "La sifilide, le spie."
+      convinzioni: "È una necessità della guerra."
+    fonti: [okamura, documenti]
+  - parte: "Governi giapponesi"
+    ruolo: responsabile
+    sintesi: "Porgiamo scuse sincere. La questione è chiusa."
+    racconto: "La dichiarazione del 1993 riconobbe i fatti. Altri governi ne limitarono il senso. Un fondo privato e un accordo del 2015 divisero le superstiti, alcune accettarono."
+    voce: diretta
+    motivi:
+      obiettivi: "Chiudere, evitare risarcimenti legali."
+      timori: "L’accusa senza fine."
+      convinzioni: "I trattati hanno già regolato tutto."
+    fonti: [kono, accordo2015]
+  - parte: "Governi e società dei paesi colpiti"
+    ruolo: terzo
+    sintesi: "Una figlia così non si nomina."
+    racconto: "Le famiglie le respingevano. Seul nel 1965 accettò aiuti senza citarle, e più tardi ne fece un simbolo nazionale. I bordelli per i soldati americani in Corea del Sud furono poi organizzati con l’aiuto dello Stato."
+    voce: altrui
+    motivi:
+      obiettivi: "Onore, poi politica."
+      timori: "Lo scandalo in casa."
+      convinzioni: "È una vergogna del nemico."
+    fonti: [soh]
+  - parte: "Ricercatori e attivisti"
+    ruolo: osservatore
+    sintesi: "I documenti erano in archivio, bastava aprirli."
+    racconto: "Yoshimi Yoshiaki, giapponese, li pubblicò su un giornale. Dal gennaio 1992 donne e studenti si ritrovano ogni mercoledì davanti all’ambasciata a Seul."
+    voce: diretta
+    interessi: "Prove, non slogan. Discutono anche su quanto ogni storia fosse diversa."
+    fonti: [yoshimi, soh]
+intreccio: "La guerra creò la domanda, la povertà coloniale fornì le ragazze, il disprezzo per le donne fece il resto in tutti i paesi. Finché servì all’alleanza contro il comunismo, nessun governo sollevò la questione."
+vociMancanti: "Le cinesi, forse le più numerose e le meno ascoltate. Le donne giapponesi prese dai bordelli. Quelle che si uccisero per non raccontarlo."
+valutazione:
+  consenso:
+    - {testo: "L’esercito organizzò un sistema in cui le donne erano private della libertà.", fonti: [kono, documenti, coomaraswamy, yoshimi]}
+  contesi:
+    - {testo: "Quante furono. Hata, storico giapponese, stima 20.000. Yoshimi almeno 50.000. Altri fino a 200.000 e oltre.", fonti: [hata, yoshimi, coomaraswamy]}
+    - {testo: "Quante furono rapite da soldati e quante ingannate o vendute da mediatori. In Corea prevalse l’inganno, nei territori occupati la violenza diretta.", fonti: [soh, yoshimi, hata]}
+  miti:
+    - {mito: "Erano prostitute volontarie.", realta: "Alcune lo erano state. Non potevano rifiutare né partire, e molte erano minorenni.", fonti: [kono, henson, documenti]}
+    - {mito: "Esistono prove di rapimenti in Corea nelle memorie di Yoshida Seiji.", realta: "Quel racconto era inventato, e un giornale giapponese lo ritirò nel 2014. Le altre prove restano valide.", fonti: [hata, yoshimi]}
+certezza: {livello: alto, motivazione: "Documenti militari e testimonianze da più paesi confermano il sistema. Il numero è molto incerto."}
+conseguenze:
+  breve:
+    - {testo: "Le superstiti tornano in silenzio, molte senza poter avere figli.", fonti: [henson, kimhs]}
+  lungo:
+    - {testo: "Il diritto internazionale riconosce lo stupro di guerra come crimine contro l’umanità.", fonti: [coomaraswamy]}
+    - {testo: "Statue di ragazze sedute provocano incidenti diplomatici in molti paesi.", fonti: [accordo2015]}
+lettura:
+  testo:
+    - "Il sistema fu presentato come rimedio agli stupri. Rese lo stupro regolare, con orari e tariffe. Un comando che vede la violenza e la organizza non l’ha fermata."
+    - "Ogni governo ha cercato in quelle donne la conferma di qualcosa. Molte superstiti dissero di volere una cosa più semplice, essere credute. Kim Hak-sun aveva deciso di parlare dopo aver sentito in televisione che non era successo niente."
+  fonti: [kimhs, henson, okamura, kono, yoshimi]
+collegati:
+  - {id: corea-giappone, nota: "La colonia da cui molte vennero."}
+  - {id: cina-nanchino, nota: "Gli stupri che moltiplicarono le stazioni."}
+  - {id: srebrenica, nota: "Un’altra guerra in cui lo stupro fu un’arma."}
+fonti:
+  - {id: kimhs, tipo: primaria, citazione: "Kim Hak-sun, testimonianza, 14 agosto 1991, e raccolte del Consiglio coreano, dal 1993"}
+  - {id: henson, tipo: primaria, citazione: "Maria Rosa Henson, Comfort Woman: Slave of Destiny, 1996", nota: "Voce filippina."}
+  - {id: ruff, tipo: primaria, citazione: "Jan Ruff-O’Herne, Fifty Years of Silence, 1994", nota: "Voce olandese."}
+  - {id: documenti, tipo: primaria, citazione: "Ministero della Guerra giapponese, istruzione del 4 marzo 1938 sul reclutamento di donne, e rapporti di Asō Tetsuo, 1938-1939"}
+  - {id: okamura, tipo: primaria, citazione: "Okamura Yasuji, memorie, 1970", nota: "Il generale che istituì le prime stazioni."}
+  - {id: batavia, tipo: primaria, citazione: "Tribunale militare di Batavia, sentenza sul caso Semarang, febbraio 1948"}
+  - {id: kono, tipo: primaria, citazione: "Kōno Yōhei, dichiarazione, 4 agosto 1993, e studio del governo giapponese allegato"}
+  - {id: accordo2015, tipo: primaria, citazione: "Accordo tra Giappone e Corea del Sud, 28 dicembre 2015"}
+  - {id: coomaraswamy, tipo: secondaria, citazione: "R. Coomaraswamy, rapporto alla Commissione ONU per i diritti umani, 4 gennaio 1996", nota: "In parte basato anche su fonti poi contestate."}
+  - {id: yoshimi, tipo: secondaria, citazione: "Yoshimi Yoshiaki, Comfort Women, 1995"}
+  - {id: hata, tipo: secondaria, citazione: "Hata Ikuhiko, Comfort Women and Sex in the Battle Zone, 1999", nota: "Stima più bassa."}
+  - {id: soh, tipo: secondaria, citazione: "C. S. Soh, The Comfort Women, 2008", nota: "Critica anche il ruolo delle società coreane."}
