@@ -1,0 +1,86 @@
+id: metalli
+titolo: La fusione dei metalli
+inizio: -5000
+fine: -3500
+dataTesto: tra circa 5000 e 3500 a.C.
+periodoLocale: Calcolitico o età del rame
+luoghi:
+  - {nome: Belovode (Serbia), lat: 44.3, lon: 21.4}
+  - {nome: Varna (Bulgaria), lat: 43.2, lon: 27.9}
+  - {nome: Altopiano iranico, lat: 30.3, lon: 56.6}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [scienza, economia]
+inBreve: Scaldando una pietra verde si ottiene un liquido che diventa rame. È una delle prime trasformazioni chimiche volute dagli esseri umani. Il metallo serve prima a ornare e a distinguersi, poi ad armarsi. Chi estrae e fonde raramente è chi viene sepolto con l’oro.
+fatti:
+  - {testo: "A Belovode, in Serbia, scorie di fusione del rame sono datate a circa 5000 a.C. È la prova sicura più antica conosciuta.", fonti: [radivojevic]}
+  - {testo: "Nella necropoli di Varna, circa 4600-4300 a.C., 62 tombe su 294 contenevano oro. Quattro ne avevano insieme oltre cinque chili.", fonti: [varna]}
+  - {testo: "Anche sull’altopiano iranico si fondeva rame nel V millennio a.C. Se le origini siano una o più è discusso.", fonti: [roberts]}
+potere:
+  rapporto: "Chi controllava miniere, saperi e scambi poteva accumulare. A Varna pochi morti ricevettero quasi tutto l’oro."
+  giustificazione: "Ignota. Oro, scettri e conchiglie fanno pensare a un prestigio sacro o ereditario."
+  riscontro: "La ricchezza nelle tombe mostra una forte differenza nel rito funebre. Non prova da sola che quelle persone comandassero in vita."
+  fonti: [varna, chapman]
+bilancio:
+  vantaggio: "Fabbri abili, mediatori degli scambi, famiglie di prestigio. Più tardi chi ebbe armi di metallo."
+  danno: "Chi lavorava nelle miniere e respirava i fumi, spesso ricchi di arsenico. Per quest’epoca non ne conosciamo il numero né la condizione."
+  prevale: "La metallurgia, diffusa poi in gran parte del mondo. La società di Varna scomparve entro pochi secoli."
+  fonti: [roberts, chapman]
+prospettive:
+  - parte: Minatori e fonditori
+    ruolo: protagonista
+    sintesi: Dalla pietra verde esce il sole.
+    racconto: Sceglievano minerali colorati, raggiungevano oltre mille gradi soffiando con cannelli o mantici e ripetevano una ricetta appresa. A Rudna Glava e Ai Bunar scavarono pozzi profondi.
+    voce: diretta
+    motivi:
+      obiettivi: "Ottenere un materiale nuovo, scambiarlo, essere stimati."
+      timori: "Crolli, fumi, una fusione sbagliata."
+      convinzioni: "In molte società successive il fabbro è temuto quasi come un mago. Per quest’epoca è un’ipotesi."
+    fonti: [radivojevic, roberts]
+  - parte: Persone sepolte con l’oro a Varna
+    ruolo: vincitore
+    sintesi: Mi riconoscerete anche da morto.
+    racconto: L’uomo della tomba 43 aveva uno scettro e circa novecento oggetti d’oro. È stato interpretato come principe, sacerdote o fabbro. Alcune delle tombe più ricche non contenevano nessun corpo.
+    voce: diretta
+    motivi:
+      obiettivi: "Mostrare rango e legami lontani."
+      timori: "Perdere una posizione che dipendeva dagli scambi."
+      convinzioni: "Il prestigio continua oltre la morte."
+    fonti: [varna, chapman]
+  - parte: Archeologi
+    ruolo: osservatore
+    sintesi: Chi ha inventato il rame? Dipende da dove si scava.
+    racconto: Un tempo si pensava che tutto venisse dal Vicino Oriente. Le scoperte nei Balcani hanno riaperto la questione.
+    voce: diretta
+    interessi: "Il primato tocca anche orgogli nazionali, in Serbia, Bulgaria, Turchia e Iran."
+    fonti: [roberts, radivojevic]
+intreccio: "Il fonditore aveva il sapere, il capo aveva gli scambi, e l’uno dava valore all’altro. L’oro non serviva a lavorare: serviva a essere visto."
+vociMancanti: Non abbiamo la voce di chi scavava. In miniere di epoche successive lavoravano anche bambini; per queste non ci sono prove sufficienti. Le tradizioni metallurgiche di Africa, Ande e Cina meritano schede proprie.
+valutazione:
+  consenso:
+    - {testo: "Intorno al 5000 a.C. nei Balcani si fondeva il rame in modo intenzionale.", fonti: [radivojevic, roberts]}
+  contesi:
+    - {testo: "Se la metallurgia sia nata in un solo luogo o in più luoghi.", fonti: [roberts, radivojevic]}
+    - {testo: "Se Varna fosse governata da capi o se le ricchezze avessero un altro significato.", fonti: [chapman, varna]}
+  miti:
+    - {mito: "I metalli furono cercati per fare armi migliori.", realta: "I primi oggetti sono soprattutto ornamenti e piccoli attrezzi. Le armi vennero dopo.", fonti: [roberts, chapman]}
+certezza: {livello: medio, motivazione: "Date e tecniche sono solide. Società e lavoro nelle miniere sono in gran parte ricostruiti."}
+conseguenze:
+  breve:
+    - {testo: "Crescono scambi su lunga distanza e differenze visibili tra le tombe.", fonti: [varna, chapman]}
+  lungo:
+    - {testo: "Con il bronzo, e poi il ferro, cambiano agricoltura, commerci e guerra.", fonti: [roberts]}
+    - {testo: "Le miniere lasciano terre inquinate e diventano nei secoli luoghi di lavoro forzato.", fonti: [roberts]}
+lettura:
+  testo:
+    - "La fusione è una scoperta straordinaria, fatta da persone di cui non sapremo il nome. Il nome non lo sappiamo neppure dell’uomo di Varna, ma di lui abbiamo il volto, l’oro e la fama."
+    - "Fin dall’inizio il metallo racconta due storie: quella di chi lo sa fare e quella di chi lo porta addosso. Di solito si ricorda la seconda."
+  fonti: [radivojevic, varna, chapman]
+collegati:
+  - {id: fuoco, nota: "La tecnica senza la quale non esisterebbe."}
+  - {id: uruk, nota: "Città che importavano rame da lontano."}
+  - {id: steppe, nota: "Popoli arrivati dopo il declino di queste società balcaniche."}
+fonti:
+  - {id: varna, tipo: primaria, citazione: "Necropoli di Varna, tombe e corredi, scavi di I. Ivanov e M. Lazarov, 1972-1991"}
+  - {id: radivojevic, tipo: secondaria, citazione: "M. Radivojević et al., «On the origins of extractive metallurgy: new evidence from Europe», Journal of Archaeological Science 37, 2010"}
+  - {id: roberts, tipo: secondaria, citazione: "B. W. Roberts, C. P. Thornton, V. C. Pigott, «Development of metallurgy in Eurasia», Antiquity 83, 2009"}
+  - {id: chapman, tipo: secondaria, citazione: "J. Chapman et al., «The social context of the emergence, development and abandonment of the Varna cemetery, Bulgaria», European Journal of Archaeology 9, 2006"}

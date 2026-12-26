@@ -1,0 +1,83 @@
+id: strumenti-pietra
+titolo: I primi strumenti di pietra
+inizio: -3300000
+fine: -2600000
+dataTesto: tra 3,3 e 2,6 milioni di anni fa
+periodoLocale: Pliocene; inizio del Paleolitico inferiore
+luoghi:
+  - {nome: Lomekwi (Kenya), lat: 3.9, lon: 35.8}
+  - {nome: Nyayanga (Kenya), lat: -0.4, lon: 34.4}
+  - {nome: Gona (Etiopia), lat: 11.1, lon: 40.3}
+aree: [africa-subsahariana]
+temi: [scienza]
+inBreve: In Africa orientale qualcuno batte una pietra contro un’altra per ottenere un bordo tagliente. Succede prima che esista la nostra specie, forse prima del genere Homo. Non sappiamo chi fosse, e la domanda ha messo in crisi l’idea che fabbricare strumenti ci renda umani.
+fatti:
+  - {testo: "A Lomekwi sono stati trovati grossi blocchi scheggiati, datati dagli scopritori a 3,3 milioni di anni fa.", fonti: [harmand]}
+  - {testo: "A Nyayanga strumenti più curati, di tipo olduvaiano, hanno tra 3 e 2,6 milioni di anni. Servivano a tagliare, raschiare e pestare carne e piante.", fonti: [plummer]}
+  - {testo: "Accanto c’erano ossa di ippopotamo con tagli e due denti di Paranthropus, un nostro parente estinto.", fonti: [plummer]}
+potere:
+  rapporto: "Piccoli gruppi di ominini, prede oltre che cacciatori. Una scheggia affilata dava accesso a cibo prima irraggiungibile."
+  giustificazione: "Nessuna: non c’è un conflitto noto. La giustificazione riguarda noi, che abbiamo usato gli strumenti per dichiararci unici."
+  riscontro: "Anche scimpanzé e altri primati usano pietre. La differenza è di grado e di continuità, non un confine netto."
+  fonti: [plummer, haslam]
+bilancio:
+  vantaggio: "I gruppi che impararono a scheggiare, con una dieta più ricca."
+  danno: "Nessun popolo identificabile."
+  prevale: "La tecnica, tramandata per oltre due milioni di anni. Le specie che la iniziarono sono estinte."
+  fonti: [harmand, plummer]
+prospettive:
+  - parte: Chi scheggiò le pietre
+    ruolo: protagonista
+    sintesi: Con questo bordo apro ciò che i denti non aprono.
+    racconto: Forse australopiteci, forse Kenyanthropus, forse Paranthropus o i primi Homo. Sceglievano le rocce adatte e a volte le portavano per chilometri.
+    voce: diretta
+    motivi:
+      obiettivi: "Arrivare a carne, midollo e radici dure."
+      timori: "Predatori e fame. È una deduzione dall’ambiente."
+      convinzioni: "Non possiamo conoscerle."
+    fonti: [harmand, plummer]
+  - parte: Scopritori di Lomekwi
+    ruolo: osservatore
+    sintesi: Gli strumenti sono più antichi del genere Homo.
+    racconto: La squadra di Sonia Harmand ha datato i reperti con le ceneri vulcaniche e il magnetismo delle rocce.
+    voce: diretta
+    interessi: "Un primato del genere cambia i manuali e porta fondi. È un motivo per controllare, non per respingere."
+    fonti: [harmand]
+  - parte: Studiosi critici
+    ruolo: osservatore
+    sintesi: Le pietre potrebbero essere scivolate da strati più recenti.
+    racconto: Alcuni contestano la posizione dei reperti di Lomekwi, trovati in parte in superficie. Altri notano che anche le scimmie producono schegge per caso.
+    voce: diretta
+    interessi: "Difendono criteri severi, e a volte anche cronologie su cui hanno lavorato."
+    fonti: [archer, haslam]
+intreccio: "Gli studiosi concordano su molto: strumenti veri ci sono almeno da 2,6 milioni di anni. Il disaccordo riguarda i 700.000 anni precedenti, e dietro c’è una domanda più grande su che cosa ci distingua."
+vociMancanti: Non sappiamo quale specie fosse, e nemmeno se fossero femmine o maschi a scheggiare. Tra le scimmie attuali sono spesso le femmine a usare più strumenti. Legno, fibre e pelli, forse usati prima della pietra, non si sono conservati.
+valutazione:
+  consenso:
+    - {testo: "Strumenti scheggiati di proposito esistono in Africa almeno da 2,6 milioni di anni.", fonti: [plummer, harmand]}
+  contesi:
+    - {testo: "L’età di Lomekwi.", fonti: [harmand, archer]}
+    - {testo: "Chi li fabbricò. I denti di Paranthropus vicino agli strumenti non provano che ne fosse l’autore.", fonti: [plummer]}
+  miti:
+    - {mito: "Solo gli esseri umani usano strumenti.", realta: "Li usano anche scimpanzé, cebi e altri animali.", fonti: [haslam]}
+    - {mito: "Le donne raccoglievano e gli uomini fabbricavano.", realta: "Nessun reperto lo dimostra per quest’epoca.", fonti: [haslam, plummer]}
+certezza: {livello: conteso, motivazione: "Strumenti di 2,6 milioni di anni sono sicuri. L’età di Lomekwi e gli autori restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Carne e midollo di grandi animali diventano accessibili.", fonti: [plummer]}
+  lungo:
+    - {testo: "La tecnica si diffonde in Africa e poi in Asia ed Europa.", fonti: [plummer]}
+    - {testo: "Mani, dieta e cervello cambiano insieme agli strumenti; quale cambiamento venne prima è discusso.", fonti: [harmand]}
+lettura:
+  testo:
+    - "Il primo gesto tecnico conosciuto non fu nostro. Questo toglie alla nostra specie un primato a cui teneva, e aiuta a guardare con meno superbia anche gli altri animali."
+    - "Chi difende la data più antica e chi la contesta hanno entrambi argomenti seri. La risposta corretta, oggi, è un intervallo e non un numero."
+  fonti: [harmand, archer, plummer]
+collegati:
+  - {id: fuoco, nota: "L’altra grande tecnica delle origini."}
+  - {id: homo-sapiens, nota: "La nostra specie arriva milioni di anni dopo."}
+fonti:
+  - {id: harmand, tipo: primaria, citazione: "S. Harmand et al., «3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya», Nature 521, 2015", nota: "Pubblica i reperti. Autori della scoperta."}
+  - {id: plummer, tipo: primaria, citazione: "T. W. Plummer et al., «Expanded geographic distribution and dietary strategies of the earliest Oldowan hominins and Paranthropus», Science 379, 2023", nota: "Pubblica i reperti di Nyayanga. Consultato attraverso riassunti."}
+  - {id: archer, tipo: secondaria, citazione: "W. Archer et al., «What is “in situ”? A reply to Harmand et al. (2015)», Journal of Human Evolution 142, 2020"}
+  - {id: haslam, tipo: secondaria, citazione: "M. Haslam et al., «Primate archaeology», Nature 460, 2009"}

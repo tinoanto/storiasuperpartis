@@ -1,0 +1,110 @@
+id: indo
+titolo: Le città della valle dell’Indo
+inizio: -2600
+fine: -1900
+dataTesto: circa 2600-1900 a.C.
+periodoLocale: civiltà harappana matura
+luoghi:
+  - {nome: Mohenjo-daro (Pakistan), lat: 27.3, lon: 68.1}
+  - {nome: Harappa (Pakistan), lat: 30.6, lon: 72.9}
+  - {nome: Rakhigarhi (India), lat: 29.3, lon: 76.1}
+  - {nome: Dholavira (India), lat: 23.9, lon: 70.2}
+aree: [asia-meridionale]
+temi: [economia, scienza]
+inBreve: Mattoni tutti uguali, pozzi, bagni e fogne coperte in città di decine di migliaia di abitanti. Non si trovano palazzi certi, tombe di re né statue di conquistatori. La loro scrittura non è ancora stata letta. Oggi India e Pakistan, e chi in India fa politica con il passato, se ne contendono l’eredità.
+antefatti:
+  - {quando: "dal 7000 a.C. circa", testo: "A Mehrgarh, nell’attuale Pakistan, si coltiva e si alleva.", fonti: [wright]}
+  - {quando: "3300-2600 a.C.", testo: "Villaggi della pianura condividono sempre più vasi, pesi e simboli.", fonti: [wright, possehl]}
+fatti:
+  - {testo: "Molte case avevano accesso all’acqua e scarichi collegati a canali coperti.", fonti: [sito, wright]}
+  - {testo: "Pesi e mattoni seguivano misure comuni su un territorio vastissimo.", fonti: [sito, possehl]}
+  - {testo: "Sigilli dell’Indo sono stati trovati in Mesopotamia, dove i testi parlano di un Paese chiamato Meluhha.", fonti: [meluhha, possehl]}
+  - {testo: "Circa 4.000 iscrizioni, quasi tutte molto brevi, restano indecifrate.", fonti: [possehl]}
+  - {testo: "L’unico genoma antico di Rakhigarhi pubblicato, di una donna, non mostra antenati delle steppe.", fonti: [shinde]}
+potere:
+  rapporto: "Non si vede un centro che domini con le armi. Qualcuno però doveva coordinare acqua, pesi e scambi: forse consigli, corporazioni o quartieri."
+  giustificazione: "Ignota. La statuetta detta «re-sacerdote» deve il nome a chi la scavò, non a una prova."
+  riscontro: "Le case indicano differenze di ricchezza moderate, in calo nel tempo a Mohenjo-daro. A Harappa alcuni resti mostrano però violenza e malattie concentrate su certi gruppi."
+  fonti: [green, robbins]
+bilancio:
+  vantaggio: "Una parte ampia degli abitanti, con acqua e igiene rare per l’epoca. Mercanti e artigiani."
+  danno: "Persone ai margini, sepolte fuori dai cimiteri comuni nell’ultima fase di Harappa, con più ferite e malattie."
+  prevale: "Nessun vincitore. Le città furono lasciate a poco a poco, la gente si spostò in villaggi verso est e sud."
+  fonti: [green, robbins, petrie]
+prospettive:
+  - parte: Abitanti delle città
+    ruolo: protagonista
+    sintesi: Una misura uguale per tutti, un pozzo per ogni quartiere.
+    racconto: Fabbricavano perline di corniola, tessevano cotone, commerciavano via mare. Nelle immagini ci sono animali, una figura seduta con le corna, donne con acconciature elaborate. Quasi mai guerra.
+    voce: diretta
+    motivi:
+      obiettivi: "Scambi affidabili, acqua pulita, case solide. È dedotto dai resti."
+      timori: "Piene e piogge mancate."
+      convinzioni: "Purezza e acqua sembrano importanti. Il resto è chiuso in una scrittura che non leggiamo."
+    fonti: [sito, wright]
+  - parte: Mercanti e scribi mesopotamici
+    ruolo: osservatore
+    sintesi: Da Meluhha vengono corniola, legno e rame.
+    racconto: Sargon di Akkad si vantava che le navi di Meluhha ormeggiassero nella sua capitale. Un sigillo nomina un interprete della lingua di Meluhha.
+    voce: diretta
+    interessi: "A loro importavano le merci di lusso, non come si vivesse laggiù."
+    fonti: [meluhha]
+  - parte: Archeologi coloniali
+    ruolo: osservatore
+    sintesi: Una grande civiltà, distrutta da invasori ariani.
+    racconto: Nell’Ottocento i costruttori di ferrovie usarono i mattoni di Harappa come pietrisco. Dopo gli scavi degli anni Venti, Mortimer Wheeler lesse alcuni scheletri di Mohenjo-daro come vittime di un’invasione. L’idea è stata poi respinta.
+    voce: diretta
+    interessi: "Un’India fatta di conquiste successive rendeva più normale quella britannica."
+    fonti: [wheeler, possehl]
+  - parte: India e Pakistan di oggi
+    ruolo: terzo
+    sintesi: Questa è la nostra origine.
+    racconto: La spartizione del 1947 divise anche gli scavi e le collezioni. In Pakistan la si collega al territorio dell’Indo. In India una corrente nazionalista la identifica con il mondo dei Veda, e molti storici non sono d’accordo.
+    voce: diretta
+    motivi:
+      obiettivi: "Radici antiche e prestigiose per una nazione giovane."
+      timori: "Che l’origine risulti dell’altro Paese, o di popoli oggi minoritari."
+      convinzioni: "La continuità con il presente si vede in oggetti e gesti quotidiani."
+    lente: "Pubblicazioni e annunci in entrambi i Paesi risentono della politica."
+    fonti: [shinde, thapar]
+intreccio: "Chi visse lì sembra aver evitato di celebrare un capo. Proprio quel silenzio ha lasciato spazio agli altri: ogni epoca vi ha messo il re, l’invasore o l’antenato che le serviva."
+vociMancanti: Finché la scrittura resta muta, non conosciamo un solo nome né una frase. Non sappiamo che lingua parlassero. Dei lavoratori che fecero milioni di mattoni non sappiamo la condizione.
+valutazione:
+  consenso:
+    - {testo: "Fu una civiltà urbana di origine locale, vasta e con scambi lontani.", fonti: [wright, possehl, shinde]}
+    - {testo: "Le città non furono distrutte da un’invasione ariana.", fonti: [possehl, petrie, thapar]}
+  contesi:
+    - {testo: "Se mancasse davvero una classe dirigente o se non la sappiamo riconoscere.", fonti: [green, robbins]}
+    - {testo: "Quanto pesò l’indebolirsi dei monsoni, intorno al 2200 a.C., rispetto ad altre cause.", fonti: [petrie]}
+    - {testo: "Se i segni siano una scrittura completa e di quale lingua.", fonti: [possehl]}
+  miti:
+    - {mito: "Fu una società perfettamente pacifica e uguale.", realta: "Mancano segni di guerre e di re. A Harappa però le ossa mostrano violenze ed esclusione.", fonti: [robbins, green]}
+    - {mito: "Il DNA di Rakhigarhi ha dimostrato che non ci fu nessuna migrazione.", realta: "Riguarda una donna vissuta prima. La componente della steppa arriva in Asia meridionale più tardi.", fonti: [shinde, narasimhan]}
+certezza: {livello: medio, motivazione: "Città, tecniche e scambi sono ben documentati. Governo, lingua e credenze restano sconosciuti."}
+conseguenze:
+  breve:
+    - {testo: "Dopo il 1900 a.C. i centri maggiori si svuotano. Coltivazioni e villaggi continuano altrove.", fonti: [petrie, wright]}
+  lungo:
+    - {testo: "Gli abitanti dell’Indo sono tra gli antenati principali di gran parte delle popolazioni dell’Asia meridionale.", fonti: [shinde, narasimhan]}
+    - {testo: "Il loro passato diventa terreno di scontro politico.", fonti: [thapar]}
+lettura:
+  testo:
+    - "Per chi misura la grandezza con i monumenti ai re, questa civiltà è un enigma. Per chi guarda ai pozzi e alle fogne è una delle più avanzate del mondo antico. Le due cose dicono più dei nostri criteri che di loro."
+    - "Non va però trasformata in un paradiso perduto, né nella bandiera di un solo popolo. Le ossa di Harappa ricordano che anche lì qualcuno stava peggio."
+  fonti: [green, robbins, shinde, thapar]
+collegati:
+  - {id: uruk, nota: "Città vicine nel tempo, con un potere più esibito."}
+  - {id: steppe, nota: "Le genti arrivate dopo la fine di queste città."}
+  - {id: spartizione-india, nota: "Il confine che nel 1947 divise anche questi siti."}
+fonti:
+  - {id: sito, tipo: primaria, citazione: "Mohenjo-daro, Harappa e Dholavira: strutture, pesi, sigilli e iscrizioni"}
+  - {id: meluhha, tipo: primaria, citazione: "Testi mesopotamici su Meluhha, tra cui iscrizioni di Sargon di Akkad, XXIII-XXI secolo a.C.", nota: "Vantano la grandezza dei re. L’identificazione con l’Indo è accolta dalla maggior parte degli studiosi."}
+  - {id: wheeler, tipo: primaria, citazione: "R. E. M. Wheeler, «Harappa 1946», Ancient India 3, 1947", nota: "Citato come documento della tesi dell’invasione, oggi respinta."}
+  - {id: wright, tipo: secondaria, citazione: "R. P. Wright, The Ancient Indus: Urbanism, Economy, and Society, 2010"}
+  - {id: possehl, tipo: secondaria, citazione: "G. L. Possehl, The Indus Civilization: A Contemporary Perspective, 2002"}
+  - {id: green, tipo: secondaria, citazione: "A. S. Green, «Killing the Priest-King: Addressing Egalitarianism in the Indus Civilization», Journal of Archaeological Research 29, 2021"}
+  - {id: robbins, tipo: secondaria, citazione: "G. Robbins Schug et al., «A Peaceful Realm? Trauma and Social Differentiation at Harappa», International Journal of Paleopathology 2, 2012"}
+  - {id: petrie, tipo: secondaria, citazione: "C. A. Petrie et al., «Adaptation to Variable Environments, Resilience to Climate Change», Current Anthropology 58, 2017"}
+  - {id: shinde, tipo: secondaria, citazione: "V. Shinde et al., «An Ancient Harappan Genome Lacks Ancestry from Steppe Pastoralists or Iranian Farmers», Cell 179, 2019", nota: "Un solo individuo. Alcune dichiarazioni pubbliche degli autori andarono oltre ciò che l’articolo dimostra."}
+  - {id: narasimhan, tipo: secondaria, citazione: "V. M. Narasimhan et al., «The formation of human populations in South and Central Asia», Science 365, 2019"}
+  - {id: thapar, tipo: secondaria, citazione: "R. Thapar, Early India: From the Origins to AD 1300, 2002", nota: "Storica indiana critica verso il nazionalismo indù."}

@@ -1,11 +1,11 @@
 /**
  * Scala temporale logaritmica: lo spazio dato a un anno diminuisce con la distanza dal presente.
- * Senza, 65.000 anni di storia schiaccerebbero gli ultimi cinque secoli in pochi pixel.
+ * Senza, tre milioni di anni di storia schiaccerebbero gli ultimi cinque secoli in pochi pixel.
  */
 export interface Intervallo { da: number; a: number }
 
 const RIFERIMENTO = 2052
-export const TUTTO: Intervallo = { da: -70000, a: 2027 }
+export const TUTTO: Intervallo = { da: -3400000, a: 2027 }
 const MINIMO = 0.03
 
 const u = (anno: number) => -Math.log(RIFERIMENTO - anno)
@@ -49,7 +49,7 @@ export function formattaAnno(valore: number): string {
 /** Tacche "tonde" distribuite con una distanza minima in pixel. */
 export function tacche(i: Intervallo, larghezza: number, distanza = 74): number[] {
   const scelte: { y: number; x: number }[] = []
-  for (const passo of [10000, 5000, 1000, 500, 100, 50, 10, 5, 1]) {
+  for (const passo of [1000000, 500000, 100000, 50000, 10000, 5000, 1000, 500, 100, 50, 10, 5, 1]) {
     // Oltre un certo numero di candidati il passo è troppo fitto per l'intervallo antico: si parte da più tardi.
     const primo = Math.max(Math.ceil(i.da / passo), Math.floor(i.a / passo) - 300)
     for (let k = primo; k * passo <= i.a; k++) {

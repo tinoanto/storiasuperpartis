@@ -86,6 +86,8 @@ collegati:
   - {id: caral, nota: "Una società complessa nata sulla costa delle Ande."}
   - {id: bantu, nota: "Coltivatori che si espandono tra popoli della foresta."}
   - {id: austronesiani, nota: "Agricoltori e navigatori nel Pacifico."}
+  - {id: gobekli-tepe, nota: "Monumenti di chi ancora non coltivava, nella stessa regione."}
+  - {id: uruk, nota: "Dove portarono, millenni dopo, scorte e villaggi."}
 fonti:
   - {id: genesi, tipo: primaria, citazione: "Genesi 3-4", nota: "Testo religioso del I millennio a.C., usato per l’idea di agricoltura e non come cronaca."}
   - {id: popolvuh, tipo: primaria, citazione: "Popol Vuh, testo maya k’iche’, copia del Settecento da un originale del Cinquecento", nota: "Racconto sacro, usato per l’idea di agricoltura."}

@@ -1,0 +1,96 @@
+id: gobekli-tepe
+titolo: I monumenti di Göbekli Tepe
+inizio: -9500
+fine: -8000
+dataTesto: tra circa 9500 e 8000 a.C.
+periodoLocale: Neolitico preceramico
+luoghi:
+  - {nome: Göbekli Tepe (Turchia), lat: 37.2, lon: 38.9}
+  - {nome: Karahantepe (Turchia), lat: 37.1, lon: 39.3}
+aree: [vicino-oriente-nord-africa]
+temi: [religioni, scienza]
+inBreve: Cacciatori-raccoglitori alzano pilastri scolpiti alti fino a cinque metri, millenni prima delle piramidi. Per anni si è parlato del primo tempio del mondo. Gli scavi recenti hanno trovato anche case e cisterne, e quella definizione oggi vacilla.
+fatti:
+  - {testo: "Grandi recinti con pilastri a T scolpiti con volpi, serpenti e avvoltoi risalgono a oltre 11.000 anni fa.", fonti: [schmidt, sito]}
+  - {testo: "Chi li costruì viveva di caccia, soprattutto gazzelle, e di cereali selvatici. Non aveva ancora piante e animali domestici.", fonti: [dietrich]}
+  - {testo: "Scavi più recenti indicano edifici d’abitazione e raccolta dell’acqua piovana.", fonti: [clare]}
+  - {testo: "Non è un caso isolato: nella regione ci sono altri siti con pilastri simili, come Karahantepe.", fonti: [karul]}
+potere:
+  rapporto: "Un’opera che richiedeva molte braccia. Se fosse guidata da capi, da anziani o dalla comunità non è noto."
+  giustificazione: "Probabilmente rituale. I pilastri con braccia e mani sembrano figure umane o antenati."
+  riscontro: "Non ci sono prove di schiavi o di re. Ossa in quantità fanno pensare a feste in cui il lavoro si scambiava con cibo e compagnia."
+  fonti: [dietrich, clare]
+bilancio:
+  vantaggio: "Chi partecipava alle riunioni, e forse chi le organizzava, in prestigio."
+  danno: "Nessun gruppo riconoscibile."
+  prevale: "Nessuno. Il sito fu lasciato quando la vita agricola si affermò nella regione."
+  fonti: [clare, dietrich]
+prospettive:
+  - parte: Costruttori
+    ruolo: protagonista
+    sintesi: Veniamo da molti luoghi, e qui siamo una cosa sola.
+    racconto: Tagliarono i pilastri nella cava accanto e li scolpirono con strumenti di selce. Grandi vasche di pietra servirono forse a preparare zuppe o birra.
+    voce: diretta
+    motivi:
+      obiettivi: "Incontrarsi, scambiare, celebrare. È dedotto dai resti."
+      timori: "Animali pericolosi e morte sono molto presenti nelle immagini."
+      convinzioni: "Un mondo popolato di animali potenti e forse di antenati di pietra."
+    fonti: [sito, dietrich]
+  - parte: Klaus Schmidt e la tesi del tempio
+    ruolo: osservatore
+    sintesi: Prima venne il tempio, poi la città.
+    racconto: L’archeologo tedesco scavò dal 1995 al 2014. Pensava che la religione avesse spinto le persone a riunirsi, e che per sfamarle fosse nata l’agricoltura.
+    voce: diretta
+    interessi: "Una tesi forte rese famoso il sito e attirò sostegno."
+    fonti: [schmidt]
+  - parte: Archeologi dopo di lui
+    ruolo: osservatore
+    sintesi: C’erano anche case. Sacro e quotidiano stavano insieme.
+    racconto: La nuova direzione ha trovato tracce di vita stabile. Già nel 2011 altri avevano proposto che gli edifici fossero abitazioni ricche di simboli.
+    voce: diretta
+    interessi: "Correggono un predecessore celebre, sotto la pressione di un sito ormai simbolo nazionale."
+    fonti: [clare, banning]
+  - parte: Turchia e abitanti della zona
+    ruolo: terzo
+    sintesi: È la nostra collina, e ora la visita il mondo.
+    racconto: Per i contadini, molti dei quali curdi, era un luogo di preghiera con un albero dei desideri. Nel 2018 il sito è diventato patrimonio dell’UNESCO e il turismo è cresciuto.
+    voce: altrui
+    motivi:
+      obiettivi: "Lo Stato cerca prestigio e turismo, gli abitanti lavoro e accesso al luogo."
+      timori: "Perdere campi e tradizioni, o vedere il sito rovinato dai visitatori."
+      convinzioni: "Il passato di quella terra appartiene anche a chi ci vive."
+    lente: "Le voci degli abitanti compaiono poco negli studi."
+    fonti: [unesco, schmidt]
+intreccio: "Chi costruì cercava probabilmente un motivo per stare insieme. Chi studia cerca l’origine della religione, chi governa un simbolo. Il nome «primo tempio» accontentava tutti, tranne i dati nuovi."
+vociMancanti: Non sappiamo che lingua parlassero, che nome dessero al luogo, né che ruolo avessero le donne, quasi assenti dalle immagini. Solo una parte del sito è stata scavata.
+valutazione:
+  consenso:
+    - {testo: "Cacciatori-raccoglitori furono capaci di opere monumentali prima dell’agricoltura.", fonti: [schmidt, clare, dietrich]}
+  contesi:
+    - {testo: "Se si tratti di templi, case speciali o entrambi.", fonti: [schmidt, banning, clare]}
+    - {testo: "Se i recinti furono sepolti di proposito, come pensava Schmidt, o riempiti da frane e tempo.", fonti: [schmidt, clare]}
+    - {testo: "Se si produceva birra: i residui sono indizi, non prove certe.", fonti: [dietrich]}
+  miti:
+    - {mito: "Lo costruì una civiltà perduta o venuta da lontano.", realta: "Strumenti, cave e resti di cibo mostrano comunità locali di cacciatori-raccoglitori.", fonti: [sito, clare]}
+certezza: {livello: medio, motivazione: "Date e costruttori sono ben stabiliti. La funzione è in revisione."}
+conseguenze:
+  breve:
+    - {testo: "Nella stessa regione, negli stessi secoli, si comincia a coltivare il grano.", fonti: [dietrich, schmidt]}
+  lungo:
+    - {testo: "Si abbandona l’idea che monumenti e grandi riunioni richiedano per forza agricoltura, Stati o re.", fonti: [clare, banning]}
+lettura:
+  testo:
+    - "Si credeva che prima servissero i campi, poi i villaggi, poi i monumenti. Qui l’ordine non torna. Schmidt lo capì, anche se forse vide un tempio dove c’era un modo di vivere in cui rito e casa non erano separati."
+    - "I costruttori non sono i nostri antenati in attesa della civiltà. Ne avevano una propria, che non conosciamo ancora abbastanza."
+  fonti: [schmidt, clare, banning, dietrich]
+collegati:
+  - {id: agricoltura, nota: "La trasformazione che comincia nella stessa regione."}
+  - {id: caral, nota: "Altre opere comuni senza segni di guerra."}
+fonti:
+  - {id: sito, tipo: primaria, citazione: "Göbekli Tepe: pilastri, vasche, strumenti e resti animali, scavi dal 1995"}
+  - {id: unesco, tipo: primaria, citazione: "UNESCO, iscrizione di Göbekli Tepe nella lista del patrimonio mondiale, 2018", nota: "Dossier presentato dalla Turchia."}
+  - {id: schmidt, tipo: secondaria, citazione: "K. Schmidt, Sie bauten die ersten Tempel, 2006", nota: "Libro dello scopritore, che difende la propria tesi."}
+  - {id: banning, tipo: secondaria, citazione: "E. B. Banning, «So Fair a House: Göbekli Tepe and the Identification of Temples in the Pre-Pottery Neolithic of the Near East», Current Anthropology 52, 2011"}
+  - {id: clare, tipo: secondaria, citazione: "L. Clare, «Göbekli Tepe, Turkey. A brief summary of research at a new World Heritage Site (2015–2019)», e-Forschungsberichte des DAI, 2020"}
+  - {id: dietrich, tipo: secondaria, citazione: "O. Dietrich et al., «The role of cult and feasting in the emergence of Neolithic communities», Antiquity 86, 2012"}
+  - {id: karul, tipo: secondaria, citazione: "N. Karul, «Buried Buildings at Pre-Pottery Neolithic Karahantepe», Türk Arkeoloji ve Etnografya Dergisi 82, 2021"}

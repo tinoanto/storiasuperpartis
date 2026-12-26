@@ -1,0 +1,108 @@
+id: scrittura
+titolo: L’invenzione della scrittura
+inizio: -3300
+fine: -3000
+dataTesto: circa 3300-3000 a.C. in Mesopotamia ed Egitto; più tardi e in modo indipendente in Cina e Mesoamerica
+periodoLocale: tardo periodo di Uruk; Egitto predinastico
+luoghi:
+  - {nome: Uruk (Iraq), lat: 31.3, lon: 45.6}
+  - {nome: Abido (Egitto), lat: 26.2, lon: 31.9}
+  - {nome: Anyang (Cina), lat: 36.1, lon: 114.3}
+  - {nome: Oaxaca e Veracruz (Messico), lat: 17.5, lon: -95.5}
+aree: [vicino-oriente-nord-africa, asia-orientale, mesoamerica-caraibi]
+temi: [scienza, economia, diritti]
+inBreve: Le prime parole scritte non sono poesie ma orzo, birra, pecore e persone. In più luoghi, senza copiarsi, alcuni imparano a fissare la lingua in segni. È una memoria che dura, ma per millenni la controllano in pochissimi. Da qui comincia anche lo squilibrio tra chi lascia documenti e chi no.
+antefatti:
+  - {quando: "dal 7500 a.C. circa", testo: "Piccoli gettoni d’argilla servono forse a contare beni nel Vicino Oriente.", fonti: [schmandt]}
+  - {quando: "dal 4400 a.C. circa", testo: "Sigilli con immagini di vasi e tessuti chiudono merci e porte. Alcuni di quei disegni tornano nei primi segni scritti.", fonti: [kelley]}
+fatti:
+  - {testo: "A Uruk circa 5.000-6.000 tavolette protocuneiformi registrano merci, terre e lavoro. Una piccola parte sono liste di parole per imparare.", fonti: [tavolette, woods]}
+  - {testo: "Nella tomba U-j di Abido etichette d’osso e avorio con segni risalgono a circa 3300-3200 a.C.", fonti: [abido, woods]}
+  - {testo: "In Cina i testi più antichi sicuri sono ossa oracolari del 1250 a.C. circa. In Mesoamerica la scrittura nasce nel I millennio a.C.", fonti: [woods, houston]}
+potere:
+  rapporto: "Pochi scribi, legati a templi e palazzi, davanti a una popolazione che non sapeva leggere ciò che la riguardava."
+  giustificazione: "Fu presentata come dono di un dio, Nabu o Thot, e quindi sapere riservato."
+  riscontro: "Serviva a contare tasse, razioni e persone. Col tempo però fissò anche leggi, lettere e proteste che i potenti non poterono più negare."
+  fonti: [tavolette, woods, scott]
+bilancio:
+  vantaggio: "Amministratori, re e sacerdoti; poi chiunque potesse imparare."
+  danno: "Chi veniva registrato senza poter controllare il registro. A lungo andare anche i popoli senza scrittura, giudicati senza storia."
+  prevale: "La scrittura, oggi usata quasi ovunque. I segni antichi furono dimenticati e decifrati solo nell’Ottocento."
+  fonti: [scott, woods]
+prospettive:
+  - parte: Scribi e amministratori
+    ruolo: protagonista
+    sintesi: Ciò che è scritto non si discute.
+    racconto: Un segno che forse si legge Kushim compare su tavolette che contano orzo per la birra. Potrebbe essere il più antico nome di persona conosciuto, o il titolo di un ufficio.
+    voce: diretta
+    motivi:
+      obiettivi: "Ricordare quantità troppo grandi per la memoria, e rispondere ai superiori."
+      timori: "Errori, furti, ammanchi."
+      convinzioni: "L’ordine dei conti rispecchia l’ordine voluto dagli dèi."
+    fonti: [tavolette, woods]
+  - parte: Chi veniva scritto
+    ruolo: terzo
+    sintesi: Sanno quanto devo, ma io non so che cosa hanno scritto.
+    racconto: Contadini, pastori e persone non libere entrano nei documenti come debiti e presenze. Nella storia ci furono rivolte che bruciarono per prima cosa gli archivi.
+    voce: altrui
+    motivi:
+      obiettivi: "Non farsi contare più del dovuto."
+      timori: "Tasse, lavoro obbligato, debiti ereditati dai figli."
+      convinzioni: "La parola data davanti a testimoni vale quanto un segno. È un’ipotesi basata su società successive."
+    lente: "Per definizione non hanno lasciato testi."
+    fonti: [scott, tavolette]
+  - parte: Popoli di tradizione orale
+    ruolo: terzo
+    sintesi: La nostra biblioteca sono gli anziani.
+    racconto: Griot dell’Africa occidentale, cantori aborigeni e polinesiani hanno tramandato genealogie, leggi e rotte. Lo studioso maliano Amadou Hampâté Bâ disse all’UNESCO che in Africa, quando muore un anziano, brucia una biblioteca.
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare la memoria con voce, corpo e luoghi."
+      timori: "Essere dichiarati popoli senza storia."
+      convinzioni: "Il sapere passa tra persone che si riconoscono, non a chiunque trovi un testo."
+    fonti: [hampate]
+  - parte: Studiosi
+    ruolo: osservatore
+    sintesi: Dai gettoni, dai sigilli o da un’idea improvvisa?
+    racconto: Per Schmandt-Besserat la scrittura nacque dai gettoni per contare. Uno studio del 2024 dell’Università di Bologna dà più peso ai sigilli.
+    voce: diretta
+    interessi: "Chi vive di testi tende a far cominciare la storia dalla scrittura."
+    fonti: [schmandt, kelley]
+intreccio: "Chi amministrava aveva bisogno di memoria, chi era amministrato di non essere ingannato. La stessa tavoletta poteva servire a entrambi, ma solo uno sapeva leggerla."
+vociMancanti: Papiro, bambù e foglie antichissimi sono quasi tutti perduti, e questo premia chi scriveva sull’argilla. Non leggiamo ancora la scrittura della valle dell’Indo né quella protoelamica.
+valutazione:
+  consenso:
+    - {testo: "La scrittura fu inventata in modo indipendente almeno in Mesopotamia, Cina e Mesoamerica.", fonti: [woods, houston]}
+    - {testo: "In Mesopotamia nacque per l’amministrazione.", fonti: [tavolette, woods, kelley]}
+  contesi:
+    - {testo: "Se quella egizia sia nata da sola o dopo contatti con la Mesopotamia, e quale sia la più antica.", fonti: [woods, abido]}
+    - {testo: "Se i segni della tomba U-j siano già scrittura piena.", fonti: [woods]}
+    - {testo: "Il ruolo dei gettoni.", fonti: [schmandt, kelley]}
+  miti:
+    - {mito: "La storia comincia con la scrittura.", realta: "Con la scrittura cominciano i documenti. Oggetti, geni, lingue e racconti orali parlano anche di chi non scriveva.", fonti: [hampate, scott]}
+certezza: {livello: alto, motivazione: "Luoghi, epoca e uso amministrativo sono ben documentati. Origine dei segni e primato restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Templi e Stati possono governare più persone e più lontano.", fonti: [woods, scott]}
+  lungo:
+    - {testo: "Leggi, scienze, religioni e letterature si conservano oltre la vita di chi le crea.", fonti: [woods]}
+    - {testo: "I conquistatori usano la mancanza di scritti per negare storia e diritti ad altri popoli.", fonti: [hampate, scott]}
+lettura:
+  testo:
+    - "Questa app nasce dalla scrittura e ne porta il difetto: sente meglio chi ha lasciato testi. Per questo ogni scheda segnala le voci mancanti."
+    - "La scrittura fu insieme memoria e controllo. Ha permesso di contare gli schiavi, e più tardi di scriverne la liberazione. Non è colpa dei segni: dipende da chi può usarli."
+  fonti: [tavolette, scott, hampate, woods]
+collegati:
+  - {id: uruk, nota: "La città dei primi registri."}
+  - {id: egitto-unificazione, nota: "Il regno che usò presto segni e immagini per celebrarsi."}
+  - {id: stampa, nota: "Quando i testi poterono moltiplicarsi."}
+  - {id: mansa-musa, nota: "Una storia africana tramandata anche a voce."}
+fonti:
+  - {id: tavolette, tipo: primaria, citazione: "Tavolette protocuneiformi di Uruk, circa 3300-3000 a.C.", nota: "Documenti dell’amministrazione."}
+  - {id: abido, tipo: primaria, citazione: "Etichette della tomba U-j di Abido, scavi di G. Dreyer, 1988-1998"}
+  - {id: hampate, tipo: primaria, citazione: "A. Hampâté Bâ, intervento all’UNESCO, 1960", nota: "Voce diretta di uno studioso della tradizione orale. La frase circola in forme leggermente diverse."}
+  - {id: schmandt, tipo: secondaria, citazione: "D. Schmandt-Besserat, Before Writing, 1992", nota: "Principale sostenitrice della tesi dei gettoni."}
+  - {id: kelley, tipo: secondaria, citazione: "K. Kelley, M. Cartolano, S. Ferrara, «Seals and signs: tracing the origins of writing in ancient South-west Asia», Antiquity, 2024 (online)"}
+  - {id: woods, tipo: secondaria, citazione: "C. Woods (a cura di), Visible Language: Inventions of Writing in the Ancient Middle East and Beyond, 2010"}
+  - {id: houston, tipo: secondaria, citazione: "S. D. Houston (a cura di), The First Writing: Script Invention as History and Process, 2004"}
+  - {id: scott, tipo: secondaria, citazione: "J. C. Scott, Against the Grain: A Deep History of the Earliest States, 2017", nota: "Tesi critica verso gli Stati antichi."}

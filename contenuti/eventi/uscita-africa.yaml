@@ -11,7 +11,7 @@ aree: [africa-subsahariana, vicino-oriente-nord-africa, europa]
 temi: [migrazioni]
 inBreve: La nostra specie nasce in Africa. Un gruppo ne esce e da lì discende gran parte degli esseri umani che vivono altrove. Lungo la strada incontra i Neanderthal e ha figli con loro. Pochi millenni dopo i Neanderthal scompaiono, e non sappiamo bene perché.
 antefatti:
-  - {quando: "circa 300.000 anni fa", testo: "Resti attribuiti ai primi Homo sapiens a Jebel Irhoud, in Marocco. La specie si forma in più zone dell’Africa, non in un solo luogo.", fonti: [hublin]}
+  - {quando: "circa 300.000 anni fa", testo: "Resti attribuiti ai primi Homo sapiens a Jebel Irhoud, in Marocco. La specie si forma in più zone dell’Africa, non in un solo luogo.", fonti: [hublin], evento: homo-sapiens}
   - {quando: "oltre 100.000 anni fa", testo: "Alcuni gruppi escono dall’Africa verso il Vicino Oriente. Sembrano aver lasciato poca o nessuna discendenza.", fonti: [stringer]}
 fatti:
   - {testo: "Tutti i genomi antichi e moderni studiati fuori dall’Africa portano tracce di una stessa mescolanza con i Neanderthal.", fonti: [iasi, sumer]}
@@ -83,6 +83,8 @@ lettura:
 collegati:
   - {id: sahul, nota: "Una delle mete più lontane della stessa dispersione."}
   - {id: popolamento-americhe, nota: "L’ultimo grande continente raggiunto."}
+  - {id: homo-sapiens, nota: "Come si formò la specie che partì."}
+  - {id: prime-immagini, nota: "Segni e pitture lasciati lungo il viaggio."}
 fonti:
   - {id: sumer, tipo: primaria, citazione: "A. P. Sümer et al., «Earliest modern human genomes constrain timing of Neanderthal admixture», Nature 638, 2025 (online dal 2024)", nota: "Pubblica i dati genetici dei resti di Ranis e Zlatý kůň. Consultato attraverso il riassunto."}
   - {id: iasi, tipo: secondaria, citazione: "L. N. M. Iasi et al., «Neanderthal ancestry through time», Science 386, 2024", nota: "Consultato attraverso comunicati e sintesi."}

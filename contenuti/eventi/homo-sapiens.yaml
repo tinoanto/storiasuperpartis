@@ -1,0 +1,86 @@
+id: homo-sapiens
+titolo: La nascita di Homo sapiens in Africa
+inizio: -300000
+fine: -135000
+dataTesto: tra circa 300.000 e 135.000 anni fa
+periodoLocale: Pleistocene medio; Middle Stone Age africana
+luoghi:
+  - {nome: Jebel Irhoud (Marocco), lat: 31.9, lon: -8.9}
+  - {nome: Omo Kibish (Etiopia), lat: 4.8, lon: 36}
+  - {nome: Florisbad (Sudafrica), lat: -28.8, lon: 26.1}
+aree: [africa-subsahariana, vicino-oriente-nord-africa]
+temi: [scienza]
+inBreve: La nostra specie si forma in Africa, ma non in un giardino solo. Gruppi sparsi dal Marocco al Sudafrica si separano e si ritrovano per centinaia di migliaia di anni. Per molto tempo la scienza europea preferì cercare altrove le proprie origini.
+fatti:
+  - {testo: "A Jebel Irhoud un volto simile al nostro si unisce a un cranio ancora allungato. Ha circa 300.000 anni.", fonti: [hublin]}
+  - {testo: "I resti di Omo I, in Etiopia, hanno almeno 233.000 anni, con un margine di 22.000.", fonti: [vidal]}
+  - {testo: "Lo studio di genomi africani di oggi indica più popolazioni antiche, poco diverse e in contatto tra loro. Le separazioni più antiche ancora riconoscibili risalgono a 135.000-120.000 anni fa.", fonti: [ragsdale]}
+potere:
+  rapporto: "Tra i gruppi antichi non conosciamo dominio o conquista. Lo squilibrio è moderno: chi scava e pubblica, e a chi appartengono i resti."
+  giustificazione: "Scienziati europei dell’Ottocento e del Novecento classificarono gli africani come più primitivi, per legittimare colonie e schiavitù."
+  riscontro: "Tutte le persone viventi discendono da antenati africani recenti. La maggiore varietà genetica umana è in Africa."
+  fonti: [scerri, ragsdale, dart]
+bilancio:
+  vantaggio: "L’intera umanità, che ha qui la sua origine."
+  danno: "Nell’evento nessuno. Le persone khoisan e altri africani patirono invece le teorie razziali che ne nacquero, fino all’esposizione dei loro corpi nei musei."
+  prevale: "Una sola specie, tra le diverse umane che allora popolavano la Terra."
+  fonti: [scerri, dart]
+prospettive:
+  - parte: Popolazioni africane antiche
+    ruolo: protagonista
+    sintesi: Molti gruppi, molti luoghi, una parentela che si allarga.
+    racconto: Deserti e foreste li separavano, stagioni più umide li riunivano. Lasciarono strumenti simili in zone lontanissime, poi anche ocra e conchiglie forate.
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere e restare in contatto con altri gruppi. È una deduzione."
+      timori: "Siccità e isolamento."
+      convinzioni: "Ignote. L’uso dell’ocra fa pensare a gesti con un significato."
+    fonti: [hublin, vidal, scerri]
+  - parte: Studiosi delle origini multiple in Africa
+    ruolo: osservatore
+    sintesi: Non un albero con un tronco, ma un fiume con molti rami.
+    racconto: Fossili, strumenti e geni non indicano un unico luogo di nascita. Nel 2018 un gruppo internazionale propose di pensare a popolazioni collegate in tutto il continente.
+    voce: diretta
+    interessi: "Correggono un racconto troppo semplice. Dipendono però da pochi fossili, quasi tutti da poche regioni."
+    fonti: [scerri, ragsdale]
+  - parte: Scienza coloniale
+    ruolo: osservatore
+    sintesi: La culla dell’umanità non può essere in Africa.
+    racconto: Nel 1912 molti accolsero il falso di Piltdown, un uomo antico inglese costruito a tavolino. Nel 1925 il cranio africano di Taung fu respinto da gran parte degli esperti. Piltdown fu smascherato solo nel 1953.
+    voce: diretta
+    interessi: "Cercavano un’origine europea e una gerarchia tra popoli, utile agli imperi."
+    fonti: [dart, piltdown]
+intreccio: "Gli stessi fossili dicono cose diverse a seconda di che cosa si vuole trovare. L’ipotesi africana, già di Darwin, prevalse quando le prove diventarono troppe per essere ignorate."
+vociMancanti: Nell’Africa occidentale e centrale i fossili di quell’epoca sono pochissimi, per clima e per mancanza di scavi. Molti resti sono finiti in musei lontani, e i ricercatori africani hanno avuto a lungo poco spazio.
+valutazione:
+  consenso:
+    - {testo: "Homo sapiens ha origine in Africa.", fonti: [hublin, scerri, ragsdale]}
+  contesi:
+    - {testo: "Se i resti di Jebel Irhoud siano già della nostra specie o di un ramo vicino.", fonti: [hublin, scerri]}
+    - {testo: "Quante fossero le popolazioni ancestrali e quanto si mescolassero.", fonti: [ragsdale, scerri]}
+  miti:
+    - {mito: "Esistono razze umane con origini separate.", realta: "Le differenze tra gruppi sono piccole e recenti, e la varietà maggiore è dentro l’Africa.", fonti: [ragsdale, scerri]}
+    - {mito: "Discendiamo da una sola donna, Eva mitocondriale.", realta: "Fu una delle molte donne del suo tempo. Solo una parte del nostro DNA risale a lei.", fonti: [ragsdale]}
+certezza: {livello: medio, motivazione: "L’origine africana è solida. Tempi e modi sono in revisione, con pochi fossili disponibili."}
+conseguenze:
+  breve:
+    - {testo: "Gruppi di sapiens vivono in ambienti diversi di tutta l’Africa.", fonti: [scerri]}
+  lungo:
+    - {testo: "Da alcuni di questi gruppi discende chi più tardi uscirà dal continente.", fonti: [ragsdale]}
+    - {testo: "La genetica toglie basi scientifiche al razzismo, che però non dipendeva dalla scienza e non è scomparso.", fonti: [scerri]}
+lettura:
+  testo:
+    - "La storia di una specie nata da molti gruppi in contatto è meno comoda di quella di un solo antenato. È anche più vera, per quanto oggi si può sapere."
+    - "Il rifiuto dell’origine africana non fu un semplice errore: serviva a chi dominava l’Africa. Ricordarlo aiuta a chiedersi quali interessi guidino le domande di oggi."
+  fonti: [scerri, ragsdale, piltdown, dart]
+collegati:
+  - {id: uscita-africa, nota: "Il viaggio di una parte dei discendenti."}
+  - {id: strumenti-pietra, nota: "Le tecniche ereditate da specie precedenti."}
+  - {id: apartheid, nota: "Un regime che divise le persone in razze."}
+fonti:
+  - {id: hublin, tipo: primaria, citazione: "J.-J. Hublin et al., «New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens», Nature 546, 2017", nota: "Pubblica i fossili."}
+  - {id: vidal, tipo: primaria, citazione: "C. M. Vidal et al., «Age of the oldest known Homo sapiens from eastern Africa», Nature 601, 2022", nota: "Pubblica la nuova datazione."}
+  - {id: dart, tipo: primaria, citazione: "R. Dart, «Australopithecus africanus: The Man-Ape of South Africa», Nature 115, 1925, e le repliche nello stesso anno", nota: "Dart ebbe ragione sul fossile, ma usava anche lui categorie razziali."}
+  - {id: scerri, tipo: secondaria, citazione: "E. M. L. Scerri et al., «Did Our Species Evolve in Subdivided Populations across Africa, and Why Does It Matter?», Trends in Ecology & Evolution 33, 2018"}
+  - {id: ragsdale, tipo: secondaria, citazione: "A. P. Ragsdale et al., «A weakly structured stem for human origins in Africa», Nature 617, 2023"}
+  - {id: piltdown, tipo: secondaria, citazione: "F. Spencer, Piltdown: A Scientific Forgery, 1990"}

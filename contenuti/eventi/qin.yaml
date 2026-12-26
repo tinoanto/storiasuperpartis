@@ -96,6 +96,7 @@ collegati:
   - {id: kalinga, nota: "Un altro sovrano conquistatore dello stesso secolo, che però si disse pentito."}
   - {id: via-seta, nota: "Gli eredi Han guardano a occidente."}
   - {id: zungari, nota: "Un altro impero cinese, molto dopo, e un’altra conquista in nome della pace."}
+  - {id: piramidi, nota: "Altre migliaia di lavoratori per la tomba di un re."}
 fonti:
   - {id: shiji, tipo: primaria, citazione: "Sima Qian, Memorie di uno storico (Shiji), circa 100 a.C., capp. 6, 48, 87", nota: "Scritto a corte sotto gli Han, che avevano preso il posto dei Qin."}
   - {id: shuihudi, tipo: primaria, citazione: "Testi giuridici su bambù della tomba 11 di Shuihudi, circa 217 a.C.", nota: "Documenti del tempo, non passati attraverso gli storici Han."}

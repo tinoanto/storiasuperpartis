@@ -1,0 +1,95 @@
+id: prime-immagini
+titolo: Le prime immagini
+inizio: -73000
+fine: -30000
+dataTesto: tra circa 73.000 e 30.000 anni fa
+periodoLocale: Middle Stone Age africana; Paleolitico superiore
+luoghi:
+  - {nome: Blombos (Sudafrica), lat: -34.4, lon: 21.2}
+  - {nome: Isola di Muna e Sulawesi (Indonesia), lat: -4.9, lon: 122.6}
+  - {nome: Grotta Chauvet (Francia), lat: 44.4, lon: 4.4}
+aree: [africa-subsahariana, asia-sudorientale, europa]
+temi: [religioni, scienza]
+inBreve: Segni incrociati su una pietra, mani in negativo, animali che sembrano correre. Per un secolo si è insegnato che l’arte nacque in Europa. Le date più antiche vengono invece dall’Africa e dall’Indonesia, e forse anche i Neanderthal dipinsero.
+fatti:
+  - {testo: "A Blombos un frammento di roccia porta linee incrociate tracciate con ocra circa 73.000 anni fa.", fonti: [henshilwood]}
+  - {testo: "Nel 2026 una mano in negativo sull’isola di Muna, vicino a Sulawesi, è stata datata ad almeno 67.800 anni.", fonti: [muna]}
+  - {testo: "A Sulawesi una scena con figure e un cinghiale ha almeno circa 51.000 anni.", fonti: [oktaviana]}
+  - {testo: "I leoni e i rinoceronti della grotta Chauvet hanno circa 36.000 anni.", fonti: [chauvet]}
+potere:
+  rapporto: "Nessun dominio noto tra chi dipingeva. In età moderna invece pochi Paesi ricchi decisero che cosa fosse arte e dove cercarla."
+  giustificazione: "L’Europa si presentò come il luogo in cui l’umanità si era svegliata."
+  riscontro: "Era il luogo dove si era scavato di più. Appena si sono datate altre regioni, il primato è caduto."
+  fonti: [oktaviana, muna, conkey]
+bilancio:
+  vantaggio: "Chi oggi può riconoscere ovunque la stessa capacità di immaginare."
+  danno: "Nell’evento nessuno. In seguito molte pitture dei popoli san e aborigeni furono staccate, vendute o distrutte."
+  prevale: "Nessuna tradizione unica: le immagini nacquero in più luoghi."
+  fonti: [conkey, lewiswilliams]
+prospettive:
+  - parte: Chi dipinse
+    ruolo: protagonista
+    sintesi: Questa è la mia mano.
+    racconto: Soffiavano pigmento intorno alle dita, usavano la forma della roccia, entravano in cunicoli bui. In alcune grotte europee molte mani sembrano di donne e adolescenti, ma il metodo per stabilirlo è discusso.
+    voce: diretta
+    motivi:
+      obiettivi: "Non li conosciamo. Racconto, rito, apprendimento o piacere sono ipotesi."
+      timori: "Non li conosciamo."
+      convinzioni: "Figure metà umane e metà animali fanno pensare a un mondo abitato da più esseri."
+    fonti: [henshilwood, muna, oktaviana, chauvet]
+  - parte: Popoli san e altri eredi di tradizioni pittoriche
+    ruolo: terzo
+    sintesi: Le immagini non sono decorazioni. Hanno forza.
+    racconto: Racconti /xam raccolti nell’Ottocento e testimonianze san legano molte pitture a danze di guarigione e viaggi degli sciamani. Hanno insegnato agli studiosi a non guardare solo la bellezza.
+    voce: diretta
+    motivi:
+      obiettivi: "Curare, chiamare la pioggia, restare legati agli antenati."
+      timori: "Che luoghi vivi diventino cartoline."
+      convinzioni: "La roccia è un confine tra due mondi."
+    lente: "Non si può applicare a ogni pittura antica ciò che vale per i san. Il rischio è di fare di popoli attuali dei fossili."
+    fonti: [bleek, lewiswilliams]
+  - parte: Archeologi
+    ruolo: osservatore
+    sintesi: Chi arriva primo, e chi conta come artista?
+    racconto: In Spagna alcune pitture sono state datate a oltre 64.000 anni e attribuite ai Neanderthal. Altri specialisti contestano il metodo.
+    voce: diretta
+    interessi: "Ogni nuovo record porta titoli e turismo. La scuola europea ha anche dovuto rinunciare a un primato."
+    fonti: [hoffmann, white, conkey]
+intreccio: "Le immagini erano fatte per qualcuno che sapeva leggerle. Quella chiave è perduta, e ogni epoca vi ha messo la propria: magia della caccia, genio europeo, sciamani, arte per l’arte."
+vociMancanti: Mancano quasi del tutto legno, pelle, corpo dipinto e sabbia, dove forse si disegnò di più. Mancano anche i nomi di molti scopritori locali, ricordati solo come guide.
+valutazione:
+  consenso:
+    - {testo: "Segni e immagini compaiono in Africa e in Asia almeno quanto in Europa, e prima delle grandi grotte francesi.", fonti: [henshilwood, muna, oktaviana]}
+  contesi:
+    - {testo: "Se i Neanderthal abbiano dipinto.", fonti: [hoffmann, white]}
+    - {testo: "Se le linee di Blombos siano simboli o tentativi senza significato.", fonti: [henshilwood]}
+    - {testo: "Che cosa significassero le scene.", fonti: [lewiswilliams, conkey]}
+  miti:
+    - {mito: "L’arte nacque in Europa 40.000 anni fa.", realta: "Le date più antiche conosciute sono oggi africane e indonesiane.", fonti: [henshilwood, muna]}
+    - {mito: "Dipingevano solo uomini cacciatori.", realta: "Nessuna prova lo mostra. Almeno alcune mani sono di bambini.", fonti: [conkey]}
+certezza: {livello: medio, motivazione: "L’esistenza e l’antichità generale sono solide. Alcune date e tutti i significati restano aperti."}
+conseguenze:
+  breve:
+    - {testo: "Le immagini sono parte della vita di gruppi molto lontani tra loro.", fonti: [oktaviana, chauvet]}
+  lungo:
+    - {testo: "Tradizioni di pittura su roccia continuano per decine di migliaia di anni in Australia e in Africa.", fonti: [lewiswilliams, conkey]}
+    - {testo: "Molti siti sono oggi minacciati da cave, turismo e clima.", fonti: [oktaviana]}
+lettura:
+  testo:
+    - "Una mano sulla roccia dice qualcosa che capiamo e qualcosa che non capiremo mai. Gli archeologi possono dire quando, i popoli con tradizioni vive possono suggerire come guardare. Nessuno può dire con certezza perché."
+    - "Il racconto dell’Europa come culla dell’arte era un effetto di dove si guardava. È una buona lezione per tutta la storia."
+  fonti: [muna, henshilwood, conkey, lewiswilliams]
+collegati:
+  - {id: uscita-africa, nota: "I viaggi degli stessi gruppi umani."}
+  - {id: sahul, nota: "Sulawesi era sulla via verso l’Australia."}
+  - {id: scrittura, nota: "Altri segni, con un altro scopo."}
+fonti:
+  - {id: henshilwood, tipo: primaria, citazione: "C. S. Henshilwood et al., «An abstract drawing from the 73,000-year-old levels at Blombos Cave, South Africa», Nature 562, 2018", nota: "Pubblica il reperto."}
+  - {id: muna, tipo: primaria, citazione: "«Rock art from at least 67,800 years ago in Sulawesi», Nature, gennaio 2026", nota: "Pubblica la datazione. Consultato attraverso riassunti; alcuni specialisti sono prudenti sul metodo."}
+  - {id: oktaviana, tipo: primaria, citazione: "A. A. Oktaviana et al., «Narrative cave art in Indonesia by 51,200 years ago», Nature 631, 2024"}
+  - {id: bleek, tipo: primaria, citazione: "Archivio Bleek e Lloyd, racconti /xam e !kun, 1870-1884", nota: "Voci san dirette, raccolte però da europei, alcune da uomini tenuti prigionieri."}
+  - {id: chauvet, tipo: secondaria, citazione: "A. Quiles et al., «A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc», PNAS 113, 2016"}
+  - {id: hoffmann, tipo: secondaria, citazione: "D. L. Hoffmann et al., «U-Th dating of carbonate crusts reveals Neandertal origin of Iberian cave art», Science 359, 2018"}
+  - {id: white, tipo: secondaria, citazione: "R. White et al., «Still no archaeological evidence that Neanderthals created Iberian cave art», Journal of Human Evolution 144, 2020"}
+  - {id: lewiswilliams, tipo: secondaria, citazione: "D. Lewis-Williams, The Mind in the Cave, 2002", nota: "Sostiene la tesi sciamanica, criticata da altri."}
+  - {id: conkey, tipo: secondaria, citazione: "M. W. Conkey et al. (a cura di), Beyond Art: Pleistocene Image and Symbol, 1997"}

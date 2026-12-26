@@ -97,6 +97,7 @@ collegati:
   - {id: palestina-1948, nota: "Iniziò nello stesso anno. Il confronto tra le due situazioni è oggi molto discusso."}
   - {id: ruanda, nota: "Nella stessa primavera del 1994, due esiti opposti della politica etnica."}
   - {id: bantu, nota: "La storia che il regime deformò per dire che la terra era vuota."}
+  - {id: homo-sapiens, nota: "Che cosa dice la scienza dell’idea di razza."}
 fonti:
   - {id: carta, tipo: primaria, citazione: "Freedom Charter, Kliptown, 26 giugno 1955"}
   - {id: mandela, tipo: primaria, citazione: "N. Mandela, dichiarazione al processo di Rivonia, 20 aprile 1964", nota: "Dichiarazione dell’imputato."}

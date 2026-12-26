@@ -1,0 +1,108 @@
+id: uruk
+titolo: Uruk e le prime città
+inizio: -3800
+fine: -3100
+dataTesto: tra circa 3800 e 3100 a.C.
+periodoLocale: periodo di Uruk, Mesopotamia meridionale
+luoghi:
+  - {nome: Uruk (Iraq), lat: 31.3, lon: 45.6}
+  - {nome: Tell Brak (Siria), lat: 36.7, lon: 41.1}
+  - {nome: Hamoukar (Siria), lat: 36.8, lon: 42}
+aree: [vicino-oriente-nord-africa]
+temi: [economia, guerre, diritti]
+inBreve: Nel sud dell’Iraq decine di migliaia di persone vivono in un solo luogo, con templi, magazzini e razioni distribuite. È una delle prime città del mondo. Insieme alla città compaiono i registri di persone non libere e le immagini di prigionieri legati.
+antefatti:
+  - {quando: "dal 5500 a.C.", testo: "Villaggi con canali, templi e scambi crescono nella pianura tra Tigri ed Eufrate.", fonti: [vandemieroop]}
+  - {quando: "circa 4000-3600 a.C.", testo: "Anche al nord nascono centri molto grandi. A Tell Brak fosse comuni con centinaia di morti indicano una violenza già su larga scala.", fonti: [mcmahon]}
+fatti:
+  - {testo: "Verso il 3100 a.C. Uruk occupava circa 250 ettari. Gli abitanti sono stimati in alcune decine di migliaia.", fonti: [vandemieroop]}
+  - {testo: "Migliaia di ciotole grossolane, tutte simili, servivano forse a distribuire razioni a chi lavorava.", fonti: [vandemieroop, algaze]}
+  - {testo: "I primi registri elencano uomini e donne con segni letti come schiavi o prigionieri, alcuni di origine straniera.", fonti: [tavolette, englund]}
+  - {testo: "Intorno al 3500 a.C. Hamoukar fu distrutta. Restano oltre mille proiettili da fionda, e poi ceramica del sud.", fonti: [reichel]}
+potere:
+  rapporto: "Un vertice legato ai templi, una figura maschile dominante, funzionari con sigilli. Sotto, molti lavoratori a razione e persone non libere."
+  giustificazione: "La città apparteneva agli dèi. Il lavoro e le offerte erano dovuti a loro."
+  riscontro: "Le stesse immagini del potere mostrano prigionieri legati e percossi. Organizzazione e costrizione crebbero insieme."
+  fonti: [vaso, tavolette, englund]
+bilancio:
+  vantaggio: "I vertici dei templi e i loro amministratori. In parte anche gli abitanti protetti da scorte e mura."
+  danno: "Prigionieri, donne e bambini registrati come forza lavoro, e gli abitanti di centri distrutti come Hamoukar."
+  prevale: "Il modello della città, imitato ovunque nella regione. La rete di Uruk invece si dissolse intorno al 3100 a.C."
+  fonti: [englund, algaze, reichel]
+prospettive:
+  - parte: Vertici del tempio
+    ruolo: vincitore
+    sintesi: Tutto entra nella casa della dea, e tutto ne esce contato.
+    racconto: Sul vaso di Warka una fila di uomini nudi porta offerte alla dea Inanna. Un uomo con barba e gonna a rete, chiamato dagli studiosi re-sacerdote, appare più in alto.
+    voce: diretta
+    motivi:
+      obiettivi: "Raccogliere grano, lana e lavoro, e ottenere da lontano metalli, legno e pietre."
+      timori: "Cattivi raccolti, piene, la fuga dei lavoratori."
+      convinzioni: "Gli esseri umani esistono per servire gli dèi. L’idea è scritta in miti successivi."
+    lente: "Immagini e registri vengono dal palazzo e dal tempio."
+    fonti: [vaso, vandemieroop]
+  - parte: Lavoratori e persone non libere
+    ruolo: vittima
+    sintesi: Una ciotola al giorno, un segno sull’argilla.
+    racconto: Compaiono nei conti accanto al bestiame, talvolta con le stesse categorie di età. Tessevano, macinavano, scavavano canali. Un segno per la donna schiava unisce «donna» e «montagna», cioè straniera.
+    voce: altrui
+    motivi:
+      obiettivi: "Mangiare, restare con i figli, forse tornare a casa."
+      timori: "Punizioni, fame, separazione. È dedotto da immagini e registri."
+      convinzioni: "Ignote: nessuno le chiese loro."
+    lente: "Li conosciamo solo come voci di un conto."
+    fonti: [tavolette, englund]
+  - parte: Città del nord e popoli vicini
+    ruolo: sconfitto
+    sintesi: Anche noi avevamo una città, e non aspettavamo voi.
+    racconto: Hamoukar e Tell Brak erano centri ricchi prima dell’arrivo della cultura di Uruk. In alcuni luoghi i mercanti del sud vissero accanto ai locali, in altri arrivò la distruzione.
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare il controllo su ossidiana, rame e vie di scambio."
+      timori: "Dipendere dai mercanti del sud, o essere attaccati."
+      convinzioni: "Ignote; templi e idoli con grandi occhi mostrano culti propri."
+    fonti: [reichel, mcmahon]
+  - parte: Studiosi
+    ruolo: osservatore
+    sintesi: Scambio alla pari o primo impero coloniale?
+    racconto: Algaze ha paragonato l’espansione di Uruk a un sistema coloniale. Altri danno più peso alle società locali.
+    voce: diretta
+    interessi: "Ogni generazione legge Uruk con i propri modelli: progresso, mercato, impero. Dal 1990 guerre e sanzioni hanno ostacolato gli scavi in Iraq."
+    fonti: [algaze, englund]
+intreccio: "La città offriva sicurezza e scorte in cambio di lavoro e obbedienza. Chi non accettava lo scambio poteva esservi portato con la forza. Le risorse che mancavano al sud si presero in parte commerciando, in parte forse combattendo."
+vociMancanti: Nessuna parola di chi riceveva le razioni. Molte tavolette sono state scavate senza contesto o saccheggiate, soprattutto dopo l’invasione dell’Iraq del 2003.
+valutazione:
+  consenso:
+    - {testo: "Uruk fu la città più grande del suo tempo conosciuta nella regione, con amministrazione e lavoro specializzato.", fonti: [vandemieroop, algaze]}
+    - {testo: "La vita urbana comparve anche nel nord della Mesopotamia, in parte per vie proprie.", fonti: [mcmahon, reichel]}
+  contesi:
+    - {testo: "Chi distrusse Hamoukar. Gli scavatori sospettano gente del sud, senza prove definitive.", fonti: [reichel]}
+    - {testo: "Quante fossero le persone schiavizzate e che cosa significassero di preciso quei segni.", fonti: [englund, tavolette]}
+    - {testo: "A che cosa servissero le ciotole tutte uguali.", fonti: [algaze]}
+  miti:
+    - {mito: "La città portò subito benessere e libertà.", realta: "Portò specializzazione e scorte, ma anche dipendenza, malattie e lavoro imposto.", fonti: [englund, vandemieroop]}
+certezza: {livello: medio, motivazione: "Dimensioni e amministrazione sono ben note. Lettura dei segni sociali e guerre sono discusse."}
+conseguenze:
+  breve:
+    - {testo: "Per tenere i conti nasce una scrittura.", fonti: [tavolette, englund]}
+  lungo:
+    - {testo: "Città-Stato, re, eserciti e schiavitù diventano normali nella regione.", fonti: [vandemieroop]}
+    - {testo: "Le prime epopee, come quella di Gilgamesh, ricordano un re di Uruk che opprimeva i suoi sudditi.", fonti: [gilgamesh]}
+lettura:
+  testo:
+    - "Per chi stava in alto, la città era la casa di una dea. Per chi contava le ciotole era un problema da risolvere. Per una donna portata dalle montagne era una prigione. Sono la stessa città."
+    - "Dire che qui nasce la civiltà è vero solo a metà. Nascono anche un modo stabile di contare le persone e il diritto preteso di possederle."
+  fonti: [tavolette, englund, vaso, reichel]
+collegati:
+  - {id: scrittura, nota: "Lo strumento nato nei suoi magazzini."}
+  - {id: indo, nota: "Città quasi contemporanee, con un potere molto meno visibile."}
+  - {id: caral, nota: "Grandi centri nati altrove, senza segni di guerra."}
+fonti:
+  - {id: tavolette, tipo: primaria, citazione: "Tavolette protocuneiformi di Uruk IV-III, circa 3300-3000 a.C.", nota: "Registri di chi amministrava. La lettura di alcuni segni è incerta."}
+  - {id: vaso, tipo: primaria, citazione: "Vaso di Warka e sigilli con scene di offerte e prigionieri, fine IV millennio a.C.", nota: "Immagini del potere."}
+  - {id: gilgamesh, tipo: primaria, citazione: "Epopea di Gilgamesh, tavola I", nota: "Racconto letterario scritto oltre mille anni dopo."}
+  - {id: vandemieroop, tipo: secondaria, citazione: "M. Van De Mieroop, A History of the Ancient Near East, 3ª ed., 2015"}
+  - {id: algaze, tipo: secondaria, citazione: "G. Algaze, The Uruk World System, 2ª ed., 2005"}
+  - {id: englund, tipo: secondaria, citazione: "R. K. Englund, «The Smell of the Cage», Cuneiform Digital Library Journal, 2009"}
+  - {id: reichel, tipo: secondaria, citazione: "C. Reichel, rapporti di scavo su Hamoukar, Oriental Institute dell’Università di Chicago, 2005-2007", nota: "Consultati attraverso comunicati. Lo scavatore propone la tesi dell’attacco dal sud."}
+  - {id: mcmahon, tipo: secondaria, citazione: "A. McMahon, A. Sołtysiak, J. Weber, «Late Chalcolithic mass graves at Tell Brak, Syria, and violent conflict during the growth of early city-states», Journal of Field Archaeology 36, 2011"}

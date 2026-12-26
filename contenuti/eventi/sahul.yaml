@@ -59,6 +59,7 @@ valutazione:
     - {testo: "La presenza umana risale ad almeno 45.000-50.000 anni fa e richiese traversate marittime.", fonti: [oconnell, clarkson]}
     - {testo: "I dati genetici indicano una lunga continuità tra le popolazioni antiche e gli aborigeni australiani di oggi.", fonti: [malaspinas]}
   contesi:
+    - {testo: "Se la mano dipinta sull’isola di Muna, presso Sulawesi, datata nel 2026 ad almeno 67.800 anni, confermi un passaggio così antico. La rotta è quella giusta, ma la datazione è recente e gli autori non sono noti.", fonti: [muna]}
     - {testo: "La data di 65.000 anni. I critici discutono il possibile spostamento dei reperti nei sedimenti; gli scavatori difendono la stratigrafia.", fonti: [clarkson, oconnell]}
     - {testo: "Quanto a lungo una tradizione orale possa conservare il ricordo di un evento reale.", fonti: [nunn]}
   miti:
@@ -84,3 +85,4 @@ fonti:
   - {id: malaspinas, tipo: secondaria, citazione: "A.-S. Malaspinas et al., «A genomic history of Aboriginal Australia», Nature 538, 2016"}
   - {id: nunn, tipo: secondaria, citazione: "P. D. Nunn, N. J. Reid, «Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago», Australian Geographer 47, 2016"}
   - {id: mabo, tipo: primaria, citazione: "High Court of Australia, Mabo v Queensland (No 2), 1992", nota: "Fonte giuridica sul riconoscimento dei titoli nativi, non sull’arrivo preistorico."}
+  - {id: muna, tipo: secondaria, citazione: "«Rock art from at least 67,800 years ago in Sulawesi», Nature, gennaio 2026", nota: "Consultato attraverso riassunti."}

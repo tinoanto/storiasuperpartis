@@ -1,0 +1,105 @@
+id: piramidi
+titolo: Le piramidi di Giza e chi le costruì
+inizio: -2600
+fine: -2500
+dataTesto: circa 2600-2500 a.C.
+periodoLocale: Antico Regno, IV dinastia
+luoghi:
+  - {nome: Giza, lat: 29.98, lon: 31.13}
+  - {nome: Wadi al-Jarf (mar Rosso), lat: 28.9, lon: 32.7}
+aree: [vicino-oriente-nord-africa]
+temi: [religioni, economia, diritti]
+inBreve: Per la tomba di un solo uomo un intero Paese trasporta milioni di blocchi. Non furono schiavi ebrei, come spesso si crede, né extraterrestri. Furono squadre di egiziani, nutriti e organizzati, con ossa consumate dalla fatica. Un loro capo ci ha lasciato il diario.
+antefatti:
+  - {quando: "circa 3100 a.C.", testo: "Un solo re governa il Nilo e può chiedere lavoro e raccolti a tutto il Paese.", fonti: [lehner], evento: egitto-unificazione}
+  - {quando: "circa 2650 a.C.", testo: "Per il re Djoser si costruisce a Saqqara la prima piramide a gradoni in pietra.", fonti: [lehner]}
+fatti:
+  - {testo: "La Grande Piramide di Cheope conteneva circa 2,3 milioni di blocchi ed era alta 146 metri.", fonti: [lehner]}
+  - {testo: "I papiri di Wadi al-Jarf contengono il registro di Merer, capo di una squadra che portava calcare da Tura a Giza in barca.", fonti: [merer]}
+  - {testo: "A sud delle piramidi sono emersi un abitato con forni e magazzini, e tombe di lavoratori e sorveglianti.", fonti: [villaggio, hawass]}
+  - {testo: "Le stime moderne parlano di 20.000-30.000 lavoratori. Erodoto, due millenni dopo, ne contava 100.000 per turno.", fonti: [lehner, erodoto]}
+potere:
+  rapporto: "Un re divino e la sua corte da una parte, contadini chiamati al lavoro per turni dall’altra. Rifiutare probabilmente non era possibile senza conseguenze."
+  giustificazione: "La vita eterna del re garantiva l’ordine e la prosperità di tutti."
+  riscontro: "Vitto abbondante, cure e tombe onorevoli mostrano lavoratori considerati. Colonne vertebrali logore e fratture mostrano il costo. Non schiavi comprati, ma neppure volontari nel senso di oggi."
+  fonti: [hawass, villaggio, lehner]
+bilancio:
+  vantaggio: "Il re, la sua famiglia, sacerdoti e funzionari. In parte artigiani e regioni che ricevettero lavoro e cibo."
+  danno: "I lavoratori che vi persero salute o vita, e le famiglie dei contadini da cui venivano braccia e provviste."
+  prevale: "La memoria del re, almeno nel nome. Oggi anche quella dei lavoratori, grazie agli scavi."
+  fonti: [hawass, lehner]
+prospettive:
+  - parte: Cheope e la corte
+    ruolo: vincitore
+    sintesi: Il re sale al cielo, e il Paese vive.
+    racconto: Il fratellastro del re, Ankhhaf, dirigeva i lavori del porto di Giza. Di Cheope resta una statuetta di sette centimetri. Tutto il resto lo disse la pietra.
+    voce: diretta
+    motivi:
+      obiettivi: "Assicurare al re la vita dopo la morte e mostrare la forza dello Stato."
+      timori: "Morire prima della fine dei lavori, tombe violate."
+      convinzioni: "Il faraone è figlio del Sole."
+    fonti: [merer, lehner]
+  - parte: Lavoratori
+    ruolo: protagonista
+    sintesi: Noi siamo gli Amici di Cheope, e abbiamo portato le pietre.
+    racconto: Le squadre lasciarono graffiti con nomi orgogliosi, come «gli Amici di Cheope». Mangiavano pane, birra e molta carne. Alcuni ebbero ossa rotte e ben curate. Molti scheletri mostrano artrosi da pesi.
+    voce: diretta
+    motivi:
+      obiettivi: "Assolvere l’obbligo, ricevere razioni, essere ricordati."
+      timori: "Incidenti, punizioni, campi lasciati alla famiglia."
+      convinzioni: "Lavorare per il re è lavorare per il proprio aldilà. Quanto fosse sentito da tutti non lo sappiamo."
+    lente: "Scrive Merer, un capo. Il manovale più umile resta senza parola."
+    fonti: [merer, graffiti, hawass]
+  - parte: Autori greci
+    ruolo: osservatore
+    sintesi: Cheope ridusse il Paese alla miseria.
+    racconto: Erodoto raccolse storie da guide e sacerdoti del V secolo a.C. Descrisse un tiranno che chiuse i templi e prostituì la figlia per avere denaro. Nessuna fonte del tempo lo conferma.
+    voce: diretta
+    interessi: "Ai greci piaceva mostrare i re orientali come despoti."
+    fonti: [erodoto]
+  - parte: Egitto di oggi
+    ruolo: terzo
+    sintesi: Le hanno costruite gli egiziani.
+    racconto: Gli archeologi egiziani, tra cui Zahi Hawass, hanno dato grande risalto alle tombe dei lavoratori. Rispondevano così a chi attribuiva le piramidi a schiavi stranieri, atlantidei o alieni.
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere una storia propria, e il turismo che ne vive."
+      timori: "Che altri si approprino delle opere degli antenati."
+      convinzioni: "Le piramidi sono un’impresa nazionale."
+    lente: "L’orgoglio può portare a sottovalutare quanto il lavoro fosse obbligato."
+    fonti: [hawass]
+intreccio: "Il re aveva bisogno di braccia, i contadini di piene regolari e di protezione. La fede legava le due cose e rendeva accettabile la fatica. Quanto fosse consenso e quanto paura non è scritto da nessuna parte."
+vociMancanti: Donne e bambini del villaggio compaiono poco, anche se molte donne sono sepolte lì. Non abbiamo proteste scritte, ma nessuno le avrebbe conservate.
+valutazione:
+  consenso:
+    - {testo: "Le costruirono egiziani, in squadre organizzate, con un nucleo di specialisti e molti lavoratori a rotazione.", fonti: [lehner, hawass, merer]}
+  contesi:
+    - {testo: "Quanto il lavoro fosse imposto. «Corvée», «servizio» e «obbligo sacro» descrivono la stessa cosa da punti di vista diversi.", fonti: [lehner, hawass]}
+    - {testo: "Come fossero le rampe e come si alzassero i blocchi più alti.", fonti: [lehner]}
+  miti:
+    - {mito: "Le costruirono schiavi ebrei.", realta: "Il racconto dell’Esodo si riferisce a epoche molto successive e non nomina le piramidi. Nessun documento lo collega a Giza.", fonti: [lehner, esodo]}
+    - {mito: "Uomini di quell’epoca non potevano farcela da soli.", realta: "Cave, attrezzi, porti, villaggi e registri mostrano come fecero. Il mito nega le capacità di un popolo africano.", fonti: [merer, villaggio, hawass]}
+certezza: {livello: alto, motivazione: "Costruttori e organizzazione sono documentati da scavi e papiri. Grado di costrizione e tecniche restano discussi."}
+conseguenze:
+  breve:
+    - {testo: "Le piramidi successive sono più piccole. Aumentano invece templi e tombe dei funzionari.", fonti: [lehner]}
+  lungo:
+    - {testo: "Amministrazione, trasporti e squadre create per Giza rafforzano lo Stato.", fonti: [lehner, merer]}
+    - {testo: "Diventano il simbolo dell’Egitto, conteso da viaggiatori, colonizzatori e fantasie.", fonti: [hawass]}
+lettura:
+  testo:
+    - "Erodoto vide un tiranno, l’Egitto moderno un’impresa di popolo. Le ossa dicono che i lavoratori furono nutriti e curati, e che la fatica li consumò. Si può essere orgogliosi del proprio lavoro senza averlo scelto."
+    - "Una tomba per un solo uomo costò la schiena a migliaia di altri. Che la credessero necessaria aiuta a capirli. Non cambia chi decise e chi sollevò le pietre."
+  fonti: [merer, graffiti, hawass, erodoto]
+collegati:
+  - {id: egitto-unificazione, nota: "Come nacque il potere capace di chiedere tutto questo."}
+  - {id: caral, nota: "Grandi piattaforme negli stessi secoli, dall’altra parte del mondo."}
+  - {id: qin, nota: "Un altro sovrano e un’altra tomba immensa, con condannati ai lavori."}
+fonti:
+  - {id: merer, tipo: primaria, citazione: "Registro di Merer, papiri di Wadi al-Jarf, circa 2560 a.C., ed. P. Tallet, 2017", nota: "Documento di lavoro del tempo. Consultato attraverso sintesi."}
+  - {id: graffiti, tipo: primaria, citazione: "Marchi e nomi delle squadre nelle camere di scarico della Grande Piramide"}
+  - {id: villaggio, tipo: primaria, citazione: "Abitato di Heit el-Ghurab e cimitero dei lavoratori, Giza, scavi dal 1988"}
+  - {id: erodoto, tipo: primaria, citazione: "Erodoto, Storie II, 124-126, V secolo a.C.", nota: "Scritto circa duemila anni dopo, da uno straniero."}
+  - {id: esodo, tipo: primaria, citazione: "Esodo 1, 11-14", nota: "Testo religioso. Parla di città-deposito e mattoni, non di piramidi."}
+  - {id: lehner, tipo: secondaria, citazione: "M. Lehner, Z. Hawass, Giza and the Pyramids: The Definitive History, 2017", nota: "Autori degli scavi. Hawass è stato anche ministro egiziano delle Antichità."}
+  - {id: hawass, tipo: secondaria, citazione: "Z. Hawass, «Tombs of the Pyramid Builders», Archaeology 50, 1997", nota: "Archeologo egiziano, con incarichi di governo."}

@@ -1,0 +1,89 @@
+id: fuoco
+titolo: Il controllo del fuoco
+inizio: -1000000
+fine: -400000
+dataTesto: tra circa 1 milione e 400.000 anni fa
+periodoLocale: Paleolitico inferiore
+luoghi:
+  - {nome: Grotta di Wonderwerk (Sudafrica), lat: -27.8, lon: 23.6}
+  - {nome: Gesher Benot Ya’aqov (valle del Giordano), lat: 33, lon: 35.6}
+  - {nome: Barnham (Inghilterra), lat: 52.4, lon: 0.7}
+aree: [africa-subsahariana, vicino-oriente-nord-africa, europa]
+temi: [scienza]
+inBreve: Prima si raccoglie il fuoco dei fulmini, poi lo si conserva, infine lo si accende. Il passaggio richiede centinaia di migliaia di anni e riguarda specie diverse dalla nostra. Dà calore, luce, cibo cotto e protezione. Quando e dove sia cominciato resta incerto.
+fatti:
+  - {testo: "Nella grotta di Wonderwerk ossa bruciate e cenere di piante hanno circa un milione di anni.", fonti: [berna]}
+  - {testo: "A Gesher Benot Ya’aqov semi e selci bruciati, concentrati in alcuni punti, indicano focolari di circa 780.000 anni fa.", fonti: [goren]}
+  - {testo: "A Barnham sedimenti scaldati, asce spaccate dal calore e due frammenti di pirite fanno pensare a un fuoco acceso di proposito circa 400.000 anni fa.", fonti: [davis]}
+potere:
+  rapporto: "Chi aveva il fuoco teneva lontani i predatori e viveva in climi più freddi. Non sappiamo se alcuni gruppi lo negassero ad altri."
+  giustificazione: "Nessuna nota. Molti miti successivi parlano di un furto agli dèi, segno che si sentiva il fuoco come un potere conteso."
+  riscontro: "Le tracce indicano un’acquisizione lenta, persa e ritrovata più volte, non il dono di un solo inventore."
+  fonti: [gowlett, esiodo]
+bilancio:
+  vantaggio: "I gruppi umani che lo impararono, con più calore, cibi più digeribili e serate più lunghe."
+  danno: "Nessun popolo identificabile. In seguito, molti ambienti furono trasformati dagli incendi."
+  prevale: "L’uso del fuoco, comune a tutte le società umane conosciute."
+  fonti: [gowlett]
+prospettive:
+  - parte: Gruppi umani del Paleolitico
+    ruolo: protagonista
+    sintesi: Non lasciatelo spegnere.
+    racconto: In Africa probabilmente Homo erectus, in Europa forse i primi Neanderthal. La pirite di Barnham non si trova lì vicino, quindi qualcuno la portò.
+    voce: diretta
+    motivi:
+      obiettivi: "Scaldarsi, cuocere, vedere di notte."
+      timori: "Freddo, predatori, la perdita della brace."
+      convinzioni: "Ignote per l’epoca."
+    fonti: [berna, goren, davis]
+  - parte: Popoli che raccontarono il fuoco
+    ruolo: terzo
+    sintesi: Il fuoco fu rubato, donato o strappato con l’astuzia.
+    racconto: In Grecia lo ruba Prometeo ed è punito. In racconti aborigeni e polinesiani lo tolgono a uccelli, antenate o divinità figure astute come Māui.
+    voce: diretta
+    motivi:
+      obiettivi: "Spiegare perché gli umani hanno qualcosa che gli animali non hanno."
+      timori: "Che il dono abbia un prezzo."
+      convinzioni: "Il sapere è conquista e insieme colpa, o debito verso gli antenati."
+    lente: "Racconti nati centinaia di migliaia di anni dopo: parlano del significato, non dell’origine."
+    fonti: [esiodo, frazer]
+  - parte: Studiosi
+    ruolo: osservatore
+    sintesi: Bruciato, sì. Ma da chi?
+    racconto: Un incendio naturale lascia tracce simili a un focolare. Per questo le date più antiche sono sempre discusse.
+    voce: diretta
+    interessi: "Alcuni legano la cottura alla crescita del cervello e tendono a cercare date molto antiche. Altri chiedono focolari sicuri e ripetuti."
+    fonti: [wrangham, gowlett]
+intreccio: "Usare, conservare e accendere il fuoco sono tre capacità diverse. Molte dispute nascono dal confonderle: ognuno può avere ragione su una delle tre."
+vociMancanti: I fuochi all’aperto quasi non lasciano traccia, e perciò conosciamo soprattutto grotte e poche regioni molto scavate. Asia e gran parte dell’Africa sono poco rappresentate.
+valutazione:
+  consenso:
+    - {testo: "Da circa 400.000 anni fa l’uso del fuoco è frequente in più regioni.", fonti: [gowlett, davis]}
+  contesi:
+    - {testo: "Se le tracce di un milione di anni fa indichino un controllo stabile o un uso occasionale.", fonti: [berna, gowlett]}
+    - {testo: "Se la cottura abbia favorito lo sviluppo del cervello già con Homo erectus.", fonti: [wrangham, gowlett]}
+  miti:
+    - {mito: "Il fuoco fu inventato una volta, da un genio.", realta: "Fu appreso per gradi, in più luoghi e da più specie.", fonti: [gowlett, davis]}
+certezza: {livello: medio, motivazione: "L’uso intorno a 400.000 anni fa è solido. Più si va indietro, più le prove sono poche e discusse."}
+conseguenze:
+  breve:
+    - {testo: "Nuovi climi diventano abitabili, e si può stare insieme dopo il tramonto.", fonti: [gowlett]}
+  lungo:
+    - {testo: "Dal fuoco dipendono ceramica, metalli, macchine a vapore ed elettricità.", fonti: [gowlett]}
+    - {testo: "Bruciare diventa anche il modo principale con cui gli esseri umani cambiano l’ambiente e il clima.", fonti: [gowlett]}
+lettura:
+  testo:
+    - "I miti parlano di un furto, gli scavi di un lungo apprendistato. Colgono entrambi qualcosa: il fuoco non è mai stato scontato, e chi lo aveva poteva perderlo."
+    - "La nostra specie lo ha ereditato da altre. È una delle poche cose che tutti i popoli hanno in comune, e nessuno può dire di averla inventata."
+  fonti: [davis, gowlett, esiodo]
+collegati:
+  - {id: strumenti-pietra, nota: "La tecnica precedente."}
+  - {id: metalli, nota: "Il fuoco usato per trasformare la roccia."}
+fonti:
+  - {id: berna, tipo: primaria, citazione: "F. Berna et al., «Microstratigraphic evidence of in situ fire in the Acheulean strata of Wonderwerk Cave», PNAS 109, 2012", nota: "Pubblica i dati di scavo."}
+  - {id: goren, tipo: primaria, citazione: "N. Goren-Inbar et al., «Evidence of Hominin Control of Fire at Gesher Benot Ya’aqov, Israel», Science 304, 2004", nota: "Pubblica i dati di scavo."}
+  - {id: davis, tipo: primaria, citazione: "R. Davis et al., «Earliest evidence of making fire», Nature, dicembre 2025", nota: "Pubblica i dati di Barnham. Consultato attraverso sintesi."}
+  - {id: esiodo, tipo: primaria, citazione: "Esiodo, Teogonia e Opere e giorni, circa 700 a.C.", nota: "Mito greco, usato per il significato del fuoco."}
+  - {id: gowlett, tipo: secondaria, citazione: "J. A. J. Gowlett, «The discovery of fire by humans: a long and convoluted process», Philosophical Transactions of the Royal Society B 371, 2016"}
+  - {id: wrangham, tipo: secondaria, citazione: "R. Wrangham, Catching Fire: How Cooking Made Us Human, 2009", nota: "Difende la tesi della cottura molto antica."}
+  - {id: frazer, tipo: secondaria, citazione: "J. G. Frazer, Myths of the Origin of Fire, 1930", nota: "Raccolta ampia, ma di seconda mano e con uno sguardo coloniale."}

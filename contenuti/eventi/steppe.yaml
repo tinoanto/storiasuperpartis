@@ -1,0 +1,113 @@
+id: steppe
+titolo: Le migrazioni delle steppe e le lingue indoeuropee
+inizio: -3300
+fine: -1500
+dataTesto: tra circa 3300 e 1500 a.C.
+periodoLocale: culture Yamnaya, della ceramica cordata e di Andronovo
+luoghi:
+  - {nome: Steppa tra Dnipro e Volga, lat: 48, lon: 40}
+  - {nome: Europa centrale, lat: 51.2, lon: 11.8}
+  - {nome: Monti Altaj, lat: 49.5, lon: 88}
+  - {nome: Valle dello Swat, lat: 35, lon: 72.4}
+aree: [europa, asia-centrale, asia-meridionale]
+temi: [migrazioni, epidemie]
+inBreve: Pastori con carri e bestiame si spostano dalle steppe a nord del mar Nero, verso ovest e verso est. In molte zone d’Europa la popolazione cambia in pochi secoli. Con loro si diffondono con ogni probabilità le lingue indoeuropee. Millenni dopo, su questa storia si costruirà il mito razziale degli ariani.
+antefatti:
+  - {quando: "dal 6500 a.C.", testo: "Agricoltori di origine anatolica si diffondono in Europa e sostituiscono o assorbono in gran parte i cacciatori-raccoglitori.", fonti: [haak], evento: agricoltura}
+  - {quando: "circa 3300-2900 a.C.", testo: "Tra gli agricoltori del Nord Europa la popolazione cala. In alcune tombe scandinave la peste è molto diffusa.", fonti: [seersholm]}
+fatti:
+  - {testo: "In Germania, dopo il 2900 a.C., gran parte degli antenati delle persone della ceramica cordata veniva dalla steppa.", fonti: [haak]}
+  - {testo: "Uno studio del 2025 colloca gli antenati degli Yamnaya tra Dnipro, Don, Volga e Caucaso.", fonti: [lazaridis]}
+  - {testo: "A Eulau, in Germania, intorno al 2600 a.C. tredici persone, soprattutto donne e bambini, furono uccise e poi sepolte con cura.", fonti: [eulau]}
+  - {testo: "Tracce genetiche della steppa arrivano in Asia meridionale nel II millennio a.C., dopo il declino delle città dell’Indo.", fonti: [narasimhan]}
+potere:
+  rapporto: "Gruppi mobili con carri, animali e latte contro villaggi forse già indeboliti. Non un esercito né un impero."
+  giustificazione: "Ignota per l’epoca. Nel Novecento i nazionalisti tedeschi trasformarono questi movimenti nella conquista di una razza superiore."
+  riscontro: "La popolazione cambiò molto, a volte con violenza. Ma lingua, geni e cultura non coincidono, e nessuno di quei gruppi era una razza pura: erano loro stessi frutto di mescolanze."
+  fonti: [haak, lazaridis, kossinna, heyd]
+bilancio:
+  vantaggio: "Le comunità di origine steppica, soprattutto alcune linee maschili, che ebbero molti più discendenti."
+  danno: "Gli agricoltori precedenti, in particolare gli uomini, i cui lignaggi in varie regioni quasi scompaiono."
+  prevale: "Le lingue indoeuropee, oggi parlate da quasi metà dell’umanità."
+  fonti: [haak, narasimhan, anthony]
+prospettive:
+  - parte: Pastori delle steppe
+    ruolo: protagonista
+    sintesi: La casa è il carro, la ricchezza è la mandria.
+    racconto: Seppellivano alcuni morti sotto tumuli. Le parole ricostruite della loro lingua parlano di bestiame, ruote, ospitalità, giuramenti e razzie.
+    voce: diretta
+    motivi:
+      obiettivi: "Nuovi pascoli, matrimoni, prestigio."
+      timori: "Siccità, perdita delle mandrie, vendette."
+      convinzioni: "Un dio del cielo padre, un obbligo sacro tra ospite e ospitante. È ricostruito dalle lingue."
+    fonti: [kurgan, anthony]
+  - parte: Agricoltori d’Europa
+    ruolo: sconfitto
+    sintesi: Coltivavamo queste valli da duemila anni.
+    racconto: Avevano villaggi, tombe di pietra e scambi. In alcune aree convissero e si mescolarono, in altre sparirono. Donne delle comunità agricole compaiono spesso nei nuovi gruppi.
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare campi, tombe degli antenati, famiglie."
+      timori: "Malattie, razzie, raccolti scarsi."
+      convinzioni: "I morti raccolti in tombe comuni fanno pensare a comunità fondate sugli antenati."
+    lente: "Di quelle donne non sappiamo se sposate per accordo o rapite."
+    fonti: [seersholm, eulau, haak]
+  - parte: Popoli dell’Asia meridionale
+    ruolo: terzo
+    sintesi: Una parte di quegli antenati è anche nostra. Non tutta la storia comincia con loro.
+    racconto: Nel subcontinente la steppa si aggiunse a popolazioni discendenti in gran parte dalle città dell’Indo. I colonizzatori britannici ne fecero un’invasione di conquistatori chiari. Il nazionalismo indù rispose negando ogni migrazione.
+    voce: diretta
+    motivi:
+      obiettivi: "Riconoscere le proprie origini senza farsele raccontare da altri."
+      timori: "Per alcuni, che i testi sacri risultino legati a gente venuta da fuori. Per altri, che la migrazione serva a giustificare le caste."
+      convinzioni: "I Veda sono un patrimonio nato e cresciuto in India."
+    lente: "Il dibattito pubblico indiano è molto politico, in entrambe le direzioni."
+    fonti: [narasimhan, veda]
+  - parte: Archeologi e ideologi del Novecento
+    ruolo: osservatore
+    sintesi: A ogni cultura un popolo, a ogni popolo una razza.
+    racconto: Gustaf Kossinna identificò vasi, popoli e razze. I nazisti usarono le sue idee per rivendicare terre a est. Oggi alcuni archeologi temono che la genetica, usata con leggerezza, riporti in vita quello schema.
+    voce: diretta
+    interessi: "Kossinna voleva una Germania antica e grande. I genetisti di oggi cercano grandi risposte con campioni ancora limitati."
+    fonti: [kossinna, heyd]
+intreccio: "I pastori cercavano spazio, gli agricoltori erano forse già in crisi. L’incontro fu matrimonio, contagio, scambio e uccisione, in misura diversa da valle a valle."
+vociMancanti: Nessun testo dell’epoca. Le lingue parlate dagli agricoltori d’Europa sono quasi tutte perdute; il basco ne è forse un’eccezione, ma non è certo.
+valutazione:
+  consenso:
+    - {testo: "Tra il 3000 e il 2500 a.C. ci fu una grande migrazione dalla steppa verso l’Europa.", fonti: [haak, lazaridis]}
+    - {testo: "Quella migrazione portò almeno molte delle lingue indoeuropee d’Europa.", fonti: [anthony, haak, lazaridis]}
+  contesi:
+    - {testo: "L’origine prima della famiglia linguistica. Alcuni linguisti la collocano più a sud e molto prima, tra i primi agricoltori.", fonti: [heggarty, lazaridis]}
+    - {testo: "Quanto contarono violenza, peste e clima.", fonti: [seersholm, eulau, heyd]}
+    - {testo: "Se arrivarono soprattutto uomini: gli studi genetici non concordano.", fonti: [haak, heyd]}
+  miti:
+    - {mito: "Gli ariani erano una razza bionda superiore, madre della civiltà.", realta: "«Arya» era il nome che si davano genti di lingua indoiranica. La razza ariana è un’invenzione dell’Ottocento, usata per giustificare lo sterminio.", fonti: [kossinna, heyd, veda]}
+certezza: {livello: medio, motivazione: "Il movimento di persone è ben provato. Modi, violenza e origine delle lingue sono discussi."}
+conseguenze:
+  breve:
+    - {testo: "Cambiano lingue, sepolture e allevamento in gran parte dell’Europa.", fonti: [haak, anthony]}
+  lungo:
+    - {testo: "Da un ceppo comune derivano hindi, persiano, russo, greco, latino, inglese e molte altre lingue.", fonti: [anthony]}
+    - {testo: "Il mito ariano contribuisce all’ideologia del nazismo.", fonti: [kossinna, heyd]}
+lettura:
+  testo:
+    - "Per secoli questa storia è stata raccontata per dire chi viene prima e chi vale di più. I dati raccontano gente mescolata che si mescolò ancora. In qualche villaggio arrivò con un matrimonio, a Eulau con le asce."
+    - "Riconoscere la migrazione non dà ragione a chi vi costruì un mito. Negarla per paura di quel mito non aiuta. Nessun popolo europeo o indiano di oggi discende da un solo antenato puro."
+  fonti: [haak, eulau, heyd, narasimhan]
+collegati:
+  - {id: agricoltura, nota: "Chi abitava l’Europa prima di loro."}
+  - {id: indo, nota: "Le città finite prima dell’arrivo di queste genti."}
+  - {id: shoah, nota: "Dove portò il mito della razza ariana."}
+  - {id: metalli, nota: "Le società balcaniche dell’età del rame."}
+fonti:
+  - {id: kurgan, tipo: primaria, citazione: "Tumuli e sepolture Yamnaya tra Ucraina, Russia meridionale e bacino del Danubio, circa 3300-2600 a.C."}
+  - {id: veda, tipo: primaria, citazione: "Rigveda, circa 1500-1000 a.C.", nota: "Testo religioso tramandato a voce. Usato per il significato di arya, non come cronaca."}
+  - {id: kossinna, tipo: primaria, citazione: "G. Kossinna, Die deutsche Vorgeschichte, eine hervorragend nationale Wissenschaft, 1912", nota: "Testo nazionalista, citato come documento di quell’ideologia."}
+  - {id: haak, tipo: secondaria, citazione: "W. Haak et al., «Massive migration from the steppe was a source for Indo-European languages in Europe», Nature 522, 2015"}
+  - {id: lazaridis, tipo: secondaria, citazione: "I. Lazaridis et al., «The genetic origin of the Indo-Europeans», Nature 639, 2025"}
+  - {id: seersholm, tipo: secondaria, citazione: "F. V. Seersholm et al., «Repeated plague infections across six generations of Neolithic Farmers», Nature 632, 2024"}
+  - {id: eulau, tipo: secondaria, citazione: "W. Haak et al., «Ancient DNA, Strontium isotopes, and osteological analyses shed light on social and kinship organization of the Later Stone Age», PNAS 105, 2008"}
+  - {id: narasimhan, tipo: secondaria, citazione: "V. M. Narasimhan et al., «The formation of human populations in South and Central Asia», Science 365, 2019"}
+  - {id: anthony, tipo: secondaria, citazione: "D. W. Anthony, The Horse, the Wheel, and Language, 2007", nota: "Sostenitore dell’origine dalla steppa."}
+  - {id: heggarty, tipo: secondaria, citazione: "P. Heggarty et al., «Language trees with sampled ancestors support a hybrid model for the origin of Indo-European languages», Science 381, 2023"}
+  - {id: heyd, tipo: secondaria, citazione: "V. Heyd, «Kossinna’s smile», Antiquity 91, 2017"}

@@ -3,27 +3,27 @@
 # È una scelta redazionale, non un elenco completo della storia. Ogni scheda deve comparire una sola volta.
 - epoca: Prima del 3000 a.C.
   eventi:
-    - {quando: "3,3 milioni di anni fa", titolo: "I primi strumenti di pietra"}
-    - {quando: "forse 1 milione di anni fa", titolo: "Il controllo del fuoco"}
-    - {quando: "circa 300.000 anni fa", titolo: "La nascita di Homo sapiens in Africa"}
+    - strumenti-pietra
+    - fuoco
+    - homo-sapiens
+    - prime-immagini
     - sahul
     - uscita-africa
-    - {quando: "da circa 50.000 anni fa", titolo: "Le prime immagini: Sulawesi e Chauvet"}
     - popolamento-americhe
-    - {quando: "circa 9500 a.C.", titolo: "I santuari di Göbekli Tepe"}
+    - gobekli-tepe
     - agricoltura
-    - {quando: "circa 5000 a.C.", titolo: "La fusione dei metalli"}
-    - {quando: "circa 3500 a.C.", titolo: "Uruk, le prime città e la schiavitù"}
-    - {quando: "circa 3300 a.C.", titolo: "L’invenzione della scrittura"}
+    - metalli
+    - uruk
+    - scrittura
 - epoca: 3000 a.C. – 500
   eventi:
-    - {quando: "circa 3100 a.C.", titolo: "L’unificazione dell’Egitto"}
+    - egitto-unificazione
+    - steppe
     - caral
     - austronesiani
     - bantu
-    - {quando: "circa 3000 a.C.", titolo: "Le migrazioni delle steppe e le lingue indoeuropee"}
-    - {quando: "2600-1900 a.C.", titolo: "Le città della valle dell’Indo"}
-    - {quando: "circa 2560 a.C.", titolo: "Le piramidi e chi le costruì"}
+    - indo
+    - piramidi
     - {quando: "circa 2334 a.C.", titolo: "Sargon di Akkad e il primo impero"}
     - {quando: "circa 1750 a.C.", titolo: "Le leggi di Hammurabi"}
     - {quando: "circa 1700-1100 a.C.", titolo: "Poverty Point, i terrapieni del Mississippi"}

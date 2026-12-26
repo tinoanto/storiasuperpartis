@@ -81,6 +81,7 @@ lettura:
 collegati:
   - {id: kalinga, nota: "Altro caso in cui la guerra è nota quasi solo dalle iscrizioni di un re."}
   - {id: adua, nota: "Anche qui una vittoria si misura sul risultato politico."}
+  - {id: egitto-unificazione, nota: "Dove nasce l’immagine del re che colpisce i nemici."}
 fonti:
   - {id: poema, tipo: primaria, citazione: "Poema, Bollettino e rilievi di Qadesh, templi di Abido, Luxor, Karnak, Abu Simbel e Ramesseum", nota: "Propaganda regale: preziosa, ma scritta per celebrare."}
   - {id: hattusili, tipo: primaria, citazione: "Testo di Hattusili III sulle campagne del fratello Muwatalli (KUB XXI 17)", nota: "La tavoletta è attestata. Il passo sulla sconfitta del re d’Egitto è stato riscontrato solo in citazioni indirette, non in un’edizione critica."}

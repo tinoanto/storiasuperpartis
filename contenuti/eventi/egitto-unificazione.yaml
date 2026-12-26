@@ -1,0 +1,99 @@
+id: egitto-unificazione
+titolo: L’unificazione dell’Egitto
+inizio: -3300
+fine: -2900
+dataTesto: tra circa 3300 e 2900 a.C.
+periodoLocale: Naqada III e I dinastia
+luoghi:
+  - {nome: Ieracompoli, lat: 25.1, lon: 32.8}
+  - {nome: Abido, lat: 26.2, lon: 31.9}
+  - {nome: Bassa Nubia, lat: 22, lon: 31.3}
+aree: [vicino-oriente-nord-africa, africa-subsahariana]
+temi: [guerre, religioni]
+inBreve: Lungo il Nilo capi rivali diventano un solo re, che si fa raffigurare mentre colpisce i nemici. Nasce uno degli Stati più duraturi della storia. Intorno alle tombe dei primi sovrani furono sepolte centinaia di servitori, e nuovi studi confermano che molti furono uccisi.
+antefatti:
+  - {quando: "circa 5000-4000 a.C.", testo: "Il Sahara si inaridisce. Pastori e contadini si concentrano lungo il Nilo.", fonti: [wengrow]}
+  - {quando: "3800-3300 a.C.", testo: "Nell’Alto Egitto crescono centri come Ieracompoli, Naqada e Abido, con tombe sempre più ricche.", fonti: [wengrow, wilkinson]}
+fatti:
+  - {testo: "La tavolozza di Narmer mostra un re con le corone dell’Alto e del Basso Egitto che abbatte un nemico, e file di decapitati.", fonti: [narmer]}
+  - {testo: "Le datazioni al radiocarbonio collocano l’inizio della I dinastia, con il re Aha, intorno al 3100 a.C.", fonti: [dee]}
+  - {testo: "Tombe e recinti di Djer ad Abido erano circondati da centinaia di sepolture minori.", fonti: [wilkinson, campbell]}
+  - {testo: "Uno studio del 2026 su 46 crani di Abido ha trovato colpi mortali nel 39 per cento dei casi.", fonti: [campbell]}
+potere:
+  rapporto: "Un capo con armi, scorte e culto contro centri più piccoli del Delta e della Nubia. Alla fine, un re considerato divino sopra tutti."
+  giustificazione: "Il re è Horus sulla terra e tiene lontano il caos."
+  riscontro: "L’immagine del nemico colpito fu ripetuta per tremila anni, anche senza guerre reali: era un programma. Le vittime nelle tombe invece sono reali."
+  fonti: [narmer, campbell, wengrow]
+bilancio:
+  vantaggio: "La corte e le famiglie vicine al re, che controllarono raccolti e scambi."
+  danno: "I servitori sacrificati, i vinti del Delta e le comunità della Bassa Nubia, scomparse dai resti archeologici in quel periodo."
+  prevale: "La monarchia egizia, durata con interruzioni quasi tremila anni."
+  fonti: [campbell, wilkinson, wengrow]
+prospettive:
+  - parte: Re dell’Alto Egitto
+    ruolo: vincitore
+    sintesi: Io unisco le Due Terre.
+    racconto: Narmer, Aha e i successori fecero incidere vittorie, feste e offerte agli dèi. La tradizione posteriore attribuì tutto a un solo fondatore, Menes.
+    voce: diretta
+    motivi:
+      obiettivi: "Controllare il Nilo, il Delta e le vie verso Levante e Nubia."
+      timori: "Rivali, cattive piene, il ritorno delle divisioni."
+      convinzioni: "L’ordine del mondo dipende dal re."
+    lente: "Sono immagini cerimoniali, non cronache."
+    fonti: [narmer, wilkinson]
+  - parte: Popolazioni del Delta e della Nubia
+    ruolo: sconfitto
+    sintesi: Per loro siamo il caos. Avevamo i nostri villaggi, i nostri morti, i nostri capi.
+    racconto: Nel Delta la cultura materiale del sud si diffonde già prima di Narmer, segno di contatti e non solo di guerra. In Nubia capi ricchi, sepolti a Qustul, commerciavano alla pari. Poco dopo l’unificazione le loro tracce si interrompono.
+    voce: altrui
+    motivi:
+      obiettivi: "Restare autonomi e continuare gli scambi."
+      timori: "Razzie, tributi, perdita del commercio con il sud."
+      convinzioni: "Poco note; alcuni simboli regali sembrano condivisi con gli egizi."
+    lente: "Li vediamo soprattutto come nemici legati nelle immagini del vincitore."
+    fonti: [williams, wengrow]
+  - parte: Servitori sepolti con i re
+    ruolo: vittima
+    sintesi: Dovevamo servirlo anche dopo la morte.
+    racconto: Molti erano giovani, alcuni con piccole stele con il proprio nome. C’erano donne, artigiani, nani, cani. Se qualcuno accettò, non possiamo saperlo, e i colpi alla testa parlano di uccisioni.
+    voce: altrui
+    motivi:
+      obiettivi: "Non li conosciamo."
+      timori: "Non li conosciamo. Presentare la loro morte come un onore è il punto di vista di chi li uccise."
+      convinzioni: "Forse condividevano l’idea di una vita dopo la morte accanto al re. È solo un’ipotesi."
+    fonti: [campbell, wilkinson]
+intreccio: "Il fiume univa già persone e merci. Il re trasformò quel legame in comando. A chi stava ai margini, o troppo vicino al trono, toccò pagarne il prezzo."
+vociMancanti: Mancano i contadini, che erano quasi tutti. I villaggi del Delta sono sepolti sotto metri di limo. La Bassa Nubia fu sommersa dalla diga di Assuan, dopo scavi di emergenza.
+valutazione:
+  consenso:
+    - {testo: "L’unificazione fu un processo di generazioni, non l’opera di un solo giorno.", fonti: [wengrow, wilkinson]}
+    - {testo: "I primi re furono accompagnati nella tomba da persone uccise. Quante, non è certo.", fonti: [campbell, wilkinson]}
+  contesi:
+    - {testo: "Se la tavolozza di Narmer ricordi una battaglia vera.", fonti: [narmer, wengrow]}
+    - {testo: "Quanto pesò la guerra rispetto a scambi e alleanze.", fonti: [wengrow, wilkinson]}
+    - {testo: "Se i simboli dei faraoni nacquero prima in Nubia. La tesi, proposta da Williams, oggi è sostenuta da pochi.", fonti: [williams, wengrow]}
+  miti:
+    - {mito: "L’Egitto fu fondato da invasori venuti da fuori.", realta: "Era un’idea di studiosi coloniali. I resti mostrano uno sviluppo locale, africano, con contatti esterni.", fonti: [wengrow]}
+certezza: {livello: medio, motivazione: "Esito e cronologia sono solidi. Battaglie e modi dell’unificazione sono incerti."}
+conseguenze:
+  breve:
+    - {testo: "Menfi diventa centro del regno. I sacrifici di servitori finiscono con la I dinastia.", fonti: [wilkinson, campbell]}
+  lungo:
+    - {testo: "Un’amministrazione unica rende possibili grandi opere, come le piramidi.", fonti: [wilkinson]}
+    - {testo: "La Nubia resta per secoli terra di spedizioni egizie, finché i re di Kush conquisteranno a loro volta l’Egitto.", fonti: [williams, wilkinson]}
+lettura:
+  testo:
+    - "Per i re fu la vittoria dell’ordine sul caos. Per nubiani e gente del Delta, il caos erano loro. Per i servitori di Djer l’ordine finì in una fossa accanto alla tomba."
+    - "L’Egitto unito diede sicurezza e continuità a milioni di persone. Questo non rende innocuo il modo in cui il potere si presentò fin dall’inizio: con una mazza alzata."
+  fonti: [narmer, campbell, wengrow, williams]
+collegati:
+  - {id: piramidi, nota: "Il potere dei re cinque secoli dopo."}
+  - {id: scrittura, nota: "I primi segni egizi vengono dalle stesse tombe."}
+  - {id: qadesh, nota: "Lo stesso gesto del re che colpisce, quasi duemila anni dopo."}
+fonti:
+  - {id: narmer, tipo: primaria, citazione: "Tavolozza di Narmer, Ieracompoli, circa 3100 a.C.", nota: "Oggetto cerimoniale del vincitore."}
+  - {id: campbell, tipo: primaria, citazione: "R. Campbell, studio dei crani di Umm el-Qa’ab, Frontiers in Environmental Archaeology, 2026", nota: "Pubblica l’esame dei resti scavati da Petrie. Consultato attraverso sintesi."}
+  - {id: dee, tipo: secondaria, citazione: "M. Dee et al., «An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling», Proceedings of the Royal Society A 469, 2013"}
+  - {id: wengrow, tipo: secondaria, citazione: "D. Wengrow, The Archaeology of Early Egypt, 2006"}
+  - {id: wilkinson, tipo: secondaria, citazione: "T. A. H. Wilkinson, Early Dynastic Egypt, 1999"}
+  - {id: williams, tipo: secondaria, citazione: "B. B. Williams, The A-Group Royal Cemetery at Qustul: Cemetery L, 1986", nota: "Scavatore e sostenitore dell’origine nubiana di alcuni simboli regali."}
