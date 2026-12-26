@@ -1,0 +1,127 @@
+id: fascismo
+titolo: "Il fascismo italiano"
+inizio: 1919
+fine: 1943
+dataTesto: "1922-1943"
+periodoLocale: "Regno d’Italia"
+luoghi:
+  - {nome: "Milano", lat: 45.46, lon: 9.19}
+  - {nome: "Roma", lat: 41.9, lon: 12.5}
+  - {nome: "Ferrara", lat: 44.84, lon: 11.62}
+  - {nome: "Ventotene", lat: 40.8, lon: 13.43}
+aree: [europa]
+temi: [diritti, economia, guerre]
+inBreve: "Dopo la guerra l’Italia è piena di reduci, debiti e scioperi. Squadre armate, pagate anche da proprietari terrieri, bruciano sedi sindacali e picchiano chi vota a sinistra. Il re potrebbe fermarle e chiama al governo il loro capo. In quattro anni finisce la libertà. La dittatura ha un consenso reale, e porta il paese a guerre di conquista, leggi razziali e rovina."
+antefatti:
+  - {quando: "1915-1918", testo: "L’Italia entra in guerra per Trento, Trieste e altre terre promesse. Muoiono oltre 600.000 soldati.", fonti: [tasca, defelice], evento: grande-guerra}
+  - {quando: "1919-1920", testo: "Operai occupano le fabbriche, contadini le terre. Si parla di vittoria mutilata. La Russia fa sperare alcuni e spaventa altri.", fonti: [tasca], evento: rivoluzione-russa}
+fatti:
+  - {testo: "Tra il 1920 e il 1922 le squadre fasciste distrussero centinaia di sedi socialiste, cattoliche e sindacali e uccisero molte centinaia di persone. Anche i socialisti uccisero fascisti, in numero minore.", fonti: [tasca, matteotti]}
+  - {testo: "Il 28 ottobre 1922, durante la marcia su Roma, il re Vittorio Emanuele III rifiutò di firmare lo stato d’assedio e poi incaricò Mussolini.", fonti: [tasca, defelice]}
+  - {testo: "Il 10 giugno 1924 il deputato Giacomo Matteotti fu rapito e ucciso dopo aver denunciato le violenze elettorali. Il 3 gennaio 1925 Mussolini se ne assunse la responsabilità politica.", fonti: [matteotti, mussolini]}
+  - {testo: "Un tribunale speciale condannò circa 4.600 antifascisti, e oltre 10.000 persone furono mandate al confino.", fonti: [tribunale]}
+  - {testo: "Nel 1938 il regime tolse agli ebrei scuola, lavoro e diritti.", fonti: [leggi1938, collotti]}
+  - {testo: "Il 10 giugno 1940 Mussolini dichiarò guerra a Francia e Gran Bretagna. Fu destituito il 25 luglio 1943.", fonti: [mussolini, defelice]}
+potere:
+  rapporto: "Squadre armate tollerate da prefetti e carabinieri contro leghe di braccianti. Poi uno Stato di polizia contro singoli."
+  giustificazione: "Salvare l’Italia dal bolscevismo."
+  riscontro: "Nel 1922 l’ondata di scioperi era già finita. Il regime colpì anche liberali e cattolici."
+  fonti: [tasca, matteotti]
+bilancio:
+  vantaggio: "Agrari e industriali, con salari bassi e sindacati sciolti. I dirigenti del partito. La Chiesa, con i Patti del 1929."
+  danno: "Oppositori, braccianti, minoranze slave, ebrei. Fuori dai confini libici, etiopi, jugoslavi, greci."
+  prevale: "Il regime, fino alla sconfitta militare."
+  fonti: [tribunale, collotti, tasca]
+prospettive:
+  - parte: "Mussolini e i fascisti"
+    ruolo: responsabile
+    sintesi: "Tutto nello Stato, niente al di fuori dello Stato."
+    racconto: "Ex socialista, Mussolini adattava il programma a chi ascoltava. Molti squadristi erano reduci e studenti convinti di rifare la nazione. Promisero ordine dopo averlo distrutto."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere assoluto, impero."
+      timori: "Il socialismo, la mediocrità, la noia della pace."
+      convinzioni: "La violenza rigenera i popoli."
+    fonti: [mussolini, defelice]
+  - parte: "Re, liberali, industriali e agrari"
+    ruolo: terzo
+    sintesi: "Lo useremo per qualche mese, poi tornerà tutto normale."
+    racconto: "Giolitti lo accolse nelle proprie liste nel 1921. Molti deputati votarono la fiducia. Pensavano di domarlo, e di liberarsi intanto delle leghe rosse."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine e proprietà."
+      timori: "La rivoluzione."
+      convinzioni: "Il parlamento può aspettare."
+    fonti: [tasca, albertini]
+  - parte: "Antifascisti"
+    ruolo: sconfitto
+    sintesi: "Uccidete me, ma l’idea che è in me non la ucciderete mai."
+    racconto: "La frase è attribuita a Matteotti. Gramsci scrisse i Quaderni in carcere. Gli anarchici, i comunisti e Giustizia e Libertà continuarono in clandestinità. Da Ventotene un manifesto immaginò un’Europa federale."
+    voce: diretta
+    motivi:
+      obiettivi: "Libertà, giustizia sociale."
+      timori: "Che la gente si abituasse."
+      convinzioni: "Il fascismo non è una parentesi, ha radici."
+    fonti: [matteotti, gramsci]
+  - parte: "Italiani comuni"
+    ruolo: terzo
+    sintesi: "Prendo la tessera, se no non lavoro."
+    racconto: "La polizia registrava le voci dei mercati. Ci furono adesione sincera, per le bonifiche, le colonie estive e l’impero, e molto adattamento. Alle operaie il regime dimezzò i salari e chiese figli."
+    voce: altrui
+    motivi:
+      obiettivi: "Lavoro, tranquillità."
+      timori: "La denuncia del vicino."
+      convinzioni: "Il Duce non sa cosa fanno i suoi."
+    fonti: [defelice, collotti]
+  - parte: "Slavi e ebrei italiani"
+    ruolo: vittima
+    sintesi: "Ero italiano, mi hanno detto che non lo ero più."
+    racconto: "A sloveni e croati si vietarono lingua e cognomi già negli anni 1920. Nel 1938 professori e bambini ebrei furono cacciati da scuola. Alcuni erano stati fascisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare cittadini."
+      timori: "Il silenzio dei colleghi."
+      convinzioni: "La patria non può farci questo."
+    fonti: [leggi1938, collotti]
+intreccio: "La guerra insegnò a molti a risolvere i conflitti con le armi. I proprietari pagarono le squadre per riprendersi i campi, lo Stato chiuse gli occhi, il re ebbe paura. Ogni passo sembrò reversibile a chi lo permise."
+vociMancanti: "I braccianti del Ferrarese bastonati senza che nessuno scrivesse il loro nome. Gli omosessuali al confino. Le popolazioni delle colonie, di cui in Italia si parla ancora poco."
+valutazione:
+  consenso:
+    - {testo: "Il fascismo andò al potere con la violenza e con il consenso delle istituzioni, insieme.", fonti: [tasca, defelice]}
+  contesi:
+    - {testo: "Quanto fu ampio il consenso. De Felice lo giudicò molto forte tra il 1929 e il 1936. Altri ricordano che senza libertà non si può misurare.", fonti: [defelice, collotti]}
+    - {testo: "Quanto il razzismo del 1938 dipese da Hitler. Le leggi nelle colonie lo precedevano.", fonti: [collotti, leggi1938]}
+  miti:
+    - {mito: "Mussolini ha fatto anche cose buone, come le pensioni.", realta: "La previdenza sociale nacque prima, tra il 1898 e il 1919. Il regime la riorganizzò e se ne servì.", fonti: [inps]}
+    - {mito: "Le leggi razziali furono imposte dalla Germania.", realta: "Nessun documento mostra una richiesta tedesca. Fu una scelta italiana.", fonti: [collotti]}
+certezza: {livello: alto, motivazione: "Archivi di polizia, atti parlamentari e stampa sono conservati. Discusso è il grado di consenso."}
+conseguenze:
+  breve:
+    - {testo: "Il fascismo diventa un modello per movimenti di destra in Europa e in America Latina.", fonti: [defelice]}
+  lungo:
+    - {testo: "Dopo il 1943 l’Italia è occupata dai tedeschi e divisa da una guerra civile e di liberazione.", fonti: [collotti]}
+    - {testo: "Molti funzionari restano al loro posto. I crimini nelle colonie e nei Balcani non sono processati.", fonti: [collotti]}
+lettura:
+  testo:
+    - "Si può capire il reduce senza lavoro e il proprietario impaurito. Matteotti fece i nomi dei morti ammazzati in parlamento, e non mancò chi sapeva. Il fascismo vinse quando chi poteva fermarlo decise che gli serviva."
+    - "Una dittatura può costruire strade e avere folle in piazza. Quelle folle dicono qualcosa sul consenso, e i registri del confino dicono che cosa succedeva a chi non applaudiva. I due documenti vanno letti insieme."
+  fonti: [matteotti, mussolini, gramsci, tasca, defelice]
+collegati:
+  - {id: unita-italia, nota: "Uno Stato nato con poca partecipazione popolare."}
+  - {id: grande-guerra, nota: "Il conflitto che formò gli squadristi."}
+  - {id: libia, nota: "La violenza del regime nella colonia."}
+  - {id: rivoluzione-russa, nota: "La speranza e la paura di quegli anni."}
+  - {id: nazismo, nota: "Il regime che lo prese a modello e poi lo trascinò."}
+  - {id: etiopia-1935, nota: "La guerra coloniale del regime."}
+  - {id: guerra-spagna, nota: "L’intervento in Spagna."}
+fonti:
+  - {id: matteotti, tipo: primaria, citazione: "Giacomo Matteotti, Un anno di dominazione fascista, 1924, e discorso alla Camera, 30 maggio 1924", nota: "Vittima del regime."}
+  - {id: mussolini, tipo: primaria, citazione: "Benito Mussolini, discorsi, 28 ottobre 1925, 3 gennaio 1925 e 10 giugno 1940", nota: "Il responsabile."}
+  - {id: gramsci, tipo: primaria, citazione: "Antonio Gramsci, Quaderni e Lettere dal carcere, 1926-1937"}
+  - {id: albertini, tipo: primaria, citazione: "Atti della Camera e del Senato, novembre 1922"}
+  - {id: tribunale, tipo: primaria, citazione: "Sentenze del Tribunale speciale per la difesa dello Stato, 1927-1943"}
+  - {id: leggi1938, tipo: primaria, citazione: "Regio decreto legge n. 1728, 17 novembre 1938"}
+  - {id: inps, tipo: primaria, citazione: "INPS, cronologia istituzionale della previdenza italiana"}
+  - {id: tasca, tipo: secondaria, citazione: "A. Tasca, Nascita e avvento del fascismo, 1938", nota: "Storico antifascista ed ex dirigente comunista."}
+  - {id: defelice, tipo: secondaria, citazione: "R. De Felice, Mussolini, 1965-1997", nota: "Tesi sul consenso molto discussa."}
+  - {id: collotti, tipo: secondaria, citazione: "E. Collotti, Il fascismo e gli ebrei, 2003"}

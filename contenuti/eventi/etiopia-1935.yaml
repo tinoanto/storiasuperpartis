@@ -1,0 +1,122 @@
+id: etiopia-1935
+titolo: "L’aggressione italiana all’Etiopia"
+inizio: 1935
+fine: 1941
+dataTesto: "1935-1941"
+periodoLocale: "impero d’Etiopia"
+luoghi:
+  - {nome: "Adua", lat: 14.16, lon: 38.89}
+  - {nome: "Addis Abeba", lat: 9.03, lon: 38.74}
+  - {nome: "Debre Libanos", lat: 9.71, lon: 38.85}
+  - {nome: "Amba Aradam", lat: 13.33, lon: 39.52}
+aree: [africa-subsahariana, europa]
+temi: [guerre, colonialismo, diritti]
+inBreve: "Uno Stato africano indipendente, membro della Società delle Nazioni, è invaso senza dichiarazione di guerra. Gli aerei italiani spruzzano iprite su soldati, villaggi e ospedali. L’imperatore va a Ginevra a chiedere che valgano le regole, e viene fischiato. Dopo un attentato gli italiani uccidono per tre giorni gli abitanti di Addis Abeba. Nessuno sarà mai processato."
+antefatti:
+  - {quando: "1896", testo: "L’Etiopia sconfigge l’Italia ad Adua. In Italia molti vogliono vendicarsi.", fonti: [delboca, zewde], evento: adua}
+  - {quando: "1922-1934", testo: "Mussolini cerca un impero. L’Etiopia entra nella Società delle Nazioni e promette di abolire la schiavitù, che esiste ancora.", fonti: [zewde, delboca], evento: fascismo}
+fatti:
+  - {testo: "Il 3 ottobre 1935 circa 100.000 soldati passarono il confine. Con le truppe coloniali diventarono quasi mezzo milione.", fonti: [badoglio, delboca]}
+  - {testo: "L’aviazione lanciò centinaia di tonnellate di gas, vietati dal protocollo firmato nel 1925. Mussolini li autorizzò per telegramma.", fonti: [telegrammi, junod]}
+  - {testo: "La Società delle Nazioni votò sanzioni senza petrolio e senza chiudere Suez.", fonti: [selassie, delboca]}
+  - {testo: "Addis Abeba cadde il 5 maggio 1936. La resistenza continuò nelle regioni.", fonti: [badoglio, zewde]}
+  - {testo: "Dal 19 febbraio 1937, dopo un attentato al viceré Graziani, soldati e civili italiani uccisero migliaia di persone nella capitale. Lo storico Ian Campbell stima circa 19.000 morti, altre stime vanno da poche migliaia ai 30.000 indicati dall’Etiopia.", fonti: [campbell, sava]}
+  - {testo: "A maggio furono fucilati a Debre Libanos monaci e pellegrini. I telegrammi italiani ne contano 449, Campbell oltre 1.500.", fonti: [telegrammi, campbell]}
+potere:
+  rapporto: "Aerei, carri e gas contro un esercito quasi senza aviazione."
+  giustificazione: "Portare la civiltà e abolire la schiavitù."
+  riscontro: "L’Italia l’abolì per decreto e introdusse il lavoro obbligatorio e la separazione razziale. L’aggressione violava i trattati firmati da Roma."
+  fonti: [telegrammi, selassie, delboca]
+bilancio:
+  vantaggio: "Il regime, al massimo del consenso. Le imprese stradali."
+  danno: "Gli etiopi, contadini soprattutto, monaci e giovani istruiti, uccisi di proposito."
+  prevale: "L’Italia per cinque anni, poi gli etiopi con i britannici."
+  fonti: [campbell, zewde, delboca]
+prospettive:
+  - parte: "Mussolini e i comandi italiani"
+    ruolo: responsabile
+    sintesi: "Autorizzo l’impiego del gas come ultima ragione."
+    racconto: "I telegrammi parlano di politica del terrore e di sterminio. Badoglio e Graziani ebbero titoli e ville. Alcuni ufficiali protestarono in privato."
+    voce: diretta
+    motivi:
+      obiettivi: "Impero, prestigio, terra per emigranti."
+      timori: "Un’altra Adua."
+      convinzioni: "Un popolo giovane ha diritto al suo posto."
+    fonti: [telegrammi, badoglio]
+  - parte: "Haile Selassie"
+    ruolo: sconfitto
+    sintesi: "Oggi tocca a noi, domani toccherà a voi."
+    racconto: "A Ginevra, il 30 giugno 1936, giornalisti italiani lo coprirono di fischi. Descrisse la pioggia che bruciava uomini e bestiame. In patria era un sovrano assoluto."
+    voce: diretta
+    motivi:
+      obiettivi: "Che i trattati valessero per tutti."
+      timori: "L’abbandono."
+      convinzioni: "Dio e la storia ricorderanno il vostro giudizio."
+    fonti: [selassie]
+  - parte: "Partigiani e civili etiopi"
+    ruolo: vittima
+    sintesi: "Si combatteva anche con le unghie."
+    racconto: "Donne come Shewareged Gedle portarono armi e notizie. Temesgen Gebre raccontò i giorni della strage tra i cadaveri. I patrioti tennero in scacco gli italiani fuori dalle città."
+    voce: diretta
+    motivi:
+      obiettivi: "Cacciare l’occupante."
+      timori: "L’aereo, il rogo delle capanne."
+      convinzioni: "La nostra terra non è mai stata colonia."
+    fonti: [zewde, temesgen]
+  - parte: "Soldati coloniali e coloni italiani"
+    ruolo: terzo
+    sintesi: "Mi avevano promesso un podere, ho trovato una guerra."
+    racconto: "Decine di migliaia di eritrei, libici e somali combatterono per l’Italia. Tra gli italiani ci fu chi uccise e chi nascose vicini etiopi."
+    voce: altrui
+    motivi:
+      obiettivi: "Paga, terra, ritorno."
+      timori: "L’imboscata."
+      convinzioni: "Sono ordini."
+    fonti: [sava, delboca]
+  - parte: "Testimoni stranieri"
+    ruolo: osservatore
+    sintesi: "Vidi uomini senza faccia che chiedevano acqua."
+    racconto: "Marcel Junod della Croce Rossa curò gli ustionati. Il comitato di Ginevra tacque per non perdere i rapporti con Roma. Il medico ungherese Sáva descrisse la strage di Addis Abeba."
+    voce: diretta
+    interessi: "Curare e testimoniare."
+    fonti: [junod, sava]
+intreccio: "Londra e Parigi non volevano spingere l’Italia verso Hitler, e sacrificarono un paese africano. L’Italia andò da Hitler lo stesso. Chi aveva fondato la sicurezza collettiva mostrò che valeva solo per alcuni."
+vociMancanti: "Le donne ridotte a concubine dei soldati e i figli rifiutati. I deportati nei campi di Danane e Nocra. I pastori della Somalia. Gli ebrei d’Etiopia sotto le leggi razziali."
+valutazione:
+  consenso:
+    - {testo: "L’Italia usò armi chimiche. Il ministero della Difesa lo ammise ufficialmente nel 1996.", fonti: [telegrammi, difesa, delboca]}
+  contesi:
+    - {testo: "Quanti etiopi morirono. Il governo etiope dichiarò 760.000 vittime. Molti storici ritengono la cifra impossibile da verificare.", fonti: [memorandum, delboca]}
+    - {testo: "Quanti furono uccisi ad Addis Abeba nel 1937.", fonti: [campbell, sava]}
+  miti:
+    - {mito: "Italiani brava gente.", realta: "Le stragi, i gas e il campo di Danane sono documentati da ordini italiani.", fonti: [telegrammi, delboca]}
+    - {mito: "L’Italia portò le strade a un paese senza storia.", realta: "Ne costruì molte per l’esercito. L’Etiopia aveva una letteratura scritta da oltre quindici secoli.", fonti: [zewde]}
+certezza: {livello: alto, motivazione: "I telegrammi italiani confermano i crimini. I totali sono incerti."}
+conseguenze:
+  breve:
+    - {testo: "Italia e Germania si avvicinano. Nasce l’Asse.", fonti: [delboca]}
+  lungo:
+    - {testo: "La Gran Bretagna blocca la consegna di Badoglio e Graziani. Nessun criminale di guerra italiano è processato per l’Etiopia.", fonti: [memorandum, campbell]}
+    - {testo: "Nel 2005 Roma restituisce l’obelisco di Aksum. Nel 2012 ad Affile si inaugura un sacrario a Graziani.", fonti: [delboca, campbell]}
+lettura:
+  testo:
+    - "L’imperatore chiese alla Società delle Nazioni di applicare il proprio statuto. Aveva ragione secondo la legge che i membri avevano scritto. Gli risposero con comprensione e gli tolsero le sanzioni all’Italia cinque giorni dopo."
+    - "Del Boca documentò i gas, e per trent’anni reduci e giornali gli diedero del bugiardo. Lo smentiva anche Indro Montanelli, che in Etiopia c’era stato. Nel 1996, davanti alle carte, Montanelli riconobbe l’errore."
+  fonti: [telegrammi, selassie, junod, campbell, zewde]
+collegati:
+  - {id: adua, nota: "La sconfitta che si voleva vendicare."}
+  - {id: fascismo, nota: "Il regime che decise la guerra."}
+  - {id: libia, nota: "I metodi già usati da Graziani."}
+  - {id: aksum, nota: "La civiltà antica del paese invaso."}
+fonti:
+  - {id: telegrammi, tipo: primaria, citazione: "Telegrammi di Mussolini, Badoglio, Graziani e Maletti, 1935-1937, Archivio centrale dello Stato", nota: "Ammissione dei responsabili."}
+  - {id: badoglio, tipo: primaria, citazione: "Pietro Badoglio, La guerra d’Etiopia, 1936"}
+  - {id: selassie, tipo: primaria, citazione: "Haile Selassie, discorso alla Società delle Nazioni, 30 giugno 1936"}
+  - {id: junod, tipo: primaria, citazione: "Marcel Junod, Il terzo combattente, 1947", nota: "Delegato della Croce Rossa, testimone."}
+  - {id: sava, tipo: primaria, citazione: "Ladislas Sáva, testimonianza sulla strage di Addis Abeba, edita nel 1940", nota: "Medico ungherese."}
+  - {id: temesgen, tipo: primaria, citazione: "Temesgen Gebre, La mia vita, autobiografia", nota: "Voce etiope."}
+  - {id: memorandum, tipo: primaria, citazione: "Governo etiope, memorandum alla conferenza di Parigi, 1946", nota: "Cifre di parte."}
+  - {id: difesa, tipo: primaria, citazione: "Ministero della Difesa italiano, risposta al parlamento, 7 febbraio 1996"}
+  - {id: delboca, tipo: secondaria, citazione: "A. Del Boca, La guerra d’Abissinia, 1965, e I gas di Mussolini, 1996"}
+  - {id: campbell, tipo: secondaria, citazione: "I. Campbell, The Addis Ababa Massacre, 2017, e The Massacre of Debre Libanos, 2014"}
+  - {id: zewde, tipo: secondaria, citazione: "Bahru Zewde, A History of Modern Ethiopia, 1991", nota: "Storico etiope."}

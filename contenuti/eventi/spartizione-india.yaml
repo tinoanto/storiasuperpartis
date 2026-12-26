@@ -105,6 +105,7 @@ collegati:
   - {id: moghul, nota: "Un passato usato da entrambe le parti."}
   - {id: rivolta-1857, nota: "Le radici della politica britannica in India."}
   - {id: greco-turca, nota: "Il precedente citato per dividere i popoli."}
+  - {id: gandhi, nota: "La lotta che la precedette."}
 fonti:
   - {id: lahore, tipo: primaria, citazione: "Lega musulmana, risoluzione di Lahore, marzo 1940", nota: "Il testo non contiene la parola Pakistan."}
   - {id: jinnah, tipo: primaria, citazione: "M. A. Jinnah, discorso all’Assemblea costituente del Pakistan, 11 agosto 1947"}

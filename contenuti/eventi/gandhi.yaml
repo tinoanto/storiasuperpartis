@@ -1,0 +1,123 @@
+id: gandhi
+titolo: "Gandhi e la disobbedienza civile"
+inizio: 1919
+fine: 1947
+dataTesto: "1919-1947"
+periodoLocale: "India britannica"
+luoghi:
+  - {nome: "Amritsar", lat: 31.62, lon: 74.88}
+  - {nome: "Dandi", lat: 20.89, lon: 72.8}
+  - {nome: "Pune", lat: 18.52, lon: 73.86}
+  - {nome: "Delhi", lat: 28.61, lon: 77.21}
+aree: [asia-meridionale]
+temi: [diritti, colonialismo, religioni]
+inBreve: "Un avvocato in tunica cammina per quasi quattrocento chilometri e raccoglie un pugno di sale. È vietato, perché il sale è monopolio inglese. Milioni lo imitano e si fanno arrestare senza alzare le mani. L’impero scopre di dipendere dall’obbedienza dei sudditi. Dentro l’India altri gli rimproverano di chiedere troppa pazienza agli ultimi, e di parlare a loro nome."
+antefatti:
+  - {quando: "1857-1914", testo: "Dopo la grande rivolta l’India passa alla Corona. Nasce il Congresso nazionale. In Sudafrica Gandhi, vittima di leggi razziali, elabora il satyagraha, la forza della verità.", fonti: [gandhi, guha], evento: rivolta-1857}
+  - {quando: "1914-1919", testo: "Oltre un milione di indiani serve in guerra. In cambio arrivano leggi speciali con il carcere senza processo.", fonti: [guha], evento: grande-guerra}
+fatti:
+  - {testo: "Il 13 aprile 1919, ad Amritsar, il generale Dyer fece sparare su una folla chiusa in un giardino. L’inchiesta britannica contò 379 morti, quella indiana circa 1.000.", fonti: [hunter]}
+  - {testo: "Nel 1922 Gandhi sospese la campagna dopo che una folla a Chauri Chaura aveva bruciato vivi 22 poliziotti.", fonti: [gandhi, guha]}
+  - {testo: "Dal 12 marzo al 6 aprile 1930 marciò fino al mare di Dandi. Furono arrestate oltre 60.000 persone.", fonti: [miller, guha]}
+  - {testo: "Nel 1932 digiunò contro collegi elettorali separati per i dalit. Ambedkar, il loro capo, cedette e ottenne seggi riservati.", fonti: [ambedkar, guha]}
+  - {testo: "Nel 1942 il movimento Lasciate l’India fu represso con decine di migliaia di arresti e almeno un migliaio di morti.", fonti: [guha, sarkar]}
+  - {testo: "Il 30 gennaio 1948 Gandhi fu ucciso da Nathuram Godse, estremista indù.", fonti: [godse]}
+potere:
+  rapporto: "Un impero con esercito, prigioni e tribunali contro folle disarmate. Dentro l’India, caste alte sopra i dalit."
+  giustificazione: "Per Londra: educare gli indiani all’autogoverno, per gradi."
+  riscontro: "L’autogoverno fu rinviato per decenni. L’India pagava l’esercito che la occupava."
+  fonti: [hunter, guha, sarkar]
+bilancio:
+  vantaggio: "I movimenti di molti paesi, che ne impararono il metodo. Le classi medie e i proprietari vicini al Congresso."
+  danno: "Le vittime della repressione. I dalit, a cui restò promessa l’uguaglianza."
+  prevale: "L’indipendenza, nel 1947, con la spartizione."
+  fonti: [ambedkar, guha, sarkar]
+prospettive:
+  - parte: "Gandhi e il Congresso"
+    ruolo: vincitore
+    sintesi: "L’indipendenza comincia quando smettiamo di aver paura."
+    racconto: "Voleva convertire l’avversario, non sconfiggerlo. Filava il cotone contro le fabbriche inglesi. Ammise errori enormi. Da giovane, in Sudafrica, aveva scritto parole razziste sugli africani."
+    voce: diretta
+    motivi:
+      obiettivi: "Autogoverno, unità tra indù e musulmani, villaggi."
+      timori: "La violenza dei suoi."
+      convinzioni: "I mezzi sono il fine."
+    fonti: [gandhi, guha]
+  - parte: "Governo britannico"
+    ruolo: responsabile
+    sintesi: "Sembra un fachiro seminudo che sale i gradini del palazzo."
+    racconto: "Lo disse Churchill, con disprezzo. Il viceré Irwin invece trattò con lui. Dyer ricevette in patria una colletta di sostegno e una censura ufficiale."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere l’India, o almeno il suo commercio."
+      timori: "Un altro 1857."
+      convinzioni: "Senza di noi si sbraneranno."
+    fonti: [hunter, churchill]
+  - parte: "Ambedkar e i dalit"
+    ruolo: sconfitto
+    sintesi: "Mahatma, io non ho patria."
+    racconto: "Gandhi chiamava gli intoccabili figli di Dio e andava a vivere tra loro. Ambedkar voleva diritti, non carità, e la fine delle caste. Scrisse poi buona parte della costituzione."
+    voce: diretta
+    motivi:
+      obiettivi: "Abolizione delle caste, rappresentanza propria."
+      timori: "Un’India libera in mano ai bramini."
+      convinzioni: "La libertà politica senza quella sociale è vuota."
+    fonti: [ambedkar]
+  - parte: "Lega musulmana"
+    ruolo: terzo
+    sintesi: "Una maggioranza può essere un padrone."
+    racconto: "Jinnah era stato nel Congresso e lo lasciò nel 1920. Il linguaggio religioso di Gandhi lo inquietava. Nel 1940 la Lega chiese Stati separati."
+    voce: diretta
+    motivi:
+      obiettivi: "Garanzie, poi il Pakistan."
+      timori: "Essere minoranza per sempre."
+      convinzioni: "Siamo una nazione."
+    fonti: [jinnah, sarkar]
+  - parte: "Rivoluzionari e donne in marcia"
+    ruolo: protagonista
+    sintesi: "Per far sentire i sordi serve un forte rumore."
+    racconto: "Bhagat Singh lanciò una bomba dimostrativa e fu impiccato a ventitré anni. Subhas Chandra Bose cercò l’aiuto di Germania e Giappone. Sarojini Naidu guidò i volontari bastonati alle saline di Dharasana."
+    voce: diretta
+    motivi:
+      obiettivi: "Indipendenza subito."
+      timori: "Morire prima di vederla."
+      convinzioni: "Nessun impero si ritira per bontà."
+    fonti: [bhagat, miller]
+intreccio: "L’impero aveva bisogno di una buona immagine di sé, e la nonviolenza la colpì. Funzionò dove c’erano giornali e tribunali. La guerra mondiale, i debiti di Londra e l’ammutinamento della marina nel 1946 fecero il resto."
+vociMancanti: "Le donne dei villaggi che nascondevano i ricercati. I contadini musulmani del Bengala. I dalit che non furono invitati a parlare."
+valutazione:
+  consenso:
+    - {testo: "La mobilitazione di massa rese l’India molto difficile da governare.", fonti: [guha, sarkar]}
+  contesi:
+    - {testo: "Quanto l’indipendenza si dovette a Gandhi e quanto alla guerra e alla debolezza britannica.", fonti: [sarkar, guha]}
+    - {testo: "Se la religione nella sua politica avvicinò le masse o allontanò i musulmani.", fonti: [jinnah, sarkar]}
+  miti:
+    - {mito: "L’India si liberò senza violenza.", realta: "Ci furono attentati, ammutinamenti, repressioni, e alla fine le stragi della spartizione.", fonti: [sarkar, bhagat]}
+certezza: {livello: alto, motivazione: "Scritti, inchieste e giornali sono abbondanti. Si discute sul peso delle cause."}
+conseguenze:
+  breve:
+    - {testo: "Nel 1935 Londra concede governi provinciali elettivi.", fonti: [sarkar]}
+  lungo:
+    - {testo: "Martin Luther King e molti altri studiano il metodo.", fonti: [guha]}
+    - {testo: "L’assassino di Gandhi è oggi celebrato da alcuni gruppi nazionalisti indù.", fonti: [godse]}
+lettura:
+  testo:
+    - "Gandhi mostrò che chi domina ha bisogno di chi obbedisce. Ambedkar gli fece notare che valeva anche per le caste. Fu la critica più dura e la più fedele al suo principio."
+    - "Le saline di Dharasana furono descritte da un giornalista americano, Webb Miller. Nessuno dei colpiti alzò un braccio per ripararsi. Un impero che si diceva civile dovette leggerlo sui giornali."
+  fonti: [gandhi, ambedkar, hunter, miller, sarkar]
+collegati:
+  - {id: rivolta-1857, nota: "La rivolta armata di sessant’anni prima."}
+  - {id: spartizione-india, nota: "Come finì il dominio britannico."}
+  - {id: diritti-civili, nota: "Chi riprese il metodo in America."}
+  - {id: veda-caste, nota: "L’origine del sistema contestato da Ambedkar."}
+fonti:
+  - {id: gandhi, tipo: primaria, citazione: "M. K. Gandhi, Hind Swaraj, 1909, e autobiografia, 1927"}
+  - {id: ambedkar, tipo: primaria, citazione: "B. R. Ambedkar, Annihilation of Caste, 1936, e What Congress and Gandhi Have Done to the Untouchables, 1945", nota: "Voce dalit."}
+  - {id: hunter, tipo: primaria, citazione: "Disorders Inquiry Committee (commissione Hunter), rapporto, 1920, e inchiesta del Congresso, 1920"}
+  - {id: churchill, tipo: primaria, citazione: "Winston Churchill, discorso, 23 febbraio 1931"}
+  - {id: jinnah, tipo: primaria, citazione: "M. A. Jinnah, discorso di Lahore, 22 marzo 1940"}
+  - {id: bhagat, tipo: primaria, citazione: "Bhagat Singh, volantino del 8 aprile 1929 e Perché sono ateo, 1930"}
+  - {id: miller, tipo: primaria, citazione: "Webb Miller, corrispondenza United Press da Dharasana, 21 maggio 1930", nota: "Testimone americano."}
+  - {id: godse, tipo: primaria, citazione: "Nathuram Godse, dichiarazione al processo, novembre 1948", nota: "L’assassino spiega i propri motivi."}
+  - {id: guha, tipo: secondaria, citazione: "R. Guha, Gandhi: The Years That Changed the World, 2018"}
+  - {id: sarkar, tipo: secondaria, citazione: "S. Sarkar, Modern India 1885-1947, 1983"}

@@ -111,6 +111,7 @@ collegati:
   - {id: moghul, nota: "L’ultimo imperatore della dinastia."}
   - {id: crimea, nota: "La guerra appena finita, da cui vennero i soldati."}
   - {id: spartizione-india, nota: "L’uscita britannica, novant’anni dopo."}
+  - {id: gandhi, nota: "La lotta successiva, senza armi."}
 fonti:
   - {id: azamgarh, tipo: primaria, citazione: "Proclama di Azamgarh, 25 agosto 1857", nota: "Voce degli insorti."}
   - {id: zafar, tipo: primaria, citazione: "Atti del processo a Bahadur Shah Zafar, 1858"}

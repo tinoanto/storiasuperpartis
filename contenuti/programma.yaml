@@ -189,16 +189,16 @@
     - influenza-1918
     - trattati-1919
     - greco-turca
-    - {quando: "1922-1943", titolo: "Il fascismo italiano"}
-    - {quando: "1919-1947", titolo: "Gandhi e la disobbedienza civile"}
+    - fascismo
+    - gandhi
     - libia
-    - {quando: "1929-1939", titolo: "La grande depressione"}
-    - {quando: "1931-1945", titolo: "La guerra giapponese in Cina e Nanchino"}
+    - grande-depressione
+    - cina-nanchino
     - holodomor
-    - {quando: "1933-1939", titolo: "L’ascesa del nazismo"}
-    - {quando: "1935-1941", titolo: "L’aggressione italiana all’Etiopia"}
-    - {quando: "1936-1939", titolo: "La guerra civile spagnola"}
-    - {quando: "1936-1938", titolo: "Il Terrore staliniano e i gulag"}
+    - nazismo
+    - etiopia-1935
+    - guerra-spagna
+    - terrore-staliniano
     - {quando: "1939-1945", titolo: "La seconda guerra mondiale"}
     - shoah
     - {quando: "1935-1945", titolo: "Il porrajmos, lo sterminio di rom e sinti"}

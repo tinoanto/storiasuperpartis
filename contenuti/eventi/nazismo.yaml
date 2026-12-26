@@ -1,0 +1,141 @@
+id: nazismo
+titolo: "L’ascesa del nazismo"
+inizio: 1919
+fine: 1939
+dataTesto: "1933-1939"
+periodoLocale: "Germania, repubblica di Weimar e Terzo Reich"
+luoghi:
+  - {nome: "Monaco", lat: 48.14, lon: 11.58}
+  - {nome: "Berlino", lat: 52.52, lon: 13.4}
+  - {nome: "Dachau", lat: 48.27, lon: 11.47}
+  - {nome: "Norimberga", lat: 49.45, lon: 11.08}
+aree: [europa]
+temi: [diritti, economia, guerre]
+inBreve: "Hitler non prende mai la maggioranza in elezioni libere. Diventa cancelliere perché un gruppo di conservatori crede di poterlo usare. In sei mesi non esistono più partiti, sindacati e giornali liberi. Il regime toglie la disoccupazione preparando la guerra. Toglie agli ebrei un diritto alla volta, sotto gli occhi di tutti. Le potenze gli cedono un paese intero sperando nella pace."
+antefatti:
+  - {quando: "1918-1923", testo: "La Germania perde la guerra. I generali accusano i civili di averla pugnalata alle spalle. Il trattato di Versailles e l’iperinflazione alimentano rancore.", fonti: [evans, hitler], evento: trattati-1919}
+  - {quando: "1929-1932", testo: "La crisi porta sei milioni di disoccupati. Il centro si svuota, crescono nazisti e comunisti.", fonti: [evans, voti], evento: grande-depressione}
+fatti:
+  - {testo: "Nel luglio 1932 i nazisti ebbero il 37,3 per cento dei voti, a novembre il 33,1.", fonti: [voti]}
+  - {testo: "Il 30 gennaio 1933 il presidente Hindenburg nominò Hitler cancelliere, su consiglio di Papen e di altri conservatori.", fonti: [evans, papen]}
+  - {testo: "Dopo l’incendio del Reichstag un decreto sospese le libertà. Il 23 marzo il parlamento, senza i deputati comunisti arrestati, gli diede pieni poteri. Solo i socialdemocratici votarono contro.", fonti: [decreti1933, wels]}
+  - {testo: "A Dachau, il 22 marzo, aprì un campo per oppositori.", fonti: [evans]}
+  - {testo: "Le leggi di Norimberga del 1935 tolsero la cittadinanza agli ebrei. Dal 1933 circa 400.000 persone con disabilità o malattie furono sterilizzate a forza.", fonti: [norimberga, friedlander]}
+  - {testo: "Il 9 e 10 novembre 1938 furono distrutte sinagoghe e negozi. Furono arrestati circa 30.000 ebrei, centinaia morirono.", fonti: [klemperer, friedlander]}
+  - {testo: "Nel 1938 la Germania annesse l’Austria, poi i Sudeti con il consenso di Londra, Parigi e Roma. Nel marzo 1939 occupò Praga.", fonti: [monaco]}
+potere:
+  rapporto: "Uno Stato moderno con polizia e milizie contro minoranze piccole. Gli ebrei erano meno dell’1 per cento."
+  giustificazione: "Unità nazionale, riscatto da Versailles, difesa dal bolscevismo."
+  riscontro: "Nessun pericolo ebraico esisteva. Le riparazioni erano già state cancellate nel 1932."
+  fonti: [hitler, evans, voti]
+bilancio:
+  vantaggio: "Le industrie di armamenti. Chi comprò a poco aziende e case di ebrei. I funzionari promossi."
+  danno: "Ebrei, comunisti, socialdemocratici, disabili, omosessuali, rom, testimoni di Geova."
+  prevale: "Il regime, fino al 1945."
+  fonti: [friedlander, evans, klemperer]
+prospettive:
+  - parte: "Hitler e i nazisti"
+    ruolo: responsabile
+    sintesi: "La Germania sarà una potenza mondiale o non sarà."
+    racconto: "Hitler aveva scritto già nel 1925 che voleva terra a est e la rimozione degli ebrei. Goebbels ironizzò sulla democrazia che fornisce ai nemici i mezzi per distruggerla."
+    voce: diretta
+    motivi:
+      obiettivi: "Spazio vitale, purezza razziale."
+      timori: "La contaminazione, il bolscevismo ebraico, un’invenzione."
+      convinzioni: "La storia è lotta tra razze."
+    fonti: [hitler, goebbels]
+  - parte: "Conservatori e industriali"
+    ruolo: responsabile
+    sintesi: "In due mesi l’avremo stretto in un angolo fino a farlo squittire."
+    racconto: "La frase è riferita a Papen. Molti industriali cominciarono a finanziare Hitler soprattutto dopo la nomina. I generali apprezzarono il riarmo."
+    voce: diretta
+    motivi:
+      obiettivi: "Fine dei sindacati e del parlamento."
+      timori: "I comunisti."
+      convinzioni: "Le persone per bene restano al comando."
+    fonti: [papen, evans]
+  - parte: "Elettori e cittadini comuni"
+    ruolo: terzo
+    sintesi: "Finalmente qualcuno fa qualcosa."
+    racconto: "Interviste del dopoguerra a tedeschi comuni ricordano lavoro, gite e ordine. Il vicino che spariva era un argomento da evitare. Molti denunciarono spontaneamente."
+    voce: diretta
+    motivi:
+      obiettivi: "Lavoro, orgoglio."
+      timori: "Tornare al 1932."
+      convinzioni: "Non era compito mio."
+    fonti: [mayer, evans]
+  - parte: "Ebrei tedeschi"
+    ruolo: vittima
+    sintesi: "Io sono tedesco, i non tedeschi sono loro."
+    racconto: "Victor Klemperer, professore e veterano, annotò ogni divieto: la biblioteca, l’auto, il gatto. Circa metà degli ebrei emigrò prima del 1939. Molti paesi chiusero le porte, come mostrò la conferenza di Évian."
+    voce: diretta
+    motivi:
+      obiettivi: "Restare a casa, poi un visto."
+      timori: "L’alba e il campanello."
+      convinzioni: "La Germania di Goethe tornerà."
+    fonti: [klemperer, friedlander]
+  - parte: "Oppositori"
+    ruolo: sconfitto
+    sintesi: "Potete toglierci la libertà e la vita, non l’onore."
+    racconto: "Lo disse il socialdemocratico Otto Wels in parlamento, tra le grida delle SA. Socialdemocratici e comunisti si erano combattuti a lungo. I comunisti chiamavano gli altri socialfascisti."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la repubblica, o la rivoluzione."
+      timori: "La tortura, l’isolamento."
+      convinzioni: "La giustizia ha tempo."
+    fonti: [wels, evans]
+  - parte: "Londra e Parigi"
+    ruolo: terzo
+    sintesi: "Pace per il nostro tempo."
+    racconto: "Chamberlain fu accolto da una folla felice. La memoria della grande guerra era vicina. L’Unione Sovietica non fu invitata a Monaco, e i cecoslovacchi aspettarono la decisione in albergo."
+    voce: diretta
+    motivi:
+      obiettivi: "Evitare un’altra strage, prendere tempo."
+      timori: "I bombardamenti, il comunismo."
+      convinzioni: "Un uomo di Stato mantiene la parola."
+    fonti: [monaco]
+intreccio: "La sconfitta diede il rancore, la crisi diede i voti, i conservatori diedero la chiave. Ogni divieto fu accettato perché riguardava qualcun altro. Fuori dai confini ogni governo fece lo stesso ragionamento."
+vociMancanti: "Le persone sterilizzate, risarcite tardissimo. I bambini neri della Renania. Gli omosessuali, perseguitati con la stessa legge anche dopo il 1945."
+valutazione:
+  consenso:
+    - {testo: "Hitler arrivò al potere legalmente, con violenza nelle strade e con l’aiuto di élite conservatrici.", fonti: [evans, papen, voti]}
+    - {testo: "Il regime ebbe un largo consenso, ottenuto anche con il terrore.", fonti: [evans, mayer]}
+  contesi:
+    - {testo: "Quanto era già previsto lo sterminio. Alcuni storici vedono un progetto coerente, altri una radicalizzazione per tappe.", fonti: [friedlander, evans]}
+    - {testo: "Se fermarlo prima, nel 1936 o nel 1938, sarebbe stato possibile.", fonti: [monaco, evans]}
+  miti:
+    - {mito: "Hitler fu eletto dalla maggioranza dei tedeschi.", realta: "Non superò mai il 37 per cento in elezioni libere, e il 44 nel marzo 1933, già sotto intimidazione.", fonti: [voti]}
+    - {mito: "Costruì le autostrade e tolse la disoccupazione.", realta: "Le autostrade erano già progettate e pesarono poco. Contarono il riarmo e l’esclusione di donne ed ebrei dalle liste.", fonti: [evans, tooze]}
+certezza: {livello: alto, motivazione: "Documenti del regime, diari e statistiche elettorali sono abbondanti."}
+conseguenze:
+  breve:
+    - {testo: "Il 23 agosto 1939 Germania e Unione Sovietica firmano un patto con una clausola segreta per dividersi la Polonia.", fonti: [patto]}
+    - {testo: "Il 1° settembre la Germania invade la Polonia.", fonti: [evans]}
+  lungo:
+    - {testo: "Molte costituzioni del dopoguerra, come quella tedesca, sono scritte per impedire che si ripeta.", fonti: [evans]}
+lettura:
+  testo:
+    - "Dire che i tedeschi furono ingannati li assolve troppo. Dire che erano fatti così spiega troppo poco. Un elettore del 1932 poteva leggere che cosa voleva Hitler. Molti lo trovarono esagerato, e votarono per il resto."
+    - "Klemperer continuò a contare i divieti. Nessuno, preso da solo, sembrava la fine. È la ragione per cui il suo diario va letto dall’inizio e non dal 1942."
+  fonti: [klemperer, wels, hitler, evans, friedlander]
+collegati:
+  - {id: trattati-1919, nota: "La pace e il rancore usato dai nazisti."}
+  - {id: grande-depressione, nota: "La crisi che portò i voti."}
+  - {id: fascismo, nota: "Il modello italiano."}
+  - {id: shoah, nota: "Dove portò la persecuzione."}
+  - {id: guerra-spagna, nota: "L’aiuto a Franco."}
+fonti:
+  - {id: hitler, tipo: primaria, citazione: "Adolf Hitler, Mein Kampf, 1925-1926, e memorandum sul piano quadriennale, agosto 1936", nota: "Il responsabile dichiara i propri scopi."}
+  - {id: goebbels, tipo: primaria, citazione: "Joseph Goebbels, diari e articoli, 1928-1939"}
+  - {id: voti, tipo: primaria, citazione: "Statistisches Reichsamt, risultati elettorali, 1928-1933"}
+  - {id: decreti1933, tipo: primaria, citazione: "Decreto del 28 febbraio 1933 e legge dei pieni poteri, 24 marzo 1933"}
+  - {id: wels, tipo: primaria, citazione: "Otto Wels, discorso al Reichstag, 23 marzo 1933"}
+  - {id: papen, tipo: primaria, citazione: "Memorie di Franz von Papen, 1952, e di Ewald von Kleist-Schmenzin", nota: "Il secondo riferisce la frase del primo."}
+  - {id: norimberga, tipo: primaria, citazione: "Leggi di Norimberga, 15 settembre 1935, e legge sulla sterilizzazione, 14 luglio 1933"}
+  - {id: klemperer, tipo: primaria, citazione: "Victor Klemperer, Testimoniare fino all’ultimo. Diari 1933-1945", nota: "Voce ebraica tedesca."}
+  - {id: mayer, tipo: primaria, citazione: "Milton Mayer, They Thought They Were Free, 1955", nota: "Interviste a ex nazisti."}
+  - {id: monaco, tipo: primaria, citazione: "Accordo di Monaco, 30 settembre 1938, e dichiarazione di N. Chamberlain"}
+  - {id: patto, tipo: primaria, citazione: "Patto Molotov-Ribbentrop e protocollo segreto, 23 agosto 1939", nota: "L’Unione Sovietica ne ammise l’esistenza nel 1989."}
+  - {id: evans, tipo: secondaria, citazione: "R. J. Evans, The Coming of the Third Reich, 2003, e The Third Reich in Power, 2005"}
+  - {id: friedlander, tipo: secondaria, citazione: "S. Friedländer, Nazi Germany and the Jews, 1997"}
+  - {id: tooze, tipo: secondaria, citazione: "A. Tooze, The Wages of Destruction, 2006"}

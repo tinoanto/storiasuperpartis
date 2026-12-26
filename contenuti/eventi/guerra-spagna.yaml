@@ -1,0 +1,122 @@
+id: guerra-spagna
+titolo: "La guerra civile spagnola"
+inizio: 1936
+fine: 1939
+dataTesto: "1936-1939, dittatura fino al 1975"
+periodoLocale: "Seconda Repubblica spagnola"
+luoghi:
+  - {nome: "Madrid", lat: 40.42, lon: -3.7}
+  - {nome: "Guernica (Gernika)", lat: 43.31, lon: -2.68}
+  - {nome: "Badajoz", lat: 38.88, lon: -6.97}
+  - {nome: "Paracuellos", lat: 40.5, lon: -3.53}
+  - {nome: "Barcellona", lat: 41.39, lon: 2.17}
+aree: [europa, vicino-oriente-nord-africa]
+temi: [guerre, diritti, religioni]
+inBreve: "Una repubblica eletta vuole dividere le terre e togliere le scuole ai preti. Una parte dell’esercito si ribella. Hitler e Mussolini aiutano i ribelli, Stalin la repubblica, le democrazie stanno a guardare. Si uccide più lontano dal fronte che nelle trincee. Vince il generale Franco, che resta per trentasei anni. Decine di migliaia di morti sono ancora nelle fosse."
+antefatti:
+  - {quando: "1931-1936", testo: "La Repubblica dà il voto alle donne, autonomia alla Catalogna e una riforma agraria lenta. Nel 1934 l’esercito reprime una rivolta di minatori nelle Asturie. Nel 1936 vince di poco il Fronte popolare.", fonti: [preston, casanova]}
+fatti:
+  - {testo: "Il 17 luglio 1936 generali si sollevarono dal Marocco spagnolo. Aerei tedeschi e italiani portarono le truppe coloniali sul continente.", fonti: [mola, preston]}
+  - {testo: "I ribelli uccisero lontano dal fronte tra 100.000 e 150.000 persone, circa 20.000 dopo la fine della guerra. Il generale Mola aveva ordinato un’azione violenta in estremo.", fonti: [mola, preston, casanova]}
+  - {testo: "In zona repubblicana furono uccise circa 50.000 persone, tra cui quasi 7.000 religiosi. A Paracuellos furono fucilati oltre 2.000 prigionieri.", fonti: [causa, preston]}
+  - {testo: "Il 26 aprile 1937 l’aviazione tedesca e italiana distrusse Guernica in giorno di mercato.", fonti: [steer]}
+  - {testo: "Francia e Gran Bretagna promossero il non intervento, che Italia e Germania violarono. L’Unione Sovietica vendette armi in cambio dell’oro spagnolo.", fonti: [nonintervento, preston]}
+  - {testo: "Franco vinse il 1° aprile 1939. Mezzo milione di persone fuggì in Francia.", fonti: [casanova]}
+potere:
+  rapporto: "Un esercito di professionisti con aiuti stranieri regolari contro una repubblica divisa."
+  giustificazione: "Salvare la Spagna dal comunismo e dalla distruzione delle chiese."
+  riscontro: "Il complotto comunista che si disse di prevenire si basava su documenti falsi. Le uccisioni di preti cominciarono dopo il golpe."
+  fonti: [mola, causa, preston]
+bilancio:
+  vantaggio: "Proprietari, esercito e Chiesa. Germania e Italia, che provarono armi."
+  danno: "Braccianti, operai, maestri, i religiosi assassinati, i profughi."
+  prevale: "I franchisti, fino al 1975."
+  fonti: [preston, casanova, steer]
+prospettive:
+  - parte: "Militari ribelli e destra cattolica"
+    ruolo: vincitore
+    sintesi: "O la Spagna cristiana o la Spagna rossa."
+    racconto: "Molti cattolici videro bruciare chiese e temettero per la vita. I vescovi parlarono di crociata. Il generale Queipo de Llano alla radio incitava allo stupro."
+    voce: diretta
+    motivi:
+      obiettivi: "Ordine, unità, religione."
+      timori: "Rivoluzione e separatismo."
+      convinzioni: "Dio è con noi."
+    fonti: [mola, vescovi]
+  - parte: "Repubblicani e socialisti"
+    ruolo: sconfitto
+    sintesi: "Pace, pietà e perdono."
+    racconto: "Lo chiese il presidente Azaña nel 1938. Molti dirigenti cercarono di fermare le esecuzioni, e nei primi mesi non ci riuscirono."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare la legge votata."
+      timori: "Restare soli."
+      convinzioni: "Una riforma è meglio di una rivoluzione."
+    fonti: [azana]
+  - parte: "Anarchici e comunisti"
+    ruolo: sconfitto
+    sintesi: "Portiamo un mondo nuovo nei nostri cuori."
+    racconto: "Collettivizzarono terre e fabbriche. Alcuni gruppi uccisero preti e proprietari. Nel maggio 1937 a Barcellona si spararono tra loro. George Orwell, volontario, lo raccontò."
+    voce: diretta
+    motivi:
+      obiettivi: "Rivoluzione subito, oppure prima la vittoria."
+      timori: "Tradimento degli alleati."
+      convinzioni: "La storia si decide qui."
+    fonti: [orwell, preston]
+  - parte: "Soldati marocchini"
+    ruolo: terzo
+    sintesi: "Ci diedero un fucile e un sacco di farina."
+    racconto: "Circa 80.000 rifiani poveri combatterono per Franco. Pochi anni prima la Spagna aveva usato i gas contro i loro villaggi. Furono descritti da tutti come mostri."
+    voce: altrui
+    motivi:
+      obiettivi: "Paga e cibo."
+      timori: "La fame a casa."
+      convinzioni: "Che si ammazzino i nostri colonizzatori."
+    fonti: [balfour]
+  - parte: "Civili e volontari stranieri"
+    ruolo: vittima
+    sintesi: "Mi ricordo di mio padre, che portarono via con le scarpe slacciate."
+    racconto: "I nipoti cercano i corpi dagli anni 2000. Circa 35.000 volontari di molti paesi difesero la repubblica. Altri, irlandesi e portoghesi, andarono con Franco."
+    voce: diretta
+    motivi:
+      obiettivi: "Trovare i propri morti."
+      timori: "Il camion di notte."
+      convinzioni: "Senza sepoltura il lutto non finisce."
+    fonti: [fosse, orwell]
+intreccio: "Un paese con troppa terra in poche mani e una Chiesa vicina ai ricchi cambiò troppo in fretta per gli uni e troppo piano per gli altri. Il golpe, fallito a metà, aprì la strada alle vendette. Le potenze ne fecero un campo di prova."
+vociMancanti: "I bambini tolti alle madri repubblicane in carcere. Gli abitanti dell’Andalusia, dove non ci fu quasi guerra e ci fu strage. I maestri di campagna."
+valutazione:
+  consenso:
+    - {testo: "Entrambe le parti uccisero civili. La repressione dei ribelli fu più estesa, pianificata dai comandi e durò dopo la vittoria.", fonti: [preston, casanova, mola]}
+  contesi:
+    - {testo: "Quanti morirono. Il totale, con fronte e fame, è di circa mezzo milione.", fonti: [casanova, preston]}
+    - {testo: "Se la repubblica potesse riuscire. Alcuni storici, come Payne, insistono sulle violenze della sinistra prima del golpe.", fonti: [payne, casanova]}
+  miti:
+    - {mito: "Guernica fu bruciata dai baschi.", realta: "Lo disse la propaganda franchista. Lo smentirono i giornalisti presenti e, più tardi, documenti tedeschi.", fonti: [steer]}
+certezza: {livello: alto, motivazione: "Archivi, fosse aperte e testimoni. Il conteggio dei morti franchisti è ancora incompleto."}
+conseguenze:
+  breve:
+    - {testo: "Franco resta neutrale nella guerra mondiale, vicino all’Asse.", fonti: [preston]}
+  lungo:
+    - {testo: "Nel 1977 un’amnistia copre tutti i crimini. Nel 2007 e nel 2022 nuove leggi sulla memoria dividono il paese.", fonti: [fosse, casanova]}
+lettura:
+  testo:
+    - "Azaña chiese pietà mentre perdeva. La vittoria di Franco la rifiutò. Tra le uccisioni di una parte e quelle dell’altra ci furono differenze di quantità, di ordini e di durata. Il parroco fucilato e il maestro fucilato restano entrambi uccisi senza colpa."
+    - "I soldati marocchini combatterono per chi li aveva bombardati con i gas. Le democrazie non vendettero armi a un governo eletto. Fu una guerra piena di ruoli rovesciati, e molti dei vivi preferirono non parlarne ai figli."
+  fonti: [azana, mola, orwell, fosse, preston]
+collegati:
+  - {id: fascismo, nota: "Chi mandò quasi 80.000 uomini a Franco."}
+  - {id: nazismo, nota: "L’alleato che provò lì la sua aviazione."}
+fonti:
+  - {id: mola, tipo: primaria, citazione: "Emilio Mola, istruzioni riservate, aprile-luglio 1936", nota: "Il capo della congiura."}
+  - {id: vescovi, tipo: primaria, citazione: "Lettera collettiva dei vescovi spagnoli, 1 luglio 1937"}
+  - {id: azana, tipo: primaria, citazione: "Manuel Azaña, discorso di Barcellona, 18 luglio 1938, e La velada en Benicarló"}
+  - {id: orwell, tipo: primaria, citazione: "George Orwell, Omaggio alla Catalogna, 1938", nota: "Volontario antistalinista."}
+  - {id: steer, tipo: primaria, citazione: "G. L. Steer, «The Tragedy of Guernica», The Times, 28 aprile 1937"}
+  - {id: causa, tipo: primaria, citazione: "Causa General, inchiesta franchista sui crimini in zona repubblicana, 1940", nota: "Fonte del regime, con esagerazioni."}
+  - {id: nonintervento, tipo: primaria, citazione: "Atti del Comitato di non intervento, Londra, 1936-1939"}
+  - {id: fosse, tipo: primaria, citazione: "Associazione per il recupero della memoria storica, relazioni di scavo, dal 2000"}
+  - {id: preston, tipo: secondaria, citazione: "P. Preston, The Spanish Holocaust, 2012"}
+  - {id: casanova, tipo: secondaria, citazione: "J. Casanova, The Spanish Republic and Civil War, 2010"}
+  - {id: payne, tipo: secondaria, citazione: "S. G. Payne, The Spanish Civil War, 2012", nota: "Più critico verso la repubblica."}
+  - {id: balfour, tipo: secondaria, citazione: "S. Balfour, Deadly Embrace: Morocco and the Road to the Spanish Civil War, 2002"}

@@ -1,0 +1,117 @@
+id: grande-depressione
+titolo: "La grande depressione"
+inizio: 1929
+fine: 1939
+dataTesto: "1929-1939"
+periodoLocale: "economia mondiale"
+luoghi:
+  - {nome: "New York", lat: 40.71, lon: -74.01}
+  - {nome: "Oklahoma City", lat: 35.47, lon: -97.52}
+  - {nome: "San Paolo del Brasile", lat: -23.55, lon: -46.63}
+  - {nome: "Vienna", lat: 48.21, lon: 16.37}
+aree: [nord-america, europa, sud-america]
+temi: [economia, migrazioni, diritti]
+inBreve: "Una bolla di borsa scoppia a New York e il mondo si ferma. Un americano su quattro perde il lavoro, un tedesco su tre. In Brasile si brucia il caffè mentre altrove si fa la fila per la minestra. Le banche centrali seguono le regole e peggiorano le cose. Alcuni paesi inventano uno Stato che aiuta, altri si affidano a chi promette un colpevole."
+antefatti:
+  - {quando: "1919-1929", testo: "L’Europa vive di prestiti americani per pagare debiti e riparazioni. Negli Stati Uniti la ricchezza si concentra e si compra a rate.", fonti: [eichengreen, galbraith], evento: trattati-1919}
+fatti:
+  - {testo: "Tra il 24 e il 29 ottobre 1929 crollò la borsa di New York.", fonti: [galbraith]}
+  - {testo: "Tra il 1930 e il 1933 fallirono circa 9.000 banche americane. La produzione industriale mondiale scese di oltre un terzo.", fonti: [eichengreen, nazioni]}
+  - {testo: "Nel 1931 il fallimento della Creditanstalt di Vienna trascinò banche tedesche e la sterlina.", fonti: [eichengreen]}
+  - {testo: "I dazi e i crolli dei prezzi ridussero il commercio mondiale di circa due terzi in valore.", fonti: [nazioni]}
+  - {testo: "Centinaia di migliaia di messicani, molti cittadini americani, furono spinti a lasciare gli Stati Uniti.", fonti: [balderrama]}
+  - {testo: "Dal 1933 il New Deal di Roosevelt creò lavori pubblici, pensioni e regole per le banche.", fonti: [roosevelt, eichengreen]}
+potere:
+  rapporto: "Banche e grandi creditori contro debitori, operai e paesi che esportavano una sola materia prima."
+  giustificazione: "Il mercato si aggiusterà da solo."
+  riscontro: "I governi rimasti legati all’oro soffrirono più a lungo di chi lo lasciò."
+  fonti: [eichengreen, mellon]
+bilancio:
+  vantaggio: "Chi aveva denaro liquido e comprò case, terre e fabbriche a poco. I movimenti autoritari."
+  danno: "Disoccupati, mezzadri, neri licenziati per primi, contadini delle colonie."
+  prevale: "Gli Stati, che presero un ruolo nuovo nell’economia."
+  fonti: [terkel, balderrama, eichengreen]
+prospettive:
+  - parte: "Banchieri e governi dell’oro"
+    ruolo: responsabile
+    sintesi: "Liquidate il lavoro, liquidate le azioni, liquidate gli agricoltori."
+    racconto: "Così il ministro Mellon secondo le memorie del presidente Hoover, che lo riferì per prenderne le distanze. Molti credevano davvero che la crisi purgasse gli eccessi."
+    voce: diretta
+    motivi:
+      obiettivi: "Moneta stabile, bilanci in pari."
+      timori: "L’inflazione."
+      convinzioni: "Chi ha sbagliato deve pagare."
+    fonti: [mellon, eichengreen]
+  - parte: "Disoccupati e contadini"
+    ruolo: vittima
+    sintesi: "Mio padre lasciò di camminare dritto."
+    racconto: "Lo storico orale Studs Terkel raccolse queste voci. Dorothea Lange fotografò famiglie in fuga dalle tempeste di polvere. In molti si vergognavano, come se fosse colpa loro."
+    voce: diretta
+    motivi:
+      obiettivi: "Un lavoro."
+      timori: "Lo sfratto."
+      convinzioni: "Chi lavora non dovrebbe avere fame."
+    fonti: [terkel, lange]
+  - parte: "Roosevelt e i riformatori"
+    ruolo: vincitore
+    sintesi: "L’unica cosa di cui dobbiamo aver paura è la paura."
+    racconto: "Provarono molte cose, anche contraddittorie. Per avere i voti del Sud esclusero braccianti e domestiche, in gran parte neri, da molte tutele."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare il capitalismo correggendolo."
+      timori: "La rivoluzione o la dittatura."
+      convinzioni: "Un governo può agire."
+    fonti: [roosevelt]
+  - parte: "Paesi esportatori e colonie"
+    ruolo: vittima
+    sintesi: "Il prezzo si decide a Londra, la fame resta qui."
+    racconto: "Il Cile perse gran parte delle esportazioni. In Vietnam e in Birmania contadini rovinati insorsero e furono repressi. Il Brasile distrusse milioni di sacchi di caffè."
+    voce: altrui
+    motivi:
+      obiettivi: "Prezzi giusti, terra."
+      timori: "L’esattore."
+      convinzioni: "Chi coltiva non decide."
+    fonti: [nazioni, eichengreen]
+  - parte: "Economisti critici"
+    ruolo: osservatore
+    sintesi: "Nel lungo periodo siamo tutti morti."
+    racconto: "Keynes chiese di spendere proprio quando tutti tagliavano. Milton Friedman, decenni dopo, accusò la banca centrale di aver lasciato sparire la moneta."
+    voce: diretta
+    interessi: "Capire come evitarla ancora."
+    fonti: [keynes, friedman]
+intreccio: "Ogni paese si difese scaricando la crisi sul vicino, e tutti ci persero. Dove le istituzioni ressero nacquero tutele. Dove erano fragili, la fame diede voti a chi odiava."
+vociMancanti: "I messicani espulsi, pochissimo ricordati. Le donne accusate di rubare il lavoro. I contadini delle colonie, che nelle statistiche non risultano disoccupati."
+valutazione:
+  consenso:
+    - {testo: "Il crollo di borsa accese la crisi. Il panico bancario e la moneta legata all’oro la resero una catastrofe mondiale.", fonti: [eichengreen, friedman]}
+  contesi:
+    - {testo: "Quale causa pesò di più: disuguaglianza, moneta, dazi o debiti di guerra.", fonti: [galbraith, friedman, eichengreen]}
+    - {testo: "Quanto servì il New Deal. La piena occupazione tornò con la guerra.", fonti: [eichengreen]}
+  miti:
+    - {mito: "Nel 1929 gli speculatori si gettavano in massa dalle finestre.", realta: "I suicidi a New York non aumentarono in quelle settimane. Salirono negli anni seguenti, tra i disoccupati.", fonti: [galbraith]}
+certezza: {livello: alto, motivazione: "Le statistiche sono buone per i paesi ricchi, scarse per le colonie."}
+conseguenze:
+  breve:
+    - {testo: "In Germania i disoccupati superano i sei milioni. I nazisti passano dal 2,6 al 37 per cento dei voti in quattro anni.", fonti: [eichengreen, nazioni]}
+  lungo:
+    - {testo: "Nel 1944, a Bretton Woods, si costruiscono istituzioni per evitare un nuovo collasso.", fonti: [eichengreen]}
+lettura:
+  testo:
+    - "Nessuno voleva la miseria di milioni di persone. Chi decideva seguì princìpi che proteggevano i creditori e li chiamò leggi naturali. Non erano leggi naturali. Dove si cambiarono, si stette meglio prima."
+    - "Il disoccupato di Detroit e il contadino birmano non sapevano l’uno dell’altro. Pagavano lo stesso conto. A chi lo aveva preparato arrivò, quando arrivò, molto ridotto."
+  fonti: [terkel, roosevelt, mellon, eichengreen]
+collegati:
+  - {id: trattati-1919, nota: "I debiti e le riparazioni che la prepararono."}
+  - {id: rivoluzione-industriale, nota: "Il sistema che si inceppò."}
+  - {id: nazismo, nota: "Chi ne approfittò in Germania."}
+fonti:
+  - {id: mellon, tipo: primaria, citazione: "Herbert Hoover, Memoirs, vol. 3, 1952", nota: "Riferisce le parole di Mellon per criticarle."}
+  - {id: roosevelt, tipo: primaria, citazione: "F. D. Roosevelt, discorso d’insediamento, 4 marzo 1933, e Social Security Act, 1935"}
+  - {id: nazioni, tipo: primaria, citazione: "Società delle Nazioni, World Economic Survey, 1932-1939"}
+  - {id: lange, tipo: primaria, citazione: "Dorothea Lange, P. S. Taylor, An American Exodus, 1939"}
+  - {id: terkel, tipo: primaria, citazione: "Studs Terkel, Hard Times, 1970", nota: "Testimonianze orali."}
+  - {id: keynes, tipo: primaria, citazione: "J. M. Keynes, A Tract on Monetary Reform, 1923, e The General Theory, 1936"}
+  - {id: galbraith, tipo: secondaria, citazione: "J. K. Galbraith, The Great Crash 1929, 1955"}
+  - {id: friedman, tipo: secondaria, citazione: "M. Friedman, A. J. Schwartz, A Monetary History of the United States, 1963"}
+  - {id: eichengreen, tipo: secondaria, citazione: "B. Eichengreen, Golden Fetters, 1992"}
+  - {id: balderrama, tipo: secondaria, citazione: "F. Balderrama, R. Rodríguez, Decade of Betrayal, 1995"}

@@ -110,6 +110,7 @@ collegati:
   - {id: caduta-ming, nota: "Come i manciù avevano preso il potere."}
   - {id: taiping, nota: "La prima rivolta contro di loro."}
   - {id: meiji, nota: "Il modello che molti rivoluzionari avevano studiato."}
+  - {id: cina-nanchino, nota: "L’invasione vent’anni dopo."}
 fonti:
   - {id: sun, tipo: primaria, citazione: "Sun Yat-sen, giuramento della Tongmenghui, 1905, e proclama del 1 gennaio 1912"}
   - {id: zourong, tipo: primaria, citazione: "Zou Rong, L’esercito rivoluzionario, 1903", nota: "Contiene odio antimanciù esplicito."}

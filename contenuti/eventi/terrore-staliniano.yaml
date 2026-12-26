@@ -1,0 +1,121 @@
+id: terrore-staliniano
+titolo: "Il Terrore staliniano e i gulag"
+inizio: 1930
+fine: 1953
+dataTesto: "1936-1938, campi fino al 1953"
+periodoLocale: "Unione Sovietica"
+luoghi:
+  - {nome: "Mosca", lat: 55.75, lon: 37.62}
+  - {nome: "Butovo", lat: 55.53, lon: 37.59}
+  - {nome: "Kolyma (Magadan)", lat: 59.56, lon: 150.8}
+  - {nome: "Vorkuta", lat: 67.5, lon: 64.05}
+aree: [europa, asia-centrale]
+temi: [diritti, economia]
+inBreve: "In sedici mesi lo Stato sovietico fucila quasi 700.000 propri cittadini. Mosca assegna a ogni regione una quota di arresti e di esecuzioni, e le regioni chiedono di aumentarla. Cadono vecchi rivoluzionari, contadini, preti, polacchi, chi ha raccontato una barzelletta. Altri milioni lavorano e muoiono nei campi. Molti di loro continuano a credere che Stalin non sappia."
+antefatti:
+  - {quando: "1918-1922", testo: "Durante la guerra civile nascono polizia politica, campi e partito unico.", fonti: [applebaum], evento: rivoluzione-russa}
+  - {quando: "1929-1933", testo: "Contadini deportati come kulaki, collettivizzazione, carestia. Il lavoro dei prigionieri costruisce canali e miniere.", fonti: [applebaum, snyder], evento: holodomor}
+fatti:
+  - {testo: "Nel dicembre 1934 fu ucciso il dirigente Kirov. Nel 1936-1938 i processi di Mosca condannarono a morte gran parte dei compagni di Lenin, dopo confessioni estorte.", fonti: [chruscev, getty]}
+  - {testo: "L’ordine n. 00447, del 30 luglio 1937, fissò quote per regione: 75.950 da fucilare, 193.000 nei campi. Le quote furono poi moltiplicate.", fonti: [ordine447]}
+  - {testo: "Altri ordini colpirono minoranze di confine. Nell’operazione polacca furono fucilate oltre 111.000 persone.", fonti: [ordine447, snyder]}
+  - {testo: "Gli archivi della polizia registrano 681.692 fucilati nel 1937-1938.", fonti: [statistiche]}
+  - {testo: "Tra il 1930 e il 1953 circa 18 milioni di persone passarono dai campi. Le morti registrate sono circa 1,6 milioni, un dato considerato minimo.", fonti: [statistiche, applebaum]}
+potere:
+  rapporto: "Lo Stato intero contro individui isolati, scelti spesso a caso."
+  giustificazione: "Distruggere spie e nemici prima della guerra."
+  riscontro: "Le riabilitazioni ordinate dal partito stesso riconobbero infondate quasi tutte le accuse."
+  fonti: [chruscev, ordine447]
+bilancio:
+  vantaggio: "Stalin, senza più rivali. I giovani dirigenti che presero i posti vuoti. L’economia dell’oro e del legname, con lavoro inefficiente."
+  danno: "Contadini, minoranze nazionali, clero, comunisti, militari. Le famiglie dei condannati."
+  prevale: "Stalin, fino alla morte."
+  fonti: [statistiche, applebaum, ginzburg]
+prospettive:
+  - parte: "Stalin e i vertici"
+    ruolo: responsabile
+    sintesi: "Meglio colpire dieci innocenti che lasciar scappare una spia."
+    racconto: "L’idea è attribuita al capo della polizia Ežov. Stalin firmò di persona 357 elenchi di nomi. Molotov, da vecchio, non si pentì: era necessario, disse."
+    voce: diretta
+    motivi:
+      obiettivi: "Potere assoluto, eliminare una quinta colonna."
+      timori: "La guerra, il tradimento dei vicini."
+      convinzioni: "Più ci avviciniamo al socialismo, più i nemici sono feroci."
+    fonti: [ordine447, molotov]
+  - parte: "Prigionieri"
+    ruolo: vittima
+    sintesi: "Il campo è una scuola negativa della vita."
+    racconto: "Varlam Šalamov lavorò alla Kolyma a cinquanta gradi sotto zero. Evgenija Ginzburg, comunista convinta, capì sul treno. Molti si credevano arrestati per errore, a differenza degli altri."
+    voce: diretta
+    motivi:
+      obiettivi: "Il pane del giorno."
+      timori: "Il lavoro comune, i criminali, il gelo."
+      convinzioni: "Io sono innocente."
+    fonti: [salamov, ginzburg]
+  - parte: "Famiglie"
+    ruolo: vittima
+    sintesi: "Può descrivere questo? Posso."
+    racconto: "Lo rispose Anna Achmatova a una donna in fila davanti al carcere di Leningrado. Le mogli erano arrestate per non aver denunciato. I bambini cambiavano cognome negli orfanotrofi."
+    voce: diretta
+    motivi:
+      obiettivi: "Sapere dove fosse."
+      timori: "Dieci anni senza diritto di corrispondenza, cioè la morte."
+      convinzioni: "Bisogna ricordare a memoria, la carta è pericolosa."
+    fonti: [achmatova]
+  - parte: "Inquirenti e delatori"
+    ruolo: responsabile
+    sintesi: "Se non riempio la quota, il prossimo sono io."
+    racconto: "Molti furono a loro volta fucilati. Alcuni denunciavano per paura, altri per la stanza del vicino."
+    voce: altrui
+    motivi:
+      obiettivi: "Carriera, salvezza."
+      timori: "Essere sospettati di clemenza."
+      convinzioni: "Il partito non sbaglia."
+    fonti: [ordine447, getty]
+  - parte: "Chi credette e chi vide, all’estero"
+    ruolo: osservatore
+    sintesi: "Non erano tutti ciechi. Alcuni avevano chiuso gli occhi."
+    racconto: "L’ambasciatore americano trovò credibili i processi. André Gide, tornato nel 1936, scrisse la propria delusione e fu attaccato dagli amici."
+    voce: diretta
+    interessi: "Difendere un’idea, o la verità."
+    fonti: [gide]
+intreccio: "Un potere che si era imposto con la forza vedeva nemici dappertutto. La minaccia tedesca e giapponese era vera, e fu usata per tutto. Una burocrazia abituata alle quote del grano applicò le quote alle persone."
+vociMancanti: "Le centinaia di migliaia di contadini fucilati, meno noti dei generali. I coreani deportati nel 1937. Le donne dei campi, violentate dalle guardie. I bambini nati lì."
+valutazione:
+  consenso:
+    - {testo: "Il Terrore fu deciso e controllato da Stalin e dal vertice del partito.", fonti: [ordine447, chruscev, getty]}
+  contesi:
+    - {testo: "Quanto contò l’iniziativa dal basso.", fonti: [getty, applebaum]}
+    - {testo: "Quanti morirono in totale nei campi. Si aggiungono i liberati morenti e i non registrati.", fonti: [applebaum, statistiche]}
+  miti:
+    - {mito: "Stalin non sapeva.", realta: "Le liste portano la sua firma.", fonti: [ordine447, chruscev]}
+    - {mito: "Morirono sessanta milioni di persone.", realta: "È una cifra sostenuta prima dell’apertura degli archivi. Oggi si parla di diversi milioni per repressione e deportazioni, oltre ai morti di carestia.", fonti: [statistiche, snyder]}
+certezza: {livello: alto, motivazione: "Gli archivi aperti dal 1989 hanno dato ordini, elenchi e cifre. Alcuni sono stati richiusi."}
+conseguenze:
+  breve:
+    - {testo: "L’esercito perde migliaia di ufficiali e nel 1941 è impreparato.", fonti: [chruscev]}
+  lungo:
+    - {testo: "Nel 1956 Chruščëv denuncia i crimini di Stalin, tacendo i propri e quelli contro i contadini.", fonti: [chruscev]}
+    - {testo: "Nel dicembre 2021 la Russia ordina lo scioglimento di Memorial, l’associazione che raccoglieva i nomi.", fonti: [memorial]}
+lettura:
+  testo:
+    - "Le vittime più numerose non furono i dirigenti dei processi famosi. Furono persone che non avevano mai incontrato un politico, prese per arrivare a un numero. L’ideologia prometteva la fine dello sfruttamento, e l’oro della Kolyma era estratto da schiavi."
+    - "Achmatova tenne i versi a memoria per vent’anni con l’aiuto di poche amiche. Memorial ha raccolto oltre tre milioni di nomi. È stata chiusa per legge. I nomi sono rimasti in rete."
+  fonti: [ordine447, statistiche, salamov, achmatova, applebaum]
+collegati:
+  - {id: rivoluzione-russa, nota: "Il potere che nacque nella guerra civile."}
+  - {id: holodomor, nota: "La carestia degli anni precedenti."}
+  - {id: kazan-siberia, nota: "La Siberia come luogo di conquista e deportazione."}
+fonti:
+  - {id: ordine447, tipo: primaria, citazione: "NKVD, ordine operativo n. 00447, 30 luglio 1937, n. 00485, 11 agosto 1937, ed elenchi firmati da Stalin", nota: "Ordini dei responsabili."}
+  - {id: statistiche, tipo: primaria, citazione: "Rapporti del ministero dell’Interno sovietico, 1953-1954, editi da V. Zemskov e altri dal 1989", nota: "Dati interni, non destinati alla propaganda."}
+  - {id: chruscev, tipo: primaria, citazione: "Nikita Chruščëv, rapporto segreto al XX congresso, 25 febbraio 1956"}
+  - {id: molotov, tipo: primaria, citazione: "F. Čuev, Conversazioni con Molotov, 1991"}
+  - {id: salamov, tipo: primaria, citazione: "Varlam Šalamov, I racconti della Kolyma, 1954-1973"}
+  - {id: ginzburg, tipo: primaria, citazione: "Evgenija Ginzburg, Viaggio nella vertigine, 1967"}
+  - {id: achmatova, tipo: primaria, citazione: "Anna Achmatova, Requiem, 1935-1961"}
+  - {id: gide, tipo: primaria, citazione: "André Gide, Ritorno dall’URSS, 1936"}
+  - {id: memorial, tipo: primaria, citazione: "Memorial, banca dati Vittime del terrore politico in URSS, e sentenza della Corte suprema russa, 28 dicembre 2021"}
+  - {id: applebaum, tipo: secondaria, citazione: "A. Applebaum, Gulag: A History, 2003"}
+  - {id: getty, tipo: secondaria, citazione: "J. A. Getty, O. V. Naumov, The Road to Terror, 1999"}
+  - {id: snyder, tipo: secondaria, citazione: "T. Snyder, Bloodlands, 2010"}

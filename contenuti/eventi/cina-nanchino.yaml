@@ -1,0 +1,119 @@
+id: cina-nanchino
+titolo: "La guerra giapponese in Cina e Nanchino"
+inizio: 1931
+fine: 1945
+dataTesto: "1931-1945"
+periodoLocale: "Repubblica di Cina, impero giapponese"
+luoghi:
+  - {nome: "Mukden (Shenyang)", lat: 41.8, lon: 123.43}
+  - {nome: "Nanchino", lat: 32.06, lon: 118.8}
+  - {nome: "Harbin (Pingfang)", lat: 45.6, lon: 126.63}
+  - {nome: "Chongqing", lat: 29.56, lon: 106.55}
+aree: [asia-orientale]
+temi: [guerre, colonialismo, diritti]
+inBreve: "Ufficiali giapponesi fanno saltare un pezzo di ferrovia e accusano i cinesi. È il pretesto per prendere la Manciuria. Sei anni dopo è guerra totale. A Nanchino, per sei settimane, i soldati uccidono prigionieri e civili e violentano decine di migliaia di donne. Muoiono in otto anni forse 15 milioni di cinesi. In Occidente la seconda guerra mondiale comincia ancora nel 1939."
+antefatti:
+  - {quando: "1895-1915", testo: "Il Giappone sconfigge la Cina, annette Taiwan e la Corea, impone le Ventuno domande.", fonti: [mitter], evento: corea-giappone}
+  - {quando: "1927-1931", testo: "La Cina è divisa tra nazionalisti, comunisti e signori della guerra. La crisi mondiale colpisce il Giappone.", fonti: [mitter, young], evento: grande-depressione}
+fatti:
+  - {testo: "Il 18 settembre 1931 ufficiali giapponesi inscenarono un attentato a Mukden. L’esercito occupò la Manciuria. La Società delle Nazioni ne condannò l’azione e il Giappone se ne andò.", fonti: [lytton]}
+  - {testo: "Il 7 luglio 1937 uno scontro vicino a Pechino diede inizio all’invasione.", fonti: [mitter]}
+  - {testo: "Presa Nanchino il 13 dicembre 1937, i soldati massacrarono prigionieri e civili. Il tribunale di Tokyo stimò oltre 200.000 morti e circa 20.000 stupri.", fonti: [tokyo, vautrin, rabe]}
+  - {testo: "L’Unità 731 usò migliaia di prigionieri per esperimenti e diffuse peste e colera.", fonti: [khabarovsk]}
+  - {testo: "Nel giugno 1938 il governo cinese ruppe gli argini del Fiume Giallo per fermare il nemico. Annegarono o morirono di fame centinaia di migliaia di cinesi.", fonti: [mitter]}
+  - {testo: "Dal 1941 la strategia chiamata dai cinesi dei tre tutto, uccidere, bruciare, saccheggiare, devastò le campagne del nord.", fonti: [himeta, mitter]}
+potere:
+  rapporto: "Un esercito industriale contro un paese più grande, povero e diviso."
+  giustificazione: "Liberare l’Asia dai bianchi e dal comunismo."
+  riscontro: "L’occupazione trattò gli asiatici da sudditi. Anche soldati e diplomatici giapponesi documentarono le stragi."
+  fonti: [tokyo, himeta, lytton]
+bilancio:
+  vantaggio: "Imprese e coloni giapponesi in Manciuria. A lungo termine i comunisti cinesi."
+  danno: "I civili cinesi."
+  prevale: "La Cina e gli Alleati, nel 1945."
+  fonti: [mitter, young]
+prospettive:
+  - parte: "Militari e governo giapponesi"
+    ruolo: responsabile
+    sintesi: "La Manciuria è la nostra linea di vita."
+    racconto: "Alcuni ufficiali agivano senza ordini e venivano promossi. Il generale Matsui, comandante a Nanchino, pianse per la condotta delle truppe e fu poi impiccato. Il comando aveva ordinato di non trattenere prigionieri."
+    voce: diretta
+    motivi:
+      obiettivi: "Terra, carbone, un blocco asiatico."
+      timori: "Accerchiamento sovietico e occidentale."
+      convinzioni: "L’Asia ha bisogno della nostra guida."
+    fonti: [tokyo, ishii]
+  - parte: "Civili cinesi"
+    ruolo: vittima
+    sintesi: "Avevo sette anni e finsi di essere morta."
+    racconto: "Xia Shuqin perse sette familiari in un giorno. Li Xiuying, incinta, resistette a chi voleva violentarla e sopravvisse a decine di ferite. Lo raccontarono per tutta la vita, anche in tribunale."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, essere creduti."
+      timori: "La porta che si apre."
+      convinzioni: "I nomi dei morti vanno detti."
+    fonti: [xia]
+  - parte: "Governi cinesi"
+    ruolo: vincitore
+    sintesi: "Cederemo spazio per guadagnare tempo."
+    racconto: "Chiang Kai-shek si ritirò fino a Chongqing, bombardata per anni. Combatteva i giapponesi e diffidava dei comunisti. Wang Jingwei scelse di collaborare, dicendo di salvare vite."
+    voce: diretta
+    motivi:
+      obiettivi: "Resistere fino all’aiuto altrui."
+      timori: "Il collasso, i comunisti."
+      convinzioni: "La Cina è troppo grande per essere inghiottita."
+    fonti: [mitter]
+  - parte: "Occidentali rimasti a Nanchino"
+    ruolo: osservatore
+    sintesi: "Se non c’ero io, chi avrebbe chiuso il cancello?"
+    racconto: "Minnie Vautrin protesse migliaia di donne nel suo collegio. John Rabe, iscritto al partito nazista, guidò la zona di sicurezza e scrisse a Hitler per fermare le stragi."
+    voce: diretta
+    interessi: "Salvare chi si poteva, e scrivere tutto."
+    fonti: [vautrin, rabe]
+  - parte: "Soldati e storici giapponesi che parlarono"
+    ruolo: osservatore
+    sintesi: "Ho ucciso, e ho il dovere di dirlo."
+    racconto: "Reduci come Azuma Shirō pubblicarono i propri diari e furono insultati. Lo storico Ienaga lottò trent’anni in tribunale contro la censura dei manuali."
+    voce: diretta
+    interessi: "Verità anche contro il proprio paese."
+    fonti: [himeta, kasahara]
+intreccio: "Un esercito che nessun ministro riusciva a fermare creò fatti compiuti. La crisi economica li fece applaudire. Gli altri Stati protestarono e continuarono a vendere petrolio e ferro. Un soldato addestrato a botte trovò qualcuno più debole di lui."
+vociMancanti: "Le donne violentate che non lo dissero mai. Le vittime degli argini rotti dal proprio governo. Le cavie di Harbin, chiamate tronchi nei registri."
+valutazione:
+  consenso:
+    - {testo: "A Nanchino ci furono uccisioni di massa e stupri su larga scala. Lo affermano fonti cinesi, occidentali e giapponesi.", fonti: [tokyo, vautrin, rabe, kasahara]}
+  contesi:
+    - {testo: "Quanti morirono a Nanchino. La Cina dice 300.000. Il tribunale di Tokyo indicò oltre 200.000. Storici giapponesi e altri vanno da 40.000 a 200.000, secondo confini, periodo e conteggio dei prigionieri.", fonti: [tokyo, kasahara, congiunta]}
+    - {testo: "Quanti cinesi morirono in tutta la guerra. Molti studi parlano di 14-20 milioni.", fonti: [mitter]}
+  miti:
+    - {mito: "Il massacro di Nanchino è un’invenzione.", realta: "Lo sostengono alcuni nazionalisti giapponesi. Lo smentiscono i diari dei soldati e la stessa parte giapponese nella ricerca congiunta del 2010.", fonti: [congiunta, kasahara]}
+certezza: {livello: alto, motivazione: "I fatti sono documentati da ogni lato. I totali restano discussi e hanno un peso politico."}
+conseguenze:
+  breve:
+    - {testo: "Gli Stati Uniti nel 1941 bloccano il petrolio. Il Giappone attacca Pearl Harbor.", fonti: [mitter]}
+  lungo:
+    - {testo: "Gli scienziati dell’Unità 731 ottengono l’immunità americana in cambio dei dati.", fonti: [khabarovsk, mitter]}
+    - {testo: "Il governo nazionalista esce logorato dalla guerra. Nel 1949 vincono i comunisti.", fonti: [mitter]}
+lettura:
+  testo:
+    - "Rabe portava la svastica e fermò con quella dei soldati giapponesi. Vautrin non aveva niente, e li fermò lo stesso. Tornata in America si uccise, convinta di aver fatto poco. Le donne del collegio la chiamavano dea."
+    - "La disputa sul numero ha riempito biblioteche. Il numero va cercato con onestà, perché dietro ci sono persone. Nessuna delle cifre sostenute dagli storici, nemmeno la più bassa, trasforma la strage in un incidente."
+  fonti: [xia, vautrin, himeta, tokyo, kasahara]
+collegati:
+  - {id: corea-giappone, nota: "La colonia da cui partì l’espansione."}
+  - {id: meiji, nota: "La nascita della potenza giapponese."}
+  - {id: hiroshima, nota: "Come finì la guerra."}
+  - {id: cina-1911, nota: "La repubblica debole che fu invasa."}
+fonti:
+  - {id: lytton, tipo: primaria, citazione: "Commissione Lytton della Società delle Nazioni, rapporto, 2 ottobre 1932", nota: "Inchiesta internazionale."}
+  - {id: vautrin, tipo: primaria, citazione: "Minnie Vautrin, diario, 1937-1940", nota: "Missionaria americana."}
+  - {id: rabe, tipo: primaria, citazione: "John Rabe, diario, 1937-1938", nota: "Cittadino di un paese alleato del Giappone."}
+  - {id: xia, tipo: primaria, citazione: "Testimonianze di Xia Shuqin e Li Xiuying, 1946-2009"}
+  - {id: tokyo, tipo: primaria, citazione: "Tribunale militare internazionale per l’Estremo Oriente, sentenza, novembre 1948", nota: "Tribunale dei vincitori, su prove di più parti."}
+  - {id: ishii, tipo: primaria, citazione: "Diari del generale Matsui Iwane e ordini della 13a e 16a divisione, dicembre 1937"}
+  - {id: khabarovsk, tipo: primaria, citazione: "Atti del processo di Chabarovsk, 1949, e documenti americani su Ishii Shirō, 1947", nota: "Processo sovietico, confermato in parte da carte americane."}
+  - {id: himeta, tipo: primaria, citazione: "Azuma Shirō, diario, edito nel 1987, e testimonianze di reduci dell’associazione Chūkiren"}
+  - {id: congiunta, tipo: secondaria, citazione: "Comitato congiunto Giappone-Cina per la ricerca storica, rapporto, 2010", nota: "Due versioni affiancate."}
+  - {id: kasahara, tipo: secondaria, citazione: "Kasahara Tokushi, L’incidente di Nanchino, 1997", nota: "Storico giapponese."}
+  - {id: mitter, tipo: secondaria, citazione: "R. Mitter, China’s War with Japan 1937-1945, 2013"}
+  - {id: young, tipo: secondaria, citazione: "L. Young, Japan’s Total Empire, 1998"}

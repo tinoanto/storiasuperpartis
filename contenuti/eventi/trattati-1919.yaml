@@ -113,6 +113,8 @@ collegati:
   - {id: corea-giappone, nota: "Un popolo che bussò a Parigi."}
   - {id: armeni, nota: "Uno Stato promesso e abbandonato."}
   - {id: greco-turca, nota: "Il trattato che fu combattuto e riscritto."}
+  - {id: grande-depressione, nota: "La crisi che travolse quell’equilibrio."}
+  - {id: nazismo, nota: "Chi sfruttò quel rancore."}
 fonti:
   - {id: wilson14, tipo: primaria, citazione: "Woodrow Wilson, Quattordici punti, 8 gennaio 1918"}
   - {id: clemenceau, tipo: primaria, citazione: "Verbali del Consiglio dei Quattro, marzo-giugno 1919, editi da P. Mantoux, 1955"}

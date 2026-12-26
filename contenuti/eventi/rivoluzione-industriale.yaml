@@ -101,6 +101,7 @@ collegati:
   - {id: bengala-1770, nota: "La conquista della terra dei tessuti."}
   - {id: guerra-oppio, nota: "I mercati aperti con le navi da guerra."}
   - {id: metalli, nota: "Un’altra tecnica che cambiò i rapporti di potere."}
+  - {id: grande-depressione, nota: "La crisi più grave di quel sistema."}
 fonti:
   - {id: sadler, tipo: primaria, citazione: "Parlamento britannico, testimonianze alla commissione Sadler sul lavoro in fabbrica, 1832", nota: "Raccolte per sostenere la riforma."}
   - {id: chadwick, tipo: primaria, citazione: "Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population, 1842"}
