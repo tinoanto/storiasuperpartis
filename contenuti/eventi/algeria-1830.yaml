@@ -35,7 +35,9 @@ prospettive:
   - parte: "Generali e governo francesi"
     ruolo: responsabile
     sintesi: "Uccidere tutti gli uomini sopra i quindici anni, prendere donne e bambini. In una parola, annientare chi non striscia ai nostri piedi."
-    racconto: "Lo scrisse il colonnello Montagnac a un amico. Bugeaud chiedeva dove ci fossero acqua buona e terre fertili, per metterci coloni senza chiedere di chi fossero."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Lucien_de_Montagnac"
+    racconto: "Lo scrisse il colonnello Montagnac a un amico. Bugeaud voleva coloni francesi sulle terre conquistate."
     voce: diretta
     motivi:
       obiettivi: "Vittoria, terra, promozioni."
@@ -44,7 +46,8 @@ prospettive:
     fonti: [montagnac, bugeaud, pelissier]
   - parte: "Abd el-Kader e la resistenza"
     ruolo: sconfitto
-    sintesi: "Se foste ben informati, sapreste che combattiamo per la nostra casa."
+    sintesi: "Combattiamo per la nostra terra e per la nostra fede."
+    frase: sintesi
     racconto: "Studioso e poeta, creò uno Stato con monete e giudici. Punì duramente le tribù ostili. Catturato e ingannato sull’esilio, nel 1860 salvò a Damasco migliaia di cristiani da un massacro."
     voce: diretta
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: "Abitanti di Algeri"
     ruolo: vittima
     sintesi: "Ci avevate promesso le leggi della civiltà."
+    frase: sintesi
     racconto: "Hamdan Khodja, notabile, scrisse a Parigi nel 1833 un libro in francese. Elenca moschee distrutte, ossa di cimiteri spedite a Marsiglia, case occupate. Citava ai francesi i loro stessi filosofi."
     voce: diretta
     motivi:
@@ -64,7 +68,9 @@ prospettive:
     fonti: [hamdan]
   - parte: "Francesi divisi"
     ruolo: osservatore
-    sintesi: "Abbiamo reso la società musulmana molto più misera, più ignorante e più barbara."
+    sintesi: "Abbiamo reso la società musulmana molto più misera, più disordinata, più ignorante e più barbara."
+    frase: citazione
+    verificaFrase: "https://www.herodote.net/Tocqueville-citations-id-303.php"
     racconto: "Lo scrisse Tocqueville nel 1847. Lo stesso autore aveva ritenuto necessario bruciare i raccolti. Alla Camera altri chiesero di andarsene e furono pochi."
     voce: diretta
     interessi: "Grandezza della nazione, e una coscienza tranquilla."

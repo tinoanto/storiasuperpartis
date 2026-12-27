@@ -33,8 +33,9 @@ bilancio:
 prospettive:
   - parte: "Contadini irlandesi"
     ruolo: vittima
-    sintesi: "Signore, moriamo a poco a poco, e la terra ci guarda."
-    racconto: "Lettere ai proprietari e canti in irlandese raccontano porte chiuse dall’interno, perché nessuno vedesse. Asenath Nicholson trovò una donna che portava in braccio il figlio morto chiedendo una bara."
+    sintesi: "Moriamo di fame, e nessuno ci ascolta."
+    frase: sintesi
+    racconto: "Lettere ai proprietari e canti in irlandese raccontano porte chiuse dall’interno, perché nessuno vedesse. Asenath Nicholson raccontò di una donna scalza che chiedeva soldi per la bara del marito."
     voce: diretta
     motivi:
       obiettivi: "Mangiare e tenere la casa."
@@ -43,8 +44,10 @@ prospettive:
     fonti: [folklore, nicholson]
   - parte: "Trevelyan e il governo"
     ruolo: responsabile
-    sintesi: "Il vero male è il carattere egoista e turbolento di questo popolo."
-    racconto: "Funzionario del Tesoro, vide nella fame un colpo diretto della Provvidenza per correggere l’Irlanda. Lavorava giorno e notte ed era convinto di essere giusto."
+    sintesi: "Il vero male non è quello fisico della carestia, ma il carattere egoista, perverso e turbolento di questo popolo."
+    frase: citazione
+    verificaFrase: "https://www.advertiser.ie/galway/article/76676/a-selfish-perverse-and-turbulent-people"
+    racconto: "Lo scrisse Charles Trevelyan. Funzionario del Tesoro, vide nella fame un colpo diretto della Provvidenza per correggere l’Irlanda. Lavorava giorno e notte ed era convinto di essere giusto."
     voce: diretta
     motivi:
       obiettivi: "Ridurre la spesa, modernizzare."
@@ -54,6 +57,7 @@ prospettive:
   - parte: "Proprietari"
     ruolo: terzo
     sintesi: "Senza affitti andremo in rovina anche noi."
+    frase: sintesi
     racconto: "Alcuni si indebitarono per aiutare. Altri demolirono i villaggi mentre pioveva. Molti pagarono il viaggio in America ai propri affittuari perché costava meno che sfamarli."
     voce: diretta
     motivi:
@@ -63,14 +67,18 @@ prospettive:
     fonti: [devon, ograda]
   - parte: "Chi aiutò"
     ruolo: osservatore
-    sintesi: "Lo diciamo con vergogna, davanti a questi scheletri."
-    racconto: "I quaccheri aprirono le prime cucine e nel 1849 smisero, dichiarando che solo lo Stato avrebbe potuto bastare. I choctaw, deportati sedici anni prima, mandarono 170 dollari."
+    sintesi: "Il bisogno supera le forze dei privati. Solo il governo può raccogliere i fondi."
+    frase: citazione
+    verificaFrase: "https://www.irishtimes.com/news/good-samaritans-of-the-famine-1.21130"
+    racconto: "I quaccheri aprirono le prime cucine. Nel 1849 risposero così al governo, che offriva 100 sterline perché riprendessero gli aiuti. I choctaw, deportati sedici anni prima, mandarono 170 dollari."
     voce: diretta
     interessi: "Salvare vite, senza interesse."
     fonti: [quaccheri, choctaw]
   - parte: "Nazionalisti"
     ruolo: sconfitto
     sintesi: "L’Onnipotente mandò la malattia, ma la carestia la fecero gli inglesi."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/John_Mitchel"
     racconto: "John Mitchel lo scrisse in esilio. Molti emigrati portarono questa certezza in America."
     voce: diretta
     motivi:

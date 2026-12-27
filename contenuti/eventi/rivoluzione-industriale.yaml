@@ -36,6 +36,8 @@ prospettive:
   - parte: "Industriali e inventori"
     ruolo: vincitore
     sintesi: "Vendo ciò che tutto il mondo desidera: la potenza."
+    frase: citazione
+    verificaFrase: "https://en.wikiquote.org/wiki/Matthew_Boulton"
     racconto: "Matthew Boulton lo disse a un visitatore. Molti venivano dal nulla e lavoravano senza sosta. Robert Owen, padrone anche lui, dimostrò a New Lanark che si guadagnava pure riducendo le ore."
     voce: diretta
     motivi:
@@ -46,6 +48,8 @@ prospettive:
   - parte: "Operai e bambini"
     ruolo: vittima
     sintesi: "Cominciai a sei anni. Se rallentavo, mi frustavano."
+    frase: citazione
+    verificaFrase: "https://spartacus-educational.com/IRbentley.htm"
     racconto: "Elizabeth Bentley, 23 anni e già deforme, lo raccontò al parlamento nel 1832. Altri ricordano con orgoglio il primo salario e l’indipendenza dalla famiglia."
     voce: diretta
     motivi:
@@ -55,8 +59,10 @@ prospettive:
     fonti: [sadler, humphries]
   - parte: "Luddisti e artigiani"
     ruolo: sconfitto
-    sintesi: "Distruggeremo le macchine dannose al bene comune."
-    racconto: "Così una loro lettera. Non odiavano ogni macchina. Colpivano quelle usate per pagare meno e produrre peggio."
+    sintesi: "Non deporremo le armi finché una legge non vieterà le macchine dannose al bene comune."
+    frase: citazione
+    verificaFrase: "https://statmagazine.org/the-radicals-live-in-the-hills-luddites-in-lancashire/"
+    racconto: "Così una loro lettera del marzo 1812. Non odiavano ogni macchina. Colpivano quelle usate per pagare meno e produrre peggio."
     voce: diretta
     motivi:
       obiettivi: "Salvare un mestiere e un prezzo equo."
@@ -65,8 +71,10 @@ prospettive:
     fonti: [luddisti]
   - parte: "Tessitori indiani e schiavi del cotone"
     ruolo: vittima
-    sintesi: "Abito Bengala, e per il vostro cotone non pagate dazio qui, mentre io lo pago da voi."
-    racconto: "È il senso di una petizione di mercanti di Calcutta del 1831. Intanto le piantagioni americane moltiplicavano gli schiavi, da 700.000 nel 1790 a quasi quattro milioni nel 1860."
+    sintesi: "Chiediamo che le stoffe del Bengala entrino in Gran Bretagna senza dazio, o con lo stesso dazio delle vostre."
+    frase: citazione
+    verificaFrase: "https://digfir-published.macmillanusa.com/mckayworld10e/mckayworld10e_ch23_15.html"
+    racconto: "Lo chiesero fabbricanti e mercanti del Bengala in una petizione del 1831. Intanto le piantagioni americane moltiplicavano gli schiavi, da 700.000 nel 1790 a quasi quattro milioni nel 1860."
     voce: diretta
     motivi:
       obiettivi: "Vendere alla pari. Essere liberi."

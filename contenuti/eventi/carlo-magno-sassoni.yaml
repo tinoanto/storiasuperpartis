@@ -33,7 +33,9 @@ bilancio:
 prospettive:
   - parte: Carlo e la corte franca
     ruolo: vincitore
-    sintesi: Vinti o cristiani, oppure sterminati.
+    sintesi: O vinti e sottomessi alla religione cristiana, o del tutto eliminati.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Massacre_of_Verden"
     racconto: "Così, in una versione riveduta degli annali, è riassunto il proposito del re nel 775. Eginardo descrive i sassoni come perfidi e la guerra come la più lunga e crudele."
     voce: diretta
     motivi:
@@ -44,6 +46,7 @@ prospettive:
   - parte: Sassoni in lotta
     ruolo: vittima
     sintesi: Battezzati al mattino, ribelli appena l’esercito parte.
+    frase: sintesi
     racconto: "Così li vedevano i Franchi. Difendevano assemblee, dèi e terre. A ogni resa consegnavano ostaggi, spesso ragazzi, allevati nei monasteri."
     voce: altrui
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: Nobili sassoni alleati
     ruolo: terzo
     sintesi: Chi si converte conserva terre e rango.
+    frase: sintesi
     racconto: "Molti accettarono presto il battesimo e consegnarono i ribelli. I loro discendenti fondarono monasteri e raccontarono la conversione come una grazia."
     voce: diretta
     motivi:
@@ -65,7 +69,9 @@ prospettive:
   - parte: Alcuino
     ruolo: osservatore
     sintesi: Un uomo può essere attirato alla fede, non costretto.
-    racconto: "Consigliere del re, nel 796 scrisse che le decime avevano distrutto la fede dei sassoni e che un battesimo senza convinzione non serve. Lodava però le conquiste, purché seguite da buoni predicatori."
+    frase: citazione
+    verificaFrase: "https://www.goodreads.com/author_blog_posts/14322989-why-the-saxons-kept-breaking-their-vows"
+    racconto: "Consigliere del re, lo scrisse in una lettera del 796. Aggiunse che le decime, a quanto si diceva, avevano distrutto la fede dei sassoni e che un battesimo senza convinzione non serve. Lodava però le conquiste, purché seguite da buoni predicatori."
     voce: diretta
     interessi: "Voleva una missione più efficace, non rinunciare all’impero cristiano."
     fonti: [alcuino]

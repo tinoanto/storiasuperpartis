@@ -36,7 +36,9 @@ prospettive:
   - parte: "Madri e nonne"
     ruolo: vittima
     sintesi: "Vivi li hanno presi, vivi li vogliamo."
-    racconto: "Azucena Villaflor propose di andare in piazza. Era vietato stare fermi in gruppo, perciò camminavano. Più tardi si divisero su indennizzi, politica e riesumazioni."
+    frase: citazione
+    verificaFrase: "https://www.losandes.com.ar/madres-de-plaza-de-mayo-40-anos-de-combate-y-aun-en-lucha/"
+    racconto: "È uno slogan delle Madri. Azucena Villaflor propose di andare in piazza. Era vietato stare fermi in gruppo, perciò camminavano. Più tardi si divisero su indennizzi, politica e riesumazioni."
     voce: diretta
     motivi:
       obiettivi: "Sapere, ritrovare i nipoti."
@@ -45,7 +47,8 @@ prospettive:
     fonti: [madres, abuelas]
   - parte: "Sequestrati sopravvissuti"
     ruolo: vittima
-    sintesi: "Riconoscevo la stagione dall’odore che entrava sotto la benda."
+    sintesi: "Bendati per mesi, senza sapere dove eravamo."
+    frase: sintesi
     racconto: "Alla ESMA alcuni furono costretti a lavorare. Tornati liberi si sentirono chiedere perché loro erano vivi."
     voce: diretta
     motivi:
@@ -56,6 +59,8 @@ prospettive:
   - parte: "Militari"
     ruolo: responsabile
     sintesi: "Il desaparecido è un’incognita, non ha entità, non è né morto né vivo."
+    frase: citazione
+    verificaFrase: "https://www.memo.com.ar/poder/videla-desaparecidos-felipe-pigna/"
     racconto: "Lo disse Videla in conferenza stampa nel 1979. Prima di morire ammise che erano stati uccisi sette o ottomila. Si credevano difensori della civiltà cristiana."
     voce: diretta
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: "Guerriglieri"
     ruolo: sconfitto
     sintesi: "Credevamo che il popolo ci avrebbe seguito."
+    frase: sintesi
     racconto: "Uccisero alcune centinaia di persone, anche con bombe. Alcuni dirigenti in esilio ordinarono ai giovani di tornare e li mandarono a morire. Alcuni reduci hanno fatto autocritica."
     voce: diretta
     motivi:
@@ -76,6 +82,8 @@ prospettive:
   - parte: "Chiesa, imprese, alleati"
     ruolo: terzo
     sintesi: "Se ci sono cose da fare, fatele in fretta."
+    frase: citazione
+    verificaFrase: "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB135"
     racconto: "Lo disse Kissinger al ministro degli Esteri argentino nel giugno 1976. Molti vescovi tacquero e un cappellano benedisse gli assassini. Altri preti furono uccisi. Il presidente Carter poi protestò."
     voce: diretta
     motivi:

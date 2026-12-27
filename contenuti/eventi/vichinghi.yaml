@@ -37,6 +37,8 @@ prospettive:
   - parte: Capi e guerrieri scandinavi
     ruolo: responsabile
     sintesi: Muore il bestiame, muoiono i parenti, non muore la fama.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Havamal"
     racconto: "È un verso dell’Hávamál. Pietre runiche ricordano figli caduti in Inghilterra o in Oriente, e quanto argento ne riportarono. Partire permetteva a un figlio minore di diventare qualcuno."
     voce: diretta
     motivi:
@@ -47,8 +49,10 @@ prospettive:
     fonti: [havamal, rune]
   - parte: Monaci e popolazioni colpite
     ruolo: vittima
-    sintesi: Mai si era visto un simile terrore.
-    racconto: "Alcuino si chiede perché san Cutberto non abbia difeso i suoi. Gli annali irlandesi contano i prigionieri a centinaia. Ricordano anche re irlandesi che razziavano monasteri rivali."
+    sintesi: Mai prima era apparso in Britannia un simile terrore.
+    frase: citazione
+    verificaFrase: "https://Wikipedia.com/wiki/Alcuin"
+    racconto: "Lo scrisse Alcuino nel 793. Si chiede perché san Cutberto non abbia difeso i suoi. Gli annali irlandesi contano i prigionieri a centinaia. Ricordano anche re irlandesi che razziavano monasteri rivali."
     voce: diretta
     motivi:
       obiettivi: "Salvare persone, reliquie, raccolti."
@@ -57,7 +61,8 @@ prospettive:
     fonti: [alcuino, ulster]
   - parte: Schiavi e schiave
     ruolo: vittima
-    sintesi: La ragazza cantò a lungo, sembrava smarrita.
+    sintesi: Cantò, prima di essere uccisa accanto al suo padrone.
+    frase: sintesi
     racconto: "Ibn Fadlan assistette nel 922, sul Volga, al funerale di un capo dei Rus. Una giovane schiava fu violentata, strangolata e pugnalata per seguirlo. Lui scrive che si era offerta."
     voce: altrui
     motivi:
@@ -68,6 +73,7 @@ prospettive:
   - parte: Danesi d’Inghilterra e coloni
     ruolo: terzo
     sintesi: Abitavamo qui da generazioni.
+    frase: sintesi
     racconto: "Nell’Inghilterra dell’est contadini di origine danese aravano accanto agli inglesi. L’ordine del 1002 li colpì come nemici. L’anno dopo re Sven attaccò, forse anche per vendetta."
     voce: altrui
     motivi:
@@ -79,6 +85,7 @@ prospettive:
   - parte: Popoli nativi del Nord America
     ruolo: vittima
     sintesi: Dormivano sotto le barche quando arrivarono gli stranieri.
+    frase: sintesi
     racconto: "La saga dei Groenlandesi racconta che i norreni uccisero otto uomini su nove nel primo incontro, senza motivo. Dopo scambi e scontri, i coloni se ne andarono."
     voce: altrui
     motivi:

@@ -37,7 +37,9 @@ prospettive:
   - parte: "FLN e algerini in lotta"
     ruolo: vincitore
     sintesi: "Datemi i vostri aerei, vi daremo le nostre borse."
-    racconto: "Rispose così un dirigente catturato, Larbi Ben M’hidi, a chi gli rimproverava le bombe nei caffè. Fu poi impiccato dai parà. Zohra Drif, che mise una bomba, scrisse le proprie ragioni."
+    frase: attribuita
+    verificaFrase: "https://zoomalgerie.com/larbi-ben-mhidi/"
+    racconto: "La risposta è attribuita a Larbi Ben M’hidi, dirigente del FLN, a chi gli rimproverava le bombe nei caffè. Catturato nel 1957, fu impiccato dai parà. Zohra Drif, che mise una bomba, scrisse le proprie ragioni."
     voce: diretta
     motivi:
       obiettivi: "Indipendenza, dignità, islam."
@@ -47,6 +49,8 @@ prospettive:
   - parte: "Governo ed esercito francesi"
     ruolo: responsabile
     sintesi: "La tortura era tollerata, se non raccomandata."
+    frase: citazione
+    verificaFrase: "https://www.larousse.fr/archives/journaux_annee/2002/27/l_affaire_aussaresses"
     racconto: "Lo scrisse nel 2001 il generale Aussaresses, senza pentirsi. Il generale de Bollardière chiese di essere sollevato e fu punito. Una parte dell’esercito tentò un golpe nel 1961."
     voce: diretta
     motivi:
@@ -57,7 +61,9 @@ prospettive:
   - parte: "Francesi d’Algeria"
     ruolo: terzo
     sintesi: "Credo nella giustizia, ma difenderò mia madre prima della giustizia."
-    racconto: "Lo disse Albert Camus, figlio di una donna delle pulizie di Algeri. Molti erano poveri, di origine spagnola, italiana, maltese, ebrea. L’OAS, armata clandestina, uccise migliaia di persone."
+    frase: citazione
+    verificaFrase: "https://www.gerflint.fr/Base/Inde5/carroll.pdf"
+    racconto: "Lo disse a Stoccolma, nel 1957, Albert Camus, figlio di una donna delle pulizie di Algeri. Molti erano poveri, di origine spagnola, italiana, maltese, ebrea. L’OAS, armata clandestina, uccise migliaia di persone."
     voce: diretta
     motivi:
       obiettivi: "Restare."
@@ -67,6 +73,7 @@ prospettive:
   - parte: "Harki"
     ruolo: vittima
     sintesi: "La Francia ci disarmò e prese il largo."
+    frase: sintesi
     racconto: "Circa 200.000 algerini servirono l’esercito, per paga, paura o convinzione. Molti furono uccisi dopo la pace. Chi arrivò in Francia visse in campi."
     voce: diretta
     motivi:
@@ -77,6 +84,7 @@ prospettive:
   - parte: "Oppositori francesi"
     ruolo: osservatore
     sintesi: "Quello che facciamo in vostro nome."
+    frase: sintesi
     racconto: "Henri Alleg descrisse dal carcere le proprie torture, e il libro fu sequestrato. Lo storico Vidal-Naquet ricostruì l’uccisione di Audin."
     voce: diretta
     interessi: "Salvare la democrazia in Francia."

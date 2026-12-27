@@ -35,6 +35,7 @@ prospettive:
   - parte: "Cosacchi e contadini ortodossi"
     ruolo: protagonista
     sintesi: "Dio ci ha dato la forza di uscire dalla servitù."
+    frase: sintesi
     racconto: "Chmel’nyc’kyj entrò a Kiev accolto come un Mosè. Dichiarò di voler liberare tutto il popolo della Rus’. Lasciò ai suoi alleati tatari il diritto di prendere prigionieri tra lo stesso popolo."
     voce: diretta
     motivi:
@@ -44,7 +45,8 @@ prospettive:
     fonti: [chmelnyckyj, plokhy]
   - parte: "Ebrei"
     ruolo: vittima
-    sintesi: "Come posso scrivere, se la mano trema."
+    sintesi: "Le nostre comunità furono distrutte, una città dopo l’altra."
+    frase: sintesi
     racconto: "Nathan Hannover fuggì di città in città e perse il padre. Descrive torture e conversioni forzate, ma anche l’avidità di alcuni esattori ebrei e la miseria dei contadini. A Tul’čyn i nobili consegnarono gli ebrei per salvarsi."
     voce: diretta
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: "Nobili e governo polacco"
     ruolo: sconfitto
     sintesi: "Servi che levano la mano sul padrone."
+    frase: sintesi
     racconto: "Alcuni, come Adam Kysil, ortodosso e senatore, provarono a mediare e furono detestati da tutti. Altri vollero solo punire."
     voce: diretta
     motivi:
@@ -65,6 +68,7 @@ prospettive:
   - parte: "Mosca"
     ruolo: terzo
     sintesi: "Prendiamo sotto la nostra mano alta un popolo della stessa fede."
+    frase: sintesi
     racconto: "Lo zar esitò sei anni. Per i cosacchi era un’alleanza con condizioni. Per Mosca una sottomissione."
     voce: diretta
     motivi:

@@ -32,8 +32,10 @@ bilancio:
 prospettive:
   - parte: Sargon e i suoi eredi
     ruolo: vincitore
-    sintesi: Enlil non mi ha dato rivali.
-    racconto: Una leggenda successiva lo dice figlio di una sacerdotessa, abbandonato in un cesto sul fiume. Il re si presentava come uomo salito dal nulla per volere degli dèi.
+    sintesi: Enlil non gli ha dato rivali.
+    frase: citazione
+    verificaFrase: "https://cdli.earth/artifacts/461926"
+    racconto: Lo dice di Sargon un’iscrizione reale, nota da copie più tarde. Una leggenda successiva lo dice figlio di una sacerdotessa, abbandonato in un cesto sul fiume. Il re si presentava come uomo salito dal nulla per volere degli dèi.
     voce: diretta
     motivi:
       obiettivi: "Controllare raccolti, rame, legname e vie commerciali."
@@ -44,6 +46,7 @@ prospettive:
   - parte: Città sumere
     ruolo: vittima
     sintesi: Ogni città ha il suo dio e il suo re.
+    frase: sintesi
     racconto: Si ribellarono più volte. Secoli dopo un poema sumero, la Maledizione di Akkad, raccontò con soddisfazione e dolore la rovina della capitale.
     voce: diretta
     motivi:
@@ -54,8 +57,10 @@ prospettive:
     fonti: [maledizione, iscrizioni]
   - parte: Enheduanna
     ruolo: terzo
-    sintesi: Sono la sacerdotessa di Ur. Mi hanno cacciata, e chiamo Inanna.
-    racconto: Figlia di Sargon, fu posta a capo del tempio della luna a Ur. Inni a suo nome raccontano l’espulsione durante una rivolta. È la prima autrice conosciuta per nome.
+    sintesi: Io, Enheduanna, sacerdotessa, ero entrata nella santa dimora al tuo servizio.
+    frase: attribuita
+    verificaFrase: "https://etcsl.orinst.ox.ac.uk/section4/tr4072.htm"
+    racconto: Sono versi dell’inno a Inanna che porta il suo nome. Figlia di Sargon, fu posta a capo del tempio della luna a Ur. Inni a suo nome raccontano l’espulsione durante una rivolta. È la prima autrice conosciuta per nome.
     voce: diretta
     motivi:
       obiettivi: "Tornare nel tempio e unire culti sumeri e accadici."

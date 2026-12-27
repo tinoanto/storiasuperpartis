@@ -31,6 +31,7 @@ prospettive:
   - parte: Palestinesi
     ruolo: vittima
     sintesi: "Abbiamo perso case, villaggi e patria, e non ci hanno lasciati tornare."
+    frase: sintesi
     racconto: "Zureiq chiamò l’evento Nakba, catastrofe. I profughi raccontano assedi, espulsioni, paura dei massacri e chiavi di casa conservate. Molti fuggirono pensando di tornare dopo pochi giorni."
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Ebrei di Palestina e nuovo Stato di Israele
     ruolo: vincitore
     sintesi: "Tre anni dopo la Shoah abbiamo difeso l’unico rifugio possibile."
+    frase: sintesi
     racconto: "La Dichiarazione d’indipendenza richiama il legame storico con la terra, la Shoah e il voto dell’ONU, e promette uguaglianza a tutti gli abitanti. La memoria nazionale parla di pochi contro molti; per anni tacque le espulsioni."
     voce: diretta
     motivi:
@@ -53,6 +55,7 @@ prospettive:
   - parte: Governi arabi
     ruolo: sconfitto
     sintesi: "Siamo entrati per proteggere i palestinesi e l’ordine della regione."
+    frase: sintesi
     racconto: "La Lega araba giustificò l’intervento con la sicurezza degli abitanti e il diritto della maggioranza a decidere. Dietro l’unità c’erano rivalità profonde: Abdullah di Transgiordania mirava alla Cisgiordania e aveva trattato in segreto con i leader sionisti."
     voce: diretta
     motivi:
@@ -64,6 +67,7 @@ prospettive:
   - parte: Gran Bretagna
     ruolo: terzo
     sintesi: "Un mandato ormai impossibile: ce ne andiamo."
+    frase: sintesi
     racconto: "Aveva promesso un focolare ebraico e insieme la tutela degli abitanti arabi. Dopo la guerra mondiale, sotto gli attacchi e senza risorse, passò la questione all’ONU e si ritirò senza organizzare un passaggio di poteri."
     voce: altrui
     motivi:

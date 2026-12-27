@@ -27,6 +27,7 @@ prospettive:
   - parte: Popoli aborigeni e delle isole dello Stretto di Torres
     ruolo: protagonista
     sintesi: Non siamo arrivati da altrove; apparteniamo a questa terra da sempre.
+    frase: sintesi
     racconto: Molte tradizioni raccontano di antenati che hanno dato forma al paesaggio, alle leggi e alle parentele. L’origine non è una data ma un legame con il Paese, trasmesso con canti, cerimonie e luoghi. Le tradizioni sono centinaia e diverse tra loro. Alcune sembrano conservare il ricordo dell’innalzamento del mare di oltre 7.000 anni fa.
     voce: altrui
     motivi:
@@ -38,6 +39,7 @@ prospettive:
   - parte: Archeologi e genetisti
     ruolo: osservatore
     sintesi: Fu una colonizzazione via mare, tra le più antiche conosciute; resta da stabilire quando avvenne.
+    frase: sintesi
     racconto: Una parte degli studiosi accetta la data di 65.000 anni. Un’altra la ritiene troppo antica rispetto agli altri siti e alla cronologia genetica dell’uscita dall’Africa, e propone meno di 50.000 anni circa.
     voce: diretta
     interessi: "Vogliono ricostruire quando e come avvenne la traversata. Le date record attirano attenzione e finanziamenti; anche per questo il confronto sui metodi è serrato."
@@ -45,6 +47,7 @@ prospettive:
   - parte: Coloni britannici, dal 1788
     ruolo: terzo
     sintesi: La terra fu trattata come se non appartenesse a nessuno.
+    frase: sintesi
     racconto: Per gran parte del periodo coloniale i popoli originari furono descritti come pochi, erranti e senza storia. Il diritto coloniale non riconobbe i loro titoli sulla terra. Nel 1992 l’Alta Corte australiana respinse questa impostazione nella sentenza Mabo.
     voce: altrui
     motivi:

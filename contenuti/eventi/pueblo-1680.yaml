@@ -33,7 +33,9 @@ prospettive:
   - parte: "Pueblo insorti"
     ruolo: protagonista
     sintesi: "Vivremo secondo la legge degli antenati, e il mais sarà abbondante."
-    racconto: "Pedro Naranjo, ottantenne catturato nel 1681, spiegò agli spagnoli i motivi: ci avevano vietato le danze. Altri testimoni dissero che le fatiche erano insopportabili e che non restava tempo per i campi."
+    frase: citazione
+    verificaFrase: "https://teachingamericanhistory.org/document/the-pueblo-revolt-of-1680-declaration-of-pedro-naranjo/"
+    racconto: "Pedro Naranjo, ottantenne catturato nel 1681, riferì così agli spagnoli la promessa di Popé. Altri testimoni dissero che le fatiche erano insopportabili e che non restava tempo per i campi."
     voce: diretta
     motivi:
       obiettivi: "Tornare alla propria vita e ai propri riti."
@@ -44,6 +46,7 @@ prospettive:
   - parte: "Frati e coloni"
     ruolo: sconfitto
     sintesi: "Il demonio li ha ingannati."
+    frase: sintesi
     racconto: "Il governatore Otermín cercò colpevoli e riti diabolici. Qualche frate ammise che gli abusi dei governatori avevano rovinato tutto. I governatori accusavano i frati."
     voce: diretta
     motivi:
@@ -53,7 +56,8 @@ prospettive:
     fonti: [hackett]
   - parte: "Pueblo rimasti con gli spagnoli"
     ruolo: terzo
-    sintesi: "La mia famiglia è divisa tra due mondi."
+    sintesi: "Le nostre famiglie sono divise tra due mondi."
+    frase: sintesi
     racconto: "Isleta e altri villaggi del sud non si unirono. Alcuni seguirono gli spagnoli a El Paso e i loro discendenti vivono ancora lì."
     voce: diretta
     motivi:
@@ -64,6 +68,7 @@ prospettive:
   - parte: "Pueblo di oggi"
     ruolo: osservatore
     sintesi: "Fu la prima rivoluzione americana."
+    frase: sintesi
     racconto: "Nel 2005 una statua di Popé, scolpita da un artista di Jemez, è entrata nel Campidoglio di Washington. La memoria orale ricorda i corridori Catua e Omtua, catturati e giustiziati il giorno prima."
     voce: diretta
     interessi: "Riconoscimento e difesa della cultura."

@@ -34,7 +34,9 @@ prospettive:
   - parte: "Usman dan Fodio e i riformatori"
     ruolo: vincitore
     sintesi: "Un regno può durare con la miscredenza, non con l’ingiustizia."
-    racconto: "Nei suoi scritti elenca gli abusi dei re: tasse non previste, terre prese, giustizia venduta, donne tenute a forza. Condannava anche i mariti che lasciavano le mogli ignoranti. Negli ultimi anni si ritirò, deluso da molti seguaci arricchiti."
+    frase: attribuita
+    verificaFrase: "https://dailytrust.com/a-second-rallying-cry/"
+    racconto: "La frase gli è attribuita. Nei suoi scritti elenca gli abusi dei re: tasse non previste, terre prese, giustizia venduta, donne tenute a forza. Condannava anche i mariti che lasciavano le mogli ignoranti. Negli ultimi anni si ritirò, deluso da molti seguaci arricchiti."
     voce: diretta
     motivi:
       obiettivi: "Una comunità giusta secondo la legge islamica."
@@ -43,8 +45,10 @@ prospettive:
     fonti: [danfodio]
   - parte: "Al-Kanemi, sovrano del Bornu"
     ruolo: terzo
-    sintesi: "Dicci perché ci combattete e ci rendete schiavi."
-    racconto: "Anche lui studioso musulmano, scrisse che per qualche peccato non si può chiamare infedele un popolo intero. La risposta di Muhammad Bello arrivò in un lungo carteggio."
+    sintesi: "Diteci perché ci combattete e rendete schiava la nostra gente libera."
+    frase: citazione
+    verificaFrase: "https://brittlepaper.com/2025/03/excerpt-the-forgotten-era-nigeria-before-british-rule-by-max-siollun/"
+    racconto: "Lo scrisse ai capi della guerra santa. Anche lui studioso musulmano, sosteneva che per qualche peccato non si può chiamare infedele un popolo intero. La risposta di Muhammad Bello arrivò in un lungo carteggio."
     voce: diretta
     motivi:
       obiettivi: "Difendere il proprio paese."
@@ -54,6 +58,7 @@ prospettive:
   - parte: "Popoli razziati e schiavi"
     ruolo: vittima
     sintesi: "Avevamo una casa e una lingua."
+    frase: sintesi
     racconto: "Samuel Ajayi Crowther, yoruba, fu preso da ragazzo in una guerra legata all’espansione. Liberato da una nave inglese, divenne vescovo. Altri fondarono villaggi su rocce imprendibili."
     voce: diretta
     motivi:
@@ -63,8 +68,10 @@ prospettive:
     fonti: [crowther, lovejoy]
   - parte: "Donne del califfato"
     ruolo: protagonista
-    sintesi: "Cercare il sapere è un obbligo anche per voi."
-    racconto: "Asma’u insegnava con poesie da imparare a memoria. Le sue maestre portavano un cappello speciale. Molte donne schiave filavano e coltivavano per quelle famiglie."
+    sintesi: "La fede vi chiede di cercare il sapere."
+    frase: citazione
+    verificaFrase: "https://sites.bu.edu/nehajami/files/2022/08/Hunwick-95-3_English-translation.pdf"
+    racconto: "Così Asma’u in una poesia per le donne. Insegnava con versi da imparare a memoria. Le sue maestre portavano un cappello speciale. Molte donne schiave filavano e coltivavano per quelle famiglie."
     voce: diretta
     motivi:
       obiettivi: "Istruzione, dignità nella fede."

@@ -35,6 +35,8 @@ prospettive:
   - parte: Insorti ebrei
     ruolo: sconfitto
     sintesi: Per la libertà di Sion.
+    frase: citazione
+    verificaFrase: "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/for-the-redemption-of-zion/"
     racconto: "Lo scrissero sulle loro monete. Nel 66 c’erano zeloti, sicari, sacerdoti e contadini, spesso in guerra tra loro. Le lettere di Bar Kokhba mostrano un capo severo, attento al sabato e ai rami per la festa delle Capanne."
     voce: diretta
     motivi:
@@ -45,7 +47,9 @@ prospettive:
   - parte: Roma e gli imperatori
     ruolo: vincitore
     sintesi: Domata la nazione dei Giudei.
-    racconto: "Giuseppe dice che Tito voleva risparmiare il Tempio. Un’altra tradizione dice il contrario. Dopo il 70 ogni ebreo dell’impero dovette pagare al tempio di Giove la tassa che prima andava a Gerusalemme."
+    frase: citazione
+    verificaFrase: "https://heurist.huma-num.fr/judaism_and_rome/tpl/public-record/227"
+    racconto: "Lo diceva l’iscrizione di un arco di Tito, oggi perduto. Giuseppe dice che Tito voleva risparmiare il Tempio. Un’altra tradizione dice il contrario. Dopo il 70 ogni ebreo dell’impero dovette pagare al tempio di Giove la tassa che prima andava a Gerusalemme."
     voce: diretta
     motivi:
       obiettivi: "Obbedienza, prestigio, sicurezza verso i Parti."
@@ -55,6 +59,7 @@ prospettive:
   - parte: Flavio Giuseppe e i moderati
     ruolo: terzo
     sintesi: Pochi fanatici hanno perduto tutti.
+    frase: sintesi
     racconto: "Comandò in Galilea, si arrese e visse a Roma con una pensione imperiale. Molti sacerdoti e notabili avevano cercato di evitare la guerra. Secondo la tradizione Yohanan ben Zakkai uscì dalla città assediata per salvare lo studio della Torah."
     voce: diretta
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: Greci, Samaritani e altri abitanti
     ruolo: terzo
     sintesi: Vivevamo nelle stesse città, e ci siamo uccisi.
+    frase: sintesi
     racconto: "Nel 66 a Cesarea e in altre città greche migliaia di ebrei furono massacrati. Altrove gli insorti attaccarono villaggi siriani. A Cipro Dione riferisce atrocità ebraiche con cifre poco credibili."
     voce: altrui
     motivi:
@@ -75,8 +81,10 @@ prospettive:
     fonti: [giuseppe, dione]
   - parte: Rabbini dopo il 135
     ruolo: protagonista
-    sintesi: Abbiamo ancora qualcosa che vale quanto il sacrificio, le opere di bontà.
-    racconto: "Alcuni avevano creduto in Bar Kokhba, come Akiva, ucciso dai Romani. Le generazioni seguenti lo chiamarono «figlio della menzogna» e misero lo studio al posto delle armi."
+    sintesi: Abbiamo un’altra espiazione che vale quanto quella del Tempio, le opere di bontà.
+    frase: attribuita
+    verificaFrase: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/yohanan-ben-zakkai"
+    racconto: "La tradizione attribuisce la frase a Yohanan ben Zakkai, dopo il 70. Alcuni rabbini avevano creduto in Bar Kokhba, come Akiva, ucciso dai Romani. Le generazioni seguenti lo chiamarono «figlio della menzogna» e misero lo studio al posto delle armi."
     voce: diretta
     motivi:
       obiettivi: "Tenere vivo il popolo senza Tempio."

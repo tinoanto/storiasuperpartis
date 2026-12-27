@@ -38,7 +38,9 @@ prospettive:
   - parte: Senato e popolo di Roma
     ruolo: vincitore
     sintesi: Cartagine dev’essere distrutta.
-    racconto: "Era il ritornello di Catone. Scipione Nasica gli rispondeva che Cartagine doveva vivere, perché la paura teneva Roma onesta. Davanti alle fiamme Scipione Emiliano pianse, dice Polibio, e pensò che un giorno sarebbe toccato a Roma."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Carthago_delenda_est"
+    racconto: "Era il ritornello di Catone, secondo gli autori antichi. Scipione Nasica gli rispondeva che Cartagine doveva vivere, perché la paura teneva Roma onesta. Davanti alle fiamme Scipione Emiliano pianse, dice Polibio, e pensò che un giorno sarebbe toccato a Roma."
     voce: diretta
     motivi:
       obiettivi: "Sicurezza, terre, bottino, trionfi per le grandi famiglie."
@@ -49,6 +51,8 @@ prospettive:
   - parte: Cartagine
     ruolo: vittima
     sintesi: Abbiamo consegnato tutto, e ci chiedete anche la città.
+    frase: attribuita
+    verificaFrase: "https://cts.perseids.org/read/greekLit/tlg0551/tlg009/perseus-eng2/12.80-12.85"
     racconto: "Appiano mette parole simili in bocca all’ambasciatore Bannone. Il popolo fabbricò nuove armi giorno e notte, e le donne diedero i capelli per le corde delle macchine da guerra."
     voce: altrui
     motivi:
@@ -59,8 +63,9 @@ prospettive:
     fonti: [appiano, polibio, hoyos]
   - parte: Numidi e Libici
     ruolo: terzo
-    sintesi: L’Africa agli Africani.
-    racconto: "Livio attribuisce a Massinissa questa idea. Il re sottrasse terre a Cartagine sapendo che non poteva reagire senza il permesso di Roma. I contadini libici si erano ribellati a Cartagine nel 241 per le tasse di guerra."
+    sintesi: In Africa gli stranieri sono i Cartaginesi.
+    frase: sintesi
+    racconto: "A Roma gli ambasciatori di Cartagine si sentirono dire che in Africa erano stranieri. Il re sottrasse terre a Cartagine sapendo che non poteva reagire senza il permesso di Roma. I contadini libici si erano ribellati a Cartagine nel 241 per le tasse di guerra."
     voce: altrui
     motivi:
       obiettivi: "Riprendere terre, fondare un regno."
@@ -70,6 +75,7 @@ prospettive:
   - parte: Sardi, Siciliani e Iberici
     ruolo: vittima
     sintesi: Cambiarono i dominatori, restarono i tributi.
+    frase: sintesi
     racconto: "Siracusa fu saccheggiata nel 212 e Archimede ucciso. La Sardegna si ribellò a Roma più volte, e nel 177-176 si contarono 80.000 sardi tra uccisi e prigionieri, secondo l’iscrizione del vincitore. In Spagna le miniere d’argento passarono di mano con i loro schiavi."
     voce: altrui
     motivi:
@@ -80,6 +86,7 @@ prospettive:
   - parte: Corinto e i Greci
     ruolo: sconfitto
     sintesi: Ci avevano proclamati liberi, cinquant’anni prima.
+    frase: sintesi
     racconto: "Roma ordinò alla lega achea di sciogliere parte dei suoi legami. La lega entrò in guerra e fu travolta. Gli uomini di Corinto furono uccisi, donne e bambini venduti, le opere d’arte spedite a Roma."
     voce: altrui
     motivi:

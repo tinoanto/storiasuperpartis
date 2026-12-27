@@ -35,6 +35,7 @@ prospettive:
   - parte: Isabella e Ferdinando
     ruolo: vincitore
     sintesi: Un regno, una fede.
+    frase: sintesi
     racconto: "Presentarono la guerra come restituzione e crociata. Avevano a lungo protetto gli ebrei, che pagavano tasse alla Corona. Nel decreto dicono che l’inquisizione non era bastata a separare i convertiti dai loro parenti."
     voce: diretta
     motivi:
@@ -45,6 +46,7 @@ prospettive:
   - parte: Ebrei di Spagna
     ruolo: vittima
     sintesi: Per secoli questa fu casa nostra.
+    frase: sintesi
     racconto: "Isaac Abravanel, che aveva finanziato la guerra dei re, scrive di averli supplicati tre volte. Racconta poi un popolo in cammino a piedi verso porti e confini. Molti morirono in mare, furono derubati o venduti. In Portogallo furono battezzati a forza nel 1497."
     voce: diretta
     motivi:
@@ -54,7 +56,8 @@ prospettive:
     fonti: [abravanel, baer]
   - parte: Musulmani di Granada
     ruolo: sconfitto
-    sintesi: Firmarono, giurarono, e ruppero ogni patto a uno a uno.
+    sintesi: I patti giurati furono violati uno dopo l’altro.
+    frase: sintesi
     racconto: "L’anonimo autore della Nubdha, forse un soldato, descrive la fame dell’assedio e poi le promesse cancellate una dopo l’altra. Una poesia spedita al sultano ottomano chiede aiuto per chi è stato battezzato con la forza."
     voce: diretta
     motivi:
@@ -65,7 +68,9 @@ prospettive:
   - parte: Cristiani comuni
     ruolo: terzo
     sintesi: Non c’era cristiano che non avesse pietà di loro.
-    racconto: "Il curato Andrés Bernáldez detestava gli ebrei e approvava l’espulsione. Eppure descrive la compassione della gente davanti alle famiglie sulla strada, con le donne che cantavano per farsi coraggio."
+    frase: citazione
+    verificaFrase: "https://www.elsaltodiario.com/contigo-empezo-todo/1492-verano-de-exodo-espana-expulsion-judios"
+    racconto: "Lo scrive il curato Andrés Bernáldez, che detestava gli ebrei e approvava l’espulsione. Eppure descrive la compassione della gente davanti alle famiglie sulla strada, con le donne che cantavano per farsi coraggio."
     voce: diretta
     motivi:
       obiettivi: "Sicurezza, terre, in molti casi beni a poco prezzo."

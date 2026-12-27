@@ -31,6 +31,7 @@ prospettive:
   - parte: Conquistadores spagnoli
     ruolo: vincitore
     sintesi: Pochi uomini valorosi sconfiggono un impero per il re e per la fede.
+    frase: sintesi
     racconto: Cortés scrive a Carlo V presentando la spedizione come servizio alla Corona e i Mexica come sudditi ribelli. Decenni dopo, il veterano Bernal Díaz rivendica il merito dei soldati. Entrambi ammirano la città e insistono sui sacrifici umani.
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Mexica
     ruolo: sconfitto
     sintesi: Un massacro a tradimento, poi la malattia, la fame e la città in rovina.
+    frase: sintesi
     racconto: I testi in nahuatl ricordano la strage durante la festa, i corpi coperti di pustole, l’acqua salmastra e il cibo impossibile da trovare. Il tono degli Annali di Tlatelolco è quello del lutto e della rivendicazione della propria resistenza.
     voce: diretta
     motivi:
@@ -53,6 +55,7 @@ prospettive:
   - parte: Tlaxcaltechi e altri alleati indigeni
     ruolo: vincitore
     sintesi: Abbiamo vinto anche noi, da alleati e non da sudditi.
+    frase: sintesi
     racconto: Tlaxcala, nemica di lunga data dei Mexica, prima combatté gli spagnoli e poi si alleò con loro. Il Lienzo de Tlaxcala mostra i propri guerrieri protagonisti della guerra. Anche Texcoco e altre città contribuirono in modo decisivo.
     voce: diretta
     motivi:

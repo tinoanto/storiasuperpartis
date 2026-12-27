@@ -34,7 +34,8 @@ bilancio:
 prospettive:
   - parte: Persone ridotte in schiavitù
     ruolo: vittima
-    sintesi: Mi hanno chiesto il prezzo, non il nome.
+    sintesi: Di noi si chiedeva il prezzo, non il nome.
+    frase: sintesi
     racconto: "Attraversavano il deserto a piedi, e i pozzi erano segnati da ossa, raccontano viaggiatori più tardi. Alcune ottennero la libertà, altre diedero figli liberi ai padroni. Alcuni soldati ed eunuchi arrivarono al potere, come Kafur in Egitto."
     voce: altrui
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: Mercanti e padroni musulmani
     ruolo: responsabile
     sintesi: Liberare uno schiavo è un merito, comprarlo è lecito.
+    frase: sintesi
     racconto: "Il Corano raccomanda la liberazione e il buon trattamento, senza abolire la schiavitù. Manuali per compratori elencavano i popoli per difetti e pregi, come merci. Ibn Khaldun scrisse dei neri con disprezzo."
     voce: diretta
     motivi:
@@ -56,6 +58,7 @@ prospettive:
   - parte: Sovrani e razziatori africani
     ruolo: responsabile
     sintesi: Per un cavallo servono molti prigionieri.
+    frase: sintesi
     racconto: "Kanem, Mali e altri Stati vendevano prigionieri presi tra popoli più deboli. Il cavallo serviva a catturarne altri."
     voce: altrui
     motivi:
@@ -66,6 +69,7 @@ prospettive:
   - parte: Re di Bornu
     ruolo: vittima
     sintesi: Vendono i nostri, liberi e musulmani, ai mercanti d’Egitto.
+    frase: sintesi
     racconto: "Intorno al 1391 il sovrano scrisse al sultano del Cairo. Accusava tribù arabe di aver rapito la sua gente, parenti compresi. Chiedeva di cercarli sui mercati e di liberarli."
     voce: diretta
     motivi:
@@ -76,6 +80,8 @@ prospettive:
   - parte: Giuristi critici
     ruolo: osservatore
     sintesi: È l’incredulità, non il colore, la causa della schiavitù.
+    frase: citazione
+    verificaFrase: "https://metmuseum.org/art/collection/search/838150"
     racconto: "Ahmad Baba di Timbuctù, deportato lui stesso in Marocco, lo scrisse nel 1615 respingendo la maledizione di Cam. Chiese di provare l’origine di ogni prigioniero. Non condannò però la schiavitù dei non musulmani."
     voce: diretta
     interessi: "Difendeva i musulmani neri e la legge. Il suo principio lasciava indifesi tutti gli altri."

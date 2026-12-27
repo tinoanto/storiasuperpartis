@@ -32,7 +32,8 @@ bilancio:
 prospettive:
   - parte: Nabucodonosor
     ruolo: vincitore
-    sintesi: Presi la città e vi misi un re di mio gradimento.
+    sintesi: Prese la città e vi mise un re di suo gradimento.
+    frase: sintesi
     racconto: La cronaca dedica al 597 poche righe. Per il re contavano soprattutto i palazzi e i templi di Babilonia, costruiti con tributi e braccia di molte province.
     voce: diretta
     motivi:
@@ -44,7 +45,9 @@ prospettive:
   - parte: Deportati
     ruolo: vittima
     sintesi: Come cantare i canti del Signore in terra straniera?
-    racconto: Il salmo 137 finisce invocando la morte dei bambini di Babilonia. È un grido di dolore e di vendetta. Geremia scrisse invece di costruire case e cercare il bene della città. Le tavolette mostrano contadini, debitori e qualcuno diventato benestante.
+    frase: citazione
+    verificaFrase: "https://www.biblegateway.com/verse/en/ps+137:4"
+    racconto: È una domanda del salmo 137, che finisce invocando la morte dei bambini di Babilonia. È un grido di dolore e di vendetta. Geremia scrisse invece di costruire case e cercare il bene della città. Le tavolette mostrano contadini, debitori e qualcuno diventato benestante.
     voce: diretta
     motivi:
       obiettivi: "Restare un popolo, e per molti tornare."
@@ -53,7 +56,9 @@ prospettive:
     fonti: [salmi, geremia, yahudu]
   - parte: Chi rimase
     ruolo: terzo
-    sintesi: Noi siamo qui, la terra è data a noi.
+    sintesi: Noi siamo molti, la terra è stata data a noi.
+    frase: attribuita
+    verificaFrase: "https://biblehub.com/parallel/ezekiel/33-24.htm"
     racconto: Ezechiele riporta questa frase per condannarla. Contadini poveri ebbero vigne e campi. Il centro si spostò a Mizpa, dove il governatore Godolia fu ucciso da altri giudei. A nord la vita continuò quasi come prima.
     voce: altrui
     motivi:
@@ -65,6 +70,7 @@ prospettive:
   - parte: Popoli vicini
     ruolo: terzo
     sintesi: Anche noi fummo vinti, o ne approfittammo.
+    frase: sintesi
     racconto: I profeti accusano gli edomiti di aver gioito e preso terre. Filistei di Ashkelon e Gaza furono deportati negli stessi anni e vissero anch’essi in villaggi con il nome della patria. Di loro quasi nessuno ha scritto.
     voce: altrui
     motivi:

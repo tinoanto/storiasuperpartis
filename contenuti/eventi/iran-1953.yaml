@@ -32,7 +32,9 @@ bilancio:
 prospettive:
   - parte: "Mossadeq e i nazionalisti"
     ruolo: sconfitto
-    sintesi: "Il mio unico delitto è aver nazionalizzato il petrolio."
+    sintesi: "Il mio peccato più grande è aver nazionalizzato il petrolio dell’Iran."
+    frase: citazione
+    verificaFrase: "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/legacy-of-dr-mohammad-mosaddeq/EE75B304DE375F1BF0E887FB7FBC49D9"
     racconto: "Lo disse al processo. Aristocratico malato, riceveva gli ambasciatori a letto. Governò con poteri speciali e perse per strada parte degli alleati."
     voce: diretta
     motivi:
@@ -43,6 +45,7 @@ prospettive:
   - parte: "Governo britannico e compagnia"
     ruolo: responsabile
     sintesi: "È un furto, e crea un precedente."
+    frase: sintesi
     racconto: "Funzionari parlavano di iraniani incapaci. Il ministro Bevin aveva ammesso che senza quel petrolio il tenore di vita inglese non era raggiungibile."
     voce: diretta
     motivi:
@@ -53,6 +56,8 @@ prospettive:
   - parte: "Stati Uniti"
     ruolo: responsabile
     sintesi: "Ecco come ci liberiamo di quel pazzo."
+    frase: attribuita
+    verificaFrase: "https://www.mohammadmossadegh.com/news/dulles-brothers"
     racconto: "La frase è attribuita al segretario di Stato Dulles da Kermit Roosevelt, che guidò l’operazione. Truman aveva cercato un accordo. Eisenhower scelse il golpe."
     voce: diretta
     motivi:
@@ -63,7 +68,9 @@ prospettive:
   - parte: "Scià, ulema e generali iraniani"
     ruolo: vincitore
     sintesi: "Devo il trono a Dio, al mio popolo, al mio esercito e a voi."
-    racconto: "Lo disse lo scià a Roosevelt. L’ayatollah Kashani, prima alleato di Mossadeq, lo aveva abbandonato. Molti iraniani temevano davvero il caos."
+    frase: attribuita
+    verificaFrase: "https://www.counterpunch.org/2003/08/18/what-kermit-roosevelt-didn-t-say/print/"
+    racconto: "Così lo scià, secondo le memorie dell’agente Kermit Roosevelt. L’ayatollah Kashani, prima alleato di Mossadeq, lo aveva abbandonato. Molti iraniani temevano davvero il caos."
     voce: diretta
     motivi:
       obiettivi: "Potere, ordine, religione."
@@ -73,6 +80,7 @@ prospettive:
   - parte: "Comunisti e operai"
     ruolo: terzo
     sintesi: "Aspettammo l’ordine, e non arrivò."
+    frase: sintesi
     racconto: "Il Tudeh aveva scioperato ad Abadan e attaccato a lungo Mossadeq. Il 19 agosto rimase fermo. Migliaia di militanti furono arrestati."
     voce: altrui
     motivi:

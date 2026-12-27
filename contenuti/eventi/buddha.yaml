@@ -34,7 +34,9 @@ prospettive:
   - parte: Il Buddha e i suoi discepoli
     ruolo: protagonista
     sintesi: Non per nascita si è brahmani, ma per le azioni.
-    racconto: Dopo anni di digiuni scelse una via di mezzo. Accettò tra i suoi il barbiere Upali e lo mise davanti ai nobili. Ai re non chiese di rinunciare alla guerra, ma ne indicò le conseguenze.
+    frase: attribuita
+    verificaFrase: "https://dhammatalks.net/suttacentral/sc2016/sc/en/snp1.7.html"
+    racconto: La frase è attribuita al Buddha in un testo scritto secoli dopo, il Vasala Sutta. Dopo anni di digiuni scelse una via di mezzo. Accettò tra i suoi il barbiere Upali e lo mise davanti ai nobili. Ai re non chiese di rinunciare alla guerra, ma ne indicò le conseguenze.
     voce: diretta
     motivi:
       obiettivi: "Liberare dal dolore, far durare la comunità."
@@ -45,7 +47,9 @@ prospettive:
   - parte: Mahavira e i giaina
     ruolo: protagonista
     sintesi: Tutti gli esseri amano la vita.
-    racconto: Rinunciò a tutto, secondo una tradizione anche alle vesti. Una corrente giaina ammette che le donne raggiungano la liberazione, un’altra lo nega.
+    frase: attribuita
+    verificaFrase: "https://jainqq.org/booktext/Concept_of_Ahimsa_in_the_acharanga/250051"
+    racconto: La frase viene dall’Acaranga Sutra, testo sacro giaina. Mahavira rinunciò a tutto, secondo una tradizione anche alle vesti. Una corrente giaina ammette che le donne raggiungano la liberazione, un’altra lo nega.
     voce: diretta
     motivi:
       obiettivi: "Fermare il karma con la non violenza e l’ascesi."
@@ -55,6 +59,7 @@ prospettive:
   - parte: Brahmani
     ruolo: terzo
     sintesi: Chi lascia i riti e la famiglia rompe l’ordine.
+    frase: sintesi
     racconto: Difendevano sacrificio, figli e doveri del proprio gruppo. Molti però discussero con gli asceti, e tra i primi discepoli del Buddha c’erano numerosi brahmani.
     voce: diretta
     motivi:
@@ -65,7 +70,9 @@ prospettive:
   - parte: Donne della comunità
     ruolo: terzo
     sintesi: Che importa essere donna, quando la mente è salda?
-    racconto: Lo dice la monaca Soma. Secondo la tradizione Mahapajapati, che allevò il Buddha, dovette insistere per essere ammessa. Ebbe in cambio regole che subordinavano ogni monaca a qualsiasi monaco. I versi delle Therigatha sono tra le più antiche raccolte di voci femminili.
+    frase: attribuita
+    verificaFrase: "https://accesstoinsight.org/tipitaka/sn/sn05/sn05.002.bodh.html"
+    racconto: Nei testi buddhisti lo dice la monaca Soma. Secondo la tradizione Mahapajapati, che allevò il Buddha, dovette insistere per essere ammessa. Ebbe in cambio regole che subordinavano ogni monaca a qualsiasi monaco. I versi delle Therigatha sono tra le più antiche raccolte di voci femminili.
     voce: diretta
     motivi:
       obiettivi: "Una vita propria, lontano da matrimoni e lutti."

@@ -30,6 +30,7 @@ prospettive:
   - parte: Navigatori polinesiani e discendenti
     ruolo: protagonista
     sintesi: "Il mare non ci divideva: era la strada."
+    frase: sintesi
     racconto: "Le tradizioni ricordano nomi di canoe, capi e stelle. Nel 1976 la canoa Hōkūle‘a andò da Hawaii a Tahiti senza strumenti, guidata dal micronesiano Mau Piailug, e il sapere tornò a essere insegnato."
     voce: diretta
     motivi:
@@ -41,13 +42,15 @@ prospettive:
   - parte: Esploratori e studiosi europei
     ruolo: osservatore
     sintesi: "Come ha fatto un solo popolo a spargersi così lontano?"
-    racconto: "Cook se lo chiese con ammirazione. Più tardi prevalsero le teorie della deriva casuale, di Sharp, e dell’origine americana, di Heyerdahl. Oggi sono abbandonate, tranne l’idea di qualche contatto con l’America."
+    frase: attribuita
+    racconto: "La domanda è attribuita a Cook. Più tardi prevalsero le teorie della deriva casuale, di Sharp, e dell’origine americana, di Heyerdahl. Oggi sono abbandonate, tranne l’idea di qualche contatto con l’America."
     voce: diretta
     interessi: "Curiosità scientifica, ma anche l’idea di una gerarchia tra popoli in cui la scoperta spettava agli europei."
     fonti: [cook, sharp, heyerdahl]
   - parte: Popoli della costa sudamericana
     ruolo: terzo
     sintesi: "Un incontro rimasto senza racconto."
+    frase: sintesi
     racconto: "Geni e patata dolce dicono che un contatto ci fu. Non sappiamo chi viaggiò verso chi, né in quali termini."
     voce: altrui
     motivi:

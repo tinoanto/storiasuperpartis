@@ -29,6 +29,7 @@ prospettive:
   - parte: Gruppi umani del Paleolitico
     ruolo: protagonista
     sintesi: Non lasciatelo spegnere.
+    frase: sintesi
     racconto: In Africa probabilmente Homo erectus, in Europa forse i primi Neanderthal. La pirite di Barnham non si trova lì vicino, quindi qualcuno la portò.
     voce: diretta
     motivi:
@@ -39,6 +40,7 @@ prospettive:
   - parte: Popoli che raccontarono il fuoco
     ruolo: terzo
     sintesi: Il fuoco fu rubato, donato o strappato con l’astuzia.
+    frase: sintesi
     racconto: In Grecia lo ruba Prometeo ed è punito. In racconti aborigeni e polinesiani lo tolgono a uccelli, antenate o divinità figure astute come Māui.
     voce: diretta
     motivi:
@@ -50,6 +52,7 @@ prospettive:
   - parte: Studiosi
     ruolo: osservatore
     sintesi: Bruciato, sì. Ma da chi?
+    frase: sintesi
     racconto: Un incendio naturale lascia tracce simili a un focolare. Per questo le date più antiche sono sempre discusse.
     voce: diretta
     interessi: "Alcuni legano la cottura alla crescita del cervello e tendono a cercare date molto antiche. Altri chiedono focolari sicuri e ripetuti."

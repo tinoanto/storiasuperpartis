@@ -33,7 +33,9 @@ bilancio:
 prospettive:
   - parte: Corona e padroni delle miniere
     ruolo: vincitore
-    sintesi: Tesoro del mondo, re dei monti, invidia dei re.
+    sintesi: Del mondo sono il tesoro, sono il re dei monti e l’invidia dei re.
+    frase: citazione
+    verificaFrase: "https://www.lostiempos.com/actualidad/cultura/20161110/potosi-larga-historia-rebeldia"
     racconto: "È il motto dello stemma della città. Teologi e consiglieri del re ammisero più volte che la mita era ingiusta. Nessuno la tolse, perché la Spagna era sempre in debito. Alcuni padroni incassavano denaro al posto degli uomini."
     voce: diretta
     motivi:
@@ -44,6 +46,7 @@ prospettive:
   - parte: Mitayos e famiglie
     ruolo: vittima
     sintesi: Partono con la moglie e il lama, e il villaggio li piange come morti.
+    frase: sintesi
     racconto: "Il gesuita Alfonso Messía descrisse la partenza dalla provincia di Chucuito, con settemila persone tra uomini, donne e bambini. Luis Capoche racconta di minatori che risalivano carichi per scale di cuoio, dal caldo del pozzo al gelo. Molti non tornavano, perché morti o perché fuggiti altrove."
     voce: altrui
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: Lavoratori liberi e donne del mercato
     ruolo: terzo
     sintesi: Dal lunedì il monte è dei padroni. Il sabato notte è nostro.
+    frase: sintesi
     racconto: "I kajchas entravano nei fine settimana e lavoravano il minerale per sé. I padroni li chiamavano ladri. Donne andine fondevano argento, vendevano coca, pane e birra, e alcune fecero fortuna."
     voce: altrui
     motivi:
@@ -65,6 +69,7 @@ prospettive:
   - parte: Africani schiavizzati
     ruolo: vittima
     sintesi: Tra il fuoco della zecca e il freddo dell’altopiano.
+    frase: sintesi
     racconto: "Furono comprati per la zecca, le case e i mestieri. Un documento della zecca nomina uomini chiusi per anni nell’edificio. Alcuni divennero artigiani e comprarono la libertà."
     voce: altrui
     motivi:
@@ -75,6 +80,8 @@ prospettive:
   - parte: Religiosi critici
     ruolo: osservatore
     sintesi: Una bocca d’inferno che divora gente innocente.
+    frase: citazione
+    verificaFrase: "https://friendsofpotosi.tulane.edu/wp-content/uploads/sites/111/2019/05/Domingo-de-Santo-Tomas-on-Potosi%C4%9B.pdf"
     racconto: "Lo scrisse già nel 1550 il domenicano Domingo de Santo Tomás. Alla fine degli anni 1650 il frate Francisco de la Cruz, inviato a indagare, ordinò di fermare i pagamenti in denaro imposti alle comunità. Fu trovato morto poco dopo, forse avvelenato."
     voce: diretta
     interessi: "Difendere gli indigeni. La stessa Chiesa viveva anche di quell’argento."

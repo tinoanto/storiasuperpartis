@@ -34,6 +34,7 @@ prospettive:
   - parte: Lavoratori schiavi
     ruolo: vittima
     sintesi: Dateci le verghe con cui ci battevano.
+    frase: sintesi
     racconto: "All’inizio, racconta al-Tabari, Ali fece frustare i padroni dai loro stessi schiavi. I padroni offrirono denaro per riaverli e lui rifiutò. Combatterono per quattordici anni."
     voce: altrui
     motivi:
@@ -45,6 +46,8 @@ prospettive:
   - parte: Ali ibn Muhammad
     ruolo: responsabile
     sintesi: Dio ha comprato dai credenti le loro vite.
+    frase: citazione
+    verificaFrase: "https://www.mortonandeden.com/wp-content/uploads/2019/02/6.pdf"
     racconto: "Mise questo versetto coranico sulle monete e sullo stendardo. Poeta fallito a corte secondo i nemici, si disse guidato da Dio. Distribuì prigioniere ai seguaci."
     voce: diretta
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: Abitanti di Bassora
     ruolo: vittima
     sintesi: Fummo ingannati con la promessa di salvezza, poi uccisi.
+    frase: sintesi
     racconto: "Al-Tabari dice che molti si radunarono confidando in una garanzia, e furono massacrati. Il poeta Ibn al-Rumi pianse la moschea bruciata e le donne trascinate via."
     voce: diretta
     motivi:
@@ -65,6 +69,7 @@ prospettive:
   - parte: Corte abbaside
     ruolo: vincitore
     sintesi: L’infame è caduto, lode a Dio.
+    frase: sintesi
     racconto: "Al-Muwaffaq unì forza e amnistia, e arruolò molti ribelli arresi. La testa di Ali fu portata a Baghdad."
     voce: diretta
     motivi:

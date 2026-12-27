@@ -35,6 +35,7 @@ prospettive:
   - parte: Ugonotti
     ruolo: vittima
     sintesi: Pregavamo in francese, e ci uccisero come bestie infette.
+    frase: sintesi
     racconto: "Simon Goulart raccolse testimonianze città per città: donne incinte gettate nella Senna, vicini denunciati per i loro beni. Charlotte d’Arbaleste raccontò la propria fuga in abiti da domestica."
     voce: diretta
     motivi:
@@ -45,6 +46,7 @@ prospettive:
   - parte: Cattolici intransigenti
     ruolo: responsabile
     sintesi: Dio ci punirà tutti se tolleriamo l’eresia.
+    frase: sintesi
     racconto: "Predicatori parigini annunciavano castighi. Il curato Claude Haton riferisce di un biancospino fiorito fuori stagione, preso per un segno divino durante la strage. Molti credevano di difendere la propria città da un complotto."
     voce: diretta
     motivi:
@@ -54,7 +56,8 @@ prospettive:
     fonti: [haton, diefendorf]
   - parte: Caterina de’ Medici e la corte
     ruolo: responsabile
-    sintesi: Provai a farli vivere insieme. Poi scelsi i coltelli.
+    sintesi: Prima la pace tra le due fedi, poi la morte dei capi ugonotti.
+    frase: sintesi
     racconto: "Aveva promosso colloqui ed editti di pace, e dato la figlia in sposa a un protestante. Quando fallì l’attentato a Coligny, la corte temette la vendetta e decise di eliminare i capi. Carlo IX rivendicò l’ordine davanti al parlamento."
     voce: diretta
     motivi:
@@ -66,7 +69,9 @@ prospettive:
   - parte: Moderati e gente comune
     ruolo: osservatore
     sintesi: Uccidere un uomo non è difendere una dottrina. È uccidere un uomo.
-    racconto: "È di Sebastiano Castellione, che nel 1562 consigliò alla Francia di lasciare libere le due Chiese. Ci furono cittadini che nascosero i vicini. Negli anni 1590 contadini detti croquants si armarono contro i soldati di entrambe le parti."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Against_Calvin%27s_Booklet"
+    racconto: "Lo scrisse nel 1554 Sebastiano Castellione, che nel 1562 consigliò alla Francia di lasciare libere le due Chiese. Ci furono cittadini che nascosero i vicini. Negli anni 1590 contadini detti croquants si armarono contro i soldati di entrambe le parti."
     voce: diretta
     interessi: "Pace, raccolti, vita. Alcuni volevano anche salvare l’autorità del re."
     fonti: [castellione, estoile]

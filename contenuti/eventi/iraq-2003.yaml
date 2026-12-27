@@ -36,7 +36,8 @@ bilancio:
 prospettive:
   - parte: "Iracheni"
     ruolo: vittima
-    sintesi: "Il giorno che cadde la statua piansi di gioia. La settimana dopo capii."
+    sintesi: "Molti furono felici che Saddam cadesse. Poi venne la paura."
+    frase: sintesi
     racconto: "Una ragazza che si firmava Riverbend raccontò Baghdad in rete, tra blackout e rapimenti. Molti sciiti e curdi avevano sperato davvero nella fine di Saddam."
     voce: diretta
     motivi:
@@ -46,8 +47,10 @@ prospettive:
     fonti: [riverbend]
   - parte: "Governi americano e britannico"
     ruolo: responsabile
-    sintesi: "Non possiamo aspettare che la prova sia un fungo atomico."
-    racconto: "Lo disse Bush. Blair scrisse a Bush: sarò con te, qualunque cosa. Alcuni credevano alle proprie carte, e scartarono quelle contrarie."
+    sintesi: "Non possiamo aspettare la prova finale, che potrebbe avere la forma di un fungo atomico."
+    frase: citazione
+    verificaFrase: "https://www.presidency.ucsb.edu/documents/address-the-nation-iraq-from-cincinnati-ohio"
+    racconto: "Lo disse Bush il 7 ottobre 2002. Blair scrisse a Bush: sarò con te, qualunque cosa. Alcuni credevano alle proprie carte, e scartarono quelle contrarie."
     voce: diretta
     motivi:
       obiettivi: "Sicurezza, esempio, influenza sulla regione."
@@ -56,8 +59,9 @@ prospettive:
     fonti: [bushirak, downing, chilcot]
   - parte: "Regime di Saddam"
     ruolo: sconfitto
-    sintesi: "Lasciavo il dubbio per l’Iran."
-    racconto: "Lo disse all’interrogatore americano, spiegando perché non smentiva con chiarezza. Aveva riempito decine di fosse comuni."
+    sintesi: "Meglio lasciare il dubbio che apparire deboli davanti all’Iran."
+    frase: sintesi
+    racconto: "Secondo le note dell’FBI, spiegò così all’interrogatore perché non smentiva con chiarezza. Aveva riempito decine di fosse comuni."
     voce: diretta
     motivi:
       obiettivi: "Sopravvivere, sembrare forte."
@@ -67,6 +71,7 @@ prospettive:
   - parte: "Insorti e milizie"
     ruolo: responsabile
     sintesi: "Prima gli americani. Poi quelli del quartiere accanto."
+    frase: sintesi
     racconto: "Ex ufficiali senza paga, jihadisti stranieri, milizie sciite. Al-Zarqawi scrisse di voler accendere la guerra tra sunniti e sciiti."
     voce: altrui
     motivi:
@@ -77,6 +82,7 @@ prospettive:
   - parte: "Soldati"
     ruolo: terzo
     sintesi: "Cercavamo armi che non c’erano nelle case di gente che aveva paura."
+    frase: sintesi
     racconto: "Chelsea Manning consegnò ai giornali il video di un elicottero che uccide passanti e due reporter. Passò sette anni in carcere."
     voce: diretta
     motivi:
@@ -87,6 +93,8 @@ prospettive:
   - parte: "Chi si oppose"
     ruolo: osservatore
     sintesi: "Scusatemi, non sono convinto."
+    frase: citazione
+    verificaFrase: "https://www.schwaebische.de/politik/taxifahrer-aussenminister-joschka-fischer-wird-75-1532890"
     racconto: "Lo disse in faccia al ministro americano il tedesco Joschka Fischer. L’ispettore Hans Blix chiedeva altri mesi. Una traduttrice britannica, Katharine Gun, rivelò lo spionaggio sui delegati dell’ONU."
     voce: diretta
     interessi: "Prove prima della guerra."
@@ -112,7 +120,7 @@ conseguenze:
     - {testo: "Il precedente indebolisce il divieto di aggressione. Mosca lo citerà.", fonti: [annan, chilcot]}
 lettura:
   testo:
-    - "Powell chiamò quel discorso una macchia sulla sua carriera. Lo disse, e in pochi hanno detto altrettanto. Curveball, l’informatore, ammise di avere inventato per far cadere Saddam. Rifarebbe tutto, aggiunse."
+    - "Powell chiamò quel discorso una macchia sulla sua carriera. Lo disse, e in pochi hanno detto altrettanto. Curveball, l’informatore, ammise di avere inventato per far cadere Saddam. Disse di esserne fiero."
     - "Per i curdi di Halabja e per le famiglie delle fosse comuni sciite, la fine di Saddam fu giustizia. Per la madre di Haditha gli americani furono gli assassini. Nessuna delle due deve cedere il posto all’altra. Chi decise la guerra non aveva chiesto a nessuna delle due."
   fonti: [riverbend, bushirak, downing, chilcot, ibc]
 collegati:

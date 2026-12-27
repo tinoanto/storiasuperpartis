@@ -34,6 +34,8 @@ prospettive:
   - parte: "Nadir Shah"
     ruolo: responsabile
     sintesi: "Sono figlio della spada, nipote della spada."
+    frase: attribuita
+    verificaFrase: "https://dailytimes.com.pk/622993/nader-shah-the-son-of-the-sword"
     racconto: "La tradizione gli attribuisce questa risposta quando gli chiesero la genealogia. Il segretario Astarabadi lo ammira finché è vivo. Dopo la sua morte aggiunge le crudeltà."
     voce: diretta
     motivi:
@@ -44,6 +46,8 @@ prospettive:
   - parte: "Abitanti di Delhi"
     ruolo: vittima
     sintesi: "Le strade erano piene di cadaveri come un giardino di foglie secche."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Sack_of_Delhi"
     racconto: "Lo scrive il funzionario indù Anand Ram Mukhlis, che difese la propria casa. Racconta le donne uccise dai parenti o gettatesi nei pozzi, e le esazioni che seguirono."
     voce: diretta
     motivi:
@@ -54,6 +58,7 @@ prospettive:
   - parte: "La corte moghul"
     ruolo: sconfitto
     sintesi: "Ognuno sperava che cadesse l’altro."
+    frase: sintesi
     racconto: "I grandi nobili si accusavano a vicenda e trattavano in segreto. L’imperatore consegnò le chiavi del tesoro e riebbe la corona."
     voce: altrui
     motivi:
@@ -63,7 +68,8 @@ prospettive:
     fonti: [anandram, abdulkarim]
   - parte: "Abd al-Karim, viaggiatore"
     ruolo: osservatore
-    sintesi: "Ho seguito il conquistatore, e ho visto villaggi senza più nessuno."
+    sintesi: "Il re era ricchissimo, e il suo Paese in miseria."
+    frase: sintesi
     racconto: "Kashmiro, si unì al ritorno di Nadir per andare in pellegrinaggio. Descrive la Persia ridotta in miseria mentre il suo re era l’uomo più ricco del mondo."
     voce: diretta
     interessi: "Voleva un passaggio sicuro per la Mecca. Scrisse libero da obblighi verso Nadir."

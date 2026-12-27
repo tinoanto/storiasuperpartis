@@ -36,6 +36,8 @@ prospettive:
   - parte: Accusate e accusati
     ruolo: vittima
     sintesi: Innocente sono venuto in prigione, innocente sono stato torturato, innocente devo morire.
+    frase: citazione
+    verificaFrase: "https://history.hanover.edu/courses/excerpts/244bamb.html"
     racconto: "Lo scrisse nel 1628 Johannes Junius, borgomastro di Bamberga, alla figlia Veronica, con le mani rovinate dalla tortura. Spiega che il boia stesso lo pregò di inventare qualcosa. Delle donne restano quasi solo i verbali."
     voce: diretta
     motivi:
@@ -45,7 +47,8 @@ prospettive:
     fonti: [junius, spee]
   - parte: Vicini che accusavano
     ruolo: responsabile
-    sintesi: Mi guardò, e il giorno dopo il bambino si ammalò.
+    sintesi: Dopo la sua maledizione arrivò la disgrazia.
+    frase: sintesi
     racconto: "Nei processi inglesi e tedeschi ricorre la stessa storia: un’elemosina rifiutata, una maledizione borbottata, poi una disgrazia. Molte accusatrici erano donne. Avevano perso figli e cercavano una causa."
     voce: diretta
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: Giudici e demonologi
     ruolo: responsabile
     sintesi: Chi dubita delle streghe è forse una di loro.
+    frase: sintesi
     racconto: "Jean Bodin, grande giurista e teorico dello Stato, chiese pene feroci e l’uso di bambini come testimoni. Giacomo VI di Scozia assistette a interrogatori, convinto di essere stato colpito da una tempesta magica."
     voce: diretta
     motivi:
@@ -65,8 +69,10 @@ prospettive:
     fonti: [bodin, giacomo, kramer]
   - parte: Critici del tempo
     ruolo: osservatore
-    sintesi: Torturate me, e confesserò anch’io.
-    racconto: "Il gesuita Friedrich Spee, confessore dei condannati, scrisse in forma anonima che non ne aveva trovato uno colpevole. Il medico Weyer parlava di donne malate. Salazar osservò che non c’erano streghe finché non se ne parlava."
+    sintesi: La tortura può creare streghe dove non ci sono.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Friedrich_Spee"
+    racconto: "Così nel 1631 il gesuita Friedrich Spee, confessore dei condannati. In forma anonima scrisse anche che non ne aveva trovato uno colpevole. Il medico Weyer parlava di donne malate. Salazar osservò che non c’erano streghe finché non se ne parlava."
     voce: diretta
     interessi: "Giustizia e fede ragionevole. Quasi tutti credevano comunque al diavolo."
     fonti: [spee, weyer, salazar]

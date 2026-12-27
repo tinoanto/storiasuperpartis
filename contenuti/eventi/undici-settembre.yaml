@@ -37,8 +37,10 @@ bilancio:
 prospettive:
   - parte: "Vittime e famiglie dell’11 settembre"
     ruolo: vittima
-    sintesi: "Vi amo. Dite ai bambini che stavo bene."
-    racconto: "Le telefonate dalle torri sono conservate. Alcune famiglie fondarono un gruppo contro la guerra, e una delegazione incontrò a Kabul chi aveva perso figli sotto le bombe."
+    sintesi: "Voglio solo che tu sappia che ti amo."
+    frase: citazione
+    verificaFrase: "https://www.cbsnews.com/news/brian-sweeney-september-11-voicemail-who-is"
+    racconto: "Lo disse Brian Sweeney alla moglie, in un messaggio da uno degli aerei dirottati. Alcune famiglie fondarono un gruppo contro la guerra, e una delegazione incontrò a Kabul chi aveva perso figli sotto le bombe."
     voce: diretta
     motivi:
       obiettivi: "Verità, giustizia."
@@ -48,7 +50,9 @@ prospettive:
   - parte: "Al Qaida"
     ruolo: responsabile
     sintesi: "Come voi ci uccidete, sarete uccisi."
-    racconto: "Bin Laden elencò le truppe in Arabia, la Palestina, le sanzioni all’Iraq. Autorità islamiche di molti paesi risposero che nulla nella fede permetteva di uccidere innocenti."
+    frase: citazione
+    verificaFrase: "https://www.rferl.org/a/1101388.html"
+    racconto: "Così Bin Laden in un messaggio del 2002. In altri elencò le truppe in Arabia, la Palestina, le sanzioni all’Iraq. Autorità islamiche di molti paesi risposero che nulla nella fede permetteva di uccidere innocenti."
     voce: diretta
     motivi:
       obiettivi: "Cacciare gli Stati Uniti, abbattere i governi arabi."
@@ -58,6 +62,8 @@ prospettive:
   - parte: "Stati Uniti e alleati"
     ruolo: responsabile
     sintesi: "O siete con noi, o siete con i terroristi."
+    frase: citazione
+    verificaFrase: "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-united-states-response-the-terrorist-attacks"
     racconto: "Lo disse Bush. Una sola deputata, Barbara Lee, votò contro i poteri di guerra e invitò a non diventare il male che si deplorava."
     voce: diretta
     motivi:
@@ -68,7 +74,9 @@ prospettive:
   - parte: "Talebani"
     ruolo: vincitore
     sintesi: "Voi avete gli orologi, noi abbiamo il tempo."
-    racconto: "La frase circolava tra i loro combattenti. Molti giovani si arruolarono dopo un’incursione notturna in casa."
+    frase: attribuita
+    verificaFrase: "https://documentaryaustralia.com.au/project/the-watch-or-the-time/"
+    racconto: "La frase è attribuita ai loro combattenti, ma l’autore non è noto. Molti giovani si arruolarono dopo un’incursione notturna in casa."
     voce: diretta
     motivi:
       obiettivi: "Un emirato, fuori gli stranieri."
@@ -78,7 +86,8 @@ prospettive:
   - parte: "Afghani"
     ruolo: vittima
     sintesi: "La bomba arrivò durante il matrimonio."
-    racconto: "Fatima, studentessa di Herat, ebbe vent’anni di libri. Un contadino dell’Helmand ne ebbe venti di mine. Entrambi sono l’Afghanistan. Malalai Joya, deputata, denunciò insieme talebani, signori della guerra e NATO."
+    frase: sintesi
+    racconto: "Molte ragazze di città ebbero vent’anni di libri. Molti contadini dell’Helmand ne ebbero venti di mine. Entrambi sono l’Afghanistan. Malalai Joya, deputata, denunciò insieme talebani, signori della guerra e NATO."
     voce: diretta
     motivi:
       obiettivi: "Pace, scuola, acqua."

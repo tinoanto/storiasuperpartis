@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: "Uiguri e kazaki detenuti"
     ruolo: vittima
-    sintesi: "Dovevamo ringraziare il partito prima di mangiare."
-    racconto: "Lo raccontano Tursunay Ziyawudun, uigura, e Sayragul Sauytbay, kazaka costretta a insegnare in un campo. L’antropologa Rahile Dawut, che studiava i santuari, è stata condannata all’ergastolo."
+    sintesi: "Grazie al partito! Grazie alla patria!"
+    frase: citazione
+    verificaFrase: "https://www.dawn.com/news/1408257"
+    racconto: "Era il grido imposto prima dei pasti, secondo Omir Bekali, kazako rinchiuso in un campo. Altre testimonianze sono di Tursunay Ziyawudun, uigura, e di Sayragul Sauytbay, kazaka costretta a insegnare in un campo. L’antropologa Rahile Dawut, che studiava i santuari, è stata condannata all’ergastolo."
     voce: diretta
     motivi:
       obiettivi: "Tornare a casa, parlare la propria lingua."
@@ -45,6 +47,7 @@ prospettive:
   - parte: "Governo cinese"
     ruolo: responsabile
     sintesi: "La felicità più grande è la stabilità."
+    frase: sintesi
     racconto: "Mostra strade, salari e nessun attentato dal 2017. In un discorso riservato Xi Jinping chiese di non avere alcuna pietà. Pechino respinse il rapporto dell’ONU con centotrentuno pagine."
     voce: diretta
     motivi:
@@ -54,7 +57,8 @@ prospettive:
     fonti: [librobianco, xpf, risposta22]
   - parte: "Militanti armati"
     ruolo: responsabile
-    sintesi: "Colpiremo gli infedeli nelle loro stazioni."
+    sintesi: "Contro la Cina useremo la violenza."
+    frase: sintesi
     racconto: "Un piccolo gruppo addestrato in Afghanistan e in Siria. La grande maggioranza degli uiguri non c’entrava e molti ne furono spaventati."
     voce: diretta
     motivi:
@@ -64,7 +68,8 @@ prospettive:
     fonti: [millward]
   - parte: "Han dello Xinjiang"
     ruolo: terzo
-    sintesi: "Dopo il 2009 mia madre non prese più l’autobus."
+    sintesi: "Dopo il 2009 vivevamo nella paura di altre violenze."
+    frase: sintesi
     racconto: "Alcuni figli di coloni si sentono a casa e temono violenze. Altri aiutarono vicini uiguri o se ne andarono per disgusto. Molti funzionari dovettero vivere nelle case delle famiglie sorvegliate."
     voce: altrui
     motivi:
@@ -75,6 +80,7 @@ prospettive:
   - parte: "Altri Stati e imprese"
     ruolo: osservatore
     sintesi: "È un affare interno della Cina."
+    frase: sintesi
     racconto: "Nel 2022 il Consiglio per i diritti umani rifiutò per due voti anche solo di discuterne. Governi musulmani lodarono Pechino. Gli Stati Uniti parlarono di genocidio, mentre combattevano una guerra commerciale."
     voce: diretta
     interessi: "Prestiti, mercato, cotone."

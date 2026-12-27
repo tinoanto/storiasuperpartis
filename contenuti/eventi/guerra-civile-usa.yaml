@@ -36,8 +36,10 @@ bilancio:
 prospettive:
   - parte: "Schiavi e neri liberi"
     ruolo: protagonista
-    sintesi: "Chi vuole essere libero deve colpire per primo."
-    racconto: "Frederick Douglass citò il verso e chiese armi. Harriet Tubman guidò un’incursione che liberò oltre 700 persone. Chi restava nelle piantagioni rallentava il lavoro e informava l’esercito."
+    sintesi: "Chi vuole essere libero deve colpire con le proprie mani."
+    frase: citazione
+    verificaFrase: "https://housedivided.dickinson.edu/sites/teagle/texts/frederick-douglass-men-of-color-to-arms-1863/"
+    racconto: "Frederick Douglass citò questo verso di Byron nel 1863 e chiamò i neri alle armi. Harriet Tubman guidò un’incursione che liberò oltre 700 persone. Chi restava nelle piantagioni rallentava il lavoro e informava l’esercito."
     voce: diretta
     motivi:
       obiettivi: "Libertà, terra, figli ritrovati."
@@ -46,7 +48,9 @@ prospettive:
     fonti: [douglass, freedmen]
   - parte: "Confederati"
     ruolo: sconfitto
-    sintesi: "La nostra pietra angolare è che il negro non è uguale al bianco."
+    sintesi: "La nostra pietra angolare è la grande verità che il negro non è uguale al bianco."
+    frase: citazione
+    verificaFrase: "https://en.wikisource.org/wiki/Cornerstone_Speech"
     racconto: "Lo disse il vicepresidente Stephens nel marzo 1861. La maggior parte dei soldati non possedeva schiavi. Molti combattevano per la casa, l’onore, la paura di una rivolta."
     voce: diretta
     motivi:
@@ -57,6 +61,8 @@ prospettive:
   - parte: "Lincoln e il Nord"
     ruolo: vincitore
     sintesi: "Se potessi salvare l’Unione senza liberare nessuno schiavo, lo farei."
+    frase: citazione
+    verificaFrase: "https://teachingamericanhistory.org/document/letter-to-horace-greeley/"
     racconto: "Lo scrisse nel 1862, quando il decreto era già pronto nel cassetto. Tre anni dopo parlò di una guerra mandata da Dio per il sangue tratto con la frusta. Nel 1863, a New York, bianchi poveri contrari alla leva linciarono dei neri."
     voce: diretta
     motivi:
@@ -67,6 +73,8 @@ prospettive:
   - parte: "Soldati e civili"
     ruolo: vittima
     sintesi: "La guerra è crudeltà, e non la si può abbellire."
+    frase: citazione
+    verificaFrase: "https://en.wikisource.org/wiki/Letter_to_James_M._Calhoun,_et_al.,_September_12,_1864"
     racconto: "Lo scrisse il generale Sherman ai cittadini di Atlanta prima di farli sgomberare. In prigioni come Andersonville morirono 13.000 uomini. Le donne di Richmond assaltarono i forni per il pane."
     voce: diretta
     motivi:

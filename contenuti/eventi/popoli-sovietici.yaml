@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Comandi tedeschi e nazisti"
     ruolo: responsabile
-    sintesi: "Non è un compagno, né prima né dopo."
-    racconto: "Così Hitler ai generali parlando del soldato sovietico. L’ordine sui commissari imponeva di fucilarli. Molti generali firmarono e poi, nelle memorie, accusarono solo le SS."
+    sintesi: "Il comunista non è un compagno, né prima né dopo la battaglia."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Franz_Halder"
+    racconto: "Così Hitler ai generali il 30 marzo 1941, secondo gli appunti del generale Halder. L’ordine sui commissari imponeva di fucilarli. Molti generali firmarono e poi, nelle memorie, accusarono solo le SS."
     voce: diretta
     motivi:
       obiettivi: "Terre, grano, petrolio."
@@ -45,7 +47,9 @@ prospettive:
     fonti: [ordini1941, fame, hitler]
   - parte: "Civili sovietici"
     ruolo: vittima
-    sintesi: "Sono rimasta solo Tanja."
+    sintesi: "È rimasta solo Tanja."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Tanya_Savicheva"
     racconto: "Tanja Saviceva, undici anni, segnò su un taccuino le morti della famiglia a Leningrado. Lidija Ginzburg descrisse come la fame cambia i pensieri. Si mangiò colla, cuoio, e in alcuni casi i morti."
     voce: diretta
     motivi:
@@ -55,7 +59,8 @@ prospettive:
     fonti: [mucina, ginzburgl]
   - parte: "Prigionieri e lavoratori deportati"
     ruolo: vittima
-    sintesi: "Eravamo in diecimila in un campo senza un tetto."
+    sintesi: "Ci lasciarono morire di fame in campi senza un tetto."
+    frase: sintesi
     racconto: "In inverno mangiavano erba e corteccia. Le ragazze ucraine portavano la scritta Ost cucita sulla giacca. Al ritorno Stalin li interrogò come sospetti."
     voce: diretta
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: "Partigiani e villaggi"
     ruolo: protagonista
     sintesi: "Di giorno arrivavano i tedeschi, di notte i nostri."
+    frase: sintesi
     racconto: "I partigiani colpivano e la popolazione pagava la rappresaglia. Alcuni reparti requisivano il cibo con le armi. Iosif Kaminskij uscì vivo dal fienile di Chatyn’ con il figlio morente in braccio."
     voce: diretta
     motivi:
@@ -75,7 +81,8 @@ prospettive:
     fonti: [chatyn, gerlach]
   - parte: "Collaborazionisti e nazionalisti"
     ruolo: terzo
-    sintesi: "Credevo che peggio di Stalin non ci fosse nulla."
+    sintesi: "Alcuni credettero che nulla fosse peggio di Stalin."
+    frase: sintesi
     racconto: "Il battaglione che bruciò Chatyn’ era formato in gran parte da ucraini e altri ex prigionieri. Nazionalisti ucraini sperarono in uno Stato e massacrarono decine di migliaia di polacchi in Volinia."
     voce: altrui
     motivi:

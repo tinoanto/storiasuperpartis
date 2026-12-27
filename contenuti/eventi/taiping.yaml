@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: "Taiping"
     ruolo: sconfitto
-    sintesi: "Ci sarà terra per tutti, cibo per tutti, vestiti per tutti."
-    racconto: "La legge agraria fu applicata poco. Hong Rengan, cugino del re, propose ferrovie, banche e giornali. Li Xiucheng, contadino divenuto generale, scrisse una lunga confessione prima dell’esecuzione, con critiche al suo sovrano."
+    sintesi: "In nessun luogo vi sia disuguaglianza, e nessuno resti senza cibo e vestiti."
+    frase: citazione
+    verificaFrase: "https://sourcebooks.web.fordham.edu/mod/taiping.asp"
+    racconto: "Così la legge agraria del 1853, che fu applicata poco. Hong Rengan, cugino del re, propose ferrovie, banche e giornali. Li Xiucheng, contadino divenuto generale, scrisse una lunga confessione prima dell’esecuzione, con critiche al suo sovrano."
     voce: diretta
     motivi:
       obiettivi: "Una Cina senza manciù né oppio."
@@ -44,7 +46,8 @@ prospettive:
     fonti: [terre, hongrengan, lixiucheng]
   - parte: "Qing e Zeng Guofan"
     ruolo: vincitore
-    sintesi: "Abbiamo ucciso, e non bisogna avere rimorsi per i ribelli."
+    sintesi: "I ribelli vanno distrutti, per salvare l’ordine antico."
+    frase: sintesi
     racconto: "Letterato severo con sé, scriveva ai figli di essere modesti. Ordinò l’uccisione dei prigionieri. Vide nella dottrina straniera la fine di ogni legame tra padre e figlio."
     voce: diretta
     motivi:
@@ -54,8 +57,9 @@ prospettive:
     fonti: [zeng]
   - parte: "Contadini e città dello Yangzi"
     ruolo: vittima
-    sintesi: "Sulla fronte dei prigionieri tatuarono il nome del loro regno."
-    racconto: "Un bambino, Zhang Daye, sopravvisse e scrisse da vecchio Il mondo di una mosca tigre. Racconta corpi nei canali, carne umana in vendita, soldati governativi peggiori dei ribelli."
+    sintesi: "Passava un esercito, poi l’altro. Restavano la fame e i morti."
+    frase: sintesi
+    racconto: "Un bambino di sette anni, Zhang Daye, sopravvisse e scrisse da adulto Il mondo di un piccolo insetto. Racconta la fame, i soldati che saccheggiavano, persone bruciate vive e genitori che uccidevano i figli."
     voce: diretta
     motivi:
       obiettivi: "Vivere fino al raccolto."
@@ -65,6 +69,7 @@ prospettive:
   - parte: "Britannici e altri stranieri"
     ruolo: terzo
     sintesi: "Il commercio ha bisogno di un governo che paghi."
+    frase: sintesi
     racconto: "All’inizio alcuni missionari videro nei Taiping dei cristiani. Poi li trovarono eretici. Londra scelse i Qing, che le dovevano un’indennità. Alcuni avventurieri combatterono per i ribelli."
     voce: diretta
     motivi:
@@ -92,7 +97,7 @@ conseguenze:
 lettura:
   testo:
     - "I Taiping promisero uguaglianza e vietarono i piedi fasciati. Uccisero anche chi portava un altro nome di Dio o la fronte rasata. Entrambe le cose erano scritte nelle loro regole."
-    - "Mentre venti milioni di persone morivano, i giornali di Londra discutevano del prezzo del tè. Il piccolo Zhang ricordava invece le mosche. Il suo libro ha aspettato più di un secolo un traduttore."
+    - "Mentre venti milioni di persone morivano, i giornali di Londra discutevano del prezzo del tè. Il piccolo Zhang ricordava invece la fame. Il suo libro ha aspettato più di un secolo un traduttore."
   fonti: [terre, zhang, zeng, platt]
 collegati:
   - {id: guerra-oppio, nota: "La sconfitta che scosse l’impero."}
@@ -106,7 +111,7 @@ fonti:
   - {id: lixiucheng, tipo: primaria, citazione: "Li Xiucheng, confessione, luglio 1864", nota: "Scritta in prigionia, ritoccata da Zeng."}
   - {id: zeng, tipo: primaria, citazione: "Zeng Guofan, proclama contro i ribelli, 1854, e lettere alla famiglia"}
   - {id: zhao, tipo: primaria, citazione: "Zhao Liewen, diario, luglio 1864", nota: "Segretario di Zeng, descrive il saccheggio di Nanchino."}
-  - {id: zhang, tipo: primaria, citazione: "Zhang Daye, Il mondo di una mosca tigre, circa 1894", nota: "Sopravvissuto bambino."}
+  - {id: zhang, tipo: primaria, citazione: "Zhang Daye, Il mondo di un piccolo insetto, circa 1894", nota: "Sopravvissuto bambino."}
   - {id: elgin, tipo: primaria, citazione: "Lord Elgin e Frederick Bruce, dispacci, 1858-1862"}
   - {id: lindley, tipo: primaria, citazione: "A. F. Lindley, Ti-ping Tien-kwoh, 1866", nota: "Inglese che combatté con i Taiping."}
   - {id: spence, tipo: secondaria, citazione: "J. D. Spence, God’s Chinese Son, 1996"}

@@ -51,6 +51,10 @@ export const schemaEvento = z
           parte: testo,
           ruolo: z.enum(RUOLI),
           sintesi: testo,
+          /** citazione: parole documentate; attribuita: tramandate o discusse; sintesi: scritta da noi. */
+          frase: z.enum(['citazione', 'attribuita', 'sintesi']),
+          /** Pagina che riporta le parole. Obbligatoria per le citazioni, assente nelle sintesi. */
+          verificaFrase: z.url().optional(),
           /** Che cosa raccontano le fonti su questa parte. */
           racconto: testo,
           /** diretta: la parte ha lasciato testimonianze proprie; altrui: la conosciamo tramite altri. */
@@ -95,6 +99,8 @@ export const schemaEvento = z
     for (const p of e.prospettive)
       if (p.ruolo === 'osservatore' ? !p.interessi || p.motivi : !p.motivi || p.interessi)
         errore(`"${p.parte}": gli osservatori hanno interessi, tutti gli altri motivi`)
+    for (const p of e.prospettive)
+      if (p.verificaFrase ? p.frase === 'sintesi' : p.frase === 'citazione') errore(`"${p.parte}": una citazione ha un link di riscontro, una sintesi no`)
     const ids = e.fonti.map((f) => f.id)
     if (new Set(ids).size !== ids.length) errore('id di fonte duplicato')
     for (const tipo of ['primaria', 'secondaria'])

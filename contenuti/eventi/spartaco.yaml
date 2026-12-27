@@ -34,6 +34,8 @@ prospettive:
   - parte: Insorti
     ruolo: sconfitto
     sintesi: Meglio rischiare la vita per la libertà che per uno spettacolo.
+    frase: attribuita
+    verificaFrase: "https://cts.perseids.org/read/greekLit/tlg0551/tlg017/perseus-eng2/1.13.111-1.14.116"
     racconto: "È Appiano ad attribuire a Spartaco questa idea. Il bottino, dice, era diviso in parti uguali. Plutarco parla di una compagna profetessa. Traci, Galli e Germani a volte si divisero."
     voce: altrui
     motivi:
@@ -44,8 +46,10 @@ prospettive:
     fonti: [appiano, plutarco]
   - parte: Senato, Crasso e proprietari
     ruolo: vincitore
-    sintesi: Una guerra vergognosa, contro chi non merita il nome di nemico.
-    racconto: "All’inizio mandarono milizie raccolte in fretta. Crasso punì i propri soldati in fuga uccidendone uno su dieci. Per la vittoria ebbe solo una cerimonia minore."
+    sintesi: Nemici che mi vergogno di chiamare così.
+    frase: citazione
+    verificaFrase: "https://www.livius.org/sources/content/florus/florus-on-spartacus/"
+    racconto: "Lo scrive Floro, storico romano vissuto molto dopo. All’inizio Roma mandò milizie raccolte in fretta. Crasso punì i propri soldati in fuga uccidendone uno su dieci. Per la vittoria ebbe solo una cerimonia minore."
     voce: diretta
     motivi:
       obiettivi: "Proteggere beni e potere, far carriera."
@@ -55,6 +59,7 @@ prospettive:
   - parte: Abitanti dell’Italia meridionale
     ruolo: vittima
     sintesi: Saccheggiati da chi fuggiva, poi da chi li inseguiva.
+    frase: sintesi
     racconto: "Sallustio, in frammenti, racconta stupri e uccisioni che Spartaco cercò invano di fermare. Alcune città chiusero le porte, dei poveri si unirono."
     voce: altrui
     motivi:
@@ -65,6 +70,7 @@ prospettive:
   - parte: Eredi moderni del nome
     ruolo: osservatore
     sintesi: Spartaco siamo noi.
+    frase: sintesi
     racconto: "Toussaint Louverture fu chiamato lo Spartaco nero. Marx lo ammirava, i rivoluzionari tedeschi del 1919 ne presero il nome, Hollywood ne fece un eroe della libertà."
     voce: diretta
     interessi: "Cercavano un antenato per le proprie lotte, e gli attribuirono programmi che le fonti non dicono."

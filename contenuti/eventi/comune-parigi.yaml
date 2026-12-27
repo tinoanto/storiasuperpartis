@@ -35,6 +35,7 @@ prospettive:
   - parte: "I comunardi"
     ruolo: sconfitto
     sintesi: "Vogliamo una repubblica che sia anche del pane."
+    frase: sintesi
     racconto: "Louise Michel, maestra, combatté sulle barricate e al processo chiese la morte: se mi lasciate vivere, non smetterò di gridare vendetta. In Nuova Caledonia insegnò ai kanak e ne difese la rivolta."
     voce: diretta
     motivi:
@@ -45,7 +46,9 @@ prospettive:
   - parte: "Thiers e Versailles"
     ruolo: vincitore
     sintesi: "L’espiazione sarà completa."
-    racconto: "Thiers lo annunciò ai prefetti. Molti deputati di provincia pensavano davvero che Parigi volesse imporre a tutta la Francia la propria rivoluzione, per la quarta volta in ottant’anni."
+    frase: citazione
+    verificaFrase: "https://www.contretemps.eu/journal-commune-22-mai-1871/"
+    racconto: "Thiers lo promise all’Assemblea il 22 maggio, in nome delle leggi. Molti deputati di provincia pensavano davvero che Parigi volesse imporre a tutta la Francia la propria rivoluzione, per la quarta volta in ottant’anni."
     voce: diretta
     motivi:
       obiettivi: "Ordine, pace, credito per pagare i prussiani."
@@ -54,8 +57,10 @@ prospettive:
     fonti: [thiers]
   - parte: "Donne di Parigi"
     ruolo: sconfitto
-    sintesi: "Noi non chiediamo la pace, ma la guerra a oltranza."
-    racconto: "L’Unione delle donne di Élisabeth Dmitrieff organizzò cooperative e chiese parità di salario. La stampa inventò le petroliere, incendiarie urlanti, per lo più innocenti."
+    sintesi: "Non è la pace, ma la guerra a oltranza che le lavoratrici di Parigi chiedono."
+    frase: citazione
+    verificaFrase: "https://paris19.sitehost.iu.edu/Day4Commune/d4commune/Michel_manifesto.html"
+    racconto: "Così un manifesto dell’Unione delle donne, nel maggio 1871. Il gruppo, guidato da Élisabeth Dmitrieff, organizzò cooperative e chiese parità di salario. La stampa inventò le petroliere, incendiarie urlanti, per lo più innocenti."
     voce: diretta
     motivi:
       obiettivi: "Lavoro, divorzio, istruzione."
@@ -64,8 +69,10 @@ prospettive:
     fonti: [donne, michel]
   - parte: "Borghesi e cattolici"
     ruolo: terzo
-    sintesi: "È un salasso, e tale salasso rinvia di una generazione la nuova rivoluzione."
-    racconto: "Lo annotò Edmond de Goncourt, freddamente. Altri parigini moderati cercarono invano di mediare, e molti nascosero i vicini."
+    sintesi: "I salassi come questo, uccidendo la parte combattiva di una popolazione, rinviano di una leva la nuova rivoluzione."
+    frase: citazione
+    verificaFrase: "https://www.blast-info.fr/articles/2025/lextermination-des-communards-perfidie-republicaine-_naQV9ATSBKRq7-_DJU9dA"
+    racconto: "Lo annotò Edmond de Goncourt nel diario, il 31 maggio 1871, freddamente. Altri parigini moderati cercarono invano di mediare, e molti nascosero i vicini."
     voce: diretta
     motivi:
       obiettivi: "Riaprire i negozi."

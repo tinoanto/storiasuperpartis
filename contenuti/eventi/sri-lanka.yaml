@@ -35,7 +35,8 @@ bilancio:
 prospettive:
   - parte: "Civili tamil"
     ruolo: vittima
-    sintesi: "Seppellii mia figlia nel bunker e ripresi a camminare."
+    sintesi: "Molti seppellirono i propri cari nei rifugi e ripresero a fuggire."
+    frase: sintesi
     racconto: "Racconti di Mullivaikkal parlano di code per il latte colpite dai cannoni. Le madri degli scomparsi protestano sulla strada dal 2017."
     voce: diretta
     motivi:
@@ -45,7 +46,8 @@ prospettive:
     fonti: [testtamil]
   - parte: "Tigri tamil"
     ruolo: sconfitto
-    sintesi: "La nostra sete è la patria tamil."
+    sintesi: "Vogliamo una patria tamil, a costo della vita."
+    frase: sintesi
     racconto: "Vellupillai Prabhakaran portava al collo una capsula di cianuro, e così i suoi. Prima di loro il partito moderato aveva trattato invano."
     voce: diretta
     motivi:
@@ -55,8 +57,10 @@ prospettive:
     fonti: [prabhakaran, uthr]
   - parte: "Governo e maggioranza singalese"
     ruolo: vincitore
-    sintesi: "È stata un’operazione umanitaria, con zero vittime civili."
-    racconto: "Lo dichiarò il governo. Molti singalesi si sentono minoranza rispetto ai tamil dell’India, e avevano perso figli negli autobus fatti esplodere."
+    sintesi: "Un’operazione umanitaria, con una politica di zero vittime civili."
+    frase: citazione
+    verificaFrase: "https://www.globalsecurity.org/military/library/report/2011/sri-lanka-mod-humanitarian-op_20110801.htm"
+    racconto: "Così la presentò il ministero della Difesa in un rapporto del 2011, che ammise però impossibile evitare morti civili. Molti singalesi si sentono minoranza rispetto ai tamil dell’India, e avevano perso figli negli autobus fatti esplodere."
     voce: diretta
     motivi:
       obiettivi: "Un’isola unita e buddhista."
@@ -66,6 +70,7 @@ prospettive:
   - parte: "Musulmani"
     ruolo: vittima
     sintesi: "Ci diedero due ore e centocinquanta rupie."
+    frase: sintesi
     racconto: "Parlano tamil, ma non si considerano tamil. Molti vissero vent’anni in capanne vicino alle saline di Puttalam."
     voce: diretta
     motivi:
@@ -76,13 +81,17 @@ prospettive:
   - parte: "ONU e Stati"
     ruolo: osservatore
     sintesi: "Un grave fallimento."
-    racconto: "Così la stessa ONU, nel 2012, definì il proprio silenzio. Cina, Pakistan, India e occidentali aiutarono Colombo in vari modi."
+    frase: citazione
+    verificaFrase: "https://news.un.org/en/story/2012/11/425622"
+    racconto: "Così un rapporto interno dell’ONU, nel 2012, definì la risposta delle Nazioni Unite. Cina, Pakistan, India e occidentali aiutarono Colombo in vari modi."
     voce: diretta
     interessi: "Stabilità, guerra al terrorismo."
     fonti: [petrie, panel2011]
   - parte: "Dissidenti delle due parti"
     ruolo: osservatore
     sintesi: "Quando finalmente sarò ucciso, sarà il governo a uccidermi."
+    frase: citazione
+    verificaFrase: "https://www.scoop.co.nz/stories/WO0901/S00343/outspoken-editor-predicted-his-assassination.htm"
     racconto: "Lo scrisse il direttore singalese Lasantha Wickrematunge in un editoriale uscito dopo il suo assassinio. La medica tamil Rajini Thiranagama fu uccisa nel 1989, secondo i colleghi dalle Tigri."
     voce: diretta
     interessi: "Verità su tutti."

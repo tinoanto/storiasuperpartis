@@ -28,6 +28,7 @@ prospettive:
   - parte: Abitanti dei centri delle valli
     ruolo: protagonista
     sintesi: Costruiamo insieme, celebriamo insieme.
+    frase: sintesi
     racconto: Riempivano di pietre reti di fibra e le usavano per alzare le piattaforme, rifatte più volte. Il cotone serviva anche per le reti dei pescatori.
     voce: diretta
     motivi:
@@ -38,6 +39,7 @@ prospettive:
   - parte: Pescatori della costa
     ruolo: terzo
     sintesi: Il mare nutre anche le città.
+    frase: sintesi
     racconto: Resti di acciughe e molluschi si trovano lontano dal mare. Per alcuni studiosi fu la pesca a rendere possibili i grandi centri, e non il contrario.
     voce: diretta
     motivi:
@@ -48,6 +50,7 @@ prospettive:
   - parte: Archeologi
     ruolo: osservatore
     sintesi: Due squadre, una scoperta e una lite.
+    frase: sintesi
     racconto: Ruth Shady, archeologa peruviana, scavava Caral dal 1994. Dopo un articolo comune del 2001 accusò i colleghi statunitensi Haas e Creamer di appropriarsi del suo lavoro. Loro respinsero l’accusa e proseguirono gli scavi in valli vicine.
     voce: diretta
     interessi: "Per il Perù Caral è orgoglio nazionale e turismo. Per i ricercatori stranieri era un caso capace di cambiare le teorie sulle origini degli Stati."

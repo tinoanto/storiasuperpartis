@@ -35,7 +35,8 @@ bilancio:
 prospettive:
   - parte: Scià Ismail e i qizilbash
     ruolo: vincitore
-    sintesi: Io sono la luce, e i miei soldati non temono la morte.
+    sintesi: Dio guida lo scià, e i suoi soldati non temono la morte.
+    frase: sintesi
     racconto: "Ismail scriveva poesie in turco in cui si paragonava ad Ali e quasi a Dio. I suoi guerrieri dal berretto rosso andavano in battaglia senza corazza. Dopo Cialdiran, si racconta, non sorrise più."
     voce: diretta
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: Scià Abbas e la corte
     ruolo: responsabile
     sintesi: Una terra bruciata non nutre il nemico, e un artigiano vale una provincia.
+    frase: sintesi
     racconto: "Iskandar Munshi giustifica le deportazioni come necessità di guerra. Abbas affidò ai mercanti armeni la seta, protesse le loro chiese a Nuova Giulfa e punì con ferocia chi si ribellava. Fece uccidere un figlio e accecarne altri."
     voce: diretta
     motivi:
@@ -56,6 +58,7 @@ prospettive:
   - parte: Armeni e georgiani deportati
     ruolo: vittima
     sintesi: Tre giorni per lasciare tutto. Poi il fiume.
+    frase: sintesi
     racconto: "Arakel di Tabriz raccolse i ricordi dei superstiti: villaggi bruciati, soldati che spingevano le famiglie nell’acqua, annegati. A Nuova Giulfa alcuni diventarono ricchissimi. La maggioranza finì in campagne malsane. La regina georgiana Ketevan fu torturata a morte nel 1624 per aver rifiutato la conversione."
     voce: diretta
     motivi:
@@ -66,6 +69,7 @@ prospettive:
   - parte: Sunniti, ebrei e zoroastriani
     ruolo: vittima
     sintesi: Preghiamo in un modo in piazza e in un altro in casa.
+    frase: sintesi
     racconto: "Babai ibn Lutf, ebreo di Kashan, narrò in versi persiani la conversione forzata del 1656 e il ritorno di molti alla propria fede quando la pressione diminuì. Dei sunniti persiani convertiti restano poche voci dirette."
     voce: diretta
     motivi:

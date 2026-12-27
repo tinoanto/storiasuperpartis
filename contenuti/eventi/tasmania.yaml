@@ -31,6 +31,7 @@ prospettive:
   - parte: Aborigeni della Tasmania
     ruolo: vittima
     sintesi: "Ci hanno preso la terra, le donne e poi l’isola."
+    frase: sintesi
     racconto: "Robinson annotò parole di capi che parlavano di guerra per la terra e per le donne rapite. Nel 1846 gli esuli scrissero alla regina Vittoria: ricordavano di essersi arresi in cambio di promesse non mantenute."
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Coloni e pastori
     ruolo: responsabile
     sintesi: "O noi o loro."
+    frase: sintesi
     racconto: "I giornali chiesero la rimozione o lo sterminio. Chi viveva isolato temeva davvero lance e incendi. Le uccisioni erano raccontate a mezza voce."
     voce: diretta
     motivi:
@@ -53,6 +55,7 @@ prospettive:
   - parte: Governo coloniale
     ruolo: responsabile
     sintesi: "Riportare l’ordine evitando lo sterminio."
+    frase: sintesi
     racconto: "Arthur alternò proclami di protezione, legge marziale e taglie per la cattura. Nel 1830 oltre duemila uomini formarono la «linea nera» per spingere gli aborigeni fuori dalle terre colonizzate: ne presero due."
     voce: diretta
     motivi:

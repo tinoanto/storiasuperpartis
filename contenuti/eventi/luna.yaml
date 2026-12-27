@@ -35,7 +35,9 @@ prospettive:
   - parte: "Astronauti e tecnici americani"
     ruolo: vincitore
     sintesi: "Un piccolo passo per un uomo, un balzo gigantesco per l’umanità."
-    racconto: "Margaret Hamilton guidò il programma del computer di bordo. Katherine Johnson, matematica nera, calcolò le traiettorie. Collins, solo dietro la Luna, scrisse di sentirsi parte di tutto."
+    frase: citazione
+    verificaFrase: "https://www.nasa.gov/history/alsj/a11/a11.step.html"
+    racconto: "Lo disse Neil Armstrong scendendo sulla Luna. Margaret Hamilton guidò il programma del computer di bordo. Katherine Johnson, matematica nera, calcolò le traiettorie. Collins, solo dietro la Luna, scrisse di sentirsi parte di ciò che accadeva sulla superficie."
     voce: diretta
     motivi:
       obiettivi: "Andare e tornare vivi."
@@ -44,8 +46,10 @@ prospettive:
     fonti: [apollo, shetterly]
   - parte: "Cosmonauti e progettisti sovietici"
     ruolo: sconfitto
-    sintesi: "Vedo la Terra, è bellissima."
-    racconto: "Sergej Korolëv, sopravvissuto al Gulag, fu il padre del programma. Il suo nome restò segreto fino alla morte, nel 1966. Il razzo lunare sovietico esplose quattro volte, e il governo negò di avere partecipato alla gara."
+    sintesi: "Vedo la Terra! È così bella!"
+    frase: citazione
+    verificaFrase: "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/I_see_Earth!_It_is_so_beautiful!"
+    racconto: "Lo disse Jurij Gagarin in volo, il 12 aprile 1961. Sergej Korolëv, sopravvissuto al Gulag, fu il padre del programma. Il suo nome restò segreto fino alla morte, nel 1966. Il razzo lunare sovietico esplose quattro volte, e il governo negò di avere partecipato alla gara."
     voce: diretta
     motivi:
       obiettivi: "Esplorare, dimostrare la forza del socialismo."
@@ -54,8 +58,10 @@ prospettive:
     fonti: [gagarin, siddiqi]
   - parte: "Governi"
     ruolo: protagonista
-    sintesi: "Se arriviamo secondi, tanto vale non farlo."
-    racconto: "Kennedy lo disse in sostanza al capo della NASA nel 1962. Mosca chiedeva primati per gli anniversari."
+    sintesi: "Arrivare secondi sulla Luna è bello, ma è come arrivare secondi in qualunque altra cosa."
+    frase: citazione
+    verificaFrase: "https://covid-19.chinadaily.com.cn/en/doc/2001-08/23/content_78631.htm"
+    racconto: "Kennedy lo disse al capo della NASA nel novembre 1962. Mosca chiedeva primati per gli anniversari."
     voce: diretta
     motivi:
       obiettivi: "Prestigio, missili."
@@ -65,13 +71,16 @@ prospettive:
   - parte: "Critici"
     ruolo: osservatore
     sintesi: "Un topo ha morso mia sorella Nell, e i bianchi sono sulla Luna."
-    racconto: "Gil Scott-Heron ne fece una canzone. Il pastore Ralph Abernathy portò famiglie povere con dei muli davanti alla base di lancio, e pregò anche per gli astronauti."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Whitey_on_the_Moon"
+    racconto: "È un verso di Gil Scott-Heron, del 1970. Il pastore Ralph Abernathy portò famiglie povere con dei muli davanti alla base di lancio, e pregò anche per gli astronauti."
     voce: diretta
     interessi: "Case, medici, scuole."
     fonti: [whitey, abernathy]
   - parte: "Superstiti di Dora"
     ruolo: vittima
     sintesi: "Quel razzo passò prima sopra i nostri morti."
+    frase: sintesi
     racconto: "Il francese Jean Michel raccontò le gallerie dove si dormiva accanto agli scavi. Wernher von Braun, che le aveva visitate, disse poi di non avere potuto fare nulla."
     voce: diretta
     motivi:
@@ -100,7 +109,7 @@ conseguenze:
 lettura:
   testo:
     - "Lo stesso oggetto ha tre storie. Cadde sulle case di Londra, uccise chi lo costruiva in galleria e portò due uomini su un altro mondo. Un superstite di Dora aveva il diritto di non applaudire."
-    - "La predicazione di Abernathy davanti al razzo durò pochi minuti. Disse che in cima alla torre c’era una delle nostre conquiste più nobili, e chiese al governo di trattare la fame con la stessa serietà. Il capo della NASA lo ascoltò sotto una pioggia leggera, senza cappotto."
+    - "La predicazione di Abernathy davanti al razzo durò pochi minuti. Si disse commosso davanti all’impresa più nobile dell’uomo, e chiese di spendere anche per chi aveva fame. Il capo della NASA lo ascoltò senza cappotto, sotto un cielo coperto."
   fonti: [apollo, gagarin, whitey, dora, logsdon]
 collegati:
   - {id: seconda-guerra, nota: "I missili tedeschi."}

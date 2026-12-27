@@ -33,8 +33,10 @@ bilancio:
 prospettive:
   - parte: "Hideyoshi e i suoi generali"
     ruolo: responsabile
-    sintesi: "Farò della Cina una mia provincia."
-    racconto: "Nelle lettere si dice nato dal sole e promette al nipote un palazzo a Pechino. Alcuni suoi comandanti, come Konishi, cercavano in segreto un accordo."
+    sintesi: "Entrerò nella Cina dei Ming e porterò i nostri costumi nelle sue quattrocento province."
+    frase: citazione
+    verificaFrase: "https://accesson.kr/jnah/assets/pdf/55618/journal-21-1-47.pdf"
+    racconto: "Lo scrisse nel 1590 al re di Corea, dicendosi nato dal sole. Al nipote promise il governo della Cina. Alcuni suoi comandanti, come Konishi, cercavano in segreto un accordo."
     voce: diretta
     motivi:
       obiettivi: "Gloria, terre per i guerrieri, commercio con la Cina."
@@ -43,8 +45,10 @@ prospettive:
     fonti: [hideyoshi, turnbull]
   - parte: "Corte e popolo di Corea"
     ruolo: vittima
-    sintesi: "Guardo indietro perché non accada di nuovo."
-    racconto: "Il ministro Ryu Seong-ryong scrisse un libro per correggere gli errori, compresi i propri. Descrive gente che mangia erba e bambini accanto a madri morte."
+    sintesi: "Traggo ammonimento dal passato, per guardarmi dai mali futuri."
+    frase: citazione
+    verificaFrase: "https://sgsg.hankyung.com/article/2024112933851"
+    racconto: "È il verso antico da cui il ministro Ryu Seong-ryong prese il titolo del suo libro, scritto per correggere gli errori, compresi i propri. Descrive gente che mangia erba e bambini accanto a madri morte."
     voce: diretta
     motivi:
       obiettivi: "Sopravvivere e scacciare l’invasore."
@@ -53,8 +57,10 @@ prospettive:
     fonti: [ryu]
   - parte: "Yi Sun-sin"
     ruolo: protagonista
-    sintesi: "La spada misura il cielo, e io non dormo."
-    racconto: "Il suo diario alterna battaglie, malattia, incubi, il dolore per la madre. Fu incarcerato e torturato per ordine del re, poi richiamato. Nel 1597 fermò oltre cento navi con tredici."
+    sintesi: "Con la spada giuro al cielo, e monti e fiumi tremano."
+    frase: citazione
+    verificaFrase: "https://www.asiae.co.kr/en/article/2023062221531837991"
+    racconto: "Sono parole sue, incise sulla spada nel 1594. Il suo diario alterna battaglie, malattia, incubi, il dolore per la madre. Fu incarcerato e torturato per ordine del re, poi richiamato. Nel 1597 fermò oltre cento navi con tredici."
     voce: diretta
     motivi:
       obiettivi: "Difendere il mare."
@@ -63,15 +69,19 @@ prospettive:
     fonti: [yi]
   - parte: "Il monaco Keinen"
     ruolo: osservatore
-    sintesi: "Ho visto l’inferno in questa vita."
-    racconto: "Medico buddhista al seguito delle truppe giapponesi, annotò in versi mercanti che legavano coreani per il collo e li spingevano con i bastoni."
+    sintesi: "È come vedere i tormenti dell’inferno."
+    frase: citazione
+    verificaFrase: "https://digfir-published.macmillanusa.com/mckayworld10e/mckayworld10e_ch21_30.html"
+    racconto: "Medico buddhista al seguito delle truppe giapponesi, lo annotò nel 1597, vedendo portare via i bambini e uccidere i genitori. Descrisse anche i mercanti di schiavi."
     voce: diretta
     interessi: "Testimoniare e pregare. Restava però nell’esercito che faceva questo."
     fonti: [keinen]
   - parte: "La Cina dei Ming"
     ruolo: terzo
     sintesi: "Se cadono le labbra, i denti sentono freddo."
-    racconto: "L’imperatore Wanli mandò truppe per proteggere un vassallo e il proprio confine. I suoi soldati salvarono Pyongyang e presero viveri ai contadini."
+    frase: attribuita
+    verificaFrase: "https://m.seoul.co.kr/news/2007/02/01/20070201026003"
+    racconto: "È un antico proverbio cinese, usato per il legame con la Corea. L’imperatore Wanli mandò truppe per proteggere un vassallo e il proprio confine. I suoi soldati salvarono Pyongyang e presero viveri ai contadini."
     voce: altrui
     motivi:
       obiettivi: "Tenere il Giappone lontano da Pechino."

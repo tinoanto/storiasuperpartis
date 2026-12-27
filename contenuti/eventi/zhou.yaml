@@ -32,8 +32,10 @@ bilancio:
 prospettive:
   - parte: Re Wu e il duca di Zhou
     ruolo: vincitore
-    sintesi: Non siamo stati noi, è stato il Cielo.
-    racconto: Nei discorsi agli Shang vinti il duca ricorda che anche i loro antenati avevano rovesciato una dinastia corrotta. Avverte i propri che il mandato non è per sempre.
+    sintesi: Non abbiamo osato mirare al mandato degli Shang. Il Cielo non era con loro.
+    frase: attribuita
+    verificaFrase: "https://ctext.org/shang-shu/numerous-officers"
+    racconto: Così il Classico dei documenti fa parlare il duca. Nei discorsi agli Shang vinti ricorda che anche i loro antenati avevano rovesciato una dinastia corrotta. Avverte i propri che il mandato non è per sempre.
     voce: diretta
     motivi:
       obiettivi: "Prendere la pianura centrale e farsi obbedire da popoli più numerosi."
@@ -44,6 +46,8 @@ prospettive:
   - parte: Shang sconfitti
     ruolo: sconfitto
     sintesi: Il nostro destino non è forse nel Cielo?
+    frase: attribuita
+    verificaFrase: "https://ctext.org/shang-shu/chief-of-the-wests-conquest-of-li"
     racconto: La tradizione mette parole simili in bocca all’ultimo re. Le ossa oracolari mostrano sovrani in dialogo continuo con gli antenati su guerre, raccolti e mal di denti. Dopo la sconfitta molte famiglie furono trasferite vicino a Luoyang.
     voce: diretta
     motivi:
@@ -55,6 +59,7 @@ prospettive:
   - parte: Qiang e altri prigionieri
     ruolo: vittima
     sintesi: Per loro eravamo un numero da offrire.
+    frase: sintesi
     racconto: Gli oracoli chiedono quanti Qiang uccidere, insieme a buoi e cani. Qiang significava forse solo «pastori dell’ovest». Alcuni gruppi con quel nome combatterono poi a fianco degli Zhou.
     voce: altrui
     motivi:
@@ -65,7 +70,9 @@ prospettive:
   - parte: Boyi e Shuqi, gli obiettori
     ruolo: terzo
     sintesi: Sostituire la violenza con la violenza, senza vederne l’errore.
-    racconto: Secondo la tradizione due fratelli cercarono di fermare re Wu. Dopo la vittoria rifiutarono il grano degli Zhou e morirono di fame. Il filosofo Mencio, al contrario, difese l’uccisione del tiranno.
+    frase: attribuita
+    verificaFrase: "https://chinaheritage.net/reader/sima-qian-on-bo-yi/"
+    racconto: Sono versi che Sima Qian riporta come loro. Secondo la tradizione due fratelli cercarono di fermare re Wu. Dopo la vittoria rifiutarono il grano degli Zhou e morirono di fame. Il filosofo Mencio, al contrario, difese l’uccisione del tiranno.
     voce: altrui
     motivi:
       obiettivi: "Restare fedeli a un principio."

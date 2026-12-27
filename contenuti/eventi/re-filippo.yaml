@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: "Metacom, Weetamoo e gli alleati"
     ruolo: sconfitto
-    sintesi: "Mio padre fu un padre per voi, quando eravate un bambino."
-    racconto: "Così disse a Easton: gli inglesi erano deboli e furono aiutati. Ora hanno cento volte la nostra terra. Weetamoo, capo donna dei pocasset, guidava centinaia di persone e morì annegata in fuga."
+    sintesi: "Quando arrivarono gli inglesi, il padre del re era come un grande uomo, e loro come un bambino."
+    frase: citazione
+    verificaFrase: "https://historymatters.gmu.edu/d/6226"
+    racconto: "Così Easton riferì le parole dei wampanoag nel 1675. Avevano aiutato gli inglesi, e ora gli inglesi avevano molta più terra di loro. Weetamoo, capo donna dei pocasset, guidava centinaia di persone e morì annegata in fuga."
     voce: altrui
     motivi:
       obiettivi: "Conservare terre e autonomia."
@@ -45,6 +47,7 @@ prospettive:
   - parte: "Coloni puritani"
     ruolo: vincitore
     sintesi: "Dio ci ha castigati, poi ha castigato loro."
+    frase: sintesi
     racconto: "Mary Rowlandson fu prigioniera undici settimane e perse una figlia. Il suo libro definisce i nativi lupi. Racconta anche che le diedero cibo e una Bibbia, e che nessuno abusò di lei."
     voce: diretta
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: "Nativi cristiani"
     ruolo: vittima
     sintesi: "Ci avete insegnato a pregare, e ci avete chiuso su un’isola."
+    frase: sintesi
     racconto: "Centinaia furono deportati a Deer Island d’inverno, senza cibo né riparo. Molti morirono. James Printer, tipografo della Bibbia in algonchino, fu accusato ingiustamente e poi negoziò il riscatto della Rowlandson."
     voce: diretta
     motivi:
@@ -65,6 +69,7 @@ prospettive:
   - parte: "Mohegan e altri alleati degli inglesi"
     ruolo: terzo
     sintesi: "Scegliamo chi vincerà."
+    frase: sintesi
     racconto: "Uncas e i mohegan combatterono con i coloni, contro vecchi rivali. I mohawk attaccarono Metacom. Senza di loro la guerra sarebbe durata molto di più."
     voce: altrui
     motivi:

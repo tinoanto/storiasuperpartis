@@ -36,6 +36,8 @@ prospettive:
   - parte: "Comunisti"
     ruolo: vincitore
     sintesi: "Una rivoluzione non è un pranzo di gala."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Revolution_is_not_a_dinner_party"
     racconto: "Mao lo aveva scritto nel 1927 osservando i contadini insorti. Edgar Snow trovò a Yan’an uomini sobri e convinti. Chi criticava era rieducato."
     voce: diretta
     motivi:
@@ -45,7 +47,8 @@ prospettive:
     fonti: [mao, snow]
   - parte: "Contadini"
     ruolo: terzo
-    sintesi: "Per la prima volta gli parlai guardandolo in faccia."
+    sintesi: "Ora la terra è nostra, e i padroni non comandano più."
+    frase: sintesi
     racconto: "William Hinton, agronomo americano, seguì la distribuzione in un villaggio. Vide gioia, giustizia e linciaggi. Cinque anni dopo la terra tornò collettiva."
     voce: diretta
     motivi:
@@ -55,8 +58,10 @@ prospettive:
     fonti: [hinton]
   - parte: "Nazionalisti"
     ruolo: sconfitto
-    sintesi: "Abbiamo perso perché il governo era marcio."
-    racconto: "Chiang lo ammise nel diario. Accusò anche Washington. A Taiwan fece la riforma agraria che non aveva fatto in Cina, e una dittatura."
+    sintesi: "Il partito è caduto per il marcio al suo interno, non per i nemici esterni."
+    frase: citazione
+    verificaFrase: "https://www.hoover.org/research/chiang-kai-shek-and-struggle-china"
+    racconto: "Chiang lo scrisse nel diario nel giugno 1948. Accusò anche Washington. A Taiwan fece la riforma agraria che non aveva fatto in Cina, e una dittatura."
     voce: diretta
     motivi:
       obiettivi: "Uno Stato moderno, riconquistare il continente."
@@ -65,7 +70,8 @@ prospettive:
     fonti: [libro1949, chiang]
   - parte: "Proprietari e accusati"
     ruolo: vittima
-    sintesi: "Avevo quattro acri. Dissero che bastavano."
+    sintesi: "Bastava un po’ di terra in più per essere accusati."
+    frase: sintesi
     racconto: "Memorie di figli raccontano genitori picchiati davanti ai vicini. L’etichetta di classe si ereditava per decenni."
     voce: diretta
     motivi:
@@ -76,6 +82,8 @@ prospettive:
   - parte: "Stati Uniti e Unione Sovietica"
     ruolo: terzo
     sintesi: "Il risultato era fuori dal controllo del governo degli Stati Uniti."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/China_White_Paper"
     racconto: "Washington lo scrisse in un libro bianco nel 1949. Anche Stalin aveva consigliato prudenza a Mao. In America si cercò chi avesse perso la Cina."
     voce: diretta
     motivi:
@@ -102,7 +110,7 @@ conseguenze:
     - {testo: "Taiwan e Pechino rivendicano ancora ognuna la propria storia, e la questione è aperta.", fonti: [westad2]}
 lettura:
   testo:
-    - "Il contadino di Hinton aveva ragione a volere il campo. L’assemblea che glielo diede poteva anche uccidere il vicino per quattro acri. La giustizia arrivò insieme alla licenza di fare violenza, e la seconda durò più a lungo."
+    - "Il contadino di Hinton aveva ragione a volere il campo. L’assemblea che glielo diede poteva anche uccidere il vicino per poca terra. La giustizia arrivò insieme alla licenza di fare violenza, e la seconda durò più a lungo."
     - "Chiang si chiese nel diario perché avesse perso, e non diede la colpa solo agli altri. Mao, che aveva vinto, smise di farsi domande. Nel giro di dieci anni il prezzo fu pagato nelle stesse campagne."
   fonti: [hinton, mao, chiang, westad2, dikotter]
 collegati:

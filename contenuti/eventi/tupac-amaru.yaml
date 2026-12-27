@@ -34,7 +34,9 @@ prospettive:
   - parte: "Túpac Amaru e Micaela Bastidas"
     ruolo: sconfitto
     sintesi: "Qui siamo colpevoli solo in due: tu perché opprimi, io perché volevo liberare."
-    racconto: "Così avrebbe risposto all’inviato Areche che gli chiedeva i complici. Le lettere di Micaela, che organizzava uomini e viveri, lo rimproverano di perdere tempo. Dicevano di obbedire al re contro i cattivi ministri."
+    frase: attribuita
+    verificaFrase: "https://kentakepage.com/tupac-amaru-ii-i-as-liberator/"
+    racconto: "Così, secondo la tradizione, rispose all’inviato Areche che gli chiedeva i complici. Le lettere di Micaela, che organizzava uomini e viveri, lo rimproverano di perdere tempo. Dicevano di obbedire al re contro i cattivi ministri."
     voce: diretta
     motivi:
       obiettivi: "Fine di mita, vendite forzate, dogane. Libertà per gli schiavi che si unissero."
@@ -44,6 +46,8 @@ prospettive:
   - parte: "Túpac Katari, Bartolina Sisa e gli aymara"
     ruolo: sconfitto
     sintesi: "Tornerò, e sarò milioni."
+    frase: attribuita
+    verificaFrase: "https://www.ecured.cu/Túpac_Katari"
     racconto: "La frase è tradizione, senza documento certo. Julián Apaza, commerciante di coca, prese il nome da due capi. Bartolina comandava quando lui mancava. A Sorata i ribelli uccisero gran parte degli abitanti."
     voce: altrui
     motivi:
@@ -53,7 +57,8 @@ prospettive:
     fonti: [segurola, serulnikov]
   - parte: "Autorità spagnole"
     ruolo: vincitore
-    sintesi: "Perché non resti memoria di questa stirpe maledetta."
+    sintesi: "Di questa famiglia non deve restare memoria."
+    frase: sintesi
     racconto: "La sentenza di Areche vietava abiti, ritratti, conchiglie da suonare, commedie e lingua quechua. Il vescovo Moscoso armò i preti."
     voce: diretta
     motivi:
@@ -63,7 +68,8 @@ prospettive:
     fonti: [areche]
   - parte: "Indigeni fedeli al re"
     ruolo: terzo
-    sintesi: "Il mio Inca non è lui."
+    sintesi: "Il nostro re è quello di Spagna, non lui."
+    frase: sintesi
     racconto: "Mateo Pumacahua e altri nobili di Cusco combatterono contro la rivolta per rango, rivalità e fedeltà. Nel 1814 Pumacahua guidò a sua volta una ribellione e fu giustiziato."
     voce: altrui
     motivi:
@@ -74,6 +80,7 @@ prospettive:
   - parte: "Creoli"
     ruolo: osservatore
     sintesi: "Ci piaceva finché non toccava le nostre case."
+    frase: sintesi
     racconto: "Alcuni simpatizzarono contro le dogane. Le uccisioni di bianchi li spaventarono. Dopo l’indipendenza preferirono non parlare di questa storia."
     voce: altrui
     interessi: "Autonomia per sé, non per gli indigeni."

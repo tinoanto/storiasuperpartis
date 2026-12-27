@@ -36,6 +36,8 @@ prospettive:
   - parte: "Bengalesi"
     ruolo: vincitore
     sintesi: "Questa volta la lotta è per la libertà."
+    frase: citazione
+    verificaFrase: "https://www.thedailystar.net/frontpage/news/thus-spoke-mujib-2056057"
     racconto: "Lo disse Mujib davanti a una folla immensa il 7 marzo. Jahanara Imam, madre di un partigiano ucciso, tenne un diario in città."
     voce: diretta
     motivi:
@@ -46,7 +48,9 @@ prospettive:
   - parte: "Esercito e governo pakistani"
     ruolo: responsabile
     sintesi: "Uccidetene tre milioni e il resto mangerà dalle nostre mani."
-    racconto: "La frase è attribuita al presidente Yahya Khan da un giornalista, e non è provata. Al reporter Anthony Mascarenhas gli ufficiali parlarono apertamente di soluzione finale."
+    frase: attribuita
+    verificaFrase: "https://sai.columbia.edu/sites/default/files/content/docs/1971%20Genocide%20in%20Bangladesh.pdf"
+    racconto: "La frase è attribuita al presidente Yahya Khan dallo scrittore Robert Payne, e non è provata. Al reporter Anthony Mascarenhas più ufficiali dissero di voler ripulire il Pakistan orientale, anche a costo di uccidere due milioni di persone."
     voce: diretta
     motivi:
       obiettivi: "Unità, potere dei militari."
@@ -55,8 +59,10 @@ prospettive:
     fonti: [mascarenhas, hamoodur]
   - parte: "Donne violentate"
     ruolo: vittima
-    sintesi: "Mi chiamarono eroina, e nessuno volle affittarmi una stanza."
-    racconto: "La scultrice Ferdousi Priyabhashini parlò in pubblico nel 1999. Il governo le chiamò birangona. Molte furono respinte dalle famiglie."
+    sintesi: "È la società che dovrebbe vergognarsi di incolpare me per ciò che mi è stato fatto."
+    frase: citazione
+    verificaFrase: "https://images.thedailystar.net/node/1548142"
+    racconto: "Sono parole della scultrice Ferdousi Priyabhashini, che raccontò in pubblico la sua storia nel 1999. Il governo le chiamò birangona. Molte furono respinte dalle famiglie."
     voce: diretta
     motivi:
       obiettivi: "Vivere senza nascondersi."
@@ -66,6 +72,7 @@ prospettive:
   - parte: "Bihari"
     ruolo: vittima
     sintesi: "Eravamo venuti qui per salvarci, nel 1947."
+    frase: sintesi
     racconto: "Alcuni collaborarono con l’esercito, e l’intera comunità pagò, prima e dopo. Molti vissero per decenni in campi senza cittadinanza."
     voce: diretta
     motivi:
@@ -76,7 +83,9 @@ prospettive:
   - parte: "India e Stati Uniti"
     ruolo: terzo
     sintesi: "Il nostro governo non ha denunciato la soppressione della democrazia."
-    racconto: "Lo scrisse il console americano Archer Blood con i suoi colleghi. Nixon e Kissinger avevano bisogno del Pakistan per arrivare a Pechino e lo richiamarono. Indira Gandhi aiutò i profughi e vide anche l’occasione."
+    frase: citazione
+    verificaFrase: "https://history.state.gov/historicaldocuments/frus1969-76v11/d19"
+    racconto: "Lo scrissero i diplomatici americani a Dacca nell’aprile 1971, con l’appoggio del console Archer Blood. Nixon e Kissinger avevano bisogno del Pakistan per arrivare a Pechino e lo richiamarono. Indira Gandhi aiutò i profughi e vide anche l’occasione."
     voce: diretta
     motivi:
       obiettivi: "Washington: la Cina. Delhi: profughi a casa, un vicino più debole."
@@ -104,7 +113,7 @@ conseguenze:
     - {testo: "Il Pakistan non ha mai presentato scuse formali complete.", fonti: [hamoodur]}
 lettura:
   testo:
-    - "Mascarenhas era pakistano, e l’esercito gli mostrò i villaggi sicuro della sua lealtà. Tornò a casa, fece partire la famiglia per Londra e scrisse la parola genocidio in prima pagina. Disse che non avrebbe più potuto scrivere un’altra riga se avesse taciuto."
+    - "Mascarenhas era pakistano, e l’esercito gli mostrò i villaggi sicuro della sua lealtà. Tornò a casa, fece partire la famiglia per Londra e scrisse la parola genocidio in prima pagina. La moglie ricordò di non averlo mai visto così sconvolto."
     - "Tre milioni è un numero scritto sui monumenti, e in Bangladesh una legge ha punito chi lo negava. Le vittime non hanno bisogno di essere tre milioni. Anche mezzo milione basta. E tra loro vanno contati i bihari."
   fonti: [mujib, mascarenhas, blood, birangona, saikia]
 collegati:

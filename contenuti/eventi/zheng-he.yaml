@@ -30,6 +30,7 @@ prospettive:
   - parte: Imperatore Yongle
     ruolo: protagonista
     sintesi: "Tutto sotto il Cielo venga a rendere omaggio."
+    frase: sintesi
     racconto: "Aveva preso il trono al nipote con la guerra civile. Ambasciatori stranieri e giraffe africane servivano a mostrare che il Cielo lo approvava."
     voce: diretta
     motivi:
@@ -39,8 +40,10 @@ prospettive:
     fonti: [shilu, dreyer]
   - parte: Zheng He e i suoi equipaggi
     ruolo: protagonista
-    sintesi: "Abbiamo visto onde alte come montagne e genti diversissime."
-    racconto: "L’iscrizione di Changle ringrazia la dea del mare. L’interprete musulmano Ma Huan descrisse mercati, religioni e costumi con curiosità e pochi giudizi."
+    sintesi: "Abbiamo visto terre lontane, nascoste in un velo azzurro. Le nostre vele, come nuvole, andavano giorno e notte."
+    frase: citazione
+    verificaFrase: "https://factsanddetails.com/china/cat2/4sub8/item45.html"
+    racconto: "Così l’iscrizione di Changle, del 1431, che ringrazia la dea del mare. L’interprete musulmano Ma Huan descrisse mercati, religioni e costumi con curiosità e pochi giudizi."
     voce: diretta
     motivi:
       obiettivi: "Servire l’imperatore, fare carriera, commerciare; per alcuni, avvicinarsi alla Mecca."
@@ -50,6 +53,7 @@ prospettive:
   - parte: Funzionari confuciani
     ruolo: terzo
     sintesi: "Spese enormi per curiosità inutili."
+    frase: sintesi
     racconto: "Contestarono i costi, la fatica dei contadini e il potere degli eunuchi. Dopo il 1433 prevalsero; più tardi si disse che un funzionario avesse nascosto o distrutto le carte dei viaggi."
     voce: diretta
     motivi:
@@ -61,6 +65,7 @@ prospettive:
   - parte: Regni dell’oceano Indiano
     ruolo: terzo
     sintesi: "Un protettore utile, purché riparta."
+    frase: sintesi
     racconto: "Malacca trovò difesa contro il Siam e crebbe. Nello Sri Lanka il ricordo è più amaro. Molti sovrani accettarono il «tributo» come un commercio vantaggioso."
     voce: altrui
     motivi:

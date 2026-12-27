@@ -33,6 +33,7 @@ prospettive:
   - parte: "Gli abitanti di Palmares"
     ruolo: protagonista
     sintesi: "Meglio la montagna che la canna."
+    frase: sintesi
     racconto: "Non abbiamo testi loro. Le relazioni parlano di re, consigli, una cappella con immagini cristiane, usi centroafricani. Chi veniva preso in una razzia restava in servitù finché ne portava un altro, dicono fonti nemiche."
     voce: altrui
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: "Zumbi"
     ruolo: sconfitto
     sintesi: "Nessuna pace se altri restano in catene."
+    frase: sintesi
     racconto: "Rifiutò l’accordo dello zio Ganga Zumba, che lasciava schiavi i nuovi fuggitivi. Combatté altri quindici anni."
     voce: altrui
     motivi:
@@ -55,7 +57,8 @@ prospettive:
   - parte: "Coloni e governatori"
     ruolo: responsabile
     sintesi: "Finché esistono, nessuno schiavo è sicuro."
-    racconto: "Scrivevano al re di una nuova Olanda interna, peggiore di quella vera. Alcuni coloni vicini commerciavano con Palmares di nascosto."
+    frase: sintesi
+    racconto: "Chiedevano al re uomini e denaro per distruggere Palmares. Alcuni coloni vicini commerciavano con Palmares di nascosto."
     voce: diretta
     motivi:
       obiettivi: "Schiavi obbedienti, strade sicure, terre fertili."
@@ -65,6 +68,7 @@ prospettive:
   - parte: "Bandeirantes"
     ruolo: responsabile
     sintesi: "Conquistatori di selvaggi, a pagamento."
+    frase: sintesi
     racconto: "Domingos Jorge Velho, che parlava soprattutto una lingua indigena, chiese in cambio terre, titoli e una parte dei prigionieri. Molti dei suoi uomini erano indigeni."
     voce: diretta
     motivi:

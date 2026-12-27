@@ -34,6 +34,7 @@ prospettive:
   - parte: "Corona e arcivescovo Ribera"
     ruolo: responsabile
     sintesi: "Un secolo di prediche, e sono ancora mori."
+    frase: sintesi
     racconto: "Juan de Ribera passò da missionario a sostenitore dell’espulsione. Propose anche di usarli come schiavi. Il re volle una grande impresa cattolica."
     voce: diretta
     motivi:
@@ -44,6 +45,8 @@ prospettive:
   - parte: "Moriscos"
     ruolo: vittima
     sintesi: "Ovunque siamo, piangiamo la Spagna. Lì siamo nati."
+    frase: attribuita
+    verificaFrase: "https://hispadoc.es/descarga/articulo/5259504.pdf"
     racconto: "La frase è del morisco Ricote nel Don Chisciotte, scritto da un cristiano. Ahmad al-Hajari racconta invece da musulmano la propria fuga. In Tunisia un esule anonimo ringrazia Dio e recita a memoria versi di Lope de Vega."
     voce: diretta
     motivi:
@@ -54,6 +57,7 @@ prospettive:
   - parte: "Signori di Valencia e Aragona"
     ruolo: terzo
     sintesi: "Chi lavorerà le nostre terre?"
+    frase: sintesi
     racconto: "Protestarono, perché i moriscos erano i loro coltivatori. Poi accettarono risarcimenti. Qualcuno accompagnò i propri contadini fino al porto per proteggerli."
     voce: altrui
     motivi:
@@ -63,7 +67,8 @@ prospettive:
     fonti: [bleda, harvey]
   - parte: "Vicini che li nascosero"
     ruolo: osservatore
-    sintesi: "Quel villaggio è pieno di buoni cristiani, scrivevano."
+    sintesi: "Per noi sono vicini, e buoni cristiani."
+    frase: sintesi
     racconto: "A Villarrubia de los Ojos la popolazione e le autorità locali protessero i moriscos, che tornarono più volte. Lo mostrano gli archivi studiati da Trevor Dadson."
     voce: altrui
     interessi: "Difendere amici, parenti, lavoro."

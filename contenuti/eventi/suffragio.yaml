@@ -30,8 +30,10 @@ bilancio:
 prospettive:
   - parte: Suffragiste
     ruolo: vincitore
-    sintesi: "Siamo stanche di avere una sfera e di sentirci dire che fuori non siamo donne."
-    racconto: "Kate Sheppard e la Women’s Christian Temperance Union girarono il Paese con opuscoli e petizioni, incollate in un rotolo lungo centinaia di metri. Vedevano nel voto un mezzo contro l’alcol e la violenza in casa."
+    sintesi: "Siamo stanche di vederci assegnare una sfera, e di sentirci dire che il resto non è da donne."
+    frase: citazione
+    verificaFrase: "https://nzhistory.govt.nz/people/kate-sheppard"
+    racconto: "Sono parole di Kate Sheppard. Lei e la Women’s Christian Temperance Union girarono il Paese con opuscoli e petizioni, incollate in un rotolo lungo centinaia di metri. Vedevano nel voto un mezzo contro l’alcol e la violenza in casa."
     voce: diretta
     motivi:
       obiettivi: "Votare e proteggere donne e bambini con leggi migliori."
@@ -41,8 +43,10 @@ prospettive:
     fonti: [sheppard, petizione]
   - parte: Donne maori
     ruolo: protagonista
-    sintesi: "Anche noi possediamo terre, e sappiamo amministrarle."
-    racconto: "Meri Mangakāhia chiese al parlamento maori autonomo non solo il voto ma l’eleggibilità. Molte donne di rango possedevano terre e autorità prima della colonizzazione, che le aveva ridotte."
+    sintesi: "Forse la regina ascolterà le sue sorelle maori, perché è donna anche lei."
+    frase: citazione
+    verificaFrase: "https://speakingwhilefemale.co/?p=7207"
+    racconto: "Lo disse nel 1893 Meri Mangakāhia al parlamento maori autonomo. Chiese non solo il voto ma l’eleggibilità. Molte donne di rango possedevano terre e autorità prima della colonizzazione, che le aveva ridotte."
     voce: diretta
     motivi:
       obiettivi: "Difendere le terre rimaste e partecipare alle decisioni del proprio popolo."
@@ -52,6 +56,7 @@ prospettive:
   - parte: Oppositori
     ruolo: sconfitto
     sintesi: "Una donna in politica non è più una donna."
+    frase: sintesi
     racconto: "Il deputato Henry Fish raccolse firme contrarie, in parte pagate o false. Anche il primo ministro Seddon cercò di far cadere la legge: la manovra irritò due consiglieri, che cambiarono voto e la fecero passare."
     voce: diretta
     motivi:
@@ -63,6 +68,7 @@ prospettive:
   - parte: Parlamentari favorevoli
     ruolo: terzo
     sintesi: "È giusto, e forse voteranno per noi."
+    frase: sintesi
     racconto: "John Hall presentò le petizioni in Parlamento. Era un conservatore: alcuni alleati speravano che le donne sostenessero la proprietà e l’ordine."
     voce: diretta
     motivi:

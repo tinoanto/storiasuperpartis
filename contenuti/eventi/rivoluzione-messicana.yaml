@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Emiliano Zapata e i villaggi"
     ruolo: sconfitto
-    sintesi: "La terra, i boschi e le acque usurpate torneranno ai villaggi."
-    racconto: "A trent’anni Zapata fu eletto custode dei documenti di Anenecuilco, alcuni in lingua nahuatl. Combatté cinque governi. Nel 1919 fu attirato in un’imboscata e ucciso."
+    sintesi: "Le terre, i boschi e le acque usurpati torneranno ai villaggi che ne hanno i titoli."
+    frase: citazione
+    verificaFrase: "https://www.educ.ar/app/files/repositorio/html/07/20/c98d1f61-c854-11e0-816b-e7f760fda940/index/anexo1.htm"
+    racconto: "Lo prometteva il Piano di Ayala, il programma del 1911. A trent’anni Zapata fu eletto custode dei documenti di Anenecuilco, alcuni in lingua nahuatl. Combatté cinque governi. Nel 1919 fu attirato in un’imboscata e ucciso."
     voce: diretta
     motivi:
       obiettivi: "I campi, l’autonomia del villaggio."
@@ -46,7 +48,9 @@ prospettive:
   - parte: "Madero e i liberali"
     ruolo: sconfitto
     sintesi: "Suffragio effettivo, nessuna rielezione."
-    racconto: "Credeva che la democrazia avrebbe risolto il resto con il tempo. Conservò l’esercito di Díaz, che lo uccise."
+    frase: citazione
+    verificaFrase: "https://www.culturagenial.com/es/sufragio-efectivo-no-reeleccion/"
+    racconto: "Era il motto di Madero contro Díaz. Credeva che la democrazia avrebbe risolto il resto con il tempo. Conservò l’esercito di Díaz, che lo uccise."
     voce: diretta
     motivi:
       obiettivi: "Elezioni e legge."
@@ -56,6 +60,7 @@ prospettive:
   - parte: "Carranza e Obregón"
     ruolo: vincitore
     sintesi: "Diamo per legge ciò che altri prendono con le armi."
+    frase: sintesi
     racconto: "Per battere Villa e Zapata promisero terra e diritti del lavoro. L’articolo 27 disse che il sottosuolo è della nazione. Zapata fu ucciso per ordine di un loro generale."
     voce: diretta
     motivi:
@@ -65,8 +70,10 @@ prospettive:
     fonti: [costituzione, knight]
   - parte: "Stati Uniti e compagnie"
     ruolo: terzo
-    sintesi: "Insegnerò ai sudamericani a eleggere uomini onesti."
-    racconto: "Lo disse Wilson. L’ambasciatore Henry Lane Wilson aveva aiutato il golpe. Il petrolio di Tampico alimentava la flotta britannica. Villa assalì Columbus nel 1916, e diecimila soldati lo cercarono invano."
+    sintesi: "Insegnerò alle repubbliche sudamericane a eleggere uomini buoni."
+    frase: attribuita
+    verificaFrase: "https://quotepark.com/quotes/1776126-woodrow-wilson-i-am-going-to-teach-the-south-american-republics-t/"
+    racconto: "Il presidente Wilson lo avrebbe detto nel 1913 a un inviato britannico. L’ambasciatore Henry Lane Wilson aveva aiutato il golpe. Il petrolio di Tampico alimentava la flotta britannica. Villa assalì Columbus nel 1916, e diecimila soldati lo cercarono invano."
     voce: diretta
     motivi:
       obiettivi: "Proprietà protette, ordine al confine."
@@ -76,6 +83,7 @@ prospettive:
   - parte: "Soldaderas e civili"
     ruolo: vittima
     sintesi: "Dovevamo cucinare, combattere e seppellire."
+    frase: sintesi
     racconto: "Donne seguivano gli uomini, alcune comandarono. Molte erano state rapite. Le interviste raccolte decenni dopo ricordano soprattutto la fame del 1915."
     voce: diretta
     motivi:

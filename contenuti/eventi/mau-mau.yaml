@@ -34,7 +34,8 @@ bilancio:
 prospettive:
   - parte: "Combattenti mau mau"
     ruolo: sconfitto
-    sintesi: "Ho giurato per la terra e per la libertà."
+    sintesi: "Abbiamo giurato per la terra e per la libertà."
+    frase: sintesi
     racconto: "Si chiamavano Esercito della terra e della libertà. Dedan Kimathi scriveva lettere dalla foresta, fu impiccato nel 1957. Il giuramento era imposto anche con la forza."
     voce: diretta
     motivi:
@@ -44,7 +45,8 @@ prospettive:
     fonti: [kariuki, kimathi]
   - parte: "Detenuti e donne dei villaggi"
     ruolo: vittima
-    sintesi: "Mi chiesero di confessare un giuramento che non avevo fatto."
+    sintesi: "Ci picchiavano perché confessassimo il giuramento."
+    frase: sintesi
     racconto: "Jane Muthoni Mara e altri raccontarono in tribunale a Londra violenze sessuali e castrazioni. Josiah Kariuki passò sette anni in quattordici campi."
     voce: diretta
     motivi:
@@ -55,6 +57,8 @@ prospettive:
   - parte: "Governo e coloni britannici"
     ruolo: responsabile
     sintesi: "Se dobbiamo peccare, pecchiamo in silenzio."
+    frase: citazione
+    verificaFrase: "https://cle.ens-lyon.fr/anglais/archives/archives-revue-de-presse/sins-of-colonialists-lay-concealed-for-decades-in-secret-archive"
     racconto: "Lo scrisse il procuratore generale della colonia nel 1957, avvertendo il governatore. A Londra i ministri smentivano. Molti coloni vivevano con la pistola sul comodino."
     voce: diretta
     motivi:
@@ -64,7 +68,8 @@ prospettive:
     fonti: [griffithjones, corfield]
   - parte: "Kikuyu lealisti"
     ruolo: terzo
-    sintesi: "Avevano ucciso mio padre a Lari. Presi il fucile."
+    sintesi: "Dopo Lari prendemmo le armi per difendere le nostre famiglie."
+    frase: sintesi
     racconto: "Capi, cristiani e piccoli proprietari videro nei mau mau una minaccia. La Guardia nazionale commise molti degli abusi. Fu anche una guerra civile."
     voce: diretta
     motivi:
@@ -75,7 +80,9 @@ prospettive:
   - parte: "Critici britannici"
     ruolo: osservatore
     sintesi: "Non possiamo dire: avremo norme africane in Africa e norme nostre da noi."
-    racconto: "Lo disse ai Comuni, di notte, il conservatore Enoch Powell dopo Hola. La laburista Barbara Castle aveva raccolto le prove."
+    frase: citazione
+    verificaFrase: "https://www.newstatesman.com/long-reads/2010/02/powell-speech-kenya-hola"
+    racconto: "Lo disse ai Comuni, di notte, il conservatore Enoch Powell nel 1959, dopo Hola. La laburista Barbara Castle aveva raccolto le prove."
     voce: diretta
     interessi: "Che la legge valesse anche nelle colonie."
     fonti: [powell]

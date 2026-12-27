@@ -30,6 +30,7 @@ prospettive:
   - parte: Mongoli di Hülegü
     ruolo: vincitore
     sintesi: "Il Cielo ci ha dato il mondo. Chi si ribella perisce."
+    frase: sintesi
     racconto: "Le lettere e le cronache scritte alla loro corte presentano la conquista come punizione di un califfo arrogante, avvisato più volte."
     voce: diretta
     motivi:
@@ -41,6 +42,7 @@ prospettive:
   - parte: Califfo e abitanti di Baghdad
     ruolo: sconfitto
     sintesi: "È caduto il centro del nostro mondo."
+    frase: sintesi
     racconto: "Poeti e cronisti piansero la fine del califfato come una catastrofe cosmica. Accusarono anche il visir di tradimento e il califfo di debolezza."
     voce: diretta
     motivi:
@@ -52,6 +54,7 @@ prospettive:
   - parte: Alleati e funzionari dei Mongoli
     ruolo: terzo
     sintesi: "Stare dalla parte del più forte e salvare il salvabile."
+    frase: sintesi
     racconto: "Truppe georgiane e armene presero parte all’assedio. Studiosi persiani come al-Tusi e Juvayni servirono Hülegü: il secondo governò poi Baghdad e ne avviò la ripresa. I cristiani della città furono in gran parte risparmiati."
     voce: diretta
     motivi:

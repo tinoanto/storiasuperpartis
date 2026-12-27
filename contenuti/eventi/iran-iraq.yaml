@@ -36,7 +36,9 @@ prospettive:
   - parte: "Iran"
     ruolo: vittima
     sintesi: "La via per Gerusalemme passa da Karbala."
-    racconto: "Aggredito e quasi solo, trovò nel martirio una spiegazione. Molti ragazzi volontari avevano tredici o quattordici anni."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Political_slogans_of_the_Islamic_Republic_of_Iran"
+    racconto: "Era uno slogan iraniano durante la guerra. Aggredito e quasi solo, l’Iran trovò nel martirio una spiegazione. Molti ragazzi volontari avevano tredici o quattordici anni."
     voce: diretta
     motivi:
       obiettivi: "Respingere, poi abbattere Saddam."
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Iraq"
     ruolo: responsabile
     sintesi: "Difendiamo la porta orientale degli arabi."
+    frase: sintesi
     racconto: "Saddam stracciò l’accordo in televisione. Molti sciiti iracheni combatterono lealmente per l’Iraq. Nel febbraio 1984 un avvertimento militare disse che per ogni insetto nocivo esiste un insetticida."
     voce: diretta
     motivi:
@@ -55,8 +58,9 @@ prospettive:
     fonti: [saddam, hiltermann]
   - parte: "Soldati"
     ruolo: vittima
-    sintesi: "Scrissi alla madre di quello che avevo ucciso. Aveva le foto dei figli."
-    racconto: "Lettere trovate sui morti dei due eserciti si somigliano. Molti prigionieri tornarono dopo quindici o vent’anni."
+    sintesi: "Dall’altra parte c’erano uomini come noi."
+    frase: sintesi
+    racconto: "Molti prigionieri tornarono dopo quindici o vent’anni."
     voce: diretta
     motivi:
       obiettivi: "Tornare."
@@ -66,6 +70,8 @@ prospettive:
   - parte: "Stati Uniti, Europa, Unione Sovietica, monarchie del Golfo"
     ruolo: terzo
     sintesi: "Peccato che non possano perdere entrambi."
+    frase: attribuita
+    verificaFrase: "https://www.thenation.com/?p=188444"
     racconto: "La frase è attribuita a Kissinger. Washington passò informazioni a Baghdad sapendo dei gas e nello stesso tempo vendette missili a Teheran. Aziende tedesche fornirono gli impianti chimici."
     voce: diretta
     motivi:
@@ -76,6 +82,7 @@ prospettive:
   - parte: "Curdi"
     ruolo: vittima
     sintesi: "Tra due eserciti, tutti e due contro di noi."
+    frase: sintesi
     racconto: "In Iraq e in Iran cercarono autonomia e furono usati da ciascuno contro l’altro."
     voce: diretta
     motivi:

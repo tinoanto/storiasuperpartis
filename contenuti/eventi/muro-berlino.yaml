@@ -36,7 +36,9 @@ prospettive:
   - parte: "Cittadini dell’Est"
     ruolo: vincitore
     sintesi: "Noi siamo il popolo."
-    racconto: "A Lipsia, qualche settimana dopo, diventò noi siamo un popolo. La donna che era fuggita in mongolfiera e quella che rimpianse l’asilo gratuito raccontano entrambe la verità."
+    frase: citazione
+    verificaFrase: "https://www.bundesregierung.de/breg-de/themen/deutsche-einheit/wir-sind-das-volk-469010"
+    racconto: "Era il grido dei cortei di Lipsia. Qualche settimana dopo diventò noi siamo un popolo. Chi era fuggito in mongolfiera e chi rimpianse l’asilo gratuito raccontano entrambi la verità."
     voce: diretta
     motivi:
       obiettivi: "Viaggiare, votare, non essere spiati."
@@ -46,6 +48,8 @@ prospettive:
   - parte: "Oppositori e riformatori"
     ruolo: terzo
     sintesi: "Volevamo la giustizia e abbiamo ottenuto lo Stato di diritto."
+    frase: citazione
+    verificaFrase: "https://www.bpb.de/shop/zeitschriften/apuz/33174/strafrechtliche-aufarbeitung-von-diktaturvergangenheit-essay/"
     racconto: "Lo disse la pittrice Bärbel Bohley. Molti volevano una Germania Est diversa. Alle elezioni del marzo 1990 ebbero pochi voti."
     voce: diretta
     motivi:
@@ -55,8 +59,10 @@ prospettive:
     fonti: [bohley]
   - parte: "Dirigenti e guardie"
     ruolo: sconfitto
-    sintesi: "Aprite tutto, qui verremo travolti."
-    racconto: "Jäger aveva chiamato i superiori molte volte quella notte. Il capo della Stasi Mielke disse in parlamento di amare tutti gli esseri umani, e il parlamento rise."
+    sintesi: "Aprite la barriera!"
+    frase: citazione
+    verificaFrase: "https://www.scribd.com/doc/133533841/Interview"
+    racconto: "È l’ordine dell’ufficiale Harald Jäger, come lo ricordò lui. Quella notte aveva chiamato i superiori molte volte. Il capo della Stasi Mielke disse in parlamento di amare tutti gli esseri umani, e il parlamento rise."
     voce: diretta
     motivi:
       obiettivi: "Salvare lo Stato, la carriera."
@@ -66,6 +72,8 @@ prospettive:
   - parte: "Governi occidentali"
     ruolo: terzo
     sintesi: "Non un pollice verso est."
+    frase: citazione
+    verificaFrase: "https://nsarchive.gwu.edu/document/18270-national-security-archive-doc-17-excerpt"
     racconto: "Il segretario di Stato americano Baker lo disse a Gorbačëv nel febbraio 1990 parlando della Germania. Non entrò in nessun trattato. Thatcher e Mitterrand temevano una Germania grande."
     voce: diretta
     motivi:
@@ -76,6 +84,8 @@ prospettive:
   - parte: "Gorbačëv"
     ruolo: terzo
     sintesi: "La vita punisce chi arriva tardi."
+    frase: attribuita
+    verificaFrase: "https://www.srf.ch/kultur/der-archivar-ein-jahrhundertsatz-wer-zu-spaet-kommt-den-bestraft-das-leben"
     racconto: "La frase famosa è una sintesi giornalistica. Fece dire ai soldati di restare in caserma. In Russia molti lo considerano colui che cedette tutto."
     voce: diretta
     motivi:

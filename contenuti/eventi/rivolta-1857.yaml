@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Soldati e contadini insorti"
     ruolo: sconfitto
-    sintesi: "Indù e musulmani sotto la tirannia degli infedeli e traditori inglesi."
-    racconto: "Il proclama di Azamgarh elenca tasse, commercio rovinato, impieghi vietati. Per molti la rivolta cominciò come una questione di onore e di casta."
+    sintesi: "Indù e musulmani sono rovinati dalla tirannia degli inglesi infedeli e traditori."
+    frase: citazione
+    verificaFrase: "https://digfir-published.macmillanusa.com/thinkingthroughsources/thinkingthroughsources_ch18_6.html"
+    racconto: "Così il proclama di Azamgarh, che elenca tasse, commercio rovinato, impieghi vietati. Per molti la rivolta cominciò come una questione di onore e di casta."
     voce: diretta
     motivi:
       obiettivi: "Riavere re, terre e rispetto."
@@ -46,6 +48,8 @@ prospettive:
   - parte: "Rani Lakshmibai e i principi spodestati"
     ruolo: sconfitto
     sintesi: "Non cederò la mia Jhansi."
+    frase: attribuita
+    verificaFrase: "https://www.dawn.com/news/1517633"
     racconto: "La frase è tradizione. Scrisse a lungo ai britannici per far riconoscere il figlio adottivo. Il sacerdote Godse la vide combattere a cavallo durante l’assedio e fuggire di notte."
     voce: altrui
     motivi:
@@ -55,8 +59,10 @@ prospettive:
     fonti: [godse, pati]
   - parte: "Britannici"
     ruolo: vincitore
-    sintesi: "Lasciatemi scuoiarli vivi."
-    racconto: "Così il generale Nicholson chiese una legge per gli assassini. La paura di veder uccisi i figli era reale. Il governatore Canning chiese moderazione e fu deriso come Clemenza Canning."
+    sintesi: "Proponiamo una legge per scuoiarli vivi, impalarli o bruciarli."
+    frase: citazione
+    verificaFrase: "https://icvtesting.nvli.in/system/files/nvli_pdfs/AS-003277_Part7.pdf"
+    racconto: "Così il generale Nicholson, nel 1857, sugli assassini di donne e bambini a Delhi. La paura di veder uccisi i figli era reale. Il governatore Canning chiese moderazione e fu deriso come Clemenza Canning."
     voce: diretta
     motivi:
       obiettivi: "Vendetta, impero, sopravvivenza."
@@ -65,8 +71,10 @@ prospettive:
     fonti: [shepherd, neill, nicholson]
   - parte: "Ghalib e la gente di Delhi"
     ruolo: vittima
-    sintesi: "Qui c’è un mare di sangue, e Dio solo sa che cosa vedrò ancora."
-    racconto: "Il poeta, pensionato della Compagnia e amico dell’imperatore, restò chiuso in casa. Pianse amici inglesi e indiani. I musulmani furono cacciati dalla città per anni."
+    sintesi: "Un oceano di sangue ribolle intorno a me. Il futuro mostrerà che cosa mi resta da vedere."
+    frase: citazione
+    verificaFrase: "https://franpritchett.com/00ghalib/208/208_12.html"
+    racconto: "Sono versi di Ghalib. Il poeta, pensionato della Compagnia e amico dell’imperatore, restò chiuso in casa. Pianse amici inglesi e indiani. I musulmani furono cacciati dalla città per anni."
     voce: diretta
     motivi:
       obiettivi: "Che la sua città tornasse."
@@ -75,8 +83,10 @@ prospettive:
     fonti: [ghalib]
   - parte: "Indiani fedeli o neutrali"
     ruolo: terzo
-    sintesi: "Non fu un complotto, fu il vostro silenzio."
-    racconto: "Sayyid Ahmad Khan salvò famiglie inglesi, e poi scrisse un saggio per spiegare a Londra che la causa era non avere mai ascoltato gli indiani. Gran parte del paese non insorse."
+    sintesi: "L’esclusione degli indiani dal Consiglio legislativo fu la causa originaria della rivolta."
+    frase: citazione
+    verificaFrase: "https://franpritchett.com/00urdu/asbab/translation1873.html"
+    racconto: "Lo sostenne Sayyid Ahmad Khan. Salvò famiglie inglesi, e poi scrisse un saggio per spiegare a Londra che gli indiani non erano stati ascoltati. Gran parte del paese non insorse."
     voce: diretta
     motivi:
       obiettivi: "Ordine, riforme."

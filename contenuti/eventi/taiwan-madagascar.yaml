@@ -36,7 +36,9 @@ prospettive:
   - parte: "Taiwanesi"
     ruolo: vittima
     sintesi: "Se ne sono andati i cani, sono arrivati i maiali."
-    racconto: "Così si diceva dei giapponesi e dei nuovi venuti. Peng Ming-min ricordò il padre, mediatore, che tornò legato e disse di vergognarsi del proprio sangue cinese."
+    frase: attribuita
+    verificaFrase: "https://www.taiwannews.com.tw/en/news/4823153"
+    racconto: "Così si diceva dei giapponesi e dei nuovi venuti. Peng Ming-min racconta nelle memorie suo padre, presidente del consiglio comunale di Kaohsiung."
     voce: diretta
     motivi:
       obiettivi: "Autonomia, leggi uguali."
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Governo nazionalista cinese"
     ruolo: responsabile
     sintesi: "Una rivolta di pochi traditori."
+    frase: sintesi
     racconto: "Il governatore Chen Yi trattò finché arrivarono i rinforzi. Chiang li mandò e proibì in ritardo le vendette. Era in guerra con i comunisti."
     voce: diretta
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: "Insorti malgasci"
     ruolo: vittima
     sintesi: "Le pallottole diventeranno acqua."
+    frase: sintesi
     racconto: "Alcuni guaritori lo promettevano, come in altre rivolte. Molti avevano combattuto per la Francia libera. Si nascosero nella foresta per più di un anno."
     voce: diretta
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: "Governo francese e coloni"
     ruolo: responsabile
     sintesi: "Il Madagascar è Francia."
+    frase: sintesi
     racconto: "Il governo di Parigi comprendeva socialisti, e all’inizio anche comunisti. Il processo condannò a morte i deputati, poi graziati, usando un testimone fucilato alla vigilia."
     voce: diretta
     motivi:
@@ -76,7 +81,8 @@ prospettive:
   - parte: "Testimoni scomodi"
     ruolo: osservatore
     sintesi: "Noi facciamo quello che rimproveriamo ai tedeschi."
-    racconto: "Lo scrisse Albert Camus nel maggio 1947 parlando dell’Algeria e del Madagascar. Il diplomatico americano George Kerr mandò rapporti da Taipei, che Washington mise da parte."
+    frase: sintesi
+    racconto: "È il senso di un articolo di Albert Camus sul giornale Combat, nel 1947, sull’Algeria e il Madagascar. Il diplomatico americano George Kerr mandò rapporti da Taipei, che Washington mise da parte."
     voce: diretta
     interessi: "Che si sapesse."
     fonti: [camus, kerr]

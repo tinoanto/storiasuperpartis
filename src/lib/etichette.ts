@@ -20,6 +20,8 @@ export const NOMI_TEMI: Record<Tema, string> = {
 export const NOMI_CERTEZZE: Record<Certezza, string> = {
   alto: 'Certezza alta', medio: 'Certezza media', basso: 'Certezza bassa', conteso: 'Conteso',
 }
+export const NOMI_FRASI = { citazione: 'Citazione', attribuita: 'Frase attribuita', sintesi: 'Sintesi nostra' }
+
 export const NOMI_RUOLI: Record<Ruolo, string> = {
   vincitore: 'Vincitore', sconfitto: 'Sconfitto', vittima: 'Vittima', responsabile: 'Responsabile',
   terzo: 'Terza parte', osservatore: 'Osservatore', protagonista: 'Protagonista',

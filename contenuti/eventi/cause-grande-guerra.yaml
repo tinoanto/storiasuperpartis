@@ -38,8 +38,10 @@ bilancio:
 prospettive:
   - parte: "Austria-Ungheria"
     ruolo: responsabile
-    sintesi: "Se dobbiamo perire, periamo con onore."
-    racconto: "Undici nazionalità in uno Stato. I capi vedevano nella Serbia la calamita che lo avrebbe smembrato. Conrad, capo di stato maggiore, aveva proposto la guerra venticinque volte in un anno. L’ungherese Tisza all’inizio era contrario."
+    sintesi: "Se la monarchia deve finire, che finisca almeno con onore."
+    frase: attribuita
+    verificaFrase: "https://ww1.habsburger.net/en/node/5805"
+    racconto: "La frase è attribuita all’imperatore Francesco Giuseppe. Undici nazionalità in uno Stato. I capi vedevano nella Serbia la calamita che lo avrebbe smembrato. Conrad, capo di stato maggiore, aveva proposto la guerra venticinque volte in un anno. L’ungherese Tisza all’inizio era contrario."
     voce: diretta
     motivi:
       obiettivi: "Eliminare la Serbia come potenza."
@@ -48,8 +50,10 @@ prospettive:
     fonti: [consiglio, ultimatum]
   - parte: "Germania"
     ruolo: responsabile
-    sintesi: "Più aspettiamo, peggio è per noi."
-    racconto: "Moltke temeva la Russia, che nel 1917 avrebbe finito di riarmarsi. Il cancelliere parlò di un salto nel buio. L’industriale Stinnes diceva invece che tre anni di pace avrebbero dato alla Germania il primato economico senza combattere."
+    sintesi: "Ogni ritardo riduce le nostre possibilità."
+    frase: attribuita
+    verificaFrase: "https://www.mentalfloss.com/article/56696/wwi-centennial-moltke-calls-war-without-delay"
+    racconto: "Così Moltke nel maggio 1914, secondo il racconto dell’austriaco Conrad. Temeva la Russia, che nel 1917 avrebbe finito di riarmarsi. Il cancelliere parlò di un salto nel buio. L’industriale Stinnes diceva invece che tre anni di pace avrebbero dato alla Germania il primato economico senza combattere."
     voce: diretta
     motivi:
       obiettivi: "Un posto al sole, rompere l’accerchiamento."
@@ -59,6 +63,7 @@ prospettive:
   - parte: "Russia e Francia"
     ruolo: responsabile
     sintesi: "Questa volta terremo duro."
+    frase: sintesi
     racconto: "Lo zar aveva ceduto nel 1909 e non volle rifarlo. Pensava anche agli Stretti, da cui passava metà del suo commercio. Il presidente Poincaré, in visita a San Pietroburgo a luglio, confermò l’alleanza. La mobilitazione russa fu la prima generale."
     voce: diretta
     motivi:
@@ -68,8 +73,10 @@ prospettive:
     fonti: [alleanza1894, sazonov]
   - parte: "Gran Bretagna"
     ruolo: terzo
-    sintesi: "Le luci si spengono in tutta Europa."
-    racconto: "Il ministro Grey avvertì tardi e in modo poco chiaro. L’invasione del Belgio convinse un paese diviso. In un memorandum del 1907 Crowe aveva scritto che una Germania padrona del continente minacciava l’impero. Prima di agosto il governo pensava alla guerra civile in Irlanda."
+    sintesi: "Le lampade si stanno spegnendo in tutta Europa."
+    frase: attribuita
+    verificaFrase: "https://blog.nationalarchives.gov.uk/lamps-going-europe"
+    racconto: "La frase è del ministro Grey, che la riportò nelle memorie del 1925. Avvertì Berlino tardi e in modo poco chiaro. L’invasione del Belgio convinse un paese diviso. In un memorandum del 1907 Crowe aveva scritto che una Germania padrona del continente minacciava l’impero. Prima di agosto il governo pensava alla guerra civile in Irlanda."
     voce: diretta
     motivi:
       obiettivi: "Nessun padrone in Europa, mari liberi per sé."
@@ -79,7 +86,9 @@ prospettive:
   - parte: "Serbia e nazionalisti slavi"
     ruolo: terzo
     sintesi: "Sono un nazionalista jugoslavo, e non mi importa quale forma di Stato, purché liberi dall’Austria."
-    racconto: "Princip aveva diciannove anni, era figlio di contadini poveri e malato di tubercolosi. Il governo serbo sapeva qualcosa e avvisò Vienna in modo vago. Accettò quasi tutto l’ultimatum."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Gavrilo_Princip"
+    racconto: "Lo disse Princip al processo. Aveva diciannove anni, era figlio di contadini poveri e malato di tubercolosi. Il governo serbo sapeva qualcosa e avvisò Vienna in modo vago. Accettò quasi tutto l’ultimatum."
     voce: diretta
     motivi:
       obiettivi: "Unire gli slavi del sud."
@@ -89,6 +98,7 @@ prospettive:
   - parte: "Italia"
     ruolo: terzo
     sintesi: "L’Italia non è informata, dunque non è obbligata."
+    frase: sintesi
     racconto: "La Triplice era difensiva, e Vienna non aveva consultato Roma. L’Italia restò neutrale e trattò con entrambi. Firmò nel 1915, in segreto, con chi prometteva di più: Trento, Trieste, Istria, Dalmazia."
     voce: diretta
     motivi:
@@ -98,8 +108,10 @@ prospettive:
     fonti: [londra1915]
   - parte: "Socialisti e pacifisti"
     ruolo: sconfitto
-    sintesi: "Il capitalismo porta in sé la guerra come la nuvola porta l’uragano."
-    racconto: "Lo disse Jean Jaurès, ucciso da un nazionalista il 31 luglio 1914. Rosa Luxemburg era stata condannata per aver invitato gli operai a non sparare. In agosto quasi tutti i partiti socialisti votarono i crediti di guerra."
+    sintesi: "Il capitalismo porta in sé la guerra come la nuvola porta la tempesta."
+    frase: citazione
+    verificaFrase: "https://www.herodote.net/Jaures-citations-id-332.php"
+    racconto: "Lo disse alla Camera, nel 1895, Jean Jaurès, ucciso da un nazionalista il 31 luglio 1914. Rosa Luxemburg era stata condannata per aver invitato gli operai a non sparare. In agosto quasi tutti i partiti socialisti votarono i crediti di guerra."
     voce: diretta
     motivi:
       obiettivi: "Uno sciopero internazionale contro la guerra."

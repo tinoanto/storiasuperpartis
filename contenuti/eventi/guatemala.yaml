@@ -35,7 +35,8 @@ bilancio:
 prospettive:
   - parte: "Maya"
     ruolo: vittima
-    sintesi: "Ci chiamarono animali e bruciarono il mais."
+    sintesi: "Bruciarono le nostre case e il nostro mais."
+    frase: sintesi
     racconto: "Al processo del 2013 donne ixil con il volto coperto raccontarono gli stupri. Un sopravvissuto di Dos Erres, Ramiro Osorio, fu cresciuto da un soldato che aveva ucciso i suoi."
     voce: diretta
     motivi:
@@ -45,8 +46,10 @@ prospettive:
     fonti: [ixil, menchu]
   - parte: "Árbenz e i riformatori"
     ruolo: sconfitto
-    sintesi: "Il nostro unico delitto fu volere le nostre strade e la nostra terra."
-    racconto: "Era un ufficiale. Distribuì anche i propri campi. Aveva amici comunisti, pochi e influenti. Morì in esilio."
+    sintesi: "Il nostro delitto è avere fatto una riforma agraria che ha toccato gli interessi della United Fruit."
+    frase: citazione
+    verificaFrase: "https://afsa.org/sites/default/files/flipping_book/0604/54/"
+    racconto: "Così Árbenz alla radio, dimettendosi, il 27 giugno 1954. Era un ufficiale. Distribuì anche i propri campi. Aveva amici comunisti, pochi e influenti. Morì in esilio."
     voce: diretta
     motivi:
       obiettivi: "Un paese capitalista moderno, con contadini proprietari."
@@ -56,6 +59,7 @@ prospettive:
   - parte: "Stati Uniti e United Fruit"
     ruolo: responsabile
     sintesi: "È una testa di ponte sovietica."
+    frase: sintesi
     racconto: "La compagnia pagò campagne di stampa. I servizi compilarono liste di persone da eliminare. Dopo il golpe cercarono prove di legami con Mosca e trovarono quasi nulla."
     voce: diretta
     motivi:
@@ -66,7 +70,9 @@ prospettive:
   - parte: "Esercito e governo guatemalteco"
     ruolo: responsabile
     sintesi: "Se siete con noi vi daremo da mangiare, se no vi uccideremo."
-    racconto: "Il generale Ríos Montt, predicatore evangelico, parlava la domenica in televisione. Fagioli e fucili, si chiamava il programma."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Plan_de_S%C3%A1nchez_massacre"
+    racconto: "Lo disse un ufficiale agli abitanti di Cunén, secondo il New York Times del luglio 1982. Altri attribuiscono la frase al generale Ríos Montt. Il generale, predicatore evangelico, parlava la domenica in televisione. Fagioli e fucili, si chiamava il programma."
     voce: diretta
     motivi:
       obiettivi: "Vincere, assimilare gli indigeni."
@@ -76,6 +82,7 @@ prospettive:
   - parte: "Guerriglia"
     ruolo: sconfitto
     sintesi: "Pensavamo di proteggerli, e non potemmo."
+    frase: sintesi
     racconto: "L’Esercito guerrigliero dei poveri entrò nelle comunità e poi si ritirò. Uccise a sua volta civili ritenuti spie."
     voce: diretta
     motivi:

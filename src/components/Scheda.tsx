@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { NOMI_AREE, NOMI_RUOLI, NOMI_TEMI } from '../lib/etichette'
+import { NOMI_AREE, NOMI_FRASI, NOMI_RUOLI, NOMI_TEMI } from '../lib/etichette'
 import type { Affermazione, Evento } from '../lib/schema'
 import { Certezza } from './Certezza'
 
@@ -74,13 +74,16 @@ export function Scheda({ evento: e, eventi }: { evento: Evento; eventi: Evento[]
 
       <section className="prospettive">
         <h2>Le ragioni di ogni parte</h2>
-        <p className="avviso">Sintesi delle fonti, non citazioni. Le colonne hanno la stessa larghezza, le responsabilità no.</p>
+        <p className="avviso">La frase in evidenza può essere una citazione, una frase attribuita o una sintesi nostra: lo dice la riga sotto. Le colonne hanno la stessa larghezza, le responsabilità no.</p>
         <div className={`colonne ${e.prospettive.length > 5 ? 'due-file' : ''}`} style={{ '--parti': e.prospettive.length > 5 ? 3 : e.prospettive.length, '--righe': approfondita ? 8 : 7 } as React.CSSProperties}>
           {e.prospettive.map((p) => (
             <section key={p.parte} className={`parte ruolo-${p.ruolo}`}>
               <p className="ruolo">{NOMI_RUOLI[p.ruolo]}</p>
               <h3>{p.parte}</h3>
-              <p className="sintesi">{p.sintesi}</p>
+              <div className="frase">
+                <p className="sintesi">{p.frase === 'sintesi' ? p.sintesi : `«${p.sintesi}»`}</p>
+                <p className="tipo-frase">{NOMI_FRASI[p.frase]}{p.frase === 'attribuita' && !p.verificaFrase && ', non riscontrata in rete'}{p.verificaFrase && <> · <a href={p.verificaFrase} target="_blank" rel="noreferrer" aria-label={`Riscontro in rete della frase: ${p.parte}`}>riscontro in rete</a></>}</p>
+              </div>
               {p.motivi ? <>
                 <div className="motivo"><h4>Obiettivi</h4><p>{p.motivi.obiettivi}</p></div>
                 <div className="motivo"><h4>Timori</h4><p>{p.motivi.timori}</p></div>

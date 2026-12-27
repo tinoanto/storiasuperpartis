@@ -33,6 +33,7 @@ prospettive:
   - parte: Re dell’Alto Egitto
     ruolo: vincitore
     sintesi: Io unisco le Due Terre.
+    frase: sintesi
     racconto: Narmer, Aha e i successori fecero incidere vittorie, feste e offerte agli dèi. La tradizione posteriore attribuì tutto a un solo fondatore, Menes.
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Popolazioni del Delta e della Nubia
     ruolo: sconfitto
     sintesi: Per loro siamo il caos. Avevamo i nostri villaggi, i nostri morti, i nostri capi.
+    frase: sintesi
     racconto: Nel Delta la cultura materiale del sud si diffonde già prima di Narmer, segno di contatti e non solo di guerra. In Nubia capi ricchi, sepolti a Qustul, commerciavano alla pari. Poco dopo l’unificazione le loro tracce si interrompono.
     voce: altrui
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: Servitori sepolti con i re
     ruolo: vittima
     sintesi: Dovevamo servirlo anche dopo la morte.
+    frase: sintesi
     racconto: Molti erano giovani, alcuni con piccole stele con il proprio nome. C’erano donne, artigiani, nani, cani. Se qualcuno accettò, non possiamo saperlo, e i colpi alla testa parlano di uccisioni.
     voce: altrui
     motivi:

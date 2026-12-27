@@ -36,6 +36,7 @@ prospettive:
   - parte: "Studenti"
     ruolo: sconfitto
     sintesi: "Siamo in ginocchio e non ci rispondete."
+    frase: sintesi
     racconto: "Tre di loro si inginocchiarono sui gradini del parlamento con una petizione. Erano divisi, a volte vanitosi, giovanissimi. Alcuni volevano andarsene prima."
     voce: diretta
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: "Operai e abitanti"
     ruolo: vittima
     sintesi: "Gli studenti sono i nostri figli."
+    frase: sintesi
     racconto: "Portavano acqua, coperte, autobus per le barricate. Tre amici arrivati dallo Hunan imbrattarono di vernice il ritratto di Mao. Uno di loro, il giornalista Yu Dongyue, fu torturato e uscì dopo quasi diciassette anni con la mente distrutta."
     voce: diretta
     motivi:
@@ -55,8 +57,10 @@ prospettive:
     fonti: [operai89]
   - parte: "Madri di Tiananmen"
     ruolo: vittima
-    sintesi: "Mio figlio aveva diciassette anni e una pallottola nella schiena."
-    racconto: "Ding Zilin, professoressa, raccolse oltre duecento nomi, uno per uno. Ogni anno è sorvegliata."
+    sintesi: "Ciò che desidero di più è seppellire mio figlio."
+    frase: citazione
+    verificaFrase: "https://www.rfa.org/english/news/china/tiananmenburial-06112009115522.html"
+    racconto: "Lo disse nel 2009 Ding Zilin, professoressa. Suo figlio aveva diciassette anni e fu colpito alle spalle. Lei raccolse oltre duecento nomi, uno per uno. Ogni anno è sorvegliata."
     voce: diretta
     motivi:
       obiettivi: "Verità, risarcimento, responsabili."
@@ -65,8 +69,10 @@ prospettive:
     fonti: [madritian]
   - parte: "Deng Xiaoping e i dirigenti duri"
     ruolo: responsabile
-    sintesi: "Senza stabilità si perde tutto."
-    racconto: "Deng era stato perseguitato dai giovani di Mao, e un figlio era rimasto paralizzato. Vide in piazza un’altra Rivoluzione culturale."
+    sintesi: "Senza stabilità non possiamo ottenere nulla, e rischiamo di perdere ciò che abbiamo."
+    frase: citazione
+    verificaFrase: "https://www.marxists.org/reference/archive/deng-xiaoping/1989/153.htm"
+    racconto: "Deng lo disse al presidente americano Bush nel febbraio 1989. Era stato perseguitato dai giovani di Mao, e un figlio era rimasto paralizzato. Vide in piazza un’altra Rivoluzione culturale."
     voce: diretta
     motivi:
       obiettivi: "Salvare partito e riforme economiche."
@@ -76,6 +82,8 @@ prospettive:
   - parte: "Zhao Ziyang"
     ruolo: sconfitto
     sintesi: "Siamo arrivati troppo tardi."
+    frase: citazione
+    verificaFrase: "https://chinadigitaltimes.net/2019/05/30-years-ago-zhao-ziyang-we-came-too-late/"
     racconto: "Lo disse agli studenti in piazza, piangendo. Passò quindici anni agli arresti e registrò di nascosto le memorie su cassette di musica."
     voce: diretta
     motivi:
@@ -85,7 +93,8 @@ prospettive:
     fonti: [zhao]
   - parte: "Governi stranieri"
     ruolo: osservatore
-    sintesi: "Il presidente Bush vuole conservare il rapporto."
+    sintesi: "Condanniamo, ma non rompiamo con Pechino."
+    frase: sintesi
     racconto: "Condannarono e applicarono sanzioni. In luglio un inviato americano era già in segreto a Pechino."
     voce: diretta
     interessi: "Mercato e alleanza."

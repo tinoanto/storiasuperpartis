@@ -32,6 +32,7 @@ prospettive:
   - parte: Primi agricoltori
     ruolo: protagonista
     sintesi: Seminiamo per non dipendere solo dal caso.
+    frase: sintesi
     racconto: Il passaggio durò millenni e nessuno poteva prevederne l’esito. A Çatalhöyük, in Anatolia, si viveva addossati, con segni di infezioni, lavoro pesante e qualche violenza. Racconti molto più tardi conservano un’ambivalenza. Nella Genesi coltivare è una fatica e una punizione; nel Popol Vuh gli uomini sono fatti di mais.
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: Cacciatori-raccoglitori
     ruolo: terzo
     sintesi: Perché cambiare, se la terra ci dà già da vivere?
+    frase: sintesi
     racconto: Molti conoscevano la coltivazione e scelsero di non adottarla, o di farlo solo in parte. In Europa il DNA mostra incontri, unioni e in molte zone una sostituzione quasi completa.
     voce: altrui
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Studiosi di oggi
     ruolo: osservatore
     sintesi: Progresso o trappola? Dipende da chi si guarda.
+    frase: sintesi
     racconto: Un tempo si parlava di rivoluzione e di progresso. Altri l’hanno chiamata il peggior errore della storia. Oggi prevale l’idea di un processo lento, con esiti diversi per luogo e per persona.
     voce: diretta
     interessi: "Ogni epoca cerca qui la propria origine: del benessere, della disuguaglianza o della crisi ambientale."

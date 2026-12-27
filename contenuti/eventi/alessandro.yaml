@@ -36,6 +36,7 @@ prospettive:
   - parte: Alessandro e i suoi compagni
     ruolo: vincitore
     sintesi: Oltre c’è ancora terra.
+    frase: sintesi
     racconto: "Dormiva con l’Iliade vicino, secondo Plutarco. Adottò abiti persiani e fece sposare i suoi ufficiali con nobili iraniane. Uccise in un banchetto Clito, che gli aveva salvato la vita e lo criticava."
     voce: diretta
     motivi:
@@ -46,8 +47,10 @@ prospettive:
     fonti: [arriano, plutarco]
   - parte: Persiani
     ruolo: sconfitto
-    sintesi: Alessandro il maledetto uccise i saggi e bruciò i libri.
-    racconto: "Testi zoroastriani scritti molti secoli dopo lo mettono all’inferno. Alcuni nobili persiani lo servirono, altri combatterono fino alla fine. In altri racconti iraniani diventa invece mezzo persiano e re legittimo."
+    sintesi: Il maledetto Alessandro bruciò le scritture e uccise sacerdoti, giudici e sapienti.
+    frase: citazione
+    verificaFrase: "https://livius.org/sources/content/oriental-varia/religious-persecution-under-alexander-the-great"
+    racconto: "Lo racconta l’Arda Wiraz Namag, testo zoroastriano scritto molti secoli dopo. Alcuni nobili persiani lo servirono, altri combatterono fino alla fine. In altri racconti iraniani diventa invece mezzo persiano e re legittimo."
     voce: diretta
     motivi:
       obiettivi: "Salvare la dinastia, le terre, il culto."
@@ -58,6 +61,7 @@ prospettive:
   - parte: Babilonesi ed Egizi
     ruolo: terzo
     sintesi: Un altro re del mondo entra dalla porta.
+    frase: sintesi
     racconto: "Un diario astronomico babilonese annota Gaugamela tra eclissi e prezzi dell’orzo. I sacerdoti trattarono la resa. In Egitto fu accolto come faraone, dopo anni di dominio persiano malvisto."
     voce: diretta
     motivi:
@@ -68,6 +72,7 @@ prospettive:
   - parte: Sogdiani e popoli dell’Indo
     ruolo: vittima
     sintesi: Non eravamo in guerra con te.
+    frase: sintesi
     racconto: "Spitamene guidò una lunga rivolta nell’Asia centrale. Presso i Malli i soldati, credendo morto Alessandro, uccisero anche donne e bambini. Le fonti indiane antiche non lo nominano."
     voce: altrui
     motivi:
@@ -79,6 +84,7 @@ prospettive:
   - parte: Greci delle città
     ruolo: terzo
     sintesi: Liberati da chi ci ha tolto la libertà.
+    frase: sintesi
     racconto: "Tebe fu il monito. Molti mercenari greci combatterono per Dario. Alla notizia della sua morte, Atene si ribellò."
     voce: diretta
     motivi:

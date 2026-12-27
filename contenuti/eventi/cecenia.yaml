@@ -35,7 +35,8 @@ bilancio:
 prospettive:
   - parte: "Civili ceceni"
     ruolo: vittima
-    sintesi: "Il soldato mi chiese scusa e poi mi portò via il fratello."
+    sintesi: "Nei rastrellamenti i soldati portavano via gli uomini, e molti non tornavano."
+    frase: sintesi
     racconto: "Il chirurgo Khassan Baiev operò feriti ceceni e russi, e fu minacciato da entrambi. Molte donne cercarono corpi pagando gli ufficiali."
     voce: diretta
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: "Indipendentisti"
     ruolo: sconfitto
     sintesi: "Una libertà che nessuno riconosce è sempre libertà."
+    frase: sintesi
     racconto: "Il presidente Maschadov, eletto nel 1997 con osservatori internazionali, voleva trattare. Fu ucciso nel 2005."
     voce: diretta
     motivi:
@@ -55,8 +57,10 @@ prospettive:
     fonti: [maschadov, lieven]
   - parte: "Jihadisti e Basaev"
     ruolo: responsabile
-    sintesi: "Chiedetelo ai bambini ceceni morti."
-    racconto: "Basaev aveva perso undici familiari in un bombardamento. Rivendicò Beslan. Combattenti stranieri portarono un islam che molti ceceni non riconoscevano come proprio."
+    sintesi: "Più di quarantamila dei nostri bambini sono stati uccisi. Qualcuno ne parla?"
+    frase: citazione
+    verificaFrase: "https://abcnews.go.com/Nightline/International/story?id=990187"
+    racconto: "Così Basaev in un’intervista del 2005. La cifra è sua e non è verificata. Aveva perso undici familiari in un bombardamento. Rivendicò Beslan. Combattenti stranieri portarono un islam che molti ceceni non riconoscevano come proprio."
     voce: diretta
     motivi:
       obiettivi: "Un emirato, vendetta."
@@ -66,6 +70,8 @@ prospettive:
   - parte: "Governo ed esercito russi"
     ruolo: responsabile
     sintesi: "Li ammazzeremo anche nel cesso."
+    frase: citazione
+    verificaFrase: "https://tass.com/society/1621877"
     racconto: "Lo disse Putin nel settembre 1999. Il ministro Gračëv aveva promesso di prendere Groznyj in due ore con un reggimento."
     voce: diretta
     motivi:
@@ -75,7 +81,8 @@ prospettive:
     fonti: [putin99, lieven]
   - parte: "Soldati di leva e madri russe"
     ruolo: vittima
-    sintesi: "Andai a cercarlo da sola, porta a porta."
+    sintesi: "Molte madri andarono in Cecenia a cercare i figli."
+    frase: sintesi
     racconto: "Il Comitato delle madri dei soldati entrò in Cecenia e trattò direttamente con i ribelli. Arkadij Babčenko raccontò come i soldati venivano picchiati dai propri."
     voce: diretta
     motivi:

@@ -34,7 +34,8 @@ bilancio:
 prospettive:
   - parte: "Abitanti di Hama"
     ruolo: vittima
-    sintesi: "Ci chiesero di uscire uno per famiglia. Uscì mio fratello."
+    sintesi: "Molti uomini furono presi dalle case e non tornarono."
+    frase: sintesi
     racconto: "Superstiti raccontarono solo dopo decenni e spesso da fuori. Molte donne rimasero senza sapere se considerarsi vedove."
     voce: diretta
     motivi:
@@ -45,7 +46,9 @@ prospettive:
   - parte: "Regime"
     ruolo: responsabile
     sintesi: "La morte mille volte ai Fratelli musulmani."
-    racconto: "Lo disse Assad in un discorso di marzo. Gli alawiti ricordavano secoli di umiliazione e molti temevano davvero un massacro."
+    frase: attribuita
+    verificaFrase: "https://libquotes.com/hafez-al-assad"
+    racconto: "La frase è attribuita ad Assad, in un discorso di marzo. Gli alawiti ricordavano secoli di umiliazione e molti temevano davvero un massacro."
     voce: diretta
     motivi:
       obiettivi: "Restare al potere."
@@ -55,6 +58,7 @@ prospettive:
   - parte: "Insorti islamisti"
     ruolo: sconfitto
     sintesi: "Dio ci manderà il paese intero."
+    frase: sintesi
     racconto: "Il gruppo combattente era diviso dai Fratelli musulmani in esilio, che avevano promesso aiuto e non lo diedero. Uccidevano per appartenenza religiosa."
     voce: diretta
     motivi:
@@ -64,8 +68,9 @@ prospettive:
     fonti: [lefevre]
   - parte: "Oppositori laici"
     ruolo: vittima
-    sintesi: "Mi accusarono di essere un Fratello musulmano, e sono cristiano."
-    racconto: "Mustafa Khalifa lo racconta nel romanzo sulla propria prigionia. A Tadmur comunisti e islamisti furono torturati negli stessi cortili."
+    sintesi: "Accusato di essere un Fratello musulmano, ed era cristiano."
+    frase: sintesi
+    racconto: "È la vicenda del protagonista di un romanzo di Mustafa Khalifa, che fu prigioniero. A Tadmur comunisti e islamisti furono torturati negli stessi cortili."
     voce: diretta
     motivi:
       obiettivi: "Vivere, ricordare."
@@ -75,6 +80,8 @@ prospettive:
   - parte: "Altri governi"
     ruolo: osservatore
     sintesi: "Regole di Hama."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/From_Beirut_to_Jerusalem"
     racconto: "Le chiamò così il giornalista americano Thomas Friedman, che visitò le macerie appiattite. I governi seppero in poche settimane e quasi nessuno protestò."
     voce: diretta
     interessi: "Stabilità, accordi con Damasco."

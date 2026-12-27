@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Mao e i suoi alleati"
     ruolo: responsabile
-    sintesi: "Grande disordine sotto il cielo, la situazione è eccellente."
-    racconto: "La frase gli è attribuita. Temeva di finire come Stalin, criticato dopo morto. Credeva anche davvero che il partito diventasse una casta."
+    sintesi: "Dal grande disordine sotto il cielo si arriva al grande ordine."
+    frase: citazione
+    verificaFrase: "https://www.aboluowang.com/2012/0224/237046.html"
+    racconto: "Lo scrisse alla moglie Jiang Qing nel luglio 1966. Temeva di finire come Stalin, criticato dopo morto. Credeva anche davvero che il partito diventasse una casta."
     voce: diretta
     motivi:
       obiettivi: "Potere, rivoluzione continua."
@@ -45,7 +47,8 @@ prospettive:
     fonti: [circolare, macfarquhar]
   - parte: "Guardie rosse"
     ruolo: responsabile
-    sintesi: "Avevamo quattordici anni e la storia ci chiamava per nome."
+    sintesi: "Eravamo ragazzi e ci sentivamo chiamati dalla storia."
+    frase: sintesi
     racconto: "Song Binbin, che aveva messo la fascia al braccio di Mao, chiese scusa nel 2014 per la morte della vicepreside. Il marito di Bian rifiutò le scuse."
     voce: diretta
     motivi:
@@ -55,7 +58,8 @@ prospettive:
     fonti: [scuse, rae]
   - parte: "Perseguitati"
     ruolo: vittima
-    sintesi: "Mi fecero inginocchiare sui vetri. Riconobbi la mia allieva."
+    sintesi: "Professori rinchiusi, umiliati e picchiati dai propri allievi."
+    frase: sintesi
     racconto: "Ji Xianlin, studioso di sanscrito, raccontò la stalla dove l’università rinchiudeva i professori. Lo scrittore Lao She fu trovato morto in un lago."
     voce: diretta
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: "Operai e contadini"
     ruolo: terzo
     sintesi: "Per la prima volta potevamo criticare il direttore."
+    frase: sintesi
     racconto: "Alcuni ottennero voce, medici scalzi e scuole di villaggio. Altri videro solo un’altra campagna, e fazioni che si sparavano in fabbrica."
     voce: altrui
     motivi:
@@ -75,7 +80,8 @@ prospettive:
     fonti: [walder]
   - parte: "Minoranze"
     ruolo: vittima
-    sintesi: "Mi ordinarono di bruciare i libri di mio nonno."
+    sintesi: "Ci imposero di distruggere le cose sacre dei nostri padri."
+    frase: sintesi
     racconto: "In Mongolia Interna decine di migliaia di persone furono uccise in una caccia a un partito inesistente. Attivisti tibetani presero parte alle distruzioni accanto ai cinesi."
     voce: diretta
     motivi:

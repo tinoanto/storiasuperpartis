@@ -36,6 +36,8 @@ prospettive:
   - parte: Palazzi e re
     ruolo: sconfitto
     sintesi: Le navi del nemico sono arrivate, e il mio esercito è lontano.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Ammurapi"
     racconto: Così scrive il re di Ugarit a quello di Cipro. I suoi soldati erano presso gli Ittiti, le navi in Licia. La città fu distrutta e mai ricostruita.
     voce: diretta
     motivi:
@@ -46,6 +48,7 @@ prospettive:
   - parte: Popoli del mare
     ruolo: terzo
     sintesi: Altri ci hanno dato il nome. Noi cercavamo una terra.
+    frase: sintesi
     racconto: Gli egizi elencano Peleset, Sherden, Shekelesh e altri. Alcuni avevano già servito come mercenari in Egitto. Una parte dei Peleset, i filistei, si stabilì sulla costa di Canaan.
     voce: altrui
     motivi:
@@ -56,8 +59,10 @@ prospettive:
     fonti: [medinet, feldman, cline]
   - parte: Egitto di Ramses III
     ruolo: vincitore
-    sintesi: Nessun paese resistette alle loro armi, tranne noi.
-    racconto: Il faraone si mostra gigantesco mentre abbatte i nemici. Dice di averne sistemati molti nelle sue fortezze, vestiti e nutriti dal tesoro.
+    sintesi: Nessun paese poté resistere alle loro armi.
+    frase: citazione
+    verificaFrase: "https://edisciplinas.usp.br/mod/resource/view.php?id=2705407"
+    racconto: Così un’iscrizione del suo tempio di Medinet Habu. Il faraone si mostra gigantesco mentre abbatte i nemici. Dice di averne sistemati molti nelle sue fortezze, vestiti e nutriti dal tesoro.
     voce: diretta
     motivi:
       obiettivi: "Difendere il Delta e la fama di re invincibile."
@@ -68,6 +73,8 @@ prospettive:
   - parte: Contadini, operai e schiavi dei palazzi
     ruolo: vittima
     sintesi: Siamo venuti per fame e per sete.
+    frase: citazione
+    verificaFrase: "https://libcom.org/article/records-strike-egypt-under-ramses-iii-c1157bce"
     racconto: Sono parole degli operai egizi in sciopero. Le tavolette di Pilo elencano gruppi di donne con provenienza straniera, al lavoro per il palazzo. Per alcuni la fine dei palazzi fu una rovina, per altri forse un sollievo.
     voce: diretta
     motivi:

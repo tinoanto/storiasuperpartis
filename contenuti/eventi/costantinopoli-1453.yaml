@@ -33,7 +33,8 @@ prospettive:
   - parte: Mehmed II e gli Ottomani
     ruolo: vincitore
     sintesi: La città promessa, che nessuno prima di noi ha preso.
-    racconto: "Lo storico Tursun Beg descrive la vittoria come un dono di Dio e parla apertamente del bottino. Racconta anche che il sultano, davanti alle rovine del palazzo, recitò versi malinconici sulla caduta dei potenti."
+    frase: sintesi
+    racconto: "Lo storico Tursun Beg descrive la vittoria come un dono di Dio e parla apertamente del bottino. Racconta anche che il sultano, davanti alle rovine, recitò versi malinconici sulla caduta dei potenti."
     voce: diretta
     motivi:
       obiettivi: "Una capitale tra due continenti, il controllo dello stretto, la gloria."
@@ -43,6 +44,7 @@ prospettive:
   - parte: Abitanti e difensori
     ruolo: vittima
     sintesi: Difesi da pochi, traditi da tutti.
+    frase: sintesi
     racconto: "Sfranze fu ridotto in schiavitù e riscattato. I suoi figli finirono nella casa del sultano, dove morirono. Ducas descrive le famiglie legate con corde e i neonati abbandonati."
     voce: diretta
     motivi:
@@ -53,6 +55,7 @@ prospettive:
   - parte: Veneziani e genovesi
     ruolo: terzo
     sintesi: Combattiamo, e intanto pensiamo alle navi e ai conti.
+    frase: sintesi
     racconto: "Il medico di bordo Barbaro elenca i veneziani morti sulle mura e accusa i genovesi. La colonia genovese di Galata si dichiarò neutrale, mentre alcuni suoi uomini combattevano in città. Il giorno dopo consegnò le chiavi."
     voce: diretta
     motivi:
@@ -63,6 +66,7 @@ prospettive:
   - parte: Comunità trasferite
     ruolo: vittima
     sintesi: Vivevamo altrove. Ci ordinarono di riempire una città vuota.
+    frase: sintesi
     racconto: "Greci, armeni, turchi ed ebrei furono spostati da altre città per ordine del sultano. Il rabbino Elia Capsali loda Mehmed. Altri testi ebraici ricordano la deportazione come una sventura."
     voce: altrui
     motivi:

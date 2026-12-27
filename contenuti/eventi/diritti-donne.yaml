@@ -37,7 +37,9 @@ prospettive:
   - parte: "Femministe"
     ruolo: vincitore
     sintesi: "Il personale è politico."
-    racconto: "Si riunivano a parlare di ciò che pareva solo privato, e scoprivano di avere la stessa storia. Discussero duramente di lavoro domestico pagato, separatismo, sessualità."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/The_personal_is_political"
+    racconto: "Lo slogan viene dal titolo di un saggio di Carol Hanisch del 1970. Le femministe si riunivano a parlare di ciò che pareva solo privato, e scoprivano di avere la stessa storia. Discussero duramente di lavoro domestico pagato, separatismo, sessualità."
     voce: diretta
     motivi:
       obiettivi: "Decidere del proprio corpo e tempo."
@@ -47,7 +49,9 @@ prospettive:
   - parte: "Franca Viola e altre che dissero no"
     ruolo: protagonista
     sintesi: "Io non sono proprietà di nessuno."
-    racconto: "Il paese aspettava che cedesse. Il padre, contadino, le disse che le avrebbe dato una mano, lei la sua, e in due ce l’avrebbero fatta. Gli bruciarono la vigna."
+    frase: attribuita
+    verificaFrase: "https://www.greenme.it/lifestyle/costume-e-societa/franca-viola-abolizione-matrimonio-riparatore-italia/"
+    racconto: "La frase è attribuita a Franca Viola. Il paese aspettava che cedesse. Il padre, contadino, le disse «Tu gli metti una mano e io gliene metto altre cento». Gli bruciarono la vigna."
     voce: diretta
     motivi:
       obiettivi: "Una vita normale."
@@ -57,6 +61,8 @@ prospettive:
   - parte: "Donne nere, povere e del Sud del mondo"
     ruolo: terzo
     sintesi: "Non sono forse una donna anch’io?"
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Ain%27t_I_a_Woman%3F"
     racconto: "Bell hooks riprese la domanda attribuita a Sojourner Truth. Nel 1975 la boliviana Domitila Barrios de Chungara chiese alle signore della conferenza dell’ONU che cosa avessero in comune con lei. Negli Stati Uniti donne nere e native erano state sterilizzate con l’inganno."
     voce: diretta
     motivi:
@@ -66,8 +72,10 @@ prospettive:
     fonti: [domitila, hooks, relf]
   - parte: "Oppositori e Chiese"
     ruolo: sconfitto
-    sintesi: "L’amore coniugale resti aperto alla vita."
-    racconto: "Paolo VI lo confermò nel 1968 contro il parere di gran parte della sua commissione. L’americana Phyllis Schlafly fermò l’emendamento sull’uguaglianza sostenendo che avrebbe tolto tutele alle madri."
+    sintesi: "Qualsiasi atto matrimoniale deve rimanere aperto alla trasmissione della vita."
+    frase: citazione
+    verificaFrase: "https://vatican.va/content/paul-vi/it/encyclicals/documents/hf_p-vi_enc_25071968_humanae-vitae.html"
+    racconto: "Lo scrisse Paolo VI nel 1968 contro il parere di gran parte della sua commissione. L’americana Phyllis Schlafly fermò l’emendamento sull’uguaglianza sostenendo che avrebbe tolto tutele alle madri."
     voce: diretta
     motivi:
       obiettivi: "Difendere famiglia e nascituri."
@@ -77,6 +85,7 @@ prospettive:
   - parte: "Governi comunisti e nuovi Stati"
     ruolo: terzo
     sintesi: "Da noi la questione è risolta."
+    frase: sintesi
     racconto: "Nell’Est le donne lavoravano, e poi facevano la fila e la cena. Nasser e Burghiba cambiarono leggi di famiglia. Nawal al-Sa’dawi, medico egiziana, denunciò le mutilazioni genitali e perse il posto."
     voce: diretta
     motivi:
@@ -104,7 +113,7 @@ conseguenze:
     - {testo: "Dal 2022 il diritto federale all’aborto non esiste più negli Stati Uniti. Altri paesi, come l’Argentina, lo hanno introdotto.", fonti: [dobbs]}
 lettura:
   testo:
-    - "Domitila chiese a una senatrice messicana se le loro case si somigliassero. Fu applaudita e un po’ sopportata. Un movimento cresce quando qualcuno gli dice che manca, e molte impararono da lei."
+    - "Domitila chiese a un’altra partecipante se le loro vite si somigliassero davvero. Un movimento cresce quando qualcuno gli dice che manca, e molte impararono da lei."
     - "Chi difendeva la famiglia di prima diceva una cosa vera, che i figli hanno bisogno di cura e di tempo. Le femministe chiedevano perché il tempo dovesse essere sempre quello della stessa persona. A questa domanda molti paesi non hanno ancora risposto."
   fonti: [viola, domitila, hooks, humanae, anderson-b]
 collegati:

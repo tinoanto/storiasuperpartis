@@ -36,7 +36,9 @@ prospettive:
   - parte: "Governo greco"
     ruolo: sconfitto
     sintesi: "La grande Grecia dei due continenti e dei cinque mari."
-    racconto: "Venizelos aveva convinto Lloyd George. Perse le elezioni, e i suoi avversari, che avevano promesso la pace, continuarono la guerra. Sei di loro furono fucilati nel 1922."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Great_Idea"
+    racconto: "Era uno slogan della Grande Idea, il progetto di unire tutti i greci. Venizelos aveva convinto Lloyd George. Perse le elezioni, e i suoi avversari, che avevano promesso la pace, continuarono la guerra. Sei di loro furono fucilati nel 1922."
     voce: diretta
     motivi:
       obiettivi: "Riunire tutti i greci."
@@ -46,7 +48,9 @@ prospettive:
   - parte: "Mustafa Kemal e i nazionalisti turchi"
     ruolo: vincitore
     sintesi: "Non c’è una linea di difesa, c’è una superficie di difesa, ed è tutta la patria."
-    racconto: "Nel discorso del 1927 raccontò la nascita della nazione. Donne come Halide Edib arruolarono e scrissero. Lei ricordò con vergogna anche le violenze dei propri."
+    frase: citazione
+    verificaFrase: "https://www.cnnturk.com/turkiye/sakarya-meydan-muharebesi-100-yasinda-1698815"
+    racconto: "È un ordine di Kemal per la battaglia del Sakarya, nell’estate 1921. Nel discorso del 1927 raccontò la nascita della nazione. Donne come Halide Edib arruolarono e scrissero. Lei ricordò con vergogna anche le violenze dei propri."
     voce: diretta
     motivi:
       obiettivi: "Indipendenza, uno Stato turco."
@@ -55,7 +59,8 @@ prospettive:
     fonti: [nutuk, halide]
   - parte: "Greci e armeni d’Anatolia"
     ruolo: vittima
-    sintesi: "Ci buttavamo in mare, e dalle navi suonavano musica per non sentirci."
+    sintesi: "Il fuoco alle spalle, il mare davanti, e le navi che restavano a guardare."
+    frase: sintesi
     racconto: "Il medico armeno Garabed Hatcherian tenne un diario del molo di Smirne. Le navi alleate avevano ordine di restare neutrali. Il pastore americano Asa Jennings, quasi da solo, organizzò navi che salvarono centinaia di migliaia di persone."
     voce: diretta
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: "Musulmani di Grecia"
     ruolo: vittima
     sintesi: "Eravamo turchi per loro, e greci per i turchi."
+    frase: sintesi
     racconto: "I musulmani di Creta parlavano greco. Arrivati ad Ayvalık e a Mersin trovarono case saccheggiate. Alcuni ortodossi dell’Anatolia, al contrario, parlavano solo turco e pregavano in quella lingua."
     voce: altrui
     motivi:
@@ -75,7 +81,9 @@ prospettive:
     fonti: [clark, convenzione]
   - parte: "Diplomatici"
     ruolo: terzo
-    sintesi: "Una soluzione completamente cattiva e viziosa, per la quale il mondo pagherà."
+    sintesi: "Una soluzione completamente cattiva e viziosa, per la quale il mondo pagherà caro per cento anni."
+    frase: citazione
+    verificaFrase: "https://history.blog.gov.uk/2022/11/25/curzons-comeuppance"
     racconto: "Lo disse Lord Curzon, che la firmò. Nansen, premio Nobel per la pace, la propose come il male minore davanti a profughi già in fuga."
     voce: diretta
     motivi:

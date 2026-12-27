@@ -36,7 +36,9 @@ prospettive:
   - parte: "Yazidi"
     ruolo: vittima
     sintesi: "Voglio essere l’ultima ragazza al mondo con una storia come la mia."
-    racconto: "Nadia Murad perse la madre e sei fratelli. Una famiglia sunnita di Mosul rischiò la vita per farla uscire. Il capo religioso Baba Sheikh ruppe la tradizione e riaccolse le sopravvissute."
+    frase: citazione
+    verificaFrase: "https://nadiasinitiative.org/about/"
+    racconto: "Lo scrive Nadia Murad nel suo libro. Perse la madre e sei fratelli. Una famiglia sunnita di Mosul rischiò la vita per farla uscire. Il capo religioso Baba Sheikh ruppe la tradizione e riaccolse le sopravvissute."
     voce: diretta
     motivi:
       obiettivi: "Tornare, giustizia."
@@ -45,8 +47,9 @@ prospettive:
     fonti: [murad, babasheikh]
   - parte: "Stato islamico"
     ruolo: responsabile
-    sintesi: "La loro stessa esistenza è una domanda a cui dovremo rispondere nel giorno del giudizio."
-    racconto: "Lo scrissero nell’ottobre 2014 su Dabiq per giustificare lo sterminio. Tra loro c’erano migliaia di stranieri, anche europei."
+    sintesi: "Per noi sono pagani, e possiamo farli schiavi."
+    frase: sintesi
+    racconto: "Nell’ottobre 2014 la loro rivista Dabiq giustificò la schiavitù degli yazidi con argomenti religiosi. Tra i combattenti c’erano migliaia di stranieri, anche europei."
     voce: diretta
     motivi:
       obiettivi: "Cancellare la fede yazida, premiare i combattenti."
@@ -56,6 +59,7 @@ prospettive:
   - parte: "Vicini arabi e turcomanni"
     ruolo: terzo
     sintesi: "Alcuni ci indicarono la porta. Altri ci nascosero."
+    frase: sintesi
     racconto: "Molti yazidi riconobbero tra gli assalitori vicini e padrini di famiglia. Alcuni arabi sunniti morirono per averli aiutati. Dopo, bande yazide si vendicarono su villaggi vicini."
     voce: altrui
     motivi:
@@ -66,7 +70,8 @@ prospettive:
   - parte: "Governo curdo iracheno"
     ruolo: terzo
     sintesi: "Ritirata tattica."
-    racconto: "Così alcuni comandanti. Nessuno è stato processato. Il governo pagò poi riscatti e accolse centinaia di migliaia di profughi."
+    frase: sintesi
+    racconto: "Alcuni responsabili curdi parlarono di una scelta tattica. Nessuno è stato processato. Il governo pagò poi riscatti e accolse centinaia di migliaia di profughi."
     voce: diretta
     motivi:
       obiettivi: "Tenere il territorio."
@@ -75,7 +80,8 @@ prospettive:
     fonti: [onuyazidi]
   - parte: "Bambini nati dalla violenza"
     ruolo: vittima
-    sintesi: "Mi chiesero di scegliere tra mio figlio e la mia gente."
+    sintesi: "Ci chiedono di scegliere tra i nostri figli e la nostra gente."
+    frase: sintesi
     racconto: "La comunità non li riconosce, la legge irachena li registra come musulmani. Alcune madri li hanno lasciati, altre sono andate via con loro."
     voce: diretta
     motivi:

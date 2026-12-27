@@ -36,6 +36,8 @@ prospettive:
   - parte: "I dirigenti Meiji"
     ruolo: vincitore
     sintesi: "Il sapere sarà cercato in tutto il mondo."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Charter_Oath"
     racconto: "Lo dice il Giuramento del 1868. Metà del governo partì per diciotto mesi a studiare America ed Europa. Tornò convinta che senza industria si veniva mangiati."
     voce: diretta
     motivi:
@@ -46,6 +48,8 @@ prospettive:
   - parte: "Contadini"
     ruolo: terzo
     sintesi: "Una tassa di sangue."
+    frase: citazione
+    verificaFrase: "https://laits.utexas.edu/~mr56267/HIST_341K/Meiji_pages/Military_Conscription_Ordi.html"
     racconto: "Così il decreto chiamava la leva con un’espressione francese. In alcuni villaggi si credette che volessero davvero il sangue, e scoppiarono rivolte. A Chichibu nel 1884 migliaia chiesero la cancellazione dei debiti."
     voce: diretta
     motivi:
@@ -56,6 +60,8 @@ prospettive:
   - parte: "Ragazze delle filande"
     ruolo: vittima
     sintesi: "Lavorare in fabbrica è lavorare in prigione, mancano solo le catene."
+    frase: citazione
+    verificaFrase: "https://aboutjapan.japansociety.org/content.cfm/factory_work_is_prison_work"
     racconto: "È il verso di una loro canzone. Molte avevano dodici o tredici anni, vendute con un contratto firmato dal padre. La seta pagò le navi da guerra. Tante tornarono a casa con la tubercolosi."
     voce: diretta
     motivi:
@@ -65,8 +71,10 @@ prospettive:
     fonti: [nomugi]
   - parte: "Ainu e Ryukyu"
     ruolo: vittima
-    sintesi: "Un tempo questa terra era la nostra libertà."
-    racconto: "Chiri Yukie, ainu, trascrisse i canti degli dèi prima di morire a diciannove anni. Alle Ryukyu l’ultimo re Shō Tai fu portato a Tokyo. Alcuni funzionari chiesero aiuto alla Cina e uno si uccise."
+    sintesi: "Un tempo la vasta Hokkaido era la terra libera dei nostri antenati."
+    frase: citazione
+    verificaFrase: "https://apjjf.org/2016/15/Chiri"
+    racconto: "Lo scrisse nel 1922 Chiri Yukie, ainu, che trascrisse i canti degli dèi prima di morire a diciannove anni. Alle Ryukyu l’ultimo re Shō Tai fu portato a Tokyo. Alcuni funzionari chiesero aiuto alla Cina e uno si uccise."
     voce: diretta
     motivi:
       obiettivi: "Lingua e terra."
@@ -76,6 +84,8 @@ prospettive:
   - parte: "Fukuzawa e gli intellettuali"
     ruolo: osservatore
     sintesi: "Il cielo non crea un uomo sopra o sotto un altro."
+    frase: citazione
+    verificaFrase: "https://www.keio.ac.jp/en/about/philosophy/fukuzawa-en/"
     racconto: "Fukuzawa Yukichi lo scrisse nel 1872 per lodare l’istruzione. Nel 1885 un testo attribuito a lui invitava a trattare Cina e Corea come fanno gli occidentali."
     voce: diretta
     interessi: "Civiltà e indipendenza, lontano da un’Asia vista come arretrata."

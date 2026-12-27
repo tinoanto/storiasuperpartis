@@ -32,6 +32,7 @@ prospettive:
   - parte: Crociati
     ruolo: vincitore
     sintesi: "Dio ci ha restituito la sua città."
+    frase: sintesi
     racconto: "I cronisti al seguito descrissero la strage con orgoglio e parole della Bibbia. Raimondo di Aguilers scrisse di sangue fino alle ginocchia, un’immagine ripresa dall’Apocalisse. Poi raccontano pianti di gioia al Santo Sepolcro."
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: Musulmani di Gerusalemme e del Levante
     ruolo: sconfitto
     sintesi: "Hanno ucciso nella moschea, e nessuno ci ha soccorso."
+    frase: sintesi
     racconto: "Le prime fonti arabe sono brevi e divise per regione. Pochi anni dopo al-Sulami, a Damasco, rimproverò ai principi la disunione. Solo più tardi, con Ibn al-Athir, la strage divenne il racconto centrale."
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Ebrei di Gerusalemme
     ruolo: vittima
     sintesi: "Vendiamo tutto per riscattare i vivi e i libri."
+    frase: sintesi
     racconto: "Una lettera degli anziani caraiti di Ascalona, scritta l’anno dopo, racconta collette per riscattare prigionieri e rotoli sacri. Conferma uccisioni e saccheggio, e mostra anche che non tutti morirono."
     voce: diretta
     motivi:
@@ -65,6 +68,7 @@ prospettive:
   - parte: Cristiani orientali
     ruolo: terzo
     sintesi: "Liberati, ma non padroni."
+    frase: sintesi
     racconto: "Molti erano stati allontanati dalla città prima dell’assedio. Dopo la conquista il clero latino prese il posto di quello greco al vertice della Chiesa locale."
     voce: altrui
     motivi:

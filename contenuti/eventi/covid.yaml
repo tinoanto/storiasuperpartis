@@ -37,6 +37,8 @@ prospettive:
   - parte: "Medici e infermieri"
     ruolo: protagonista
     sintesi: "Una società sana non dovrebbe avere una sola voce."
+    frase: citazione
+    verificaFrase: "https://www.caixinglobal.com/2020-02-07/whistleblower-doctor-who-died-fighting-coronavirus-only-wanted-people-to-know-the-truth-101512578.html"
     racconto: "Lo disse Li Wenliang prima di morire. A Bergamo medici scrissero di dover scegliere. Sul lavoro morirono da 80.000 a 180.000 sanitari, secondo l’OMS."
     voce: diretta
     motivi:
@@ -46,7 +48,8 @@ prospettive:
     fonti: [liwenliang, bergamo]
   - parte: "Malati e famiglie"
     ruolo: vittima
-    sintesi: "Mi diedero un sacchetto con l’orologio e il telefono acceso."
+    sintesi: "Molti morirono soli, senza un ultimo saluto."
+    frase: sintesi
     racconto: "A Delhi nella primavera 2021 si cercava ossigeno per strada. A Manaus finì del tutto. Milioni di persone soffrono ancora di sintomi lunghi."
     voce: diretta
     motivi:
@@ -56,7 +59,9 @@ prospettive:
     fonti: [famigliecovid]
   - parte: "Governi"
     ruolo: terzo
-    sintesi: "Dovremo abituarci a perdere dei cari."
+    sintesi: "Molte altre famiglie perderanno i loro cari prima del tempo."
+    frase: citazione
+    verificaFrase: "https://www.gov.uk/government/speeches/pm-statement-on-coronavirus-12-march-2020"
     racconto: "Lo disse Johnson nel marzo 2020. Trump confidò a un giornalista di minimizzare. Bolsonaro la chiamò influenzetta. Pechino nascose, poi chiuse tutto per tre anni. La Nuova Zelanda e il Vietnam ebbero all’inizio pochissimi morti."
     voce: diretta
     motivi:
@@ -66,7 +71,8 @@ prospettive:
     fonti: [leaders, panelind]
   - parte: "Lavoratori essenziali e poveri"
     ruolo: vittima
-    sintesi: "Se resto a casa non mangio."
+    sintesi: "Se restiamo a casa non mangiamo."
+    frase: sintesi
     racconto: "In India milioni di operai tornarono a piedi ai villaggi. In molti paesi i nativi e i neri ebbero tassi di morte doppi. Le donne portarono il peso della cura e molte furono picchiate in casa."
     voce: diretta
     motivi:
@@ -76,7 +82,8 @@ prospettive:
     fonti: [famigliecovid, oxfamcovid]
   - parte: "Oppositori delle restrizioni"
     ruolo: terzo
-    sintesi: "Mi avete tolto il lavoro per una cosa che non mi è stata spiegata."
+    sintesi: "Ci avete tolto il lavoro senza spiegarci perché."
+    frase: sintesi
     racconto: "Alcuni diffondevano falsità e guadagnavano. Altri ponevano domande serie su scuole chiuse, bambini, obblighi. Pochi governi distinsero gli uni dagli altri."
     voce: altrui
     motivi:
@@ -87,6 +94,7 @@ prospettive:
   - parte: "Scienziati"
     ruolo: protagonista
     sintesi: "Pensavamo a una cosa sola, che funzionasse."
+    frase: sintesi
     racconto: "L’ungherese Katalin Karikó aveva studiato l’RNA per decenni senza fondi. Il cinese Zhang Yongzhen pubblicò il genoma a gennaio, e il suo laboratorio fu chiuso il giorno dopo."
     voce: diretta
     motivi:

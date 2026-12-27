@@ -29,6 +29,7 @@ prospettive:
   - parte: Popoli nativi delle Americhe
     ruolo: protagonista
     sintesi: Siamo di qui. Le nostre storie lo dicono da prima delle vostre date.
+    frase: sintesi
     racconto: Molte tradizioni parlano di origini nel territorio, dalla terra, dall’acqua o da un mondo precedente. Altre parlano di viaggi. Lo studioso lakota Vine Deloria accusò gli archeologi di trattare quei racconti come favole e i resti degli antenati come oggetti.
     voce: diretta
     motivi:
@@ -40,6 +41,7 @@ prospettive:
   - parte: Archeologi favorevoli alle date antiche
     ruolo: osservatore
     sintesi: Le impronte ci sono, e più laboratori danno la stessa età.
+    frase: sintesi
     racconto: Le prime datazioni di White Sands, fatte su semi acquatici, furono criticate. Seguirono prove su pollini, quarzo e fanghi, con risultati simili.
     voce: diretta
     interessi: "Una scoperta che cambia i manuali porta fama e fondi. Chi la difende lo fa anche sul proprio lavoro."
@@ -47,6 +49,7 @@ prospettive:
   - parte: Archeologi prudenti
     ruolo: osservatore
     sintesi: Una tesi eccezionale richiede prove senza falle.
+    frase: sintesi
     racconto: Per loro mancano utensili sicuri accanto alle tracce più antiche, e i siti più citati hanno problemi di datazione. Propongono un arrivo più recente.
     voce: diretta
     interessi: "Per decenni la tesi «prima Clovis» fu dominante, e chi trovava date più antiche era screditato. Oggi il rischio di partito preso vale per tutti."

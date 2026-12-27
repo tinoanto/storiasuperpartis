@@ -36,7 +36,9 @@ prospettive:
   - parte: "Governo degli Stati Uniti"
     ruolo: responsabile
     sintesi: "Non c’era altro da fare che prenderle tutte ed educarle."
-    racconto: "McKinley raccontò di averlo capito pregando di notte. Il senatore Beveridge parlò di mercati cinesi e di una razza padrona. Il governatore Taft diceva i nostri piccoli fratelli bruni."
+    frase: attribuita
+    verificaFrase: "https://historymatters.gmu.edu/d/5575"
+    racconto: "Così avrebbe detto McKinley, e di averlo capito pregando di notte. Lo riferì un visitatore nel 1903, e gli storici dubitano delle parole esatte. Il senatore Beveridge parlò di mercati cinesi e degli americani come popolo scelto da Dio. Il governatore Taft diceva i nostri piccoli fratelli bruni."
     voce: diretta
     motivi:
       obiettivi: "Commercio con l’Asia, prestigio."
@@ -45,7 +47,9 @@ prospettive:
     fonti: [mckinley]
   - parte: "Filippini"
     ruolo: vittima
-    sintesi: "La mia nazione non può restare indifferente a chi usurpa il nome di campione delle nazioni oppresse."
+    sintesi: "Il mio governo non può restare indifferente davanti alla presa violenta di una parte del suo territorio."
+    frase: citazione
+    verificaFrase: "https://www.scribd.com/document/200900122/Filipino-American-Hostilities"
     racconto: "Aguinaldo lo scrisse nel gennaio 1899. Apolinario Mabini, paralizzato, fu esiliato a Guam perché non giurava. Molti villaggi pagavano entrambe le parti."
     voce: diretta
     motivi:
@@ -56,6 +60,7 @@ prospettive:
   - parte: "Moro"
     ruolo: vittima
     sintesi: "Non fummo mai spagnoli, come possono averci venduti?"
+    frase: sintesi
     racconto: "Il sultano di Sulu aveva firmato un trattato con gli americani nel 1899. In inglese diceva sovranità, in tausug protezione. Fu annullato nel 1904."
     voce: altrui
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: "Antimperialisti e soldati"
     ruolo: osservatore
     sintesi: "Siamo diventati quelli contro cui avevamo combattuto."
+    frase: sintesi
     racconto: "Mark Twain propose una bandiera con teschio e ossa. Lettere di soldati descrissero incendi e uccisioni di prigionieri. David Fagen, soldato nero, passò con i filippini. Alcuni contrari lo erano per razzismo, perché non volevano nuovi cittadini."
     voce: diretta
     interessi: "Restare fedeli alla Dichiarazione del 1776."

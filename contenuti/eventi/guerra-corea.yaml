@@ -36,7 +36,8 @@ bilancio:
 prospettive:
   - parte: "Corea del Nord"
     ruolo: responsabile
-    sintesi: "Li libereremo in tre settimane."
+    sintesi: "Il Sud insorgerà e la guerra sarà breve."
+    frase: sintesi
     racconto: "Kim Il-sung, ex partigiano, assicurò a Stalin che il Sud sarebbe insorto. Non accadde. Dopo la guerra eliminò i rivali e raccontò di essere stato attaccato."
     voce: diretta
     motivi:
@@ -47,6 +48,7 @@ prospettive:
   - parte: "Corea del Sud"
     ruolo: terzo
     sintesi: "Volevamo l’unità anche noi, ma arrivarono prima loro."
+    frase: sintesi
     racconto: "Syngman Rhee chiedeva armi per marciare a nord. Fece saltare il ponte sul fiume Han con i profughi sopra."
     voce: diretta
     motivi:
@@ -57,7 +59,9 @@ prospettive:
   - parte: "Stati Uniti e ONU"
     ruolo: terzo
     sintesi: "Bruciammo ogni città della Corea del Nord."
-    racconto: "Lo disse il generale LeMay. Truman pensava a Monaco 1938. MacArthur voleva usare l’atomica contro la Cina e fu destituito. Migliaia di soldati di sedici paesi morirono per una terra che non conoscevano."
+    frase: citazione
+    verificaFrase: "https://time.com/4947990/trump-threatens-north-korea-totally-destroy/"
+    racconto: "Lo disse il generale LeMay anni dopo, agli storici dell’aviazione. Truman pensava a Monaco 1938. MacArthur voleva usare l’atomica contro la Cina e fu destituito. Migliaia di soldati di sedici paesi morirono per una terra che non conoscevano."
     voce: diretta
     motivi:
       obiettivi: "Fermare l’espansione comunista."
@@ -67,7 +71,9 @@ prospettive:
   - parte: "Cina"
     ruolo: terzo
     sintesi: "Se le labbra spariscono, i denti hanno freddo."
-    racconto: "Pechino temeva un esercito americano al confine. Persero la vita almeno 180.000 volontari, tra cui il figlio di Mao."
+    frase: attribuita
+    verificaFrase: "https://www.thenationalnews.com/world/asia/north-korea-s-kim-starts-to-rattle-china-s-teeth-1.296330"
+    racconto: "È un antico detto. Mao lo usò per spiegare l’intervento. Pechino temeva un esercito americano al confine. Persero la vita almeno 180.000 volontari, tra cui il figlio di Mao."
     voce: diretta
     motivi:
       obiettivi: "Un vicino amico."
@@ -76,7 +82,8 @@ prospettive:
     fonti: [peng2]
   - parte: "Famiglie coreane"
     ruolo: vittima
-    sintesi: "Dissi a mia madre che tornavo in tre giorni."
+    sintesi: "Molti partirono convinti di tornare in pochi giorni."
+    frase: sintesi
     racconto: "Milioni di famiglie furono divise. Chung Eun-yong perse due figli a No Gun Ri e per quarant’anni scrisse lettere senza risposta."
     voce: diretta
     motivi:

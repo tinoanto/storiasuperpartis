@@ -31,6 +31,7 @@ prospettive:
   - parte: Comunità di lingua bantu
     ruolo: protagonista
     sintesi: Ci spostiamo un villaggio alla volta, dove la terra lo permette.
+    frase: sintesi
     racconto: Non erano un popolo unico, ma molte comunità con lingue imparentate. Coltivavano igname e palma da olio, poi cereali; lavorarono il ferro in fasi successive. Le tradizioni di origine parlano spesso di antenati che attraversano un fiume.
     voce: altrui
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Popoli della foresta e della savana (batwa, san e altri)
     ruolo: vittima
     sintesi: Eravamo qui prima, e ci chiedono ancora di provarlo.
+    frase: sintesi
     racconto: Scambiarono carne e miele con cibo coltivato e oggetti di ferro, e insegnarono ai nuovi arrivati a vivere nella foresta. Molti ne adottarono la lingua. In epoche recenti diversi gruppi vivono in rapporti di servitù con i vicini agricoltori.
     voce: diretta
     motivi:
@@ -53,6 +55,7 @@ prospettive:
   - parte: Studiosi e Stati coloniali
     ruolo: osservatore
     sintesi: Un nome per una famiglia di lingue, trasformato in razza.
+    frase: sintesi
     racconto: Il termine «bantu» fu scelto dal linguista tedesco Wilhelm Bleek nell’Ottocento. In Sudafrica l’apartheid lo usò per classificare le persone, e sostenne che bianchi e bantu fossero arrivati insieme in una terra vuota.
     voce: diretta
     interessi: "Ai governi coloniali serviva un’Africa di invasori recenti, per presentarsi come invasori tra gli altri."

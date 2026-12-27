@@ -35,6 +35,7 @@ prospettive:
   - parte: Dario e Serse
     ruolo: sconfitto
     sintesi: Atene ha offerto terra e acqua, poi ha bruciato la nostra città.
+    frase: sintesi
     racconto: "Le iscrizioni reali elencano gli Ioni tra i popoli tributari e non parlano di sconfitte. Un autore greco riferisce la versione udita da un Persiano: Serse vinse gli Spartani, uccise il loro re, prese Atene e tornò a casa dopo aver imposto tributi."
     voce: diretta
     motivi:
@@ -46,7 +47,9 @@ prospettive:
   - parte: Atene, Sparta e alleati
     ruolo: vincitore
     sintesi: Figli dei Greci, liberate la patria.
-    racconto: "È il grido dei Persiani di Eschilo, che aveva combattuto. La tragedia mette però in scena il dolore delle madri persiane, davanti a un pubblico ateniese."
+    frase: attribuita
+    verificaFrase: "https://cts.perseids.org/read/greekLit/tlg0085/tlg002/perseus-eng2/390-470"
+    racconto: "È il grido dei Greci a Salamina nei Persiani, la tragedia di Eschilo, che aveva combattuto. L’opera mette però in scena il dolore delle madri persiane, davanti a un pubblico ateniese."
     voce: diretta
     motivi:
       obiettivi: "Non pagare tributo, difendere case e templi."
@@ -56,6 +59,7 @@ prospettive:
   - parte: Greci d’Asia e Greci passati ai Persiani
     ruolo: terzo
     sintesi: Tra due padroni, scegliamo quello vicino.
+    frase: sintesi
     racconto: "Gli Ioni remarono a Salamina per Serse. Artemisia di Alicarnasso comandò navi e gli diede consigli. I Tebani dissero poi che a decidere era stata una cerchia ristretta."
     voce: altrui
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: Popoli arruolati dall’impero
     ruolo: vittima
     sintesi: Combattemmo sul mare di altri, per il re di altri.
+    frase: sintesi
     racconto: "Fenici, Egizi, Cari, Sciti e molti altri. Erodoto elenca con cura i loro abiti e le loro armi. Dice poco di che cosa pensassero."
     voce: altrui
     motivi:

@@ -36,7 +36,9 @@ prospettive:
   - parte: "Ribelli contadini"
     ruolo: terzo
     sintesi: "Apriamo le porte a Li, e non pagheremo più grano."
-    racconto: "Era una canzone. Li Zicheng aveva perso il posto alle poste e poi tutto. A Pechino i suoi torturarono i funzionari per farsi dare l’argento e persero in un mese il favore del popolo."
+    frase: attribuita
+    verificaFrase: "https://m.thepaper.cn/newsDetail_forward_31279589"
+    racconto: "Era una canzone che girava tra la gente, forse diffusa dai ribelli stessi. Li Zicheng aveva perso il posto alle poste e poi tutto. A Pechino i suoi torturarono i funzionari per farsi dare l’argento e persero in un mese il favore del popolo."
     voce: altrui
     motivi:
       obiettivi: "Cibo, fine delle tasse, un nuovo imperatore."
@@ -46,7 +48,9 @@ prospettive:
   - parte: "Corte e letterati Ming"
     ruolo: sconfitto
     sintesi: "I ministri mi hanno ingannato. Fate a pezzi me, non il mio popolo."
-    racconto: "Lo avrebbe scritto l’imperatore prima di morire. Molti letterati si uccisero, altri si fecero monaci. Alcuni servirono i nuovi padroni con vergogna."
+    frase: attribuita
+    verificaFrase: "https://thechinaproject.com/2022/04/20/a-death-on-coal-hill/"
+    racconto: "Lo avrebbe scritto l’imperatore Chongzhen prima di uccidersi, ma le versioni del biglietto sono diverse. Molti letterati si uccisero, altri si fecero monaci. Alcuni servirono i nuovi padroni con vergogna."
     voce: diretta
     motivi:
       obiettivi: "Salvare la dinastia."
@@ -56,7 +60,9 @@ prospettive:
   - parte: "Manciù"
     ruolo: vincitore
     sintesi: "Non abbiamo preso l’impero ai Ming, ma ai banditi."
-    racconto: "Così il reggente Dorgon. Mantennero esami e funzionari cinesi. Assegnarono ai propri soldati le case e i campi di molti abitanti del nord."
+    frase: citazione
+    verificaFrase: "https://zh.wikisource.org/wiki/%E8%87%B4%E5%8F%B2%E5%8F%AF%E6%B3%95%E6%9B%B8"
+    racconto: "Così il reggente Dorgon in una lettera del 1644 al generale Ming Shi Kefa. Mantennero esami e funzionari cinesi. Assegnarono ai propri soldati le case e i campi di molti abitanti del nord."
     voce: diretta
     motivi:
       obiettivi: "Un impero, terre per il proprio popolo."
@@ -66,7 +72,9 @@ prospettive:
   - parte: "Abitanti di Yangzhou"
     ruolo: vittima
     sintesi: "Le donne erano legate con una corda come perle."
-    racconto: "Wang Xiuchu si nascose con la moglie incinta e il figlio. Vide morire i fratelli. Racconta anche i soldati cinesi al servizio dei Qing e i vicini che derubavano."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Yangzhou_Massacre"
+    racconto: "Lo scrisse nel suo diario Wang Xiuchu, che si nascose con la moglie incinta e il figlio. Vide morire i fratelli. Racconta anche i soldati cinesi al servizio dei Qing e i vicini che derubavano."
     voce: diretta
     motivi:
       obiettivi: "Che la famiglia arrivasse a sera."

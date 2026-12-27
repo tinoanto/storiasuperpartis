@@ -38,7 +38,9 @@ prospettive:
   - parte: "Bolscevichi"
     ruolo: vincitore
     sintesi: "Pace, terra, pane."
-    racconto: "Lenin era convinto che una rivoluzione in Germania li avrebbe salvati. Approvarono divorzio, parità legale delle donne, istruzione. Nell’agosto 1918 Lenin ordinò di impiccare almeno cento contadini ricchi, in modo che la gente vedesse."
+    frase: citazione
+    verificaFrase: "https://dhr.history.vt.edu/modules/eu/mod03_1917/evidence_detail_39.html"
+    racconto: "Era il motto dei bolscevichi nel 1917. Lenin era convinto che una rivoluzione in Germania li avrebbe salvati. Approvarono divorzio, parità legale delle donne, istruzione. Nell’agosto 1918 Lenin ordinò di impiccare almeno cento contadini ricchi, in modo che la gente vedesse."
     voce: diretta
     motivi:
       obiettivi: "Una società senza classi, in tutto il mondo."
@@ -47,8 +49,10 @@ prospettive:
     fonti: [decreti, terrore]
   - parte: "Bianchi"
     ruolo: sconfitto
-    sintesi: "Una Russia unita e indivisibile."
-    racconto: "Ufficiali, liberali, cosacchi, monarchici, uniti solo dal nemico. Il generale Denikin ammise che le sue truppe si erano macchiate di saccheggi e pogrom."
+    sintesi: "Una Russia grande, unita e indivisibile."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Political_positions_of_Anton_Denikin"
+    racconto: "Era il motto del generale Denikin. Ufficiali, liberali, cosacchi, monarchici, uniti solo dal nemico. Le truppe di Denikin si macchiarono di saccheggi e pogrom."
     voce: diretta
     motivi:
       obiettivi: "Ordine, esercito, proprietà."
@@ -57,8 +61,9 @@ prospettive:
     fonti: [denikin]
   - parte: "Contadini"
     ruolo: vittima
-    sintesi: "Abbasso i comunisti, viva i bolscevichi."
-    racconto: "Lo gridavano davvero: i bolscevichi avevano dato la terra, i comunisti portavano via il grano. A Tambov insorsero in decine di migliaia. L’esercito usò ostaggi e gas."
+    sintesi: "La terra ce l’avete data, il grano ce lo portate via."
+    frase: sintesi
+    racconto: "I bolscevichi avevano lasciato ai contadini la terra, poi mandarono squadre armate a requisire il grano. A Tambov insorsero in decine di migliaia. L’esercito usò ostaggi e gas."
     voce: diretta
     motivi:
       obiettivi: "Terra e essere lasciati in pace."
@@ -68,7 +73,9 @@ prospettive:
   - parte: "Marinai di Kronštadt e altri socialisti"
     ruolo: sconfitto
     sintesi: "Tutto il potere ai soviet, e non ai partiti."
-    racconto: "Nel marzo 1921 chiesero elezioni libere, parola e stampa per operai e contadini. Trockij li fece reprimere. Rosa Luxemburg dal carcere aveva scritto che la libertà è sempre libertà di chi la pensa diversamente."
+    frase: citazione
+    verificaFrase: "https://soviethistory.msu.edu/1921/kronstadt-uprising/"
+    racconto: "Era il motto dei marinai insorti nel marzo 1921. Chiesero elezioni libere, parola e stampa per operai e contadini. Trockij li fece reprimere. Rosa Luxemburg dal carcere aveva scritto che la libertà è sempre libertà di chi la pensa diversamente."
     voce: diretta
     motivi:
       obiettivi: "Una rivoluzione con libertà."
@@ -77,8 +84,9 @@ prospettive:
     fonti: [kronstadt, luxemburg]
   - parte: "Ebrei e altre minoranze"
     ruolo: vittima
-    sintesi: "A Proskuriv in tre ore uccisero millecinquecento persone."
-    racconto: "Lo raccolsero comitati ebraici sul posto. Gli aggressori accusavano gli ebrei di essere tutti bolscevichi. Molti si unirono ai rossi per avere protezione. In Asia centrale la rivolta dei basmachi continuò per anni."
+    sintesi: "A Proskuriv, in un giorno di febbraio, uccisero più di mille ebrei."
+    frase: sintesi
+    racconto: "Era il 1919. Comitati di soccorso raccolsero le testimonianze. Gli aggressori accusavano gli ebrei di essere tutti bolscevichi. Molti si unirono ai rossi per avere protezione. In Asia centrale la rivolta dei basmachi continuò per anni."
     voce: diretta
     motivi:
       obiettivi: "Vita e uguaglianza."

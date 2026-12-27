@@ -35,6 +35,8 @@ prospettive:
   - parte: "La Compagnia e Clive"
     ruolo: responsabile
     sintesi: "Resto stupito della mia moderazione."
+    frase: citazione
+    verificaFrase: "https://tribune.com.pk/story/2598867/the-astonishing-moderation"
     racconto: "Lo disse in parlamento, ricordando i tesori di Murshidabad aperti davanti a lui. Alcuni funzionari speculavano sul riso."
     voce: diretta
     motivi:
@@ -45,6 +47,7 @@ prospettive:
   - parte: "Nababbi e corte del Bengala"
     ruolo: sconfitto
     sintesi: "Questi mercanti si credono sovrani."
+    frase: sintesi
     racconto: "Lo storico Ghulam Husain Tabatabai, nobile bengalese, descrive governanti incapaci e inglesi che comandano senza ascoltare nessuno né restare abbastanza da conoscere il paese."
     voce: diretta
     motivi:
@@ -55,7 +58,8 @@ prospettive:
   - parte: "Contadini e tessitori"
     ruolo: vittima
     sintesi: "Prima il riso, poi i semi, poi i figli."
-    racconto: "Lo raccontano i funzionari: vendettero attrezzi, bambini, mangiarono foglie. I tessitori erano obbligati a vendere alla Compagnia a prezzi fissati da lei. Bande di asceti e contadini affamati assalirono i magazzini."
+    frase: sintesi
+    racconto: "Secondo i rapporti del tempo vendettero attrezzi e figli, e mangiarono foglie. I tessitori erano obbligati a vendere alla Compagnia a prezzi fissati da lei. Bande di asceti e contadini affamati assalirono i magazzini."
     voce: altrui
     motivi:
       obiettivi: "Mangiare, tenere il campo."
@@ -65,6 +69,8 @@ prospettive:
   - parte: "Critici britannici"
     ruolo: osservatore
     sintesi: "Uccelli da preda e di passaggio."
+    frase: citazione
+    verificaFrase: "https://fordham.edu/Halsall/mod/1783Burke-india.asp"
     racconto: "Edmund Burke chiamò così i giovani funzionari. Horace Walpole paragonò la Compagnia agli spagnoli in Perù. Altri difesero l’impero chiedendo solo regole."
     voce: diretta
     interessi: "Giustizia, o paura che quel denaro corrompesse il parlamento."

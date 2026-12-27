@@ -34,6 +34,7 @@ prospettive:
   - parte: Africani deportati
     ruolo: vittima
     sintesi: "Rapiti, venduti, contati come merce."
+    frase: sintesi
     racconto: "Le autobiografie, come quella attribuita a Equiano, raccontano la cattura, la stiva, la separazione dalle famiglie. Le rivolte a bordo furono centinaia, e nelle Americhe nacquero comunità di fuggiaschi."
     voce: diretta
     motivi:
@@ -45,6 +46,7 @@ prospettive:
   - parte: Mercanti e Stati europei
     ruolo: responsabile
     sintesi: "Un commercio come gli altri, necessario alla nazione."
+    frase: sintesi
     racconto: "Registri e memorie di capitani annotano persone, perdite e guadagni con lo stesso tono di ogni altro carico. I difensori sostenevano che la schiavitù africana fosse peggiore."
     voce: diretta
     motivi:
@@ -56,6 +58,7 @@ prospettive:
   - parte: Regni e mercanti africani
     ruolo: responsabile
     sintesi: "Vendevamo prigionieri di altri popoli, non «fratelli»."
+    frase: sintesi
     racconto: "Alcuni regni si arricchirono con la tratta, altri cercarono di limitarla. Nel 1526 re Afonso del Congo scrisse al re del Portogallo che i mercanti rapivano perfino i nobili e spopolavano il Paese."
     voce: diretta
     motivi:
@@ -67,6 +70,7 @@ prospettive:
   - parte: Abolizionisti
     ruolo: terzo
     sintesi: "Un crimine che la legge chiama commercio."
+    frase: sintesi
     racconto: "Ex schiavi, quaccheri, donne che boicottavano lo zucchero e parlamentari fecero campagne per decenni. Le rivolte degli schiavi, soprattutto a Haiti, pesarono quanto i discorsi."
     voce: diretta
     motivi:

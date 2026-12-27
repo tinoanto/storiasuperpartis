@@ -36,6 +36,7 @@ prospettive:
   - parte: Corte Tang
     ruolo: vincitore
     sintesi: Abbiamo allevato una tigre.
+    frase: sintesi
     racconto: "Xuanzong aveva colmato An Lushan di onori e gli affidò tre comandi. Le storie ufficiali danno la colpa a una donna e a un ministro. Così risparmiano l’imperatore."
     voce: diretta
     motivi:
@@ -47,6 +48,7 @@ prospettive:
   - parte: An Lushan e i soldati del nord-est
     ruolo: sconfitto
     sintesi: Noi combattiamo, loro banchettano.
+    frase: sintesi
     racconto: "Guidava truppe miste, cinesi, khitan, turche. Rischiava di essere eliminato dal ministro rivale. Fu ucciso dal proprio figlio nel 757."
     voce: altrui
     motivi:
@@ -58,6 +60,8 @@ prospettive:
   - parte: Contadini e profughi
     ruolo: vittima
     sintesi: Lo Stato è a pezzi, restano monti e fiumi.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Chunwang_(poem)"
     racconto: "È Du Fu, poeta e profugo. Racconta di una vecchia che di notte si offre ai reclutatori al posto del marito, dopo aver perso due figli. A Suiyang i difensori assediati, dicono le storie, mangiarono i civili."
     voce: diretta
     motivi:
@@ -69,6 +73,7 @@ prospettive:
   - parte: Uiguri, Tibetani e popoli di confine
     ruolo: terzo
     sintesi: Ci avete conquistati, ora ci chiamate in aiuto.
+    frase: sintesi
     racconto: "Gli Uiguri combatterono per i Tang in cambio di bottino e seta. I Tibetani, privati prima di territori, occuparono Chang’an per due settimane nel 763. Il loro re ricordò l’impresa su un pilastro a Lhasa."
     voce: diretta
     motivi:
@@ -79,6 +84,7 @@ prospettive:
   - parte: Mercanti stranieri
     ruolo: vittima
     sintesi: Fino a ieri ci compravano la seta e ballavano le nostre musiche.
+    frase: sintesi
     racconto: "Dopo la rivolta crebbe l’ostilità verso chi aveva tratti sogdiani. Molti cambiarono cognome. Un secolo dopo, nell’845, furono colpiti monasteri buddhisti, manichei e cristiani."
     voce: altrui
     motivi:

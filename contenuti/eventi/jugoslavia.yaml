@@ -38,7 +38,8 @@ bilancio:
 prospettive:
   - parte: "Bosniaci musulmani"
     ruolo: vittima
-    sintesi: "Attraversavo il ponte con le taniche e contavo fino a tre."
+    sintesi: "A Sarajevo si andava a prendere l’acqua sotto il tiro dei cecchini."
+    frase: sintesi
     racconto: "Zlata Filipović, undici anni, tenne un diario sotto le bombe. Nusreta Sivac, giudice, fu prigioniera a Omarska insieme ai suoi torturatori di quartiere."
     voce: diretta
     motivi:
@@ -48,7 +49,9 @@ prospettive:
     fonti: [filipovic, omarska]
   - parte: "Dirigenti e forze serbe"
     ruolo: responsabile
-    sintesi: "Portate la Bosnia all’inferno, e il popolo musulmano forse alla scomparsa."
+    sintesi: "Non crediate di non portare la Bosnia all’inferno, e il popolo musulmano forse alla scomparsa."
+    frase: citazione
+    verificaFrase: "https://en.wikiquote.org/wiki/Radovan_Karad%C5%BEi%C4%87"
     racconto: "Karadžić lo disse in parlamento nell’ottobre 1991. Molti serbi ricordavano i nonni uccisi a Jasenovac. A Belgrado, per anni, altri serbi manifestarono contro la guerra."
     voce: diretta
     motivi:
@@ -59,6 +62,7 @@ prospettive:
   - parte: "Croati"
     ruolo: terzo
     sintesi: "Vukovar non sarà dimenticata."
+    frase: sintesi
     racconto: "Aggrediti nel 1991, poi alleati a turno dei bosniaci e loro nemici. A Mostar abbatterono un ponte di quattro secoli."
     voce: diretta
     motivi:
@@ -68,7 +72,8 @@ prospettive:
     fonti: [tpiy, tempesta]
   - parte: "Serbi cacciati e civili di Serbia"
     ruolo: vittima
-    sintesi: "Partimmo sul trattore. Mia madre non volle salire."
+    sintesi: "Partimmo in colonna, sui trattori, lasciando le case."
+    frase: sintesi
     racconto: "I profughi della Krajina non trovarono grande accoglienza in Serbia. A Varvarin la NATO colpì un ponte il giorno di mercato."
     voce: diretta
     motivi:
@@ -79,6 +84,7 @@ prospettive:
   - parte: "Albanesi del Kosovo"
     ruolo: vittima
     sintesi: "Per dieci anni avemmo scuole nelle cantine."
+    frase: sintesi
     racconto: "Ibrahim Rugova predicò la nonviolenza. Il mondo ascoltò dopo che l’UÇK prese le armi. Dopo la guerra gruppi albanesi uccisero e cacciarono serbi e rom."
     voce: diretta
     motivi:
@@ -89,6 +95,8 @@ prospettive:
   - parte: "ONU, Europa, Stati Uniti"
     ruolo: terzo
     sintesi: "È l’ora dell’Europa."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Jacques_Poos"
     racconto: "Lo disse il ministro lussemburghese Poos nel 1991. I caschi blu contavano le granate. La NATO agì tardi in Bosnia, e in Kosovo senza il Consiglio di sicurezza."
     voce: diretta
     motivi:

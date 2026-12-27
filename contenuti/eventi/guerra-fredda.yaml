@@ -37,7 +37,9 @@ prospettive:
   - parte: "Stati Uniti e alleati"
     ruolo: vincitore
     sintesi: "Una cortina di ferro è scesa sul continente."
-    racconto: "Il diplomatico Kennan consigliò di contenere Mosca con pazienza. Il governo scelse soprattutto le armi. Per polacchi e ungheresi l’Occidente era davvero una speranza. In patria si perseguitarono i sospetti comunisti."
+    frase: citazione
+    verificaFrase: "https://www.nationalarchives.gov.uk/education/resources/cold-war-on-file/iron-curtain-speech/"
+    racconto: "Lo disse Churchill a Fulton, in America, nel marzo 1946. Il diplomatico Kennan consigliò di contenere Mosca con pazienza. Il governo scelse soprattutto le armi. Per polacchi e ungheresi l’Occidente era davvero una speranza. In patria si perseguitarono i sospetti comunisti."
     voce: diretta
     motivi:
       obiettivi: "Mercati aperti, contenere l’Unione Sovietica."
@@ -47,6 +49,7 @@ prospettive:
   - parte: "Unione Sovietica e alleati"
     ruolo: sconfitto
     sintesi: "Ci hanno invasi tre volte. Vogliamo vicini amici."
+    frase: sintesi
     racconto: "L’ambasciatore Novikov descrisse un’America in cerca di dominio. La memoria di milioni di morti era sincera. Serviva anche a tenere sottomessi i vicini."
     voce: diretta
     motivi:
@@ -57,6 +60,8 @@ prospettive:
   - parte: "Paesi non allineati"
     ruolo: terzo
     sintesi: "Quando gli elefanti lottano, è l’erba che soffre."
+    frase: attribuita
+    verificaFrase: "https://barrypopik.com/blog/when_elephants_fight_it_is_the_grass_that_suffers"
     racconto: "Il proverbio dell’Africa orientale fu ripetuto da molti capi. A Bandung nel 1955 Sukarno, Nehru e Nasser cercarono una terza via. Alcuni di loro reprimevano gli oppositori in casa."
     voce: diretta
     motivi:
@@ -66,8 +71,10 @@ prospettive:
     fonti: [bandung]
   - parte: "Popolazioni usate per i test"
     ruolo: vittima
-    sintesi: "I bambini giocavano con la polvere bianca, credevano fosse neve."
-    racconto: "Accadde a Rongelap nel 1954. In Kazakistan contadini furono osservati invece che evacuati."
+    sintesi: "I bambini giocavano nella neve. La mangiavano."
+    frase: citazione
+    verificaFrase: "https://ahf.nuclearmuseum.org/ahf/history/castle-bravo/"
+    racconto: "Così il senatore Jeton Anjain ricordò la polvere radioattiva caduta su Rongelap nel 1954. In Kazakistan contadini furono osservati invece che evacuati."
     voce: diretta
     motivi:
       obiettivi: "Tornare a isole pulite, essere curati."
@@ -77,7 +84,9 @@ prospettive:
   - parte: "Pacifisti e dissidenti"
     ruolo: osservatore
     sintesi: "Ricordate la vostra umanità, e dimenticate il resto."
-    racconto: "Lo scrissero Einstein e Russell. Il fisico Sacharov, padre della bomba sovietica, fu mandato al confino. Milioni di europei protestarono contro i missili negli anni 1980."
+    frase: citazione
+    verificaFrase: "https://pugwash.org/1955/07/09/statement-manifesto/"
+    racconto: "Lo scrissero Einstein e Russell nel 1955. Il fisico Sacharov, padre della bomba sovietica, fu mandato al confino. Milioni di europei protestarono contro i missili negli anni 1980."
     voce: diretta
     interessi: "Disarmo a est e a ovest."
     fonti: [russell]

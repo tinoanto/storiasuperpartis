@@ -36,7 +36,9 @@ prospettive:
   - parte: "Napoleone"
     ruolo: responsabile
     sintesi: "La mia vera gloria è il Codice civile. Quella nulla potrà cancellarla."
-    racconto: "Lo disse a Sant’Elena, dove costruì con cura la propria leggenda. A Metternich, nel 1813, avrebbe detto che un uomo come lui se ne infischia della vita di un milione di uomini."
+    frase: attribuita
+    verificaFrase: "https://www.pbs.org/empires/napoleon/n_politic/legacy/page_1.html"
+    racconto: "Lo avrebbe detto a Sant’Elena, secondo il compagno d’esilio Montholon. Lì costruì con cura la propria leggenda. Secondo le memorie di Metternich, suo avversario, nel 1813 disse che un uomo come lui se ne infischia della vita di un milione di uomini."
     voce: diretta
     motivi:
       obiettivi: "Gloria, un’Europa guidata da Parigi."
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Le monarchie alleate"
     ruolo: vincitore
     sintesi: "Difendiamo l’Europa dal tiranno."
+    frase: sintesi
     racconto: "La Gran Bretagna finanziò tutte le coalizioni e bombardò Copenaghen, capitale neutrale, nel 1807. Lo zar temeva che la sua nobiltà pagasse le idee francesi."
     voce: altrui
     motivi:
@@ -56,6 +59,8 @@ prospettive:
   - parte: "Popoli occupati"
     ruolo: vittima
     sintesi: "Con ragione o senza."
+    frase: citazione
+    verificaFrase: "https://www.metmuseum.org/art/collection/search/371595"
     racconto: "È la didascalia di Goya sotto uomini infilzati e fucilati. In Calabria e in Spagna si insorse contro tasse, leva e saccheggi. Altri spagnoli e italiani collaborarono, sperando in riforme vere."
     voce: diretta
     motivi:
@@ -65,8 +70,9 @@ prospettive:
     fonti: [goya, broers]
   - parte: "Un soldato"
     ruolo: terzo
-    sintesi: "Vidi uomini uccidersi per un pezzo di pane."
-    racconto: "Jakob Walter, tessitore del Württemberg arruolato due volte, tornò dalla Russia coperto di pidocchi. La madre non lo riconobbe. Nel diario non c’è una parola sulla causa per cui combatteva."
+    sintesi: "Nella ritirata i soldati si uccidevano per un pezzo di pane."
+    frase: sintesi
+    racconto: "Lo racconta nel diario Jakob Walter, scalpellino tedesco che fece tre campagne. Tornò dalla Russia coperto di pidocchi, nel febbraio 1813. Nel diario non c’è una parola sulla causa per cui combatteva."
     voce: diretta
     motivi:
       obiettivi: "Tornare."
@@ -76,6 +82,7 @@ prospettive:
   - parte: "Egiziani e schiavi delle colonie"
     ruolo: vittima
     sintesi: "Hanno detto di venire a liberarci."
+    frase: sintesi
     racconto: "Al-Jabarti ammirò la biblioteca dei francesi e derise la loro pretesa di amare l’islam. In Guadalupa Louis Delgrès si fece esplodere con trecento compagni pur di non tornare schiavo."
     voce: diretta
     motivi:

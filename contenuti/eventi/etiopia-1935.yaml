@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Mussolini e i comandi italiani"
     ruolo: responsabile
-    sintesi: "Autorizzo l’impiego del gas come ultima ragione."
-    racconto: "I telegrammi parlano di politica del terrore e di sterminio. Badoglio e Graziani ebbero titoli e ville. Alcuni ufficiali protestarono in privato."
+    sintesi: "Autorizzo impiego gas come ultima ratio."
+    frase: citazione
+    verificaFrase: "https://mariomancini.substack.com/p/obbedisco-breve-storia-del-telegramma-9d4"
+    racconto: "Così Mussolini a Graziani, il 27 ottobre 1935. Altri telegrammi parlano di politica del terrore e di sterminio. Badoglio e Graziani ebbero titoli e ville. Alcuni ufficiali protestarono in privato."
     voce: diretta
     motivi:
       obiettivi: "Impero, prestigio, terra per emigranti."
@@ -46,7 +48,9 @@ prospettive:
   - parte: "Haile Selassie"
     ruolo: sconfitto
     sintesi: "Oggi tocca a noi, domani toccherà a voi."
-    racconto: "A Ginevra, il 30 giugno 1936, giornalisti italiani lo coprirono di fischi. Descrisse la pioggia che bruciava uomini e bestiame. In patria era un sovrano assoluto."
+    frase: attribuita
+    verificaFrase: "https://sahistory.org.za/node/11555"
+    racconto: "La frase gli è attribuita. A Ginevra, il 30 giugno 1936, giornalisti italiani lo coprirono di fischi. Descrisse la pioggia che bruciava uomini e bestiame. In patria era un sovrano assoluto."
     voce: diretta
     motivi:
       obiettivi: "Che i trattati valessero per tutti."
@@ -56,6 +60,7 @@ prospettive:
   - parte: "Partigiani e civili etiopi"
     ruolo: vittima
     sintesi: "Si combatteva anche con le unghie."
+    frase: sintesi
     racconto: "Donne come Shewareged Gedle portarono armi e notizie. Temesgen Gebre raccontò i giorni della strage tra i cadaveri. I patrioti tennero in scacco gli italiani fuori dalle città."
     voce: diretta
     motivi:
@@ -65,7 +70,8 @@ prospettive:
     fonti: [zewde, temesgen]
   - parte: "Soldati coloniali e coloni italiani"
     ruolo: terzo
-    sintesi: "Mi avevano promesso un podere, ho trovato una guerra."
+    sintesi: "Ci avevano promesso terra, abbiamo trovato una guerra."
+    frase: sintesi
     racconto: "Decine di migliaia di eritrei, libici e somali combatterono per l’Italia. Tra gli italiani ci fu chi uccise e chi nascose vicini etiopi."
     voce: altrui
     motivi:
@@ -75,8 +81,10 @@ prospettive:
     fonti: [sava, delboca]
   - parte: "Testimoni stranieri"
     ruolo: osservatore
-    sintesi: "Vidi uomini senza faccia che chiedevano acqua."
-    racconto: "Marcel Junod della Croce Rossa curò gli ustionati. Il comitato di Ginevra tacque per non perdere i rapporti con Roma. Il medico ungherese Sáva descrisse la strage di Addis Abeba."
+    sintesi: "Ho visto con i miei occhi un aereo italiano spargere sul terreno un liquido oleoso."
+    frase: citazione
+    verificaFrase: "https://martinplaut.com/2014/09/11/what-did-the-italians-ever-do-for-ethiopia-or-eritrea"
+    racconto: "Lo scrisse Marcel Junod della Croce Rossa, nel marzo 1936. Curò gli ustionati. Il comitato di Ginevra tacque per non perdere i rapporti con Roma. Il medico ungherese Sáva descrisse la strage di Addis Abeba."
     voce: diretta
     interessi: "Curare e testimoniare."
     fonti: [junod, sava]

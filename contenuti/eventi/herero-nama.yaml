@@ -34,6 +34,7 @@ prospettive:
   - parte: Herero
     ruolo: vittima
     sintesi: "Ci hanno preso il bestiame, la terra e la dignità."
+    frase: sintesi
     racconto: "Samuel Maharero scrisse al governatore che la guerra era nata dai commercianti e dalle violenze impunite. I sopravvissuti raccontarono la sete, i pozzi sorvegliati e i campi. La memoria vive ancora nelle cerimonie e nelle famiglie."
     voce: diretta
     motivi:
@@ -44,8 +45,10 @@ prospettive:
     fonti: [maharero, bluebook, gewald]
   - parte: Nama
     ruolo: vittima
-    sintesi: "Questa terra è nostra, e non ne siamo padroni per vostra concessione."
-    racconto: "Witbooi aveva scritto per anni in difesa dell’indipendenza dei capi africani. Dopo il trattato combatté a fianco dei tedeschi, anche contro gli herero. Nell’ottobre 1904 insorse; morì in battaglia nel 1905."
+    sintesi: "Questa parte d’Africa è il regno dei capi rossi."
+    frase: citazione
+    verificaFrase: "https://www.namibian.com.na/it-is-enough-the-children-should-now-have-rest/"
+    racconto: "Lo disse Hendrik Witbooi al comandante tedesco nel 1892. I capi rossi erano quelli nama. Witbooi aveva scritto per anni in difesa dell’indipendenza dei capi africani. Dopo il trattato combatté a fianco dei tedeschi, anche contro gli herero. Nell’ottobre 1904 insorse; morì in battaglia nel 1905."
     voce: diretta
     motivi:
       obiettivi: "Restare liberi sulla propria terra."
@@ -54,8 +57,10 @@ prospettive:
     fonti: [witbooi, erichsen]
   - parte: Comandi militari tedeschi
     ruolo: responsabile
-    sintesi: "La nazione herero deve sparire o andarsene."
-    racconto: "Trotha difese il terrore come metodo. La storia ufficiale dello Stato maggiore descrisse con orgoglio il deserto che completava l’opera delle armi."
+    sintesi: "La nazione va annientata in quanto tale o, se non è possibile, cacciata dal paese."
+    frase: citazione
+    verificaFrase: "https://scholarlypublications.universiteitleiden.nl/access/item%253A2870488/view"
+    racconto: "Lo scrisse Trotha nell’ottobre 1904. Difese il terrore come metodo. La storia ufficiale dello Stato maggiore descrisse con orgoglio il deserto che completava l’opera delle armi."
     voce: diretta
     motivi:
       obiettivi: "Una vittoria totale e il prestigio dell’esercito."
@@ -66,6 +71,7 @@ prospettive:
   - parte: Coloni e governo civile
     ruolo: responsabile
     sintesi: "Vogliamo la terra, ma anche la manodopera."
+    frase: sintesi
     racconto: "I coloni piangevano parenti uccisi e chiedevano punizioni dure. Il governatore Leutwein si oppose allo sterminio, soprattutto perché privava la colonia di braccia. In patria socialdemocratici come Bebel denunciarono la guerra in Parlamento."
     voce: diretta
     motivi:
@@ -76,6 +82,7 @@ prospettive:
   - parte: Germania e Namibia di oggi
     ruolo: osservatore
     sintesi: "Genocidio, ma senza la parola risarcimento."
+    frase: sintesi
     racconto: "Nel 2021 i due governi hanno siglato una dichiarazione che riconosce un genocidio «dalla prospettiva odierna» e promette 1,1 miliardi di euro in trent’anni. Molte organizzazioni herero e nama la rifiutano, perché escluse dal negoziato."
     voce: diretta
     interessi: "Berlino vuole evitare un precedente giuridico; Windhoek cerca fondi e buoni rapporti; i discendenti chiedono di trattare in prima persona."

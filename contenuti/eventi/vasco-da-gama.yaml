@@ -37,6 +37,8 @@ prospettive:
   - parte: Portoghesi
     ruolo: vincitore
     sintesi: Veniamo a cercare cristiani e spezie.
+    frase: citazione
+    verificaFrase: "https://sourcebooks.web.fordham.edu/mod/1497degama.asp"
     racconto: "Così rispose il primo uomo sbarcato a due tunisini che gli chiedevano, in castigliano, chi diavolo l’avesse portato lì. Lo scrivano Tomé Lopes racconta la Miri con orrore: le donne alzavano i bambini perché li salvassero, e Gama guardava da un’apertura."
     voce: diretta
     motivi:
@@ -48,7 +50,9 @@ prospettive:
   - parte: Lo Zamorin di Calicut
     ruolo: sconfitto
     sintesi: Il mio porto è aperto a tutti. Non caccerò chi vi abita da sempre.
-    racconto: "Gama pretese che espellesse migliaia di famiglie musulmane. Rifiutò. Per un secolo i suoi ammiragli, i Kunjali, combatterono i portoghesi."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Fourth_India_Armada"
+    racconto: "Così, secondo i racconti dei cronisti, rispose nel 1502 a Gama, che pretendeva l’espulsione dei mercanti musulmani. Per un secolo i suoi ammiragli, i Kunjali, combatterono i portoghesi."
     voce: altrui
     motivi:
       obiettivi: "Tasse sul commercio, prestigio sui re vicini."
@@ -58,6 +62,7 @@ prospettive:
   - parte: Musulmani del Malabar e viaggiatori
     ruolo: vittima
     sintesi: Vivevamo bene tra gli indù. Poi vennero i Franchi.
+    frase: sintesi
     racconto: "Zayn al-Din al-Malibari, negli anni 1580, elenca navi bruciate, moschee distrutte, pellegrini impediti. Loda i re indù che proteggevano i musulmani, e chiama alla resistenza."
     voce: diretta
     motivi:
@@ -68,6 +73,7 @@ prospettive:
   - parte: Città swahili
     ruolo: vittima
     sintesi: Pagavamo il tributo, e vennero comunque a prendere tutto.
+    frase: sintesi
     racconto: "La Cronaca di Kilwa ricorda l’inganno di Gama, che minacciò il sultano a bordo della sua nave, e il saccheggio del 1505. Malindi invece si alleò con i portoghesi contro la rivale Mombasa."
     voce: diretta
     motivi:

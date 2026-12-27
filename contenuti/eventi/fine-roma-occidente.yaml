@@ -36,6 +36,7 @@ prospettive:
   - parte: Goti
     ruolo: vittima
     sintesi: Abbiamo chiesto terra e pace, ci hanno venduto carne di cane.
+    frase: sintesi
     racconto: "Volevano coltivare la Tracia e servire nell’esercito. Dopo gli abusi presero ciò che era stato promesso, e molto di più. Nel 408 nelle città italiane furono uccise le famiglie dei soldati di origine barbara. I sopravvissuti passarono ad Alarico."
     voce: altrui
     motivi:
@@ -47,6 +48,7 @@ prospettive:
   - parte: Corte e aristocrazia romana
     ruolo: sconfitto
     sintesi: Servono i loro soldati, non la loro presenza.
+    frase: sintesi
     racconto: "Valente accolse i Goti perché gli davano reclute. Generali come Stilicone, figlio di un vandalo, difesero l’Italia e furono uccisi dai rivali. Le guerre civili consumarono più di un esercito."
     voce: diretta
     motivi:
@@ -56,8 +58,10 @@ prospettive:
     fonti: [ammiano, zosimo, heather]
   - parte: Contadini e poveri delle province
     ruolo: vittima
-    sintesi: Meglio liberi tra i barbari che schiavi sotto il nome di Romani.
-    racconto: "Lo riferisce il prete Salviano, forse esagerando per scuotere i suoi. In Gallia e in Spagna bande di ribelli, i bagaudi, sfuggirono agli esattori."
+    sintesi: Preferiscono vivere liberi sotto un’apparenza di schiavitù che schiavi sotto un’apparenza di libertà.
+    frase: citazione
+    verificaFrase: "https://sourcebooks.web.fordham.edu/source/salvian1.asp"
+    racconto: "Lo scrive il prete Salviano, verso il 440, di chi fuggiva tra i barbari, forse esagerando per scuotere i suoi. In Gallia e in Spagna bande di ribelli, i bagaudi, sfuggirono agli esattori."
     voce: altrui
     motivi:
       obiettivi: "Tenere il campo e i figli."
@@ -68,6 +72,7 @@ prospettive:
   - parte: Vandali
     ruolo: vincitore
     sintesi: Un regno in Africa, con il grano di Roma.
+    frase: sintesi
     racconto: "Genserico conquistò Cartagine e costruì una flotta. Confiscò terre e perseguitò il clero niceno, perché i Vandali erano cristiani ariani. Nel 455 saccheggiò Roma per due settimane e portò via migliaia di prigionieri."
     voce: altrui
     motivi:

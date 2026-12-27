@@ -35,6 +35,8 @@ prospettive:
   - parte: "Urabi e i nazionalisti"
     ruolo: sconfitto
     sintesi: "Dio ci ha creati liberi, non ci ha creati eredità o proprietà."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Ahmed_Urabi"
     racconto: "Così ricordò di aver risposto al khedivé, che chiamava gli egiziani schiavi della propria beneficenza. Lo sostennero ulema, copti, ebrei, notabili. Promise di onorare il debito."
     voce: diretta
     motivi:
@@ -45,6 +47,7 @@ prospettive:
   - parte: "Governo britannico"
     ruolo: responsabile
     sintesi: "Restiamo solo il tempo necessario."
+    frase: sintesi
     racconto: "Gladstone era arrivato al potere criticando l’imperialismo. Si convinse di combattere un dittatore militare. Cromer rimise in ordine conti e irrigazione, e spese pochissimo per le scuole."
     voce: diretta
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: "Wilfrid Blunt e i critici"
     ruolo: osservatore
     sintesi: "È una guerra per gli usurai."
+    frase: sintesi
     racconto: "Poeta e proprietario terriero, amico di Urabi, pagò gli avvocati che gli salvarono la vita. Il ministro John Bright si dimise dal governo dopo il bombardamento."
     voce: diretta
     interessi: "Un Egitto indipendente e amico."
@@ -62,6 +66,7 @@ prospettive:
   - parte: "Contadini"
     ruolo: vittima
     sintesi: "Zappiamo per il pascià, per il creditore e per l’inglese."
+    frase: sintesi
     racconto: "L’abolizione della frusta e l’acqua regolare portarono qualche sollievo. La terra passò ai grandi proprietari e alle banche. A Dinshawai la sentenza fu eseguita davanti alle famiglie."
     voce: altrui
     motivi:

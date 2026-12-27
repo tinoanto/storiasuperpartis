@@ -35,7 +35,9 @@ prospettive:
   - parte: "Rivoluzionari"
     ruolo: vincitore
     sintesi: "Scacciare i tartari, ridare vita alla Cina, fondare una repubblica, distribuire la terra."
-    racconto: "Era il giuramento della lega. Qiu Jin, poetessa, vestita da uomo, fu decapitata nel 1907. Sun era in un ristorante di Denver quando seppe della rivolta dal giornale."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Tongmenghui"
+    racconto: "Era il giuramento della lega di Sun Yat-sen, del 1905. Qiu Jin, poetessa, vestita da uomo, fu decapitata nel 1907. Sun era in un ristorante di Denver quando seppe della rivolta dal giornale."
     voce: diretta
     motivi:
       obiettivi: "Una nazione forte e moderna."
@@ -45,7 +47,9 @@ prospettive:
   - parte: "Corte e manciù"
     ruolo: sconfitto
     sintesi: "Come potrei opporre l’onore di una sola famiglia al desiderio di milioni?"
-    racconto: "Il testo dell’abdicazione fu scritto da un letterato cinese. Nelle guarnigioni molti manciù cambiarono nome e nascosero gli abiti per generazioni."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Imperial_Edict_of_the_Abdication_of_the_Qing_Emperor"
+    racconto: "Lo dice l’editto di abdicazione del 12 febbraio 1912, scritto da un letterato cinese. Nelle guarnigioni molti manciù cambiarono nome e nascosero gli abiti per generazioni."
     voce: diretta
     motivi:
       obiettivi: "Salvare la vita, il rito."
@@ -55,6 +59,7 @@ prospettive:
   - parte: "Notabili e generali"
     ruolo: vincitore
     sintesi: "Meglio una repubblica ordinata che una rivoluzione vera."
+    frase: sintesi
     racconto: "Le assemblee provinciali avevano già esperienza di governo. Yuan Shikai trattò con entrambe le parti. Nel 1915 tentò di farsi imperatore."
     voce: altrui
     motivi:
@@ -65,6 +70,7 @@ prospettive:
   - parte: "Donne"
     ruolo: sconfitto
     sintesi: "Abbiamo versato lo stesso sangue. Vogliamo gli stessi diritti."
+    frase: sintesi
     racconto: "Tang Qunying aveva guidato un battaglione. Nel marzo 1912 con le compagne ruppe i vetri del senato di Nanchino. In agosto schiaffeggiò il segretario del partito."
     voce: diretta
     motivi:
@@ -75,6 +81,7 @@ prospettive:
   - parte: "Mongoli e tibetani"
     ruolo: terzo
     sintesi: "Il nostro legame era con l’imperatore, non con la Cina."
+    frase: sintesi
     racconto: "Lo sostenne il tredicesimo Dalai Lama nel proclama del 1913. La repubblica dichiarò invece uniti cinque popoli in un solo Stato."
     voce: diretta
     motivi:

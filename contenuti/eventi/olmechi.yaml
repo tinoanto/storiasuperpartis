@@ -31,7 +31,8 @@ bilancio:
 prospettive:
   - parte: Capi e scultori
     ruolo: protagonista
-    sintesi: Questo volto resterà quando io non ci sarò.
+    sintesi: Il volto del sovrano deve restare nella pietra.
+    frase: sintesi
     racconto: Ogni testa ha tratti e copricapo propri, e forse ritrae un sovrano. Alcune furono ricavate da vecchi troni.
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Popoli vicini, come quelli di Oaxaca
     ruolo: terzo
     sintesi: Scambiavamo con loro, non eravamo i loro allievi.
+    frase: sintesi
     racconto: Producevano specchi di magnetite, avevano capi e templi propri. Un’analisi del 2005 mostrò vasi di San Lorenzo giunti nelle altre regioni e non il contrario. Altri studiosi contestarono metodo e conclusioni.
     voce: diretta
     motivi:
@@ -51,8 +53,10 @@ prospettive:
     fonti: [flannery, blomster]
   - parte: Studiosi e Stato messicano
     ruolo: osservatore
-    sintesi: Ecco la cultura madre.
-    racconto: Alfonso Caso lanciò l’idea nel 1942, quando il Messico cercava radici native di cui andare fiero. Pool propone una via di mezzo, con San Lorenzo precoce e influente ma non unica origine.
+    sintesi: Una cultura madre di altre culture.
+    frase: citazione
+    verificaFrase: "https://www.mesoweb.com/es/publicaciones/Jimenez/Jimenez1942-OCR.pdf"
+    racconto: Così Alfonso Caso definì gli olmechi nel 1942, quando il Messico cercava radici native di cui andare fiero. Pool propone una via di mezzo, con San Lorenzo precoce e influente ma non unica origine.
     voce: diretta
     interessi: "L’orgoglio nazionale spinge verso una sola origine, la carriera di chi scava altrove verso molte."
     fonti: [caso, pool, flannery]

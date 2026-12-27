@@ -35,6 +35,7 @@ prospettive:
   - parte: Abitanti delle città
     ruolo: protagonista
     sintesi: Una misura uguale per tutti, un pozzo per ogni quartiere.
+    frase: sintesi
     racconto: Fabbricavano perline di corniola, tessevano cotone, commerciavano via mare. Nelle immagini ci sono animali, una figura seduta con le corna, donne con acconciature elaborate. Quasi mai guerra.
     voce: diretta
     motivi:
@@ -45,6 +46,7 @@ prospettive:
   - parte: Mercanti e scribi mesopotamici
     ruolo: osservatore
     sintesi: Da Meluhha vengono corniola, legno e rame.
+    frase: sintesi
     racconto: Sargon di Akkad si vantava che le navi di Meluhha ormeggiassero nella sua capitale. Un sigillo nomina un interprete della lingua di Meluhha.
     voce: diretta
     interessi: "A loro importavano le merci di lusso, non come si vivesse laggiù."
@@ -52,6 +54,7 @@ prospettive:
   - parte: Archeologi coloniali
     ruolo: osservatore
     sintesi: Una grande civiltà, distrutta da invasori ariani.
+    frase: sintesi
     racconto: Nell’Ottocento i costruttori di ferrovie usarono i mattoni di Harappa come pietrisco. Dopo gli scavi degli anni Venti, Mortimer Wheeler lesse alcuni scheletri di Mohenjo-daro come vittime di un’invasione. L’idea è stata poi respinta.
     voce: diretta
     interessi: "Un’India fatta di conquiste successive rendeva più normale quella britannica."
@@ -59,6 +62,7 @@ prospettive:
   - parte: India e Pakistan di oggi
     ruolo: terzo
     sintesi: Questa è la nostra origine.
+    frase: sintesi
     racconto: La spartizione del 1947 divise anche gli scavi e le collezioni. In Pakistan la si collega al territorio dell’Indo. In India una corrente nazionalista la identifica con il mondo dei Veda, e molti storici non sono d’accordo.
     voce: diretta
     motivi:

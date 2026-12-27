@@ -34,7 +34,9 @@ prospettive:
   - parte: Faraoni e funzionari egizi
     ruolo: responsabile
     sintesi: Se li affronti, voltano le spalle.
-    racconto: La stele di Sesostri III si vanta di donne catturate, pozzi avvelenati e grano bruciato. Nel Nuovo Regno un «figlio del re di Kush» governava la Nubia e ne spediva l’oro.
+    frase: citazione
+    verificaFrase: "https://egypt-museum.com/semna-boundary-stela/"
+    racconto: Così la stele di Sesostri III a Semna, che si vanta di donne catturate, pozzi prosciugati e grano bruciato. Nel Nuovo Regno un «figlio del re di Kush» governava la Nubia e ne spediva l’oro.
     voce: diretta
     motivi:
       obiettivi: "Oro, avorio, ebano, bestiame, soldati e schiavi."
@@ -45,6 +47,7 @@ prospettive:
   - parte: Regno di Kerma
     ruolo: sconfitto
     sintesi: Il fiume passa prima da noi.
+    frase: sintesi
     racconto: I suoi re furono sepolti sotto grandi tumuli con mandrie intere e, in alcuni casi, centinaia di persone sacrificate. I primi scavatori attribuirono la città a governatori egizi.
     voce: diretta
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: Re kushiti in Egitto
     ruolo: vincitore
     sintesi: Vengo a restaurare Amon, non a distruggere.
+    frase: sintesi
     racconto: Piye fece incidere che si sdegnò più per i cavalli affamati nelle stalle di Ermopoli che per altro. Taharqa costruì da Tebe a Napata.
     voce: diretta
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: Archeologia coloniale
     ruolo: osservatore
     sintesi: Una civiltà così non può essere stata nera.
+    frase: sintesi
     racconto: George Reisner scavò Kerma dal 1913 e vi vide una colonia egizia. Attribuì i re di Napata a dominatori di pelle chiara. Gli scavi di Charles Bonnet hanno mostrato una città africana costruita e governata da nubiani.
     voce: diretta
     interessi: "Lavorava in un Sudan sotto controllo britannico, con le idee razziali del suo tempo."

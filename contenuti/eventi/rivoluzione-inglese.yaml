@@ -34,7 +34,9 @@ bilancio:
 prospettive:
   - parte: "Re Carlo I"
     ruolo: sconfitto
-    sintesi: "Un suddito e un sovrano sono cose diverse."
+    sintesi: "Un suddito e un sovrano sono cose del tutto diverse."
+    frase: citazione
+    verificaFrase: "https://twentytrees.co.uk/History/m1/Proceedings-against-King-Charles-I-Speech"
     racconto: "Lo disse sul patibolo. Al processo chiese con quale autorità legale lo si giudicasse. Nessuno gli rispose davvero."
     voce: diretta
     motivi:
@@ -45,6 +47,7 @@ prospettive:
   - parte: "Proprietari e parlamento"
     ruolo: vincitore
     sintesi: "La libertà è la mia terra al sicuro dalle mani del re."
+    frase: sintesi
     racconto: "Ireton rispose ai soldati che vota chi ha un interesse stabile nel paese. Nel 1689 i vincitori chiamarono Gloriosa la rivoluzione, perché da loro si era sparso poco sangue."
     voce: diretta
     motivi:
@@ -55,6 +58,8 @@ prospettive:
   - parte: "Radicali: levellers, diggers, donne petizionarie"
     ruolo: sconfitto
     sintesi: "Il più povero ha una vita da vivere quanto il più grande."
+    frase: citazione
+    verificaFrase: "https://webtest.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/get-involved1/2015-banners-exhibition/ross-birrell/1647-the-putney-debates-gallery"
     racconto: "Lo disse il colonnello Rainsborough a Putney. Winstanley occupò terre comuni per coltivarle insieme. Migliaia di donne firmarono petizioni e il parlamento le mandò a lavare i piatti."
     voce: diretta
     motivi:
@@ -65,6 +70,7 @@ prospettive:
   - parte: "Irlandesi, scozzesi, cattolici"
     ruolo: vittima
     sintesi: "La vostra gloria la combatteste da noi."
+    frase: sintesi
     racconto: "Nel 1690 Guglielmo vinse Giacomo al Boyne, in Irlanda. Seguirono leggi che toglievano ai cattolici terre, scuole e armi. In Scozia, nel 1692, soldati uccisero i MacDonald di Glencoe che li ospitavano."
     voce: altrui
     motivi:

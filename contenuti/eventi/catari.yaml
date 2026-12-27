@@ -34,6 +34,7 @@ prospettive:
   - parte: Buoni uomini e credenti
     ruolo: vittima
     sintesi: Non mentiamo, non giuriamo, non uccidiamo.
+    frase: sintesi
     racconto: "Non si chiamavano catari. Rifiutavano carne, ricchezza e violenza. Secondo gli inquisitori credevano che il mondo materiale fosse opera del male. Quanto di questa dottrina fosse davvero loro è discusso."
     voce: altrui
     motivi:
@@ -45,6 +46,8 @@ prospettive:
   - parte: Papa, legati e crociati
     ruolo: responsabile
     sintesi: La vendetta divina ha infierito in modo meraviglioso.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Massacre_at_B%C3%A9ziers"
     racconto: "Così i legati raccontarono al papa la strage di Béziers. Il monaco Pietro di Vaux-de-Cernay scrive che i crociati bruciavano gli eretici con gioia."
     voce: diretta
     motivi:
@@ -54,7 +57,9 @@ prospettive:
     fonti: [legati, cernay]
   - parte: Signori e città del sud
     ruolo: sconfitto
-    sintesi: Se per uccidere e bruciare si va in cielo, Montfort è santo.
+    sintesi: Se uccidendo donne e bambini si conquista Gesù Cristo, allora il conte Simone porta corona e risplende in cielo.
+    frase: citazione
+    verificaFrase: "https://www.medievalists.net/2015/06/hero-or-villain-two-views-on-simon-de-montfort-crusade-leader/"
     racconto: "Lo scrive con amara ironia il poeta anonimo di Tolosa, cattolico. Un cavaliere spiegò al vescovo perché non cacciavano gli eretici: siamo cresciuti con loro, abbiamo parenti tra loro, e vediamo che vivono bene."
     voce: diretta
     motivi:
@@ -65,6 +70,7 @@ prospettive:
   - parte: Corona di Francia
     ruolo: vincitore
     sintesi: Una terra affidata a noi dalla provvidenza.
+    frase: sintesi
     racconto: "Filippo Augusto prima si tenne fuori. Suo figlio intervenne quando la conquista era a buon punto. Un matrimonio imposto portò Tolosa ai Capetingi."
     voce: altrui
     motivi:

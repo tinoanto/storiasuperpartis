@@ -35,7 +35,9 @@ prospettive:
   - parte: "Patrioti"
     ruolo: vincitore
     sintesi: "I governi derivano il giusto potere dal consenso dei governati."
-    racconto: "Artigiani e contadini combatterono anni senza paga. Adams, avvocato, difese in tribunale i soldati inglesi della strage di Boston per rispetto della legge."
+    frase: citazione
+    verificaFrase: "https://openstax.org/books/american-government-2e/pages/a-declaration-of-independence"
+    racconto: "La frase è nella Dichiarazione del 4 luglio 1776. Artigiani e contadini combatterono anni senza paga. Adams, avvocato, difese in tribunale i soldati inglesi della strage di Boston per rispetto della legge."
     voce: diretta
     motivi:
       obiettivi: "Autogoverno, terra a ovest, fine delle tasse."
@@ -45,7 +47,9 @@ prospettive:
   - parte: "Lealisti e governo britannico"
     ruolo: sconfitto
     sintesi: "Come mai le grida più forti per la libertà vengono da chi guida i negri?"
-    racconto: "Lo scrisse Samuel Johnson a Londra. Forse un quinto dei coloni restò fedele al re. Alcuni furono coperti di pece, circa 60.000 partirono."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Taxation_no_Tyranny"
+    racconto: "Lo scrisse Samuel Johnson a Londra nel 1775. Forse un quinto dei coloni restò fedele al re. Alcuni furono coperti di pece, circa 60.000 partirono."
     voce: diretta
     motivi:
       obiettivi: "Ordine, unità dell’impero."
@@ -54,8 +58,10 @@ prospettive:
     fonti: [johnson, taylor]
   - parte: "Africani e afroamericani"
     ruolo: terzo
-    sintesi: "Fui felice di trovarmi libero, e a lungo temetti di essere ripreso."
-    racconto: "Boston King fuggì verso gli inglesi e finì in Nuova Scozia e Sierra Leone. Altri combatterono con Washington. Harry Washington, suo schiavo, scelse gli inglesi."
+    sintesi: "Quella voce ci riempì tutti di angoscia e terrore indicibili."
+    frase: citazione
+    verificaFrase: "https://www.pbs.org/wgbh/aia/part2/2h1584t.html"
+    racconto: "Così Boston King ricordò la voce che i fuggitivi sarebbero stati resi ai padroni. Era scappato verso gli inglesi, e finì in Nuova Scozia e Sierra Leone. Altri combatterono con Washington. Harry Washington, suo schiavo, scelse gli inglesi."
     voce: diretta
     motivi:
       obiettivi: "Libertà, da chiunque venisse."
@@ -64,7 +70,9 @@ prospettive:
     fonti: [king, petizione]
   - parte: "Irochesi, cherokee e altri popoli"
     ruolo: vittima
-    sintesi: "Ti chiamiamo Distruttore di città."
+    sintesi: "Ti chiamammo Distruttore di città."
+    frase: citazione
+    verificaFrase: "https://founders.archives.gov/documents/Washington/05-07-02-0005"
     racconto: "Il capo seneca Cornplanter lo disse a Washington nel 1790: al tuo nome le nostre donne guardano indietro e impallidiscono. La confederazione irochese si spezzò, e fratelli si uccisero tra loro."
     voce: diretta
     motivi:
@@ -75,6 +83,8 @@ prospettive:
   - parte: "Donne"
     ruolo: osservatore
     sintesi: "Ricordatevi delle signore, tutti gli uomini sarebbero tiranni se potessero."
+    frase: citazione
+    verificaFrase: "https://teachingamericanhistory.org/document/remember-the-ladies/"
     racconto: "Abigail Adams lo scrisse al marito nel 1776. Lui rispose di non poter fare altro che ridere."
     voce: diretta
     interessi: "Leggi più giuste nel matrimonio e nell’istruzione."

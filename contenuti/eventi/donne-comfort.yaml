@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: "Donne superstiti"
     ruolo: vittima
-    sintesi: "Non è il denaro. Voglio che ammettano che ci hanno prese."
-    racconto: "Kim Hak-sun parlò per prima in Corea. Maria Rosa Henson nelle Filippine. L’olandese Jan Ruff-O’Herne lo aveva taciuto ai figli per mezzo secolo."
+    sintesi: "Non ho rivelato il mio passato per denaro."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Kim_Hak-sun"
+    racconto: "Lo disse Kim Hak-sun, che nel 1991 parlò per prima in Corea. Maria Rosa Henson nelle Filippine. L’olandese Jan Ruff-O’Herne lo aveva taciuto ai figli per mezzo secolo."
     voce: diretta
     motivi:
       obiettivi: "Scuse ufficiali, storia nei manuali."
@@ -44,7 +46,9 @@ prospettive:
     fonti: [kimhs, henson, ruff]
   - parte: "Comandi militari"
     ruolo: responsabile
-    sintesi: "Mi vergogno di dire che fui io a istituirle."
+    sintesi: "A dire il vero, sono tra i promotori delle donne di conforto."
+    frase: citazione
+    verificaFrase: "https://awf.or.jp/e1/facts-01.html"
     racconto: "Il generale Okamura lo scrisse nelle memorie. Un medico militare, Asō, visitò le prime ragazze coreane e capì che molte erano bambine."
     voce: diretta
     motivi:
@@ -55,6 +59,7 @@ prospettive:
   - parte: "Governi giapponesi"
     ruolo: responsabile
     sintesi: "Porgiamo scuse sincere. La questione è chiusa."
+    frase: sintesi
     racconto: "La dichiarazione del 1993 riconobbe i fatti. Altri governi ne limitarono il senso. Un fondo privato e un accordo del 2015 divisero le superstiti, alcune accettarono."
     voce: diretta
     motivi:
@@ -65,6 +70,7 @@ prospettive:
   - parte: "Governi e società dei paesi colpiti"
     ruolo: terzo
     sintesi: "Una figlia così non si nomina."
+    frase: sintesi
     racconto: "Le famiglie le respingevano. Seul nel 1965 accettò aiuti senza citarle, e più tardi ne fece un simbolo nazionale. I bordelli per i soldati americani in Corea del Sud furono poi organizzati con l’aiuto dello Stato."
     voce: altrui
     motivi:
@@ -75,6 +81,7 @@ prospettive:
   - parte: "Ricercatori e attivisti"
     ruolo: osservatore
     sintesi: "I documenti erano in archivio, bastava aprirli."
+    frase: sintesi
     racconto: "Yoshimi Yoshiaki, giapponese, li pubblicò su un giornale. Dal gennaio 1992 donne e studenti si ritrovano ogni mercoledì davanti all’ambasciata a Seul."
     voce: diretta
     interessi: "Prove, non slogan. Discutono anche su quanto ogni storia fosse diversa."

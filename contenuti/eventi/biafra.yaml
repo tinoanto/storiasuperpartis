@@ -36,6 +36,7 @@ prospettive:
   - parte: "Biafrani"
     ruolo: sconfitto
     sintesi: "Tornammo a casa perché altrove ci uccidevano."
+    frase: sintesi
     racconto: "Chinua Achebe fu ambasciatore del Biafra, e perse l’amico poeta Christopher Okigbo. Molti capirono tardi che Ojukwu non avrebbe ceduto."
     voce: diretta
     motivi:
@@ -46,6 +47,8 @@ prospettive:
   - parte: "Governo federale"
     ruolo: vincitore
     sintesi: "Tenere unita la Nigeria è un compito da portare a termine."
+    frase: citazione
+    verificaFrase: "https://businessday.ng/?p=212723"
     racconto: "Era uno slogan del generale Gowon, cristiano di una minoranza del centro. Distribuì ai soldati un codice di condotta, violato più volte."
     voce: diretta
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: "Civili e bambini"
     ruolo: vittima
     sintesi: "I capelli diventavano rossi, poi non camminavano più."
+    frase: sintesi
     racconto: "Medici della Croce Rossa descrissero il kwashiorkor, la fame di proteine. Ad Asaba le madri seppellirono figli in fosse nel cortile."
     voce: diretta
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: "Minoranze del delta"
     ruolo: vittima
     sintesi: "Due eserciti ci liberarono, uno alla volta."
+    frase: sintesi
     racconto: "Lo scrittore ogoni Ken Saro-Wiwa stette con il governo federale e raccontò le violenze dei biafrani. Un governo nigeriano lo impiccò nel 1995 per la sua lotta contro la Shell."
     voce: diretta
     motivi:
@@ -75,8 +80,10 @@ prospettive:
     fonti: [saro]
   - parte: "Potenze e soccorritori"
     ruolo: terzo
-    sintesi: "Il nostro interesse è il petrolio, e che finisca presto."
-    racconto: "Lo dicono in sostanza le carte britanniche. La Francia di de Gaulle armò il Biafra per indebolire la Nigeria. Alcuni medici francesi ruppero il silenzio della Croce Rossa e fondarono Medici senza frontiere."
+    sintesi: "I nostri interessi diretti sono commercio e investimenti, compresa una quota importante di Shell/BP."
+    frase: citazione
+    verificaFrase: "https://www.dailymaverick.co.za/article/2020-04-29-how-britains-labour-government-facilitated-the-massacre-of-biafrans-in-nigeria-to-protect-its-oil-interests/"
+    racconto: "Lo scrisse il Foreign Office britannico nel 1967. La Francia di de Gaulle armò il Biafra per indebolire la Nigeria. Alcuni medici francesi ruppero il silenzio della Croce Rossa e fondarono Medici senza frontiere."
     voce: diretta
     motivi:
       obiettivi: "Contratti, influenza. Per altri, salvare vite."

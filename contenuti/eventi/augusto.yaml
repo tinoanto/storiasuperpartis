@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: Augusto
     ruolo: vincitore
-    sintesi: Superai tutti in autorità, non in potere.
-    racconto: "Nel proprio testamento politico elenca doni, templi e popoli vinti. Dice di aver punito gli assassini del padre. Delle proscrizioni non fa parola."
+    sintesi: Superai tutti in autorità, ma non ebbi più potere dei miei colleghi.
+    frase: citazione
+    verificaFrase: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Augustus/Res_Gestae/6%2A.html"
+    racconto: "Così scrive nel proprio testamento politico. Elenca doni, templi e popoli vinti. Dice di aver punito gli assassini del padre. Delle proscrizioni non fa parola."
     voce: diretta
     motivi:
       obiettivi: "Potere sicuro, vendetta di Cesare, un erede."
@@ -45,8 +47,10 @@ prospettive:
     fonti: [resgestae]
   - parte: Senatori repubblicani
     ruolo: sconfitto
-    sintesi: Hanno chiamato pace la nostra servitù.
-    racconto: "Tacito, un secolo dopo, riporta due giudizi opposti ascoltati ai funerali: chi lodava la pace, chi ricordava il sangue. La libertà rimpianta era soprattutto quella di poche famiglie."
+    sintesi: La pace ci fu, senza dubbio, ma insanguinata.
+    frase: attribuita
+    verificaFrase: "https://sacred-texts.com/cla/tac/a01010.htm"
+    racconto: "Tacito, un secolo dopo, mette queste parole in bocca ai critici di Augusto, ai suoi funerali. Altri, scrive, lodavano la pace. La libertà rimpianta era soprattutto quella di poche famiglie."
     voce: diretta
     motivi:
       obiettivi: "Conservare il governo del Senato e il proprio rango."
@@ -56,6 +60,8 @@ prospettive:
   - parte: Italici espropriati e province
     ruolo: terzo
     sintesi: Un soldato empio avrà questi campi così ben coltivati.
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Eclogue_1"
     racconto: "È un pastore di Virgilio cacciato dalla terra. In Asia Minore invece molte città lo venerarono come salvatore, perché finivano saccheggi e tasse di guerra."
     voce: diretta
     motivi:
@@ -66,6 +72,8 @@ prospettive:
   - parte: Cleopatra e l’Egitto
     ruolo: sconfitto
     sintesi: Non sarò portata in trionfo.
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Death_of_Cleopatra"
     racconto: "Livio le attribuisce questa frase. Governò vent’anni un regno indebitato, parlava più lingue e usò le alleanze con Cesare e Antonio per salvarlo. La propaganda la ridusse a una seduttrice straniera."
     voce: altrui
     motivi:
@@ -77,6 +85,7 @@ prospettive:
   - parte: Popoli di frontiera
     ruolo: terzo
     sintesi: Per noi la loro pace era un esercito sul fiume.
+    frase: sintesi
     racconto: "Cantabri che preferirono uccidersi alla resa, Germani tornati liberi. La regina di Kush, forse Amanirenas, attaccò Assuan e trattò una pace senza tributo. La testa di una statua di Augusto fu ritrovata a Meroe, sotto la soglia di un edificio."
     voce: altrui
     motivi:

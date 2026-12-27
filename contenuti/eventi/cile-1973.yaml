@@ -31,6 +31,7 @@ prospettive:
   - parte: Allende e i suoi sostenitori
     ruolo: sconfitto
     sintesi: "Il socialismo con il voto, non con le armi."
+    frase: sintesi
     racconto: "Nell’ultimo discorso alla radio Allende disse che la storia è dei popoli. Per i sostenitori il governo fu strozzato da nemici interni ed esterni. Altri, a sinistra, riconobbero anche errori e divisioni."
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Militari golpisti
     ruolo: responsabile
     sintesi: "Abbiamo salvato il Paese da una seconda Cuba."
+    frase: sintesi
     racconto: "La giunta accusò il governo di illegalità e giustificò la repressione come guerra contro un esercito clandestino. La commissione Rettig non trovò traccia di una guerra: i più furono uccisi da prigionieri."
     voce: diretta
     motivi:
@@ -53,6 +55,7 @@ prospettive:
   - parte: Opposizione civile e ceti medi
     ruolo: terzo
     sintesi: "Code, inflazione, paura: qualcuno doveva intervenire."
+    frase: sintesi
     racconto: "Camionisti, commercianti e partiti di centro e destra protestarono contro scarsità ed espropri. Molti approvarono il golpe credendolo breve. Una parte, soprattutto democristiana, passò poi all’opposizione."
     voce: diretta
     motivi:
@@ -63,6 +66,7 @@ prospettive:
   - parte: Governo degli Stati Uniti
     ruolo: terzo
     sintesi: "Nessun’altra Cuba nel nostro emisfero."
+    frase: sintesi
     racconto: "Nel 1970 Nixon ordinò di impedire l’insediamento di Allende. Seguirono fondi segreti a stampa e opposizione e pressione economica. Dopo il golpe Washington sostenne la giunta conoscendone gli abusi."
     voce: diretta
     motivi:
@@ -74,7 +78,9 @@ prospettive:
   - parte: Vittime e familiari
     ruolo: vittima
     sintesi: "Dove sono?"
-    racconto: "Le donne che cercavano i parenti scomparsi sfidarono il regime con foto e marce. I sopravvissuti alla tortura furono ascoltati ufficialmente solo nel 2004."
+    frase: citazione
+    verificaFrase: "https://www.archivochile.com/Ceme/recup_memoria/cemememo0029.pdf"
+    racconto: "È la domanda delle donne che cercavano i parenti scomparsi. Sfidarono il regime con foto e marce. I sopravvissuti alla tortura furono ascoltati ufficialmente solo nel 2004."
     voce: diretta
     motivi:
       obiettivi: "Verità, corpi da seppellire e giustizia."

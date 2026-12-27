@@ -37,6 +37,7 @@ prospettive:
   - parte: Conquistatori arabi musulmani
     ruolo: vincitore
     sintesi: Eravamo poveri e divisi, Dio ci ha dato questa terra.
+    frase: sintesi
     racconto: "Le storie musulmane celebrano la fede e la sobrietà, e ammettono l’attrazione del bottino. Regole attribuite ad Abu Bakr vietavano di uccidere bambini, donne e vecchi. Non furono sempre rispettate."
     voce: diretta
     motivi:
@@ -48,6 +49,7 @@ prospettive:
   - parte: Cristiani ed ebrei del Vicino Oriente
     ruolo: terzo
     sintesi: Per alcuni una punizione, per altri un sollievo.
+    frase: sintesi
     racconto: "Il patriarca Sofronio pianse campagne devastate. Il vescovo siriaco Isho’yahb scrisse che gli arabi onoravano chiese e monaci. Gli ebrei poterono tornare a vivere a Gerusalemme."
     voce: diretta
     motivi:
@@ -58,6 +60,7 @@ prospettive:
   - parte: Persiani
     ruolo: sconfitto
     sintesi: Il fuoco dei nostri templi si spegne.
+    frase: sintesi
     racconto: "L’ultimo re Yazdgard fu ucciso in fuga nel 651. Istakhr si ribellò e fu presa con una strage. Lo zoroastrismo resistette per secoli, poi divenne una minoranza. La lingua e la cultura persiane rinacquero dentro l’islam."
     voce: altrui
     motivi:
@@ -68,7 +71,9 @@ prospettive:
   - parte: Berberi
     ruolo: vittima
     sintesi: Musulmani anche noi, ma ci prendono le figlie come tributo.
-    racconto: "Resistettero a lungo, secondo la tradizione anche con una donna, la Kahina. Molti si convertirono e conquistarono la Spagna. Nel 740 si ribellarono al califfo in nome dell’uguaglianza tra musulmani."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Berber_Revolt"
+    racconto: "È la protesta che lo storico al-Tabari attribuisce a una delegazione berbera davanti al califfo. Resistettero a lungo, secondo la tradizione anche con una donna, la Kahina. Molti si convertirono e conquistarono la Spagna. Nel 740 si ribellarono al califfo in nome dell’uguaglianza tra musulmani."
     voce: altrui
     motivi:
       obiettivi: "Autonomia, poi parità."

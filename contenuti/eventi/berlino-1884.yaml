@@ -35,7 +35,9 @@ prospettive:
   - parte: "Governi europei"
     ruolo: responsabile
     sintesi: "La mia carta dell’Africa è in Europa."
-    racconto: "Lo disse Bismarck. Qui è la Russia, qui la Francia, e noi stiamo nel mezzo. Il francese Ferry parlò apertamente del dovere delle razze superiori. Clemenceau gli rispose che da quando sentiva quelle parole guardava il francese due volte."
+    frase: citazione
+    verificaFrase: "https://www.bpb.de/shop/zeitschriften/apuz/202989/bismarck-und-der-kolonialismus/"
+    racconto: "Lo disse Bismarck all’esploratore Eugen Wolf, nel 1888. Qui è la Russia, qui la Francia, e noi stiamo nel mezzo. Il francese Ferry parlò apertamente del dovere delle razze superiori. Clemenceau rispose che ci credeva meno da quando studiosi tedeschi avevano spiegato che i francesi erano una razza inferiore."
     voce: diretta
     motivi:
       obiettivi: "Mercati, prestigio, scambi diplomatici."
@@ -44,8 +46,10 @@ prospettive:
     fonti: [bismarck, ferry]
   - parte: "Sovrani africani"
     ruolo: sconfitto
-    sintesi: "Inghilterra e mosche. Il camaleonte sta dietro la mosca, poi scatta la lingua."
-    racconto: "Lobengula, re dei ndebele, lo disse a un missionario dopo aver firmato un trattato che gli era stato letto in modo falso. Altri, come Menelik e Samori, comprarono fucili e trattarono con più potenze insieme."
+    sintesi: "Avete mai visto un camaleonte prendere una mosca? L’Inghilterra è il camaleonte, e io sono la mosca."
+    frase: attribuita
+    verificaFrase: "https://threadreaderapp.com/thread/1383703332569579526"
+    racconto: "La frase è attribuita a Lobengula, re dei ndebele, che parlava con il missionario Helm. Firmò un trattato che gli era stato letto in modo falso. Altri, come Menelik e Samori, comprarono fucili e trattarono con più potenze insieme."
     voce: diretta
     motivi:
       obiettivi: "Tenere la propria terra."
@@ -54,14 +58,17 @@ prospettive:
     fonti: [lobengula]
   - parte: "Stampa e intellettuali africani"
     ruolo: osservatore
-    sintesi: "Il mondo non ha mai visto un furto su così larga scala."
-    racconto: "Lo scrisse il Lagos Observer nel febbraio 1885. L’Africa, aggiunse, è impotente a impedirlo."
+    sintesi: "Il mondo non ha forse mai visto un furto su così larga scala."
+    frase: citazione
+    verificaFrase: "https://gazettengr.com/chidi-odinkalu-chepkorir-sambu-140-years-on-ruinous-legacies-of-berlin-west-africa-conference-endure/"
+    racconto: "Lo scrisse il Lagos Observer nel febbraio 1885."
     voce: diretta
     interessi: "Far sapere che gli interessati sapevano leggere."
     fonti: [lagos]
   - parte: "Missionari e antischiavisti"
     ruolo: terzo
     sintesi: "Commercio e cristianesimo cacceranno gli schiavisti."
+    frase: sintesi
     racconto: "Molti ci credevano. Livingstone aveva commosso l’Inghilterra. Più tardi alcuni di loro, come gli Harris in Congo, denunciarono i crimini coloniali."
     voce: altrui
     motivi:

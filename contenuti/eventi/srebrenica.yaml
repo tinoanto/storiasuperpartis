@@ -31,6 +31,7 @@ prospettive:
   - parte: Bosgnacchi di Srebrenica
     ruolo: vittima
     sintesi: "Ci avevano detto che lì eravamo al sicuro."
+    frase: sintesi
     racconto: "Hasan Nuhanović, interprete dell’ONU, vide la famiglia mandata fuori dalla base, verso la morte. Le madri hanno passato decenni a cercare i resti di figli e mariti."
     voce: diretta
     motivi:
@@ -40,8 +41,10 @@ prospettive:
     fonti: [nuhanovic, irmct]
   - parte: Comando e dirigenza serbo-bosniaci
     ruolo: responsabile
-    sintesi: "Restituire questa città al popolo serbo."
-    racconto: "Davanti alle telecamere Mladić parlò di vendetta sui turchi. Una direttiva di marzo ordinava di rendere la vita impossibile agli abitanti. In tribunale gli accusati parlarono di caduti in combattimento."
+    sintesi: "Questa città è un dono al popolo serbo."
+    frase: citazione
+    verificaFrase: "https://foreignpolicy.com/2012/01/10/mladic-in-srebrenica-day-1/"
+    racconto: "Lo disse Mladić davanti alle telecamere l’11 luglio 1995, e parlò di vendetta sui turchi. Una direttiva di marzo ordinava di rendere la vita impossibile agli abitanti. In tribunale gli accusati parlarono di caduti in combattimento."
     voce: diretta
     motivi:
       obiettivi: "Un territorio continuo e solo serbo lungo la Drina."
@@ -52,6 +55,7 @@ prospettive:
   - parte: Civili serbi della zona
     ruolo: vittima
     sintesi: "Anche i nostri villaggi bruciarono, e nessuno lo dice."
+    frase: sintesi
     racconto: "Tra il 1992 e il 1993 incursioni partite dall’enclave colpirono villaggi serbi, uccidendo combattenti e civili. Il comandante Naser Orić fu assolto in appello. Le famiglie si sentono ignorate."
     voce: altrui
     motivi:
@@ -63,6 +67,7 @@ prospettive:
   - parte: ONU, Paesi Bassi e grandi potenze
     ruolo: terzo
     sintesi: "Non avevamo i mezzi, e non volevamo una guerra."
+    frase: sintesi
     racconto: "Il rapporto di Kofi Annan ammise che l’ONU aveva trattato con neutralità una situazione che non la permetteva. Il governo olandese si dimise nel 2002. Un tribunale riconobbe una responsabilità parziale dello Stato olandese."
     voce: diretta
     motivi:

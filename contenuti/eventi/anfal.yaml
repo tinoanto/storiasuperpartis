@@ -34,7 +34,8 @@ bilancio:
 prospettive:
   - parte: "Curdi"
     ruolo: vittima
-    sintesi: "Mi alzai dalla fossa e un’altra pallottola mi colpì alla schiena."
+    sintesi: "Un ragazzo ferito alla spalla e alla schiena uscì vivo dalla fossa."
+    frase: sintesi
     racconto: "Taimour Abdullah Ahmad aveva dodici anni. Una famiglia beduina araba lo nascose. Le vedove dell’Anfal attesero per anni, né sposate né vedove."
     voce: diretta
     motivi:
@@ -45,6 +46,8 @@ prospettive:
   - parte: "Governo iracheno"
     ruolo: responsabile
     sintesi: "Li ucciderò tutti con le armi chimiche. Chi dirà qualcosa?"
+    frase: citazione
+    verificaFrase: "https://www.hrw.org/legacy/reports/1993/iraqanfal/APPENDIXA.htm"
     racconto: "È la voce di al-Majid in una registrazione. Nel 1991 negoziatori curdi gli chiesero dei 182.000 scomparsi, e rispose che non potevano essere più di centomila."
     voce: diretta
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: "Peshmerga"
     ruolo: sconfitto
     sintesi: "Pensavamo che avrebbero cercato noi."
+    frase: sintesi
     racconto: "I partiti di Talabani e Barzani si erano combattuti a lungo. L’aiuto iraniano parve l’unica via, e diede al regime il pretesto."
     voce: diretta
     motivi:
@@ -64,7 +68,8 @@ prospettive:
     fonti: [mcdowall, hiltermann2]
   - parte: "Curdi con il governo"
     ruolo: terzo
-    sintesi: "Aprii la strada ai soldati, e non sapevo per dove."
+    sintesi: "Abbiamo guidato i soldati, per paga o per paura."
+    frase: sintesi
     racconto: "Migliaia, detti piccoli asini, servivano come guide per paga o per evitare la leva. Alcuni salvarono gente, altri la consegnarono."
     voce: diretta
     motivi:
@@ -74,8 +79,10 @@ prospettive:
     fonti: [hrwanfal]
   - parte: "Governi stranieri"
     ruolo: osservatore
-    sintesi: "Potrebbe essere stato l’Iran."
-    racconto: "Washington lo suggerì in un primo momento, pur avendo indicazioni diverse. Poi il Senato votò sanzioni, e il governo le frenò. Gli affari con l’Iraq continuarono fino al 1990."
+    sintesi: "Ci sono indizi che anche l’Iran possa avere usato proiettili chimici."
+    frase: citazione
+    verificaFrase: "https://www.the-trench.org/allegations-of-iranian-use-of-chemical-weapons-in-the-1980-88-gulf-war-halabja"
+    racconto: "Lo disse il 23 marzo 1988, dopo Halabja, il portavoce del dipartimento di Stato americano, pur ritenendo che l’Iraq avesse usato i gas. Poi il Senato votò sanzioni, e il governo le frenò. Gli affari con l’Iraq continuarono fino al 1990."
     voce: diretta
     interessi: "Contenere Teheran, vendere grano."
     fonti: [hiltermann2, galbraith]

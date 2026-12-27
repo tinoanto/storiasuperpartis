@@ -32,6 +32,7 @@ prospettive:
   - parte: Maggioranza nera, meticcia e indiana
     ruolo: vittima
     sintesi: "Stranieri nel nostro Paese."
+    frase: sintesi
     racconto: "Le testimonianze parlano di lasciapassare, arresti, case abbattute, famiglie divise dal lavoro. Davanti alla commissione per la verità migliaia di persone raccontarono torture e scomparse."
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Governo e nazionalisti afrikaner
     ruolo: responsabile
     sintesi: "Un piccolo popolo che vuole sopravvivere."
+    frase: sintesi
     racconto: "Verwoerd presentò la separazione come giustizia verso ogni popolo. Gli afrikaner ricordavano i campi britannici della guerra boera, dove erano morte decine di migliaia di donne e bambini."
     voce: diretta
     motivi:
@@ -52,8 +54,10 @@ prospettive:
     fonti: [verwoerd, giliomee]
   - parte: ANC e movimenti di liberazione
     ruolo: vincitore
-    sintesi: "Un ideale per cui vivere e, se occorre, morire."
-    racconto: "Dopo decenni di protesta pacifica e dopo Sharpeville, una parte scelse la lotta armata. Al processo del 1964 Mandela spiegò perché. La commissione attribuì gravi violazioni anche all’ANC, tra attentati e torture nei propri campi."
+    sintesi: "Un ideale per cui spero di vivere e per cui, se occorre, sono pronto a morire."
+    frase: citazione
+    verificaFrase: "https://static.un.org/en/events/mandeladay/court_statement_1964.shtml"
+    racconto: "Dopo decenni di protesta pacifica e dopo Sharpeville, una parte scelse la lotta armata. Mandela lo spiegò al processo del 1964, da cui viene questa frase. La commissione attribuì gravi violazioni anche all’ANC, tra attentati e torture nei propri campi."
     voce: diretta
     motivi:
       obiettivi: "Una democrazia senza distinzioni di razza; per altri movimenti, la terra agli africani."
@@ -64,6 +68,7 @@ prospettive:
   - parte: Paesi occidentali
     ruolo: terzo
     sintesi: "Condanniamo, ma restiamo in affari."
+    frase: sintesi
     racconto: "Stati Uniti e Gran Bretagna criticarono il regime e per anni frenarono le sanzioni all’ONU. Studenti, chiese, sportivi e sindacati spinsero in senso opposto, fino alle sanzioni degli anni Ottanta."
     voce: altrui
     motivi:

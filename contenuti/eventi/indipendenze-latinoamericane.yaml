@@ -36,6 +36,8 @@ prospettive:
   - parte: "Bolívar e i patrioti creoli"
     ruolo: vincitore
     sintesi: "Chi serve una rivoluzione ara il mare."
+    frase: citazione
+    verificaFrase: "https://es.wikisource.org/wiki/Carta_de_Bol%C3%ADvar_al_general_Juan_Jos%C3%A9_Flores_%281830%29"
     racconto: "Lo scrisse poco prima di morire, malato e quasi in esilio. Anni prima aveva scritto di appartenere a una specie intermedia, né indiani né europei, che disputava la terra agli uni e agli altri."
     voce: diretta
     motivi:
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Spagna e realisti"
     ruolo: sconfitto
     sintesi: "Gli americani sono figli, e si ribellano al padre."
+    frase: sintesi
     racconto: "Il generale Morillo entrò a Caracas promettendo clemenza e poi fucilò a Bogotá scienziati e avvocati. Molti realisti erano americani: indigeni di Pasto, che difesero il re fino al massacro del 1822."
     voce: diretta
     motivi:
@@ -55,8 +58,10 @@ prospettive:
     fonti: [morillo, lynch]
   - parte: "Indigeni, neri e meticci"
     ruolo: terzo
-    sintesi: "Lo stesso cavaliere, in groppa a un’altra mula."
-    racconto: "È un detto popolare andino. Juana Azurduy, meticcia, combatté in Bolivia, perse quattro figli e morì in miseria. José Padilla, ammiraglio nero, fu fucilato per ordine di Bolívar."
+    sintesi: "Ultimo giorno del dispotismo, e primo dello stesso."
+    frase: attribuita
+    verificaFrase: "https://www.primicias.ec/noticias/firmas/ultimo-dia-despotismo-primero-mismo-frases-ecuador"
+    racconto: "Si racconta che la scritta comparve sui muri di Quito. Juana Azurduy, meticcia, combatté in Bolivia, perse quattro figli e morì in miseria. José Padilla, ammiraglio nero, fu fucilato per ordine di Bolívar."
     voce: diretta
     motivi:
       obiettivi: "Terra, fine del tributo, libertà."
@@ -65,8 +70,10 @@ prospettive:
     fonti: [hidalgo, azurduy, lynch]
   - parte: "Gran Bretagna"
     ruolo: terzo
-    sintesi: "L’America spagnola è libera, e se non sbagliamo è inglese."
-    racconto: "Lo scrisse il ministro Canning nel 1824. Migliaia di volontari britannici combatterono con Bolívar. Le banche prestarono milioni a interessi pesanti."
+    sintesi: "L’America spagnola è libera, e se non gestiamo male i nostri affari è inglese."
+    frase: citazione
+    verificaFrase: "https://www.poemhunter.com/george-canning"
+    racconto: "La frase è del ministro degli Esteri Canning, che ottenne il riconoscimento dei nuovi Stati alla fine del 1824. Migliaia di volontari britannici combatterono con Bolívar. Le banche prestarono milioni a interessi pesanti."
     voce: diretta
     motivi:
       obiettivi: "Mercati, argento, meno Francia e Spagna."
@@ -76,6 +83,7 @@ prospettive:
   - parte: "Haiti"
     ruolo: terzo
     sintesi: "Non chiediamo nulla, se non la libertà di tutti."
+    frase: sintesi
     racconto: "Il presidente Pétion aiutò Bolívar due volte. Nel 1826 Haiti non fu invitata al congresso americano di Panama."
     voce: diretta
     motivi:

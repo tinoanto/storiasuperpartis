@@ -32,6 +32,7 @@ prospettive:
   - parte: Contadini dell’Ucraina
     ruolo: vittima
     sintesi: "Ci hanno tolto anche l’ultimo sacco."
+    frase: sintesi
     racconto: "Le testimonianze raccontano squadre che perquisivano le case, villaggi muti, bambini lasciati in città perché qualcuno li sfamasse. Parlarne fu proibito fino agli anni Ottanta."
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: Pastori del Kazakistan
     ruolo: vittima
     sintesi: "Senza bestie, il nomade muore."
+    frase: sintesi
     racconto: "Il sequestro degli animali e l’obbligo di diventare sedentari distrussero in pochi anni una vita millenaria. Centinaia di migliaia fuggirono, anche in Cina. È una tragedia molto meno conosciuta."
     voce: altrui
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Stalin e la dirigenza sovietica
     ruolo: responsabile
     sintesi: "Il piano va rispettato. Chi non consegna è un nemico."
+    frase: sintesi
     racconto: "Nelle lettere Stalin scrisse di temere di perdere l’Ucraina. Il governo ricondusse la crisi al sabotaggio, epurò comunisti e intellettuali ucraini e negò la carestia all’estero."
     voce: diretta
     motivi:
@@ -65,6 +68,7 @@ prospettive:
   - parte: Governi e giornalisti stranieri
     ruolo: terzo
     sintesi: "Si sapeva, e conveniva tacere."
+    frase: sintesi
     racconto: "Il giornalista Gareth Jones raccontò ciò che aveva visto e fu smentito da colleghi più famosi. Il console italiano a Charkiv descrisse la fame nei rapporti, rimasti segreti."
     voce: diretta
     motivi:

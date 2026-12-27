@@ -36,7 +36,9 @@ prospettive:
   - parte: "Repubblicani indonesiani"
     ruolo: vincitore
     sintesi: "Il trasferimento dei poteri avverrà con ordine e nel più breve tempo possibile."
-    racconto: "Il testo fu battuto a macchina di notte. Sukarno e Hatta preferivano trattare. I giovani, i pemuda, rapirono i due per convincerli a proclamare subito."
+    frase: citazione
+    verificaFrase: "https://thejakartapost.com/opinion/2026/08/15/independence-proclamation-sukarno-in-his-own-words"
+    racconto: "È la seconda frase del proclama, battuto a macchina di notte. Sukarno e Hatta preferivano trattare. I giovani, i pemuda, rapirono i due per convincerli a proclamare subito."
     voce: diretta
     motivi:
       obiettivi: "Uno Stato unico."
@@ -46,6 +48,8 @@ prospettive:
   - parte: "Governo e militari olandesi"
     ruolo: responsabile
     sintesi: "Indie perdute, rovina venuta."
+    frase: attribuita
+    verificaFrase: "https://dspace.library.uu.nl/handle/1874/220914"
     racconto: "Era un detto diffuso. Molti credevano di avere ancora un compito. Il primo ministro parlò di eccessi. Un rapporto del 1969 li dichiarò rari."
     voce: diretta
     motivi:
@@ -56,7 +60,8 @@ prospettive:
   - parte: "Soldati olandesi"
     ruolo: terzo
     sintesi: "Eravamo stati occupati, e ora gli occupanti eravamo noi."
-    racconto: "Alcuni lo scrissero nelle lettere a casa. Joop Hueting raccontò i crimini in televisione nel 1969 e ricevette minacce. Poncke Princen passò con gli indonesiani."
+    frase: sintesi
+    racconto: "Alcuni fecero il paragone con i tedeschi in lettere e diari. Joop Hueting raccontò i crimini in televisione nel 1969 e ricevette minacce. Poncke Princen passò con gli indonesiani."
     voce: diretta
     motivi:
       obiettivi: "Tornare."
@@ -65,17 +70,19 @@ prospettive:
     fonti: [hueting]
   - parte: "Villaggi e vedove"
     ruolo: vittima
-    sintesi: "Li misero in fila nel campo. Mio marito aveva appena seminato."
+    sintesi: "Uccisero gli uomini del villaggio, e noi restammo vedove."
+    frase: sintesi
     racconto: "Le vedove di Rawagede fecero causa allo Stato e vinsero nel 2011."
     voce: diretta
     motivi:
       obiettivi: "Riconoscimento."
-      timori: "L’elicottero e la pattuglia."
+      timori: "La pattuglia."
       convinzioni: "Non era un combattente."
     fonti: [rawagede]
   - parte: "Olandesi, euroasiatici e molucchesi"
     ruolo: vittima
     sintesi: "Usciti dal campo giapponese, avevamo paura della strada."
+    frase: sintesi
     racconto: "Il periodo detto Bersiap, stai pronto, lasciò ferite. Oltre 300.000 persone lasciarono un paese dove erano nate. I soldati molucchesi rimasero in Olanda in baracche."
     voce: diretta
     motivi:
@@ -102,7 +109,7 @@ conseguenze:
     - {testo: "Nel 2020 il re e nel 2022 il primo ministro olandese chiedono scusa.", fonti: [rutte]}
 lettura:
   testo:
-    - "Molti soldati olandesi avevano passato la guerra nascosti dai tedeschi. Mandati a Giava, bruciarono case e chiesero dove fossero i terroristi. Qualcuno riconobbe la scena, e lo scrisse a sua madre."
+    - "Molti soldati olandesi avevano passato la guerra nascosti dai tedeschi. Mandati a Giava, bruciarono case e chiesero dove fossero i terroristi. Qualcuno riconobbe la scena, e lo scrisse nel diario."
     - "Le uccisioni di civili olandesi ed euroasiatici furono crimini. Per mezzo secolo in Olanda servirono a spiegare gli altri. La ricerca del 2022 le racconta e conclude che la guerra coloniale aveva altre ragioni."
   fonti: [proclama, rawagede, hueting, odgoi, vickers]
 collegati:

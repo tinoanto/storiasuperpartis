@@ -37,6 +37,8 @@ prospettive:
   - parte: Solimano e la corte ottomana
     ruolo: vincitore
     sintesi: Io, sultano dei sultani, distributore di corone.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Franco-Ottoman_alliance"
     racconto: "Così apre la lettera al re di Francia Francesco I, prigioniero che gli chiedeva aiuto. Il diario di campagna annota i prigionieri uccisi e la pioggia con lo stesso tono. Come poeta scrisse che nessuna potenza vale un respiro in salute."
     voce: diretta
     motivi:
@@ -47,6 +49,7 @@ prospettive:
   - parte: Ungheresi
     ruolo: sconfitto
     sintesi: In un’ora e mezza perdemmo il re, i vescovi e il regno.
+    frase: sintesi
     racconto: "Il cancelliere Brodarics era presente a Mohács. Descrive un esercito partito senza aspettare rinforzi. I nobili avevano appena schiacciato una rivolta contadina e legato i contadini alla terra. Poi il paese fu diviso in tre."
     voce: diretta
     motivi:
@@ -57,6 +60,7 @@ prospettive:
   - parte: Sudditi cristiani ed ebrei
     ruolo: terzo
     sintesi: Paghiamo di più, e possiamo restare ciò che siamo.
+    frase: sintesi
     racconto: "Pagavano una tassa speciale e avevano meno diritti dei musulmani. Avevano però tribunali e culto propri. Canti balcanici maledicono il giorno in cui fu preso il figlio. Alcuni di quei figli diventarono gran visir."
     voce: altrui
     motivi:
@@ -66,7 +70,8 @@ prospettive:
     fonti: [devshirme, inalcik]
   - parte: Persone ridotte in schiavitù
     ruolo: vittima
-    sintesi: Ci contarono sul molo come bestiame.
+    sintesi: Presi nelle razzie e venduti lontano da casa.
+    frase: sintesi
     racconto: "Nel 1544 la flotta di Barbarossa prese quasi tutti gli abitanti di Lipari, forse 9.000. Altri venivano dalle razzie dei tatari di Crimea. Anche nel mondo cristiano c’erano schiavi musulmani, alle galere di Spagna, Malta e Toscana."
     voce: altrui
     motivi:
@@ -77,6 +82,7 @@ prospettive:
   - parte: Hürrem, già schiava
     ruolo: terzo
     sintesi: Da ragazza rapita a moglie del sultano.
+    frase: sintesi
     racconto: "Catturata probabilmente nell’attuale Ucraina, fu liberata e sposata, contro ogni usanza. Fondò scuole e mense. I nemici la chiamarono strega e la incolparono della morte di Mustafa."
     voce: diretta
     motivi:

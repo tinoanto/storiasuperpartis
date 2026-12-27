@@ -33,7 +33,9 @@ prospettive:
   - parte: Confucio e i suoi discepoli
     ruolo: protagonista
     sintesi: Non fare agli altri ciò che non vuoi per te.
-    racconto: "Cercò per anni un principe che lo ascoltasse, senza molto successo. Accettò allievi anche poveri. Voleva governanti educati alla benevolenza, dentro una gerarchia ordinata."
+    frase: attribuita
+    verificaFrase: "https://wist.info/confucius/12270/"
+    racconto: "Così nei Dialoghi, messi per iscritto dai discepoli. Confucio cercò per anni un principe che lo ascoltasse, senza molto successo. Accettò allievi anche poveri. Voleva governanti educati alla benevolenza, dentro una gerarchia ordinata."
     voce: diretta
     motivi:
       obiettivi: "Restaurare i riti e la fiducia dei primi Zhou."
@@ -44,6 +46,7 @@ prospettive:
   - parte: Mozi e i moisti
     ruolo: terzo
     sintesi: Cura per tutti, senza parti.
+    frase: sintesi
     racconto: "Forse artigiani, criticarono funerali costosi, musica di corte e guerre di conquista. La loro scuola aiutava anche le città assediate a difendersi."
     voce: diretta
     motivi:
@@ -54,7 +57,9 @@ prospettive:
   - parte: Laozi e Zhuangzi
     ruolo: terzo
     sintesi: Più leggi si fanno, più ladri ci sono.
-    racconto: "I loro testi diffidano di re, virtù esibite e grandi progetti. Zhuangzi racconta di aver rifiutato un’alta carica: meglio una tartaruga viva nel fango che una sacra nel tempio."
+    frase: citazione
+    verificaFrase: "https://en.wikisource.org/wiki/Tao_Te_Ching_(James_Legge)"
+    racconto: "La frase è nel capitolo 57 del libro attribuito a Laozi. I loro testi diffidano di re, virtù esibite e grandi progetti. Zhuangzi racconta di aver rifiutato un’alta carica: meglio una tartaruga viva nel fango che una sacra nel tempio."
     voce: diretta
     motivi:
       obiettivi: "Vivere secondo la via naturale delle cose."
@@ -63,8 +68,10 @@ prospettive:
     fonti: [guodian, zhuangzi]
   - parte: Shang Yang e i teorici della legge
     ruolo: vincitore
-    sintesi: Se il popolo è forte lo Stato è debole.
-    racconto: "Volevano contadini e soldati, non filosofi. Shang Yang tolse privilegi ai nobili, e questi lo fecero uccidere alla morte del suo principe. Le sue leggi restarono."
+    sintesi: Se il popolo è debole lo Stato è forte.
+    frase: citazione
+    verificaFrase: "https://ctext.org/shang-jun-shu/weakening-the-people"
+    racconto: "Così il Libro del signore di Shang, in gran parte opera di seguaci. Volevano contadini e soldati, non filosofi. Shang Yang tolse privilegi ai nobili, e questi lo fecero uccidere alla morte del suo principe. Le sue leggi restarono."
     voce: diretta
     motivi:
       obiettivi: "Uno Stato ricco e un esercito invincibile."
@@ -74,6 +81,8 @@ prospettive:
   - parte: Contadini
     ruolo: vittima
     sintesi: Grosso ratto, non mangiare il nostro miglio.
+    frase: citazione
+    verificaFrase: "https://ctext.org/book-of-poetry/shuo-shu"
     racconto: "Così un canto del Classico delle odi, letto da sempre come protesta contro chi riscuote. Chi canta minaccia di andarsene in una terra felice."
     voce: diretta
     motivi:

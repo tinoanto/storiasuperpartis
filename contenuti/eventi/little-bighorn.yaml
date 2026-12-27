@@ -32,6 +32,7 @@ prospettive:
   - parte: Lakota, Cheyenne del Nord e Arapaho
     ruolo: vincitore
     sintesi: I soldati attaccarono il nostro campo e noi difendemmo le famiglie.
+    frase: sintesi
     racconto: I testimoni ricordano la sorpresa, donne e bambini in fuga e una reazione rapida guidata tra gli altri da Cavallo Pazzo e Gall. Toro Seduto aveva avuto una visione di soldati che cadevano nel campo. Wooden Leg descrive un combattimento confuso, non un’ultima resistenza eroica.
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: Esercito e opinione pubblica degli Stati Uniti
     ruolo: sconfitto
     sintesi: Un eroe e i suoi uomini massacrati da un nemico soverchiante.
+    frase: sintesi
     racconto: La notizia arrivò intorno al centenario dell’indipendenza. Stampa, quadri e spettacoli trasformarono Custer in martire, opera sostenuta a lungo dalla vedova Elizabeth. Altri, già allora, lo accusarono di imprudenza.
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Esploratori crow e arikara
     ruolo: terzo
     sintesi: Combattemmo con l’esercito contro nemici che minacciavano il nostro popolo.
+    frase: sintesi
     racconto: Per i Crow i Lakota erano rivali che avevano occupato le loro terre. Allearsi con gli Stati Uniti sembrava il modo migliore per salvarsi. Gli esploratori avvertirono Custer della dimensione del campo.
     voce: altrui
     motivi:

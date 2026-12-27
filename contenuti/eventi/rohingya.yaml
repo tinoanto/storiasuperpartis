@@ -34,6 +34,7 @@ prospettive:
   - parte: Rohingya
     ruolo: vittima
     sintesi: "Siamo di qui, e ci chiamano stranieri."
+    frase: sintesi
     racconto: "I sopravvissuti raccontarono uccisioni, stupri di gruppo e case incendiate con le persone dentro. Molti vivono ancora nel più grande campo profughi del mondo."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Forze armate del Myanmar
     ruolo: responsabile
     sintesi: "Abbiamo risposto a terroristi stranieri."
+    frase: sintesi
     racconto: "Il comandante in capo parlò di un lavoro lasciato incompiuto. Un’inchiesta interna ammise pochi casi di abusi e assolse l’istituzione."
     voce: altrui
     motivi:
@@ -55,7 +57,9 @@ prospettive:
   - parte: Governo civile di Aung San Suu Kyi
     ruolo: responsabile
     sintesi: "Un quadro incompleto e fuorviante."
-    racconto: "La premio Nobel per la pace difese il Paese all’Aia nel 2019: ammise possibili eccessi, negò l’intento di genocidio. Nel 2021 lo stesso esercito la arrestò con un golpe."
+    frase: citazione
+    verificaFrase: "https://www.aljazeera.com/news/2019/12/12/transcript-aung-san-suu-kyis-speech-at-the-icj-in-full"
+    racconto: "Così la premio Nobel per la pace definì le accuse all’Aia nel 2019. Ammise possibili eccessi, negò l’intento di genocidio. Nel 2021 lo stesso esercito la arrestò con un golpe."
     voce: diretta
     motivi:
       obiettivi: "Conservare il fragile governo civile e il consenso popolare."
@@ -66,6 +70,7 @@ prospettive:
   - parte: Buddhisti rakhine e indù della regione
     ruolo: terzo
     sintesi: "Poveri anche noi, e ignorati."
+    frase: sintesi
     racconto: "I rakhine lamentano a loro volta l’oppressione del governo centrale. Alcuni parteciparono alle violenze. Secondo Amnesty l’ARSA uccise fino a 99 indù, tra cui donne e bambini."
     voce: diretta
     motivi:

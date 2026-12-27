@@ -35,8 +35,9 @@ bilancio:
 prospettive:
   - parte: "Espulsi tedeschi"
     ruolo: vittima
-    sintesi: "Avevo dieci minuti e una valigia di trenta chili."
-    racconto: "Una bambina di Slesia ricorda la bambola consegnata a un soldato. Molti avevano applaudito Hitler, altri no. In Germania furono chiamati zingari e mal sopportati."
+    sintesi: "Dovemmo lasciare la casa in pochi minuti, con quello che si poteva portare."
+    frase: sintesi
+    racconto: "Molti avevano applaudito Hitler, altri no. In Germania furono chiamati zingari e mal sopportati."
     voce: diretta
     motivi:
       obiettivi: "Tornare."
@@ -46,6 +47,7 @@ prospettive:
   - parte: "Polacchi e cechi"
     ruolo: responsabile
     sintesi: "Abbiamo contato i nostri morti. Che se ne vadano."
+    frase: sintesi
     racconto: "Il presidente Beneš aveva promesso di liquidare la questione tedesca. La Polonia aveva perso quasi un abitante su cinque. Molti che cacciavano erano stati in campo."
     voce: diretta
     motivi:
@@ -55,7 +57,8 @@ prospettive:
     fonti: [benes, prawda]
   - parte: "Polacchi dell’Est"
     ruolo: vittima
-    sintesi: "Entrai in una casa con i piatti di un’altra."
+    sintesi: "Fummo mandati in case da cui altri venivano cacciati."
+    frase: sintesi
     racconto: "Circa un milione e mezzo di polacchi dovette lasciare le terre passate all’Unione Sovietica. Alcuni convissero per mesi con la famiglia tedesca che aspettava il treno."
     voce: altrui
     motivi:
@@ -66,7 +69,9 @@ prospettive:
   - parte: "Alleati"
     ruolo: terzo
     sintesi: "Si farà piazza pulita."
-    racconto: "Churchill lo disse nel dicembre 1944. Citò con favore lo scambio tra Grecia e Turchia. Funzionari britannici, vedendo i treni a Berlino, scrissero che somigliava a ciò che si processava a Norimberga."
+    frase: citazione
+    verificaFrase: "https://mzv.gov.cz/file/198503/Churchill.pdf"
+    racconto: "Churchill lo disse nel dicembre 1944. Citò con favore lo scambio tra Grecia e Turchia. A Potsdam gli Alleati chiesero trasferimenti ordinati e umani. Spesso non lo furono."
     voce: diretta
     motivi:
       obiettivi: "Confini stabili, accordo con Stalin."
@@ -75,7 +80,8 @@ prospettive:
     fonti: [churchill, potsdam]
   - parte: "Chi protestò"
     ruolo: osservatore
-    sintesi: "Se si perde il senso di quello che si fa, abbiamo perso la guerra."
+    sintesi: "Anche i figli dei nemici vanno trattati da persone."
+    frase: sintesi
     racconto: "L’editore ebreo inglese Victor Gollancz raccolse aiuti per i bambini tedeschi. Il ceco Přemysl Pitter accolse insieme bambini ebrei e tedeschi."
     voce: diretta
     interessi: "Trattare da persone anche i figli dei nemici."

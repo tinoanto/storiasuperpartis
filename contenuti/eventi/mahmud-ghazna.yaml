@@ -35,7 +35,9 @@ prospettive:
   - parte: Mahmud e la sua corte
     ruolo: vincitore
     sintesi: Distruttore di idoli, non venditore di idoli.
-    racconto: "Rispose così a chi gli offriva un riscatto per la statua, narra un poeta persiano due secoli dopo. Poeti contemporanei come Farrukhi lodavano insieme pietà e bottino."
+    frase: attribuita
+    verificaFrase: "https://1cademy.com/node/the-allegory-of-mahmud-and-laat-spiritual-integrity-over-material-wealth/lLEVgdjCH3u7VYzGZPnz"
+    racconto: "Rispose così a chi gli offriva un riscatto per la statua, narra il poeta persiano Attar quasi due secoli dopo. Poeti contemporanei come Farrukhi lodavano insieme pietà e bottino."
     voce: diretta
     motivi:
       obiettivi: "Oro, elefanti, schiavi, prestigio."
@@ -44,8 +46,10 @@ prospettive:
     fonti: [utbi, farrukhi, thapar]
   - parte: Popolazioni e regni dell’India del nord
     ruolo: vittima
-    sintesi: Le loro ricchezze sparse come polvere, e il rancore è rimasto.
-    racconto: "Lo osserva al-Biruni, non un indiano. Poemi e iscrizioni del Gujarat del secolo seguente parlano di pellegrinaggi e di restauri a Somnath, e quasi tacciono del saccheggio. Perché, è discusso."
+    sintesi: Gli indù divennero come atomi di polvere sparsi in ogni direzione.
+    frase: citazione
+    verificaFrase: "https://en.wikiquote.org/wiki/Mahmud_of_Ghazni"
+    racconto: "Lo scrive al-Biruni, non un indiano. Poemi e iscrizioni del Gujarat del secolo seguente parlano di pellegrinaggi e di restauri a Somnath, e quasi tacciono del saccheggio. Perché, è discusso."
     voce: altrui
     motivi:
       obiettivi: "Difendere città, santuari, famiglie. I re, anche il proprio primato sui vicini."
@@ -54,14 +58,17 @@ prospettive:
     fonti: [birunifonte, veraval, thapar]
   - parte: Al-Biruni
     ruolo: osservatore
-    sintesi: Ha rovinato la prosperità del paese.
-    racconto: "Scienziato portato a Ghazna dopo la conquista della sua patria, imparò il sanscrito e studiò con maestri indiani. Scrisse un’opera sull’India cercando di riferire, non di attaccare. Diede ai saccheggi la colpa dell’odio verso i musulmani."
+    sintesi: Mahmud rovinò del tutto la prosperità del paese.
+    frase: citazione
+    verificaFrase: "https://en.wikiquote.org/wiki/Mahmud_of_Ghazni"
+    racconto: "Così scrisse al-Biruni del suo sovrano. Scienziato portato a Ghazna dopo la conquista della sua patria, imparò il sanscrito e studiò con maestri indiani. Scrisse un’opera sull’India cercando di riferire, non di attaccare. Diede ai saccheggi la colpa dell’odio verso i musulmani."
     voce: diretta
     interessi: "Dipendeva dal sultano, e lo scrisse quando era già morto."
     fonti: [birunifonte]
   - parte: Ismailiti e sciiti
     ruolo: vittima
     sintesi: Musulmani, uccisi da chi diceva di combattere gli infedeli.
+    frase: sintesi
     racconto: "Erano legati ai califfi fatimidi, rivali di Baghdad. Per Mahmud erano eretici e agenti nemici."
     voce: altrui
     motivi:
@@ -71,8 +78,10 @@ prospettive:
     fonti: [gardizi, bosworth]
   - parte: Impero britannico e politica moderna
     ruolo: osservatore
-    sintesi: Abbiamo vendicato un insulto di ottocento anni.
-    racconto: "Nel 1842 il governatore Ellenborough fece portare da Ghazni presunte porte di Somnath. Non venivano da lì. Nel 1990 da Somnath partì una marcia nazionalista che precedette la distruzione della moschea di Ayodhya."
+    sintesi: L’insulto di ottocento anni è finalmente vendicato.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/The_Proclamation_of_the_Gates"
+    racconto: "Lo proclamò nel 1842 il governatore Ellenborough, che fece portare da Ghazni presunte porte di Somnath. Non venivano da lì. Nel 1990 da Somnath partì una marcia nazionalista che precedette la distruzione della moschea di Ayodhya."
     voce: diretta
     interessi: "Agli inglesi conveniva apparire protettori degli indù. Ai nazionalisti, un torto antico da riparare su vicini di oggi."
     fonti: [ellenborough, thapar]

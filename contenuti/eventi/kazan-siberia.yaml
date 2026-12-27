@@ -36,6 +36,7 @@ prospettive:
   - parte: Ivan IV e Mosca
     ruolo: vincitore
     sintesi: Un regno cristiano vendicato.
+    frase: sintesi
     racconto: "L’opera detta Storia di Kazan racconta l’assedio come una guerra santa. Loda anche il coraggio dei tatari e piange la regina Söyembikä portata via prigioniera. Ivan fece costruire San Basilio per ricordare la vittoria."
     voce: diretta
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: Tatari di Kazan
     ruolo: sconfitto
     sintesi: Meglio morire tutti che ricevere il suo governatore.
+    frase: sintesi
     racconto: "L’imam Kul Sharif morì combattendo con i suoi studenti. Scrivendo dell’assedio fallito del 1550, l’autore detto Sharifi si affidava ancora a Dio e agli Ottomani. Dopo, i lamenti popolari cantano la città perduta. Ogni ottobre alcuni tatari commemorano i caduti."
     voce: diretta
     motivi:
@@ -56,8 +58,10 @@ prospettive:
     fonti: [sharifi, kurbskij]
   - parte: Khan Kuchum
     ruolo: sconfitto
-    sintesi: La Siberia non l’ho data io. L’avete presa voi.
-    racconto: "Così scrisse allo zar negli anni 1590, cieco e in fuga, rifiutando di trasferirsi a Mosca con una rendita. Anche lui aveva preso il trono con la forza e imposto tributi e islam a khanty e mansi."
+    sintesi: La Siberia non l’ho ceduta io, e non cederò di mia volontà la mia libertà.
+    frase: attribuita
+    verificaFrase: "https://mtss.ru/pages/f_bajram/zav_sib_han.html"
+    racconto: "È la risposta allo zar che gli viene attribuita, di data discussa. Negli anni 1590, cieco e in fuga, rifiutò di trasferirsi a Mosca con una rendita. Anche lui aveva preso il trono con la forza e imposto tributi e islam a khanty e mansi."
     voce: diretta
     motivi:
       obiettivi: "Riavere il fiume Irtyš e i figli prigionieri."
@@ -67,6 +71,7 @@ prospettive:
   - parte: Popoli della Siberia
     ruolo: vittima
     sintesi: Portiamo gli zibellini, e non ci rendono i nostri vecchi.
+    frase: sintesi
     racconto: "Petizioni di jacuti ed evenki, tradotte da scrivani russi, denunciano esattori che prendevano il tributo due volte, picchiavano gli ostaggi e rapivano le donne. Alcuni gruppi usarono i russi contro i vicini. Altri fuggirono o si ribellarono."
     voce: diretta
     motivi:

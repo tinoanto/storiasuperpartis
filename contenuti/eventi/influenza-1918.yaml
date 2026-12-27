@@ -35,7 +35,9 @@ prospettive:
   - parte: "Malati e famiglie"
     ruolo: vittima
     sintesi: "Il Gange era gonfio di corpi."
-    racconto: "Il poeta indiano Nirala perse in poche settimane la moglie e quasi tutta la famiglia. In Alaska villaggi interi morirono. A Brevig Mission morirono 72 abitanti su 80."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/1918_flu_pandemic_in_India"
+    racconto: "Lo scrisse nelle memorie il poeta indiano Nirala, che perse in poche settimane la moglie e quasi tutta la famiglia. In Alaska villaggi interi morirono. A Brevig Mission morirono 72 abitanti su 80."
     voce: diretta
     motivi:
       obiettivi: "Un dottore, un po’ di legna."
@@ -45,6 +47,7 @@ prospettive:
   - parte: "Medici e infermiere"
     ruolo: osservatore
     sintesi: "Abbiamo visto morire tanti, e non sapevamo di che cosa."
+    frase: sintesi
     racconto: "Molti cercavano un batterio sbagliato. Quello che servì di più furono aria, acqua e qualcuno accanto. In molte città le infermiere nere e le suore furono chiamate solo quando mancarono le altre."
     voce: diretta
     interessi: "Capire e assistere. Non avevano antibiotici né vaccini adatti."
@@ -52,6 +55,7 @@ prospettive:
   - parte: "Governi in guerra"
     ruolo: responsabile
     sintesi: "Niente che possa allarmare."
+    frase: sintesi
     racconto: "In Italia si vietò di suonare le campane a morto e ai giornali di pubblicare gli elenchi. Navi cariche di truppe partirono con i malati a bordo. Il presidente Wilson non ne parlò mai in pubblico."
     voce: diretta
     motivi:
@@ -62,7 +66,8 @@ prospettive:
   - parte: "Colonizzati"
     ruolo: vittima
     sintesi: "Il governo si prese i medici e ci lasciò la febbre."
-    racconto: "Un giornale legato a Gandhi scrisse che in un paese civile non si sarebbe lasciata morire tanta gente senza soccorsi. In Samoa il ricordo alimentò il movimento per l’indipendenza."
+    frase: sintesi
+    racconto: "Un giornale legato a Gandhi accusò il governo di aver lasciato morire milioni di persone. In Samoa il ricordo alimentò il movimento per l’indipendenza."
     voce: diretta
     motivi:
       obiettivi: "Cure, poi autogoverno."

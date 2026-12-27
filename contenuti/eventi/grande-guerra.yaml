@@ -37,6 +37,8 @@ prospettive:
   - parte: "Soldati"
     ruolo: vittima
     sintesi: "Il mio argomento è la guerra, e la pietà della guerra."
+    frase: citazione
+    verificaFrase: "https://poets.org/text/preface-poems-wilfred-owen"
     racconto: "Lo scrisse Wilfred Owen, ucciso una settimana prima dell’armistizio. A Natale del 1914 inglesi e tedeschi cantarono insieme. Nel 1917 metà delle divisioni francesi si ammutinò. In Italia circa 750 soldati furono fucilati dopo un processo, altri senza."
     voce: diretta
     motivi:
@@ -46,8 +48,10 @@ prospettive:
     fonti: [owen, plotone]
   - parte: "Governi e comandi"
     ruolo: responsabile
-    sintesi: "Vinceremo perché resisteremo un quarto d’ora di più."
-    racconto: "I generali cercavano una breccia che non veniva. Cadorna attribuì Caporetto alla viltà dei soldati. Molti ministri persero figli al fronte."
+    sintesi: "Vince chi sa credere, un quarto d’ora più dell’avversario, di non essere vinto."
+    frase: citazione
+    verificaFrase: "https://www.laculturegenerale.com/citations-de-clemenceau/"
+    racconto: "Lo disse Clemenceau ai deputati l’8 marzo 1918. I generali cercavano una breccia che non veniva. Cadorna attribuì Caporetto alla viltà dei soldati. Molti ministri persero figli al fronte."
     voce: diretta
     motivi:
       obiettivi: "Vittoria totale, che ripagasse i morti."
@@ -56,8 +60,10 @@ prospettive:
     fonti: [cadorna, trattati]
   - parte: "Popoli delle colonie"
     ruolo: terzo
-    sintesi: "Il mondo intero sta combattendo, e noi non sappiamo perché."
-    racconto: "Lettere di soldati indiani parlano di campi di sangue e di donne francesi gentili. Più di un milione di indiani servì all’estero. Il deputato senegalese Diagne reclutò in cambio di cittadinanza. In Nyasaland John Chilembwe insorse: ci chiamano a morire per una causa non nostra."
+    sintesi: "Questa non è guerra. È la fine del mondo."
+    frase: citazione
+    verificaFrase: "https://www.newslaundry.com/2014/08/05/letters-from-the-great-war"
+    racconto: "Lo scrisse un soldato indiano ferito, da un ospedale inglese, nel gennaio 1915. Altre lettere parlano di donne francesi gentili. Più di un milione di indiani servì all’estero. Il deputato senegalese Diagne reclutò in cambio di cittadinanza. In Nyasaland John Chilembwe scrisse che gli africani erano «invitati a versare il loro sangue innocente», poi insorse."
     voce: diretta
     motivi:
       obiettivi: "Diritti, paga, rispetto."
@@ -66,7 +72,8 @@ prospettive:
     fonti: [indiani, chilembwe]
   - parte: "Civili e donne"
     ruolo: vittima
-    sintesi: "Metà del pane è segatura."
+    sintesi: "Nel pane c’è anche la segatura."
+    frase: sintesi
     racconto: "In Germania l’inverno del 1917 fu quello delle rape. Milioni di donne entrarono in fabbrica. A Torino, nell’agosto 1917, una protesta per il pane finì con circa cinquanta morti."
     voce: diretta
     motivi:
@@ -77,6 +84,8 @@ prospettive:
   - parte: "Chi disse no"
     ruolo: osservatore
     sintesi: "L’inutile strage."
+    frase: citazione
+    verificaFrase: "https://www.vatican.va/content/benedict-xv/it/apost_exhortations/documents/hf_ben-xv_exh_19170801_des-le-debut.pdf"
     racconto: "Così Benedetto XV ai governi nel 1917. Nessuno accettò la sua proposta. A Zimmerwald pochi socialisti di paesi nemici firmarono insieme. Migliaia di obiettori furono incarcerati."
     voce: diretta
     interessi: "Una pace senza annessioni. Furono accusati di aiutare il nemico."
@@ -102,7 +111,7 @@ conseguenze:
     - {testo: "Nelle colonie cresce la richiesta di indipendenza.", fonti: [chilembwe, indiani]}
 lettura:
   testo:
-    - "Ognuno combatteva per difendersi, lo dicevano tutti, e molti ci credevano. Il soldato indiano che chiedeva perché fece una domanda a cui i suoi ufficiali non avevano risposta migliore dei nemici."
+    - "Ognuno combatteva per difendersi, lo dicevano tutti, e molti ci credevano. Chi, nelle colonie, chiedeva perché combattere fece una domanda a cui gli ufficiali non avevano risposta migliore dei nemici."
     - "L’espressione inutile strage è di un papa che scontentò tutti. La strage non fu inutile per chi si divise le terre. Lo fu per quasi tutti quelli che le bagnarono."
   fonti: [owen, indiani, chilembwe, papa, strachan]
 collegati:

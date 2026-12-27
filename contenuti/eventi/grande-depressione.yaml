@@ -35,6 +35,8 @@ prospettive:
   - parte: "Banchieri e governi dell’oro"
     ruolo: responsabile
     sintesi: "Liquidate il lavoro, liquidate le azioni, liquidate gli agricoltori."
+    frase: attribuita
+    verificaFrase: "https://mises.org/online-book/americas-great-depression/8-depression-begins-president-hoover-takes-command"
     racconto: "Così il ministro Mellon secondo le memorie del presidente Hoover, che lo riferì per prenderne le distanze. Molti credevano davvero che la crisi purgasse gli eccessi."
     voce: diretta
     motivi:
@@ -44,8 +46,9 @@ prospettive:
     fonti: [mellon, eichengreen]
   - parte: "Disoccupati e contadini"
     ruolo: vittima
-    sintesi: "Mio padre lasciò di camminare dritto."
-    racconto: "Lo storico orale Studs Terkel raccolse queste voci. Dorothea Lange fotografò famiglie in fuga dalle tempeste di polvere. In molti si vergognavano, come se fosse colpa loro."
+    sintesi: "Chi perdeva il lavoro perdeva anche la fiducia in sé."
+    frase: sintesi
+    racconto: "Lo storico orale Studs Terkel raccolse le voci di molti di loro. Dorothea Lange fotografò famiglie in fuga dalle tempeste di polvere. In molti si vergognavano, come se fosse colpa loro."
     voce: diretta
     motivi:
       obiettivi: "Un lavoro."
@@ -55,7 +58,9 @@ prospettive:
   - parte: "Roosevelt e i riformatori"
     ruolo: vincitore
     sintesi: "L’unica cosa di cui dobbiamo aver paura è la paura."
-    racconto: "Provarono molte cose, anche contraddittorie. Per avere i voti del Sud esclusero braccianti e domestiche, in gran parte neri, da molte tutele."
+    frase: citazione
+    verificaFrase: "https://avalon.law.yale.edu/20th_century/froos1.asp"
+    racconto: "Lo disse Roosevelt entrando in carica, il 4 marzo 1933. I suoi provarono molte cose, anche contraddittorie. Per avere i voti del Sud esclusero braccianti e domestiche, in gran parte neri, da molte tutele."
     voce: diretta
     motivi:
       obiettivi: "Salvare il capitalismo correggendolo."
@@ -65,6 +70,7 @@ prospettive:
   - parte: "Paesi esportatori e colonie"
     ruolo: vittima
     sintesi: "Il prezzo si decide a Londra, la fame resta qui."
+    frase: sintesi
     racconto: "Il Cile perse gran parte delle esportazioni. In Vietnam e in Birmania contadini rovinati insorsero e furono repressi. Il Brasile distrusse milioni di sacchi di caffè."
     voce: altrui
     motivi:
@@ -75,7 +81,9 @@ prospettive:
   - parte: "Economisti critici"
     ruolo: osservatore
     sintesi: "Nel lungo periodo siamo tutti morti."
-    racconto: "Keynes chiese di spendere proprio quando tutti tagliavano. Milton Friedman, decenni dopo, accusò la banca centrale di aver lasciato sparire la moneta."
+    frase: citazione
+    verificaFrase: "https://gutenberg.org/cache/epub/65278/pg65278-images.html"
+    racconto: "Lo scrisse Keynes già nel 1923, contro chi aspettava che tutto si aggiustasse da solo. Nella crisi chiese di spendere proprio quando tutti tagliavano. Milton Friedman, decenni dopo, accusò la banca centrale di aver lasciato sparire la moneta."
     voce: diretta
     interessi: "Capire come evitarla ancora."
     fonti: [keynes, friedman]

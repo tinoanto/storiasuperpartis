@@ -28,6 +28,7 @@ prospettive:
   - parte: Maometto e i primi credenti
     ruolo: vincitore
     sintesi: "Abbiamo lasciato tutto per servire l’unico Dio."
+    frase: sintesi
     racconto: "Il Corano loda chi ha lasciato casa e beni per la fede e chi ha dato ospitalità. La tradizione racconta la fuga, il rifugio in una grotta, la fratellanza tra emigrati e medinesi."
     voce: diretta
     motivi:
@@ -39,6 +40,7 @@ prospettive:
   - parte: Clan dominanti della Mecca
     ruolo: sconfitto
     sintesi: "Divide le famiglie e offende gli dèi dei nostri padri."
+    frase: sintesi
     racconto: "Le loro obiezioni compaiono nel Corano, riportate per essere confutate. Molti si convertirono nel 630, e alcuni dei loro discendenti guidarono poi l’impero islamico."
     voce: altrui
     motivi:
@@ -49,6 +51,7 @@ prospettive:
   - parte: Tribù ebraiche di Medina
     ruolo: vittima
     sintesi: "Alleati nel patto, poi esclusi."
+    frase: sintesi
     racconto: "Compaiono nel patto come comunità con la propria religione. Le fonti raccontano poi l’espulsione di due tribù e la strage della terza. Sulla dimensione dei fatti gli storici discutono."
     voce: altrui
     motivi:
@@ -60,6 +63,8 @@ prospettive:
   - parte: Vicini bizantini e persiani
     ruolo: osservatore
     sintesi: "È apparso un profeta tra i Saraceni."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Doctrina_Jacobi"
     racconto: "Un testo cristiano ambientato nel 634 cita con diffidenza un profeta che annuncia le chiavi del paradiso. È forse tra le prime menzioni esterne, ma la data di composizione è discussa."
     voce: diretta
     interessi: "Capire una minaccia improvvisa, spesso letta come castigo divino."

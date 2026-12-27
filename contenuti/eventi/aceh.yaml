@@ -34,6 +34,7 @@ prospettive:
   - parte: "Combattenti di Aceh"
     ruolo: sconfitto
     sintesi: "Meglio morire che vivere sotto gli infedeli."
+    frase: sintesi
     racconto: "Il poema Hikayat Prang Sabi prometteva il paradiso ai caduti. Era vietato possederne una copia. Cut Nyak Dhien combatté per anni dopo la morte del marito, e quasi cieca fu tradita da un compagno impietosito."
     voce: altrui
     motivi:
@@ -44,7 +45,8 @@ prospettive:
   - parte: "Governo e ufficiali olandesi"
     ruolo: responsabile
     sintesi: "Le nostre truppe hanno fatto il loro dovere."
-    racconto: "Così nei rapporti. Il tenente Kempees pubblicò le foto dei villaggi conquistati in un libro celebrativo. In patria Van Heutsz ebbe monumenti."
+    frase: sintesi
+    racconto: "Era la posizione ufficiale. Il tenente Kempees pubblicò le foto dei villaggi conquistati in un libro celebrativo. In patria Van Heutsz ebbe monumenti."
     voce: diretta
     motivi:
       obiettivi: "Completare l’arcipelago, vendicare le sconfitte."
@@ -54,6 +56,7 @@ prospettive:
   - parte: "Snouck Hurgronje"
     ruolo: terzo
     sintesi: "Colpite i religiosi e trattate con i nobili."
+    frase: sintesi
     racconto: "Islamista di fama, aveva vissuto alla Mecca fingendosi convertito, o convertendosi. Il suo sapere guidò la guerra. Poi criticò le stragi di Van Daalen."
     voce: diretta
     motivi:
@@ -63,8 +66,9 @@ prospettive:
     fonti: [snouck]
   - parte: "Critici in Olanda"
     ruolo: osservatore
-    sintesi: "Sono fatti che gridano al cielo."
-    racconto: "In parlamento qualcuno paragonò le truppe agli unni. Già nel 1872 Multatuli aveva scritto al re che la guerra era cercata con pretesti. Un ufficiale, Wekker, descrisse in forma anonima le esecuzioni."
+    sintesi: "In Aceh si uccidono civili, e va fermato."
+    frase: sintesi
+    racconto: "In parlamento Van Daalen fu paragonato al duca d’Alba. Già nel 1872 Multatuli aveva scritto al re che la guerra era cercata con pretesti. Un ufficiale, Wekker, descrisse in forma anonima le esecuzioni."
     voce: diretta
     interessi: "Fermare la vergogna, o almeno il costo."
     fonti: [multatuli, wekker]

@@ -29,6 +29,7 @@ prospettive:
   - parte: Minatori e fonditori
     ruolo: protagonista
     sintesi: Dalla pietra verde esce il sole.
+    frase: sintesi
     racconto: Sceglievano minerali colorati, raggiungevano oltre mille gradi soffiando con cannelli o mantici e ripetevano una ricetta appresa. A Rudna Glava e Ai Bunar scavarono pozzi profondi.
     voce: diretta
     motivi:
@@ -38,7 +39,8 @@ prospettive:
     fonti: [radivojevic, roberts]
   - parte: Persone sepolte con l’oro a Varna
     ruolo: vincitore
-    sintesi: Mi riconoscerete anche da morto.
+    sintesi: L’oro dice chi eri, anche dopo la morte.
+    frase: sintesi
     racconto: L’uomo della tomba 43 aveva uno scettro e circa novecento oggetti d’oro. È stato interpretato come principe, sacerdote o fabbro. Alcune delle tombe più ricche non contenevano nessun corpo.
     voce: diretta
     motivi:
@@ -49,6 +51,7 @@ prospettive:
   - parte: Archeologi
     ruolo: osservatore
     sintesi: Chi ha inventato il rame? Dipende da dove si scava.
+    frase: sintesi
     racconto: Un tempo si pensava che tutto venisse dal Vicino Oriente. Le scoperte nei Balcani hanno riaperto la questione.
     voce: diretta
     interessi: "Il primato tocca anche orgogli nazionali, in Serbia, Bulgaria, Turchia e Iran."

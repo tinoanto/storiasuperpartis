@@ -34,7 +34,9 @@ prospettive:
   - parte: Re assiri
     ruolo: vincitore
     sintesi: Li contai tra gli abitanti dell’Assiria.
-    racconto: La formula presenta i deportati come nuovi sudditi. Assurbanipal si vantò sia di aver raccolto una grande biblioteca sia di aver raso al suolo Susa e sparso le ossa dei suoi re.
+    frase: citazione
+    verificaFrase: "https://epub.ub.uni-muenchen.de/58863/1/Radner_Lost_tribes_of_Israel_BZAW_511_2018.pdf"
+    racconto: È una formula delle iscrizioni reali. Presenta i deportati come nuovi sudditi. Assurbanipal si vantò sia di aver raccolto una grande biblioteca sia di aver raso al suolo Susa e sparso le ossa dei suoi re.
     voce: diretta
     motivi:
       obiettivi: "Tributi, manodopera, terre da ripopolare, fine delle rivolte."
@@ -45,6 +47,7 @@ prospettive:
   - parte: Popoli deportati
     ruolo: vittima
     sintesi: Ci tolsero la terra e ci diedero un altro nome.
+    frase: sintesi
     racconto: I rilievi mostrano file di carri con donne, bambini e sacchi. Si viaggiava in famiglia perché si lavorasse e non si fuggisse. Lettere amministrative ordinano cibo e scarpe, altre segnalano fughe e malati.
     voce: altrui
     motivi:
@@ -56,6 +59,8 @@ prospettive:
   - parte: Regni di Israele e Giuda
     ruolo: sconfitto
     sintesi: Assur è la verga della mia ira.
+    frase: citazione
+    verificaFrase: "https://biblehub.com/parallel/isaiah/10-5.htm"
     racconto: Così il profeta Isaia spiega la sconfitta. Il libro di Naum festeggia invece la rovina di Ninive, «città sanguinaria». Giuda si salvò pagando un forte tributo, e il racconto biblico parla di miracolo.
     voce: diretta
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: Babilonesi e Medi
     ruolo: vincitore
     sintesi: Abbiamo vendicato la terra di Akkad.
+    frase: sintesi
     racconto: Babilonia era stata distrutta da Sennacherib nel 689. Nel 612 i suoi eserciti con i Medi presero Ninive e la saccheggiarono. Vicino a una porta gli archeologi hanno trovato i corpi di difensori, anche giovanissimi.
     voce: diretta
     motivi:

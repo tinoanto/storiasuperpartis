@@ -32,6 +32,7 @@ prospettive:
   - parte: Cheope e la corte
     ruolo: vincitore
     sintesi: Il re sale al cielo, e il Paese vive.
+    frase: sintesi
     racconto: Il fratellastro del re, Ankhhaf, dirigeva i lavori del porto di Giza. Di Cheope resta una statuetta di sette centimetri. Tutto il resto lo disse la pietra.
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Lavoratori
     ruolo: protagonista
     sintesi: Noi siamo gli Amici di Cheope, e abbiamo portato le pietre.
+    frase: sintesi
     racconto: Le squadre lasciarono graffiti con nomi orgogliosi, come «gli Amici di Cheope». Mangiavano pane, birra e molta carne. Alcuni ebbero ossa rotte e ben curate. Molti scheletri mostrano artrosi da pesi.
     voce: diretta
     motivi:
@@ -53,13 +55,16 @@ prospettive:
   - parte: Autori greci
     ruolo: osservatore
     sintesi: Cheope ridusse il Paese alla miseria.
-    racconto: Erodoto raccolse storie da guide e sacerdoti del V secolo a.C. Descrisse un tiranno che chiuse i templi e prostituì la figlia per avere denaro. Nessuna fonte del tempo lo conferma.
+    frase: citazione
+    verificaFrase: "https://lexundria.com/hdt/2.124"
+    racconto: Lo scrive Erodoto, che raccolse storie da guide e sacerdoti del V secolo a.C. Descrisse un tiranno che chiuse i templi e prostituì la figlia per avere denaro. Nessuna fonte del tempo lo conferma.
     voce: diretta
     interessi: "Ai greci piaceva mostrare i re orientali come despoti."
     fonti: [erodoto]
   - parte: Egitto di oggi
     ruolo: terzo
     sintesi: Le hanno costruite gli egiziani.
+    frase: sintesi
     racconto: Gli archeologi egiziani, tra cui Zahi Hawass, hanno dato grande risalto alle tombe dei lavoratori. Rispondevano così a chi attribuiva le piramidi a schiavi stranieri, atlantidei o alieni.
     voce: diretta
     motivi:

@@ -27,6 +27,7 @@ prospettive:
   - parte: Egitto di Ramses II
     ruolo: protagonista
     sintesi: Il faraone, abbandonato dai suoi, salva la giornata da solo con l’aiuto di Amon.
+    frase: sintesi
     racconto: Testi e rilievi replicati in diversi templi mostrano Ramses che travolge i nemici quasi senza aiuto, mentre il re ittita chiede la pace. Gli stessi testi ammettono però la sorpresa iniziale e il panico delle truppe.
     voce: diretta
     motivi:
@@ -38,6 +39,7 @@ prospettive:
   - parte: Impero ittita
     ruolo: protagonista
     sintesi: Il re d’Egitto è stato respinto e la Siria è rimasta nostra.
+    frase: sintesi
     racconto: Le fonti ittite sono più brevi. Un testo di Hattusili III ricorda che il fratello Muwatalli sconfisse il re d’Egitto e avanzò verso sud. Il regno di Amurru, passato con l’Egitto, tornò sotto controllo ittita.
     voce: diretta
     motivi:
@@ -49,6 +51,7 @@ prospettive:
   - parte: Amurru e i regni siriani
     ruolo: terzo
     sintesi: Tra due imperi, scegliere la parte sbagliata costa il trono.
+    frase: sintesi
     racconto: Il re Benteshina di Amurru era passato dalla parte egizia. Dopo la battaglia fu deposto dagli Ittiti, e in seguito rimesso sul trono da Hattusili. Per i regni minori la posta era la sopravvivenza.
     voce: altrui
     motivi:

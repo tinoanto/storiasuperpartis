@@ -30,6 +30,7 @@ prospettive:
   - parte: Costruttori
     ruolo: protagonista
     sintesi: Ognuno porta la sua cesta, e la terra sale.
+    frase: sintesi
     racconto: Mescolavano terre di colori diversi e cuocevano con palline d’argilla. Lasciarono piccole figure femminili e gufi di pietra rossa.
     voce: diretta
     motivi:
@@ -40,6 +41,7 @@ prospettive:
   - parte: Archeologi
     ruolo: osservatore
     sintesi: Servivano dei capi, o no?
+    frase: sintesi
     racconto: A lungo si pensò a una società con gerarchie e lavoro protratto per generazioni. Dal 2013 al 2025 Kidder e colleghi hanno proposto riunioni temporanee di gruppi alla pari.
     voce: diretta
     interessi: "Entrambe le letture risentono dell’idea che ogni epoca ha del potere."
@@ -47,6 +49,7 @@ prospettive:
   - parte: Coloni e studiosi dell’Ottocento
     ruolo: osservatore
     sintesi: Queste opere non possono essere degli indiani.
+    frase: sintesi
     racconto: Attribuirono i tumuli nordamericani a una razza scomparsa di «Mound Builders», a israeliti o fenici. Nel 1894 Cyrus Thomas dimostrò che erano opera degli antenati dei nativi.
     voce: diretta
     interessi: "Se i nativi avevano distrutto un popolo civile, cacciarli sembrava meno ingiusto."

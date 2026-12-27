@@ -31,7 +31,9 @@ prospettive:
   - parte: Popolazione cambogiana
     ruolo: vittima
     sintesi: "Tenerti non è un guadagno, perderti non è una perdita."
-    racconto: "La frase, ripetuta ai deportati dalle città, torna in molte memorie. Raccontano fame, figli separati dai genitori, silenzio per non essere uccisi. Anche i contadini, in nome dei quali si governava, morirono in massa."
+    frase: citazione
+    verificaFrase: "https://d.dccam.org/Archives/Documents/Slongans/Slogans_KR_Songs.htm"
+    racconto: "È uno slogan dei Khmer Rossi, ripetuto ai deportati dalle città. Molte memorie raccontano fame, figli separati dai genitori, silenzio per non essere uccisi. Anche i contadini, in nome dei quali si governava, morirono in massa."
     voce: diretta
     motivi:
       obiettivi: "Arrivare vivi al giorno dopo e ritrovare la famiglia."
@@ -41,6 +43,7 @@ prospettive:
   - parte: Cham, vietnamiti e altre minoranze
     ruolo: vittima
     sintesi: "Uccisi per ciò che eravamo."
+    frase: sintesi
     racconto: "Ai cham musulmani furono vietati lingua, preghiera e abiti. I vietnamiti rimasti furono cercati e uccisi, spesso famiglie intere."
     voce: diretta
     motivi:
@@ -52,6 +55,7 @@ prospettive:
   - parte: Khmer Rossi
     ruolo: responsabile
     sintesi: "Ricominciare da zero, senza nessuno."
+    frase: sintesi
     racconto: "Pol Pot proclamò una rivoluzione senza modelli. I capi avevano studiato a Parigi, molti soldati erano ragazzi di campagna cresciuti sotto le bombe. In tribunale i dirigenti negarono o accusarono il Vietnam."
     voce: diretta
     motivi:
@@ -63,6 +67,7 @@ prospettive:
   - parte: Vietnam
     ruolo: vincitore
     sintesi: "Ci siamo difesi e abbiamo liberato un popolo."
+    frase: sintesi
     racconto: "Dopo ripetuti massacri nei villaggi di confine, l’esercito vietnamita rovesciò il regime. Restò dieci anni. Molti cambogiani ricordano insieme la liberazione e l’occupazione."
     voce: altrui
     motivi:
@@ -73,6 +78,7 @@ prospettive:
   - parte: Stati Uniti, Cina e ONU
     ruolo: terzo
     sintesi: "Il nemico del mio nemico."
+    frase: sintesi
     racconto: "Gli Stati Uniti avevano bombardato la Cambogia fino al 1973. La Cina armò i Khmer Rossi. Dopo il 1979, per ostilità al Vietnam, entrambi e molti Paesi occidentali appoggiarono il seggio all’ONU del governo rovesciato."
     voce: altrui
     motivi:

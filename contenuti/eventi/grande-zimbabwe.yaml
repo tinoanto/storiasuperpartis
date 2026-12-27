@@ -34,6 +34,7 @@ prospettive:
   - parte: Abitanti e sovrani
     ruolo: protagonista
     sintesi: Dzimba dzemabwe, case di pietra.
+    frase: sintesi
     racconto: "Nessun testo loro. Otto uccelli di pietra saponaria, forse legati agli antenati regali, stavano sulla collina. I muri non servivano a difendersi, ma a separare e a mostrare."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Mercanti swahili
     ruolo: terzo
     sintesi: L’oro viene dall’interno, noi portiamo stoffe e perle.
+    frase: sintesi
     racconto: "Ibn Battuta, a Kilwa nel 1331, seppe che l’oro di Sofala arrivava da un paese dell’interno lontano un mese di cammino."
     voce: altrui
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Coloni della Rhodesia
     ruolo: responsabile
     sintesi: L’hanno fatta i fenici, o la regina di Saba.
+    frase: sintesi
     racconto: "Cecil Rhodes finanziò ricerche per provarlo. Il curatore R. N. Hall tolse strati interi di terra chiamandoli rifiuti di cafri, e con essi gran parte delle prove. Negli anni Sessanta e Settanta le guide ufficiali evitavano di dire chi l’avesse costruita."
     voce: diretta
     motivi:
@@ -65,6 +68,7 @@ prospettive:
   - parte: Comunità shona vicine
     ruolo: vittima
     sintesi: Le voci della collina hanno smesso di parlare.
+    frase: sintesi
     racconto: "I clan Nemanwa, Mugabe e Charumbira vi compivano riti. Furono allontanati dai coloni. Anche dopo l’indipendenza del 1980 lo Stato e i musei hanno ascoltato poco le loro richieste."
     voce: diretta
     motivi:

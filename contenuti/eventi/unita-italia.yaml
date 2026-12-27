@@ -39,6 +39,7 @@ prospettive:
   - parte: "Cavour e il Piemonte"
     ruolo: vincitore
     sintesi: "Se facessimo per noi quel che facciamo per l’Italia, saremmo gran bricconi."
+    frase: attribuita
     racconto: "La frase gli è attribuita. Nella lettera al re raccontò la ricerca del pretesto sulla carta geografica: doveva essere una guerra non rivoluzionaria e in apparenza non provocata. Conosceva Parigi e Londra meglio di Napoli."
     voce: diretta
     motivi:
@@ -49,7 +50,9 @@ prospettive:
   - parte: "Gran Bretagna"
     ruolo: terzo
     sintesi: "Un popolo che edifica la propria libertà, tra i voti dell’Europa."
-    racconto: "Così Russell nel 1860. Il governo simpatizzava davvero con i liberali. Ambasciatori e ministri scrivevano anche di equilibrio, di porti e di non lasciare il Mediterraneo alla Francia. A Bronte, in Sicilia, gli eredi di Nelson possedevano un ducato."
+    frase: citazione
+    verificaFrase: "https://archive.spectator.co.uk/article/10th-november-1860/2/lord-john-russells-italian-despatch-the-following-"
+    racconto: "Così il ministro degli Esteri Russell in un dispaccio del 1860, qui abbreviato. Il governo simpatizzava davvero con i liberali. Ambasciatori e ministri scrivevano anche di equilibrio, di porti e di non lasciare il Mediterraneo alla Francia. A Bronte, in Sicilia, gli eredi di Nelson possedevano un ducato."
     voce: diretta
     motivi:
       obiettivi: "Un’Italia forte abbastanza da contenere Parigi, e porti aperti."
@@ -59,6 +62,7 @@ prospettive:
   - parte: "Francia di Napoleone III"
     ruolo: terzo
     sintesi: "La Francia merita qualcosa in cambio."
+    frase: sintesi
     racconto: "Voleva sostituire l’Austria, e non far nascere una grande potenza ai propri confini. Prese Nizza e la Savoia. Poi difese il papa a Roma per non perdere i cattolici francesi."
     voce: diretta
     motivi:
@@ -69,6 +73,7 @@ prospettive:
   - parte: "Garibaldi e i volontari"
     ruolo: vincitore
     sintesi: "Le potenze ci guardano, il popolo ci segue."
+    frase: sintesi
     racconto: "Decretò in Sicilia la divisione delle terre comunali e la fine della tassa sul macinato. Ad agosto, a Bronte, i contadini si sollevarono e uccisero sedici persone. Bixio fece fucilare cinque uomini dopo un processo di poche ore."
     voce: diretta
     motivi:
@@ -79,7 +84,8 @@ prospettive:
   - parte: "Regno borbonico"
     ruolo: sconfitto
     sintesi: "Traditi da chi ci stava accanto."
-    racconto: "Francesco II, ventiquattro anni, scrisse da Gaeta di essere stato derubato del trono dal cugino, in piena pace e senza dichiarazione di guerra. Aveva concesso tardi una costituzione. Molti generali e ministri erano passati dall’altra parte, alcuni per convinzione, altri per denaro."
+    frase: sintesi
+    racconto: "Francesco II, ventiquattro anni, scrisse da Gaeta di essere stato vinto non dai propri sudditi, ma dall’ingiustificabile invasione di un nemico straniero. Aveva concesso tardi una costituzione. Molti generali e ministri erano passati dall’altra parte, alcuni per convinzione, altri per denaro."
     voce: diretta
     motivi:
       obiettivi: "Conservare un regno antico di sette secoli."
@@ -89,6 +95,7 @@ prospettive:
   - parte: "Contadini del Sud e insorti"
     ruolo: vittima
     sintesi: "Ci avete tolto il re, e non ci avete dato la terra."
+    frase: sintesi
     racconto: "L’inchiesta parlamentare di Massari riconobbe la causa: la miseria del bracciante. Il capo Carmine Crocco, ex soldato di Garibaldi, raccontò la propria vita in carcere. Le bande uccisero anche soldati prigionieri e paesani liberali. Roma e i Borbone in esilio mandavano denaro."
     voce: diretta
     motivi:
@@ -98,8 +105,10 @@ prospettive:
     fonti: [crocco, massari, ciconte]
   - parte: "Papa e cattolici"
     ruolo: sconfitto
-    sintesi: "Non possiamo né dobbiamo riconciliarci."
-    racconto: "Pio IX perse uno Stato vecchio di mille anni. Scomunicò i responsabili e vietò ai cattolici di votare."
+    sintesi: "È un errore dire che il papa deve riconciliarsi con la civiltà moderna."
+    frase: citazione
+    verificaFrase: "https://it.wikisource.org/wiki/Con_quanta_cura_(enciclica)_-_Sillabo/Sillabo/Paragrafo_10"
+    racconto: "È il senso dell’ultima condanna del Sillabo, nel 1864. Pio IX perse uno Stato vecchio di mille anni. Scomunicò i responsabili e vietò ai cattolici di votare."
     voce: diretta
     motivi:
       obiettivi: "Indipendenza della Chiesa."

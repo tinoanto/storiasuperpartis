@@ -32,6 +32,7 @@ prospettive:
   - parte: Governo e mercanti britannici
     ruolo: vincitore
     sintesi: Difendiamo i nostri sudditi, le loro proprietà e il libero commercio.
+    frase: sintesi
     racconto: Il governo insistette sulla sicurezza dei cittadini, sul risarcimento e sul rifiuto cinese di relazioni alla pari. I mercanti fecero pressione per la guerra. Non tutti erano d’accordo; alla Camera dei Comuni Gladstone definì ingiusta la guerra e il governo si salvò per nove voti, 271 contro 262.
     voce: diretta
     motivi:
@@ -42,8 +43,10 @@ prospettive:
     fonti: [hansard, platt]
   - parte: Corte Qing e Lin Zexu
     ruolo: sconfitto
-    sintesi: Vendete a noi un veleno che proibite in casa vostra.
-    racconto: In una lettera alla regina Vittoria, Lin chiese con quale coscienza si danneggiassero altri per profitto. A corte si discusse se vietare o legalizzare. Rapporti militari falsati nascosero a lungo all’imperatore la gravità delle sconfitte.
+    sintesi: So che da voi fumare oppio è severamente proibito. Dov’è allora la vostra coscienza?
+    frase: citazione
+    verificaFrase: "https://sourcebooks.web.fordham.edu/mod/1839lin2.asp"
+    racconto: Lo scrisse Lin in una lettera del 1839 alla regina Vittoria. Accusava i mercanti di danneggiare altri per profitto. A corte si discusse se vietare o legalizzare. Rapporti militari falsati nascosero a lungo all’imperatore la gravità delle sconfitte.
     voce: diretta
     motivi:
       obiettivi: "Fermare l’oppio e far rispettare la legge ai mercanti stranieri."
@@ -54,6 +57,7 @@ prospettive:
   - parte: Popolazione delle coste cinesi
     ruolo: vittima
     sintesi: Tra truppe straniere, soldati imperiali e saccheggi.
+    frase: sintesi
     racconto: Diverse città subirono assalti e saccheggi, e a Zhenjiang molte famiglie manciù si uccisero o furono uccise prima della resa. A Sanyuanli, presso Canton, milizie locali affrontarono i britannici; l’episodio diventò poi un simbolo patriottico.
     voce: altrui
     motivi:

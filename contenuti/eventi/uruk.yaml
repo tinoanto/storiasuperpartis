@@ -33,6 +33,7 @@ prospettive:
   - parte: Vertici del tempio
     ruolo: vincitore
     sintesi: Tutto entra nella casa della dea, e tutto ne esce contato.
+    frase: sintesi
     racconto: Sul vaso di Warka una fila di uomini nudi porta offerte alla dea Inanna. Un uomo con barba e gonna a rete, chiamato dagli studiosi re-sacerdote, appare più in alto.
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Lavoratori e persone non libere
     ruolo: vittima
     sintesi: Una ciotola al giorno, un segno sull’argilla.
+    frase: sintesi
     racconto: Compaiono nei conti accanto al bestiame, talvolta con le stesse categorie di età. Tessevano, macinavano, scavavano canali. Un segno per la donna schiava unisce «donna» e «montagna», cioè straniera.
     voce: altrui
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: Città del nord e popoli vicini
     ruolo: sconfitto
     sintesi: Anche noi avevamo una città, e non aspettavamo voi.
+    frase: sintesi
     racconto: Hamoukar e Tell Brak erano centri ricchi prima dell’arrivo della cultura di Uruk. In alcuni luoghi i mercanti del sud vissero accanto ai locali, in altri arrivò la distruzione.
     voce: diretta
     motivi:
@@ -65,6 +68,7 @@ prospettive:
   - parte: Studiosi
     ruolo: osservatore
     sintesi: Scambio alla pari o primo impero coloniale?
+    frase: sintesi
     racconto: Algaze ha paragonato l’espansione di Uruk a un sistema coloniale. Altri danno più peso alle società locali.
     voce: diretta
     interessi: "Ogni generazione legge Uruk con i propri modelli: progresso, mercato, impero. Dal 1990 guerre e sanzioni hanno ostacolato gli scavi in Iraq."

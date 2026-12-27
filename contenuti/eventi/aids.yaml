@@ -37,7 +37,9 @@ prospettive:
   - parte: "Malati e attivisti"
     ruolo: protagonista
     sintesi: "Silenzio uguale morte."
-    racconto: "Era il motto di ACT UP. Nel 1983 a Denver i malati chiesero di non essere chiamati vittime. Il sudafricano Zackie Achmat, sieropositivo, rifiutò le cure finché non fossero disponibili per tutti."
+    frase: citazione
+    verificaFrase: "https://www.thehenryford.org/explore/blog/silence-equals-death-the-early-fight-against-the-aids-epidemic"
+    racconto: "Lo scrisse su un manifesto del 1987 un gruppo di New York, e divenne il motto di ACT UP. Nel 1983 a Denver i malati chiesero di non essere chiamati vittime. Il sudafricano Zackie Achmat, sieropositivo, rifiutò le cure finché non fossero disponibili per tutti."
     voce: diretta
     motivi:
       obiettivi: "Farmaci, dignità."
@@ -46,8 +48,10 @@ prospettive:
     fonti: [denver, achmat]
   - parte: "Governi"
     ruolo: responsabile
-    sintesi: "Non è un argomento da conferenza stampa."
-    racconto: "Il portavoce di Reagan rispose con battute alle prime domande. L’Uganda parlò invece apertamente e i contagi scesero. In Cina contadini furono infettati vendendo il sangue."
+    sintesi: "Io non ce l’ho. E lei?"
+    frase: citazione
+    verificaFrase: "https://andrewtobias.com/your-last-words-on-this-topic/"
+    racconto: "Così il portavoce di Reagan, Larry Speakes, scherzò nel 1982 con un giornalista che chiedeva dell’AIDS. L’Uganda parlò invece apertamente e i contagi scesero. In Cina contadini furono infettati vendendo il sangue."
     voce: diretta
     motivi:
       obiettivi: "Non allarmare, non spendere."
@@ -56,8 +60,10 @@ prospettive:
     fonti: [speakes, shilts]
   - parte: "Scienziati"
     ruolo: terzo
-    sintesi: "Vedemmo il virus al microscopio, e pensammo a chi sarebbe morto prima della cura."
-    racconto: "Françoise Barré-Sinoussi continuò a lavorare con i malati. La rivalità tra gruppi e la fretta costarono errori."
+    sintesi: "Parlava a fatica, ma gli lessi sulle labbra: grazie."
+    frase: citazione
+    verificaFrase: "https://psmag.com/?p=33908"
+    racconto: "Françoise Barré-Sinoussi, che scoprì il virus, ricorda così un malato morente incontrato in un ospedale di San Francisco. La rivalità tra gruppi e la fretta costarono errori."
     voce: diretta
     motivi:
       obiettivi: "Capire e curare."
@@ -67,6 +73,7 @@ prospettive:
   - parte: "Case farmaceutiche"
     ruolo: terzo
     sintesi: "Senza brevetti non ci sono nuove cure."
+    frase: sintesi
     racconto: "Investirono e trovarono farmaci, spesso partendo da ricerche pubbliche. Trentanove aziende fecero causa al Sudafrica di Mandela, poi si ritirarono."
     voce: diretta
     motivi:
@@ -76,7 +83,8 @@ prospettive:
     fonti: [cipla]
   - parte: "Famiglie e religioni"
     ruolo: terzo
-    sintesi: "Dissero a tutti che era tubercolosi."
+    sintesi: "Molti nascondevano la malattia, e in casa si taceva."
+    frase: sintesi
     racconto: "Alcuni predicatori parlarono di castigo. Suore e preti assistettero i moribondi che gli ospedali rifiutavano. La Chiesa cattolica si oppose al preservativo. In Africa le nonne crebbero milioni di orfani."
     voce: altrui
     motivi:

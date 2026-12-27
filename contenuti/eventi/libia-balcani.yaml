@@ -36,7 +36,9 @@ prospettive:
   - parte: "Governo italiano e nazionalisti"
     ruolo: responsabile
     sintesi: "La grande proletaria si è mossa."
-    racconto: "Lo disse il poeta Pascoli. Giolitti ammise poi di avere agito per una fatalità storica. I giornali promettevano oro e palme. Salvemini, contrario, la chiamò uno scatolone di sabbia."
+    frase: citazione
+    verificaFrase: "https://escholarship.org/uc/item/6jh07474"
+    racconto: "Lo disse il poeta Pascoli nel novembre 1911. Giolitti, a lungo riluttante, decise poi l’intervento. I giornali promettevano oro e palme. Salvemini, contrario, la chiamò uno scatolone di sabbia."
     voce: diretta
     motivi:
       obiettivi: "Prestigio, equilibrio nel Mediterraneo."
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Libici e ottomani"
     ruolo: vittima
     sintesi: "Combatteremo finché resta un uomo."
+    frase: sintesi
     racconto: "Notabili come Farhat al-Zawi raccolsero volontari accanto a pochi ufficiali turchi, tra cui Mustafa Kemal. I capi senussi continuarono quando Istanbul firmò la pace."
     voce: diretta
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: "Stati balcanici"
     ruolo: vincitore
     sintesi: "Dopo cinque secoli, vendetta per il Kosovo."
+    frase: sintesi
     racconto: "I soldati serbi si inginocchiarono sulla piana della battaglia del 1389. Il re di Grecia entrò a Salonicco poche ore prima dei bulgari. Gli stessi soldati scrivevano a casa di villaggi arsi. Quelle lettere furono intercettate e pubblicate dai nemici."
     voce: diretta
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: "Civili musulmani, ebrei e delle minoranze"
     ruolo: vittima
     sintesi: "Ieri eravamo di Salonicco. Oggi ci chiedono da dove veniamo."
+    frase: sintesi
     racconto: "Treni e carri portarono i profughi verso Istanbul. Gli ebrei di Salonicco persero la città più ebraica d’Europa. Gli albanesi furono uccisi in massa in Kosovo, scrisse il giornalista Trockij."
     voce: altrui
     motivi:
@@ -75,7 +80,8 @@ prospettive:
     fonti: [trockij, carnegie]
   - parte: "Osservatori indipendenti"
     ruolo: osservatore
-    sintesi: "I veri colpevoli sono coloro che ingannano l’opinione pubblica."
+    sintesi: "La colpa è anche di chi inganna l’opinione pubblica."
+    frase: sintesi
     racconto: "La commissione Carnegie aveva membri di sei paesi. Francis McCullagh, irlandese, restituì il tesserino all’esercito italiano per protesta e raccontò Tripoli."
     voce: diretta
     interessi: "Far conoscere i fatti senza parteggiare."
@@ -100,7 +106,7 @@ conseguenze:
     - {testo: "In Libia la riconquista fascista porterà campi di concentramento.", fonti: [delboca]}
 lettura:
   testo:
-    - "Un poeta mite, amico dei contadini, celebrò la guerra come lavoro per i poveri. I contadini dell’oasi avevano le stesse mani. Non lo vide, perché nessuno glielo raccontò, e quando McCullagh lo fece lo chiamarono bugiardo."
+    - "Un poeta mite, amico dei contadini, celebrò la guerra come lavoro per i poveri. I contadini dell’oasi avevano le stesse mani. Non lo vide, perché nessuno glielo raccontò, e quando McCullagh lo fece fu smentito."
     - "La commissione Carnegie non assolse e non condannò un popolo. Accusò chi aveva insegnato a odiare. Ristampato nel 1993, per le guerre jugoslave, il rapporto aveva bisogno di poche note."
   fonti: [carnegie, mccullagh, salvemini, labanca]
 collegati:

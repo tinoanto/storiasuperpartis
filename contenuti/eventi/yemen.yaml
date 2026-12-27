@@ -37,8 +37,9 @@ bilancio:
 prospettive:
   - parte: "Civili yemeniti"
     ruolo: vittima
-    sintesi: "Scegliamo quale figlio portare all’ospedale."
-    racconto: "Un padre lo disse ai soccorritori. Le Madri dei rapiti manifestano davanti alle prigioni di tutte le parti."
+    sintesi: "Molte famiglie dovettero scegliere quale figlio curare."
+    frase: sintesi
+    racconto: "Lo riferirono giornalisti e soccorritori. Le Madri dei rapiti manifestano davanti alle prigioni di tutte le parti."
     voce: diretta
     motivi:
       obiettivi: "Farina, stipendi, un figlio liberato."
@@ -48,6 +49,8 @@ prospettive:
   - parte: "Houthi"
     ruolo: responsabile
     sintesi: "Morte all’America, morte a Israele, maledizione agli ebrei, vittoria all’Islam."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Sarkha"
     racconto: "È il loro slogan. Nacquero per difendere una minoranza trascurata e i suoi maestri. Al governo hanno frustato giornalisti e abolito diritti. L’Iran li arma, senza comandarli in tutto."
     voce: diretta
     motivi:
@@ -58,7 +61,9 @@ prospettive:
   - parte: "Arabia Saudita ed Emirati"
     ruolo: responsabile
     sintesi: "Tempesta decisiva."
-    racconto: "Così si chiamava l’operazione. Riad vide un’altra Hezbollah al confine e ricevette centinaia di missili. Abu Dhabi finanziò i separatisti."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war"
+    racconto: "Così si chiamava l’operazione del marzo 2015. Riad vide un’altra Hezbollah al confine e ricevette centinaia di missili. Abu Dhabi finanziò i separatisti."
     voce: diretta
     motivi:
       obiettivi: "Un vicino obbediente, i porti."
@@ -68,6 +73,7 @@ prospettive:
   - parte: "Separatisti e gente del sud"
     ruolo: terzo
     sintesi: "Nel 1994 ci hanno conquistati. Non siamo mai stati sconfitti."
+    frase: sintesi
     racconto: "Il Consiglio di transizione del sud, armato dagli Emirati, si è disgregato all’inizio del 2026 dopo lo scontro con i sauditi."
     voce: diretta
     motivi:
@@ -78,6 +84,7 @@ prospettive:
   - parte: "Stati Uniti, Gran Bretagna, Iran"
     ruolo: responsabile
     sintesi: "Vendiamo armi, non decidiamo dove cadono."
+    frase: sintesi
     racconto: "Una corte di Londra sospese per un periodo le licenze. L’Iran spediva pezzi di missile. Dal 2023 gli houthi hanno attaccato navi nel mar Rosso, dicendo di farlo per Gaza, e sono stati bombardati."
     voce: diretta
     motivi:

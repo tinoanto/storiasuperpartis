@@ -28,6 +28,7 @@ prospettive:
   - parte: Artigiani e istituzioni di Cina e Corea
     ruolo: protagonista
     sintesi: La stampa esisteva già da secoli; i caratteri mobili furono una tecnica tra le altre.
+    frase: sintesi
     racconto: In Asia orientale la stampa con matrici di legno produceva libri in quantità ben prima di Gutenberg. Con migliaia di caratteri, incidere una tavola era spesso più pratico che comporre. In Corea i caratteri metallici servirono soprattutto a monasteri e corte.
     voce: altrui
     motivi:
@@ -39,6 +40,7 @@ prospettive:
   - parte: Stampatori europei
     ruolo: protagonista
     sintesi: Un’arte nuova che moltiplica i libri e li rende un commercio.
+    frase: sintesi
     racconto: Gutenberg combinò lega metallica, fusione dei caratteri, inchiostro oleoso e torchio in un sistema adatto a un alfabeto con pochi segni. Le officine si diffusero in poche decine di anni, spinte da università, Chiesa e mercanti.
     voce: altrui
     motivi:
@@ -49,6 +51,7 @@ prospettive:
   - parte: Autorità e critici della stampa
     ruolo: terzo
     sintesi: Uno strumento utile, ma che diffonde errori e disordine.
+    frase: sintesi
     racconto: Chiese e governi usarono la stampa e insieme cercarono di controllarla con privilegi, licenze e indici. Anche alcuni dotti temevano testi scorretti e troppi libri. L’affidabilità della pagina stampata fu costruita lentamente.
     voce: altrui
     motivi:

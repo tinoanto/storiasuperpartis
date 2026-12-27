@@ -34,6 +34,7 @@ prospettive:
   - parte: "Superstiti"
     ruolo: vittima
     sintesi: "Non vogliamo elemosina, vogliamo che qualcuno venga in tribunale."
+    frase: sintesi
     racconto: "Rashida Bee e Champa Devi Shukla, una musulmana e una indù, operaie, guidarono marce fino a Delhi. Hamida Bi perse la nipotina quella notte."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: "Union Carbide e Dow"
     ruolo: responsabile
     sintesi: "È stato un dipendente scontento."
+    frase: sintesi
     racconto: "L’azienda pagò uno studio che lo sosteneva e non fece mai il nome in tribunale. Dow, che la comprò nel 2001, dice di non avere ereditato responsabilità."
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: "Governo indiano"
     ruolo: responsabile
     sintesi: "Rappresenteremo noi le vittime."
+    frase: sintesi
     racconto: "Una legge tolse ai superstiti il diritto di fare causa da soli. Poi lo Stato accettò un settimo di quanto aveva chiesto."
     voce: diretta
     motivi:
@@ -63,7 +66,8 @@ prospettive:
     fonti: [governoindia, accordo89]
   - parte: "Lavoratori della fabbrica"
     ruolo: terzo
-    sintesi: "Sentimmo bruciare gli occhi e pensammo a una piccola perdita."
+    sintesi: "Lavoravamo in pochi, con impianti trascurati."
+    frase: sintesi
     racconto: "Il tecnico T. R. Chouhan raccontò manuali in inglese e personale dimezzato. Il vice capostazione Ghulam Dastagir fermò i treni in arrivo, salvò centinaia di persone e perse un figlio."
     voce: diretta
     motivi:
@@ -74,6 +78,7 @@ prospettive:
   - parte: "Agricoltori"
     ruolo: terzo
     sintesi: "Quel veleno ci aveva salvato il raccolto."
+    frase: sintesi
     racconto: "Per molti contadini i pesticidi significavano non dipendere dal grano americano."
     voce: altrui
     motivi:
@@ -100,8 +105,8 @@ conseguenze:
     - {testo: "Solo nel gennaio 2025 circa 337 tonnellate di rifiuti tossici sono state portate via. Terra e acqua restano contaminate.", fonti: [rimozione]}
 lettura:
   testo:
-    - "Keswani scrisse tre articoli prima del disastro. L’ultimo diceva che un giorno la città avrebbe potuto svegliarsi morta. Nessuno lo citò finché non accadde. Dopo ebbe un premio, e avrebbe preferito avere torto."
-    - "Un ferito indiano fu valutato intorno ai cinquecento dollari. Un portavoce di Dow disse nel 2002 che per un indiano erano abbastanza. Di solito questa differenza non viene detta. Qui è stata detta."
+    - "Keswani scrisse tre articoli prima del disastro. Uno era intitolato: se non capite, sarete tutti cancellati. Nessuno lo citò finché non accadde. Dopo ebbe un premio."
+    - "Un ferito indiano fu valutato intorno ai cinquecento dollari. A una portavoce di Dow è attribuita, nel 2002, la frase che per un indiano erano abbastanza. Di solito questa differenza non viene detta."
   fonti: [superstiti, keswani, ucckalelkar, csir, amnestybhopal]
 collegati:
   - {id: rivoluzione-industriale, nota: "L’inizio delle fabbriche tra le case dei poveri."}

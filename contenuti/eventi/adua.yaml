@@ -31,6 +31,7 @@ prospettive:
   - parte: Impero d’Etiopia
     ruolo: vincitore
     sintesi: Uniti abbiamo difeso il Paese da un invasore che ci aveva ingannati.
+    frase: sintesi
     racconto: Nel proclama di mobilitazione Menelik chiamò il popolo a difendere terra e fede. Regioni e capi rivali combatterono insieme, e l’imperatrice Taytu ebbe un ruolo politico e militare. La vittoria è ancora festa nazionale.
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Governo e militari italiani
     ruolo: sconfitto
     sintesi: Un disastro dovuto a errori, scarsi mezzi e pressioni politiche.
+    frase: sintesi
     racconto: Crispi spingeva per un successo e accusò Baratieri di inerzia. Dopo la sconfitta si cercarono colpevoli, si parlò di eroismo sfortunato e il governo cadde. In molte città ci furono proteste contro la guerra.
     voce: diretta
     motivi:
@@ -53,6 +55,7 @@ prospettive:
   - parte: Ascari eritrei
     ruolo: vittima
     sintesi: Arruolati dagli italiani, puniti come traditori.
+    frase: sintesi
     racconto: Combatterono e morirono in gran numero con le truppe italiane. A centinaia di prigionieri furono amputati una mano e un piede, pena prevista per tradimento. In Italia il loro sacrificio fu ricordato poco.
     voce: altrui
     motivi:

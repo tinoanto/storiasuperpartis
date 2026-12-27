@@ -36,6 +36,7 @@ prospettive:
   - parte: "Cristiani maroniti"
     ruolo: terzo
     sintesi: "Temevamo di diventare ospiti a casa nostra."
+    frase: sintesi
     racconto: "Vedevano altre minoranze sparite nella regione. Bashir Gemayel si alleò con Israele e fu ucciso appena eletto. Un ex miliziano, Assaad Chaftari, chiese scusa nel 2000."
     voce: diretta
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: "Musulmani, drusi e sinistra"
     ruolo: terzo
     sintesi: "Il paese lo mandavamo avanti anche noi, e contavamo meno."
+    frase: sintesi
     racconto: "Kamal Jumblatt voleva abolire le quote religiose. Fu ucciso nel 1977, forse dalla Siria. Anche i drusi massacrarono cristiani sulle montagne."
     voce: altrui
     motivi:
@@ -55,8 +57,9 @@ prospettive:
     fonti: [jumblatt]
   - parte: "Palestinesi"
     ruolo: vittima
-    sintesi: "Contavo le persone dalle scarpe."
-    racconto: "I superstiti di Shatila lo raccontarono a Bayan al-Hout. L’OLP si era comportata nel sud da padrona, e molti libanesi non lo perdonarono."
+    sintesi: "Cercavamo i nostri tra i corpi."
+    frase: sintesi
+    racconto: "Bayan al-Hout raccolse i nomi delle vittime di Shatila e i racconti dei superstiti. L’OLP si era comportata nel sud da padrona, e molti libanesi non lo perdonarono."
     voce: diretta
     motivi:
       obiettivi: "Tornare in Palestina."
@@ -66,7 +69,9 @@ prospettive:
   - parte: "Israele"
     ruolo: responsabile
     sintesi: "Pace in Galilea."
-    racconto: "Il nome parlava di quaranta chilometri. Sharon arrivò a Beirut. Quasi 400.000 israeliani, secondo gli organizzatori, scesero in piazza dopo Shatila per chiedere un’inchiesta."
+    frase: citazione
+    verificaFrase: "https://www.idf.il/en/mini-sites/wars-and-operations/first-lebanon-war/"
+    racconto: "Era il nome ufficiale dell’operazione. Si parlava di quaranta chilometri, ma Sharon arrivò a Beirut. Quasi 400.000 israeliani, secondo gli organizzatori, scesero in piazza dopo Shatila per chiedere un’inchiesta."
     voce: diretta
     motivi:
       obiettivi: "Cacciare l’OLP, un governo amico."
@@ -76,6 +81,7 @@ prospettive:
   - parte: "Sciiti del sud e Hezbollah"
     ruolo: vincitore
     sintesi: "All’inizio lanciarono riso ai soldati israeliani."
+    frase: sintesi
     racconto: "L’occupazione durata diciotto anni cambiò tutto. Con l’aiuto dell’Iran nacque Hezbollah. Attentati contro truppe americane e francesi uccisero quasi 300 militari."
     voce: diretta
     motivi:
@@ -102,7 +108,7 @@ conseguenze:
     - {testo: "L’élite uscita dalla guerra porta il paese al crollo economico del 2019 e all’esplosione del porto del 2020.", fonti: [traboulsi]}
 lettura:
   testo:
-    - "Assaad Chaftari firmava ordini di uccisione, poi andava a messa. Dopo anni scrisse una lettera di scuse a tutte le sue vittime. Pochi altri lo hanno seguito, da ogni parte. Gli altri siedono in parlamento, o ci siedono i figli."
+    - "Assaad Chaftari, capo nei servizi della sua milizia, fu responsabile di molte morti. Dopo anni scrisse una lettera di scuse a tutte le sue vittime. Pochi altri lo hanno seguito, da ogni parte. Gli altri siedono in parlamento, o ci siedono i figli."
     - "Israele fece un’inchiesta su Shatila, e nessun altro la fece sui propri massacri. Va riconosciuto. Sharon perse un ministero e diciotto anni dopo guidò il governo. I falangisti che uccisero non furono mai processati."
   fonti: [chaftari, jumblatt, hout, kahan, traboulsi]
 collegati:

@@ -36,6 +36,7 @@ prospettive:
   - parte: Sovrani inca
     ruolo: vincitore
     sintesi: Abbiamo dato leggi, mais e lana a chi viveva come le fiere.
+    frase: sintesi
     racconto: "Offrivano doni e matrimoni prima dell’attacco. Portavano a Cusco gli idoli dei vinti, onorati e in ostaggio. Garcilaso, figlio di una principessa inca, ne scrisse il ritratto più dolce."
     voce: diretta
     motivi:
@@ -47,6 +48,7 @@ prospettive:
   - parte: Popoli sottomessi
     ruolo: vittima
     sintesi: Ci tolsero la terra degli avi e ci chiamarono coloni.
+    frase: sintesi
     racconto: "Cañari, chachapoya, huanca e altri si ribellarono più volte. Interrogati dagli spagnoli, molti anziani raccontarono come i loro padri erano stati vinti. Quando arrivò Pizarro gli diedero uomini e viveri."
     voce: diretta
     motivi:
@@ -57,8 +59,10 @@ prospettive:
     fonti: [toledo, cieza, covey]
   - parte: Contadini delle comunità andine
     ruolo: terzo
-    sintesi: Oggi lavoro per te, domani tu per me.
-    racconto: "Lo Stato usò questa regola antica tra vicini, l’ayni, a proprio vantaggio. Offriva birra di mais e feste in cambio dei turni. Dopo la conquista molti ricordarono quel tempo come migliore del successivo."
+    sintesi: Oggi per te, domani per me.
+    frase: attribuita
+    verificaFrase: "https://globalvolunteers.org/ayni-honoring-the-humanity-in-all/"
+    racconto: "Così si riassume ancora l’ayni, regola antica tra vicini. Lo Stato la usò a proprio vantaggio. Offriva birra di mais e feste in cambio dei turni. Dopo la conquista molti ricordarono quel tempo come migliore del successivo."
     voce: altrui
     motivi:
       obiettivi: "Tenere i campi e l’aiuto reciproco."
@@ -68,7 +72,8 @@ prospettive:
   - parte: Bambini e donne scelte
     ruolo: vittima
     sintesi: Per tutti un onore, per noi non sappiamo.
-    racconto: "Le famiglie dovevano mostrarsi liete, scrive un cronista. Le acllakuna tessevano e servivano per lo Stato, o erano date in moglie. La ragazza del Llullaillaco aveva circa tredici anni."
+    frase: sintesi
+    racconto: "Un cronista spagnolo racconta di Tanta Carhua, dieci anni, offerta dal padre all’Inca. Le acllakuna tessevano e servivano per lo Stato, o erano date in moglie. La ragazza del Llullaillaco aveva circa tredici anni."
     voce: altrui
     motivi:
       obiettivi: "Nessuno li chiese."

@@ -27,6 +27,7 @@ prospettive:
   - parte: Redattori della Dichiarazione
     ruolo: protagonista
     sintesi: "Tutti gli esseri umani, non «tutti gli uomini»."
+    frase: sintesi
     racconto: "Hansa Mehta fece cambiare quella parola. Chang chiese di non fondare i diritti su una sola filosofia, Malik insistette sulla persona e la coscienza. Il testo nacque da compromessi pazienti."
     voce: diretta
     motivi:
@@ -37,6 +38,7 @@ prospettive:
   - parte: Blocco sovietico
     ruolo: terzo
     sintesi: "Diritti sulla carta, senza pane e contro gli Stati."
+    frase: sintesi
     racconto: "Chiese una condanna esplicita del fascismo e denunciò razzismo e colonie dell’Occidente. Contribuì a rafforzare i diritti sociali. Taceva sui propri campi di lavoro."
     voce: diretta
     motivi:
@@ -47,6 +49,7 @@ prospettive:
   - parte: Sudafrica e Arabia Saudita
     ruolo: terzo
     sintesi: "Non riconosciamo questa misura per tutti."
+    frase: sintesi
     racconto: "Il Sudafrica, che stava introducendo l’apartheid, giudicò il testo troppo ampio. L’Arabia Saudita contestò le norme su matrimonio e cambio di religione. Altri Paesi musulmani votarono a favore, e il delegato pakistano ne difese la libertà di fede."
     voce: diretta
     motivi:
@@ -58,6 +61,7 @@ prospettive:
   - parte: Popoli colonizzati e afroamericani
     ruolo: vittima
     sintesi: "Universale? E noi?"
+    frase: sintesi
     racconto: "Nel 1947 la NAACP, con W. E. B. Du Bois, presentò all’ONU un appello contro la segregazione, lasciato cadere. I movimenti anticoloniali useranno presto le parole della Dichiarazione contro chi le aveva approvate."
     voce: diretta
     motivi:

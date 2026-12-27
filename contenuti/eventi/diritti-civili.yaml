@@ -33,7 +33,9 @@ prospettive:
   - parte: Movimento per i diritti civili
     ruolo: vincitore
     sintesi: "L’ingiustizia in un luogo minaccia la giustizia ovunque."
-    racconto: "Dal carcere di Birmingham King spiegò perché non si poteva più aspettare. La contadina Fannie Lou Hamer raccontò in televisione le percosse subite per essersi iscritta al voto."
+    frase: citazione
+    verificaFrase: "https://encyclopediavirginia.org/primary-documents/letter-from-birmingham-jail/"
+    racconto: "Lo scrisse King nell’aprile 1963 dal carcere di Birmingham, spiegando perché non si poteva più aspettare. La contadina Fannie Lou Hamer raccontò in televisione le percosse subite per essersi iscritta al voto."
     voce: diretta
     motivi:
       obiettivi: "Voto, scuola, lavoro e rispetto."
@@ -44,6 +46,7 @@ prospettive:
   - parte: Segregazionisti del Sud
     ruolo: sconfitto
     sintesi: "Ci impongono da fuori di cambiare il nostro modo di vivere."
+    frase: sintesi
     racconto: "Nel 1956 circa cento parlamentari firmarono un manifesto contro la sentenza sulle scuole. Alcuni usarono la legge, altri il Ku Klux Klan. Molti sceriffi facevano parte del problema."
     voce: diretta
     motivi:
@@ -54,6 +57,7 @@ prospettive:
   - parte: Governo federale
     ruolo: terzo
     sintesi: "Sì, ma con calma."
+    frase: sintesi
     racconto: "Kennedy e Johnson si mossero sotto la pressione delle piazze e delle immagini in televisione. Pesava anche la guerra fredda: la segregazione era un regalo alla propaganda sovietica."
     voce: diretta
     motivi:
@@ -64,7 +68,9 @@ prospettive:
   - parte: Malcolm X e il potere nero
     ruolo: terzo
     sintesi: "Il voto o la pallottola."
-    racconto: "Molti giovani delle città del Nord non vedevano benefici nelle nuove leggi. Rifiutarono di chiedere accettazione e parlarono di orgoglio, autodifesa e controllo dei propri quartieri."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/The_Ballot_or_the_Bullet"
+    racconto: "È il titolo di un discorso di Malcolm X dell’aprile 1964. Molti giovani delle città del Nord non vedevano benefici nelle nuove leggi. Rifiutarono di chiedere accettazione e parlarono di orgoglio, autodifesa e controllo dei propri quartieri."
     voce: diretta
     motivi:
       obiettivi: "Autonomia, dignità, fine della violenza della polizia."

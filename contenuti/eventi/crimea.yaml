@@ -35,7 +35,9 @@ prospettive:
   - parte: "Nicola I e la Russia"
     ruolo: sconfitto
     sintesi: "Abbiamo sulle braccia un uomo malato, molto malato."
-    racconto: "Così lo zar all’ambasciatore britannico, parlando dell’impero ottomano. Proponeva di accordarsi sull’eredità. Pensava anche davvero di difendere cristiani maltrattati. Tolstoj, ufficiale a Sebastopoli, scrisse che l’unico eroe del suo racconto era la verità."
+    frase: citazione
+    verificaFrase: "https://archive.spectator.co.uk/article/25th-march-1854/25/enottrit-vupro"
+    racconto: "Così lo zar all’ambasciatore britannico nel gennaio 1853, parlando dell’impero ottomano. Proponeva di accordarsi sull’eredità. Pensava anche davvero di difendere cristiani maltrattati. Tolstoj, ufficiale a Sebastopoli, scrisse che l’unico eroe del suo racconto era la verità."
     voce: diretta
     motivi:
       obiettivi: "Stretti, prestigio, protezione degli ortodossi."
@@ -45,6 +47,7 @@ prospettive:
   - parte: "Gran Bretagna e Francia"
     ruolo: vincitore
     sintesi: "Aiutiamo il debole contro il forte, e intanto fermiamo la Russia."
+    frase: sintesi
     racconto: "Il corrispondente Russell raccontò soldati senza cappotti e feriti senza medici. Il governo cadde. Entrambi temevano la potenza russa più di quanto amassero il sultano."
     voce: diretta
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: "Ottomani"
     ruolo: vincitore
     sintesi: "Combattono sul nostro mare per i nostri resti."
+    frase: sintesi
     racconto: "Soldati turchi, egiziani e tunisini difesero Silistra e Kars, spesso senza paga. Gli alleati li usarono come portatori. Nel 1856 il sultano promise uguaglianza a tutte le religioni, sotto pressione."
     voce: altrui
     motivi:
@@ -65,6 +69,7 @@ prospettive:
   - parte: "Curare i feriti"
     ruolo: osservatore
     sintesi: "Morivano di malattia molto più che di ferite."
+    frase: sintesi
     racconto: "Florence Nightingale lo dimostrò con grafici diventati celebri. Mary Seacole, giamaicana, rifiutata dalle autorità inglesi, partì a proprie spese. Dasha di Sebastopoli e le infermiere volontarie russe lavoravano dall’altra parte."
     voce: diretta
     interessi: "Salvare uomini, e la prova che si poteva farlo."
@@ -72,6 +77,7 @@ prospettive:
   - parte: "Tatari di Crimea"
     ruolo: vittima
     sintesi: "Eravamo a casa, e ci chiamarono spie."
+    frase: sintesi
     racconto: "Alcuni aiutarono gli alleati, la gran parte no. Villaggi interi furono saccheggiati dai cosacchi. Molti morirono durante il viaggio verso l’Anatolia."
     voce: altrui
     motivi:

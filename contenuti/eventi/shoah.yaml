@@ -37,8 +37,10 @@ bilancio:
 prospettive:
   - parte: Ebrei perseguitati
     ruolo: vittima
-    sintesi: Scriviamo perché il mondo sappia che cosa è accaduto.
-    racconto: Nel ghetto di Varsavia il gruppo Oyneg Shabes raccolse e nascose documenti sulla vita e la morte della comunità. Diari, lettere e memorie come quella di Primo Levi raccontano persecuzione, fame, scelte impossibili, aiuto reciproco e anche rivolte armate.
+    sintesi: Ciò che non potemmo gridare al mondo, lo abbiamo sepolto sotto terra.
+    frase: citazione
+    verificaFrase: "https://www.jhi.pl/en/exhibitions/what-weve-been-unable-to-shout-out-to-the-world,105"
+    racconto: Lo scrisse Dawid Graber, diciannove anni, il 3 agosto 1942, mentre nascondeva l’archivio nel ghetto di Varsavia. Il gruppo Oyneg Shabes raccolse e nascose documenti sulla vita e la morte della comunità. Diari, lettere e memorie come quella di Primo Levi raccontano persecuzione, fame, scelte impossibili, aiuto reciproco e anche rivolte armate.
     voce: diretta
     motivi:
       obiettivi: "Sopravvivere, salvare i figli, restare umani e lasciare testimonianza."
@@ -48,6 +50,7 @@ prospettive:
   - parte: Regime nazista
     ruolo: responsabile
     sintesi: Propaganda che accusa le vittime e nasconde il crimine dietro parole burocratiche.
+    frase: sintesi
     racconto: I nazisti descrivevano gli ebrei come una minaccia mondiale, un’invenzione antisemita senza fondamento. Nei documenti usavano termini come «evacuazione». A Posen, nell’ottobre 1943, Himmler parlò però apertamente alle SS dello sterminio. Dopo la guerra molti imputati si dissero semplici esecutori di ordini.
     voce: diretta
     motivi:
@@ -59,6 +62,7 @@ prospettive:
   - parte: Collaboratori, spettatori e soccorritori
     ruolo: terzo
     sintesi: Tra chi denunciò, chi guardò altrove e chi rischiò la vita.
+    frase: sintesi
     racconto: Governi alleati o sottomessi emanarono leggi antiebraiche; l’Italia fascista lo fece nel 1938, prima dell’occupazione tedesca. Una parte della popolazione approfittò dei beni o denunciò, molti rimasero passivi, una minoranza nascose i perseguitati.
     voce: altrui
     motivi:

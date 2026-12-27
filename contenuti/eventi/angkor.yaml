@@ -33,6 +33,8 @@ prospettive:
   - parte: Re di Angkor
     ruolo: protagonista
     sintesi: È il dolore del popolo a fare il dolore del re.
+    frase: citazione
+    verificaFrase: "https://www.historytoday.com/miscellanies/angkor-empire%E2%80%99s-national-health-service"
     racconto: "Lo fece scrivere Jayavarman VII negli editti degli ospedali. Buddhista, riempì il regno di templi e strade, combatté i cham e li sottomise."
     voce: diretta
     motivi:
@@ -44,6 +46,7 @@ prospettive:
   - parte: Schiavi e servitori dei templi
     ruolo: vittima
     sintesi: Nominati in lista, come il riso e i buoi.
+    frase: sintesi
     racconto: "Alcuni avevano nomi sprezzanti come Cane o Puzzolente. Zhou Daguan dice che chi ne aveva molti ne possedeva più di cento, e che i fuggitivi ripresi erano marchiati sul volto."
     voce: altrui
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: Champa
     ruolo: terzo
     sintesi: A volte ci saccheggiarono, a volte saccheggiammo.
+    frase: sintesi
     racconto: "Le iscrizioni cham ricordano templi derubati e idoli ripresi. Nel 1177, secondo testi cinesi, i cham presero Angkor. Alcuni principi cham combatterono invece per i khmer."
     voce: diretta
     motivi:
@@ -64,14 +68,17 @@ prospettive:
     fonti: [cham, coe]
   - parte: Zhou Daguan
     ruolo: osservatore
-    sintesi: Le donne sanno commerciare, e il re esce su un elefante d’oro.
-    racconto: "Inviato cinese, visse ad Angkor nel 1296-97. Descrive mercati tenuti da donne, processi, feste e guerre recenti con i siamesi. Considera i locali barbari, pur ammirandone la ricchezza."
+    sintesi: Qui sono le donne a occuparsi del commercio.
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/The_Customs_of_Cambodia"
+    racconto: "Inviato cinese, visse ad Angkor nel 1296-97 e lo scrisse nel suo resoconto. Descrive mercati tenuti da donne, processi, feste e guerre recenti con i siamesi. Considera i locali barbari, pur ammirandone la ricchezza."
     voce: diretta
     interessi: "Riferiva a una corte mongola che voleva l’omaggio dei khmer."
     fonti: [zhou]
   - parte: Colonizzatori francesi
     ruolo: osservatore
     sintesi: Abbiamo ritrovato una città perduta.
+    frase: sintesi
     racconto: "Dal 1863 il protettorato presentò le rovine come una gloria morta da salvare. Angkor Wat non era mai stata abbandonata: monaci e pellegrini vi vivevano. Molte sculture finirono a Parigi."
     voce: diretta
     interessi: "La grandezza passata serviva a mostrare i cambogiani come decaduti e bisognosi di guida."

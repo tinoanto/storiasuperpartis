@@ -33,6 +33,7 @@ prospettive:
   - parte: Re Lalibela e gli Zagwe
     ruolo: protagonista
     sintesi: Una Gerusalemme sulle nostre montagne.
+    frase: sintesi
     racconto: "Il fiume in mezzo alle chiese si chiama Giordano. Gli atti lo mostrano generoso con i monasteri. Una cronaca egiziana lo descrive in rapporti con il patriarca d’Alessandria."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Dinastia salomonica
     ruolo: vincitore
     sintesi: Il trono spetta ai figli di Salomone.
+    frase: sintesi
     racconto: "Il Kebra Nagast racconta del figlio di Salomone e della regina di Saba. Fece degli Zagwe degli intrusi. Eppure la stessa Chiesa venera Lalibela come santo."
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Scalpellini e contadini
     ruolo: terzo
     sintesi: Di giorno noi, di notte gli angeli.
+    frase: sintesi
     racconto: "La leggenda dice che gli angeli continuavano il lavoro. Era un onore, e intanto cancellava le mani umane. I segni degli scalpelli sono ancora sulla roccia."
     voce: altrui
     motivi:
@@ -64,6 +67,7 @@ prospettive:
   - parte: Clero e abitanti di oggi
     ruolo: osservatore
     sintesi: Non è un museo, è la nostra chiesa.
+    frase: sintesi
     racconto: "Decine di migliaia di pellegrini arrivano a Natale. Famiglie che vivevano accanto alle chiese sono state spostate per tutelare il sito. Tra il 2021 e il 2023 la città è stata coinvolta nelle guerre etiopi."
     voce: altrui
     interessi: "Chiedono restauri e turismo che non li escludano, e sicurezza."

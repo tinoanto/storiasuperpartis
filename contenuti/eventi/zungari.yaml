@@ -33,6 +33,7 @@ prospettive:
   - parte: Zungari
     ruolo: vittima
     sintesi: Non siamo sudditi di nessuno. La steppa ha i suoi khan.
+    frase: sintesi
     racconto: Avevano leggi proprie, una scrittura e un’intesa religiosa con il buddhismo tibetano. Amursana collaborò con i Qing per ambizione, poi combatté; morì di vaiolo in Russia nel 1757. I calmucchi del Volga, loro parenti, ne tramandarono la storia.
     voce: altrui
     motivi:
@@ -43,7 +44,8 @@ prospettive:
     fonti: [calmucchi, perdue]
   - parte: Imperatore Qianlong
     ruolo: responsabile
-    sintesi: Li ho perdonati una volta, e hanno tradito. Ora basta clemenza.
+    sintesi: Perdonati una volta, non meritano più clemenza.
+    frase: sintesi
     racconto: Fece incidere stele che celebravano la vittoria come volontà del Cielo. Rimproverò i generali troppo miti. Dopo la metà del 1757 alcuni ordini diventarono meno duri.
     voce: diretta
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: Mongoli khalkha, uiguri e kazachi
     ruolo: terzo
     sintesi: Gli zungari ci avevano fatto guerra. Poi venne il turno di altri.
+    frase: sintesi
     racconto: Molti avevano subito gli zungari e all’inizio accolsero la loro caduta. Tra i khalkha però scoppiò una rivolta nel 1756, repressa. Le città uigure furono conquistate nel 1759.
     voce: altrui
     motivi:
@@ -65,6 +68,7 @@ prospettive:
   - parte: Storici cinesi e internazionali
     ruolo: osservatore
     sintesi: Unificazione o sterminio?
+    frase: sintesi
     racconto: La storiografia ufficiale cinese parla di pacificazione e unità della patria. Diversi studiosi esterni parlano di sterminio deliberato, e alcuni di genocidio.
     voce: diretta
     interessi: "Lo Xinjiang è un tema politico attuale. Pechino difende la continuità del proprio dominio; i critici legano a volte il passato alle politiche di oggi verso gli uiguri."

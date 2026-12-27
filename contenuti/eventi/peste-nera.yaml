@@ -29,6 +29,7 @@ prospettive:
   - parte: Cristiani d’Europa
     ruolo: vittima
     sintesi: Un castigo divino, o un’aria corrotta, che scioglie ogni legame umano.
+    frase: sintesi
     racconto: Boccaccio descrive Firenze con i malati abbandonati e le regole sociali sospese. Le spiegazioni mescolavano peccato, astri e aria malsana. Seguirono processioni, regole sanitarie e movimenti di flagellanti.
     voce: diretta
     motivi:
@@ -40,6 +41,7 @@ prospettive:
   - parte: Musulmani del Mediterraneo e del Vicino Oriente
     ruolo: vittima
     sintesi: Una prova mandata da Dio, che svuota città e villaggi.
+    frase: sintesi
     racconto: Ibn al-Wardi, che ne morì ad Aleppo nel 1349, racconta il cammino della peste da oriente in prosa rimata, un genere letterario e non una cronaca. Per molti giuristi chi moriva di peste era un martire, ma i medici e i giuristi discutevano anche di contagio. Ibn Khaldun, che perse i genitori, vi lesse la fine di un’epoca.
     voce: diretta
     motivi:
@@ -51,6 +53,7 @@ prospettive:
   - parte: Comunità ebraiche
     ruolo: vittima
     sintesi: Morivamo come gli altri, e per questo ci accusarono.
+    frase: sintesi
     racconto: Confessioni estorte con la tortura alimentarono la voce dei pozzi avvelenati. A Strasburgo e in altre città gli ebrei furono bruciati o espulsi. Papa Clemente VI respinse l’accusa, notando che anche gli ebrei morivano di peste.
     voce: altrui
     motivi:
@@ -62,6 +65,7 @@ prospettive:
   - parte: Chi accusò e perseguitò gli ebrei
     ruolo: responsabile
     sintesi: Hanno avvelenato i pozzi; colpirli ci salverà.
+    frase: sintesi
     racconto: Folle, artigiani e consigli cittadini, a volte con l’appoggio di nobili, arrestarono, torturarono e uccisero intere comunità. In alcune città i governanti tentarono di opporsi e furono rovesciati. Gli storici discutono quanto pesassero i debiti e quanto l’odio religioso.
     voce: altrui
     motivi:

@@ -33,6 +33,7 @@ prospettive:
   - parte: Sacerdoti vedici
     ruolo: vincitore
     sintesi: Il sacrificio tiene in piedi il mondo, e noi sappiamo le parole.
+    frase: sintesi
     racconto: Memorizzarono migliaia di versi sillaba per sillaba. Un inno sulla creazione arriva a chiedersi se perfino il dio supremo sappia da dove tutto è nato.
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Shudra ed esclusi
     ruolo: vittima
     sintesi: Ci dissero che eravamo nati dai piedi.
+    frase: sintesi
     racconto: I testi antichi non registrano la loro risposta. Secoli dopo la diedero poeti come Ravidas, e nel Novecento Ambedkar, nato in una famiglia considerata intoccabile e padre della Costituzione indiana. Per lui l’inno serviva a rendere sacra una disuguaglianza.
     voce: diretta
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: Popoli chiamati Dasa e abitanti delle foreste
     ruolo: sconfitto
     sintesi: Nei loro inni siamo nemici senza riti.
+    frase: sintesi
     racconto: La parola Dasa indicava avversari e finì per significare schiavo. Alcuni capi con nomi non indoari compaiono però come alleati e donatori.
     voce: altrui
     motivi:
@@ -66,6 +69,7 @@ prospettive:
   - parte: Amministrazione coloniale e studiosi moderni
     ruolo: osservatore
     sintesi: Un sistema immutabile da tremila anni?
+    frase: sintesi
     racconto: I censimenti britannici classificarono e irrigidirono le caste. Alcuni storici danno molto peso a questo passaggio. Altri ricordano che l’oppressione esisteva ben prima.
     voce: diretta
     interessi: "Ai britannici serviva una società ordinabile. Oggi il peso dato a colonia o tradizione ha un significato politico."

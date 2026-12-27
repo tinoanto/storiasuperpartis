@@ -29,6 +29,7 @@ prospettive:
   - parte: Chi scheggiò le pietre
     ruolo: protagonista
     sintesi: Con questo bordo apro ciò che i denti non aprono.
+    frase: sintesi
     racconto: Forse australopiteci, forse Kenyanthropus, forse Paranthropus o i primi Homo. Sceglievano le rocce adatte e a volte le portavano per chilometri.
     voce: diretta
     motivi:
@@ -39,6 +40,7 @@ prospettive:
   - parte: Scopritori di Lomekwi
     ruolo: osservatore
     sintesi: Gli strumenti sono più antichi del genere Homo.
+    frase: sintesi
     racconto: La squadra di Sonia Harmand ha datato i reperti con le ceneri vulcaniche e il magnetismo delle rocce.
     voce: diretta
     interessi: "Un primato del genere cambia i manuali e porta fondi. È un motivo per controllare, non per respingere."
@@ -46,6 +48,7 @@ prospettive:
   - parte: Studiosi critici
     ruolo: osservatore
     sintesi: Le pietre potrebbero essere scivolate da strati più recenti.
+    frase: sintesi
     racconto: Alcuni contestano la posizione dei reperti di Lomekwi, trovati in parte in superficie. Altri notano che anche le scimmie producono schegge per caso.
     voce: diretta
     interessi: "Difendono criteri severi, e a volte anche cronologie su cui hanno lavorato."

@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Pompieri e liquidatori"
     ruolo: vittima
-    sintesi: "Non avvicinatevi a lui, non è più suo marito, è un oggetto radioattivo."
-    racconto: "Lo dissero alla moglie incinta di un pompiere, Ljudmila Ihnatenko, che restò lo stesso. Tre tecnici aprirono le valvole sotto il reattore, e due di loro vivevano ancora decenni dopo."
+    sintesi: "Non è più suo marito, non è più la persona amata, è un oggetto radioattivo."
+    frase: citazione
+    verificaFrase: "https://www.npr.org/5355520"
+    racconto: "Lo dissero alla moglie incinta di un pompiere, Ljudmila Ihnatenko, che restò lo stesso. Lei lo raccontò a Svetlana Aleksievič. Tre tecnici aprirono le valvole sotto il reattore, e due di loro vivevano ancora decenni dopo."
     voce: diretta
     motivi:
       obiettivi: "Spegnere, salvare le città."
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Abitanti evacuati"
     ruolo: vittima
     sintesi: "Ci dissero di prendere le cose per tre giorni."
+    frase: sintesi
     racconto: "Lasciarono cani e gatti, che i soldati poi abbatterono. Alcune anziane tornarono nella zona. Avevano già visto la fame e i tedeschi."
     voce: diretta
     motivi:
@@ -55,8 +58,9 @@ prospettive:
     fonti: [aleksievicc]
   - parte: "Operatori della centrale"
     ruolo: terzo
-    sintesi: "Abbiamo fatto tutto giusto."
-    racconto: "Lo ripeteva Aleksandr Akimov morendo. Il vice ingegnere Djatlov, condannato, passò il resto della vita a dimostrare il difetto del reattore. Un’agenzia internazionale nel 1992 gli diede in parte ragione."
+    sintesi: "Abbiamo seguito gli ordini, il difetto era nel reattore."
+    frase: sintesi
+    racconto: "Il caposervizio Aleksandr Akimov morì per le radiazioni poche settimane dopo. Il vice ingegnere Djatlov, condannato, passò il resto della vita a dimostrare il difetto del reattore. Un’agenzia internazionale nel 1992 gli diede in parte ragione."
     voce: diretta
     motivi:
       obiettivi: "Finire la prova."
@@ -66,6 +70,7 @@ prospettive:
   - parte: "Governo sovietico"
     ruolo: responsabile
     sintesi: "La situazione è sotto controllo."
+    frase: sintesi
     racconto: "Gorbačëv parlò in televisione dopo diciotto giorni. Scrisse poi che Chernobyl forse fu la vera causa della fine dell’Unione Sovietica. Lo scienziato Valerij Legasov disse molto a Vienna, non tutto, e si uccise nel 1988."
     voce: diretta
     motivi:
@@ -76,6 +81,7 @@ prospettive:
   - parte: "Europa e industria nucleare"
     ruolo: osservatore
     sintesi: "Da noi non può succedere."
+    frase: sintesi
     racconto: "In Francia si disse che la nuvola non era arrivata. In Italia si vietò l’insalata e nel 1987 un referendum fermò le centrali."
     voce: altrui
     interessi: "Rassicurare, o capire."

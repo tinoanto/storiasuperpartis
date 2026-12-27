@@ -34,6 +34,7 @@ prospettive:
   - parte: Navigatori austronesiani
     ruolo: protagonista
     sintesi: Oltre l’orizzonte c’è sempre un’altra isola.
+    frase: sintesi
     racconto: Avevano canoe a bilanciere, vele, maiali, galline, taro e banane. Le parole ricostruite per barca, vela e antenato fondatore raccontano una società di mare.
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Popoli papua e del vicino Pacifico
     ruolo: terzo
     sintesi: Noi c’eravamo già, e navigavamo anche noi.
+    frase: sintesi
     racconto: Nel Bismarck si scambiava ossidiana per mare da millenni. In Nuova Guinea si coltivava da prima. Molti gruppi mantennero lingue e terre, altri si unirono ai nuovi arrivati e ripresero il mare con loro.
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Popoli indigeni di Taiwan, oggi
     ruolo: terzo
     sintesi: Da qui partì mezzo Pacifico, eppure siamo diventati minoranza in casa nostra.
+    frase: sintesi
     racconto: Oggi sono circa il 2 per cento della popolazione dell’isola, dopo secoli di colonizzazione cinese e giapponese. Nel 2016 la presidente di Taiwan ha chiesto loro scusa a nome del governo.
     voce: diretta
     motivi:
@@ -65,6 +68,7 @@ prospettive:
   - parte: Studiosi
     ruolo: osservatore
     sintesi: Lingue, vasi e geni non raccontano sempre la stessa storia.
+    frase: sintesi
     racconto: L’origine da Taiwan ha il sostegno maggiore. Altri danno più peso a scambi nati nelle isole del Sudest asiatico, non a un’unica migrazione.
     voce: diretta
     interessi: "Ogni disciplina tende a dare più peso alle proprie prove. Il dibattito tocca anche le identità nazionali."

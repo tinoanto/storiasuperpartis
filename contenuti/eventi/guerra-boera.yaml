@@ -23,7 +23,7 @@ fatti:
 potere:
   rapporto: "Un impero mondiale contro repubbliche con 90.000 combattenti. Entrambi sopra la maggioranza nera."
   giustificazione: "Londra: diritti per gli stranieri bianchi. I boeri: indipendenza."
-  riscontro: "Pochi mesi prima il governatore Milner aveva scritto di voler provocare la crisi. I boeri negavano ogni diritto agli africani."
+  riscontro: "Già nel 1898 il governatore Milner sosteneva che si dovesse provocare una crisi. I boeri negavano ogni diritto agli africani."
   fonti: [milner, plaatje]
 bilancio:
   vantaggio: "Le società minerarie, che ottennero manodopera a basso costo. Poi la minoranza bianca unita."
@@ -33,8 +33,9 @@ bilancio:
 prospettive:
   - parte: "Governo britannico"
     ruolo: vincitore
-    sintesi: "Quando una guerra non è una guerra? Quando si fa con metodi di barbarie."
-    racconto: "Lo chiese in patria il capo dell’opposizione, Campbell-Bannerman. Milner voleva un’Africa australe britannica dal Capo allo Zambesi. Kitchener ammirava i nemici e bruciava le loro case."
+    sintesi: "Un’Africa australe tutta britannica."
+    frase: sintesi
+    racconto: "In patria il capo dell’opposizione, Campbell-Bannerman, denunciò i «metodi di barbarie» usati nella guerra. Milner voleva un’Africa australe britannica dal Capo allo Zambesi. Kitchener ammirava i nemici e bruciava le loro case."
     voce: diretta
     motivi:
       obiettivi: "Oro, supremazia, prestigio."
@@ -44,6 +45,7 @@ prospettive:
   - parte: "Boeri"
     ruolo: sconfitto
     sintesi: "Abbiamo perso tutto, tranne il ricordo."
+    frase: sintesi
     racconto: "Deneys Reitz combatté a diciassette anni e finì vestito di sacchi. Nei campi le madri segnavano le date dei figli. I bittereinders volevano continuare, altri combatterono con gli inglesi."
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: "Africani"
     ruolo: vittima
     sintesi: "Ci diranno che è una guerra di bianchi, dopo averci usati."
+    frase: sintesi
     racconto: "Sol Plaatje, interprete africano, tenne un diario dell’assedio di Mafeking. Racconta soldati neri armati e poi negati, e gente nera che moriva di fame perché il cibo andava ai bianchi."
     voce: diretta
     motivi:
@@ -63,8 +66,10 @@ prospettive:
     fonti: [plaatje, warwick]
   - parte: "Emily Hobhouse"
     ruolo: osservatore
-    sintesi: "È uno sterminio di bambini."
-    racconto: "Figlia di un arcidiacono anglicano, visitò i campi e ne scrisse. La chiamarono traditrice e la espulsero. Una commissione di donne, guidata da Millicent Fawcett, confermò quasi tutto. Per i campi degli africani disse di non aver avuto il tempo."
+    sintesi: "Tenere aperti questi campi è uccidere i bambini."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Emily_Hobhouse"
+    racconto: "Lo scrisse nel 1901, dopo aver visitato i campi. Era figlia di un arcidiacono anglicano. La chiamarono traditrice e la espulsero. Una commissione di donne, guidata da Millicent Fawcett, confermò quasi tutto. Per i campi degli africani disse di non aver avuto il tempo."
     voce: diretta
     interessi: "Sapone, latte, vergogna. Ottenne miglioramenti e la mortalità crollò."
     fonti: [hobhouse, fawcett]
@@ -89,7 +94,7 @@ conseguenze:
 lettura:
   testo:
     - "I boeri furono vittime vere di un’ingiustizia vera, e la ricordarono per cinquant’anni. Il ricordo servì loro a non vedere quella che commettevano. Emily Hobhouse li aveva avvertiti, nel discorso che le chiesero per il monumento."
-    - "Il suo testo invitava a non negare ad altri la libertà appena pianta. Quella parte non fu stampata per molto tempo."
+    - "Il suo testo chiedeva misericordia per i deboli, gli oppressi, gli stranieri."
   fonti: [hobhouse, plaatje, reitz, warwick]
 collegati:
   - {id: capo-khoikhoi, nota: "L’origine della comunità boera."}

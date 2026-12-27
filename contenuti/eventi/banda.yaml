@@ -33,6 +33,7 @@ prospettive:
   - parte: Bandanesi
     ruolo: vittima
     sintesi: Non possiamo vivere vendendo a uno solo.
+    frase: sintesi
     racconto: Le isole avevano poco cibo e dipendevano dai mercanti asiatici. Per i capi un contratto con uno straniero non impegnava tutti. Nei canti di Banda Eli i discendenti ricordano ancora la partenza e i luoghi perduti.
     voce: diretta
     motivi:
@@ -43,8 +44,10 @@ prospettive:
     fonti: [canti, villiers]
   - parte: Coen e la Compagnia
     ruolo: responsabile
-    sintesi: Non c’è commercio senza guerra, né guerra senza commercio.
-    racconto: Coen scrisse più volte ai direttori che l’unica soluzione era cacciare i bandanesi e mettere altri al loro posto. I direttori chiedevano il monopolio; poi trovarono eccessiva la durezza, ma lo premiarono.
+    sintesi: Non possiamo commerciare senza guerra, né fare guerra senza commercio.
+    frase: citazione
+    verificaFrase: "https://visit.museum.wa.gov.au/batavia-ebook-2022-web/Batavia_ENG_01-18.xhtml"
+    racconto: La frase è di Coen, nel 1614. Più volte scrisse ai direttori che l’unica soluzione era cacciare i bandanesi e mettere altri al loro posto. I direttori chiedevano il monopolio; poi trovarono eccessiva la durezza, ma lo premiarono.
     voce: diretta
     motivi:
       obiettivi: "Il monopolio di una merce che in Europa moltiplicava il prezzo."
@@ -53,7 +56,8 @@ prospettive:
     fonti: [voc, loth]
   - parte: Testimoni olandesi critici
     ruolo: terzo
-    sintesi: Dio sa chi ha ragione. Noi ne siamo usciti sgomenti.
+    sintesi: Abbiamo assistito a qualcosa che ci fa orrore.
+    frase: sintesi
     racconto: Una relazione attribuita a un ufficiale presente descrive le esecuzioni come orribili e dice che molti ne provarono disgusto. Anche un ex dirigente della Compagnia, Aert Gysels, condannò la strage.
     voce: diretta
     motivi:
@@ -64,6 +68,7 @@ prospettive:
   - parte: Mercanti inglesi
     ruolo: osservatore
     sintesi: Sosteniamo Banda, finché conviene.
+    frase: sintesi
     racconto: La Compagnia inglese teneva gli isolotti di Ai e Run e prometteva protezione. Nel 1621 non intervenne. Nel 1667 l’Inghilterra rinunciò a Run e tenne Manhattan.
     voce: diretta
     interessi: "Voleva la stessa noce moscata. Denunciò la crudeltà olandese anche per rivalità."

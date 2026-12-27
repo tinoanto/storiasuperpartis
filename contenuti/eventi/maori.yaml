@@ -34,8 +34,9 @@ bilancio:
 prospettive:
   - parte: "Il movimento del re maori"
     ruolo: sconfitto
-    sintesi: "Io ho la mia terra, voi la vostra, e sopra entrambi c’è Dio."
-    racconto: "Wiremu Tamihana, detto il creatore del re, scrisse decine di lettere per spiegare che un re maori e una regina inglese potevano convivere. Rewi Maniapoto, circondato a Ōrākau, rispose che avrebbe combattuto per sempre."
+    sintesi: "Un re per i maori, una regina per i coloni, e Dio sopra entrambi."
+    frase: sintesi
+    racconto: "Wiremu Tamihana, detto il creatore del re, scrisse decine di lettere per spiegare che un re maori e una regina inglese potevano convivere. Rewi Maniapoto, circondato a Ōrākau, secondo la tradizione rispose che avrebbe combattuto per sempre."
     voce: diretta
     motivi:
       obiettivi: "Conservare terra e leggi proprie."
@@ -45,6 +46,7 @@ prospettive:
   - parte: "Coloni e governo"
     ruolo: vincitore
     sintesi: "La terra incolta è sprecata nelle loro mani."
+    frase: sintesi
     racconto: "Il governatore Grey parlava maori e raccoglieva leggende. Preparò la strada militare verso il Waikato e disse a Londra che Auckland stava per essere assalita."
     voce: diretta
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: "Maori alleati della Corona"
     ruolo: terzo
     sintesi: "Combatto i miei nemici, non per voi."
+    frase: sintesi
     racconto: "Tribù come gli Arawa e molti Ngāti Porou combatterono con i britannici per rivalità antiche, per il cristianesimo o per proteggere la propria terra. Parte di quella terra andò persa lo stesso."
     voce: altrui
     motivi:
@@ -64,8 +67,10 @@ prospettive:
     fonti: [belich, king]
   - parte: "Te Whiti e Parihaka"
     ruolo: vittima
-    sintesi: "Le mie armi sono gli occhi, la bocca e il cuore."
-    racconto: "A Parihaka i maori piantavano campi e ricostruivano recinti sulle terre confiscate senza combattere. Il 5 novembre 1881 entrarono 1.600 soldati. I bambini offrirono pane e canti. Il villaggio fu distrutto e gli uomini incarcerati senza processo."
+    sintesi: "Anche se i leoni infuriano, io sono per la pace."
+    frase: attribuita
+    verificaFrase: "https://gg.govt.nz/node/9218"
+    racconto: "Le parole sono attribuite a Te Whiti. A Parihaka i maori piantavano campi e ricostruivano recinti sulle terre confiscate senza combattere. Il 5 novembre 1881 entrarono 1.600 soldati. I bambini offrirono pane e canti. Il villaggio fu distrutto e gli uomini incarcerati senza processo."
     voce: diretta
     motivi:
       obiettivi: "Riavere la terra senza uccidere."
@@ -74,7 +79,8 @@ prospettive:
     fonti: [parihaka]
   - parte: "Un soldato britannico"
     ruolo: osservatore
-    sintesi: "Non vale la pena di uccidere uomini così coraggiosi per qualche fattoria."
+    sintesi: "Uomini coraggiosi, uccisi per la terra dei coloni."
+    frase: sintesi
     racconto: "Molti ufficiali, compreso il generale Cameron, si convinsero di combattere per l’avidità dei coloni. Cameron si dimise nel 1865."
     voce: diretta
     interessi: "Finire una guerra di cui non vedeva più la ragione."

@@ -37,7 +37,8 @@ prospettive:
   - parte: Corona e soldati d’Inghilterra
     ruolo: sconfitto
     sintesi: Reclamo ciò che è mio per sangue.
-    racconto: "Per un arciere la guerra era paga e possibilità di fortuna. Un consigliere del Principe Nero scrisse con soddisfazione che i borghi bruciati rendevano al re di Francia più di metà del regno."
+    frase: sintesi
+    racconto: "Per un arciere la guerra era paga e possibilità di fortuna. Un consigliere del Principe Nero calcolò per lettera quanto rendevano al re di Francia i borghi bruciati."
     voce: diretta
     motivi:
       obiettivi: "Corona, Guascogna, vino, riscatti."
@@ -47,6 +48,7 @@ prospettive:
   - parte: Corona di Francia
     ruolo: vincitore
     sintesi: Nessuna donna può trasmettere il trono.
+    frase: sintesi
     racconto: "Fu la ragione invocata per escludere Edoardo. Il regno attraversò sconfitte, un re malato di mente e una guerra civile tra Borgognoni e Armagnacchi. Carlo VII non fece nulla di noto per salvare Giovanna, e la riabilitò quando gli convenne."
     voce: altrui
     motivi:
@@ -57,6 +59,7 @@ prospettive:
   - parte: Contadini
     ruolo: vittima
     sintesi: I nobili ci divorano e non ci difendono.
+    frase: sintesi
     racconto: "Il frate Jean de Venette, di origine contadina, descrive campi incolti e campane mute per paura. Nel 1358 la rivolta detta Jacquerie uccise nobili e bruciò castelli. La repressione uccise molte più persone."
     voce: altrui
     motivi:
@@ -67,7 +70,9 @@ prospettive:
   - parte: Giovanna d’Arco
     ruolo: vittima
     sintesi: Se non sono in grazia, Dio mi ci metta. Se ci sono, mi ci tenga.
-    racconto: "Aveva circa diciannove anni e rispondeva così a decine di teologi. Il tribunale era di francesi legati agli inglesi. La condannarono anche per gli abiti da uomo."
+    frase: citazione
+    verificaFrase: "https://www.catholicculture.org/culture/library/view.cfm?id=2788"
+    racconto: "Al processo del 1431 aveva circa diciannove anni e rispondeva così a decine di teologi. Il tribunale era di francesi legati agli inglesi. La condannarono anche per gli abiti da uomo."
     voce: diretta
     motivi:
       obiettivi: "Far incoronare il re, mandare a casa gli inglesi."
@@ -77,6 +82,7 @@ prospettive:
   - parte: Guasconi
     ruolo: terzo
     sintesi: Meglio un re lontano, che compra il nostro vino.
+    frase: sintesi
     racconto: "Sudditi dei re d’Inghilterra da tre secoli, molti non si sentivano occupati. Bordeaux nel 1452 richiamò gli inglesi. I nuovi padroni francesi imposero tasse e fortezze."
     voce: altrui
     motivi:

@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: Colombo e la Corona
     ruolo: responsabile
-    sintesi: Gente mite, che sarà buona a servire.
-    racconto: "Colombo sentiva di compiere una missione divina, e doveva ripagare chi lo aveva finanziato. Non trovando abbastanza oro, propose di vendere le persone. Isabella esitò, poi permise di schiavizzare chi veniva definito cannibale o ribelle."
+    sintesi: Devono essere buoni servitori, e di ingegno vivo.
+    frase: citazione
+    verificaFrase: "https://courses.lumenlearning.com/wm-ushistory1/chapter/primary-source-journal-of-christopher-columbus-1492/"
+    racconto: "Lo scrisse Colombo nel diario, ai primi incontri del 1492. Sentiva di compiere una missione divina, e doveva ripagare chi lo aveva finanziato. Non trovando abbastanza oro, propose di vendere le persone. Isabella esitò, poi permise di schiavizzare chi veniva definito cannibale o ribelle."
     voce: diretta
     motivi:
       obiettivi: "Oro, titoli, una rotta per l’Asia, anime da battezzare."
@@ -45,6 +47,7 @@ prospettive:
   - parte: Taino
     ruolo: vittima
     sintesi: Ci chiedono oro che non abbiamo, e campi che non possiamo più seminare.
+    frase: sintesi
     racconto: "Prima accolsero, poi combatterono. Caonabo distrusse il primo forte dopo le violenze dei suoi occupanti. Hatuey portò l’allarme a Cuba e fu bruciato. Enriquillo resistette sulle montagne dal 1519 al 1533 e ottenne un accordo."
     voce: altrui
     motivi:
@@ -56,13 +59,16 @@ prospettive:
   - parte: Frati domenicani
     ruolo: osservatore
     sintesi: Questi non sono uomini? Con quale diritto li tenete così?
-    racconto: "Nel 1511 Antonio de Montesinos predicò così davanti ai coloni, che chiesero di cacciarlo. Las Casas, che possedeva lavoratori indigeni, vi rinunciò e denunciò tutto per cinquant’anni. All’inizio propose di usare schiavi africani. Se ne pentì per iscritto."
+    frase: attribuita
+    verificaFrase: "https://sites.miamioh.edu/empire/files/2022/08/1510-Las-Casas-Cry-of-Montesinos.pdf"
+    racconto: "Nel 1511 Antonio de Montesinos predicò così davanti ai coloni, secondo il racconto scritto anni dopo da Las Casas. I coloni chiesero di cacciarlo. Las Casas, che possedeva lavoratori indigeni, vi rinunciò e denunciò tutto per cinquant’anni. All’inizio propose di usare schiavi africani. Se ne pentì per iscritto."
     voce: diretta
     interessi: "Salvare anime e corpi, dentro un impero che non mettevano del tutto in discussione."
     fonti: [lascasas]
   - parte: Comunità che oggi si dicono taino
     ruolo: osservatore
     sintesi: Siete nei libri come estinti, e noi siamo qui.
+    frase: sintesi
     racconto: "Il confronto con il DNA di una donna vissuta circa mille anni fa mostra una continuità con gli abitanti di Porto Rico. Gruppi organizzati chiedono riconoscimento e la restituzione di resti umani."
     voce: altrui
     interessi: "Identità e diritti. La genetica prova un’ascendenza, non da sola un’appartenenza culturale."

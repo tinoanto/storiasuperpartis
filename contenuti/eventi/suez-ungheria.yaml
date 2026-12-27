@@ -36,7 +36,8 @@ prospettive:
   - parte: "Egitto"
     ruolo: vincitore
     sintesi: "Il canale è nostro, e pagherà la diga."
-    racconto: "Nasser lo annunciò alla radio di Alessandria. Diventò un eroe da Algeri a Baghdad. In casa incarcerava comunisti e Fratelli musulmani."
+    frase: sintesi
+    racconto: "Nasser lo annunciò in un discorso ad Alessandria, il 26 luglio 1956. Diventò un eroe da Algeri a Baghdad. In casa incarcerava comunisti e Fratelli musulmani."
     voce: diretta
     motivi:
       obiettivi: "Sovranità, sviluppo."
@@ -46,6 +47,7 @@ prospettive:
   - parte: "Gran Bretagna e Francia"
     ruolo: sconfitto
     sintesi: "Abbiamo già visto un dittatore cominciare così."
+    frase: sintesi
     racconto: "Eden paragonava Nasser a Mussolini. Parigi voleva punire chi aiutava gli algerini. Eden mentì ai Comuni sull’accordo e dovette lasciare."
     voce: diretta
     motivi:
@@ -56,6 +58,7 @@ prospettive:
   - parte: "Israele"
     ruolo: responsabile
     sintesi: "Non possiamo aspettare che ci strangolino."
+    frase: sintesi
     racconto: "L’Egitto chiudeva il golfo di Aqaba e dalla striscia di Gaza partivano incursioni. Israele rispondeva con rappresaglie molto più letali. Dayan voleva anche il Sinai."
     voce: diretta
     motivi:
@@ -66,7 +69,9 @@ prospettive:
   - parte: "Insorti ungheresi"
     ruolo: sconfitto
     sintesi: "Russi, tornate a casa."
-    racconto: "Un ragazzo di quindici anni, Péter Mansfeld, rubava armi per gli insorti e fu poi impiccato. Alcuni linciarono poliziotti. La radio americana lasciò credere che sarebbe arrivato un aiuto."
+    frase: citazione
+    verificaFrase: "https://www.worldhistory.org/image/22486/russians-go-home-hungary-1956/"
+    racconto: "Era scritto sui muri di Budapest. Un ragazzo di quindici anni, Péter Mansfeld, rubava armi per gli insorti e fu poi impiccato. Alcuni linciarono poliziotti. La radio americana lasciò credere che sarebbe arrivato un aiuto."
     voce: diretta
     motivi:
       obiettivi: "Elezioni, consigli operai, neutralità."
@@ -76,6 +81,7 @@ prospettive:
   - parte: "Unione Sovietica"
     ruolo: responsabile
     sintesi: "Se cediamo in Ungheria, ci cacceranno anche dal resto."
+    frase: sintesi
     racconto: "I verbali mostrano che il 30 ottobre la direzione aveva deciso di ritirarsi. Cambiò idea il giorno dopo, anche guardando a Suez."
     voce: diretta
     motivi:
@@ -85,7 +91,8 @@ prospettive:
     fonti: [malin]
   - parte: "Palestinesi di Gaza e di Israele"
     ruolo: vittima
-    sintesi: "Ci misero al muro del castello."
+    sintesi: "Gli uomini furono messi al muro."
+    frase: sintesi
     racconto: "A Khan Yunis i superstiti raccontarono uomini fatti allineare e uccisi. Israele parlò di resistenza armata."
     voce: diretta
     motivi:

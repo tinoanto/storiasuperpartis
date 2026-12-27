@@ -33,6 +33,7 @@ prospettive:
   - parte: "Gli insorti"
     ruolo: vittima
     sintesi: "Non abbiamo più cibo né modo di vivere. Moriamo per la nostra fede."
+    frase: sintesi
     racconto: "Le lettere lanciate con le frecce dal castello parlano soprattutto di fede e di salvezza. In altre dichiarazioni raccontano le tasse. Le bandiere portavano croci e angeli."
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: "Lo shogunato Tokugawa"
     ruolo: vincitore
     sintesi: "Una setta che insegna a disobbedire non può restare."
+    frase: sintesi
     racconto: "Con l’editto del 1639 vietò le navi portoghesi. Ogni famiglia dovette iscriversi a un tempio. I sospetti calpestavano immagini sacre."
     voce: diretta
     motivi:
@@ -53,7 +55,8 @@ prospettive:
   - parte: "Olandesi"
     ruolo: terzo
     sintesi: "Non è affare di fede, è affare di seta."
-    racconto: "Couckebacker, capo della base di Hirado, scrisse che i contadini si erano ribellati per la miseria. Mandò comunque la nave. In Europa furono accusati di aver sparato su cristiani."
+    frase: sintesi
+    racconto: "Couckebacker, capo della base di Hirado, scrisse che la rivolta nasceva dalle vessazioni del signore locale. Mandò comunque la nave. In Europa furono accusati di aver sparato su cristiani."
     voce: diretta
     motivi:
       obiettivi: "Il monopolio del commercio."
@@ -63,6 +66,7 @@ prospettive:
   - parte: "Cristiani nascosti"
     ruolo: vittima
     sintesi: "Preghiamo Maria con il volto di Kannon."
+    frase: sintesi
     racconto: "Per due secoli e mezzo comunità di villaggio trasmisero preghiere in latino storpiato senza preti. Nel 1865 alcune donne si rivelarono a un sacerdote francese a Nagasaki."
     voce: altrui
     motivi:

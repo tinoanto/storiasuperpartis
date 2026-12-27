@@ -33,6 +33,7 @@ prospettive:
   - parte: Scribi e amministratori
     ruolo: protagonista
     sintesi: Ciò che è scritto non si discute.
+    frase: sintesi
     racconto: Un segno che forse si legge Kushim compare su tavolette che contano orzo per la birra. Potrebbe essere il più antico nome di persona conosciuto, o il titolo di un ufficio.
     voce: diretta
     motivi:
@@ -42,7 +43,8 @@ prospettive:
     fonti: [tavolette, woods]
   - parte: Chi veniva scritto
     ruolo: terzo
-    sintesi: Sanno quanto devo, ma io non so che cosa hanno scritto.
+    sintesi: Sanno quanto dobbiamo, ma noi non sappiamo che cosa hanno scritto.
+    frase: sintesi
     racconto: Contadini, pastori e persone non libere entrano nei documenti come debiti e presenze. Nella storia ci furono rivolte che bruciarono per prima cosa gli archivi.
     voce: altrui
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Popoli di tradizione orale
     ruolo: terzo
     sintesi: La nostra biblioteca sono gli anziani.
+    frase: sintesi
     racconto: Griot dell’Africa occidentale, cantori aborigeni e polinesiani hanno tramandato genealogie, leggi e rotte. Lo studioso maliano Amadou Hampâté Bâ disse all’UNESCO che in Africa, quando muore un anziano, brucia una biblioteca.
     voce: diretta
     motivi:
@@ -64,6 +67,7 @@ prospettive:
   - parte: Studiosi
     ruolo: osservatore
     sintesi: Dai gettoni, dai sigilli o da un’idea improvvisa?
+    frase: sintesi
     racconto: Per Schmandt-Besserat la scrittura nacque dai gettoni per contare. Uno studio del 2024 dell’Università di Bologna dà più peso ai sigilli.
     voce: diretta
     interessi: "Chi vive di testi tende a far cominciare la storia dalla scrittura."

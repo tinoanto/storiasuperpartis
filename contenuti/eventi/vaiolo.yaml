@@ -28,8 +28,10 @@ bilancio:
 prospettive:
   - parte: Jenner e i vaccinatori
     ruolo: protagonista
-    sintesi: "La più temuta delle malattie può sparire."
-    racconto: "Jenner partì da un sapere contadino: le mungitrici che avevano avuto il vaiolo bovino erano protette. Pubblicò a sue spese e distribuì il metodo ovunque."
+    sintesi: "La scomparsa del vaiolo, il più terribile flagello della specie umana, sarà il risultato finale."
+    frase: citazione
+    verificaFrase: "https://gavi.org/vaccineswork/arriving-first-vaccine-abridged-history-vaccination-part-1"
+    racconto: "Jenner lo scrisse nel 1801. Era partito da un sapere contadino: le mungitrici che avevano avuto il vaiolo bovino erano protette. Pubblicò a sue spese e distribuì il metodo ovunque."
     voce: diretta
     motivi:
       obiettivi: "Una protezione più sicura dell’inoculazione con vaiolo umano; il riconoscimento."
@@ -40,6 +42,7 @@ prospettive:
   - parte: Praticanti africani e asiatici
     ruolo: protagonista
     sintesi: "Lo facevamo già, da prima di voi."
+    frase: sintesi
     racconto: "In Cina, India e Africa occidentale si usava materiale del vaiolo per provocare una forma lieve. A Boston lo spiegò Onesimus, un africano schiavizzato, al pastore Cotton Mather, che lo teneva in schiavitù e che ne promosse l’uso nell’epidemia del 1721. Lady Montagu lo descrisse in una lettera dall’Impero ottomano."
     voce: altrui
     motivi:
@@ -51,6 +54,7 @@ prospettive:
   - parte: Stati Uniti, URSS e OMS
     ruolo: vincitore
     sintesi: "Nemici, ma non davanti a un virus."
+    frase: sintesi
     racconto: "Mosca propose il programma e fornì gran parte dei vaccini, Washington denaro e tecnici. I resoconti ufficiali celebrano la cooperazione e parlano poco delle costrizioni."
     voce: diretta
     motivi:
@@ -61,6 +65,7 @@ prospettive:
   - parte: Chi resistette
     ruolo: terzo
     sintesi: "Il mio corpo, i miei figli, i miei dèi."
+    frase: sintesi
     racconto: "In Inghilterra operai incarcerati o multati per aver rifiutato l’obbligo; in India famiglie devote alla dea Shitala; altrove villaggi che diffidavano di chi arrivava con la polizia. Alcuni temevano rischi allora reali, come infezioni."
     voce: altrui
     motivi:

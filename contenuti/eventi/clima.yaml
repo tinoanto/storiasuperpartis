@@ -36,7 +36,9 @@ bilancio:
 prospettive:
   - parte: "Paesi vulnerabili"
     ruolo: vittima
-    sintesi: "Non moriamo, combattiamo."
+    sintesi: "Non stiamo annegando, stiamo combattendo."
+    frase: citazione
+    verificaFrase: "https://350.org/350-pacific-we-are-not-drowning-we-are-fighting/"
     racconto: "È il motto dei giovani del Pacifico. Il ministro di Tuvalu parlò alla conferenza del 2021 con l’acqua alle ginocchia. Tuvalu ha un accordo con l’Australia per accogliere i suoi abitanti."
     voce: diretta
     motivi:
@@ -47,6 +49,7 @@ prospettive:
   - parte: "Paesi emergenti"
     ruolo: terzo
     sintesi: "Voi avete già costruito le vostre strade."
+    frase: sintesi
     racconto: "India e Cina ricordano le emissioni storiche. La Cina oggi emette più di tutti e produce la maggior parte dei pannelli solari."
     voce: diretta
     motivi:
@@ -57,7 +60,9 @@ prospettive:
   - parte: "Paesi ricchi e compagnie"
     ruolo: responsabile
     sintesi: "Lo stile di vita americano non è negoziabile."
-    racconto: "La frase è attribuita al presidente Bush padre a Rio nel 1992. L’Europa ha ridotto molto e comprato molto da fuori. I cento miliardi l’anno promessi ai poveri arrivarono in ritardo e in gran parte come prestiti."
+    frase: attribuita
+    verificaFrase: "https://www.e-ir.info/?p=1523"
+    racconto: "La frase girò tra i delegati americani a Rio nel 1992 e fu poi attribuita al presidente Bush padre. Non risulta una trascrizione. L’Europa ha ridotto molto e comprato molto da fuori. I cento miliardi l’anno promessi ai poveri arrivarono in ritardo e in gran parte come prestiti."
     voce: diretta
     motivi:
       obiettivi: "Competere, non irritare gli elettori."
@@ -66,8 +71,10 @@ prospettive:
     fonti: [supran, oxfam]
   - parte: "Popoli indigeni"
     ruolo: vittima
-    sintesi: "Noi siamo qui a tenere in piedi il cielo."
-    racconto: "Davi Kopenawa, yanomami, lo racconta. Proteggono gran parte delle foreste rimaste, e alcuni sono uccisi per questo. Anche miniere per le batterie e parchi eolici arrivano senza chiedere."
+    sintesi: "Finché ci saranno gli sciamani, terranno su il cielo."
+    frase: citazione
+    verificaFrase: "https://rainforestfoundation.org/the-falling-sky-davi-kopenawa/"
+    racconto: "Sono parole dello sciamano yanomami Davi Kopenawa. I popoli indigeni proteggono gran parte delle foreste rimaste, e alcuni sono uccisi per questo. Anche miniere per le batterie e parchi eolici arrivano senza chiedere."
     voce: diretta
     motivi:
       obiettivi: "Terra riconosciuta."
@@ -77,7 +84,9 @@ prospettive:
   - parte: "Giovani e scienziati"
     ruolo: osservatore
     sintesi: "La nostra casa è in fiamme."
-    racconto: "Greta Thunberg cominciò da sola nel 2018. Lo stesso anno il movimento francese dei gilet gialli protestò contro una tassa che pesava su chi non aveva alternative all’auto."
+    frase: citazione
+    verificaFrase: "https://awpc.cattcenter.iastate.edu/communication/address-davos-our-house-fire-jan-25-2019"
+    racconto: "Lo disse Greta Thunberg a Davos nel 2019. Aveva cominciato da sola nel 2018. In quell’anno il movimento francese dei gilet gialli protestò contro una tassa che pesava su chi non aveva alternative all’auto."
     voce: diretta
     interessi: "Seguire i dati e dividere i costi con giustizia."
     fonti: [thunberg, gilet]

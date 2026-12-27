@@ -28,6 +28,7 @@ prospettive:
   - parte: Mansa Musa e la corte del Mali
     ruolo: protagonista
     sintesi: "Un re credente tra i grandi del mondo."
+    frase: sintesi
     racconto: "Al Cairo esitò a baciare la terra davanti al sultano: disse che si prostrava solo a Dio. Tornò con studiosi e un architetto, e fece costruire moschee."
     voce: altrui
     motivi:
@@ -39,6 +40,7 @@ prospettive:
   - parte: Mercanti e funzionari del Cairo
     ruolo: terzo
     sintesi: "Mai visto tanto oro, né clienti così facili."
+    frase: sintesi
     racconto: "Raccontarono ad al-‘Umari di ammirazione e di prezzi gonfiati a danno dei visitatori. Musa finì il denaro e dovette chiedere prestiti a interesse."
     voce: diretta
     motivi:
@@ -49,6 +51,7 @@ prospettive:
   - parte: Tradizione orale del Mali
     ruolo: osservatore
     sintesi: "Il re che portò via l’oro."
+    frase: sintesi
     racconto: "I cantori ricordano soprattutto Sundiata, il fondatore. Di Musa parlano poco, e alcune tradizioni gli rimproverano di aver sperperato la ricchezza del Paese."
     voce: diretta
     interessi: "Conservare la memoria delle famiglie e giudicare i re secondo valori locali, non secondo la fama all’estero."
@@ -56,6 +59,7 @@ prospettive:
   - parte: Persone schiavizzate e minatori
     ruolo: vittima
     sintesi: "L’oro ha mani che nessuno ha descritto."
+    frase: sintesi
     racconto: "Le fonti contano a migliaia gli schiavi del seguito, con numeri probabilmente esagerati. I minatori delle zone aurifere, non musulmani, conservavano una certa autonomia: se forzati, riducevano la produzione."
     voce: altrui
     motivi:

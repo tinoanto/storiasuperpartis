@@ -35,7 +35,8 @@ bilancio:
 prospettive:
   - parte: "Sahrawi"
     ruolo: vittima
-    sintesi: "Nacqui in una tenda provvisoria. Ora ci è nata mia figlia."
+    sintesi: "Siamo nati in una tenda provvisoria, e qui nascono i nostri figli."
+    frase: sintesi
     racconto: "Nei campi le donne organizzarono scuole, razioni e quartieri. Aminatou Haidar, rimasta a El Aaiún, passò quasi quattro anni in un carcere segreto."
     voce: diretta
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: "Marocco"
     ruolo: vincitore
     sintesi: "Il Sahara è marocchino."
+    frase: sintesi
     racconto: "Per la grande maggioranza dei marocchini è un’evidenza. Hassan II vi trovò anche il modo di unire il paese dopo due tentati golpe. Offre autonomia, strade, investimenti."
     voce: diretta
     motivi:
@@ -56,7 +58,9 @@ prospettive:
   - parte: "Fronte Polisario e Algeria"
     ruolo: sconfitto
     sintesi: "Tutta la patria o il martirio."
-    racconto: "Il Polisario proclamò una repubblica, riconosciuta da decine di Stati. Ebbe nei campi prigioni e torture contro dissidenti. L’Algeria aiuta per principio e per rivalità."
+    frase: citazione
+    verificaFrase: "https://www.hespress.com/69789-69789.html"
+    racconto: "Era il motto di un congresso del Polisario, nel 1982. Il Polisario proclamò una repubblica, riconosciuta da decine di Stati. Ebbe nei campi prigioni e torture contro dissidenti. L’Algeria aiuta per principio e per rivalità."
     voce: diretta
     motivi:
       obiettivi: "Referendum."
@@ -65,7 +69,8 @@ prospettive:
     fonti: [polisario, prigionieri]
   - parte: "Spagna e potenze"
     ruolo: terzo
-    sintesi: "Non potevamo fare una guerra per il Sahara mentre Franco moriva."
+    sintesi: "Franco moriva, e nessuno voleva una guerra per il Sahara."
+    frase: sintesi
     racconto: "Documenti mostrano gli Stati Uniti favorevoli a Rabat. Parigi e Washington, e nel 2022 Madrid, hanno appoggiato il piano marocchino."
     voce: diretta
     motivi:
@@ -75,7 +80,8 @@ prospettive:
     fonti: [madrid75, ris2797]
   - parte: "Prigionieri marocchini"
     ruolo: vittima
-    sintesi: "Tornai e i miei figli avevano la mia età di allora."
+    sintesi: "Siamo rimasti prigionieri anche a guerra finita."
+    frase: sintesi
     racconto: "Circa duemila soldati furono tenuti in condizioni durissime, gli ultimi liberati nel 2005."
     voce: diretta
     motivi:

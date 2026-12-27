@@ -35,6 +35,8 @@ prospettive:
   - parte: Umberto e i riformatori romani
     ruolo: responsabile
     sintesi: Veda Dio e giudichi.
+    frase: attribuita
+    verificaFrase: "https://www.christianitytoday.com/history/issues/issue-28/1054-east-west-schism.html"
     racconto: "Così avrebbe detto uscendo da Santa Sofia. Per i riformatori la Chiesa andava liberata da imperatori e abusi, e solo un papa forte poteva farlo."
     voce: diretta
     motivi:
@@ -45,7 +47,9 @@ prospettive:
     fonti: [umberto]
   - parte: Cerulario e il clero di Costantinopoli
     ruolo: responsabile
-    sintesi: Uomini venuti dalle tenebre dell’Occidente.
+    sintesi: Uomini empi, usciti dalle tenebre dell’Occidente.
+    frase: citazione
+    verificaFrase: "https://www.patheos.com/blogs/jappersandjanglers/2017/11/1054-history-myth-making-schism-full-essay/7"
     racconto: "Il sinodo descrisse così gli inviati. Il patriarca sospettava persino che le lettere del papa fossero false. Pochi anni dopo si scontrò con l’imperatore e morì in esilio."
     voce: diretta
     motivi:
@@ -55,8 +59,10 @@ prospettive:
     fonti: [sinodo, psello]
   - parte: Pietro di Antiochia
     ruolo: terzo
-    sintesi: Sono nostri fratelli, anche se sbagliano per ignoranza.
-    racconto: "Il patriarca d’Antiochia scrisse a Cerulario di non rompere per barbe, digiuni e pane. Solo il Filioque gli sembrava grave. Chiese pazienza."
+    sintesi: Che ti importa se i loro preti si radono la barba?
+    frase: citazione
+    verificaFrase: "https://www.patheos.com/blogs/jappersandjanglers/2017/11/1054-history-myth-making-schism-full-essay/9"
+    racconto: "Così il patriarca d’Antiochia scrisse a Cerulario nel 1054. Lo invitò a non rompere per barbe, digiuni e pane. Solo il Filioque gli sembrava grave. Chiese pazienza."
     voce: diretta
     motivi:
       obiettivi: "Conservare la pace tra le Chiese."
@@ -66,6 +72,7 @@ prospettive:
   - parte: Fedeli e viandanti
     ruolo: terzo
     sintesi: Pregavamo ancora nelle stesse chiese.
+    frase: sintesi
     racconto: "Pellegrini, mercanti e principesse continuarono per decenni a passare da un rito all’altro. L’odio popolare crebbe con le crociate, e soprattutto con il saccheggio del 1204."
     voce: altrui
     motivi:

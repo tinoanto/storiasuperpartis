@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Federico II"
     ruolo: terzo
-    sintesi: "Primo servitore dello Stato, e vivo per miracolo."
-    racconto: "Dopo Kunersdorf pensò al suicidio. Lo salvò la morte della zarina Elisabetta. Scrisse poi che la Prussia era come un uomo coperto di ferite, debole per il sangue perso."
+    sintesi: "Il principe è il primo servitore dello Stato."
+    frase: citazione
+    verificaFrase: "https://ebsco.com/research-starters/history/frederick-great"
+    racconto: "Federico lo ripeté in più scritti. Dopo la sconfitta di Kunersdorf pensò al suicidio. Lo salvò la morte della zarina Elisabetta."
     voce: diretta
     motivi:
       obiettivi: "Conservare la Slesia."
@@ -45,7 +47,8 @@ prospettive:
     fonti: [federico]
   - parte: "Maria Teresa e gli alleati"
     ruolo: sconfitto
-    sintesi: "Non riavrò la mia provincia."
+    sintesi: "La Slesia ci è stata tolta, e la rivogliamo."
+    frase: sintesi
     racconto: "Voleva giustizia per un furto evidente. Accettò per questo l’alleanza con la Francia, nemica di sempre, e milioni di debiti."
     voce: altrui
     motivi:
@@ -55,8 +58,10 @@ prospettive:
     fonti: [szabo]
   - parte: "Ministri e mercanti britannici"
     ruolo: vincitore
-    sintesi: "Conquisteremo l’America in Germania."
-    racconto: "È una frase di William Pitt. Finanziava la Prussia perché la Francia restasse occupata in Europa, mentre le navi prendevano zucchero, pesce, pellicce e schiavi."
+    sintesi: "L’America è stata conquistata in Germania."
+    frase: citazione
+    verificaFrase: "https://sewardproject.org/person-public-fields/70849"
+    racconto: "È una frase di William Pitt, del 1761. Finanziava la Prussia perché la Francia restasse occupata in Europa, mentre le navi prendevano zucchero, pesce, pellicce e schiavi."
     voce: diretta
     motivi:
       obiettivi: "Commercio mondiale."
@@ -65,8 +70,10 @@ prospettive:
     fonti: [pitt, baugh]
   - parte: "Popoli indigeni dell’Ohio e dei Grandi Laghi"
     ruolo: vittima
-    sintesi: "Avete vinto i francesi, non avete vinto noi."
-    racconto: "Lo disse il capo ojibwe Minavavana al mercante Alexander Henry. Neolin, profeta delaware, predicava di abbandonare i costumi degli europei."
+    sintesi: "Avete vinto i francesi, ma non avete ancora vinto noi."
+    frase: attribuita
+    verificaFrase: "https://facinghistory.org/node/20718"
+    racconto: "Così il capo ojibwe Minavavana, secondo il mercante Alexander Henry, che lo raccontò in un libro del 1809. Neolin, profeta delaware, predicava di abbandonare i costumi degli europei."
     voce: diretta
     motivi:
       obiettivi: "Una terra tra due imperi, libera da entrambi."

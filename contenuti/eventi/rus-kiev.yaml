@@ -35,6 +35,8 @@ prospettive:
   - parte: Volodymyr e la sua corte
     ruolo: vincitore
     sintesi: Non sapevamo se eravamo in cielo o in terra.
+    frase: attribuita
+    verificaFrase: "https://novaonline.nvcc.edu/eli/evans/HIS101/Documents/Chronicle.html"
     racconto: "Così gli inviati avrebbero descritto Santa Sofia. La cronaca narra che il principe ascoltò musulmani, ebrei, latini e greci, e che scartò l’islam perché vietava il vino. È quasi certamente un racconto costruito."
     voce: diretta
     motivi:
@@ -46,6 +48,7 @@ prospettive:
   - parte: Impero bizantino
     ruolo: terzo
     sintesi: Una principessa in cambio di seimila soldati.
+    frase: sintesi
     racconto: "Dare in sposa una figlia di imperatori a un barbaro era ritenuto indegno. Basilio II ne aveva bisogno per salvare il trono. Anna, dice la cronaca, partì come verso la prigionia."
     voce: altrui
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: Fedeli degli antichi dèi
     ruolo: sconfitto
     sintesi: Piangevano mentre l’idolo scendeva nel fiume.
+    frase: sintesi
     racconto: "La cronaca ammette il pianto. Racconta anche delle madri che piangevano come morti i figli presi per la scuola. Un testo noto solo da uno storico del Settecento parla di Novgorod battezzata col ferro e col fuoco. Molti studiosi ne dubitano."
     voce: altrui
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: Memoria ucraina
     ruolo: osservatore
     sintesi: Kiev era una capitale quando Mosca era un bosco.
+    frase: sintesi
     racconto: "Volodymyr è santo, sulle banconote e nel tridente dello stemma nazionale. Lo Stato ucraino vede nella Rus’ la propria prima statualità."
     voce: diretta
     interessi: "Affermare una storia propria davanti a chi la nega."
@@ -73,6 +78,7 @@ prospettive:
   - parte: Memoria russa ufficiale
     ruolo: osservatore
     sintesi: Un solo popolo nato da un solo battesimo.
+    frase: sintesi
     racconto: "Dal Cinquecento Mosca si disse erede di Kiev. Nel 2014 Putin giustificò l’annessione della Crimea anche con il battesimo di Chersoneso, e nel 2021 scrisse che russi e ucraini sono un popolo solo."
     voce: diretta
     interessi: "Dare un fondamento sacro a un dominio. La fede comune è reale, e non cancella la volontà di chi oggi si sente ucraino."

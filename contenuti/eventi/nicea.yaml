@@ -30,6 +30,7 @@ prospettive:
   - parte: Alessandro, Atanasio e la maggioranza
     ruolo: vincitore
     sintesi: "Se Cristo non è pienamente Dio, non può salvarci."
+    frase: sintesi
     racconto: "Atanasio, allora giovane diacono, divenne poi il grande difensore di Nicea. I suoi scritti hanno fissato l’immagine di Ario per secoli."
     voce: diretta
     motivi:
@@ -40,7 +41,9 @@ prospettive:
     fonti: [atanasio, ayres]
   - parte: Ario e i suoi sostenitori
     ruolo: sconfitto
-    sintesi: "Il Padre solo è senza inizio."
+    sintesi: "Il Figlio ha un principio, ma Dio è senza principio."
+    frase: citazione
+    verificaFrase: "https://www.fourthcentury.com/urkunde-1"
     racconto: "In una lettera Ario si dice perseguitato per aver insegnato che il Figlio ha avuto un principio. Molti vescovi rispettati la pensavano in modo simile."
     voce: diretta
     motivi:
@@ -51,8 +54,10 @@ prospettive:
     fonti: [ario, hanson]
   - parte: Costantino
     ruolo: protagonista
-    sintesi: "Una disputa da poco che divide il mio impero."
-    racconto: "All’inizio scrisse alle due parti che litigavano per questioni minute. Al concilio appoggiò la formula vincente. Anni dopo richiamò Ario ed esiliò Atanasio."
+    sintesi: "Una causa davvero insignificante, indegna di tanta contesa."
+    frase: citazione
+    verificaFrase: "https://www.fourthcentury.com/urkunde-17/"
+    racconto: "All’inizio lo scrisse in una lettera ad Alessandro e ad Ario. Al concilio appoggiò la formula vincente. Anni dopo richiamò Ario ed esiliò Atanasio."
     voce: diretta
     motivi:
       obiettivi: "Un impero unito sotto un solo Dio e un solo sovrano."

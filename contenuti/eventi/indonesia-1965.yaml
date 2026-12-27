@@ -34,6 +34,7 @@ prospettive:
   - parte: Vittime e sopravvissuti
     ruolo: vittima
     sintesi: "Non ci hanno mai detto di che cosa eravamo colpevoli."
+    frase: sintesi
     racconto: "Molti aderivano a sindacati, leghe contadine o gruppi di donne allora legali. Lo scrittore Pramoedya passò anni a Buru senza processo. Figli e nipoti hanno taciuto a lungo per paura."
     voce: diretta
     motivi:
@@ -45,6 +46,7 @@ prospettive:
   - parte: Esercito e Suharto
     ruolo: responsabile
     sintesi: "Il comunismo va estirpato dalle radici."
+    frase: sintesi
     racconto: "La versione ufficiale parla di un tradimento comunista e di una reazione popolare. Un film su questa versione fu mostrato ogni anno a scuole e televisioni. Nelle carte interne l’esercito parlava di operazione di annientamento."
     voce: diretta
     motivi:
@@ -56,7 +58,9 @@ prospettive:
   - parte: Milizie e gruppi religiosi
     ruolo: responsabile
     sintesi: "Ucciderli o essere uccisi."
-    racconto: "Giovani dell’organizzazione musulmana Ansor, milizie nazionaliste a Bali e gruppi cristiani in altre isole parteciparono alle uccisioni, spesso con armi, liste e trasporti forniti dai militari. Alcuni leader religiosi, più tardi, hanno chiesto perdono."
+    frase: attribuita
+    verificaFrase: "https://www.thejakartapost.com/news/2012/09/28/pki-legacy-still-a-contest-perceptions.html"
+    racconto: "Era un motto che circolava in tutto il Paese. Giovani dell’organizzazione musulmana Ansor, milizie nazionaliste a Bali e gruppi cristiani in altre isole parteciparono alle uccisioni, spesso con armi, liste e trasporti forniti dai militari. Alcuni leader religiosi, più tardi, hanno chiesto perdono."
     voce: diretta
     motivi:
       obiettivi: "Difendere fede, terre e posizione locale."
@@ -66,6 +70,7 @@ prospettive:
   - parte: Stati Uniti e Gran Bretagna
     ruolo: terzo
     sintesi: "Aiutare, senza farsi vedere."
+    frase: sintesi
     racconto: "Le carte dell’ambasciata americana mostrano che sapeva delle uccisioni di massa e che incoraggiava l’esercito. Un funzionario passò liste di dirigenti comunisti. Propagandisti britannici diffusero testi anonimi contro i comunisti."
     voce: diretta
     motivi:

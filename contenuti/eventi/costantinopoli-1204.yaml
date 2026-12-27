@@ -34,6 +34,7 @@ prospettive:
   - parte: Capi crociati
     ruolo: responsabile
     sintesi: Meglio qui che disperdersi senza aver fatto nulla.
+    frase: sintesi
     racconto: "Villehardouin, uno di loro, presenta ogni scelta come necessaria e chiama traditori quelli che lasciarono l’esercito. Tra questi c’era chi non voleva combattere contro cristiani."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Venezia e il doge Dandolo
     ruolo: responsabile
     sintesi: Abbiamo costruito la flotta, qualcuno deve pagarla.
+    frase: sintesi
     racconto: "La città aveva fermato i propri commerci per un anno. Dandolo, vecchissimo e cieco, prese la croce e guidò l’assalto. Che avesse voluto fin dall’inizio Costantinopoli non è dimostrato."
     voce: altrui
     motivi:
@@ -54,7 +56,9 @@ prospettive:
   - parte: Abitanti di Costantinopoli
     ruolo: vittima
     sintesi: Persino i saraceni sono più umani.
-    racconto: "Niceta Coniata, alto funzionario, fuggì con la famiglia tra i soldati. Racconta di una donna messa sul seggio del patriarca a cantare, e delle statue antiche fuse per farne monete. Critica con forza anche gli imperatori greci."
+    frase: citazione
+    verificaFrase: "https://repository.royalholloway.ac.uk/items/8ac58e5f-4de8-0317-ac16-a4948a17cacc/8/HarrisCompass.pdf"
+    racconto: "Lo scrisse Niceta Coniata, alto funzionario, che fuggì con la famiglia tra i soldati. Racconta di una donna messa sul seggio del patriarca a cantare, e delle statue antiche fuse per farne monete. Critica con forza anche gli imperatori greci."
     voce: diretta
     motivi:
       obiettivi: "Salvare figlie, case, reliquie."
@@ -63,8 +67,10 @@ prospettive:
     fonti: [coniata]
   - parte: Papa Innocenzo III
     ruolo: terzo
-    sintesi: Vi odieranno come cani, e avranno ragione.
-    racconto: "Così scrisse, in sostanza, quando seppe delle violenze. Prima, però, aveva accolto la notizia della conquista come un’opera di Dio. Accettò poi un patriarca latino."
+    sintesi: La Chiesa greca ora detesta i latini più dei cani, e con ragione.
+    frase: citazione
+    verificaFrase: "https://sourcebooks.web.fordham.edu/source/1204innocent.asp"
+    racconto: "Così scrisse al suo legato, quando seppe delle violenze. Prima, però, aveva accolto la notizia della conquista come un’opera di Dio. Accettò poi un patriarca latino."
     voce: diretta
     motivi:
       obiettivi: "Gerusalemme, e l’unione delle Chiese sotto Roma."

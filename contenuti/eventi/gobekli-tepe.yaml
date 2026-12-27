@@ -29,6 +29,7 @@ prospettive:
   - parte: Costruttori
     ruolo: protagonista
     sintesi: Veniamo da molti luoghi, e qui siamo una cosa sola.
+    frase: sintesi
     racconto: Tagliarono i pilastri nella cava accanto e li scolpirono con strumenti di selce. Grandi vasche di pietra servirono forse a preparare zuppe o birra.
     voce: diretta
     motivi:
@@ -39,13 +40,16 @@ prospettive:
   - parte: Klaus Schmidt e la tesi del tempio
     ruolo: osservatore
     sintesi: Prima venne il tempio, poi la città.
-    racconto: L’archeologo tedesco scavò dal 1995 al 2014. Pensava che la religione avesse spinto le persone a riunirsi, e che per sfamarle fosse nata l’agricoltura.
+    frase: citazione
+    verificaFrase: "https://www.worldhistory.org/Gobekli_Tepe/"
+    racconto: Lo diceva l’archeologo tedesco che scavò qui dal 1995 al 2014. Pensava che la religione avesse spinto le persone a riunirsi, e che per sfamarle fosse nata l’agricoltura.
     voce: diretta
     interessi: "Una tesi forte rese famoso il sito e attirò sostegno."
     fonti: [schmidt]
   - parte: Archeologi dopo di lui
     ruolo: osservatore
     sintesi: C’erano anche case. Sacro e quotidiano stavano insieme.
+    frase: sintesi
     racconto: La nuova direzione ha trovato tracce di vita stabile. Già nel 2011 altri avevano proposto che gli edifici fossero abitazioni ricche di simboli.
     voce: diretta
     interessi: "Correggono un predecessore celebre, sotto la pressione di un sito ormai simbolo nazionale."
@@ -53,6 +57,7 @@ prospettive:
   - parte: Turchia e abitanti della zona
     ruolo: terzo
     sintesi: È la nostra collina, e ora la visita il mondo.
+    frase: sintesi
     racconto: Per i contadini, molti dei quali curdi, era un luogo di preghiera con un albero dei desideri. Nel 2018 il sito è diventato patrimonio dell’UNESCO e il turismo è cresciuto.
     voce: altrui
     motivi:

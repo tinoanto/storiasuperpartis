@@ -34,6 +34,7 @@ prospettive:
   - parte: Pastori delle steppe
     ruolo: protagonista
     sintesi: La casa è il carro, la ricchezza è la mandria.
+    frase: sintesi
     racconto: Seppellivano alcuni morti sotto tumuli. Le parole ricostruite della loro lingua parlano di bestiame, ruote, ospitalità, giuramenti e razzie.
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Agricoltori d’Europa
     ruolo: sconfitto
     sintesi: Coltivavamo queste valli da duemila anni.
+    frase: sintesi
     racconto: Avevano villaggi, tombe di pietra e scambi. In alcune aree convissero e si mescolarono, in altre sparirono. Donne delle comunità agricole compaiono spesso nei nuovi gruppi.
     voce: diretta
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: Popoli dell’Asia meridionale
     ruolo: terzo
     sintesi: Una parte di quegli antenati è anche nostra. Non tutta la storia comincia con loro.
+    frase: sintesi
     racconto: Nel subcontinente la steppa si aggiunse a popolazioni discendenti in gran parte dalle città dell’Indo. I colonizzatori britannici ne fecero un’invasione di conquistatori chiari. Il nazionalismo indù rispose negando ogni migrazione.
     voce: diretta
     motivi:
@@ -66,6 +69,7 @@ prospettive:
   - parte: Archeologi e ideologi del Novecento
     ruolo: osservatore
     sintesi: A ogni cultura un popolo, a ogni popolo una razza.
+    frase: sintesi
     racconto: Gustaf Kossinna identificò vasi, popoli e razze. I nazisti usarono le sue idee per rivendicare terre a est. Oggi alcuni archeologi temono che la genetica, usata con leggerezza, riporti in vita quello schema.
     voce: diretta
     interessi: "Kossinna voleva una Germania antica e grande. I genetisti di oggi cercano grandi risposte con campioni ancora limitati."

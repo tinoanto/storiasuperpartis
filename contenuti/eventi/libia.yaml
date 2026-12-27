@@ -32,6 +32,8 @@ prospettive:
   - parte: Popolazioni della Cirenaica
     ruolo: vittima
     sintesi: "Non ho altro male che il campo di El Agheila."
+    frase: citazione
+    verificaFrase: "https://www.jadaliyya.com/Details/23985"
     racconto: "La poesia composta nel campo da Rajab Buhwaish, ancora recitata in Libia, elenca umiliazioni, fame e perdita degli animali. I sopravvissuti parlarono a storici libici molti anni dopo."
     voce: diretta
     motivi:
@@ -43,6 +45,8 @@ prospettive:
   - parte: Resistenza senussita
     ruolo: sconfitto
     sintesi: "Non ci arrendiamo: vinciamo o moriamo."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Omar_Muktar"
     racconto: "Legata alla confraternita della Senussia, resistette vent’anni grazie al sostegno della popolazione. È la ragione per cui la popolazione fu deportata. La frase celebre di al-Mukhtar è tramandata, non documentata."
     voce: altrui
     motivi:
@@ -54,6 +58,7 @@ prospettive:
   - parte: Governo fascista e comandi italiani
     ruolo: responsabile
     sintesi: "Separare i ribelli dalla popolazione, a qualunque costo."
+    frase: sintesi
     racconto: "Graziani difese il proprio operato in libri e articoli, vantandolo come opera di civiltà. I documenti d’archivio mostrano che la deportazione fu una scelta discussa e voluta ai vertici."
     voce: diretta
     motivi:
@@ -65,6 +70,7 @@ prospettive:
   - parte: Italia del dopoguerra
     ruolo: osservatore
     sintesi: "Italiani brava gente."
+    frase: sintesi
     racconto: "Nessuno fu processato per questi fatti. Gli archivi restarono a lungo difficili da consultare, e il film su al-Mukhtar, Il leone del deserto, non ebbe il permesso di circolare nelle sale."
     voce: diretta
     interessi: "Evitare risarcimenti e conservare l’immagine di un colonialismo mite. Nel 2008 il trattato con la Libia riconobbe la ferita, dentro un accordo anche su petrolio e migranti."

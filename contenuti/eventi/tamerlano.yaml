@@ -37,7 +37,9 @@ prospettive:
   - parte: Timur e i suoi storici
     ruolo: vincitore
     sintesi: Come c’è un solo Dio, così un solo re.
-    racconto: "Le cronache di corte lo presentano strumento della volontà divina. Raccontano le stragi senza nasconderle, come colpa dei ribelli. Giocava a scacchi e discuteva con i dotti."
+    frase: attribuita
+    verificaFrase: "https://meigen-school.pages.dev/en/warriors/tamerlane-quotes/"
+    racconto: "La frase gli è attribuita. Le cronache di corte lo presentano strumento della volontà divina. Raccontano le stragi senza nasconderle, come colpa dei ribelli. Giocava a scacchi e discuteva con i dotti."
     voce: diretta
     motivi:
       obiettivi: "Gloria pari a Gengis, bottino, controllo dei commerci."
@@ -48,6 +50,7 @@ prospettive:
   - parte: Popolazioni delle città conquistate
     ruolo: vittima
     sintesi: Pagammo il riscatto, e fummo presi lo stesso.
+    frase: sintesi
     racconto: "Ibn Arabshah fu portato via bambino da Damasco con la madre e i fratelli. Da adulto scrisse una vita di Timur piena d’odio, e ne riconobbe comunque l’intelligenza. A Delhi, dice una cronaca, per due mesi non si mosse un uccello."
     voce: diretta
     motivi:
@@ -57,7 +60,8 @@ prospettive:
     fonti: [arabshah, sirhindi]
   - parte: Ibn Khaldun
     ruolo: osservatore
-    sintesi: Fui calato dalle mura con una corda per incontrarlo.
+    sintesi: Si fece calare dalle mura con una corda per incontrarlo.
+    frase: sintesi
     racconto: "Il grande storico passò settimane nella tenda di Timur sotto Damasco. Vi riconobbe la forza dei nomadi di cui aveva scritto. Lo adulò, ottenne salvacondotti, e non poté salvare la città."
     voce: diretta
     interessi: "Salvarsi, e capire. Temeva anche il giudizio del proprio sultano."
@@ -65,6 +69,7 @@ prospettive:
   - parte: Europei
     ruolo: osservatore
     sintesi: Il nemico dei Turchi è un amico.
+    frase: sintesi
     racconto: "Castiglia, Genova e Bisanzio cercarono un’alleanza contro gli Ottomani. L’ambasciatore Clavijo descrisse giardini, feste e lavoratori costretti a edificare giorno e notte. Vicino a Damghan vide due torri di crani."
     voce: diretta
     interessi: "Guadagnare tempo e commerci. Le stragi di musulmani lontani non li turbarono molto."
@@ -72,6 +77,8 @@ prospettive:
   - parte: Uzbekistan indipendente
     ruolo: osservatore
     sintesi: La forza è nella giustizia.
+    frase: attribuita
+    verificaFrase: "https://visittashkent.uz/places/amir-timur-square/"
     racconto: "È il motto attribuito a Timur, inciso sotto la sua statua a Tashkent, dove prima c’era Marx. Dal 1991 lo Stato celebra il costruttore e parla poco delle stragi."
     voce: diretta
     interessi: "Dare un fondatore grandioso a un Paese nuovo. In epoca sovietica era descritto solo come un tiranno."

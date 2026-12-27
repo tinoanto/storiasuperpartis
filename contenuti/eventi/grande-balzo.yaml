@@ -35,7 +35,9 @@ bilancio:
 prospettive:
   - parte: "Contadini"
     ruolo: vittima
-    sintesi: "Mio padre era ancora vivo quando tornai. Gli feci una minestra e non riuscì a inghiottirla."
+    sintesi: "Cucinai una zuppa di riso per mio padre, ma non riusciva più a inghiottire."
+    frase: citazione
+    verificaFrase: "https://newstatesman.com/?p=32310"
     racconto: "È il ricordo di Yang Jisheng, che allora credette a una disgrazia privata. Si mangiarono corteccia, argilla e, in luoghi documentati, i morti."
     voce: diretta
     motivi:
@@ -45,8 +47,10 @@ prospettive:
     fonti: [yang, xinyang]
   - parte: "Mao e i dirigenti radicali"
     ruolo: responsabile
-    sintesi: "Una rivoluzione ha qualche dito malato su dieci."
-    racconto: "Mao usò questa immagine per difendere la linea. Aveva davanti rapporti gonfiati e anche rapporti veri. Temeva per il proprio potere."
+    sintesi: "Gli errori sono un solo dito su dieci."
+    frase: citazione
+    verificaFrase: "https://erenow.org/modern/maos-great-famine-the-history-of-chinas-most-devastating-catastrophe-1958-62/5.php"
+    racconto: "Mao usò questa immagine già nel gennaio 1958, contro chi criticava la linea. Aveva davanti rapporti gonfiati e anche rapporti veri. Temeva per il proprio potere."
     voce: diretta
     motivi:
       obiettivi: "Industria, comunismo subito, rango mondiale."
@@ -55,7 +59,8 @@ prospettive:
     fonti: [mao59, li]
   - parte: "Funzionari locali"
     ruolo: responsabile
-    sintesi: "Se dico la verità divento un nemico."
+    sintesi: "Chi dice la verità diventa un nemico."
+    frase: sintesi
     racconto: "Annunciavano rese di dieci volte il possibile. Poi dovevano consegnare. Alcuni picchiarono a morte chi nascondeva grano. Altri aprirono i granai e furono puniti."
     voce: altrui
     motivi:
@@ -66,6 +71,8 @@ prospettive:
   - parte: "Critici interni"
     ruolo: sconfitto
     sintesi: "Grano sparso a terra, foglie di patata appassite."
+    frase: attribuita
+    verificaFrase: "https://rct.cuhk.edu.hk/?p=8277"
     racconto: "Così cominciava la poesia attribuita a Peng Dehuai. Liu Shaoqi, tornato al villaggio natale, disse che la causa era per tre decimi naturale e per sette umana. Morirono entrambi perseguitati."
     voce: diretta
     motivi:
@@ -75,8 +82,10 @@ prospettive:
     fonti: [peng59, liu]
   - parte: "Stranieri"
     ruolo: osservatore
-    sintesi: "Non ho visto carestia."
-    racconto: "Visitatori come Edgar Snow e François Mitterrand lo riferirono in buona fede o per simpatia. A Hong Kong arrivavano i profughi."
+    sintesi: "Non ho visto gente che moriva di fame in Cina."
+    frase: citazione
+    verificaFrase: "https://fosterspeak.blogspot.com/2011/10/edgar-snow-holocaust-denier.html"
+    racconto: "Lo scrisse Edgar Snow. Anche François Mitterrand, dopo un viaggio, negò la carestia. Parlavano in buona fede o per simpatia. A Hong Kong arrivavano i profughi."
     voce: diretta
     interessi: "Capire, tra visite guidate e propaganda anticomunista."
     fonti: [snowm]

@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: Gengis e i mongoli
     ruolo: vincitore
-    sintesi: Avevo solo l’ombra per amica, ora ho un popolo.
-    racconto: "La Storia segreta racconta fame, rapimenti e vendette senza abbellirli. Ricorda anche che da ragazzo uccise un fratellastro. Le donne amministravano campi e beni durante le campagne."
+    sintesi: Non abbiamo altro amico che la nostra ombra.
+    frase: attribuita
+    verificaFrase: "https://library4conciliation.substack.com/p/20-ancient-rus-and-the-great-steppe"
+    racconto: "Nella Storia segreta lo dice sua madre ai figli, abbandonati nella steppa. Il libro racconta fame, rapimenti e vendette senza abbellirli. Ricorda anche che da ragazzo uccise un fratellastro. Le donne amministravano campi e beni durante le campagne."
     voce: diretta
     motivi:
       obiettivi: "Sicurezza, vendetta, bottino da dividere, obbedienza di tutti."
@@ -46,6 +48,8 @@ prospettive:
   - parte: Musulmani di Corasmia e Persia
     ruolo: vittima
     sintesi: Vennero, scavarono, bruciarono, uccisero, saccheggiarono e partirono.
+    frase: citazione
+    verificaFrase: "https://grandpoohbah.blogspot.com/2013/08/juvaini.html"
     racconto: "Lo disse un fuggitivo di Bukhara, riferisce Juvayni. Ibn al-Athir esitò anni prima di scriverne: avrei voluto che mia madre non mi avesse generato."
     voce: diretta
     motivi:
@@ -57,6 +61,7 @@ prospettive:
   - parte: Tangut e popoli della Cina del nord
     ruolo: vittima
     sintesi: Di noi restano tombe e libri che pochi sanno leggere.
+    frase: sintesi
     racconto: "Il regno tangut aveva una propria scrittura e un grande buddhismo. La Storia segreta dice che andava ricordato solo per dire che non c’è più. Alcuni tangut sopravvissero e servirono poi i mongoli."
     voce: altrui
     motivi:
@@ -66,8 +71,10 @@ prospettive:
     fonti: [segreta, biran]
   - parte: Il saggio taoista Qiu Chuji
     ruolo: osservatore
-    sintesi: Non ho medicine per vivere in eterno. Uccidi di meno.
-    racconto: "Convocato dal conquistatore che cercava l’immortalità, attraversò mezza Asia. Il diario del discepolo descrive campi pieni di ossa. Ottenne esenzioni dalle tasse per i suoi monaci."
+    sintesi: Ho modi per proteggere la vita, ma nessun elisir per prolungarla.
+    frase: citazione
+    verificaFrase: "https://mahar.asia/?p=986"
+    racconto: "Lo rispose nel 1222 al conquistatore che cercava l’immortalità, dopo aver attraversato mezza Asia. Lo invitò anche a non uccidere. Il diario del discepolo descrive campi pieni di ossa. Ottenne esenzioni dalle tasse per i suoi monaci."
     voce: diretta
     interessi: "Salvare vite e favorire la propria scuola."
     fonti: [qiu]

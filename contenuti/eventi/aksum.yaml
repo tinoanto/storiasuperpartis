@@ -34,7 +34,9 @@ prospettive:
   - parte: Ezana e i re di Aksum
     ruolo: vincitore
     sintesi: Con la forza del Signore del cielo ho combattuto i Noba.
-    racconto: "Nelle prime iscrizioni si dice figlio del dio Mahrem, poi ringrazia il Signore del cielo. Trasferì popoli sconfitti nel suo regno, dando loro cibo e terre, a suo dire."
+    frase: citazione
+    verificaFrase: "https://library.schlagergroup.com/chapter/9781961844261-book-part-005"
+    racconto: "Così una sua iscrizione del IV secolo. Nelle prime si dice figlio del dio Mahrem, poi ringrazia il Signore del cielo. Trasferì popoli sconfitti nel suo regno, dando loro cibo e terre, a suo dire."
     voce: diretta
     motivi:
       obiettivi: "Tributi, rotte sicure, prestigio alla pari di Roma e Persia."
@@ -45,6 +47,7 @@ prospettive:
   - parte: Popoli del Nilo e dell’altopiano
     ruolo: sconfitto
     sintesi: Per lui eravamo superbi, per noi era un esercito alle porte.
+    frase: sintesi
     racconto: "L’iscrizione accusa i Noba di aver deriso Aksum e maltrattato i suoi inviati. Kush, già indebolito, scompare in quegli anni. Se fu Aksum a finirlo non è certo."
     voce: altrui
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: Himyar e re Yusuf
     ruolo: sconfitto
     sintesi: Contro gli abissini, le loro chiese e chi li aiuta.
+    frase: sintesi
     racconto: "Himyar aveva adottato da oltre un secolo una fede vicina all’ebraismo. Le iscrizioni dei generali di Yusuf contano 12.500-14.000 uccisi e 11.000 prigionieri tra i nemici. I testi cristiani descrivono i morti di Najran come martiri."
     voce: diretta
     motivi:
@@ -67,6 +71,8 @@ prospettive:
   - parte: Primi musulmani
     ruolo: osservatore
     sintesi: Là c’è un re presso il quale nessuno subisce ingiustizia.
+    frase: attribuita
+    verificaFrase: "https://hadithunlocked.com/history:751"
     racconto: "Così, secondo la tradizione islamica, Muhammad consigliò ai seguaci perseguitati di rifugiarsi in Abissinia intorno al 615. Il re rifiutò di consegnarli ai nemici."
     voce: diretta
     interessi: "Mostrare un sovrano cristiano giusto accanto alla nuova fede. Il racconto fu scritto oltre un secolo dopo."
@@ -74,6 +80,7 @@ prospettive:
   - parte: Italia ed Etiopia nel Novecento
     ruolo: osservatore
     sintesi: Di chi è questa stele?
+    frase: sintesi
     racconto: "Nel 1937 l’Italia fascista portò a Roma una stele di Aksum come bottino. Promise di restituirla nel 1947 e lo fece nel 2005. Durante la guerra in Tigray, dal 2020, la città ha subito un nuovo massacro."
     voce: diretta
     interessi: "Per il regime era un trofeo, per l’Etiopia la prova di una storia che la colonizzazione negava."

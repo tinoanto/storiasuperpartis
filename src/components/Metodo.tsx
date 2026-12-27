@@ -48,6 +48,14 @@ export function Metodo({ eventi }: { eventi: Evento[] }) {
           </ul>
         </section>
         <section>
+          <h2>Le frasi in evidenza</h2>
+          <ul className="voci">
+            <li>Citazione: parole di una persona o di un documento, tradotte e a volte accorciate. Il link porta a una pagina trovata con una ricerca in rete che le riporta o ne parla. Non è un controllo sull’originale.</li>
+            <li>Frase attribuita: tramandata, riferita da altri, di origine discussa o di cui non abbiamo trovato conferma in rete.</li>
+            <li>Sintesi nostra: riassume una posizione. Nessuno l’ha pronunciata così, anche quando è scritta in prima persona.</li>
+          </ul>
+        </section>
+        <section>
           <h2>Da dove vengono i testi</h2>
           <p>Le sintesi sono scritte con l’intelligenza artificiale. Le opere citate esistono, ma non sono state consultate per intero: possono esserci errori o semplificazioni. Per studio o pubblicazioni risali alle fonti elencate in fondo a ogni scheda.</p>
         </section>

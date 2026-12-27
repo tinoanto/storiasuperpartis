@@ -29,7 +29,8 @@ bilancio:
 prospettive:
   - parte: Chi dipinse
     ruolo: protagonista
-    sintesi: Questa è la mia mano.
+    sintesi: Una mano premuta sulla roccia.
+    frase: sintesi
     racconto: Soffiavano pigmento intorno alle dita, usavano la forma della roccia, entravano in cunicoli bui. In alcune grotte europee molte mani sembrano di donne e adolescenti, ma il metodo per stabilirlo è discusso.
     voce: diretta
     motivi:
@@ -40,6 +41,7 @@ prospettive:
   - parte: Popoli san e altri eredi di tradizioni pittoriche
     ruolo: terzo
     sintesi: Le immagini non sono decorazioni. Hanno forza.
+    frase: sintesi
     racconto: Racconti /xam raccolti nell’Ottocento e testimonianze san legano molte pitture a danze di guarigione e viaggi degli sciamani. Hanno insegnato agli studiosi a non guardare solo la bellezza.
     voce: diretta
     motivi:
@@ -51,6 +53,7 @@ prospettive:
   - parte: Archeologi
     ruolo: osservatore
     sintesi: Chi arriva primo, e chi conta come artista?
+    frase: sintesi
     racconto: In Spagna alcune pitture sono state datate a oltre 64.000 anni e attribuite ai Neanderthal. Altri specialisti contestano il metodo.
     voce: diretta
     interessi: "Ogni nuovo record porta titoli e turismo. La scuola europea ha anche dovuto rinunciare a un primato."

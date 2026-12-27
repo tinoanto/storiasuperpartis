@@ -163,6 +163,7 @@ progress::-moz-progress-bar { background: var(--accento); }
 .ruolo-osservatore, .ruolo-responsabile { --tinta: var(--tenue); }
 .ruolo { font: 650 0.85rem var(--ui); color: var(--tinta); }
 .sintesi { font-size: 1.22rem; line-height: 1.38; color: var(--tinta); }
+.tipo-frase { margin-top: 0.35rem; font: 500 0.85rem/1.35 var(--ui); color: var(--tenue); }
 .corpo { max-width: 46rem; }
 .corpo > section { margin-top: 2.5rem; font: 400 1.05rem/1.6 var(--testo); }
 .corpo > .lettura { border-top: 2px solid currentColor; padding-top: 1.2rem; }

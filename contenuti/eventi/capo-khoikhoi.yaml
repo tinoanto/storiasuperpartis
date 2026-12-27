@@ -23,7 +23,7 @@ fatti:
 potere:
   rapporto: "Una compagnia privata con fucili, forti e navi, contro gruppi di pastori rivali tra loro."
   giustificazione: "Terra non coltivata, dunque libera. Poi, diritto di conquista."
-  riscontro: "Van Riebeeck annotò di suo pugno che i khoikhoi avevano rivendicato la proprietà con buone ragioni."
+  riscontro: "Il diario di Van Riebeeck riporta che i khoikhoi rivendicarono la proprietà della terra."
   fonti: [riebeeck]
 bilancio:
   vantaggio: "La Compagnia, i coloni."
@@ -33,7 +33,8 @@ bilancio:
 prospettive:
   - parte: "Compagnia olandese"
     ruolo: responsabile
-    sintesi: "Il bestiame è molto e le loro parole sono troppe."
+    sintesi: "Comprare il bestiame costa. Prenderlo sarebbe più facile."
+    frase: sintesi
     racconto: "Il diario di Van Riebeeck mescola prudenza e tentazione. Più volte propose di catturare tutti e prendere le mandrie. I direttori ad Amsterdam rifiutarono, per evitare spese."
     voce: diretta
     motivi:
@@ -43,7 +44,9 @@ prospettive:
     fonti: [riebeeck]
   - parte: "Khoikhoi"
     ruolo: vittima
-    sintesi: "Chi deve cedere, il padrone antico o lo straniero?"
+    sintesi: "Chi dovrebbe cedere, secondo giustizia: il legittimo proprietario o lo straniero?"
+    frase: citazione
+    verificaFrase: "https://sahistory.org.za/article/conquest-1600s-1800s"
     racconto: "Queste parole sono riportate dal diario olandese del 1660. Autshumao, imprigionato a Robben Island, fuggì in barca a remi. Molti finirono pastori del proprio bestiame presso i coloni."
     voce: altrui
     motivi:
@@ -54,7 +57,8 @@ prospettive:
     fonti: [riebeeck, elphick]
   - parte: "Krotoa, detta Eva"
     ruolo: terzo
-    sintesi: "Traducevo per tutti e non appartenevo a nessuno."
+    sintesi: "Interprete per tutti, non apparteneva del tutto a nessuno."
+    frase: sintesi
     racconto: "Nipote di Autshumao, cresciuta in casa Van Riebeeck, fu interprete tra i due mondi. Sposò un chirurgo. Rimasta vedova, le tolsero i figli e morì a Robben Island nel 1674."
     voce: altrui
     motivi:
@@ -64,7 +68,8 @@ prospettive:
     fonti: [riebeeck, giornale]
   - parte: "Schiavi del Capo"
     ruolo: vittima
-    sintesi: "Il mio nome vero non è quello che mi hanno dato."
+    sintesi: "Ci hanno tolto il nome e ce ne hanno dato un altro."
+    frase: sintesi
     racconto: "Venivano da popoli lontanissimi tra loro. Verbali di tribunali conservano le loro parole. Dalle cucine e dalle moschee clandestine nacquero la comunità malese del Capo e parte della lingua afrikaans."
     voce: diretta
     motivi:
@@ -92,7 +97,7 @@ conseguenze:
     - {testo: "Dal 1994 comunità khoisan chiedono terre e riconoscimento.", fonti: [elphick]}
 lettura:
   testo:
-    - "Van Riebeeck scrisse gli argomenti dei khoikhoi, ammise che erano forti e tenne la terra. Pochi documenti mostrano così bene che non si trattava di un malinteso."
+    - "Il diario di Van Riebeeck riporta gli argomenti dei khoikhoi, e la Compagnia tenne la terra. Pochi documenti mostrano così bene che non si trattava di un malinteso."
     - "Un orto sembra una cosa innocente. Lo era, finché ci fu bisogno di un campo, di un pascolo, di uno schiavo. Nessuno al principio aveva deciso il Sudafrica, e ognuno ne decise un pezzo."
   fonti: [riebeeck, valentyn, elphick, schiavi]
 collegati:

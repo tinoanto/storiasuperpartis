@@ -34,6 +34,7 @@ prospettive:
   - parte: "Shaka e gli zulu"
     ruolo: vincitore
     sintesi: "Un solo popolo, una sola lancia."
+    frase: sintesi
     racconto: "Le testimonianze raccolte da James Stuart settant’anni dopo mostrano un re ammirato e temuto. I poemi di lode lo chiamano fuoco che divora. Alcuni anziani lo dicevano generoso, altri tiranno."
     voce: altrui
     motivi:
@@ -43,7 +44,8 @@ prospettive:
     fonti: [stuart]
   - parte: "Popoli in fuga"
     ruolo: vittima
-    sintesi: "Mangiammo le pelli, poi le radici."
+    sintesi: "Fuggimmo dalla guerra e trovammo la fame."
+    frase: sintesi
     racconto: "Tra i sotho i missionari raccolsero racconti di fame e perfino di cannibalismo. Moshoeshoe accolse i rifugiati di ogni gruppo, compresi quelli che, si diceva, gli avevano ucciso il nonno."
     voce: altrui
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: "Mercanti e coloni europei"
     ruolo: terzo
     sintesi: "Descriveteli più sanguinari che potete."
+    frase: attribuita
     racconto: "È il consiglio che Isaacs diede per lettera a Fynn nel 1832, per vendere il libro e attirare la colonizzazione. Entrambi avevano ricevuto terre e avorio da Shaka e combattuto per lui."
     voce: diretta
     motivi:
@@ -64,6 +67,7 @@ prospettive:
   - parte: "Storici e memoria zulu"
     ruolo: osservatore
     sintesi: "Quello Shaka lo abbiamo inventato in molti."
+    frase: sintesi
     racconto: "Nel 1988 Cobbing sostenne che l’idea del mfecane servisse da alibi all’apartheid e nascondesse la tratta. Hamilton rispose che un’immagine terribile di Shaka esisteva già tra gli africani. Oggi si pensa a molte cause insieme."
     voce: diretta
     interessi: "Capire senza servire una politica."

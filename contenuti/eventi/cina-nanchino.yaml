@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Militari e governo giapponesi"
     ruolo: responsabile
-    sintesi: "La Manciuria è la nostra linea di vita."
-    racconto: "Alcuni ufficiali agivano senza ordini e venivano promossi. Il generale Matsui, comandante a Nanchino, pianse per la condotta delle truppe e fu poi impiccato. Il generale Nakajima annotò nel diario che la linea era, in sostanza, di non fare prigionieri."
+    sintesi: "La Manciuria e la Mongolia sono la linea di vita del Giappone."
+    frase: citazione
+    verificaFrase: "https://prabook.com/web/yosuke.matsuoka/1717228"
+    racconto: "Lo ripeteva in parlamento il deputato Matsuoka Yōsuke. Alcuni ufficiali agivano senza ordini e venivano promossi. Il generale Matsui, comandante a Nanchino, pianse per la condotta delle truppe e fu poi impiccato. Il generale Nakajima annotò nel diario che la linea era, in sostanza, di non fare prigionieri."
     voce: diretta
     motivi:
       obiettivi: "Terra, carbone, un blocco asiatico."
@@ -45,7 +47,8 @@ prospettive:
     fonti: [tokyo, ishii]
   - parte: "Civili cinesi"
     ruolo: vittima
-    sintesi: "Avevo sette anni e finsi di essere morta."
+    sintesi: "Due bambine rimasero sole tra i corpi dei loro familiari."
+    frase: sintesi
     racconto: "Xia Shuqin perse sette familiari in un giorno. Li Xiuying, incinta, resistette a chi voleva violentarla e sopravvisse a decine di ferite. Lo raccontarono per tutta la vita, anche in tribunale."
     voce: diretta
     motivi:
@@ -56,7 +59,9 @@ prospettive:
   - parte: "Governi cinesi"
     ruolo: vincitore
     sintesi: "Cederemo spazio per guadagnare tempo."
-    racconto: "Chiang Kai-shek si ritirò fino a Chongqing, bombardata per anni. Combatteva i giapponesi e diffidava dei comunisti. Wang Jingwei scelse di collaborare, dicendo di salvare vite."
+    frase: attribuita
+    verificaFrase: "https://www.historians.org/resource/the-war-in-china/"
+    racconto: "Scambiare spazio con tempo era la formula attribuita a Chiang Kai-shek. Si ritirò fino a Chongqing, bombardata per anni. Combatteva i giapponesi e diffidava dei comunisti. Wang Jingwei scelse di collaborare, dicendo di salvare vite."
     voce: diretta
     motivi:
       obiettivi: "Resistere fino all’aiuto altrui."
@@ -65,14 +70,16 @@ prospettive:
     fonti: [mitter]
   - parte: "Occidentali rimasti a Nanchino"
     ruolo: osservatore
-    sintesi: "Se non c’ero io, chi avrebbe chiuso il cancello?"
+    sintesi: "Restammo per proteggere chi non poteva fuggire."
+    frase: sintesi
     racconto: "Minnie Vautrin protesse migliaia di donne nel suo collegio. John Rabe, iscritto al partito nazista, guidò la zona di sicurezza e scrisse a Hitler per fermare le stragi."
     voce: diretta
     interessi: "Salvare chi si poteva, e scrivere tutto."
     fonti: [vautrin, rabe]
   - parte: "Soldati e storici giapponesi che parlarono"
     ruolo: osservatore
-    sintesi: "Ho ucciso, e ho il dovere di dirlo."
+    sintesi: "Abbiamo ucciso, e abbiamo il dovere di dirlo."
+    frase: sintesi
     racconto: "Reduci come Azuma Shirō pubblicarono i propri diari e furono insultati. Lo storico Ienaga lottò trent’anni in tribunale contro la censura dei manuali."
     voce: diretta
     interessi: "Verità anche contro il proprio paese."

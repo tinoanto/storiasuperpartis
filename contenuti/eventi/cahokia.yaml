@@ -31,6 +31,7 @@ prospettive:
   - parte: Abitanti e capi di Cahokia
     ruolo: protagonista
     sintesi: Qui la terra tocca il cielo.
+    frase: sintesi
     racconto: Venivano anche da lontano, attratti da feste e cerimonie. Costruirono cerchi di pali allineati al sole e rifecero i tumuli più volte.
     voce: diretta
     motivi:
@@ -41,6 +42,7 @@ prospettive:
   - parte: Persone sacrificate
     ruolo: vittima
     sintesi: Di noi restano le ossa in fila.
+    frase: sintesi
     racconto: Una fossa contiene oltre cinquanta giovani donne disposte in strati. Altre persone furono uccise con violenza. Non hanno lasciato parole né nomi.
     voce: altrui
     motivi:
@@ -51,6 +53,7 @@ prospettive:
   - parte: Osage e altri popoli discendenti
     ruolo: terzo
     sintesi: Quei tumuli sono dei nostri antenati, non un mistero.
+    frase: sintesi
     racconto: Osage, Ponca, Omaha e altri raccontano migrazioni da quella valle. Nel 2009 la nazione Osage ha comprato Sugarloaf Mound, a St. Louis, per proteggerlo.
     voce: diretta
     motivi:
@@ -62,6 +65,7 @@ prospettive:
   - parte: Coloni e studiosi dell’Ottocento
     ruolo: osservatore
     sintesi: Non possono averli costruiti gli indiani.
+    frase: sintesi
     racconto: Attribuirono i tumuli a tribù perdute d’Israele, fenici o a una razza estinta. Nel 1894 il rapporto di Cyrus Thomas dimostrò che li avevano costruiti gli antenati dei nativi.
     voce: diretta
     interessi: "Se i nativi erano arrivati da poco, cacciarli sembrava meno ingiusto. Quel racconto accompagnò le deportazioni."

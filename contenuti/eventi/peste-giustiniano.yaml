@@ -34,6 +34,7 @@ prospettive:
   - parte: Giustiniano e il governo
     ruolo: responsabile
     sintesi: La guerra e le entrate non possono fermarsi.
+    frase: sintesi
     racconto: "Pagò sepolture e aiuti nella capitale, dove si ammalò lui stesso. Non fermò le guerre in Italia e contro la Persia, né la riscossione."
     voce: diretta
     motivi:
@@ -45,6 +46,8 @@ prospettive:
   - parte: Abitanti di Costantinopoli e dell’Egitto
     ruolo: vittima
     sintesi: Nessuno usciva senza un’etichetta con il proprio nome.
+    frase: citazione
+    verificaFrase: "https://historynewsnetwork.org/article/174814"
     racconto: "Giovanni di Efeso racconta che la gente portava un nome addosso per essere sepolta dai suoi. Le torri delle mura furono riempite di corpi. Medici e parenti si consumavano nell’assistenza."
     voce: diretta
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: Popoli in guerra con Costantinopoli
     ruolo: terzo
     sintesi: La morte passò il fronte insieme ai soldati.
+    frase: sintesi
     racconto: "La peste colpì anche la Persia, e Cosroe ritirò le truppe dall’Azerbaigian. Nell’Italia già devastata dalla guerra gotica è difficile separare i morti di peste da quelli di fame e di spada."
     voce: altrui
     motivi:
@@ -65,6 +69,7 @@ prospettive:
   - parte: Storici e genetisti di oggi
     ruolo: osservatore
     sintesi: Fu una catastrofe, o ce l’hanno raccontata così?
+    frase: sintesi
     racconto: "Harper pensa a perdite fino alla metà della popolazione. Mordechai e altri, nel 2019, non trovano segni di un crollo in papiri, monete e pollini. Sarris risponde che leggi e finanze mostrano una crisi vera."
     voce: diretta
     interessi: "Ognuno pesa di più le prove della propria disciplina. Le epidemie recenti hanno acceso il dibattito."

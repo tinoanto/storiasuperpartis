@@ -36,6 +36,7 @@ prospettive:
   - parte: "MPLA e FRELIMO"
     ruolo: vincitore
     sintesi: "Abbiamo vinto una guerra e ce ne hanno data un’altra."
+    frase: sintesi
     racconto: "Agostinho Neto era medico e poeta, Samora Machel infermiere. Volevano scuole per tutti e un partito solo."
     voce: diretta
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: "UNITA e RENAMO"
     ruolo: sconfitto
     sintesi: "Il governo della città non sa niente della campagna."
+    frase: sintesi
     racconto: "Jonas Savimbi, colto e feroce, piacque a Mao, a Pretoria e a Reagan. Fece bruciare donne come streghe. Molti ovimbundu lo seguirono perché si sentivano disprezzati."
     voce: diretta
     motivi:
@@ -56,6 +58,7 @@ prospettive:
   - parte: "Sudafrica dell’apartheid e Stati Uniti"
     ruolo: responsabile
     sintesi: "Meglio combatterli lì."
+    frase: sintesi
     racconto: "La CIA intervenne in Angola nel 1975 di nascosto dal Congresso. Un suo ufficiale, John Stockwell, poi denunciò tutto."
     voce: diretta
     motivi:
@@ -65,8 +68,10 @@ prospettive:
     fonti: [stockwell, gleijeses2]
   - parte: "Cubani e sovietici"
     ruolo: terzo
-    sintesi: "Portiamo nelle vene sangue africano."
-    racconto: "Castro decise l’invio di soldati senza chiedere a Mosca. In totale passarono circa 400.000 cubani, con medici e insegnanti. Morirono oltre 2.000."
+    sintesi: "Il sangue dell’Africa scorre abbondante nelle nostre vene."
+    frase: citazione
+    verificaFrase: "https://buala.org/en/to-read/cuban-identity-and-the-angolan-experience"
+    racconto: "Lo disse Fidel Castro il 22 dicembre 1975. Decise l’invio di soldati senza chiedere a Mosca. In totale passarono circa 400.000 cubani, con medici e insegnanti. Morirono oltre 2.000."
     voce: diretta
     motivi:
       obiettivi: "Solidarietà, prestigio."
@@ -75,7 +80,8 @@ prospettive:
     fonti: [castroafrica, mandela91]
   - parte: "Popolazione"
     ruolo: vittima
-    sintesi: "Kuito aveva due eserciti sulla stessa strada, e noi in mezzo."
+    sintesi: "A Kuito gli eserciti si combatterono in città, con gli abitanti in mezzo."
+    frase: sintesi
     racconto: "I ragazzi rapiti dovevano uccidere un parente per non poter tornare. In Mozambico guaritori celebrarono riti per riaccoglierli."
     voce: diretta
     motivi:
@@ -103,7 +109,7 @@ conseguenze:
     - {testo: "L’Angola del petrolio ha una capitale carissima e molti bambini malnutriti. Dal 2017 una nuova guerra colpisce il nord del Mozambico.", fonti: [birmingham, testguerra]}
 lettura:
   testo:
-    - "Mandela, uscito di prigione, andò all’Avana a ringraziare. Un contadino di Homoine non distingueva le bandiere. La stessa guerra contribuì a liberare un paese e ne distrusse due."
+    - "Mandela, uscito di prigione, andò a Cuba a ringraziare. Un contadino di Homoine non distingueva le bandiere. La stessa guerra contribuì a liberare un paese e ne distrusse due."
     - "In Mozambico la pace fu fatta senza processi, con parole difficili dette a voce bassa e riti nei villaggi. Molti non approvarono. In Angola si aspettò che un uomo morisse. Dieci anni di differenza, centinaia di migliaia di vite."
   fonti: [neto, savimbi, castroafrica, testguerra, gersony]
 collegati:

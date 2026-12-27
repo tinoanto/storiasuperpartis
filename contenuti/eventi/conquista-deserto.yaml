@@ -32,8 +32,10 @@ bilancio:
 prospettive:
   - parte: "Roca e il governo"
     ruolo: responsabile
-    sintesi: "Il miglior sistema con gli indiani è estinguerli, sottometterli o spingerli oltre il Río Negro."
-    racconto: "Lo scrisse nel 1875. Al parlamento presentò la campagna come la fine di un’umiliazione di tre secoli."
+    sintesi: "Un pugno di selvaggi ci impedisce di occupare le terre più ricche e fertili."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Conquest_of_the_Desert"
+    racconto: "Sono parole di Roca, abbreviate. Secondo lui gli indigeni andavano estinti, sottomessi o cacciati."
     voce: diretta
     motivi:
       obiettivi: "Terra per lana e grano, confini con il Cile."
@@ -42,7 +44,8 @@ prospettive:
     fonti: [roca]
   - parte: "Popoli della pampa e della Patagonia"
     ruolo: vittima
-    sintesi: "Mi hanno preso la terra, il bestiame, i figli. A chi devo chiedere?"
+    sintesi: "Ci hanno tolto la terra, il bestiame e i figli, nonostante i trattati."
+    frase: sintesi
     racconto: "Il capo Namuncurá e altri scrissero decine di lettere ai governi ricordando i trattati. Nei racconti mapuche raccolti dai nipoti ci sono marce a piedi con chi non riusciva a camminare mutilato o ucciso."
     voce: diretta
     motivi:
@@ -52,7 +55,8 @@ prospettive:
     fonti: [namuncura, briones]
   - parte: "Coloni di frontiera e prigionieri cristiani"
     ruolo: vittima
-    sintesi: "Aspettavo ogni notte il rumore dei cavalli."
+    sintesi: "Vivevamo nella paura delle incursioni e dei rapimenti."
+    frase: sintesi
     racconto: "Migliaia di persone furono rapite nelle incursioni. Alcune donne tornarono, altre preferirono restare con i figli nati lì."
     voce: altrui
     motivi:
@@ -62,8 +66,9 @@ prospettive:
     fonti: [mansilla]
   - parte: "Voci contrarie"
     ruolo: osservatore
-    sintesi: "Si strappa il figlio alla madre in sua presenza."
-    racconto: "Il giornale La Nación, di opposizione, descrisse la distribuzione di persone alla Società di beneficenza e parlò di crimine contro l’umanità. Il colonnello Mansilla anni prima aveva vissuto tra i ranqueles e aveva chiesto chi fosse più barbaro."
+    sintesi: "Dividere le madri dai figli è una barbarie."
+    frase: sintesi
+    racconto: "Il giornale La Nación, di opposizione, criticò la distribuzione dei prigionieri. Nel 1878 parlò di crimine contro l’umanità per l’uccisione di prigionieri ranqueles. Il colonnello Mansilla anni prima aveva vissuto tra i ranqueles e aveva messo in dubbio il confine tra civiltà e barbarie."
     voce: diretta
     interessi: "Denunciare. Quasi nessuno chiedeva però di restituire le terre."
     fonti: [lanacion, mansilla]
@@ -87,7 +92,7 @@ conseguenze:
 lettura:
   testo:
     - "Un deserto dove si facevano prigionieri a migliaia non era un deserto. La parola serviva a chi aveva comprato sulla carta e voleva trovare vuoto."
-    - "Le famiglie dei rapiti dalle incursioni avevano diritto a protezione. Per proteggerle non occorreva distribuire bambini in un salotto. Lo scrisse un giornale della capitale, quella settimana stessa."
+    - "Le famiglie dei rapiti dalle incursioni avevano diritto a protezione. Per proteggerle non occorreva distribuire bambini in un salotto. Anche giornali del tempo criticarono quelle distribuzioni."
   fonti: [roca, namuncura, lanacion, delrio]
 collegati:
   - {id: triplice-alleanza, nota: "L’esercito cresciuto in quella guerra."}

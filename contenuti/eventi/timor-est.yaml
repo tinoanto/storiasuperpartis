@@ -33,7 +33,9 @@ bilancio:
 prospettive:
   - parte: Popolazione timorese
     ruolo: vittima
-    sintesi: "Basta. Mai più."
+    sintesi: "Basta!"
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Commission_for_Reception,_Truth_and_Reconciliation_in_East_Timor"
     racconto: "Migliaia di testimoni parlarono alla commissione, il cui rapporto si intitola Chega!, basta. Raccontarono la fuga sui monti, i bombardamenti, i campi dove si moriva di fame, gli stupri e le sparizioni."
     voce: diretta
     motivi:
@@ -45,7 +47,9 @@ prospettive:
   - parte: Fretilin e guerriglia
     ruolo: vincitore
     sintesi: "Resistere è vincere."
-    racconto: "Guidarono la resistenza prima sui monti, poi nelle città e all’estero. La commissione attribuisce loro quasi metà delle uccisioni documentate nel 1975, tra cui circa 200 prigionieri giustiziati, e poi una parte molto minore."
+    frase: citazione
+    verificaFrase: "https://bridges.monash.edu/articles/To_Resist_is_to_Win_The_Autobiography_of_Xanana_Gusmao_with_selected_letters_and_speeches/2003214"
+    racconto: "È il titolo dell’autobiografia di Xanana Gusmão, capo della guerriglia. La Fretilin e i suoi combattenti guidarono la resistenza prima sui monti, poi nelle città e all’estero. La commissione attribuisce loro quasi metà delle uccisioni documentate nel 1975, tra cui circa 200 prigionieri giustiziati, e poi una parte molto minore."
     voce: diretta
     motivi:
       obiettivi: "L’indipendenza completa."
@@ -56,6 +60,7 @@ prospettive:
   - parte: Regime indonesiano
     ruolo: responsabile
     sintesi: "Un territorio fratello torna a casa."
+    frase: sintesi
     racconto: "Descrisse l’invasione come aiuto di volontari e l’annessione come decolonizzazione. Indicò scuole e strade costruite. Nel 2008 una commissione comune ha attribuito a militari, polizia e governo civile indonesiani responsabilità per i crimini del 1999."
     voce: diretta
     motivi:
@@ -67,6 +72,7 @@ prospettive:
   - parte: Stati Uniti e Australia
     ruolo: terzo
     sintesi: "Un alleato grande conta più di un popolo piccolo."
+    frase: sintesi
     racconto: "Washington continuò a fornire armi. Nel 1979 l’Australia riconobbe pienamente l’annessione, mentre trattava sui fondali, e nel 1989 firmò un accordo per dividersi il petrolio. Nel 1999 guidò però la forza internazionale che fermò le milizie."
     voce: diretta
     motivi:

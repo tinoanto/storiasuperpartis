@@ -32,6 +32,7 @@ prospettive:
   - parte: Arabi di Palestina
     ruolo: sconfitto
     sintesi: "Il Paese è nostro: chi lo ha promesso non lo possedeva."
+    frase: sintesi
     racconto: "Petizioni, congressi, scioperi e infine la rivolta armata chiesero indipendenza e fine dell’immigrazione. La dirigenza era divisa tra famiglie rivali e una parte delle vittime della rivolta fu uccisa da altri arabi. Il muftì di Gerusalemme si alleò più tardi con la Germania nazista."
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: Movimento sionista e immigrati ebrei
     ruolo: protagonista
     sintesi: "Altrove ci uccidono: qui possiamo essere un popolo."
+    frase: sintesi
     racconto: "Molti arrivarono senza alternative, soprattutto dopo il 1933. I dirigenti sapevano dell’opposizione araba: Jabotinsky scrisse nel 1923 che nessun popolo indigeno accetta la colonizzazione, e che serviva perciò un «muro di ferro». Una minoranza di intellettuali ebrei propose invece uno Stato comune."
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Governo britannico
     ruolo: responsabile
     sintesi: "Abbiamo promesso, e gestiremo le conseguenze."
+    frase: sintesi
     racconto: "Fece promesse in parte incompatibili ad arabi, ebrei e francesi. Aprì, poi limitò l’immigrazione, proprio mentre gli ebrei cercavano scampo. Nel 1937 propose una spartizione con trasferimenti di popolazione."
     voce: diretta
     motivi:

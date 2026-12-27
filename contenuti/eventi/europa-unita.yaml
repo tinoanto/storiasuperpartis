@@ -36,7 +36,9 @@ prospettive:
   - parte: "Fondatori"
     ruolo: vincitore
     sintesi: "L’Europa non si farà in un colpo solo."
-    racconto: "Monnet, Schuman, De Gasperi e Adenauer venivano da regioni di confine o avevano vissuto l’esilio. Partirono da interessi concreti."
+    frase: citazione
+    verificaFrase: "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en"
+    racconto: "Lo dice la dichiarazione Schuman del 9 maggio 1950. Monnet, Schuman, De Gasperi e Adenauer venivano da regioni di confine o avevano vissuto l’esilio. Partirono da interessi concreti."
     voce: diretta
     motivi:
       obiettivi: "Rendere la guerra impossibile."
@@ -45,8 +47,10 @@ prospettive:
     fonti: [schuman]
   - parte: "Federalisti"
     ruolo: terzo
-    sintesi: "La linea divisoria passa tra chi vuole gli Stati e chi vuole la federazione."
-    racconto: "Altiero Spinelli, Ernesto Rossi e Ursula Hirschmann volevano un’assemblea costituente. Criticarono il mercato senza popolo."
+    sintesi: "La linea divisoria passa tra chi vuole il potere nazionale e chi vuole uno Stato internazionale."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Ventotene_Manifesto"
+    racconto: "Lo dice il Manifesto di Ventotene, del 1941. Altiero Spinelli, Ernesto Rossi e Ursula Hirschmann volevano un’assemblea costituente. Criticarono il mercato senza popolo."
     voce: diretta
     motivi:
       obiettivi: "Un governo eletto."
@@ -56,7 +60,9 @@ prospettive:
   - parte: "Difensori degli Stati"
     ruolo: terzo
     sintesi: "L’Europa delle patrie."
-    racconto: "De Gaulle bloccò le istituzioni nel 1965. Margaret Thatcher disse di non avere tolto potere allo Stato per vederlo tornare da Bruxelles."
+    frase: attribuita
+    verificaFrase: "https://www.france-blog.info/tag/patries"
+    racconto: "La formula è attribuita a de Gaulle, che nel 1962 negò di averla usata. Nel 1965 bloccò le istituzioni. Margaret Thatcher disse di non avere tolto potere allo Stato per vederlo tornare da Bruxelles."
     voce: diretta
     motivi:
       obiettivi: "Decidere a casa propria."
@@ -66,6 +72,7 @@ prospettive:
   - parte: "Lavoratori migranti"
     ruolo: terzo
     sintesi: "Due quintali di carbone al giorno per ogni uomo mandato."
+    frase: sintesi
     racconto: "Sette milioni di italiani, spagnoli, portoghesi, greci, turchi, marocchini costruirono il benessere del nord. In Belgio alcuni italiani dormirono in ex campi di prigionia."
     voce: diretta
     motivi:
@@ -75,8 +82,10 @@ prospettive:
     fonti: [marcinelle]
   - parte: "Africani associati"
     ruolo: osservatore
-    sintesi: "È un nuovo patto coloniale."
-    racconto: "Sékou Touré e Nkrumah criticarono l’associazione. Senghor la difese come cooperazione."
+    sintesi: "È il neocolonialismo collettivo del Mercato comune europeo."
+    frase: citazione
+    verificaFrase: "https://www.marxists.org/subject/africa/nkrumah/neo-colonialism/ch02.htm"
+    racconto: "Lo scrisse Kwame Nkrumah nel 1965. Anche Sékou Touré criticò l’associazione. Senghor la difese come cooperazione."
     voce: diretta
     interessi: "Mercati aperti e industrie proprie."
     fonti: [africani57]

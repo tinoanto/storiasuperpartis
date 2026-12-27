@@ -12,7 +12,7 @@ luoghi:
   - {nome: "Pechino", lat: 39.9, lon: 116.4}
 aree: [europa, nord-america, africa-subsahariana, asia-orientale]
 temi: [scienza, economia, diritti]
-inBreve: "Un fisico inglese propone un sistema per non perdere i documenti del laboratorio. Il capo annota: vago, ma interessante. Poi il CERN lo regala a tutti. Trent’anni dopo due terzi dell’umanità sono collegati. Si trovano parenti, ricette e rivoluzioni. Poche aziende sanno di noi più dei nostri amici, e in Kenya qualcuno guarda per due dollari l’ora le immagini che noi non vedremo."
+inBreve: "Un fisico inglese propone un sistema per non perdere i documenti del laboratorio. Il capo annota: vago, ma entusiasmante. Poi il CERN lo regala a tutti. Trent’anni dopo due terzi dell’umanità sono collegati. Si trovano parenti, ricette e rivoluzioni. Poche aziende sanno di noi più dei nostri amici, e in Kenya qualcuno guarda per due dollari l’ora le immagini che noi non vedremo."
 antefatti:
   - {quando: "1957-1983", testo: "La guerra fredda finanzia la ricerca. Nasce ARPANET, con regole aperte che permettono a reti diverse di parlarsi.", fonti: [abbate, licklider], evento: guerra-fredda}
   - {quando: "1945-1985", testo: "Donne programmano i primi computer. In Cile e in Francia si provano altre reti.", fonti: [abbate, medina]}
@@ -38,6 +38,8 @@ prospettive:
   - parte: "Inventori"
     ruolo: protagonista
     sintesi: "Questo è per tutti."
+    frase: citazione
+    verificaFrase: "https://www.w3.org/news/2012/this-is-for-everyone-the-tweet-heard-around-the-world"
     racconto: "Berners-Lee lo scrisse durante le Olimpiadi del 2012. In seguito si disse deluso da ciò che il web era diventato."
     voce: diretta
     motivi:
@@ -48,6 +50,8 @@ prospettive:
   - parte: "Imprese"
     ruolo: vincitore
     sintesi: "Muoviti in fretta e rompi le cose."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Move_fast_and_break_things"
     racconto: "Fu il motto interno di Facebook. I fondatori di Google avevano scritto nel 1998 che un motore pagato dalla pubblicità favorisce chi paga. Poi scelsero la pubblicità."
     voce: diretta
     motivi:
@@ -57,7 +61,8 @@ prospettive:
     fonti: [brin, haugen]
   - parte: "Utenti"
     ruolo: terzo
-    sintesi: "Ho ritrovato mia sorella. E non riesco a posare il telefono."
+    sintesi: "Ritroviamo persone lontane, e non riusciamo a posare il telefono."
+    frase: sintesi
     racconto: "Ragazzi isolati hanno trovato amici. Altri sono stati perseguitati fino alla morte. In Africa il telefono porta soldi a villaggi senza banca."
     voce: altrui
     motivi:
@@ -68,6 +73,8 @@ prospettive:
   - parte: "Governi"
     ruolo: terzo
     sintesi: "Se si apre la finestra entrano anche le mosche."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Great_Firewall"
     racconto: "La frase è attribuita a Deng Xiaoping. Le democrazie sorvegliarono in segreto, i regimi spensero la rete nei giorni di protesta. L’Europa scrisse regole sulla riservatezza."
     voce: diretta
     motivi:
@@ -77,7 +84,8 @@ prospettive:
     fonti: [cina-web, snowden]
   - parte: "Lavoratori invisibili"
     ruolo: vittima
-    sintesi: "Leggevo testi così tutto il giorno. Poi non dormivo."
+    sintesi: "Guardiamo per ore ciò che gli altri non devono vedere."
+    frase: sintesi
     racconto: "Moderatori di Nairobi hanno fatto causa e fondato un sindacato. In Congo si scava il cobalto delle batterie, anche con le mani dei bambini."
     voce: diretta
     motivi:

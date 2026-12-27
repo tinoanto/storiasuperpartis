@@ -37,7 +37,8 @@ bilancio:
 prospettive:
   - parte: "Civili"
     ruolo: vittima
-    sintesi: "Contavo i miei figli a ogni posto di blocco."
+    sintesi: "A ogni posto di blocco si temeva per i propri figli."
+    frase: sintesi
     racconto: "Sopravvissuti di El Fasher raccontarono uomini separati e fucilati, e ospedali dove uccisero i malati."
     voce: diretta
     motivi:
@@ -48,6 +49,7 @@ prospettive:
   - parte: "Esercito e governo di Port Sudan"
     ruolo: responsabile
     sintesi: "Non tratteremo con i ribelli."
+    frase: sintesi
     racconto: "Molti sudanesi, anche critici, lo preferiscono all’altra parte. Al suo fianco sono tornati gli islamisti del vecchio regime."
     voce: diretta
     motivi:
@@ -58,6 +60,7 @@ prospettive:
   - parte: "Forze di supporto rapido"
     ruolo: responsabile
     sintesi: "Combattiamo per gli emarginati contro la vecchia élite."
+    frase: sintesi
     racconto: "L’emarginazione dell’ovest è reale. Dagalo, mercante di cammelli, ne ha fatto una bandiera. I suoi uomini si filmarono mentre uccidevano."
     voce: diretta
     motivi:
@@ -68,6 +71,7 @@ prospettive:
   - parte: "Comitati di resistenza e cucine di quartiere"
     ruolo: protagonista
     sintesi: "Nessuno viene, quindi cuciniamo noi."
+    frase: sintesi
     racconto: "Le stanze di emergenza nate dalla rivolta sfamano milioni di persone. I volontari sono arrestati e uccisi da entrambi."
     voce: diretta
     motivi:
@@ -78,7 +82,9 @@ prospettive:
   - parte: "Potenze esterne"
     ruolo: responsabile
     sintesi: "Smentiamo categoricamente."
-    racconto: "Gli Emirati negano di armare le Forze di supporto rapido, contro molti indizi raccolti dagli esperti dell’ONU. Egitto, Iran, Turchia e altri hanno aiutato l’esercito."
+    frase: citazione
+    verificaFrase: "https://english.ahram.org.eg/News/506536.aspx"
+    racconto: "Così gli Emirati nel 2023. Negano di armare le Forze di supporto rapido, contro molti indizi raccolti dagli esperti dell’ONU. Egitto, Iran, Turchia e altri hanno aiutato l’esercito."
     voce: diretta
     motivi:
       obiettivi: "Oro, porti sul mar Rosso, terra agricola."

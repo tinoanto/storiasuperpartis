@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: "Governo americano"
     ruolo: protagonista
-    sintesi: "Se invadiamo e abbiamo torto, nessuno resterà a dircelo."
-    racconto: "Lo disse Kennedy ricordando i suoi generali. Le registrazioni mostrano che resistette quasi da solo a chi voleva attaccare."
+    sintesi: "Se facciamo quello che vogliono, nessuno di noi sarà vivo per dire loro che avevano torto."
+    frase: citazione
+    verificaFrase: "https://antiwar.com/blog/?p=44371"
+    racconto: "Lo disse Kennedy dei suoi generali, parlando con un collaboratore. Le registrazioni mostrano che resistette quasi da solo a chi voleva attaccare."
     voce: diretta
     motivi:
       obiettivi: "Togliere i missili senza guerra."
@@ -45,6 +47,8 @@ prospettive:
   - parte: "Governo sovietico"
     ruolo: protagonista
     sintesi: "Non dobbiamo tirare i capi della corda in cui avete fatto il nodo della guerra."
+    frase: citazione
+    verificaFrase: "https://microsites.jfklibrary.org/cmc/oct26/doc4.html"
     racconto: "Chruščëv lo scrisse a Kennedy nella notte del 26 ottobre. Voleva dare agli americani, diceva, un po’ della loro medicina."
     voce: diretta
     motivi:
@@ -54,7 +58,8 @@ prospettive:
     fonti: [kruscev]
   - parte: "Cubani"
     ruolo: terzo
-    sintesi: "Hanno deciso della nostra vita senza telefonarci."
+    sintesi: "Hanno deciso della nostra vita senza chiederci niente."
+    frase: sintesi
     racconto: "Castro era pronto al sacrificio, e scrisse a Mosca che in caso di invasione bisognava colpire per primi. Si sentì tradito dal ritiro. Le reclute scavavano trincee tra le palme."
     voce: diretta
     motivi:
@@ -65,7 +70,9 @@ prospettive:
   - parte: "Uomini nel mezzo"
     ruolo: protagonista
     sintesi: "Bisogna risalire e chiedere ordini a Mosca."
-    racconto: "Archipov, a oltre 45 gradi e senza contatto radio, parlò così secondo i compagni. Un anno prima aveva visto morire irradiati i colleghi di un altro sommergibile."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/Vasily_Arkhipov"
+    racconto: "Archipov, nel caldo soffocante e senza contatto radio, avrebbe convinto così il comandante. Lo raccontarono anni dopo i compagni. Un anno prima aveva visto morire irradiati i colleghi di un altro sommergibile."
     voce: diretta
     motivi:
       obiettivi: "Non cominciare."
@@ -74,7 +81,8 @@ prospettive:
     fonti: [archipov]
   - parte: "Resto del mondo"
     ruolo: osservatore
-    sintesi: "Andammo a scuola e il maestro ci fece pregare."
+    sintesi: "La nostra vita dipendeva da due uomini lontani."
+    frase: sintesi
     racconto: "In Italia, che ospitava missili americani in Puglia, quasi nessuno lo sapeva. Papa Giovanni XXIII parlò alla radio a tutti i governanti."
     voce: altrui
     interessi: "Che qualcuno parlasse con l’altro."

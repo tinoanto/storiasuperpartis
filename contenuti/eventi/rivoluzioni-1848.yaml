@@ -36,6 +36,7 @@ prospettive:
   - parte: "Borghesi liberali"
     ruolo: protagonista
     sintesi: "Libertà sì, ma nell’ordine."
+    frase: sintesi
     racconto: "Volevano parlamenti, giornali liberi, una nazione. Dopo giugno molti preferirono un generale a una folla. A Francoforte professori e avvocati discussero per mesi una costituzione e offrirono la corona al re di Prussia, che la rifiutò."
     voce: diretta
     motivi:
@@ -46,7 +47,9 @@ prospettive:
   - parte: "Operai e artigiani"
     ruolo: sconfitto
     sintesi: "Pane o piombo."
-    racconto: "Era scritto sulle bandiere. A Parigi chiedevano il diritto al lavoro. Marx ed Engels pubblicarono il Manifesto proprio in febbraio e pochi lo lessero allora."
+    frase: citazione
+    verificaFrase: "https://www.universalis.fr/encyclopedie/journees-de-juin-1848/"
+    racconto: "Era il grido degli insorti di Parigi nel giugno 1848. A Parigi chiedevano il diritto al lavoro. Marx ed Engels pubblicarono il Manifesto proprio in febbraio e pochi lo lessero allora."
     voce: diretta
     motivi:
       obiettivi: "Lavoro, salario, riconoscimento."
@@ -56,7 +59,9 @@ prospettive:
   - parte: "Sovrani e generali"
     ruolo: vincitore
     sintesi: "Contro i democratici servono solo i soldati."
-    racconto: "Federico Guglielmo di Prussia definì la corona offerta dal parlamento un cerchio di fango e argilla. A Vienna Windisch-Grätz bombardò la città."
+    frase: attribuita
+    verificaFrase: "https://nebnewspapers.unl.edu/data/batches/batch_nbu_jeffersonii_ver01/data/2019270501/00393344891/1898080501/0198.pdf"
+    racconto: "Era un motto conservatore, attribuito più tardi al re di Prussia. Federico Guglielmo di Prussia definì la corona offerta dal parlamento un cerchio di fango e argilla. A Vienna Windisch-Grätz bombardò la città."
     voce: altrui
     motivi:
       obiettivi: "Salvare corona ed esercito."
@@ -66,7 +71,8 @@ prospettive:
   - parte: "Nazioni contro nazioni"
     ruolo: terzo
     sintesi: "Voi volete la vostra libertà sulla nostra terra."
-    racconto: "I romeni di Transilvania chiesero gli stessi diritti che Kossuth rivendicava dall’Austria. Il ceco Palacký rifiutò l’invito al parlamento tedesco. Boemo, non tedesco, scrisse."
+    frase: sintesi
+    racconto: "I romeni di Transilvania chiesero gli stessi diritti che Kossuth rivendicava dall’Austria. Il ceco Palacký rifiutò l’invito al parlamento tedesco. Sono un boemo di stirpe slava, scrisse."
     voce: diretta
     motivi:
       obiettivi: "Lingua, scuola, autonomia."
@@ -76,6 +82,7 @@ prospettive:
   - parte: "Donne"
     ruolo: sconfitto
     sintesi: "Avete abolito tutti i privilegi, tranne quello del sesso."
+    frase: sintesi
     racconto: "Jeanne Deroin si candidò alle elezioni francesi del 1849, benché vietato. Louise Otto fondò un giornale in Sassonia. I club femminili furono chiusi."
     voce: diretta
     motivi:

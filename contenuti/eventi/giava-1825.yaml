@@ -32,7 +32,8 @@ bilancio:
 prospettive:
   - parte: "Diponegoro"
     ruolo: sconfitto
-    sintesi: "Non ho altro desiderio che elevare la religione di Giava."
+    sintesi: "A Giava l’islam deve avere il primo posto."
+    frase: sintesi
     racconto: "In esilio scrisse in versi la propria vita, oltre mille pagine. Vi si trovano visioni della Regina del mare del Sud e critiche alle feste di corte. Racconta anche le proprie debolezze."
     voce: diretta
     motivi:
@@ -42,7 +43,8 @@ prospettive:
     fonti: [babad]
   - parte: "Contadini"
     ruolo: vittima
-    sintesi: "Paghiamo persino per il sedere, dicevano dei pedaggi."
+    sintesi: "Paghiamo a ogni barriera, anche a mani vuote."
+    frase: sintesi
     racconto: "I doganieri tassavano chi passava anche a mani vuote. Combatterono con lance di bambù, vendettero riso ai ribelli e poi ai forti."
     voce: altrui
     motivi:
@@ -53,6 +55,7 @@ prospettive:
   - parte: "Governo olandese"
     ruolo: vincitore
     sintesi: "Una guerra che ci ha quasi rovinati."
+    frase: sintesi
     racconto: "Il generale De Kock ammirava il suo nemico. Il governatore van den Bosch decise che l’isola doveva ripagare i debiti e quelli della separazione del Belgio."
     voce: diretta
     motivi:
@@ -63,6 +66,7 @@ prospettive:
   - parte: "Cinesi di Giava"
     ruolo: vittima
     sintesi: "Eravamo l’esattore che si poteva toccare."
+    frase: sintesi
     racconto: "Nati spesso nell’isola, appaltavano pedaggi per conto dei governanti, che ne incassavano la parte maggiore. A Lasem alcuni combatterono con i ribelli."
     voce: altrui
     motivi:

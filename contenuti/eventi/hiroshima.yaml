@@ -32,6 +32,7 @@ prospettive:
   - parte: Abitanti delle due città
     ruolo: vittima
     sintesi: "Un lampo, e la città non c’era più."
+    frase: sintesi
     racconto: "Gli hibakusha, i sopravvissuti, raccontano corpi ustionati, sete, malattie sconosciute e poi discriminazione. Molti hanno dedicato la vita a chiedere l’abolizione delle armi nucleari."
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: Governo degli Stati Uniti
     ruolo: vincitore
     sintesi: "La via più rapida per finire la guerra e salvare vite."
+    frase: sintesi
     racconto: "Stimson spiegò nel 1947 che l’alternativa era un’invasione costosissima. I documenti mostrano anche altri elementi: l’effetto sull’Unione Sovietica, il costo del progetto e l’abitudine, ormai, a bombardare città."
     voce: diretta
     motivi:
@@ -53,8 +55,10 @@ prospettive:
     fonti: [stimson, frank, alperovitz]
   - parte: Governo e militari giapponesi
     ruolo: sconfitto
-    sintesi: "Sopportare l’insopportabile per salvare la nazione."
-    racconto: "Il vertice era diviso: alcuni cercavano la mediazione sovietica, altri volevano la battaglia finale. Il messaggio di resa presentò il Giappone come vittima e non parlò di aggressione né di sconfitta."
+    sintesi: "Sopportare l’insopportabile, per aprire la via alla pace."
+    frase: citazione
+    verificaFrase: "https://ahf.nuclearmuseum.org/ahf/key-documents/jewel-voice-broadcast/"
+    racconto: "Lo disse l’imperatore Hirohito alla radio, il 15 agosto 1945. Il vertice era diviso: alcuni cercavano la mediazione sovietica, altri volevano la battaglia finale. Il messaggio di resa presentò il Giappone come vittima e non parlò di aggressione né di sconfitta."
     voce: diretta
     motivi:
       obiettivi: "Conservare l’imperatore e ottenere condizioni migliori."
@@ -65,6 +69,7 @@ prospettive:
   - parte: Popoli occupati dal Giappone
     ruolo: terzo
     sintesi: "Ogni giorno di guerra in più costava altre vite nostre."
+    frase: sintesi
     racconto: "In Cina, Corea e Asia sudorientale milioni di persone erano morte sotto l’occupazione. Per molti la resa fu liberazione. Tra i morti delle due città ci furono anche decine di migliaia di coreani secondo le loro associazioni, molti portati lì come lavoratori forzati."
     voce: altrui
     motivi:

@@ -34,7 +34,8 @@ bilancio:
 prospettive:
   - parte: "Contadini e popolo di Parigi"
     ruolo: protagonista
-    sintesi: "Al tempo delle tasse siamo tutto, e poi non siamo niente."
+    sintesi: "Paghiamo tutto noi, e non contiamo niente."
+    frase: sintesi
     racconto: "I quaderni chiedono la fine di decime, corvée e del diritto dei signori di cacciare nei campi. Nell’ottobre 1789 migliaia di donne marciarono su Versailles per il pane e riportarono il re a Parigi."
     voce: diretta
     motivi:
@@ -45,7 +46,9 @@ prospettive:
   - parte: "Luigi XVI e l’antico regime"
     ruolo: sconfitto
     sintesi: "Muoio innocente dei crimini di cui mi accusano."
-    racconto: "Mite e indeciso, accettò le riforme in pubblico e le condannò per iscritto prima di fuggire a Varennes. Molti nobili avevano davvero sostenuto le riforme nel 1789."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Execution_of_Louis_XVI"
+    racconto: "Lo disse il re sul patibolo, il 21 gennaio 1793. Mite e indeciso, accettò le riforme in pubblico e le condannò per iscritto prima di fuggire a Varennes. Molti nobili avevano davvero sostenuto le riforme nel 1789."
     voce: diretta
     motivi:
       obiettivi: "Salvare la corona e la Chiesa."
@@ -55,7 +58,9 @@ prospettive:
   - parte: "Robespierre e i giacobini"
     ruolo: responsabile
     sintesi: "Il terrore non è che giustizia pronta, severa, inflessibile."
-    racconto: "Anni prima aveva chiesto l’abolizione della pena di morte e difeso ebrei e neri. Fu ghigliottinato dai suoi stessi colleghi, che temevano di essere i prossimi."
+    frase: citazione
+    verificaFrase: "https://www.herodote.net/Robespierre-citations-id-142.php"
+    racconto: "Robespierre lo disse alla Convenzione nel febbraio 1794. Anni prima aveva chiesto l’abolizione della pena di morte e difeso ebrei e neri. Fu ghigliottinato dai suoi stessi colleghi, che temevano di essere i prossimi."
     voce: diretta
     motivi:
       obiettivi: "Uguaglianza, vittoria, virtù."
@@ -65,6 +70,7 @@ prospettive:
   - parte: "Vandeani e cattolici"
     ruolo: vittima
     sintesi: "Volevamo i nostri preti e restare a casa nostra."
+    frase: sintesi
     racconto: "La rivolta scoppiò contro la leva obbligatoria. La marchesa de La Rochejaquelein racconta la fuga con i figli tra villaggi in fiamme. All’inizio i ribelli uccisero centinaia di repubblicani a Machecoul."
     voce: diretta
     motivi:
@@ -75,7 +81,9 @@ prospettive:
   - parte: "Donne, neri, esclusi"
     ruolo: sconfitto
     sintesi: "La donna ha il diritto di salire sul patibolo. Deve avere anche quello di salire sulla tribuna."
-    racconto: "Olympe de Gouges riscrisse la Dichiarazione al femminile. Fu ghigliottinata nel 1793. I club delle donne furono chiusi."
+    frase: citazione
+    verificaFrase: "https://www.herodote.net/Gouges-citations-id-144.php"
+    racconto: "Olympe de Gouges lo scrisse nel 1791, riscrivendo la Dichiarazione al femminile. Fu ghigliottinata nel 1793. I club delle donne furono chiusi."
     voce: diretta
     motivi:
       obiettivi: "Che tutti significasse tutti."

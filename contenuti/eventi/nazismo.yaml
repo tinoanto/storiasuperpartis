@@ -37,7 +37,9 @@ prospettive:
   - parte: "Hitler e i nazisti"
     ruolo: responsabile
     sintesi: "La Germania sarà una potenza mondiale o non sarà."
-    racconto: "Hitler aveva scritto già nel 1925 che voleva terra a est e la rimozione degli ebrei. Goebbels ironizzò sulla democrazia che fornisce ai nemici i mezzi per distruggerla."
+    frase: citazione
+    verificaFrase: "https://nuremberg.law.harvard.edu/documents/2016-extracts-from-mein-kampf?mode=text"
+    racconto: "Lo scrisse Hitler nel Mein Kampf. Aveva scritto già nel 1925 che voleva terra a est e la rimozione degli ebrei. Goebbels ironizzò sulla democrazia che fornisce ai nemici i mezzi per distruggerla."
     voce: diretta
     motivi:
       obiettivi: "Spazio vitale, purezza razziale."
@@ -47,6 +49,8 @@ prospettive:
   - parte: "Conservatori e industriali"
     ruolo: responsabile
     sintesi: "In due mesi l’avremo stretto in un angolo fino a farlo squittire."
+    frase: attribuita
+    verificaFrase: "https://ebsco.com/research-starters/history/franz-von-papen"
     racconto: "La frase è riferita a Papen. Molti industriali cominciarono a finanziare Hitler soprattutto dopo la nomina. I generali apprezzarono il riarmo."
     voce: diretta
     motivi:
@@ -57,6 +61,7 @@ prospettive:
   - parte: "Elettori e cittadini comuni"
     ruolo: terzo
     sintesi: "Finalmente qualcuno fa qualcosa."
+    frase: sintesi
     racconto: "Interviste del dopoguerra a tedeschi comuni ricordano lavoro, gite e ordine. Il vicino che spariva era un argomento da evitare. Molti denunciarono spontaneamente."
     voce: diretta
     motivi:
@@ -66,8 +71,10 @@ prospettive:
     fonti: [mayer, evans]
   - parte: "Ebrei tedeschi"
     ruolo: vittima
-    sintesi: "Io sono tedesco, i non tedeschi sono loro."
-    racconto: "Victor Klemperer, professore e veterano, annotò ogni divieto: la biblioteca, l’auto, il gatto. Circa metà degli ebrei emigrò prima del 1939. Molti paesi chiusero le porte, come mostrò la conferenza di Évian."
+    sintesi: "Io sono tedesco, e aspetto che i tedeschi ritornino."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Victor_Klemperer"
+    racconto: "Lo scrisse nel diario, nel 1942, Victor Klemperer, professore e veterano. Annotò ogni divieto: la biblioteca, l’auto, il gatto. Circa metà degli ebrei emigrò prima del 1939. Molti paesi chiusero le porte, come mostrò la conferenza di Évian."
     voce: diretta
     motivi:
       obiettivi: "Restare a casa, poi un visto."
@@ -77,6 +84,8 @@ prospettive:
   - parte: "Oppositori"
     ruolo: sconfitto
     sintesi: "Potete toglierci la libertà e la vita, non l’onore."
+    frase: citazione
+    verificaFrase: "https://www.fes.de/adsd50/otto-wels"
     racconto: "Lo disse il socialdemocratico Otto Wels in parlamento, tra le grida delle SA. Socialdemocratici e comunisti si erano combattuti a lungo. I comunisti chiamavano gli altri socialfascisti."
     voce: diretta
     motivi:
@@ -87,7 +96,9 @@ prospettive:
   - parte: "Londra e Parigi"
     ruolo: terzo
     sintesi: "Pace per il nostro tempo."
-    racconto: "Chamberlain fu accolto da una folla felice. La memoria della grande guerra era vicina. L’Unione Sovietica non fu invitata a Monaco, e i cecoslovacchi aspettarono la decisione in albergo."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Peace_for_our_time"
+    racconto: "Lo disse Chamberlain al ritorno da Monaco, accolto da una folla felice. La memoria della grande guerra era vicina. L’Unione Sovietica non fu invitata a Monaco, e i cecoslovacchi aspettarono la decisione in albergo."
     voce: diretta
     motivi:
       obiettivi: "Evitare un’altra strage, prendere tempo."

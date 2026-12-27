@@ -33,7 +33,9 @@ prospettive:
   - parte: Poveri delle campagne bengalesi
     ruolo: vittima
     sintesi: "Dateci almeno l’acqua del riso."
-    racconto: "Chi arrivava a Calcutta mendicava l’acqua di cottura del riso. Il disegnatore Chittaprosad percorse Midnapore e ritrasse gli affamati con i loro nomi. Quasi tutte le copie del suo opuscolo furono distrutte dalle autorità."
+    frase: citazione
+    verificaFrase: "https://www.historytoday.com/archive/feature/bengal-famine-indian-letters"
+    racconto: "Era il grido dei mendicanti a Calcutta. Chiedevano l’acqua di cottura, non il riso. Il disegnatore Chittaprosad percorse Midnapore e ritrasse gli affamati con i loro nomi. Quasi tutte le copie del suo opuscolo furono distrutte dalle autorità."
     voce: altrui
     motivi:
       obiettivi: "Mangiare e tenere unita la famiglia."
@@ -44,6 +46,7 @@ prospettive:
   - parte: Gabinetto di guerra di Londra
     ruolo: responsabile
     sintesi: "Prima la guerra, le navi non bastano."
+    frase: sintesi
     racconto: "I verbali mostrano rinvii e invii ridotti. Il ministro per l’India Amery annotò frasi sprezzanti di Churchill sugli indiani. Nell’aprile 1944 Churchill chiese navi a Roosevelt, che rifiutò."
     voce: diretta
     motivi:
@@ -55,6 +58,7 @@ prospettive:
   - parte: Viceré e amministrazione in India
     ruolo: responsabile
     sintesi: "Abbiamo chiesto grano, ce lo hanno negato."
+    frase: sintesi
     racconto: "Linlithgow non visitò mai le zone colpite. Il successore Wavell impiegò l’esercito per distribuire cibo, minacciò le dimissioni e scrisse che Londra aveva trattato l’India con trascuratezza, ostilità e disprezzo."
     voce: diretta
     motivi:
@@ -65,6 +69,7 @@ prospettive:
   - parte: Politici e commercianti del Bengala
     ruolo: responsabile
     sintesi: "La colpa è del governo, dei rivali, dell’altra comunità."
+    frase: sintesi
     racconto: "Il ministero della Lega musulmana, guidato da Nazimuddin, sostenne che il riso c’era. Le grandi ditte incaricate degli acquisti guadagnarono, e i partiti si accusarono a vicenda anche su base religiosa."
     voce: diretta
     motivi:

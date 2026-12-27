@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Viet Minh"
     ruolo: vincitore
-    sintesi: "Voi ucciderete dieci dei nostri, noi uno dei vostri, e sarete voi a stancarvi."
-    racconto: "La frase è riferita a Ho Chi Minh. Aveva cercato un accordo a Parigi nel 1946. Il generale Giap era professore di storia. La riforma agraria portò anche esecuzioni di massa."
+    sintesi: "Potete uccidere dieci dei miei uomini per ognuno dei vostri, ma anche così perderete."
+    frase: attribuita
+    verificaFrase: "https://alphahistory.com/vietnamwar/quotations-us-involvement/"
+    racconto: "La frase è attribuita a Ho Chi Minh. Aveva cercato un accordo a Parigi nel 1946. Il generale Giap era professore di storia. La riforma agraria portò anche esecuzioni di massa."
     voce: diretta
     motivi:
       obiettivi: "Indipendenza, unità, socialismo."
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Governo francese e coloni"
     ruolo: sconfitto
     sintesi: "L’Unione francese non si abbandona."
+    frase: sintesi
     racconto: "Appena uscita dall’occupazione, la Francia voleva tornare grande. Il comandante Leclerc aveva consigliato di trattare e non fu ascoltato."
     voce: diretta
     motivi:
@@ -55,7 +58,8 @@ prospettive:
     fonti: [haiphong]
   - parte: "Vietnamiti non comunisti"
     ruolo: sconfitto
-    sintesi: "Volevo l’indipendenza, senza il partito."
+    sintesi: "Vogliamo l’indipendenza, senza il partito."
+    frase: sintesi
     racconto: "L’ex imperatore Bao Dai tornò come capo di uno Stato con poteri minimi. Quasi un milione di persone, molte cattoliche, fuggì al sud nel 1954."
     voce: diretta
     motivi:
@@ -65,7 +69,8 @@ prospettive:
     fonti: [goscha, baodai]
   - parte: "Soldati coloniali"
     ruolo: terzo
-    sintesi: "Il commissario mi chiese perché combattevo contro uomini come me. Non sapevo rispondere."
+    sintesi: "Combattiamo contro un popolo colonizzato come noi."
+    frase: sintesi
     racconto: "Marocchini, algerini, senegalesi formavano gran parte delle truppe. Diversi prigionieri tornarono a casa e entrarono nei movimenti di liberazione."
     voce: diretta
     motivi:
@@ -76,7 +81,9 @@ prospettive:
   - parte: "Oppositori in Francia"
     ruolo: osservatore
     sintesi: "La sporca guerra."
-    racconto: "Così Le Monde e i comunisti. Raymonde Dien si sdraiò davanti a un treno di carri armati. Pierre Mendès France promise la pace in trenta giorni e la firmò."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/First_Indochina_War"
+    racconto: "Così la chiamavano i comunisti e la sinistra. Raymonde Dien si sdraiò davanti a un treno di carri armati. Pierre Mendès France promise la pace in trenta giorni e la firmò."
     voce: diretta
     interessi: "Finirla."
     fonti: [mendes]

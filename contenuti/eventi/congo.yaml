@@ -31,7 +31,8 @@ bilancio:
 prospettive:
   - parte: Popolazioni del Congo
     ruolo: vittima
-    sintesi: "La gomma è la morte."
+    sintesi: "Per la gomma perdevamo la libertà, e spesso la vita."
+    frase: sintesi
     racconto: "Davanti a Casement e alla commissione del 1904-05 testimoni congolesi raccontarono villaggi svuotati, mogli in ostaggio e figli uccisi. Ci furono fughe e rivolte, anche dei soldati africani. I verbali restarono a lungo inaccessibili."
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: Leopoldo II e la sua amministrazione
     ruolo: responsabile
     sintesi: "Portiamo civiltà e combattiamo gli schiavisti."
+    frase: sintesi
     racconto: "La propaganda dello Stato esaltò ferrovie, missioni e lotta alla tratta araba. Gli abusi erano presentati come colpe di singoli e la campagna di denuncia come manovra dei rivali britannici."
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: Agenti e soldati africani
     ruolo: responsabile
     sintesi: "Eseguivamo ordini: gomma o punizione."
+    frase: sintesi
     racconto: "Pochi europei, pagati con premi sulla produzione, comandavano migliaia di soldati africani della Force Publique e guardie armate. Tra i soldati c’erano riscattati dalla schiavitù e arruolati a forza. Alcuni si ammutinarono."
     voce: altrui
     motivi:
@@ -64,6 +67,7 @@ prospettive:
   - parte: Missionari e riformatori
     ruolo: osservatore
     sintesi: "Questo non è commercio, è rapina."
+    frase: sintesi
     racconto: "Già nel 1890 l’afroamericano George Washington Williams denunciò il sistema in una lettera al re. Missionari, Casement ed Edmund Morel ne fecero una campagna mondiale."
     voce: diretta
     interessi: "Sdegno sincero, ma anche interessi del commercio britannico. Quasi tutti criticavano il metodo di Leopoldo, non il colonialismo in sé."

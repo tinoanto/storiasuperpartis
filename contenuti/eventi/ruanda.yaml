@@ -31,6 +31,7 @@ prospettive:
   - parte: Tutsi
     ruolo: vittima
     sintesi: "Ci uccidevano i vicini, con le liste in mano."
+    frase: sintesi
     racconto: "I sopravvissuti raccontano fughe nelle paludi e nelle chiese, tradimenti e stupri sistematici. Dopo hanno dovuto vivere accanto agli assassini, in un Paese che chiedeva riconciliazione."
     voce: diretta
     motivi:
@@ -41,6 +42,7 @@ prospettive:
   - parte: Estremisti hutu al potere
     ruolo: responsabile
     sintesi: "Uccidere prima di essere dominati di nuovo."
+    frase: sintesi
     racconto: "Giornali e radio descrissero i tutsi come complici del nemico e «scarafaggi». Nelle interviste in carcere molti esecutori parlano di ordini, paura della guerra, pressione del gruppo e saccheggio, più che di un odio antico."
     voce: diretta
     motivi:
@@ -52,6 +54,7 @@ prospettive:
   - parte: Fronte patriottico ruandese
     ruolo: vincitore
     sintesi: "Abbiamo fermato il genocidio che il mondo guardava."
+    frase: sintesi
     racconto: "Nato tra i profughi tutsi in Uganda, sconfisse l’esercito e prese il potere. È la versione ufficiale di oggi. Le uccisioni di civili hutu da parte delle sue truppe, stimate in decine di migliaia, restano difficili da discutere in Ruanda."
     voce: altrui
     motivi:
@@ -63,6 +66,7 @@ prospettive:
   - parte: Hutu che non uccisero
     ruolo: vittima
     sintesi: "Oppositori, coniugi, vicini che dissero no."
+    frase: sintesi
     racconto: "Migliaia di hutu furono uccisi perché moderati o perché protessero tutsi. Molti altri tacquero per paura. In seguito furono spesso guardati con sospetto come gruppo intero."
     voce: altrui
     motivi:
@@ -73,6 +77,7 @@ prospettive:
   - parte: Francia, ONU e altre potenze
     ruolo: terzo
     sintesi: "Una guerra civile lontana, in cui non farsi coinvolgere."
+    frase: sintesi
     racconto: "La Francia aveva sostenuto il governo hutu; il Belgio ritirò le truppe dopo l’uccisione di suoi soldati; gli Stati Uniti evitarono la parola genocidio. Nel 2021 una commissione di storici riconobbe alla Francia responsabilità «pesanti e schiaccianti», ma non complicità."
     voce: diretta
     motivi:

@@ -35,6 +35,8 @@ prospettive:
   - parte: "Cromwell e il parlamento"
     ruolo: responsabile
     sintesi: "Questo servirà a impedire altro sangue in futuro."
+    frase: citazione
+    verificaFrase: "https://www.olivercromwell.org/wordpress/cromwell-to-speaker-lenthall-17-september-1649/"
     racconto: "Lo scrisse dopo Drogheda. Nella dichiarazione del 1650 chiese agli irlandesi quando mai avesse massacrato innocenti disarmati. In Inghilterra chiedeva tolleranza per molte Chiese, mai per la messa."
     voce: diretta
     motivi:
@@ -45,6 +47,8 @@ prospettive:
   - parte: "Irlandesi cattolici"
     ruolo: vittima
     sintesi: "All’inferno o nel Connacht."
+    frase: attribuita
+    verificaFrase: "https://irishnewsarchive.com/wp/to-hell-or-to-connacht"
     racconto: "La frase è posteriore, ma i poeti in gaelico descrivono la stessa cosa: nobili ridotti a servire, preti cacciati, terre in mano a gente che storpia i nomi dei luoghi."
     voce: diretta
     motivi:
@@ -55,6 +59,7 @@ prospettive:
   - parte: "Coloni protestanti del 1641"
     ruolo: vittima
     sintesi: "Ci spogliarono e ci mandarono nudi nella neve."
+    frase: sintesi
     racconto: "Circa ottomila deposizioni raccontano annegamenti al ponte di Portadown, furti, vicini diventati assassini, e anche vicini che nascosero."
     voce: diretta
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: "Inglesi contrari"
     ruolo: osservatore
     sintesi: "Chi coltiverà, se li cacciamo tutti?"
+    frase: sintesi
     racconto: "Vincent Gookin, colono egli stesso, scrisse contro il trasferimento in massa. Alcuni soldati radicali chiesero con quale diritto si andasse a prendere la libertà altrui."
     voce: diretta
     interessi: "Evitare un’ingiustizia, o conservare manodopera."

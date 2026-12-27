@@ -31,8 +31,10 @@ bilancio:
 prospettive:
   - parte: Insorti ed ex schiavi
     ruolo: vincitore
-    sintesi: Libertà o morte; non torneremo mai schiavi.
-    racconto: La Dichiarazione d’indipendenza ricorda le crudeltà subite e rifiuta ogni ritorno della Francia. Per molti la libertà significava anche terra propria. Toussaint e i successori imposero invece il lavoro nelle piantagioni, e questo creò conflitti interni.
+    sintesi: Giurate di vivere liberi, e di preferire la morte a tutto ciò che vi rimetterebbe in catene.
+    frase: citazione
+    verificaFrase: "https://www.today.duke.edu/showcase/haitideclaration/declarationstext.html"
+    racconto: Sono parole della Dichiarazione d’indipendenza del 1804. Il testo ricorda le crudeltà subite e rifiuta ogni ritorno della Francia. Per molti la libertà significava anche terra propria. Toussaint e i successori imposero invece il lavoro nelle piantagioni, e questo creò conflitti interni.
     voce: diretta
     motivi:
       obiettivi: "La fine della schiavitù e, per molti, terra propria da coltivare."
@@ -43,6 +45,7 @@ prospettive:
   - parte: Coloni bianchi e proprietari
     ruolo: sconfitto
     sintesi: Una rivolta barbara ha distrutto proprietà e famiglie.
+    frase: sintesi
     racconto: Memorie e petizioni degli esuli descrivono incendi e uccisioni, e quasi mai la violenza quotidiana della schiavitù. Nel 1804 Dessalines ordinò l’uccisione della maggior parte dei francesi rimasti, inclusi donne e bambini; le stime più citate sono di alcune migliaia di vittime.
     voce: diretta
     motivi:
@@ -54,6 +57,7 @@ prospettive:
   - parte: Liberi di colore
     ruolo: terzo
     sintesi: Chiedevamo l’uguaglianza promessa dalla Rivoluzione.
+    frase: sintesi
     racconto: Spesso proprietari, a volte anche di schiavi, reclamarono i diritti civili negati dai bianchi. Combatterono su fronti diversi, contro e poi insieme agli ex schiavi.
     voce: altrui
     motivi:
@@ -64,6 +68,7 @@ prospettive:
   - parte: Governo di Napoleone
     ruolo: sconfitto
     sintesi: Una colonia ribelle da riportare all’obbedienza.
+    frase: sintesi
     racconto: La spedizione fu presentata come ristabilimento dell’ordine. Nel 1802 la Francia mantenne o ripristinò la schiavitù in altre colonie, e la notizia convinse molti a riprendere le armi. La febbre gialla decimò le truppe.
     voce: altrui
     motivi:

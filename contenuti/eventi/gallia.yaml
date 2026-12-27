@@ -34,7 +34,9 @@ prospettive:
   - parte: Cesare
     ruolo: vincitore
     sintesi: Tutta la Gallia è pacificata.
-    racconto: "Scrive in modo asciutto e sembra imparziale. Non nasconde le stragi, le presenta come conseguenze della slealtà altrui."
+    frase: citazione
+    verificaFrase: "https://classics.mit.edu/Caesar/gallic.2.2.html"
+    racconto: "Lo scrive nella Guerra gallica. Il tono è asciutto e sembra imparziale. Non nasconde le stragi, le presenta come conseguenze della slealtà altrui."
     voce: diretta
     motivi:
       obiettivi: "Gloria, soldi, un esercito, evitare i processi a Roma."
@@ -45,6 +47,8 @@ prospettive:
   - parte: Vercingetorige e i popoli in rivolta
     ruolo: sconfitto
     sintesi: Vogliono le nostre terre e una schiavitù eterna.
+    frase: attribuita
+    verificaFrase: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/7G*.html"
     racconto: "Cesare stesso mette parole simili in bocca all’arverno Critognato. Riconosce che per i Galli la causa era la libertà. Vercingetorige restò sei anni in prigione e fu ucciso dopo il trionfo."
     voce: altrui
     motivi:
@@ -56,6 +60,7 @@ prospettive:
   - parte: Edui e altri alleati di Roma
     ruolo: terzo
     sintesi: Con Roma contro i nostri vicini, finché si può.
+    frase: sintesi
     racconto: "Gli Edui chiamarono Roma contro Elvezi e Germani. Nel 52 passarono con i ribelli. Dopo la sconfitta furono perdonati, e i loro nobili entrarono poi in Senato."
     voce: altrui
     motivi:
@@ -65,8 +70,10 @@ prospettive:
     fonti: [cesare, goldsworthy]
   - parte: Usipeti, Tencteri ed Eburoni
     ruolo: vittima
-    sintesi: Cercavamo terra, scacciati da altri.
-    racconto: "Chiesero campi dove stabilirsi. Cesare arrestò i loro capi venuti a parlamentare e assalì l’accampamento. Un archeologo ha collegato alla strage ossa e armi trovate presso Kessel."
+    sintesi: Ci hanno scacciati dalla nostra terra. Dateci dei campi.
+    frase: attribuita
+    verificaFrase: "https://www.livius.org/sources/content/caesar/caesar-on-the-usipetes-and-tencteri/"
+    racconto: "Così, secondo Cesare, parlarono i loro ambasciatori. Cesare arrestò i loro capi venuti a parlamentare e assalì l’accampamento. Un archeologo ha collegato alla strage ossa e armi trovate presso Kessel."
     voce: altrui
     motivi:
       obiettivi: "Terre e tregua."
@@ -75,8 +82,10 @@ prospettive:
     fonti: [cesare, roymans]
   - parte: Catone e gli avversari romani
     ruolo: osservatore
-    sintesi: Consegnatelo ai nemici che ha tradito.
-    racconto: "Mentre altri chiedevano feste di ringraziamento per la strage del 55, Catone propose di consegnare Cesare ai Germani per lavare la violazione della tregua."
+    sintesi: Bisogna consegnare Cesare ai barbari.
+    frase: attribuita
+    verificaFrase: "https://lexundria.com/plut_caes/22/prr"
+    racconto: "Lo racconta Plutarco. Mentre altri chiedevano feste di ringraziamento per la strage del 55, Catone propose di consegnare Cesare ai Germani per lavare la violazione della tregua."
     voce: altrui
     interessi: "Era un nemico politico di Cesare. L’argomento era però riconosciuto valido anche dalla morale romana."
     fonti: [plutarco]

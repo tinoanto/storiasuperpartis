@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: Babur e Akbar
     ruolo: vincitore
-    sintesi: Presi un paese che non mi piaceva. Mio nipote imparò ad amarlo.
-    racconto: "Babur confessa nostalgia per i meloni e i fiumi di Kabul, e trova l’India senza fascino e piena d’oro. Akbar, che non sapeva leggere, si faceva leggere libri ogni sera e ordinò di tradurre il Mahabharata in persiano."
+    sintesi: L’Hindustan è un paese di poche attrattive.
+    frase: citazione
+    verificaFrase: "https://www.dawn.com/news/591800"
+    racconto: "Lo scrive Babur nelle sue memorie. Confessa nostalgia per i meloni e i fiumi di Kabul, e trova l’India senza fascino e piena d’oro. Akbar, che non sapeva leggere, si faceva leggere libri ogni sera e ordinò di tradurre il Mahabharata in persiano."
     voce: diretta
     motivi:
       obiettivi: "Un regno per una famiglia senza patria, poi un impero stabile."
@@ -45,7 +47,8 @@ prospettive:
     fonti: [baburnama, abulfazl]
   - parte: Rajput
     ruolo: terzo
-    sintesi: Alcuni si sposarono con lui, altri mangiarono erba sulle montagne.
+    sintesi: Alcuni si allearono con lui, altri scelsero le montagne.
+    frase: sintesi
     racconto: "I Kachwaha di Amber si allearono e fecero carriera. Rana Pratap di Mewar rifiutò e combatté a Haldighati nel 1576. Contro di lui c’era un generale indù, Man Singh, e al suo fianco un comandante afghano musulmano."
     voce: diretta
     motivi:
@@ -56,14 +59,17 @@ prospettive:
     fonti: [rajput, abulfazl]
   - parte: Religiosi musulmani ostili
     ruolo: osservatore
-    sintesi: Il re ha lasciato la fede e ascolta chiunque.
-    racconto: "Badauni, costretto a tradurre testi indù che detestava, tenne una cronaca segreta. Accusa Akbar di farsi quasi adorare. Racconta senza rimorso di aver chiesto di partecipare alla guerra contro gli infedeli."
+    sintesi: Dopo cinque o sei anni non restava in lui traccia dell’islam.
+    frase: citazione
+    verificaFrase: "https://ibiblio.org/britishraj/Jackson5/chapter12.html"
+    racconto: "Lo scrisse di Akbar Badauni. Costretto a tradurre testi indù che detestava, tenne una cronaca segreta. Accusa Akbar di farsi quasi adorare. Racconta senza rimorso di aver chiesto di partecipare alla guerra contro gli infedeli."
     voce: diretta
     interessi: "Difendere la legge islamica, e i posti perduti a corte."
     fonti: [badauni]
   - parte: Contadini
     ruolo: vittima
-    sintesi: Chiunque regni, viene a misurare il mio campo.
+    sintesi: Chiunque regni, viene a misurare i nostri campi.
+    frase: sintesi
     racconto: "Il catasto rese la tassa più prevedibile e difficile da evitare. Chi non poteva pagare vendeva bestiame, a volte i figli. Poeti come Tulsidas, che scriveva nella lingua del popolo, nominano fame e miseria."
     voce: altrui
     motivi:
@@ -74,6 +80,7 @@ prospettive:
   - parte: Politica indiana di oggi
     ruolo: osservatore
     sintesi: Invasori, o antenati di tutti?
+    frase: sintesi
     racconto: "Per i nazionalisti indù i Moghul furono dominatori stranieri. Per altri sono parte dell’India. Nel 1992 una folla demolì la moschea detta di Babur ad Ayodhya, e negli scontri morirono circa 2.000 persone. Nel 2023 capitoli sui Moghul sono stati tolti da libri di scuola."
     voce: altrui
     interessi: "Voti e identità. Entrambe le versioni scelgono i fatti che servono."

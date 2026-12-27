@@ -33,6 +33,7 @@ prospettive:
   - parte: Abitanti e governanti
     ruolo: protagonista
     sintesi: Una città, molti quartieri.
+    frase: sintesi
     racconto: "Dipinsero acqua, farfalle, giaguari e sacerdoti che spargono semi. Quasi mai un individuo con il suo nome."
     voce: diretta
     motivi:
@@ -43,6 +44,7 @@ prospettive:
   - parte: Persone sacrificate
     ruolo: vittima
     sintesi: Sepolte con collane di mascelle, le mani legate.
+    frase: sintesi
     racconto: "Isotopi e corredi fanno pensare a persone con origini e diete diverse da quelle degli abitanti comuni. Potevano essere guerrieri della città o nemici."
     voce: altrui
     motivi:
@@ -52,8 +54,9 @@ prospettive:
     fonti: [sugiyama]
   - parte: Città maya
     ruolo: terzo
-    sintesi: Arrivò dall’ovest, e il re entrò nell’acqua.
-    racconto: "Le stele di Tikal, scritte da eredi della nuova dinastia, ricordano l’arrivo di Sihyaj K’ahk’ e la morte del re con una formula poetica. Il nuovo sovrano era figlio di un signore straniero."
+    sintesi: Arrivò uno straniero, e quel giorno morì il nostro re.
+    frase: sintesi
+    racconto: "Le stele di Tikal, scritte da eredi della nuova dinastia, ricordano l’arrivo di Sihyaj K’ahk’ e la morte del re nello stesso giorno. Il nuovo sovrano era figlio di un signore straniero."
     voce: diretta
     motivi:
       obiettivi: "Per la nuova dinastia, prestigio e alleanza."
@@ -63,6 +66,8 @@ prospettive:
   - parte: Aztechi
     ruolo: osservatore
     sintesi: Il luogo dove si diventa dèi.
+    frase: attribuita
+    verificaFrase: "https://www.history.com/topics/ancient-americas/teotihuacan"
     racconto: "Trovarono le rovine circa sette secoli dopo. Diedero alla città il nome con cui la conosciamo e vi collocarono la nascita del Sole. I loro sovrani vi andavano in pellegrinaggio."
     voce: diretta
     interessi: "Volevano legarsi al passato più glorioso."

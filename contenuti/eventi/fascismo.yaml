@@ -36,7 +36,9 @@ prospettive:
   - parte: "Mussolini e i fascisti"
     ruolo: responsabile
     sintesi: "Tutto nello Stato, niente al di fuori dello Stato."
-    racconto: "Ex socialista, Mussolini adattava il programma a chi ascoltava. Molti squadristi erano reduci e studenti convinti di rifare la nazione. Promisero ordine dopo averlo distrutto."
+    frase: citazione
+    verificaFrase: "https://polyarchy.org/basta/documenti/mussolini.milano.html"
+    racconto: "Mussolini lo disse a Milano il 28 ottobre 1925. Ex socialista, adattava il programma a chi ascoltava. Molti squadristi erano reduci e studenti convinti di rifare la nazione. Promisero ordine dopo averlo distrutto."
     voce: diretta
     motivi:
       obiettivi: "Potere assoluto, impero."
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Re, liberali, industriali e agrari"
     ruolo: terzo
     sintesi: "Lo useremo per qualche mese, poi tornerà tutto normale."
+    frase: sintesi
     racconto: "Giolitti lo accolse nelle proprie liste nel 1921. Molti deputati votarono la fiducia. Pensavano di domarlo, e di liberarsi intanto delle leghe rosse."
     voce: diretta
     motivi:
@@ -56,6 +59,8 @@ prospettive:
   - parte: "Antifascisti"
     ruolo: sconfitto
     sintesi: "Uccidete me, ma l’idea che è in me non la ucciderete mai."
+    frase: attribuita
+    verificaFrase: "https://libreriamo.it/frasi/valore-liberta-giacomo-matteotti"
     racconto: "La frase è attribuita a Matteotti. Gramsci scrisse i Quaderni in carcere. Gli anarchici, i comunisti e Giustizia e Libertà continuarono in clandestinità. Da Ventotene un manifesto immaginò un’Europa federale."
     voce: diretta
     motivi:
@@ -65,7 +70,8 @@ prospettive:
     fonti: [matteotti, gramsci]
   - parte: "Italiani comuni"
     ruolo: terzo
-    sintesi: "Prendo la tessera, se no non lavoro."
+    sintesi: "Senza la tessera non si lavora."
+    frase: sintesi
     racconto: "La polizia registrava le voci dei mercati. Ci furono adesione sincera, per le bonifiche, le colonie estive e l’impero, e molto adattamento. Alle operaie il regime dimezzò i salari e chiese figli."
     voce: altrui
     motivi:
@@ -75,7 +81,8 @@ prospettive:
     fonti: [defelice, collotti]
   - parte: "Slavi e ebrei italiani"
     ruolo: vittima
-    sintesi: "Ero italiano, mi hanno detto che non lo ero più."
+    sintesi: "Eravamo italiani, ci dissero che non lo eravamo più."
+    frase: sintesi
     racconto: "A sloveni e croati si vietarono lingua e cognomi già negli anni 1920. Nel 1938 professori e bambini ebrei furono cacciati da scuola. Alcuni erano stati fascisti."
     voce: diretta
     motivi:

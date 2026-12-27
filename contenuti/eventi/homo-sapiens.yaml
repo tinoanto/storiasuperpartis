@@ -29,6 +29,7 @@ prospettive:
   - parte: Popolazioni africane antiche
     ruolo: protagonista
     sintesi: Molti gruppi, molti luoghi, una parentela che si allarga.
+    frase: sintesi
     racconto: Deserti e foreste li separavano, stagioni più umide li riunivano. Lasciarono strumenti simili in zone lontanissime, poi anche ocra e conchiglie forate.
     voce: diretta
     motivi:
@@ -39,6 +40,7 @@ prospettive:
   - parte: Studiosi delle origini multiple in Africa
     ruolo: osservatore
     sintesi: Non un albero con un tronco, ma un fiume con molti rami.
+    frase: sintesi
     racconto: Fossili, strumenti e geni non indicano un unico luogo di nascita. Nel 2018 un gruppo internazionale propose di pensare a popolazioni collegate in tutto il continente.
     voce: diretta
     interessi: "Correggono un racconto troppo semplice. Dipendono però da pochi fossili, quasi tutti da poche regioni."
@@ -46,6 +48,7 @@ prospettive:
   - parte: Scienza coloniale
     ruolo: osservatore
     sintesi: La culla dell’umanità non può essere in Africa.
+    frase: sintesi
     racconto: Nel 1912 molti accolsero il falso di Piltdown, un uomo antico inglese costruito a tavolino. Nel 1925 il cranio africano di Taung fu respinto da gran parte degli esperti. Piltdown fu smascherato solo nel 1953.
     voce: diretta
     interessi: "Cercavano un’origine europea e una gerarchia tra popoli, utile agli imperi."

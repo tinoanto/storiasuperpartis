@@ -35,6 +35,8 @@ prospettive:
   - parte: "Stalin e i vertici"
     ruolo: responsabile
     sintesi: "Meglio colpire dieci innocenti che lasciar scappare una spia."
+    frase: attribuita
+    verificaFrase: "https://communistcrimes.org/en/nikolai-yezhov-portrait-bloody-dwarf-part-2-terror-and-downfall"
     racconto: "L’idea è attribuita al capo della polizia Ežov. Stalin firmò di persona 357 elenchi di nomi. Molotov, da vecchio, non si pentì: era necessario, disse."
     voce: diretta
     motivi:
@@ -45,7 +47,9 @@ prospettive:
   - parte: "Prigionieri"
     ruolo: vittima
     sintesi: "Il campo è una scuola negativa della vita."
-    racconto: "Varlam Šalamov lavorò alla Kolyma a cinquanta gradi sotto zero. Evgenija Ginzburg, comunista convinta, capì sul treno. Molti si credevano arrestati per errore, a differenza degli altri."
+    frase: citazione
+    verificaFrase: "https://www.theparisreview.org/blog/2020/01/21/a-slap-in-the-face-of-stalinism/"
+    racconto: "Lo scrisse Varlam Šalamov, che lavorò alla Kolyma a cinquanta gradi sotto zero. Evgenija Ginzburg, comunista convinta, capì sul treno. Molti si credevano arrestati per errore, a differenza degli altri."
     voce: diretta
     motivi:
       obiettivi: "Il pane del giorno."
@@ -55,6 +59,8 @@ prospettive:
   - parte: "Famiglie"
     ruolo: vittima
     sintesi: "Può descrivere questo? Posso."
+    frase: citazione
+    verificaFrase: "https://www.laits.utexas.edu/doherty/akhmatova.html"
     racconto: "Lo rispose Anna Achmatova a una donna in fila davanti al carcere di Leningrado. Le mogli erano arrestate per non aver denunciato. I bambini cambiavano cognome negli orfanotrofi."
     voce: diretta
     motivi:
@@ -64,7 +70,8 @@ prospettive:
     fonti: [achmatova]
   - parte: "Inquirenti e delatori"
     ruolo: responsabile
-    sintesi: "Se non riempio la quota, il prossimo sono io."
+    sintesi: "Chi non riempiva la quota poteva essere il prossimo."
+    frase: sintesi
     racconto: "Molti furono a loro volta fucilati. Alcuni denunciavano per paura, altri per la stanza del vicino."
     voce: altrui
     motivi:
@@ -75,6 +82,7 @@ prospettive:
   - parte: "Chi credette e chi vide, all’estero"
     ruolo: osservatore
     sintesi: "Non erano tutti ciechi. Alcuni avevano chiuso gli occhi."
+    frase: sintesi
     racconto: "L’ambasciatore americano trovò credibili i processi. André Gide, tornato nel 1936, scrisse la propria delusione e fu attaccato dagli amici."
     voce: diretta
     interessi: "Difendere un’idea, o la verità."

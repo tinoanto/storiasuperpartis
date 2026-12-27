@@ -33,8 +33,10 @@ bilancio:
 prospettive:
   - parte: "Caterina II, Federico II, Maria Teresa"
     ruolo: responsabile
-    sintesi: "Piangeva, e prendeva."
-    racconto: "Così Federico su Maria Teresa, che scrisse davvero di provare vergogna. Lui chiamava l’operazione una comunione a tre sullo stesso corpo. Caterina si diceva protettrice degli ortodossi."
+    sintesi: "Piangeva, ma continuava a prendere."
+    frase: attribuita
+    verificaFrase: "https://www.catholictextbookproject.com/post/maria-theresia-of-austria-dies-after-receiving-the-last-sacraments-november-29-1780"
+    racconto: "Così avrebbe detto Federico di Maria Teresa, che scrisse davvero che la spartizione le costava dieci anni di vita. Lui chiamava l’operazione una comunione a tre sullo stesso corpo. Caterina si diceva protettrice degli ortodossi."
     voce: diretta
     motivi:
       obiettivi: "Terre, confini comodi, equilibrio tra rivali."
@@ -43,8 +45,10 @@ prospettive:
     fonti: [federico, mariateresa]
   - parte: "Riformatori polacchi"
     ruolo: sconfitto
-    sintesi: "Tutto il potere viene dalla volontà della nazione."
-    racconto: "La costituzione univa idee inglesi, francesi e proprie. Fu letta in una dieta riunita quasi di sorpresa, perché i contrari erano in vacanza."
+    sintesi: "Ogni potere nella società civile deriva dalla volontà della nazione."
+    frase: citazione
+    verificaFrase: "https://biblioteka.sejm.gov.pl/tek01/txt/kpol/e1791-5.html"
+    racconto: "Lo dice la costituzione del 3 maggio 1791, che univa idee inglesi, francesi e proprie. Fu letta in una dieta riunita quasi di sorpresa, perché i contrari erano in vacanza."
     voce: diretta
     motivi:
       obiettivi: "Uno Stato capace di difendersi."
@@ -54,6 +58,7 @@ prospettive:
   - parte: "Nobili di Targowica"
     ruolo: responsabile
     sintesi: "Difendiamo le antiche libertà."
+    frase: sintesi
     racconto: "Chiesero aiuto a Caterina in buona fede o per interesse, credendo che li avrebbe solo protetti. Alcuni furono impiccati a Varsavia nel 1794."
     voce: diretta
     motivi:
@@ -64,6 +69,7 @@ prospettive:
   - parte: "Contadini, ebrei e altri popoli"
     ruolo: terzo
     sintesi: "Cambia il padrone, resta la corvée."
+    frase: sintesi
     racconto: "Contadini con falci vinsero a Racławice. Berek Joselewicz formò un reparto di cavalleria ebraica. Molti ucraini e bielorussi, servi di nobili polacchi, non avevano ragione di rimpiangere lo Stato."
     voce: altrui
     motivi:

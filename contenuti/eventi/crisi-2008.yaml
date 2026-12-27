@@ -36,8 +36,9 @@ bilancio:
 prospettive:
   - parte: "Famiglie sfrattate"
     ruolo: vittima
-    sintesi: "Mi dissero di firmare qui e qui. Era il giorno del compleanno di mia figlia."
-    racconto: "A Cleveland il suo quartiere perse una casa su quattro. A Baltimora ex impiegati ammisero che alcune filiali chiamavano quei mutui prestiti del ghetto."
+    sintesi: "Ci dissero di firmare, e che potevamo permettercelo."
+    frase: sintesi
+    racconto: "A Cleveland un quartiere perse una casa su quattro. A Baltimora ex impiegati ammisero che alcune filiali chiamavano quei mutui prestiti del ghetto."
     voce: diretta
     motivi:
       obiettivi: "Una casa."
@@ -47,7 +48,9 @@ prospettive:
   - parte: "Banchieri"
     ruolo: responsabile
     sintesi: "Finché la musica suona, devi alzarti e ballare."
-    racconto: "Lo disse il capo di Citigroup nel luglio 2007. Molti si fidavano davvero dei modelli matematici."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Charles_Prince"
+    racconto: "Lo disse Chuck Prince, capo di Citigroup, nel luglio 2007. Molti si fidavano davvero dei modelli matematici."
     voce: diretta
     motivi:
       obiettivi: "Profitto trimestrale."
@@ -57,6 +60,8 @@ prospettive:
   - parte: "Governi e banche centrali"
     ruolo: terzo
     sintesi: "Se non lo facciamo, lunedì non avremo più un’economia."
+    frase: attribuita
+    verificaFrase: "https://brp-prod-bcc.bloomberg.com/news/articles/2013-09-12/nancy-pelosi-on-getting-the-tarp-votes-to-save-the-economy"
     racconto: "Così, secondo i presenti, il capo della banca centrale americana Bernanke. Alan Greenspan ammise di avere trovato un difetto nella propria ideologia."
     voce: diretta
     motivi:
@@ -66,8 +71,10 @@ prospettive:
     fonti: [greenspan, tarp]
   - parte: "Greci e altri paesi indebitati"
     ruolo: vittima
-    sintesi: "La morte arrivò prima della pensione."
-    racconto: "Un farmacista di settantasette anni, Dimitris Christoulas, si uccise davanti al parlamento lasciando un biglietto. I governi greci avevano truccato i conti. I prestiti andarono in gran parte a rimborsare banche francesi e tedesche."
+    sintesi: "Non trovo altra soluzione che una fine dignitosa, prima di dover cercare cibo nella spazzatura."
+    frase: citazione
+    verificaFrase: "https://content.time.com/time/world/article/0,8599,2111267,00.html"
+    racconto: "Un farmacista di settantasette anni, Dimitris Christoulas, lo scrisse nel biglietto lasciato il 4 aprile 2012, quando si uccise davanti al parlamento. I governi greci avevano truccato i conti. I prestiti andarono in gran parte a rimborsare banche francesi e tedesche."
     voce: diretta
     motivi:
       obiettivi: "Lavoro, medicine."
@@ -77,6 +84,7 @@ prospettive:
   - parte: "Contribuenti e creditori del nord"
     ruolo: terzo
     sintesi: "Perché devo pagare per chi non ha pagato le tasse?"
+    frase: sintesi
     racconto: "In Germania e in Finlandia molti vedevano nei piani un premio alla furbizia. Pochi governi spiegarono dove finivano i soldi."
     voce: altrui
     motivi:
@@ -87,7 +95,9 @@ prospettive:
   - parte: "Protesta"
     ruolo: protagonista
     sintesi: "Siamo il novantanove per cento."
-    racconto: "Gli indignati spagnoli e Occupy Wall Street riempirono le piazze nel 2011. Altri scontenti votarono i nazionalisti."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/We_are_the_99%25"
+    racconto: "Era lo slogan di Occupy Wall Street. Nel 2011 riempì le piazze, come gli indignati spagnoli. Altri scontenti votarono i nazionalisti."
     voce: diretta
     motivi:
       obiettivi: "Regole, redistribuzione."

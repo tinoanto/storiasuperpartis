@@ -36,6 +36,8 @@ prospettive:
   - parte: "Charles Darwin"
     ruolo: protagonista
     sintesi: "È come confessare un omicidio."
+    frase: citazione
+    verificaFrase: "https://darwinproject.ac.uk/confessing-murder"
     racconto: "Lo scrisse a un amico nel 1844. Temeva di ferire la moglie Emma, credente. La morte della figlia Annie, a dieci anni, gli tolse ciò che restava della fede. Odiava la schiavitù. Nel 1871 scrisse anche pagine su razze selvagge destinate a sparire."
     voce: diretta
     motivi:
@@ -45,8 +47,10 @@ prospettive:
     fonti: [darwinlettere, discendenza]
   - parte: "Alfred Russel Wallace"
     ruolo: protagonista
-    sintesi: "Mi basta che la teoria porti il suo nome."
-    racconto: "Di famiglia modesta, si manteneva vendendo insetti. Il malese Ali raccolse per lui migliaia di esemplari. Non si lamentò mai del secondo posto. Era socialista e difese i diritti delle donne."
+    sintesi: "La selezione naturale, sosterrò sempre che è tua, e soltanto tua."
+    frase: citazione
+    verificaFrase: "https://darwinproject.ac.uk/DCP-LETT-4514"
+    racconto: "Lo scrisse a Darwin nel 1864. Di famiglia modesta, si manteneva vendendo insetti. Il malese Ali raccolse per lui migliaia di esemplari. Non si lamentò mai del secondo posto. Era socialista e difese i diritti delle donne."
     voce: diretta
     motivi:
       obiettivi: "Esplorare e capire."
@@ -56,6 +60,7 @@ prospettive:
   - parte: "Chiese"
     ruolo: terzo
     sintesi: "Che cosa resta della dignità dell’uomo?"
+    frase: sintesi
     racconto: "Il vescovo Wilberforce fece anche obiezioni scientifiche serie. Altri religiosi, come Asa Gray, botanico, non videro contrasti. Nel 1996 Giovanni Paolo II disse che l’evoluzione è più che un’ipotesi. Movimenti creazionisti la rifiutano ancora."
     voce: diretta
     motivi:
@@ -66,6 +71,8 @@ prospettive:
   - parte: "Darwinisti sociali"
     ruolo: responsabile
     sintesi: "La sopravvivenza del più adatto."
+    frase: citazione
+    verificaFrase: "https://www.smithsonianmag.com/science-nature/herbert-spencer-survival-of-the-fittest-180974756/"
     racconto: "L’espressione è di Herbert Spencer. Con essa si giustificarono povertà, imperi e poi leggi per sterilizzare persone. Galton, cugino di Darwin, inventò la parola eugenetica."
     voce: diretta
     motivi:
@@ -75,7 +82,8 @@ prospettive:
     fonti: [spencer, gould]
   - parte: "Chi fu misurato"
     ruolo: vittima
-    sintesi: "Mi misuraste il cranio e scriveste che ero vicino alla scimmia."
+    sintesi: "Ci misurarono il cranio e ci misero in fondo alla scala."
+    frase: sintesi
     racconto: "Musei e zoo umani esposero persone di popoli colonizzati. Saartjie Baartman era stata mostrata già prima di Darwin. Il razzismo scientifico è più antico della teoria e la usò."
     voce: altrui
     motivi:

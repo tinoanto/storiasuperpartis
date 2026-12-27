@@ -33,7 +33,9 @@ prospettive:
   - parte: Hammurabi
     ruolo: vincitore
     sintesi: Perché il forte non opprima il debole.
-    racconto: Si definisce pastore dei popoli e invita chi ha subito un torto a farsi leggere la stele. Le sue lettere lo mostrano attento a canali, terre e abusi dei funzionari.
+    frase: citazione
+    verificaFrase: "https://avalon.law.yale.edu/ancient/hamcode.asp"
+    racconto: È scritto sulla sua stele. Si definisce pastore dei popoli e invita chi ha subito un torto a farsi leggere la stele. Le sue lettere lo mostrano attento a canali, terre e abusi dei funzionari.
     voce: diretta
     motivi:
       obiettivi: "Tenere insieme città appena conquistate e lasciare un nome di re giusto."
@@ -44,6 +46,7 @@ prospettive:
   - parte: Zimri-Lim e Mari
     ruolo: sconfitto
     sintesi: Combattemmo al suo fianco, poi venne per noi.
+    frase: sintesi
     racconto: Le migliaia di lettere del palazzo raccontano anni di alleanze, spie e sospetti. Informatori avvertivano di non fidarsi. L’archivio si ferma con l’arrivo dei babilonesi.
     voce: diretta
     motivi:
@@ -54,6 +57,7 @@ prospettive:
   - parte: Persone schiavizzate
     ruolo: vittima
     sintesi: Se mi rompono un occhio, pagano il mio padrone.
+    frase: sintesi
     racconto: Erano prigionieri, comprati o nati in schiavitù. Potevano a volte sposare persone libere e avere figli liberi. L’ultima norma punisce con il taglio dell’orecchio lo schiavo che dice al padrone «non sei il mio padrone».
     voce: altrui
     motivi:
@@ -65,6 +69,7 @@ prospettive:
   - parte: Studiosi
     ruolo: osservatore
     sintesi: Codice, monumento o esercizio di scribi?
+    frase: sintesi
     racconto: Quasi nessuna sentenza dell’epoca cita la stele. Molti la considerano un’opera di prestigio e di dottrina più che un codice applicato.
     voce: diretta
     interessi: "Chi la scoprì a Susa nel 1901 la presentò come l’inizio del diritto. Leggi più antiche furono trovate dopo."

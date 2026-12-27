@@ -36,6 +36,7 @@ prospettive:
   - parte: "Gandhi e il Congresso"
     ruolo: vincitore
     sintesi: "L’indipendenza comincia quando smettiamo di aver paura."
+    frase: sintesi
     racconto: "Voleva convertire l’avversario, non sconfiggerlo. Filava il cotone contro le fabbriche inglesi. Ammise errori enormi. Da giovane, in Sudafrica, aveva scritto parole razziste sugli africani."
     voce: diretta
     motivi:
@@ -45,8 +46,10 @@ prospettive:
     fonti: [gandhi, guha]
   - parte: "Governo britannico"
     ruolo: responsabile
-    sintesi: "Sembra un fachiro seminudo che sale i gradini del palazzo."
-    racconto: "Lo disse Churchill, con disprezzo. Il viceré Irwin invece trattò con lui. Dyer ricevette in patria una colletta di sostegno e una censura ufficiale."
+    sintesi: "Si atteggia a fachiro e sale mezzo nudo i gradini del palazzo del viceré."
+    frase: citazione
+    verificaFrase: "https://richardlangworth.com/gandhi"
+    racconto: "Lo disse Churchill nel febbraio 1931, con disprezzo. Il viceré Irwin invece trattò con lui. Dyer ricevette in patria una colletta di sostegno e una censura ufficiale."
     voce: diretta
     motivi:
       obiettivi: "Tenere l’India, o almeno il suo commercio."
@@ -55,8 +58,10 @@ prospettive:
     fonti: [hunter, churchill]
   - parte: "Ambedkar e i dalit"
     ruolo: sconfitto
-    sintesi: "Mahatma, io non ho patria."
-    racconto: "Gandhi chiamava gli intoccabili figli di Dio e andava a vivere tra loro. Ambedkar voleva diritti, non carità, e la fine delle caste. Scrisse poi buona parte della costituzione."
+    sintesi: "Gandhiji, io non ho patria."
+    frase: citazione
+    verificaFrase: "https://franpritchett.com/00ambedkar/timeline/graphics/gandhi1931.html"
+    racconto: "Ambedkar lo disse a Gandhi nell’agosto 1931. Gandhi chiamava gli intoccabili figli di Dio e andava a vivere tra loro. Ambedkar voleva diritti, non carità, e la fine delle caste. Scrisse poi buona parte della costituzione."
     voce: diretta
     motivi:
       obiettivi: "Abolizione delle caste, rappresentanza propria."
@@ -66,6 +71,7 @@ prospettive:
   - parte: "Lega musulmana"
     ruolo: terzo
     sintesi: "Una maggioranza può essere un padrone."
+    frase: sintesi
     racconto: "Jinnah era stato nel Congresso e lo lasciò nel 1920. Il linguaggio religioso di Gandhi lo inquietava. Nel 1940 la Lega chiese Stati separati."
     voce: diretta
     motivi:
@@ -76,7 +82,9 @@ prospettive:
   - parte: "Rivoluzionari e donne in marcia"
     ruolo: protagonista
     sintesi: "Per far sentire i sordi serve un forte rumore."
-    racconto: "Bhagat Singh lanciò una bomba dimostrativa e fu impiccato a ventitré anni. Subhas Chandra Bose cercò l’aiuto di Germania e Giappone. Sarojini Naidu guidò i volontari bastonati alle saline di Dharasana."
+    frase: citazione
+    verificaFrase: "https://www.marxists.org/archive/bhagat-singh/1929/04/08.htm"
+    racconto: "Lo diceva il volantino che Bhagat Singh gettò nel 1929 con una bomba dimostrativa, citando un anarchico francese. Fu impiccato a ventitré anni. Subhas Chandra Bose cercò l’aiuto di Germania e Giappone. Sarojini Naidu guidò i volontari bastonati alle saline di Dharasana."
     voce: diretta
     motivi:
       obiettivi: "Indipendenza subito."

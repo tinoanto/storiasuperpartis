@@ -31,6 +31,7 @@ prospettive:
   - parte: Paraguay
     ruolo: sconfitto
     sintesi: Un piccolo Paese difende la propria indipendenza fino all’ultimo.
+    frase: sintesi
     racconto: López presentò la guerra come difesa dell’equilibrio regionale contro vicini espansionisti. Nel Novecento divenne eroe nazionale. Altri paraguaiani lo ricordarono come un tiranno che fece giustiziare oppositori, anche tra i familiari, e prolungò una guerra persa.
     voce: diretta
     motivi:
@@ -42,6 +43,7 @@ prospettive:
   - parte: Impero del Brasile
     ruolo: vincitore
     sintesi: Abbiamo risposto a un’aggressione e liberato il Paraguay da un dittatore.
+    frase: sintesi
     racconto: La versione ufficiale celebrò generali e unità nazionale. Il Brasile combatté anche con schiavi liberati per arruolarsi, e il peso della guerra rafforzò l’esercito e il dibattito sull’abolizione.
     voce: diretta
     motivi:
@@ -52,6 +54,7 @@ prospettive:
   - parte: Argentina
     ruolo: vincitore
     sintesi: Onore nazionale per il governo, guerra impopolare per molte province.
+    frase: sintesi
     racconto: Il presidente Mitre rispose all’invasione di Corrientes. In varie province però ci furono diserzioni e rivolte, e Juan Bautista Alberdi la condannò come una guerra senza motivo.
     voce: diretta
     motivi:
@@ -63,6 +66,7 @@ prospettive:
   - parte: Uruguay
     ruolo: vincitore
     sintesi: Alleato di nome, terreno di scontro di fatto.
+    frase: sintesi
     racconto: La guerra nacque dallo scontro tra Blancos e Colorados. Venancio Flores, al potere con l’aiuto brasiliano, portò il Paese nell’alleanza con un contingente piccolo.
     voce: altrui
     motivi:

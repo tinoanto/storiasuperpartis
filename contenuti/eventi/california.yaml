@@ -34,6 +34,8 @@ prospettive:
   - parte: "Autorità e volontari"
     ruolo: responsabile
     sintesi: "Una guerra di sterminio continuerà finché la razza indiana non sarà estinta."
+    frase: citazione
+    verificaFrase: "https://www.governors.library.ca.gov/addresses/s_01-Burnett2.html"
     racconto: "Così il governatore Peter Burnett il 6 gennaio 1851. Aggiunse che lo si attendeva con doloroso rammarico. I giornali davano i conti degli scalpi."
     voce: diretta
     motivi:
@@ -43,7 +45,8 @@ prospettive:
     fonti: [burnett, spese]
   - parte: "Popoli nativi"
     ruolo: vittima
-    sintesi: "Una donna alzò le mani con il bambino, e non servì."
+    sintesi: "Ci affamavano e ci frustavano. Poi vennero i soldati."
+    frase: sintesi
     racconto: "William Ralganal Benson, pomo, raccolse i ricordi dei sopravvissuti di Clear Lake. Spiega anche l’inizio: due coloni tenevano schiava la comunità, frustavano e affamavano, e furono uccisi."
     voce: diretta
     motivi:
@@ -53,14 +56,18 @@ prospettive:
     fonti: [benson]
   - parte: "Coloni contrari"
     ruolo: osservatore
-    sintesi: "Il sangue di centinaia di indiani grida contro di noi."
-    racconto: "Alcuni ufficiali, giornalisti e agenti denunciarono stragi. Il giovane Bret Harte scrisse del massacro di Wiyot del 1860 e dovette lasciare la città."
+    sintesi: "Massacro indiscriminato di indiani. Donne e bambini trucidati."
+    frase: citazione
+    verificaFrase: "https://nwgenocide.omeka.net/exhibits/show/wiyot--tuluwat--massacre/newspaper-wiyot"
+    racconto: "Alcuni ufficiali, giornalisti e agenti denunciarono stragi. Il titolo è del giovane Bret Harte, sulla strage dei Wiyot, nel febbraio 1860. Dovette lasciare la città."
     voce: diretta
     interessi: "Far rispettare la legge. Quasi nessuno fu mai processato."
     fonti: [harte]
   - parte: "Stato e discendenti oggi"
     ruolo: osservatore
     sintesi: "Si chiama genocidio. Così va scritto nei libri di storia."
+    frase: citazione
+    verificaFrase: "https://www.ktvu.com/news/california-governor-calls-native-american-treatment-genocide"
     racconto: "Lo disse il governatore Newsom nel 2019, chiedendo scusa a nome dello Stato. Sono oltre cento le comunità riconosciute."
     voce: diretta
     interessi: "Verità, terra, lingue da salvare."

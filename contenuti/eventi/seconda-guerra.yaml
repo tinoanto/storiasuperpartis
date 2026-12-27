@@ -36,6 +36,7 @@ prospettive:
   - parte: "Germania, Italia e Giappone"
     ruolo: responsabile
     sintesi: "Il mondo è di chi se lo prende."
+    frase: sintesi
     racconto: "Ognuno parlò di popoli giovani soffocati da potenze vecchie. L’accusa agli imperi altrui conteneva del vero, e serviva a costruirne di peggiori."
     voce: diretta
     motivi:
@@ -46,7 +47,9 @@ prospettive:
   - parte: "Unione Sovietica"
     ruolo: vincitore
     sintesi: "Non un passo indietro."
-    racconto: "Persero circa 27 milioni di persone. L’ordine di Stalin puniva chi si ritirava. Per moltissimi fu una guerra di sopravvivenza. Fino al 1941 il governo aveva rifornito la Germania."
+    frase: citazione
+    verificaFrase: "https://soviethistory.msu.edu/1943/the-nazi-tide-stops/no-one-steps-back/"
+    racconto: "Persero circa 27 milioni di persone. La frase è nell’ordine di Stalin del luglio 1942, che puniva chi si ritirava. Per moltissimi fu una guerra di sopravvivenza. Fino al 1941 il governo aveva rifornito la Germania."
     voce: diretta
     motivi:
       obiettivi: "Vivere, vincere, poi un’ampia fascia di Stati amici."
@@ -56,7 +59,9 @@ prospettive:
   - parte: "Gran Bretagna e Stati Uniti"
     ruolo: vincitore
     sintesi: "Combatteremo sulle spiagge, non ci arrenderemo mai."
-    racconto: "Churchill disse poi che la libertà promessa non riguardava l’impero. Gli americani combatterono il razzismo con un esercito segregato, e internarono 120.000 persone di origine giapponese."
+    frase: citazione
+    verificaFrase: "https://winstonchurchill.org/resources/speeches/1940-the-finest-hour/fight-them-on-the-beaches/"
+    racconto: "Lo disse Churchill il 4 giugno 1940. Nel 1941 aggiunse che la libertà promessa all’Europa non riguardava l’impero. Gli americani combatterono il razzismo con un esercito segregato, e internarono 120.000 persone di origine giapponese."
     voce: diretta
     motivi:
       obiettivi: "Resa incondizionata."
@@ -66,6 +71,7 @@ prospettive:
   - parte: "Popoli delle colonie"
     ruolo: terzo
     sintesi: "Ci hanno insegnato a combattere per la libertà. Ora la vogliamo."
+    frase: sintesi
     racconto: "Oltre due milioni di indiani e centinaia di migliaia di africani combatterono. A Thiaroye, nel 1944, l’esercito francese sparò sui propri soldati senegalesi che chiedevano la paga."
     voce: diretta
     motivi:
@@ -76,6 +82,7 @@ prospettive:
   - parte: "Civili e resistenti"
     ruolo: vittima
     sintesi: "Dopo le bombe sapevamo distinguere gli aerei dal rumore, non le ragioni."
+    frase: sintesi
     racconto: "Una donna di Berlino tenne un diario degli stupri dell’Armata Rossa. A Varsavia, insorta nel 1944, i sovietici rimasero fermi sull’altra riva e i tedeschi rasero al suolo la città."
     voce: diretta
     motivi:

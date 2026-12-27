@@ -36,7 +36,8 @@ prospettive:
   - parte: "Militari ribelli e destra cattolica"
     ruolo: vincitore
     sintesi: "O la Spagna cristiana o la Spagna rossa."
-    racconto: "Molti cattolici videro bruciare chiese e temettero per la vita. I vescovi parlarono di crociata. Il generale Queipo de Llano alla radio incitava allo stupro."
+    frase: sintesi
+    racconto: "Molti cattolici videro bruciare chiese e temettero per la vita. Alcuni vescovi parlarono di crociata. Il generale Queipo de Llano alla radio incitava allo stupro."
     voce: diretta
     motivi:
       obiettivi: "Ordine, unità, religione."
@@ -46,6 +47,8 @@ prospettive:
   - parte: "Repubblicani e socialisti"
     ruolo: sconfitto
     sintesi: "Pace, pietà e perdono."
+    frase: citazione
+    verificaFrase: "https://rebelion.org/la-tercera-espana-una-propuesta-de-paz-fallida/"
     racconto: "Lo chiese il presidente Azaña nel 1938. Molti dirigenti cercarono di fermare le esecuzioni, e nei primi mesi non ci riuscirono."
     voce: diretta
     motivi:
@@ -56,7 +59,9 @@ prospettive:
   - parte: "Anarchici e comunisti"
     ruolo: sconfitto
     sintesi: "Portiamo un mondo nuovo nei nostri cuori."
-    racconto: "Collettivizzarono terre e fabbriche. Alcuni gruppi uccisero preti e proprietari. Nel maggio 1937 a Barcellona si spararono tra loro. George Orwell, volontario, lo raccontò."
+    frase: attribuita
+    verificaFrase: "https://theanarchistlibrary.org/library/danny-evans-pile-of-ruins"
+    racconto: "La frase è attribuita a Durruti da un giornalista, nel 1936. L’intervista è oggi ritenuta dubbia. Collettivizzarono terre e fabbriche. Alcuni gruppi uccisero preti e proprietari. Nel maggio 1937 a Barcellona si spararono tra loro. George Orwell, volontario, lo raccontò."
     voce: diretta
     motivi:
       obiettivi: "Rivoluzione subito, oppure prima la vittoria."
@@ -65,7 +70,8 @@ prospettive:
     fonti: [orwell, preston]
   - parte: "Soldati marocchini"
     ruolo: terzo
-    sintesi: "Ci diedero un fucile e un sacco di farina."
+    sintesi: "Ci arruolammo per la paga e per il pane."
+    frase: sintesi
     racconto: "Circa 80.000 rifiani poveri combatterono per Franco. Pochi anni prima la Spagna aveva usato i gas contro i loro villaggi. Furono descritti da tutti come mostri."
     voce: altrui
     motivi:
@@ -75,7 +81,8 @@ prospettive:
     fonti: [balfour]
   - parte: "Civili e volontari stranieri"
     ruolo: vittima
-    sintesi: "Mi ricordo di mio padre, che portarono via con le scarpe slacciate."
+    sintesi: "Cerchiamo ancora i nostri morti nelle fosse."
+    frase: sintesi
     racconto: "I nipoti cercano i corpi dagli anni 2000. Circa 35.000 volontari di molti paesi difesero la repubblica. Altri, irlandesi e portoghesi, andarono con Franco."
     voce: diretta
     motivi:

@@ -35,7 +35,9 @@ prospettive:
   - parte: "Stalin e Berija"
     ruolo: responsabile
     sintesi: "L’operazione procede normalmente."
-    racconto: "Berija inviò telegrammi con il numero dei vagoni e chiese medaglie. Il decreto parlò di tradimento di massa. Storici indicano anche il desiderio di svuotare i confini con la Turchia."
+    frase: citazione
+    verificaFrase: "https://worldchechnyaday.org/eng/archive-documents/about-deportation"
+    racconto: "Così Berija scrisse a Stalin nel febbraio 1944. Inviò telegrammi con il numero dei vagoni e chiese medaglie. Il decreto parlò di tradimento di massa. Storici indicano anche il desiderio di svuotare i confini con la Turchia."
     voce: diretta
     motivi:
       obiettivi: "Frontiere sicure, Crimea russa."
@@ -44,7 +46,8 @@ prospettive:
     fonti: [berija, dunlop]
   - parte: "Ceceni e ingusci"
     ruolo: vittima
-    sintesi: "Ci diedero un’ora. Mia nonna prese il Corano e un sacco di mais."
+    sintesi: "Ci diedero pochissimo tempo, poi ci caricarono sui vagoni."
+    frase: sintesi
     racconto: "Molti raccontano dei morti lasciati nella neve accanto ai binari. A Chajbach, secondo testimoni, centinaia di malati e vecchi furono bruciati in una stalla."
     voce: diretta
     motivi:
@@ -54,7 +57,8 @@ prospettive:
     fonti: [testceceni]
   - parte: "Tatari di Crimea"
     ruolo: vittima
-    sintesi: "Mio marito era al fronte, e noi eravamo traditori."
+    sintesi: "I nostri uomini erano al fronte, e noi eravamo traditori."
+    frase: sintesi
     racconto: "In Uzbekistan furono accolti a sassate, perché si era detto che arrivavano mostri. Poi molti uzbechi li aiutarono. Mustafa Dzhemilev, deportato a sei mesi, passò quindici anni in carcere per chiedere il ritorno."
     voce: diretta
     motivi:
@@ -64,7 +68,8 @@ prospettive:
     fonti: [testtatari, nazionale]
   - parte: "Vicini e nuovi abitanti"
     ruolo: terzo
-    sintesi: "La zuppa era ancora calda sul tavolo."
+    sintesi: "Ci mandarono in case da cui altri erano stati cacciati."
+    frase: sintesi
     racconto: "Contadini russi e ucraini furono trasferiti nelle case vuote. Altri vicini nascosero oggetti e bestie per restituirli."
     voce: altrui
     motivi:
@@ -74,8 +79,10 @@ prospettive:
     fonti: [uehling]
   - parte: "Dissidenti sovietici"
     ruolo: osservatore
-    sintesi: "La vostra lotta è la nostra."
-    racconto: "Il generale Petro Hryhorenko, ucraino, difese i tatari e fu chiuso in manicomio. Il poeta Aleksandr Tvardovskij e altri ruppero il silenzio con cautela."
+    sintesi: "Ciò che vi spetta di diritto non va chiesto, va preteso."
+    frase: citazione
+    verificaFrase: "https://iccrimea.org/surgun/grigorenko.html"
+    racconto: "Lo disse ai tatari nel 1968 il generale Petro Hryhorenko, ucraino, che fu poi chiuso in manicomio. Il poeta Aleksandr Tvardovskij e altri ruppero il silenzio con cautela."
     voce: diretta
     interessi: "Uguaglianza tra i popoli sovietici."
     fonti: [hryhorenko]

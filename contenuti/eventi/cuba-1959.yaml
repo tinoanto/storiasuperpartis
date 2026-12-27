@@ -35,7 +35,9 @@ prospettive:
   - parte: "Rivoluzionari"
     ruolo: vincitore
     sintesi: "Condannatemi, non importa, la storia mi assolverà."
-    racconto: "Castro lo disse al processo. All’inizio negava di essere comunista. Guevara diresse le fucilazioni alla Cabaña e le rivendicò davanti all’ONU."
+    frase: citazione
+    verificaFrase: "https://library.brown.edu/create/modernlatinamerica/?p=1915"
+    racconto: "Castro lo disse al processo del 1953. All’inizio negava di essere comunista. Guevara diresse le fucilazioni alla Cabaña e le rivendicò davanti all’ONU."
     voce: diretta
     motivi:
       obiettivi: "Sovranità, uguaglianza."
@@ -44,7 +46,8 @@ prospettive:
     fonti: [castro53, guevara]
   - parte: "Contadini e afrocubani"
     ruolo: vincitore
-    sintesi: "Mia madre firmava con una croce. A sessant’anni mi scrisse una lettera."
+    sintesi: "Per la prima volta abbiamo una terra e una scuola."
+    frase: sintesi
     racconto: "La segregazione nei circoli e sulle spiagge finì. Parlare ancora di razzismo diventò però sospetto."
     voce: diretta
     motivi:
@@ -54,7 +57,9 @@ prospettive:
     fonti: [unesco61]
   - parte: "Governo e imprese americane"
     ruolo: responsabile
-    sintesi: "Il solo modo prevedibile di togliere appoggio interno è il disagio economico."
+    sintesi: "Il solo modo prevedibile di togliergli appoggio interno è la delusione che nasce dal malcontento e dal disagio economico."
+    frase: citazione
+    verificaFrase: "https://history.state.gov/historicaldocuments/frus1958-60v06/d499"
     racconto: "Lo scrisse un funzionario nell’aprile 1960, aggiungendo che la maggioranza dei cubani sosteneva Castro. La CIA tentò più volte di ucciderlo, anche con la mafia."
     voce: diretta
     motivi:
@@ -64,7 +69,8 @@ prospettive:
     fonti: [mallory, kirkpatrick]
   - parte: "Rivoluzionari delusi e oppositori"
     ruolo: sconfitto
-    sintesi: "Combattei contro una dittatura, e ne vidi nascere un’altra."
+    sintesi: "Abbiamo combattuto una dittatura, e ne vediamo nascere un’altra."
+    frase: sintesi
     racconto: "Huber Matos, comandante della Sierra, denunciò la svolta comunista e passò vent’anni in carcere. Il poeta Heberto Padilla fu costretto a confessare in pubblico."
     voce: diretta
     motivi:
@@ -74,7 +80,8 @@ prospettive:
     fonti: [matos, umap]
   - parte: "Esuli"
     ruolo: vittima
-    sintesi: "Tenni le chiavi di casa per quarant’anni."
+    sintesi: "Abbiamo perso la casa e il Paese."
+    frase: sintesi
     racconto: "Partirono prima i ricchi, poi i professionisti, poi chiunque avesse una zattera. Molti bambini furono mandati da soli."
     voce: altrui
     motivi:
@@ -116,7 +123,7 @@ fonti:
   - {id: castro53, tipo: primaria, citazione: "Fidel Castro, La storia mi assolverà, 1953"}
   - {id: guevara, tipo: primaria, citazione: "Ernesto Guevara, discorso all’ONU, 11 dicembre 1964"}
   - {id: matos, tipo: primaria, citazione: "Huber Matos, Cómo llegó la noche, 2002", nota: "Comandante poi detenuto."}
-  - {id: mallory, tipo: primaria, citazione: "Lestor Mallory, memorandum, 6 aprile 1960, Foreign Relations of the United States", nota: "Ammissione dello scopo dell’embargo."}
+  - {id: mallory, tipo: primaria, citazione: "Lester Mallory, memorandum, 6 aprile 1960, Foreign Relations of the United States", nota: "Ammissione dello scopo dell’embargo."}
   - {id: kirkpatrick, tipo: primaria, citazione: "CIA, rapporto dell’ispettore generale L. Kirkpatrick, ottobre 1961"}
   - {id: umap, tipo: primaria, citazione: "Testimonianze sui campi UMAP, 1965-1968, e Heberto Padilla, La mala memoria, 1989"}
   - {id: unesco61, tipo: primaria, citazione: "UNESCO, rapporto sulla campagna di alfabetizzazione cubana, 1965"}

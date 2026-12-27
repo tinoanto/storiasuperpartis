@@ -36,7 +36,9 @@ prospettive:
   - parte: "Boxer"
     ruolo: sconfitto
     sintesi: "Non piove, la terra si secca, perché le chiese hanno chiuso il cielo."
-    racconto: "Era scritto sui manifesti. Erano per lo più ragazzi. Anni dopo, vecchi intervistati ricordavano la fame prima di ogni altra cosa. Le ragazze avevano un proprio gruppo, le Lanterne rosse."
+    frase: citazione
+    verificaFrase: "https://college.cengage.com/history/primary_sources/world/boxer_rebellion.htm"
+    racconto: "Era scritto sui manifesti dei Boxer. Erano per lo più ragazzi. Anni dopo, vecchi intervistati ricordavano la fame prima di ogni altra cosa. Le ragazze avevano un proprio gruppo, le Lanterne rosse."
     voce: diretta
     motivi:
       obiettivi: "Pioggia, cibo, dignità."
@@ -45,7 +47,8 @@ prospettive:
     fonti: [manifesti, interviste]
   - parte: "Cinesi cristiani"
     ruolo: vittima
-    sintesi: "Mi chiesero di rinnegare, e vidi morire mia madre."
+    sintesi: "Ci chiesero di rinnegare la fede o di morire."
+    frase: sintesi
     racconto: "Fei Qihao raccontò la strage nello Shanxi. Alcuni si erano convertiti per fede, altri per riso o protezione. Ai cattolici si imputava di vincere i processi con l’aiuto del vescovo."
     voce: diretta
     motivi:
@@ -55,8 +58,10 @@ prospettive:
     fonti: [fei]
   - parte: "La corte e i funzionari"
     ruolo: terzo
-    sintesi: "Oggi hanno iniziato l’aggressione, e l’estinzione della nostra nazione è imminente."
-    racconto: "Cixi oscillò, poi scommise sui Boxer. I governatori del sud ignorarono la dichiarazione di guerra e salvarono metà del paese. Alcuni ministri contrari furono decapitati."
+    sintesi: "Ora hanno iniziato loro l’aggressione, e l’estinzione della nostra nazione è imminente."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Fists_of_Righteous_Harmony"
+    racconto: "Lo disse Cixi al Gran consiglio nel giugno 1900. Aveva oscillato, poi scommise sui Boxer. I governatori del sud ignorarono la dichiarazione di guerra e salvarono metà del paese. Alcuni ministri contrari furono decapitati."
     voce: diretta
     motivi:
       obiettivi: "Salvare il trono."
@@ -66,6 +71,8 @@ prospettive:
   - parte: "Le otto potenze"
     ruolo: responsabile
     sintesi: "Non si darà quartiere."
+    frase: citazione
+    verificaFrase: "https://de.wikisource.org/wiki/Hunnenrede"
     racconto: "Guglielmo II lo gridò ai soldati in partenza, citando gli unni. Lo scrittore Pierre Loti, ufficiale francese, descrisse un paese di teste mozzate e case vuote. Ufficiali di vari paesi si accusarono a vicenda del saccheggio."
     voce: diretta
     motivi:
@@ -76,6 +83,8 @@ prospettive:
   - parte: "Critici occidentali"
     ruolo: osservatore
     sintesi: "Il boxer è un patriota, gli auguro successo."
+    frase: citazione
+    verificaFrase: "https://www.e-aoi.uzh.ch/apps/china-west/documents/29323"
     racconto: "Così Mark Twain. L’ispettore delle dogane Robert Hart, assediato a Pechino, scrisse che quei contadini sarebbero stati milioni entro cinquant’anni."
     voce: diretta
     interessi: "Capire, e fermare la rapina."

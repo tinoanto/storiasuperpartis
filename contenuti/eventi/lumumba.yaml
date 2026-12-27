@@ -10,7 +10,7 @@ luoghi:
   - {nome: "Kisangani (Stanleyville)", lat: 0.52, lon: 25.19}
 aree: [africa-subsahariana]
 temi: [colonialismo, diritti, guerre, economia]
-inBreve: "Nel giorno dell’indipendenza il re del Belgio loda l’opera del suo antenato Leopoldo. Un ex impiegato delle poste, primo ministro eletto, gli risponde parlando di frustate. Sei mesi dopo è legato a un albero e fucilato da secessionisti congolesi con ufficiali belgi presenti. Il corpo è sciolto nell’acido. Un poliziotto belga tiene per sé un dente."
+inBreve: "Nel giorno dell’indipendenza il re del Belgio loda l’opera del suo antenato Leopoldo. Un ex impiegato delle poste, primo ministro eletto, gli risponde parlando di insulti e di colpi. Sei mesi dopo è legato a un albero e fucilato da secessionisti congolesi con ufficiali belgi presenti. Il corpo è sciolto nell’acido. Un poliziotto belga tiene per sé un dente."
 antefatti:
   - {quando: "1885-1908", testo: "Il Congo è proprietà privata del re Leopoldo II. La gomma costa milioni di vite.", fonti: [vanreybrouck], evento: congo}
   - {quando: "1908-1960", testo: "La colonia belga ha ospedali e miniere, e nessuna università fino al 1954. Il Katanga fornisce rame e l’uranio di Hiroshima.", fonti: [vanreybrouck, nzongola], evento: hiroshima}
@@ -35,7 +35,9 @@ prospettive:
   - parte: "Lumumba e i suoi"
     ruolo: sconfitto
     sintesi: "Abbiamo conosciuto ironie, insulti, colpi, mattina, mezzogiorno e sera, perché eravamo negri."
-    racconto: "Il discorso non era previsto. Fu impulsivo, e alcuni alleati lo trovarono imprudente. Nell’ultima lettera alla moglie Pauline Opango scrisse che un giorno l’Africa avrebbe scritto la propria storia."
+    frase: citazione
+    verificaFrase: "https://mjp.univ-perp.fr/constit/cd1960ind.htm"
+    racconto: "Lo disse Lumumba il 30 giugno 1960, davanti al re. Il discorso non era previsto. Fu impulsivo, e alcuni alleati lo trovarono imprudente. Nell’ultima lettera alla moglie Pauline Opango scrisse che un giorno l’Africa avrebbe scritto la propria storia."
     voce: diretta
     motivi:
       obiettivi: "Un paese unito e padrone delle miniere."
@@ -44,7 +46,9 @@ prospettive:
     fonti: [discorso60, lettera61]
   - parte: "Governo e imprese belghe"
     ruolo: responsabile
-    sintesi: "L’indipendenza è la conclusione dell’opera del genio di Leopoldo."
+    sintesi: "L’indipendenza del Congo è il compimento dell’opera concepita dal genio di re Leopoldo II."
+    frase: citazione
+    verificaFrase: "https://rcn-ong.be/wp-content/uploads/2020/04/40.-supports-thematiques-le-roi-baudouin-et-p.-lumumba.pdf"
     racconto: "Re Baldovino lo disse davanti a chi ne portava i segni. Molti belgi erano fuggiti spaventati. La commissione parlamentare del 2001 riconobbe una responsabilità morale."
     voce: diretta
     motivi:
@@ -54,8 +58,10 @@ prospettive:
     fonti: [baldovino, commissione2001]
   - parte: "Stati Uniti"
     ruolo: responsabile
-    sintesi: "Un altro Castro, o peggio."
-    racconto: "Il direttore della CIA scrisse che la sua rimozione era un obiettivo urgente. Un chimico portò a Léopoldville un veleno, mai usato."
+    sintesi: "Un Castro, o peggio."
+    frase: citazione
+    verificaFrase: "https://history.state.gov/historicaldocuments/frus1958-60v14/d140fn7"
+    racconto: "Lo disse il direttore della CIA, Dulles, nel luglio 1960. In agosto scrisse che la rimozione di Lumumba era un obiettivo urgente. Un chimico portò a Léopoldville un veleno, mai usato."
     voce: diretta
     motivi:
       obiettivi: "Uranio, cobalto, tenere fuori Mosca."
@@ -65,6 +71,7 @@ prospettive:
   - parte: "Rivali congolesi"
     ruolo: vincitore
     sintesi: "Lui vuole un padrone solo. Noi vogliamo le nostre province."
+    frase: sintesi
     racconto: "Kasa-Vubu, Tshombe e Kalonji temevano uno Stato centrale. Nel Kasai l’esercito di Lumumba aveva massacrato civili luba."
     voce: diretta
     motivi:
@@ -75,6 +82,7 @@ prospettive:
   - parte: "ONU"
     ruolo: terzo
     sintesi: "Non possiamo prendere parte."
+    frase: sintesi
     racconto: "Il segretario Hammarskjöld morì in un incidente aereo nel settembre 1961 andando a trattare con Tshombe. Un giudice incaricato dall’ONU ritiene plausibile un attacco esterno."
     voce: diretta
     motivi:
@@ -102,7 +110,7 @@ conseguenze:
 lettura:
   testo:
     - "Lumumba commise errori, governò settantacinque giorni e non ebbe tempo di rimediare. Mobutu ne ebbe undicimila e fu ricevuto da tutti. Fu il primo a essere descritto come un pericolo."
-    - "Quarant’anni dopo un sociologo belga aprì gli archivi e il suo parlamento gli diede in gran parte ragione. È giusto dirlo. Il figlio di Lumumba, a Bruxelles, chiese chi aveva firmato. Nel marzo 2026 un tribunale rinviò a giudizio l’ultimo accusato ancora vivo, l’ex diplomatico Davignon, che negava. Morì in maggio, prima del processo."
+    - "Quarant’anni dopo un sociologo belga aprì gli archivi e il suo parlamento gli diede in gran parte ragione. È giusto dirlo. Nel marzo 2026 un tribunale rinviò a giudizio l’ultimo accusato ancora vivo, l’ex diplomatico Davignon, che negava. Morì in maggio, prima del processo."
   fonti: [discorso60, lettera61, commissione2001, church75, nzongola]
 collegati:
   - {id: congo, nota: "Il regno di Leopoldo celebrato quel giorno."}

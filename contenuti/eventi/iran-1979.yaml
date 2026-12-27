@@ -25,7 +25,7 @@ fatti:
 potere:
   rapporto: "Prima un esercito armato dagli Stati Uniti contro una folla. Poi uno Stato religioso contro ogni altra voce."
   giustificazione: "Libertà dai tiranni e dagli stranieri."
-  riscontro: "Khomeini aveva detto da Parigi che i religiosi non avrebbero governato."
+  riscontro: "Nel 1978 Khomeini aveva detto che i religiosi non avrebbero governato di persona."
   fonti: [khomeini, montazeri, abrahamian2]
 bilancio:
   vantaggio: "Il clero vicino a Khomeini, i guardiani della rivoluzione, molti poveri ebbero luce e scuola."
@@ -36,7 +36,9 @@ prospettive:
   - parte: "Khomeini e gli islamisti"
     ruolo: vincitore
     sintesi: "Né Est né Ovest, Repubblica islamica."
-    racconto: "Per milioni di fedeli poveri fu dignità ritrovata. Ali Shariati aveva unito Karbala e anticolonialismo."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Political_slogans_of_the_Islamic_Republic_of_Iran"
+    racconto: "Era uno degli slogan più ripetuti. Per milioni di fedeli poveri fu dignità ritrovata. Ali Shariati aveva unito Karbala e anticolonialismo."
     voce: diretta
     motivi:
       obiettivi: "Governo dei giuristi, indipendenza."
@@ -46,6 +48,7 @@ prospettive:
   - parte: "Sinistra, liberali e laici"
     ruolo: sconfitto
     sintesi: "Pensavamo di usarli, ed erano più bravi di noi."
+    frase: sintesi
     racconto: "Mehdi Bazargan, primo capo del governo, si dimise dopo l’occupazione dell’ambasciata. I mojahedin del popolo passarono agli attentati, e furono fucilati a migliaia."
     voce: diretta
     motivi:
@@ -56,6 +59,8 @@ prospettive:
   - parte: "Donne"
     ruolo: terzo
     sintesi: "Non abbiamo fatto la rivoluzione per tornare indietro."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/1979_International_Women%27s_Day_protests_in_Tehran"
     racconto: "Lo gridarono l’8 marzo. Shirin Ebadi, tra le prime giudici, fu retrocessa a segretaria del proprio tribunale. Altre donne scelsero il velo come libertà dallo scià che lo aveva umiliato. Le ragazze di campagna studiarono di più."
     voce: diretta
     motivi:
@@ -66,6 +71,8 @@ prospettive:
   - parte: "Scià e monarchici"
     ruolo: sconfitto
     sintesi: "Ho sentito la voce della vostra rivoluzione."
+    frase: citazione
+    verificaFrase: "https://oral-history.ir/print.php?id=9808"
     racconto: "Lo disse in televisione nel novembre 1978, malato e tardi. Pensava a un complotto delle compagnie petrolifere."
     voce: diretta
     motivi:
@@ -76,6 +83,7 @@ prospettive:
   - parte: "Curdi, baha’i, minoranze"
     ruolo: vittima
     sintesi: "Chiesero la libertà anche per noi, finché vinsero."
+    frase: sintesi
     racconto: "A Sanandaj e altrove i curdi che volevano autonomia furono bombardati. Oltre 200 baha’i furono giustiziati per la loro fede, tra cui dieci donne a Shiraz nel 1983."
     voce: diretta
     motivi:
@@ -86,6 +94,8 @@ prospettive:
   - parte: "Stati Uniti"
     ruolo: terzo
     sintesi: "Un’isola di stabilità in una delle zone più agitate del mondo."
+    frase: citazione
+    verificaFrase: "https://www.presidency.ucsb.edu/documents/toasts-the-president-and-the-shah-state-dinner-tehran-iran"
     racconto: "Carter lo disse dello scià un anno prima della caduta. Gli ostaggi umiliarono un paese che ricordava poco il 1953."
     voce: diretta
     motivi:
@@ -113,7 +123,7 @@ conseguenze:
     - {testo: "Tra dicembre 2025 e gennaio 2026 una nuova rivolta è schiacciata con migliaia di morti. Dal 28 febbraio 2026 Stati Uniti e Israele bombardano il paese e uccidono la guida Khamenei. Gli esiti sono aperti.", fonti: [onuiran]}
 lettura:
   testo:
-    - "Il grande ayatollah Montazeri doveva succedere a Khomeini. Quando seppe delle impiccagioni del 1988 scrisse che erano il più grande crimine della Repubblica islamica. Perse la carica e finì agli arresti in casa. La voce più dura contro il regime venne da chi lo aveva fondato."
+    - "Il grande ayatollah Montazeri doveva succedere a Khomeini. Quando seppe delle impiccagioni del 1988 disse ai responsabili che erano il più grande crimine della Repubblica islamica. Perse la carica e finì agli arresti in casa. La voce più dura contro il regime venne da chi lo aveva fondato."
     - "Lo scià chiamava reazionari quelli che protestavano, i religiosi li chiamarono poi agenti stranieri. Gli stranieri intanto c’erano davvero, nel 1953 e dopo. Così gli iraniani si sono trovati spesso a dover scegliere tra due padroni e a cercare una terza strada."
   fonti: [khomeini, bazargan, ebadi, montazeri, abrahamian2]
 collegati:

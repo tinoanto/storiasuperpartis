@@ -34,7 +34,9 @@ prospettive:
   - parte: "Governatori e coloni"
     ruolo: responsabile
     sintesi: "Vivere in amicizia e gentilezza con loro."
-    racconto: "Era l’ordine dato a Phillip, che provò a seguirlo e fece anche rapire Bennelong per farne un interprete. Molti allevatori scrivevano di disperdere i nativi. Significava sparare."
+    frase: citazione
+    verificaFrase: "https://towardstruth.org.au/sub0194"
+    racconto: "Era l’ordine dato a Phillip nelle istruzioni del 1787. Lui provò a seguirlo e fece anche rapire Bennelong per farne un interprete. Molti allevatori scrivevano di disperdere i nativi. Significava sparare."
     voce: diretta
     motivi:
       obiettivi: "Una prigione lontana, poi lana e terra."
@@ -43,8 +45,9 @@ prospettive:
     fonti: [phillip, tench]
   - parte: "Popoli aborigeni"
     ruolo: vittima
-    sintesi: "Questa terra è mia. L’uomo bianco ci spinge via."
-    racconto: "Così il wiradjuri Windradyne e altri resistenti secondo i racconti. Pemulwuy guidò attacchi per dodici anni. Fu ucciso nel 1802 e la sua testa spedita a Londra. Non è mai stata ritrovata."
+    sintesi: "Questa terra è nostra, e ci spingono via."
+    frase: sintesi
+    racconto: "Il wiradjuri Windradyne guidò la resistenza intorno a Bathurst. Pemulwuy guidò attacchi per dodici anni. Fu ucciso nel 1802 e la sua testa spedita a Londra. Non è mai stata ritrovata."
     voce: diretta
     motivi:
       obiettivi: "Cacciare chi restava senza permesso."
@@ -53,7 +56,8 @@ prospettive:
     fonti: [collins, petizione1938, mabo]
   - parte: "Condannati"
     ruolo: terzo
-    sintesi: "Sette anni per un formaggio, e poi mai più a casa."
+    sintesi: "Sette anni di pena per un furto, e poi pochi tornavano a casa."
+    frase: sintesi
     racconto: "Mary Bryant fuggì in barca con i figli e li perse. Molti, liberati, ebbero terra. Alcuni assassini di Myall Creek erano ex condannati, frustati loro stessi."
     voce: diretta
     motivi:
@@ -64,6 +68,7 @@ prospettive:
   - parte: "Governi e comunità di oggi"
     ruolo: osservatore
     sintesi: "Chiediamo scusa. Non è bastato."
+    frase: sintesi
     racconto: "Nel 2008 il primo ministro Rudd si scusò per i bambini sottratti. Nel 2023 gli elettori respinsero la proposta di una voce aborigena consultiva nella costituzione. Il 26 gennaio è festa nazionale per molti e giorno dell’invasione per altri."
     voce: diretta
     interessi: "Unità del paese per gli uni, trattati e riconoscimento per gli altri."

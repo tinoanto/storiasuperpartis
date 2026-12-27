@@ -36,6 +36,7 @@ prospettive:
   - parte: "Governo cinese"
     ruolo: responsabile
     sintesi: "Il Tibet fa parte della Cina da secoli."
+    frase: sintesi
     racconto: "Mostra strade, scuole e la fine della servitù. Nel 1980 il segretario Hu Yaobang, in visita a Lhasa, chiese scusa per la povertà e ordinò il ritiro di molti funzionari cinesi. Fu poi destituito."
     voce: diretta
     motivi:
@@ -45,8 +46,10 @@ prospettive:
     fonti: [libro1992, hu]
   - parte: "Dalai Lama ed esuli"
     ruolo: sconfitto
-    sintesi: "Non cerchiamo l’indipendenza, ma un’autonomia vera."
-    racconto: "Dal 1988 chiede una via di mezzo. Riconosce che il vecchio Tibet aveva bisogno di riforme. Alcuni esuli continuano a volere l’indipendenza."
+    sintesi: "Non chiedo l’indipendenza del Tibet, cerco solo un’autonomia vera."
+    frase: citazione
+    verificaFrase: "https://www.dalailama.com/news/2009/i-am-not-seeking-independence-reconfirms-his-holiness"
+    racconto: "Così il Dalai Lama nel 2009. Dal 1988 chiede una via di mezzo. Riconosce che il vecchio Tibet aveva bisogno di riforme. Alcuni esuli continuano a volere l’indipendenza."
     voce: diretta
     motivi:
       obiettivi: "Lingua, religione, ritorno."
@@ -56,6 +59,7 @@ prospettive:
   - parte: "Tibetani in Tibet"
     ruolo: vittima
     sintesi: "Dissero ai poveri che ora comandavano loro. Poi portarono via l’orzo."
+    frase: sintesi
     racconto: "Il decimo Panchen Lama, che era rimasto con Pechino, scrisse nel 1962 una petizione sulla fame e sui monasteri. Passò quasi dieci anni in prigione."
     voce: diretta
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: "Combattenti del Kham"
     ruolo: sconfitto
     sintesi: "Avevamo i cavalli, loro gli aerei."
+    frase: sintesi
     racconto: "Il movimento dei Quattro fiumi ricevette dalla CIA armi e addestramento, sempre pochi. Nel 1972 Washington si avvicinò a Pechino e li abbandonò."
     voce: diretta
     motivi:
@@ -76,7 +81,8 @@ prospettive:
   - parte: "Osservatori e studiosi"
     ruolo: osservatore
     sintesi: "Tutti e due raccontano un Tibet che non è mai esistito."
-    racconto: "Lo sostengono storici come Goldstein e Shakya, contro la leggenda del paradiso perduto e contro quella dell’inferno feudale."
+    frase: sintesi
+    racconto: "Storici come Goldstein e Shakya scrivono contro la leggenda del paradiso perduto e contro quella dell’inferno feudale."
     voce: diretta
     interessi: "Capire, con accesso agli archivi quasi impossibile."
     fonti: [goldstein, shakya]

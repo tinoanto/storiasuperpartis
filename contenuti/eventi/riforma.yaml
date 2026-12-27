@@ -28,6 +28,7 @@ prospettive:
   - parte: Lutero e i riformatori
     ruolo: protagonista
     sintesi: "La salvezza è un dono, non si compra."
+    frase: sintesi
     racconto: "Lutero raccontò la propria angoscia davanti a Dio e la scoperta della grazia. A Worms, nel 1521, rifiutò di ritrattare in nome della coscienza. Nel 1543 scrisse contro gli ebrei un testo violentissimo."
     voce: diretta
     motivi:
@@ -38,8 +39,10 @@ prospettive:
     fonti: [tesi, contadini, ebrei]
   - parte: Papato e Carlo V
     ruolo: terzo
-    sintesi: "Un solo monaco non può avere ragione contro mille anni."
-    racconto: "Roma sottovalutò la protesta, poi scomunicò. L’imperatore si sentì custode della fede dei padri. Molti cattolici volevano riforme, e il concilio di Trento ne approvò diverse, senza cedere sulla dottrina."
+    sintesi: "Un solo monaco sbaglia, se va contro ciò che la cristianità crede da più di mille anni."
+    frase: citazione
+    verificaFrase: "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/luther-and-emperor-charles-v-at-the-diet-of-worms-1521"
+    racconto: "Così Carlo V a Worms nel 1521. Roma sottovalutò la protesta, poi scomunicò. L’imperatore si sentì custode della fede dei padri. Molti cattolici volevano riforme, e il concilio di Trento ne approvò diverse, senza cedere sulla dottrina."
     voce: diretta
     motivi:
       obiettivi: "Conservare unità, autorità e entrate."
@@ -48,8 +51,10 @@ prospettive:
     fonti: [carlo, macculloch]
   - parte: Contadini in rivolta
     ruolo: sconfitto
-    sintesi: "Cristo ci ha riscattati tutti: perché siamo servi?"
-    racconto: "I Dodici articoli chiesero di scegliere i parroci, ridurre tasse e corvée, usare boschi e fiumi. Citarono il Vangelo a ogni punto e si dissero pronti a ritirare ciò che non fosse fondato sulla Bibbia."
+    sintesi: "Cristo ci ha redenti e riscattati tutti, senza eccezione."
+    frase: citazione
+    verificaFrase: "https://www.worldhistory.org/Twelve_Articles/"
+    racconto: "Così i Dodici articoli del 1525, contro la servitù. Chiesero di scegliere i parroci, ridurre tasse e corvée, usare boschi e fiumi. Citarono il Vangelo a ogni punto e si dissero pronti a ritirare ciò che non fosse fondato sulla Bibbia."
     voce: diretta
     motivi:
       obiettivi: "Giustizia, terre comuni e fine della servitù."
@@ -60,6 +65,7 @@ prospettive:
   - parte: Anabattisti e dissidenti
     ruolo: vittima
     sintesi: "La fede non si impone, si sceglie da adulti."
+    frase: sintesi
     racconto: "Rifiutavano il battesimo dei neonati e spesso le armi e i giuramenti. Furono uccisi sia da cattolici sia da protestanti. Un gruppo prese il potere con la violenza a Münster nel 1534, e pesò sulla fama di tutti."
     voce: diretta
     motivi:

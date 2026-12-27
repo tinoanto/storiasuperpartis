@@ -34,6 +34,8 @@ prospettive:
   - parte: "Ferdinando II e i cattolici imperiali"
     ruolo: responsabile
     sintesi: "Meglio un deserto che un paese di eretici."
+    frase: attribuita
+    verificaFrase: "https://www.habsburger.net/en/chapter/ferdinand-ii-catholic-fundamentalist"
     racconto: "La frase gli è attribuita e riassume la sua fama. Vedeva i ribelli boemi come traditori. Nel 1629 ordinò di restituire i beni presi alla Chiesa e spaventò anche gli alleati."
     voce: altrui
     motivi:
@@ -44,6 +46,7 @@ prospettive:
   - parte: "Protestanti, Svezia e principi"
     ruolo: terzo
     sintesi: "La nostra libertà è la vostra."
+    frase: sintesi
     racconto: "Gustavo Adolfo si presentò come salvatore. I suoi consigli parlavano anche di porti sul Baltico. Dopo la sua morte le truppe svedesi furono temute quanto le altre."
     voce: diretta
     motivi:
@@ -53,8 +56,9 @@ prospettive:
     fonti: [gustavo, wilson]
   - parte: "Contadini e cittadini"
     ruolo: vittima
-    sintesi: "Siamo fuggiti trenta volte."
-    racconto: "Il calzolaio Hans Heberle contò così le fuoriuscite dal suo villaggio presso Ulma. Perse figli, fratelli e genitori per la peste e la fame. Una suora di Bamberga annotò le trattative per non far bruciare il convento."
+    sintesi: "Una trentina di fughe, per salvare la vita."
+    frase: sintesi
+    racconto: "Il calzolaio Hans Heberle annotò nel diario le fughe dal suo villaggio presso Ulma. Perse figli, fratelli e genitori per la peste e la fame. Una suora di Bamberga annotò le trattative per non far bruciare il convento."
     voce: diretta
     motivi:
       obiettivi: "Vivere, seminare."
@@ -63,7 +67,8 @@ prospettive:
     fonti: [heberle, haidenhofer]
   - parte: "Un soldato"
     ruolo: terzo
-    sintesi: "Ho marciato per 22.000 chilometri, e sepolto otto figli."
+    sintesi: "Un soldato marciò per migliaia di chilometri e seppellì molti dei suoi figli."
+    frase: sintesi
     racconto: "Peter Hagendorf tenne un diario trovato solo nel 1988. Combatté per entrambi i campi. A Magdeburgo fu ferito, e la moglie entrò nella città in fiamme a cercare vino e lenzuola."
     voce: diretta
     motivi:

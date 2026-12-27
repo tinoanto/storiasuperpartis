@@ -40,6 +40,8 @@ prospettive:
   - parte: "Ucraini"
     ruolo: vittima
     sintesi: "Ho bisogno di munizioni, non di un passaggio."
+    frase: attribuita
+    verificaFrase: "https://en.wikipedia.org/wiki/I_need_ammunition,_not_a_ride"
     racconto: "La frase è attribuita a Zelens’kyj, ebreo di lingua russa, a chi gli offriva la fuga. Il giornalista Mstyslav Černov filmò Mariupol’ dall’interno. Dopo quattro anni molti sono stremati e una parte accetterebbe concessioni."
     voce: diretta
     motivi:
@@ -50,6 +52,8 @@ prospettive:
   - parte: "Governo russo"
     ruolo: responsabile
     sintesi: "L’Ucraina moderna è stata interamente creata dalla Russia."
+    frase: citazione
+    verificaFrase: "https://en.wikisource.org/wiki/Address_concerning_the_events_in_Ukraine"
     racconto: "Putin lo disse tre giorni prima dell’invasione. L’avvicinamento della NATO era vissuto a Mosca, da molto tempo, come una minaccia. I suoi testi parlano anche di terre storiche e di uno Stato vicino che non dovrebbe esistere."
     voce: diretta
     motivi:
@@ -59,7 +63,8 @@ prospettive:
     fonti: [putin21, putin14]
   - parte: "Abitanti del Donbas e della Crimea"
     ruolo: terzo
-    sintesi: "Mia madre aspettava i russi. Le bombe russe le hanno preso la casa."
+    sintesi: "Alcuni di noi aspettavano i russi, e le bombe russe hanno distrutto le loro case."
+    frase: sintesi
     racconto: "Alcuni si sentono russi e soffrirono per otto anni i bombardamenti ucraini. Altri fuggirono dalle prigioni dei separatisti. I tatari di Crimea sono perseguitati. Per anni nessuno chiese loro nulla in condizioni libere."
     voce: altrui
     motivi:
@@ -69,8 +74,10 @@ prospettive:
     fonti: [ohchrdonbas, cedudonbas]
   - parte: "Russi contrari e soldati russi"
     ruolo: terzo
-    sintesi: "Mamma, qui non c’è nessun nazista."
-    racconto: "Messaggi intercettati lo ripetono. Migliaia di persone sono state arrestate per una parola o un cartello. Centinaia di migliaia sono espatriate. Altri russi approvano o tacciono."
+    sintesi: "Mamma, qui non abbiamo visto un solo fascista."
+    frase: citazione
+    verificaFrase: "https://www.aljazeera.com/news/2022/9/29/nyt-reveals-details-of-intercepted-russian-soldiers-calls"
+    racconto: "Lo disse un soldato, Sergej, in una telefonata intercettata nel marzo 2022. Migliaia di persone sono state arrestate per una parola o un cartello. Centinaia di migliaia sono espatriate. Altri russi approvano o tacciono."
     voce: diretta
     motivi:
       obiettivi: "Tornare, non vergognarsi."
@@ -80,7 +87,9 @@ prospettive:
   - parte: "Stati Uniti ed Europa"
     ruolo: terzo
     sintesi: "Finché sarà necessario."
-    racconto: "Così dissero. Armarono Kiev abbastanza da resistere. Dal 2025 Washington preme per un accordo che riconosca di fatto le conquiste."
+    frase: citazione
+    verificaFrase: "https://m.washingtontimes.com/news/2022/jun/27/biden-others-vow-g-7-back-ukraine-long-it-takes/"
+    racconto: "Così i capi del G7 nel giugno 2022. Armarono Kiev abbastanza da resistere. Dal 2025 Washington preme per un accordo che riconosca di fatto le conquiste."
     voce: diretta
     motivi:
       obiettivi: "Indebolire Mosca, evitare una guerra atomica, spendere meno."
@@ -90,7 +99,9 @@ prospettive:
   - parte: "Paesi del Sud del mondo"
     ruolo: osservatore
     sintesi: "L’Europa crede che i suoi problemi siano del mondo, e che quelli del mondo non siano suoi."
-    racconto: "Lo disse il ministro indiano Jaishankar. Molti condannarono l’invasione all’ONU e rifiutarono le sanzioni, ricordando Iraq e Gaza."
+    frase: citazione
+    verificaFrase: "https://m.thewire.in/article/government/europe-has-to-grow-out-of-mindset-that-its-problems-are-worlds-problems-jaishankar"
+    racconto: "Lo disse il ministro indiano Jaishankar nel giugno 2022. Molti condannarono l’invasione all’ONU e rifiutarono le sanzioni, ricordando Iraq e Gaza."
     voce: diretta
     interessi: "Grano, pace, una regola sola per tutti."
     fonti: [sudmondo, onues]
@@ -116,7 +127,7 @@ conseguenze:
     - {testo: "A dicembre 2026 le trattative guidate da Washington non hanno prodotto un cessate il fuoco.", fonti: [ohchrua]}
 lettura:
   testo:
-    - "Oleksandra Matvijčuk, avvocata di Kiev, documenta crimini dal 2014 e ha condiviso il Nobel del 2022 con i russi di Memorial, sciolti dal loro governo. Alcuni ucraini le rimproverarono quella compagnia. Rispose che i difensori dei diritti si aiutavano sopra i confini quando i governi li alzavano."
+    - "Oleksandra Matvijčuk, avvocata di Kiev, documenta crimini dal 2014 e ha condiviso il Nobel del 2022 con i russi di Memorial, sciolti dal loro governo. Alcuni ucraini le rimproverarono quella compagnia. Lei si congratulò con i premiati russi e bielorussi, chiamandoli amici e partner."
     - "Si può pensare che la NATO sia stata imprudente e che l’invasione sia un crimine. Uno Stato grande può sentirsi minacciato e non per questo prendersi il vicino. Lo stesso valeva a Baghdad nel 2003. Molti nel mondo aspettano di sentirlo dire per tutti e due i casi."
   fonti: [mariupol, putin21, ohchrdonbas, onues, plokhy3]
 collegati:

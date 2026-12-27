@@ -33,6 +33,7 @@ prospettive:
   - parte: Armeni ottomani
     ruolo: vittima
     sintesi: "Eravamo cittadini dell’Impero. Ci hanno cancellati dalla nostra terra."
+    frase: sintesi
     racconto: "I sopravvissuti raccontano marce senza cibo, stragi e bambini tolti alle famiglie. La memoria si è conservata soprattutto nella diaspora, per decenni quasi senza ascolto."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Governo dei Giovani Turchi
     ruolo: responsabile
     sintesi: "Una misura di guerra contro una popolazione ribelle."
+    frase: sintesi
     racconto: "Talat sostenne nelle memorie che la deportazione era necessaria e che gli eccessi furono opera di altri. I documenti e i testimoni mostrano invece ordini coordinati, uccisioni lontano dal fronte e donne e bambini tra le vittime."
     voce: diretta
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: Popolazioni musulmane dell’Anatolia
     ruolo: terzo
     sintesi: "Anche noi siamo morti in quella guerra."
+    frase: sintesi
     racconto: "Moltissimi civili turchi e curdi morirono per guerra, fame, malattie e anche per violenze di truppe russe e bande armene. Alcuni parteciparono alle stragi o presero i beni degli armeni; altri li nascosero, rischiando la vita."
     voce: altrui
     motivi:
@@ -66,6 +69,7 @@ prospettive:
   - parte: Stato turco di oggi
     ruolo: osservatore
     sintesi: "Una tragedia comune, non un genocidio."
+    frase: sintesi
     racconto: "Il ministero degli Esteri parla di trasferimento in tempo di guerra e di rivolta armena, contesta le cifre e propone una commissione mista di storici. In Turchia un numero crescente di studiosi riconosce il genocidio."
     voce: diretta
     interessi: "Proteggere l’immagine dei fondatori della Repubblica ed evitare richieste di risarcimento o di territorio."

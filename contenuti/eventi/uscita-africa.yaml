@@ -31,6 +31,7 @@ prospettive:
   - parte: Gruppi di Homo sapiens
     ruolo: protagonista
     sintesi: Seguiamo acqua, animali e coste, una generazione dopo l’altra.
+    frase: sintesi
     racconto: Probabilmente nessuno decise di lasciare l’Africa. Spostamenti brevi, ripetuti per secoli, bastano a coprire grandi distanze. Lasciarono utensili, ornamenti e resti, ma nessuna parola.
     voce: diretta
     motivi:
@@ -41,6 +42,7 @@ prospettive:
   - parte: Neanderthal
     ruolo: sconfitto
     sintesi: Vivevamo qui da centinaia di migliaia di anni.
+    frase: sintesi
     racconto: Cacciavano, usavano il fuoco e curavano almeno alcuni malati. Erano pochi e divisi in gruppi isolati. Per molto tempo furono descritti come bruti da chi si considerava il vertice dell’evoluzione.
     voce: diretta
     motivi:
@@ -52,6 +54,7 @@ prospettive:
   - parte: Genetisti e archeologi
     ruolo: osservatore
     sintesi: Una storia di incroci, non una marcia in linea retta.
+    frase: sintesi
     racconto: Il modello di una sola uscita è stato corretto più volte. Oggi si parla di più uscite, di popolazioni africane diverse tra loro e di incontri con altri gruppi umani.
     voce: diretta
     interessi: "Ricostruire le origini con pochi reperti. Le date più antiche attirano attenzione, e i fossili europei sono studiati molto più di quelli africani."

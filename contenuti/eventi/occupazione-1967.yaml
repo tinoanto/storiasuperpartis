@@ -39,6 +39,7 @@ prospettive:
   - parte: Palestinesi sotto occupazione
     ruolo: vittima
     sintesi: "Siamo nati, cresciuti e invecchiati chiedendo permessi a un esercito."
+    frase: sintesi
     racconto: "Raja Shehadeh, avvocato di Ramallah, descrive terre tolte per via legale e colline che cambiano. Altri raccontano posti di blocco, arresti, demolizioni e case attaccate. La resistenza fu soprattutto civile nella prima intifada, molto più armata nella seconda."
     voce: diretta
     motivi:
@@ -50,6 +51,7 @@ prospettive:
   - parte: Governi e forze di sicurezza di Israele
     ruolo: responsabile
     sintesi: "Non possiamo lasciare un territorio da cui ci attaccheranno."
+    frase: sintesi
     racconto: "Ricordano le minacce arabe del 1967, gli attentati degli anni Settanta e quelli suicidi sugli autobus. Contestano la parola «occupati» e parlano di territori contesi. Alcuni ex capi dei servizi interni hanno detto pubblicamente che l’occupazione indebolisce Israele."
     voce: diretta
     motivi:
@@ -61,6 +63,7 @@ prospettive:
   - parte: Coloni israeliani
     ruolo: responsabile
     sintesi: "Siamo tornati nella terra dei nostri padri."
+    frase: sintesi
     racconto: "Per il movimento religioso Gush Emunim insediarsi era un comando. Molti altri si trasferirono per case meno care, incentivate dallo Stato. Una minoranza attacca i palestinesi; tra i casi più gravi, la strage di 29 fedeli a Hebron nel 1994."
     voce: diretta
     motivi:
@@ -71,7 +74,9 @@ prospettive:
   - parte: Gruppi armati palestinesi
     ruolo: responsabile
     sintesi: "Ciò che è stato preso con la forza si riprende con la forza."
-    racconto: "Prima di Hamas furono soprattutto le organizzazioni dell’OLP a colpire, anche civili e bambini, come a Ma’alot nel 1974. Dal 1993 Hamas e altri usarono attentati suicidi, mentre l’OLP aveva riconosciuto Israele. Negli anni Settanta Israele aveva tollerato la rete islamica da cui Hamas nacque, vedendola come rivale dell’OLP."
+    frase: citazione
+    verificaFrase: "https://www.jta.org/archive/what-was-taken-by-force-must-be-regained-by-force-nasser-tells-libyans"
+    racconto: "La frase è del presidente egiziano Nasser, dopo la guerra del 1967. Prima di Hamas furono soprattutto le organizzazioni dell’OLP a colpire, anche civili e bambini, come a Ma’alot nel 1974. Dal 1993 Hamas e altri usarono attentati suicidi, mentre l’OLP aveva riconosciuto Israele. Negli anni Settanta Israele aveva tollerato la rete islamica da cui Hamas nacque, vedendola come rivale dell’OLP."
     voce: diretta
     motivi:
       obiettivi: "Liberare i territori, o tutta la Palestina; guidare il movimento nazionale."

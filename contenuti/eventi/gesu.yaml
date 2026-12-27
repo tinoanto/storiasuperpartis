@@ -34,7 +34,9 @@ prospettive:
   - parte: Gesù e i discepoli
     ruolo: protagonista
     sintesi: Beati i poveri, vostro è il regno di Dio.
-    racconto: "Mangiava con esclusi e discuteva la Legge come altri maestri ebrei. Un gesto di protesta nel Tempio lo rese pericoloso. Dopo la morte, Maria di Magdala e altri dissero che era risorto. Per i cristiani è il centro della fede, e gli strumenti dello storico non possono provarlo né negarlo."
+    frase: attribuita
+    verificaFrase: "https://www.bible.com/it/bible/122/LUK.6.20"
+    racconto: "Così parla nel vangelo di Luca. Mangiava con esclusi e discuteva la Legge come altri maestri ebrei. Un gesto di protesta nel Tempio lo rese pericoloso. Dopo la morte, Maria di Magdala e altri dissero che era risorto. Per i cristiani è il centro della fede, e gli strumenti dello storico non possono provarlo né negarlo."
     voce: diretta
     motivi:
       obiettivi: "Preparare Israele al regno di Dio imminente."
@@ -45,6 +47,8 @@ prospettive:
   - parte: Autorità del Tempio
     ruolo: responsabile
     sintesi: Meglio che muoia uno solo, e non tutta la nazione.
+    frase: attribuita
+    verificaFrase: "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=ita"
     racconto: "Così il sommo sacerdote Caifa nel vangelo di Giovanni. Era nominato dai Romani e rispondeva dell’ordine. Sul suo ruolo esatto gli storici non concordano."
     voce: altrui
     motivi:
@@ -56,6 +60,7 @@ prospettive:
   - parte: Ponzio Pilato e Roma
     ruolo: responsabile
     sintesi: Un altro agitatore, un’altra croce.
+    frase: sintesi
     racconto: "I vangeli lo mostrano esitante. Per Tacito fu una normale esecuzione, e il cristianesimo una superstizione dannosa. Pilato fu richiamato a Roma anni dopo per un massacro di samaritani."
     voce: diretta
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: Ebrei che non lo seguirono
     ruolo: terzo
     sintesi: Il mondo non è cambiato. Aspettiamo ancora.
+    frase: sintesi
     racconto: "La maggioranza non lo riconobbe come messia, anche perché l’oppressione continuava. Non fu una colpa ma una fede diversa. Il fariseo Gamaliele, secondo gli Atti, difese gli apostoli."
     voce: altrui
     motivi:
@@ -76,7 +82,9 @@ prospettive:
   - parte: Paolo e i credenti non ebrei
     ruolo: protagonista
     sintesi: Non c’è giudeo né greco, schiavo né libero, maschio e femmina.
-    racconto: "Fariseo che aveva perseguitato i cristiani, portò il messaggio ai pagani senza circoncisione. Discusse aspramente con Pietro e Giacomo. Donne come Febe e Giunia avevano incarichi. La schiavitù però non fu messa in causa."
+    frase: citazione
+    verificaFrase: "https://biblehub.com/galatians/3-28.htm"
+    racconto: "Lo scrisse Paolo nella lettera ai Galati. Fariseo che aveva perseguitato i cristiani, portò il messaggio ai pagani senza circoncisione. Discusse aspramente con Pietro e Giacomo. Donne come Febe e Giunia avevano incarichi. La schiavitù però non fu messa in causa."
     voce: diretta
     motivi:
       obiettivi: "Riunire i popoli prima della fine del mondo, ritenuta vicina."
@@ -86,6 +94,7 @@ prospettive:
   - parte: Tradizione islamica
     ruolo: osservatore
     sintesi: Profeta e messia, ma non figlio di Dio.
+    frase: sintesi
     racconto: "Il Corano onora Gesù e Maria. Dice che non fu ucciso né crocifisso, ma che così parve. La maggior parte dei musulmani crede che Dio lo abbia innalzato a sé."
     voce: diretta
     interessi: "Afferma l’unità di Dio, e risponde sei secoli dopo a dispute tra cristiani ed ebrei."

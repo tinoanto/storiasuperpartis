@@ -36,6 +36,7 @@ prospettive:
   - parte: "Mujaheddin"
     ruolo: vincitore
     sintesi: "Non per l’America e non per l’Arabia. Per la casa e per Dio."
+    frase: sintesi
     racconto: "Ahmad Shah Massoud tenne il Panjshir contro nove offensive. Gulbuddin Hekmatyar, preferito dal Pakistan, uccise molti rivali."
     voce: diretta
     motivi:
@@ -46,6 +47,7 @@ prospettive:
   - parte: "Governo comunista afghano"
     ruolo: sconfitto
     sintesi: "Volevamo scuole per le figlie dei contadini, e mandammo i soldati a portarle."
+    frase: sintesi
     racconto: "A Kabul le donne insegnavano e lavoravano. Nelle prigioni di Pul-e-Charkhi si torturava."
     voce: diretta
     motivi:
@@ -55,8 +57,10 @@ prospettive:
     fonti: [giustizia, barfield]
   - parte: "Dirigenti sovietici"
     ruolo: responsabile
-    sintesi: "Se perdiamo l’Afghanistan, è un duro colpo."
-    racconto: "In marzo il Politburo aveva detto no all’intervento. A dicembre pochi uomini decisero il contrario, temendo che Amin passasse agli americani."
+    sintesi: "Se ora perdiamo l’Afghanistan, sarà un duro colpo per la nostra politica estera."
+    frase: citazione
+    verificaFrase: "https://digitalarchive.wilsoncenter.org/document/113260"
+    racconto: "Lo disse il ministro degli Esteri Gromyko al Politburo il 17 marzo 1979. Allora però si decise di non intervenire. A dicembre pochi uomini decisero il contrario, temendo che Amin passasse agli americani."
     voce: diretta
     motivi:
       obiettivi: "Un vicino fedele."
@@ -65,7 +69,8 @@ prospettive:
     fonti: [politburo79]
   - parte: "Soldati sovietici"
     ruolo: terzo
-    sintesi: "Ci dissero di piantare alberi. Io ho raccolto i pezzi di un amico."
+    sintesi: "Ci avevano parlato di aiuto a un popolo amico. Trovammo una guerra."
+    frase: sintesi
     racconto: "Svetlana Aleksievič raccolse le voci di reduci e madri. Le bare di zinco arrivavano sigillate con l’ordine di tacere."
     voce: diretta
     motivi:
@@ -75,7 +80,8 @@ prospettive:
     fonti: [aleksievic]
   - parte: "Civili e profughi"
     ruolo: vittima
-    sintesi: "Il pane era in forno quando arrivarono gli elicotteri."
+    sintesi: "Gli elicotteri colpirono i villaggi, e noi fuggimmo."
+    frase: sintesi
     racconto: "I campi di Peshawar diventarono città. I bambini vi studiarono in scuole pagate dai sauditi, su libri americani che contavano con i proiettili."
     voce: diretta
     motivi:
@@ -86,6 +92,8 @@ prospettive:
   - parte: "Stati Uniti, Pakistan, Arabia Saudita"
     ruolo: terzo
     sintesi: "Abbiamo l’occasione di dare all’Unione Sovietica il suo Vietnam."
+    frase: citazione
+    verificaFrase: "https://dgibbs.arizona.edu/content/brzezinski-interview"
     racconto: "Il consigliere Brzezinski raccontò poi di averlo scritto a Carter. Alla domanda sui rimpianti rispose di no."
     voce: diretta
     motivi:
@@ -113,7 +121,7 @@ conseguenze:
     - {testo: "Il costo e il discredito della guerra contribuiscono alla crisi sovietica.", fonti: [politburo79, aleksievic]}
 lettura:
   testo:
-    - "Un ufficiale russo e uno americano hanno combattuto nelle stesse valli a vent’anni di distanza, contro uomini di uno stesso villaggio. Entrambi hanno detto che la popolazione non era riconoscente. Avrebbero potuto leggersi a vicenda."
+    - "Soldati russi e americani hanno combattuto nelle stesse valli a vent’anni di distanza. Avrebbero potuto leggersi a vicenda."
     - "I comunisti di Kabul volevano davvero che le ragazze andassero a scuola. La causa giusta arrivò con un elicottero, e per molti restò legata all’elicottero. Le ragazze afghane pagano ancora quel legame, che non avevano scelto."
   fonti: [massoud, politburo79, aleksievic, ermacora, coll]
 collegati:

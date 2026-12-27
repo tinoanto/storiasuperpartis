@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Vietnam del Nord e Fronte di liberazione"
     ruolo: vincitore
-    sintesi: "Combatteremo cinque, dieci, vent’anni o più."
-    racconto: "Il medico Dang Thuy Tram, uccisa a ventisette anni, annotava amori e mutilazioni. Le Duan, il vero capo, scelse offensive costosissime contro il parere di altri."
+    sintesi: "La guerra può durare cinque, dieci, vent’anni o più."
+    frase: citazione
+    verificaFrase: "https://m.tapchiqptd.vn/en/events-and-comments/thoroughly-embracing-the-principle-nothing-is-more-precious-than-independence-and-freedom--26533.html"
+    racconto: "Lo disse Ho Chi Minh nel luglio 1966. Il medico Dang Thuy Tram, uccisa a ventisette anni, annotava amori e mutilazioni. Le Duan, il vero capo, scelse offensive costosissime contro il parere di altri."
     voce: diretta
     motivi:
       obiettivi: "Unità e indipendenza."
@@ -45,7 +47,8 @@ prospettive:
     fonti: [tram, goscha]
   - parte: "Vietnamiti del Sud"
     ruolo: sconfitto
-    sintesi: "Persi il paese due volte, con la guerra e con la pace."
+    sintesi: "Un paese perso due volte, con la guerra e con la pace."
+    frase: sintesi
     racconto: "Morirono oltre 250.000 soldati del Sud. Molti volevano un paese né comunista né in mano ai generali. Truong Nhu Tang, ministro del Fronte, fuggì deluso nel 1978."
     voce: diretta
     motivi:
@@ -56,6 +59,8 @@ prospettive:
   - parte: "Governo degli Stati Uniti"
     ruolo: responsabile
     sintesi: "Avevamo torto, terribilmente torto."
+    frase: citazione
+    verificaFrase: "https://scholar.lib.vt.edu/VA-news/VA-Pilot/issues/1995/vp950413/04130002.htm"
     racconto: "Lo scrisse nel 1995 l’ex ministro McNamara. In privato i presidenti lo sapevano da anni. Una nota del 1965 indicava lo scopo al 70 per cento nell’evitare una sconfitta umiliante."
     voce: diretta
     motivi:
@@ -65,7 +70,8 @@ prospettive:
     fonti: [mcnamara, pentagono2]
   - parte: "Soldati americani"
     ruolo: terzo
-    sintesi: "Atterrai tra loro e la gente del villaggio."
+    sintesi: "Un elicottero atterrò tra i soldati e la gente del villaggio."
+    frase: sintesi
     racconto: "Il pilota Hugh Thompson fermò il massacro di My Lai minacciando i propri. Quasi tutti avevano poco più di vent’anni. I poveri e i neri partirono di più. 58.000 non tornarono."
     voce: diretta
     motivi:
@@ -75,7 +81,8 @@ prospettive:
     fonti: [thompson, winter]
   - parte: "Civili"
     ruolo: vittima
-    sintesi: "Mi strappai i vestiti in fiamme e corsi."
+    sintesi: "Una bambina correva, bruciata dal napalm."
+    frase: sintesi
     racconto: "Kim Phuc aveva nove anni quando il napalm sudvietnamita colpì Trang Bang. Sopravvisse e perdonò. In Laos si muore ancora arando i campi."
     voce: diretta
     motivi:
@@ -86,7 +93,9 @@ prospettive:
   - parte: "Movimento contro la guerra"
     ruolo: osservatore
     sintesi: "Nessun vietcong mi ha mai chiamato negro."
-    racconto: "La frase è legata a Muhammad Ali, che rifiutò la leva e perse il titolo. Daniel Ellsberg copiò settemila pagine segrete e le diede ai giornali."
+    frase: attribuita
+    verificaFrase: "https://professorbuzzkill.com/?p=99729"
+    racconto: "La frase è attribuita a Muhammad Ali, ma la usavano già altri manifestanti nel 1966. Ali rifiutò la leva e perse il titolo. Daniel Ellsberg copiò settemila pagine segrete e le diede ai giornali."
     voce: diretta
     interessi: "Fermarla e dire la verità al pubblico."
     fonti: [ellsberg]

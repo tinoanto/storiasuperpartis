@@ -27,8 +27,10 @@ bilancio:
 prospettive:
   - parte: Galileo
     ruolo: sconfitto
-    sintesi: "La Scrittura insegna come si vada in cielo, non come vada il cielo."
-    racconto: "La frase, che Galileo attribuiva a un cardinale, riassume la sua lettera a Cristina di Lorena. Era credente e pensava di evitare alla Chiesa un errore. Era anche orgoglioso e tagliente."
+    sintesi: "Lo Spirito Santo vuole insegnarci come si vada al cielo, e non come vada il cielo."
+    frase: citazione
+    verificaFrase: "https://it.wikisource.org/wiki/Lettere_%28Galileo%29/XIV"
+    racconto: "Galileo la scrisse nel 1615 a Cristina di Lorena, attribuendola a un cardinale. Era credente e pensava di evitare alla Chiesa un errore. Era anche orgoglioso e tagliente."
     voce: diretta
     motivi:
       obiettivi: "Far accettare il sistema di Copernico e la libertà della ricerca."
@@ -39,6 +41,7 @@ prospettive:
   - parte: Urbano VIII e l’Inquisizione
     ruolo: responsabile
     sintesi: "Nessuno può legare Dio alle proprie necessità."
+    frase: sintesi
     racconto: "Il papa era stato un ammiratore. Si sentì ingannato e deriso, mentre in piena guerra dei Trent’anni lo accusavano di debolezza verso gli eretici. Non tutti i giudici firmarono la sentenza."
     voce: diretta
     motivi:
@@ -48,7 +51,9 @@ prospettive:
     fonti: [sentenza, heilbron]
   - parte: Bellarmino e gli astronomi prudenti
     ruolo: terzo
-    sintesi: "Se ci fosse una prova vera, rileggeremmo la Bibbia. Finora non l’ho vista."
+    sintesi: "Se ci fosse una vera dimostrazione, bisognerebbe spiegare con cura le Scritture. Ma non ci crederò finché non mi sia mostrata."
+    frase: citazione
+    verificaFrase: "https://sourcebooks.web.fordham.edu/mod/1615bellarmine-letter.asp"
     racconto: "Così scrisse Bellarmino nel 1615. Molti astronomi obiettavano che, se la Terra si muove, le stelle dovrebbero spostarsi un poco, e nessuno lo osservava. L’effetto era troppo piccolo per gli strumenti di allora."
     voce: diretta
     motivi:

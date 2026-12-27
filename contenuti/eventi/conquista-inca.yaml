@@ -36,6 +36,7 @@ prospettive:
   - parte: Pizarro e i suoi uomini
     ruolo: vincitore
     sintesi: Avevamo paura, e per paura e per oro non ci fermammo.
+    frase: sintesi
     racconto: "Un testimone ricorda che molti si erano orinati addosso prima dell’attacco. Il segretario Xerez presenta la strage come vittoria di Dio. Un altro, Mansio Serra, nel testamento del 1589 chiese perdono per aver distrutto un popolo ben governato."
     voce: diretta
     motivi:
@@ -45,7 +46,8 @@ prospettive:
     fonti: [xerez, pizarro, serra]
   - parte: Gli inca di Vilcabamba
     ruolo: sconfitto
-    sintesi: Li accogliemmo come figli del creatore. Erano figli del demonio.
+    sintesi: Li accogliemmo come ospiti, e ci tradirono.
+    frase: sintesi
     racconto: "Titu Cusi, figlio di Manco, dettò nel 1570 la propria versione per il re di Spagna. Racconta che Atahualpa gettò il libro degli spagnoli dopo che quelli avevano versato a terra la bevanda offerta. Racconta che suo padre fu incatenato per estorcere oro, e che Cura Ocllo, moglie del padre, fu uccisa a frecciate."
     voce: diretta
     motivi:
@@ -57,6 +59,7 @@ prospettive:
   - parte: Huanca, cañari, chachapoya
     ruolo: terzo
     sintesi: Abbiamo dato uomini e grano. Dov’è la ricompensa?
+    frase: sintesi
     racconto: "I capi huanca presentarono ai tribunali spagnoli l’elenco, conservato sui quipu, di tutto ciò che avevano fornito: soldati, lama, mais, sandali. Ottennero uno stemma e qualche privilegio. In pochi decenni morì la maggior parte della loro gente."
     voce: diretta
     motivi:
@@ -67,7 +70,9 @@ prospettive:
   - parte: Comunità andine sotto i coloni
     ruolo: vittima
     sintesi: Il mondo è alla rovescia, e non c’è rimedio.
-    racconto: "Guaman Poma riempì quasi 1.200 pagine e 400 disegni per spiegare al re di Spagna frustate, stupri di preti, furti di terre. La lettera arrivò in Europa. Fu ritrovata a Copenaghen nel 1908."
+    frase: citazione
+    verificaFrase: "https://revistas.upr.edu/index.php/dialogos/article/view/16060/13604"
+    racconto: "Sono parole che Guaman Poma ripete nella sua opera. Riempì quasi 1.200 pagine e 400 disegni per spiegare al re di Spagna frustate, stupri di preti, furti di terre. La lettera arrivò in Europa. Fu ritrovata a Copenaghen nel 1908."
     voce: diretta
     motivi:
       obiettivi: "Un buon governo, terre restituite, spagnoli lontani dai villaggi."

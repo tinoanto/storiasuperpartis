@@ -34,6 +34,7 @@ prospettive:
   - parte: Corte Han
     ruolo: vincitore
     sintesi: Se cediamo a Dayuan, tutti i regni d’occidente rideranno di noi.
+    frase: sintesi
     racconto: L’imperatore Wu voleva spezzare gli xiongnu e possedere i «cavalli celesti». Anche a corte molti criticarono spese e morti.
     voce: diretta
     motivi:
@@ -45,6 +46,7 @@ prospettive:
   - parte: Xiongnu
     ruolo: terzo
     sintesi: La steppa è nostra, e la pace ha un prezzo che voi stessi avete accettato.
+    frase: sintesi
     racconto: Controllavano molte oasi e ne ricevevano tributi. Scavi in Mongolia mostrano una società con campi, artigiani e contatti lontani, non solo predoni.
     voce: altrui
     motivi:
@@ -56,6 +58,7 @@ prospettive:
   - parte: Dayuan e le città delle oasi
     ruolo: vittima
     sintesi: I cavalli sono nostri. Perché dovremmo cederli a chi viene armato?
+    frase: sintesi
     racconto: Dayuan contava sulla distanza e sul deserto. Assediata e senza acqua, uccise il proprio re e trattò. Altre oasi dovevano scegliere tra Han e xiongnu, e pagavano comunque.
     voce: altrui
     motivi:
@@ -66,6 +69,7 @@ prospettive:
   - parte: Mercanti e viaggiatori
     ruolo: protagonista
     sintesi: Pochi fanno tutta la strada. Ognuno vende al vicino.
+    frase: sintesi
     racconto: Documenti della stazione di Xuanquan, vicino a Dunhuang, registrano ambascerie da Asia centrale e pasti forniti dallo Stato. Gran parte dei commerci era locale; la seta serviva anche da moneta per pagare i soldati.
     voce: diretta
     motivi:

@@ -36,7 +36,8 @@ bilancio:
 prospettive:
   - parte: "Civili congolesi"
     ruolo: vittima
-    sintesi: "Scappammo undici volte. Alla dodicesima mia madre restò seduta."
+    sintesi: "Siamo fuggiti tante volte, e la guerra ci ha sempre raggiunti."
+    frase: sintesi
     racconto: "Il ginecologo Denis Mukwege, a Bukavu, ha curato decine di migliaia di donne violentate. Dice che curare non basta."
     voce: diretta
     motivi:
@@ -47,7 +48,8 @@ prospettive:
   - parte: "Ruanda e Uganda"
     ruolo: responsabile
     sintesi: "Ci avete lasciati morire nel 1994. Ora ci difendiamo da soli."
-    racconto: "Paul Kagame lo ripete a chi lo accusa. La colpa dell’Occidente gli diede a lungo credito e silenzio."
+    frase: sintesi
+    racconto: "Paul Kagame richiama l’abbandono del 1994 davanti a chi lo accusa. La colpa dell’Occidente gli diede a lungo credito e silenzio."
     voce: diretta
     motivi:
       obiettivi: "Sicurezza, influenza, minerali."
@@ -57,6 +59,7 @@ prospettive:
   - parte: "Profughi hutu"
     ruolo: vittima
     sintesi: "Fuggivamo dagli assassini e gli assassini fuggivano con noi."
+    frase: sintesi
     racconto: "Marie Béatrice Umutesi, sociologa hutu, camminò duemila chilometri. Tra i profughi c’erano colpevoli, e soprattutto donne e bambini."
     voce: diretta
     motivi:
@@ -67,6 +70,7 @@ prospettive:
   - parte: "Tutsi congolesi"
     ruolo: terzo
     sintesi: "Per i congolesi siamo ruandesi, per i ruandesi siamo congolesi."
+    frase: sintesi
     racconto: "I banyamulenge subirono massacri e discorsi d’odio, anche dal governo di Kinshasa nel 1998. Alcune milizie in loro nome ne hanno commessi altri."
     voce: diretta
     motivi:
@@ -76,8 +80,10 @@ prospettive:
     fonti: [testcongo, stearns]
   - parte: "Governo congolese e alleati"
     ruolo: terzo
-    sintesi: "La guerra tornerà da dove è venuta."
-    racconto: "Laurent Kabila, ex guerrigliero e contrabbandiere, firmò contratti minerari già durante la marcia. Fu ucciso da una guardia nel 2001. L’esercito nazionale è tra i responsabili di molte violenze."
+    sintesi: "La guerra sarà portata là da dove è venuta."
+    frase: citazione
+    verificaFrase: "https://mg.co.za/?p=327711"
+    racconto: "Lo disse Laurent Kabila nell’agosto 1998, contro il Ruanda. Ex guerrigliero e contrabbandiere, firmò contratti minerari già durante la marcia. Fu ucciso da una guardia nel 2001. L’esercito nazionale è tra i responsabili di molte violenze."
     voce: diretta
     motivi:
       obiettivi: "Tenere il paese e le rendite."
@@ -87,6 +93,7 @@ prospettive:
   - parte: "Imprese e potenze"
     ruolo: osservatore
     sintesi: "Non sapevamo da dove venisse."
+    frase: sintesi
     racconto: "Dopo le denunce alcune leggi imposero controlli sui minerali. Commercianti belgi, tedeschi, cinesi ne trovarono altri giri."
     voce: diretta
     interessi: "Metalli a basso costo, amici nella regione."

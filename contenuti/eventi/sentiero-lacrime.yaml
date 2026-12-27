@@ -35,6 +35,8 @@ prospettive:
   - parte: "Andrew Jackson e i sostenitori"
     ruolo: responsabile
     sintesi: "Quale uomo buono preferirebbe foreste e qualche migliaio di selvaggi a città e fattorie prospere?"
+    frase: citazione
+    verificaFrase: "https://www.archives.gov/milestone-documents/jacksons-message-to-congress-on-indian-removal"
     racconto: "Così al Congresso nel 1830. Si presentava come un padre severo. Aveva combattuto con alleati cherokee e poi tolse loro la terra."
     voce: diretta
     motivi:
@@ -44,8 +46,10 @@ prospettive:
     fonti: [jackson]
   - parte: "La nazione cherokee"
     ruolo: vittima
-    sintesi: "Siamo privati di tutto, anche del nome di uomini liberi."
-    racconto: "Il capo John Ross raccolse oltre 15.000 firme contro il falso trattato. Le donne cherokee avevano scritto già nel 1818 di essere le madri della terra."
+    sintesi: "Siamo privati di ogni attributo della libertà."
+    frase: citazione
+    verificaFrase: "https://www.pbs.org/wgbh/aia/part4/4h3083t.html"
+    racconto: "Lo scrisse al Congresso nel 1836 il capo John Ross, che raccolse oltre 15.000 firme contro il falso trattato. Le donne cherokee avevano chiesto già nel 1817 e nel 1818 di non cedere altra terra."
     voce: diretta
     motivi:
       obiettivi: "Restare, secondo i trattati."
@@ -55,7 +59,9 @@ prospettive:
   - parte: "Il gruppo del trattato"
     ruolo: terzo
     sintesi: "Ho firmato la mia condanna a morte."
-    racconto: "John Ridge ed Elias Boudinot erano convinti che restare significasse sparire. Nel 1839 furono uccisi da altri cherokee."
+    frase: attribuita
+    verificaFrase: "https://allthingscherokee.com/?p=1685"
+    racconto: "La frase è attribuita al capo Major Ridge. Lui, il figlio John ed Elias Boudinot erano convinti che restare significasse sparire. Nel 1839 furono uccisi da altri cherokee."
     voce: diretta
     motivi:
       obiettivi: "Salvare qualcosa vendendo tutto."
@@ -65,13 +71,16 @@ prospettive:
   - parte: "Soldati e testimoni bianchi"
     ruolo: osservatore
     sintesi: "Li vidi caricare come bestiame su seicentoquarantacinque carri."
-    racconto: "John Burnett, soldato e interprete, scrisse i ricordi a ottant’anni. Il missionario Butler camminò con loro. Il Senato ricevette centinaia di petizioni di donne bianche contrarie."
+    frase: citazione
+    verificaFrase: "https://www.nps.gov/fosm/learn/historyculture/cherokee-round-up.htm"
+    racconto: "Lo scrisse a ottant’anni John Burnett, che si diceva soldato e interprete. Alcuni studiosi dubitano che fosse presente. Il missionario Butler camminò con loro. Il Senato ricevette centinaia di petizioni di donne bianche contrarie."
     voce: diretta
     interessi: "Fermare un’ingiustizia, o almeno raccontarla."
     fonti: [burnett, butler]
   - parte: "Schiavi dei cherokee"
     ruolo: vittima
     sintesi: "Camminavamo anche noi, e portavamo i loro bagagli."
+    frase: sintesi
     racconto: "Circa 1.600 persone schiavizzate vivevano tra i cherokee. Cacciavano, curavano, montavano la guardia durante la marcia. Liberate nel 1866, ottennero la cittadinanza cherokee e la difesero in tribunale fino al 2017."
     voce: altrui
     motivi:

@@ -33,6 +33,7 @@ prospettive:
   - parte: Lega musulmana
     ruolo: vincitore
     sintesi: "Senza uno Stato nostro saremmo rimasti una minoranza per sempre."
+    frase: sintesi
     racconto: "Nel 1940 chiese Stati per le regioni a maggioranza musulmana. Jinnah parlò di due nazioni, ma nell’agosto 1947 promise uguaglianza a ogni fede. Ottenne un Paese più piccolo di quanto sperasse."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Congresso nazionale indiano
     ruolo: vincitore
     sintesi: "La libertà, a un prezzo che non volevamo."
+    frase: sintesi
     racconto: "Nehru celebrò l’appuntamento col destino. I capi del Congresso accettarono la divisione per avere uno Stato forte e subito. Gandhi vi si oppose e passò quei giorni cercando di fermare le violenze."
     voce: diretta
     motivi:
@@ -55,6 +57,7 @@ prospettive:
   - parte: Governo britannico
     ruolo: terzo
     sintesi: "Un trasferimento ordinato di poteri."
+    frase: sintesi
     racconto: "Mountbatten anticipò la partenza di quasi un anno. Londra presentò il ritiro come un successo. Le truppe britanniche ricevettero poche istruzioni per proteggere i civili."
     voce: diretta
     motivi:
@@ -66,6 +69,7 @@ prospettive:
   - parte: Profughi indù, musulmani e sikh
     ruolo: vittima
     sintesi: "Il confine ci è passato in casa."
+    frase: sintesi
     racconto: "Le storie orali parlano di vicini che aiutano e vicini che uccidono, treni pieni di morti, donne uccise dai parenti «per onore». Vittime e assassini si trovano in tutte le comunità."
     voce: diretta
     motivi:

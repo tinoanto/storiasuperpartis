@@ -37,6 +37,8 @@ prospettive:
   - parte: "Bismarck e la Prussia"
     ruolo: vincitore
     sintesi: "Non con i discorsi si decidono le grandi questioni, ma con il ferro e il sangue."
+    frase: citazione
+    verificaFrase: "https://germanhistorydocs.org/de/vom-vormaerz-bis-zur-preussischen-vorherrschaft-1815-1866/ghdi:document-250"
     racconto: "Lo disse nel 1862 a una commissione. Dopo il 1871 si dichiarò sazio e lavorò per la pace, con un sistema di alleanze. Introdusse le prime assicurazioni sociali e perseguitò cattolici e socialisti."
     voce: diretta
     motivi:
@@ -46,8 +48,10 @@ prospettive:
     fonti: [sangue, ems]
   - parte: "Patrioti e liberali tedeschi"
     ruolo: vincitore
-    sintesi: "Che cosa abbiamo fatto per meritare la grazia di vivere questo?"
-    racconto: "Lo scrisse lo storico Sybel, vecchio liberale. Molti perdonarono a Bismarck il disprezzo per il parlamento. Avevano finalmente una patria."
+    sintesi: "Come si merita la grazia di Dio di vivere cose così grandi?"
+    frase: citazione
+    verificaFrase: "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/ghdi:document-605"
+    racconto: "Lo scrisse lo storico Sybel, vecchio liberale, nel gennaio 1871. Molti perdonarono a Bismarck il disprezzo per il parlamento. Avevano finalmente una patria."
     voce: diretta
     motivi:
       obiettivi: "Unità, commercio, orgoglio."
@@ -57,7 +61,9 @@ prospettive:
   - parte: "Francia"
     ruolo: sconfitto
     sintesi: "Pensarci sempre, parlarne mai."
-    racconto: "È una frase di Gambetta sull’Alsazia. Il governo imperiale era entrato in guerra a cuor leggero, parole di un ministro. I prigionieri furono 400.000."
+    frase: attribuita
+    verificaFrase: "https://european-security.com/en/france-germany-the-march-toward-the-abyss-1871-1914-2/"
+    racconto: "È una formula attribuita a Gambetta, sull’Alsazia perduta. Le sue parole nel 1871 furono un po’ diverse. Il governo imperiale era entrato in guerra a cuor leggero, parole di un ministro. I prigionieri furono 400.000."
     voce: diretta
     motivi:
       obiettivi: "Prestigio, poi la rivincita."
@@ -67,7 +73,9 @@ prospettive:
   - parte: "Alsaziani e lorenesi"
     ruolo: vittima
     sintesi: "Dichiariamo nullo un patto che dispone di noi senza il nostro consenso."
-    racconto: "I loro deputati lo lessero all’Assemblea francese nel 1871. Parlavano per lo più un dialetto tedesco e si sentivano francesi. Circa 130.000 o più scelsero di partire."
+    frase: citazione
+    verificaFrase: "https://archives.alsace.eu/media/awcgjtvh/1870_fiche_20_trfrancfort.pdf"
+    racconto: "I loro deputati lo lessero all’Assemblea francese il 1° marzo 1871. Parlavano per lo più un dialetto tedesco e si sentivano francesi. Circa 130.000 o più scelsero di partire."
     voce: diretta
     motivi:
       obiettivi: "Decidere a chi appartenere."
@@ -76,7 +84,8 @@ prospettive:
     fonti: [bordeaux]
   - parte: "Oppositori tedeschi"
     ruolo: osservatore
-    sintesi: "Non un uomo e non un soldo per la conquista."
+    sintesi: "Non un soldo per una guerra di conquista."
+    frase: sintesi
     racconto: "August Bebel e Wilhelm Liebknecht votarono contro l’annessione e furono condannati per alto tradimento. Marx previde che avrebbe gettato la Francia nelle braccia della Russia."
     voce: diretta
     interessi: "Fermarsi alla difesa. Pagarono con la prigione."

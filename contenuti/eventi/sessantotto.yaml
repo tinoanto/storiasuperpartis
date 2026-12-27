@@ -37,6 +37,8 @@ prospettive:
   - parte: "Studenti"
     ruolo: protagonista
     sintesi: "Siate realisti, chiedete l’impossibile."
+    frase: citazione
+    verificaFrase: "https://www.larousse.fr/archives/journaux_annee/1999/113/mai_68_trente_ans_apres"
     racconto: "Lo slogan era sui muri di Parigi. Molti lodavano Mao senza sapere che cosa accadeva in Cina. Le ragazze notarono che le assemblee parlavano di libertà e chiedevano a loro il caffè."
     voce: diretta
     motivi:
@@ -47,6 +49,7 @@ prospettive:
   - parte: "Operai"
     ruolo: protagonista
     sintesi: "Loro volevano la rivoluzione, noi anche mezz’ora di pausa."
+    frase: sintesi
     racconto: "In Francia ottennero il 35 per cento in più sul salario minimo. In Italia l’autunno caldo portò allo Statuto dei lavoratori."
     voce: diretta
     motivi:
@@ -56,7 +59,9 @@ prospettive:
     fonti: [grenelle, passerini]
   - parte: "Cecoslovacchi"
     ruolo: sconfitto
-    sintesi: "Lenin, svegliati, sono impazziti."
+    sintesi: "Lenin, svegliati, Brežnev è impazzito."
+    frase: citazione
+    verificaFrase: "https://paperspast.natlib.govt.nz/newspapers/CHP19680827.2.45"
     racconto: "Lo scrissero sui muri. Lo studente Jan Palach si diede fuoco nel gennaio 1969 contro la rassegnazione. Anche otto cittadini sovietici protestarono sulla Piazza Rossa e finirono in carcere o in manicomio."
     voce: diretta
     motivi:
@@ -66,8 +71,10 @@ prospettive:
     fonti: [praga, palach]
   - parte: "Governi"
     ruolo: vincitore
-    sintesi: "La ricreazione è finita."
-    racconto: "A de Gaulle è attribuita la frase che la riforma sì, il disordine no. Il presidente messicano Díaz Ordaz rivendicò la responsabilità e disse di avere salvato il paese."
+    sintesi: "La riforma sì, il disordine no."
+    frase: attribuita
+    verificaFrase: "https://www.laculturegenerale.com/de-gaulle-la-reforme-oui-la-chienlit-non/"
+    racconto: "Lo disse de Gaulle nel maggio 1968, secondo un suo ministro. Il presidente messicano Díaz Ordaz rivendicò la responsabilità e disse di avere salvato il paese."
     voce: diretta
     motivi:
       obiettivi: "Ordine, prestigio."
@@ -76,7 +83,8 @@ prospettive:
     fonti: [ordaz, suri]
   - parte: "Famiglie e contrari"
     ruolo: terzo
-    sintesi: "Mio figlio in piazza, mio nipote tra i poliziotti."
+    sintesi: "Figli in piazza, e figli tra i poliziotti."
+    frase: sintesi
     racconto: "Pier Paolo Pasolini scrisse in una poesia che i poliziotti erano figli di poveri. Maggioranze silenziose votarono per l’ordine."
     voce: altrui
     motivi:
@@ -87,6 +95,7 @@ prospettive:
   - parte: "Studenti neri e del Sud del mondo"
     ruolo: protagonista
     sintesi: "La vostra rivolta noi la conosciamo da prima."
+    frase: sintesi
     racconto: "A Dakar chiesero borse di studio e un’università meno francese. A Orangeburg volevano entrare in una sala da bowling."
     voce: diretta
     motivi:

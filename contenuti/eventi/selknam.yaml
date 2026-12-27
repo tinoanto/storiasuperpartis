@@ -33,7 +33,8 @@ bilancio:
 prospettive:
   - parte: "Selk’nam"
     ruolo: vittima
-    sintesi: "Ero bambina quando venivano i cacciatori."
+    sintesi: "Fuggivamo di notte davanti ai cacciatori di uomini."
+    frase: sintesi
     racconto: "Lola Kiepja, nata verso il 1874, registrò i canti sciamanici poco prima di morire nel 1966. Federico Echelaite e altri descrissero fughe di notte e corpi senza orecchie."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: "Allevatori e amministratori"
     ruolo: responsabile
     sintesi: "Se rubano le pecore, vanno eliminati."
+    frase: sintesi
     racconto: "MacLennan, detto Maiale rosso, ricevette in dono un orologio per i servizi. Mauricio Braun ammise in giudizio di avere trasferito indigeni e negò di aver ordinato uccisioni. Altri dissero che era una guerra."
     voce: diretta
     motivi:
@@ -54,6 +56,7 @@ prospettive:
   - parte: "Missionari salesiani"
     ruolo: terzo
     sintesi: "Vengono a noi per non essere uccisi, e muoiono tra le nostre mani."
+    frase: sintesi
     racconto: "Il governo cileno diede loro l’isola per vent’anni. Vestirono, battezzarono e fecero lavorare la lana. I diari segnano le morti una a una. Denunciarono le cacce, e ricevettero donazioni dagli allevatori."
     voce: diretta
     motivi:
@@ -63,7 +66,8 @@ prospettive:
     fonti: [salesiani]
   - parte: "Lucas Bridges e altri coloni"
     ruolo: osservatore
-    sintesi: "Erano miei amici, e sapevo chi li uccideva."
+    sintesi: "Li conosceva come amici, e sapeva chi li uccideva."
+    frase: sintesi
     racconto: "Figlio di missionari anglicani, visse tra i selk’nam, ne imparò la lingua e diede loro lavoro nella propria fattoria. Nei ricordi indica gli assassini con nomi coperti."
     voce: diretta
     interessi: "Raccontare, proteggere i propri lavoratori."
@@ -71,7 +75,9 @@ prospettive:
   - parte: "Discendenti"
     ruolo: osservatore
     sintesi: "Siamo vivi e siamo qui."
-    racconto: "In Cile per un secolo si insegnò che erano estinti. L’associazione Covadonga Ona ha ricostruito le famiglie."
+    frase: citazione
+    verificaFrase: "https://www.pressreader.com/usa/the-guardian-usa/20231004/281986087195329"
+    racconto: "Lo dissero i discendenti nel 2023, per il riconoscimento. In Cile per un secolo si insegnò che erano estinti. L’associazione Covadonga Ona ha ricostruito le famiglie."
     voce: diretta
     interessi: "Riconoscimento e verità."
     fonti: [legge]

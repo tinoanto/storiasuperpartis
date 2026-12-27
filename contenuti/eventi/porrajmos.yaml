@@ -35,7 +35,9 @@ prospettive:
   - parte: "Rom e sinti"
     ruolo: vittima
     sintesi: "Ho paura che Auschwitz stia solo dormendo."
-    racconto: "Ceija Stojka, bambina a Birkenau e Bergen-Belsen, dormiva tra i morti per ripararsi dal vento. Il sinto Otto Rosenberg era stato schedato da Eva Justin, che gli era sembrata gentile."
+    frase: citazione
+    verificaFrase: "https://hmd.org.uk/resource/ceija-stojka-chaya-stoyka/"
+    racconto: "Sono parole di Ceija Stojka. Bambina a Birkenau e Bergen-Belsen, dormiva tra i morti per ripararsi dal vento. Il sinto Otto Rosenberg era stato schedato da Eva Justin, che gli era sembrata gentile."
     voce: diretta
     motivi:
       obiettivi: "Restare insieme come famiglia."
@@ -44,8 +46,10 @@ prospettive:
     fonti: [stojka, rosenberg]
   - parte: "Nazisti e alleati"
     ruolo: responsabile
-    sintesi: "La questione zingara va risolta sulla base della razza."
-    racconto: "Himmler voleva conservare qualche gruppo ritenuto puro come curiosità. Gli ordini locali furono spesso più radicali di quelli di Berlino."
+    sintesi: "La questione zingara va affrontata partendo dalla natura di questa razza."
+    frase: citazione
+    verificaFrase: "https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/ghdi:document-5197"
+    racconto: "Così la circolare di Himmler dell’8 dicembre 1938. Himmler voleva conservare qualche gruppo ritenuto puro come curiosità. Gli ordini locali furono spesso più radicali di quelli di Berlino."
     voce: diretta
     motivi:
       obiettivi: "Eliminare i considerati asociali e stranieri."
@@ -54,7 +58,8 @@ prospettive:
     fonti: [himmler, zimmermann]
   - parte: "Scienziati e polizia"
     ruolo: responsabile
-    sintesi: "Le mie indagini sono solo scienza."
+    sintesi: "Il nostro era lavoro scientifico."
+    frase: sintesi
     racconto: "Justin si laureò con uno studio su bambini sinti in un orfanotrofio, poi mandati ad Auschwitz. Dopo la guerra fece la psicologa per la città di Francoforte. L’indagine fu archiviata."
     voce: diretta
     motivi:
@@ -65,7 +70,8 @@ prospettive:
   - parte: "Vicini e autorità del dopoguerra"
     ruolo: terzo
     sintesi: "Furono perseguitati perché asociali, non per razza."
-    racconto: "Così scrisse la Corte federale tedesca nel 1956, negando gli indennizzi. Nel 2016 la sua presidente disse di vergognarsene."
+    frase: sintesi
+    racconto: "È il ragionamento con cui la Corte federale tedesca negò gli indennizzi nel 1956. Nel 2015 la sua presidente definì quella sentenza inaccettabile."
     voce: diretta
     motivi:
       obiettivi: "Non pagare, non ricordare."
@@ -75,6 +81,7 @@ prospettive:
   - parte: "Attivisti"
     ruolo: osservatore
     sintesi: "Non c’è memoria senza di noi."
+    frase: sintesi
     racconto: "Nel 1980 un gruppo di sinti fece lo sciopero della fame a Dachau. Romani Rose, che vi perse tredici familiari, ottenne il riconoscimento."
     voce: diretta
     interessi: "Riconoscimento e fine delle discriminazioni."

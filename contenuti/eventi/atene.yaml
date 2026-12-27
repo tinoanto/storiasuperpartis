@@ -32,8 +32,10 @@ bilancio:
 prospettive:
   - parte: Cittadini democratici
     ruolo: protagonista
-    sintesi: Si chiama democrazia perché governano i molti.
-    racconto: "Molti incarichi erano estratti a sorte, e un vasaio poteva presiedere il consiglio per un giorno. Chi amministrava doveva rendere conto."
+    sintesi: Si chiama democrazia perché governa per i molti, non per i pochi.
+    frase: attribuita
+    verificaFrase: "https://en.wikisource.org/wiki/Pericles%27s_Funeral_Oration_(Jowett)"
+    racconto: "Così Pericle, nel discorso riportato da Tucidide. Molti incarichi erano estratti a sorte, e un vasaio poteva presiedere il consiglio per un giorno. Chi amministrava doveva rendere conto."
     voce: diretta
     motivi:
       obiettivi: "Non essere mai più sotto un tiranno né sotto pochi ricchi."
@@ -44,6 +46,8 @@ prospettive:
   - parte: Donne
     ruolo: vittima
     sintesi: Di quante creature hanno anima e senno, noi siamo la più infelice.
+    frase: attribuita
+    verificaFrase: "https://www.libertarianism.org/columns/ancient-greeces-legacy-liberty-euripides-woes-woman.md"
     racconto: "Lo dice Medea, in versi scritti da un uomo. Una figlia di cittadini passava dalla tutela del padre a quella del marito. Alcune avevano però ruoli religiosi importanti, e le povere lavoravano al mercato."
     voce: altrui
     motivi:
@@ -54,6 +58,8 @@ prospettive:
   - parte: Schiavi e stranieri residenti
     ruolo: vittima
     sintesi: Affittati a un obolo al giorno.
+    frase: citazione
+    verificaFrase: "https://gutenberg.org/files/1179/1179-h/1179-h.htm"
     racconto: "Senofonte dice che Nicia noleggiava mille uomini alle miniere, con l’obbligo di sostituire chi moriva. Tucidide parla di oltre 20.000 schiavi fuggiti quando Sparta si insediò in Attica."
     voce: altrui
     motivi:
@@ -64,6 +70,8 @@ prospettive:
   - parte: Città alleate e Melo
     ruolo: sconfitto
     sintesi: Vi chiediamo di restare neutrali, amici di entrambi.
+    frase: attribuita
+    verificaFrase: "https://sourcebooks.web.fordham.edu/ancient/thuc-melian.asp"
     racconto: "Così i Meli nel dialogo di Tucidide. Mitilene, ribelle nel 427, fu quasi sterminata: l’assemblea votò la strage e il giorno dopo cambiò idea in parte."
     voce: altrui
     motivi:
@@ -75,6 +83,7 @@ prospettive:
   - parte: Avversari della democrazia
     ruolo: terzo
     sintesi: La folla decide per sé, non per il bene.
+    frase: sintesi
     racconto: "Un libello anonimo ammette però che il sistema funziona, perché chi muove le navi ha il potere. Nel 411 e nel 404 gruppi di ricchi presero il governo. I Trenta uccisero circa 1.500 persone."
     voce: diretta
     motivi:

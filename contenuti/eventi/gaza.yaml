@@ -39,6 +39,7 @@ prospettive:
   - parte: Palestinesi di Gaza
     ruolo: vittima
     sintesi: "Ci tolgono la vita, le case e la possibilità di restare."
+    frase: sintesi
     racconto: "Diari e testimonianze raccontano famiglie intere uccise, sfollamenti ripetuti, fame e ospedali distrutti. Per molti è una nuova Nakba, la perdita della terra del 1948. Le opinioni su Hamas sono divise: nel 2025 ci furono proteste contro il movimento, e i sondaggi ne mostrano il calo."
     voce: diretta
     motivi:
@@ -50,6 +51,7 @@ prospettive:
   - parte: Israeliani colpiti il 7 ottobre
     ruolo: vittima
     sintesi: "Ci hanno massacrati nelle case e a una festa, e hanno portato via i nostri cari."
+    frase: sintesi
     racconto: "Sopravvissuti e famiglie raccontano uccisioni nei kibbutz, al festival Nova e sulle strade, violenze sessuali e mesi di prigionia. Molti familiari degli ostaggi chiesero un accordo che fermasse la guerra; altri sostennero la pressione militare."
     voce: diretta
     motivi:
@@ -61,6 +63,7 @@ prospettive:
   - parte: Governo e forze armate di Israele
     ruolo: responsabile
     sintesi: "È una guerra di difesa contro Hamas, non contro i palestinesi."
+    frase: sintesi
     racconto: "Il governo afferma di aver avvisato i civili, fatto entrare aiuti e colpito un nemico che opera tra la popolazione e sotto le case. Chiama l’accusa di genocidio una menzogna. Le inchieste oppongono la scala delle uccisioni, il blocco degli aiuti e dichiarazioni pubbliche di ministri e comandanti."
     voce: diretta
     motivi:
@@ -72,6 +75,7 @@ prospettive:
   - parte: Hamas e gli altri gruppi armati
     ruolo: responsabile
     sintesi: "Un atto di resistenza all’occupazione e al blocco."
+    frase: sintesi
     racconto: "In un documento del 2024 Hamas presentò l’attacco come risposta all’occupazione, al blocco e alle minacce ad al-Aqsa. Negò di aver preso di mira i civili e parlò di «errori». Le inchieste dell’ONU e di Amnesty lo smentiscono: i civili furono uccisi e rapiti deliberatamente."
     voce: diretta
     motivi:
@@ -83,7 +87,9 @@ prospettive:
   - parte: Governo degli Stati Uniti
     ruolo: terzo
     sintesi: "Israele ha il diritto di difendersi."
-    racconto: "Washington ha fornito armi e protezione diplomatica sotto due presidenti di partiti opposti, e insieme ha mediato le tregue. Ha motivato i veti dicendo che i testi non condannavano Hamas. Nel 2026 è intervenuta all’Aia a sostegno di Israele."
+    frase: citazione
+    verificaFrase: "https://www.govinfo.gov/content/pkg/DCPD-202300884/html/DCPD-202300884.htm"
+    racconto: "Lo disse il presidente Biden il 7 ottobre 2023. Washington ha fornito armi e protezione diplomatica sotto due presidenti di partiti opposti, e insieme ha mediato le tregue. Ha motivato i veti dicendo che i testi non condannavano Hamas. Nel 2026 è intervenuta all’Aia a sostegno di Israele."
     voce: diretta
     motivi:
       obiettivi: "Proteggere un alleato strategico, liberare gli ostaggi, conservare influenza nella regione."
@@ -94,6 +100,7 @@ prospettive:
   - parte: Chi indaga e giudica
     ruolo: osservatore
     sintesi: "Stessi fatti, una parola contesa: genocidio."
+    frase: sintesi
     racconto: "Lo affermano la commissione d’inchiesta dell’ONU, Amnesty, B’Tselem e, con un voto a cui partecipò il 28% dei membri, l’associazione internazionale degli studiosi di genocidio. Lo negano altri studiosi, per i quali l’intento non è dimostrato. La Corte penale internazionale ha emesso mandati di arresto per crimini di guerra e contro l’umanità, non per genocidio."
     voce: diretta
     interessi: "Tribunali e organizzazioni applicano il diritto, ma sono anch’essi accusati di parzialità, da una parte e dall’altra. Contano le prove che portano, non solo la firma."

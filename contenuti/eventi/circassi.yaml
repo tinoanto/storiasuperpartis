@@ -33,8 +33,10 @@ bilancio:
 prospettive:
   - parte: Circassi
     ruolo: vittima
-    sintesi: "Ci tolgono la terra che i nostri padri hanno sempre avuto."
-    racconto: "Nel 1864 i capi scrissero alla regina Vittoria che i russi uccidevano anche donne e bambini, e chiesero aiuto. I canti e i racconti della diaspora ricordano le navi e la costa coperta di morti."
+    sintesi: "Dalla creazione del mondo la Circassia è la nostra casa e il nostro Paese."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/A_Petition_from_Circassian_leaders_to_Her_Majesty_Queen_Victoria"
+    racconto: "Così i capi scrissero alla regina Vittoria nel 1864. Dissero che i russi uccidevano anche donne e bambini, e chiesero aiuto. I canti e i racconti della diaspora ricordano le navi e la costa coperta di morti."
     voce: diretta
     motivi:
       obiettivi: "Restare liberi nelle proprie valli."
@@ -45,6 +47,7 @@ prospettive:
   - parte: Comandi e governo russi
     ruolo: responsabile
     sintesi: "La costa deve essere russa, con abitanti russi."
+    frase: sintesi
     racconto: "Generali e funzionari descrissero il piano nei loro scritti con franchezza. Fadeev spiegò che la terra serviva allo Stato, gli abitanti no. Berže, che lavorava per l’amministrazione, descrisse con orrore i corpi sulla spiaggia di Novorossijsk."
     voce: diretta
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: Impero ottomano
     ruolo: terzo
     sintesi: "Accogliamo i fratelli musulmani, e ci servono."
+    frase: sintesi
     racconto: "Aprì le porte e assegnò terre in Anatolia, nei Balcani e nelle province arabe. L’accoglienza fu travolta: nei porti si moriva di tifo e vaiolo, e famiglie disperate vendettero figli come schiavi. Alcuni gruppi armati circassi compirono poi violenze contro cristiani dei Balcani."
     voce: diretta
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: Gran Bretagna
     ruolo: osservatore
     sintesi: "Commozione in Parlamento, nessun intervento."
+    frase: sintesi
     racconto: "Consoli e deputati descrissero la strage dei profughi. Per anni agenti britannici avevano incoraggiato la resistenza contro la Russia; al momento decisivo il governo non agì."
     voce: diretta
     interessi: "Frenare la Russia verso l’India e il Mediterraneo, senza una nuova guerra."

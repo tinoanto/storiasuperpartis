@@ -34,7 +34,8 @@ bilancio:
 prospettive:
   - parte: Yoritomo e i suoi vassalli
     ruolo: vincitore
-    sintesi: Combatto, e chiedo la terra che mi spetta.
+    sintesi: Combattiamo, e chiediamo la terra che ci spetta.
+    frase: sintesi
     racconto: "Takezaki Suenaga, reduce contro i mongoli, andò fino a Kamakura a pretendere la ricompensa e fece dipingere le proprie imprese. La fedeltà era un contratto: servizio in cambio di terre."
     voce: diretta
     motivi:
@@ -45,6 +46,8 @@ prospettive:
   - parte: Corte di Kyoto e Taira
     ruolo: sconfitto
     sintesi: I superbi non durano, sono come il sogno di una notte di primavera.
+    frase: citazione
+    verificaFrase: "https://wwwres.meijigakuin.ac.jp/~pmjs/resources/bungo/09_heike.html"
     racconto: "Così si apre lo Heike monogatari, cantato da monaci ciechi. Compiange i vinti, e in parte li giudica puniti per l’arroganza."
     voce: altrui
     motivi:
@@ -54,7 +57,9 @@ prospettive:
     fonti: [heike]
   - parte: Contadini
     ruolo: vittima
-    sintesi: Vi taglieremo le orecchie, vi raderemo il naso.
+    sintesi: Vi taglieremo le orecchie e il naso.
+    frase: citazione
+    verificaFrase: "https://tokyo-metro-u.repo.nii.ac.jp/record/8927/files/20011-049-001.pdf"
     racconto: "Così li minacciava l’intendente, scrissero nel 1275 gli abitanti di Ategawa in una denuncia dalla grafia incerta. Le donne prese in ostaggio, dicono, sarebbero state legate e rasate come monache. Chiedevano di non dover lavorare per due padroni."
     voce: diretta
     motivi:
@@ -65,6 +70,8 @@ prospettive:
   - parte: Riformatori buddhisti
     ruolo: osservatore
     sintesi: Se si salva il buono, tanto più il malvagio.
+    frase: attribuita
+    verificaFrase: "https://themathesontrust.org/papers/fareasternreligions/Tannisho-Unno.pdf"
     racconto: "La frase è attribuita a Shinran. In anni di guerra e carestia monaci come lui, Honen e Nichiren portarono la salvezza a pescatori, donne e guerrieri, cioè a chi uccideva per mestiere. Più di uno fu esiliato."
     voce: diretta
     interessi: "Aprire a tutti una religione fino ad allora vicina a nobili e grandi templi."

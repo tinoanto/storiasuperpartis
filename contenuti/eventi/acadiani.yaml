@@ -32,8 +32,10 @@ bilancio:
 prospettive:
   - parte: "Acadiani"
     ruolo: vittima
-    sintesi: "Abbiamo sempre rispettato il giuramento, e ci punite per non averne fatto un altro."
-    racconto: "Nelle petizioni ricordano quarant’anni di neutralità promessa. Dal molo, scrisse Winslow, le donne salivano pregando, cantando, piangendo. Famiglie furono divise tra colonie diverse."
+    sintesi: "Abbiamo sempre contato sul nostro giuramento di fedeltà, e non ne faremo un altro."
+    frase: citazione
+    verificaFrase: "https://ecampusontario.pressbooks.pub/app/uploads/sites/2905/2022/09/Translation-of-the-Pisiquid.pdf"
+    racconto: "Così risposero i delegati a Halifax nel luglio 1755. Winslow scrisse che i giovani andavano alle navi pregando, cantando, piangendo, tra donne e bambini in ginocchio. Famiglie furono divise tra colonie diverse."
     voce: diretta
     motivi:
       obiettivi: "Restare sulle dighe dei padri, non combattere."
@@ -43,7 +45,9 @@ prospettive:
   - parte: "Governatore Lawrence e coloni"
     ruolo: responsabile
     sintesi: "Un nobile e grande progetto."
-    racconto: "Così un giornale coloniale chiamò il piano. Lawrence scriveva di territori tra i migliori del mondo, liberati per buoni sudditi."
+    frase: citazione
+    verificaFrase: "https://journals.lib.unb.ca/index.php/Acadiensis/article/download/5726/11196?inline=1"
+    racconto: "Così un giornale coloniale chiamò il piano. Lawrence scriveva di buone terre, da dare a coltivatori inglesi."
     voce: diretta
     motivi:
       obiettivi: "Sicurezza e terra."
@@ -53,6 +57,8 @@ prospettive:
   - parte: "John Winslow"
     ruolo: responsabile
     sintesi: "Un compito molto sgradevole alla mia natura."
+    frase: citazione
+    verificaFrase: "https://voi.lib.unb.ca/en/node/616"
     racconto: "Lo disse agli uomini mentre li arrestava. Nel diario annota pena, conti e ordini. Fece bruciare centinaia di edifici."
     voce: diretta
     motivi:
@@ -62,7 +68,9 @@ prospettive:
     fonti: [winslow]
   - parte: "Mi’kmaq"
     ruolo: vittima
-    sintesi: "Questa terra Dio me l’ha data, e tu ci costruisci una fortezza."
+    sintesi: "Il luogo dove costruisci una fortezza mi appartiene. Io sono uscito da questa terra come l’erba."
+    frase: citazione
+    verificaFrase: "https://www.thecanadianencyclopedia.ca/en/article/peace-and-friendship-treaties"
     racconto: "Lo scrissero a Cornwallis nel 1749. Nascosero fuggitivi acadiani e combatterono. Lo storico mi’kmaq Daniel Paul ha portato la vicenda delle taglie nel dibattito pubblico."
     voce: diretta
     motivi:

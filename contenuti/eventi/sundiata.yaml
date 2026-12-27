@@ -33,6 +33,7 @@ prospettive:
   - parte: Sundiata e i clan del Manden
     ruolo: vincitore
     sintesi: Il leone si alza e cammina.
+    frase: sintesi
     racconto: "Il bambino deriso si solleva piegando una sbarra di ferro. Esule con la madre Sogolon, torna quando il suo popolo lo chiama. La sorella scopre il segreto del nemico e rende possibile la vittoria."
     voce: diretta
     motivi:
@@ -44,6 +45,7 @@ prospettive:
   - parte: Sumanguru e i soso
     ruolo: sconfitto
     sintesi: Anch’io volevo un regno senza mercanti di uomini.
+    frase: sintesi
     racconto: "L’epopea lo dipinge come un mostro. Un griot, Wa Kamissoko, racconta invece che voleva fermare la vendita di schiavi e che i nobili del Manden gli risero in faccia, perché era un fabbro. Tradizioni di fabbri lo onorano come antenato."
     voce: altrui
     motivi:
@@ -55,13 +57,16 @@ prospettive:
   - parte: Griot
     ruolo: osservatore
     sintesi: Noi siamo i sacchi delle parole.
-    racconto: "Custodi di memoria per professione, adattano il racconto a chi ascolta. Ogni famiglia ha la propria versione. Ogni sette anni a Kangaba se ne recita una in segreto."
+    frase: citazione
+    verificaFrase: "https://litcharts.com/lit/sundiata/summary"
+    racconto: "Così parla il griot Mamadou Kouyaté nel libro di Niane, del 1960. Custodi di memoria per professione, i griot adattano il racconto a chi ascolta. Ogni famiglia ha la propria versione. Ogni sette anni a Kangaba se ne recita una in segreto."
     voce: diretta
     interessi: "Conservare la storia, e anche il prestigio delle famiglie che li ospitano."
     fonti: [epopea, jansen]
   - parte: Popoli sottomessi e schiavi
     ruolo: vittima
     sintesi: Nell’epopea siamo il bottino.
+    frase: sintesi
     racconto: "Il canto parla di villaggi distrutti e di clan ridotti a servizio. Ibn Battuta, un secolo dopo, vide molti schiavi a corte e donne schiave costrette a presentarsi nude."
     voce: altrui
     motivi:

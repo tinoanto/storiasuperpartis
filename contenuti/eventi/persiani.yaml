@@ -34,8 +34,10 @@ bilancio:
 prospettive:
   - parte: Ciro e Dario
     ruolo: vincitore
-    sintesi: Per la grazia di Ahura Mazda sono re di molti popoli.
-    racconto: Ciro si presentò a ogni popolo con il linguaggio del suo dio. Dario fece scolpire delegazioni che portano doni tenendosi per mano. Molti storici sospettano che l’impostore da lui ucciso fosse davvero il fratello del re Cambise.
+    sintesi: Per grazia di Ahura Mazda io sono re.
+    frase: citazione
+    verificaFrase: "https://livius.org/sources/content/behistun-persian-text/behistun-t-02"
+    racconto: Così Dario nell’iscrizione di Bisotun. Ciro si presentò a ogni popolo con il linguaggio del suo dio. Dario fece scolpire delegazioni che portano doni tenendosi per mano. Molti storici sospettano che l’impostore da lui ucciso fosse davvero il fratello del re Cambise.
     voce: diretta
     motivi:
       obiettivi: "Tributi, sicurezza delle strade, gloria della dinastia."
@@ -46,6 +48,7 @@ prospettive:
   - parte: Popoli sottomessi e ribelli
     ruolo: sconfitto
     sintesi: Lui li chiama bugiardi. Noi li chiamavamo re.
+    frase: sintesi
     racconto: Nel 522 si sollevarono Babilonia, Elam, Media e la stessa Persia. L’Egitto si liberò per circa sessant’anni nel IV secolo. Alcuni funzionari locali, come l’egizio Udjahorresnet, scelsero di collaborare e ottennero la cura dei templi.
     voce: diretta
     motivi:
@@ -55,7 +58,9 @@ prospettive:
     fonti: [bisotun, udjahorresnet, briant]
   - parte: Comunità giudaica
     ruolo: terzo
-    sintesi: Ciro è l’unto del Signore.
+    sintesi: Dice il Signore al suo unto, a Ciro.
+    frase: citazione
+    verificaFrase: "https://biblehub.com/isaiah/45-1.htm"
     racconto: Il libro di Isaia dà a un re straniero il titolo di messia. Esdra gli attribuisce l’ordine di ricostruire il tempio. Il Cilindro non nomina i giudei, ma quella politica è compatibile con il testo.
     voce: diretta
     motivi:
@@ -66,6 +71,7 @@ prospettive:
   - parte: Autori greci
     ruolo: osservatore
     sintesi: Noi liberi, loro sudditi di uno solo.
+    frase: sintesi
     racconto: Eschilo ed Erodoto combatterono o vissero le guerre persiane. Erodoto ammira però molte usanze persiane. Senofonte fece di Ciro il modello del buon re.
     voce: diretta
     interessi: "Definivano sé stessi per contrasto, mentre le loro città avevano schiavi. Greci d’Asia combatterono per la Persia."
@@ -73,6 +79,7 @@ prospettive:
   - parte: Lavoratori di Persepoli
     ruolo: vittima
     sintesi: Una razione d’orzo, lontano da casa.
+    frase: sintesi
     racconto: Le tavolette chiamano kurtash gruppi di egizi, traci, ionici, lici e altri. Le madri ricevevano una razione in più dopo il parto, maggiore se il figlio era maschio. Se fossero schiavi, coscritti o salariati è discusso.
     voce: altrui
     motivi:

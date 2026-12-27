@@ -28,6 +28,7 @@ prospettive:
   - parte: Califfi e mecenati
     ruolo: protagonista
     sintesi: "Il sapere dei popoli ora parla arabo."
+    frase: sintesi
     racconto: "Un racconto fa apparire Aristotele in sogno ad al-Ma’mun. Gutas mostra che il movimento era iniziato prima, e sostenuto da un’intera élite, non da un solo sovrano."
     voce: altrui
     motivi:
@@ -38,7 +39,9 @@ prospettive:
   - parte: Traduttori e scienziati
     ruolo: protagonista
     sintesi: "Non vergogniamoci della verità, da qualunque popolo venga."
-    racconto: "La frase riprende un’idea di al-Kindi, il primo filosofo in lingua araba. Hunayn racconta viaggi alla ricerca di un manoscritto di Galeno, e anche invidie e intrighi di corte."
+    frase: citazione
+    verificaFrase: "https://plato.stanford.edu/entries/al-kindi/"
+    racconto: "Lo scrisse al-Kindi, il primo filosofo in lingua araba. Hunayn racconta viaggi alla ricerca di un manoscritto di Galeno, e anche invidie e intrighi di corte."
     voce: diretta
     motivi:
       obiettivi: "Capire, guarire, guadagnare e farsi un nome."
@@ -48,6 +51,7 @@ prospettive:
   - parte: Studiosi religiosi prudenti
     ruolo: terzo
     sintesi: "Non tutto ciò che è antico è utile alla fede."
+    frase: sintesi
     racconto: "Alcuni diffidavano della filosofia e del potere che la usava. Ibn Hanbal fu imprigionato e frustato per aver respinto la dottrina ufficiale. Medicina e astronomia furono invece accettate da quasi tutti."
     voce: diretta
     motivi:
@@ -59,6 +63,7 @@ prospettive:
   - parte: Europa latina
     ruolo: osservatore
     sintesi: "Abbiamo riscoperto i Greci. Tramite gli Arabi."
+    frase: sintesi
     racconto: "Dal XII secolo a Toledo e in Sicilia le opere arabe furono tradotte in latino. Più tardi molti umanisti le descrissero come un semplice contenitore del sapere greco."
     voce: altrui
     interessi: "Rivendicare un’eredità diretta dalla Grecia, riducendo il debito verso il mondo islamico."

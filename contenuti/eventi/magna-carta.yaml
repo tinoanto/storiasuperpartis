@@ -34,6 +34,7 @@ prospettive:
   - parte: Baroni ribelli
     ruolo: protagonista
     sintesi: Anche il re sta sotto la legge.
+    frase: sintesi
     racconto: "Si chiamarono esercito di Dio e della santa Chiesa. Molti avevano debiti con la corona o parenti uccisi. Prevedevano 25 di loro con il diritto di fare guerra al re inadempiente."
     voce: diretta
     motivi:
@@ -43,8 +44,9 @@ prospettive:
     fonti: [carta, articoli]
   - parte: Re Giovanni
     ruolo: sconfitto
-    sintesi: Mi avete dato venticinque sovrani.
-    racconto: "La frase è di un cronista ostile. Amministratore instancabile, viaggiava e giudicava di persona. Mandò subito a chiedere aiuto al papa, suo signore feudale dal 1213."
+    sintesi: Un re non può avere venticinque baroni sopra di sé.
+    frase: sintesi
+    racconto: "Amministratore instancabile, viaggiava e giudicava di persona. Mandò subito a chiedere aiuto al papa, suo signore feudale dal 1213."
     voce: altrui
     motivi:
       obiettivi: "Riavere la Normandia e l’autorità dei padri."
@@ -55,6 +57,7 @@ prospettive:
   - parte: Contadini non liberi
     ruolo: terzo
     sintesi: La libertà di chi ci possiede.
+    frase: sintesi
     racconto: "Erano forse metà della popolazione. La carta tutela i loro attrezzi dalle multe del re, non dal padrone. Vi fecero comunque appello: nel 1381 e dopo, comunità rurali citarono carte antiche contro i signori."
     voce: altrui
     motivi:
@@ -65,6 +68,7 @@ prospettive:
   - parte: Ebrei d’Inghilterra
     ruolo: vittima
     sintesi: Il re ci prende il denaro, i baroni ce ne danno la colpa.
+    frase: sintesi
     racconto: "Considerati proprietà della corona, potevano far poco altro che prestare denaro, e i crediti finivano spesso al re. Nel 1210 Giovanni li aveva imprigionati e torturati per averne. Nel maggio 1215 i ribelli saccheggiarono le loro case a Londra."
     voce: altrui
     motivi:

@@ -33,8 +33,10 @@ bilancio:
 prospettive:
   - parte: "Indipendentisti coreani"
     ruolo: vittima
-    sintesi: "Dichiariamo che la Corea è uno Stato indipendente e i coreani un popolo libero."
-    racconto: "Il testo del 1919 non chiede vendetta e offre amicizia al Giappone. La studentessa Yu Gwan-sun morì in carcere a diciassette anni. Altri scelsero le bombe, l’esilio, la guerriglia in Manciuria."
+    sintesi: "Dichiariamo che la Corea è uno Stato indipendente e i coreani un popolo che si governa da sé."
+    frase: citazione
+    verificaFrase: "https://globalpeace.org/article/march-1-1919-korean-declaration-of-independence/"
+    racconto: "Così la dichiarazione del 1° marzo 1919. Il testo non chiede vendetta e offre amicizia al Giappone. La studentessa Yu Gwan-sun morì in carcere a diciassette anni. Altri scelsero le bombe, l’esilio, la guerriglia in Manciuria."
     voce: diretta
     motivi:
       obiettivi: "Indipendenza."
@@ -43,8 +45,10 @@ prospettive:
     fonti: [dichiarazione, bak]
   - parte: "Governo giapponese"
     ruolo: responsabile
-    sintesi: "Impartialità e uguale benevolenza."
-    racconto: "Era la formula imperiale. Molti funzionari credevano davvero di portare igiene e istruzione. Il governatore Terauchi faceva portare la spada anche ai maestri."
+    sintesi: "Tutti uguali sotto lo sguardo dell’imperatore."
+    frase: citazione
+    verificaFrase: "https://scalar.chass.ncsu.edu/bodies-and-structures-2/all-equal-under-the-emperors-gaze.3"
+    racconto: "Era una formula ufficiale dell’impero. Molti funzionari credevano davvero di portare igiene e istruzione. Il governatore Terauchi faceva portare la spada anche ai maestri."
     voce: diretta
     motivi:
       obiettivi: "Sicurezza contro la Russia, riso, manodopera."
@@ -53,8 +57,10 @@ prospettive:
     fonti: [annessione, caprio]
   - parte: "Coreani che collaborarono"
     ruolo: terzo
-    sintesi: "Pensavo che il mio popolo si salvasse diventando altro."
-    racconto: "Lo scrittore Yi Kwang-su aveva scritto la prima dichiarazione d’indipendenza a Tokyo. Vent’anni dopo invitava i giovani ad arruolarsi. Nel 1949 si disse colpevole per amore della nazione."
+    sintesi: "Ho collaborato per la nazione, non potevo fare altro."
+    frase: citazione
+    verificaFrase: "https://www.khan.co.kr/article/201411022202305/amp"
+    racconto: "Lo scrittore Yi Kwang-su aveva scritto la prima dichiarazione d’indipendenza a Tokyo. Vent’anni dopo invitava i giovani ad arruolarsi. Dopo la liberazione si difese con queste parole. Nel 1949 fu arrestato."
     voce: diretta
     motivi:
       obiettivi: "Istruzione, carriera, sopravvivenza."
@@ -63,8 +69,10 @@ prospettive:
     fonti: [yi]
   - parte: "Lavoratori e donne forzate"
     ruolo: vittima
-    sintesi: "Volevo che qualcuno sapesse che cosa ci hanno fatto."
-    racconto: "Kim Hak-sun parlò nel 1991, prima tra le donne coreane a farlo in pubblico. Altri raccontarono l’isola miniera di Hashima, da cui non si poteva scappare."
+    sintesi: "La prova sono io, che sono viva."
+    frase: citazione
+    verificaFrase: "https://www.khan.co.kr/article/202108131044001"
+    racconto: "Lo disse Kim Hak-sun nel 1991, prima tra le donne coreane a parlarne in pubblico. Altri raccontarono l’isola miniera di Hashima, da cui non si poteva scappare."
     voce: diretta
     motivi:
       obiettivi: "Riconoscimento e scuse."
@@ -73,7 +81,8 @@ prospettive:
     fonti: [kim, mobilitazione]
   - parte: "Giapponesi critici"
     ruolo: osservatore
-    sintesi: "Siamo noi ad aver fatto infelici i coreani."
+    sintesi: "Non possiamo tacere su ciò che il Giappone fa in Corea."
+    frase: sintesi
     racconto: "Yanagi Muneyoshi, studioso d’arte, scrisse in loro difesa nel 1919 e salvò una porta del palazzo di Seul. L’avvocato Fuse Tatsuji difese gli indipendentisti in tribunale."
     voce: diretta
     interessi: "Rispetto e giustizia."

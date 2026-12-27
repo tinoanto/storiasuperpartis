@@ -34,7 +34,9 @@ bilancio:
 prospettive:
   - parte: "James Cook e gli scienziati"
     ruolo: protagonista
-    sintesi: "Portiamo loro malattie e bisogni che non conoscevano."
+    sintesi: "Portiamo loro bisogni, e forse malattie, che prima non conoscevano."
+    frase: citazione
+    verificaFrase: "https://www.spectator.com.au/2024/04/alone-and-defenceless-the-tragic-death-of-captain-cook/"
     racconto: "Lo scrisse nel 1773 sui maori, e aggiunse di dirgli qualcuno che cosa avessero guadagnato gli indigeni d’America. Cercò di evitare violenze. Nel terzo viaggio, malato, fece bruciare case e tagliare orecchie per furti."
     voce: diretta
     motivi:
@@ -44,7 +46,8 @@ prospettive:
     fonti: [cook]
   - parte: "Tupaia e i tahitiani"
     ruolo: terzo
-    sintesi: "Conosco le isole, e nessuno mi chiede come."
+    sintesi: "Conosceva le isole, e pochi gli chiesero come."
+    frase: sintesi
     racconto: "Nobile di Raiatea in esilio, trattava per gli inglesi con popoli lontani migliaia di chilometri che capivano la sua lingua. I maori ricordarono il suo nome più di quello di Cook."
     voce: diretta
     motivi:
@@ -56,6 +59,7 @@ prospettive:
   - parte: "Maori e aborigeni australiani"
     ruolo: vittima
     sintesi: "Vennero, spararono, e chiamarono baia della Povertà la nostra terra."
+    frase: sintesi
     racconto: "Te Maro fu il primo ucciso, mentre forse compiva un rito di sfida. A Botany Bay due uomini gwegal si opposero allo sbarco con le lance e furono feriti. Cook scrisse poi che gli aborigeni gli parevano più felici degli europei."
     voce: altrui
     motivi:
@@ -66,6 +70,7 @@ prospettive:
   - parte: "Hawaiani"
     ruolo: terzo
     sintesi: "Lo onorammo come si onora un grande capo."
+    frase: sintesi
     racconto: "Lo storico hawaiano Kamakau racconta che fu accolto nei giorni del dio Lono e che portò la sifilide. Le ossa furono trattate con il rispetto riservato ai re e in parte restituite."
     voce: diretta
     motivi:

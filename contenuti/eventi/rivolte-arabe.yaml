@@ -37,6 +37,8 @@ prospettive:
   - parte: "Manifestanti"
     ruolo: protagonista
     sintesi: "Il popolo vuole la caduta del regime."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Ash-shab_yurid_isqat_an-nizam"
     racconto: "Lo slogan veniva da un verso tunisino. L’egiziana Asmaa Mahfouz invitò gli uomini a scendere in piazza se avevano onore. Alcune donne furono aggredite in quella stessa piazza."
     voce: diretta
     motivi:
@@ -47,6 +49,7 @@ prospettive:
   - parte: "Regimi"
     ruolo: vincitore
     sintesi: "Io o il caos."
+    frase: sintesi
     racconto: "Gheddafi promise di cercare i ribelli casa per casa. Il re del Marocco cambiò la costituzione e mantenne il trono."
     voce: diretta
     motivi:
@@ -57,6 +60,7 @@ prospettive:
   - parte: "Fratelli musulmani e islamisti"
     ruolo: sconfitto
     sintesi: "Abbiamo aspettato ottant’anni."
+    frase: sintesi
     racconto: "Vinsero molte elezioni perché erano organizzati e aiutavano i poveri. In Egitto Morsi si diede poteri straordinari. In Tunisia Ennahda accettò di lasciare il governo."
     voce: diretta
     motivi:
@@ -67,6 +71,7 @@ prospettive:
   - parte: "Militari e loro sostenitori"
     ruolo: vincitore
     sintesi: "Abbiamo salvato l’Egitto dalla guerra civile."
+    frase: sintesi
     racconto: "Milioni di egiziani avevano davvero manifestato contro Morsi. Molti approvarono Rabaa, e finirono poi in carcere a loro volta."
     voce: diretta
     motivi:
@@ -76,8 +81,10 @@ prospettive:
     fonti: [rabaa, lynch]
   - parte: "Occidente, Golfo, Turchia"
     ruolo: terzo
-    sintesi: "Siamo dalla parte giusta della storia."
-    racconto: "Lo disse Obama, dopo molte esitazioni. Parigi offrì a Ben Ali aiuto per l’ordine pubblico. Doha pagò alcuni, Riad e Abu Dhabi altri."
+    sintesi: "Siamo stati dalla parte giusta della storia."
+    frase: citazione
+    verificaFrase: "https://www.npr.org/2011/02/15/133779423/obama-u-s-is-on-right-side-of-history-in-mideast"
+    racconto: "Lo disse Obama il 15 febbraio 2011, dopo molte esitazioni. Parigi offrì a Ben Ali aiuto per l’ordine pubblico. Doha pagò alcuni, Riad e Abu Dhabi altri."
     voce: diretta
     motivi:
       obiettivi: "Alleati, gas, influenza, meno profughi."
@@ -86,8 +93,10 @@ prospettive:
     fonti: [wikileaks, libiauk]
   - parte: "Migranti africani in Libia"
     ruolo: vittima
-    sintesi: "Mi vendettero due volte."
-    racconto: "Con la guerra i neri furono accusati di essere mercenari e uccisi a Tawergha e altrove. Poi vennero i centri di detenzione, pagati anche dall’Europa."
+    sintesi: "Sono stato venduto due volte."
+    frase: citazione
+    verificaFrase: "https://www.newsweek.com/libya-eu-migrants-malta-declaration-slaves-583616"
+    racconto: "Lo raccontò a Lampedusa un giovane della Guinea. Con la guerra i neri furono accusati di essere mercenari e uccisi a Tawergha e altrove. Poi vennero i centri di detenzione, pagati anche dall’Europa."
     voce: diretta
     motivi:
       obiettivi: "Lavorare, partire."
@@ -114,7 +123,7 @@ conseguenze:
     - {testo: "Una seconda ondata nel 2019 attraversa Algeria, Sudan, Iraq e Libano.", fonti: [achcar]}
 lettura:
   testo:
-    - "La madre di Bouazizi disse che il figlio non era un martire della politica, era un uomo umiliato. Poi vennero da tutto il mondo a chiederle che cosa significasse. Lei continuava a parlare della bilancia."
+    - "La madre di Bouazizi disse che a spingerlo non era stata la povertà, ma l’umiliazione. Gli avevano portato via la merce e la bilancia."
     - "Un egiziano che applaudì i soldati nel 2013 non voleva una strage, voleva che finisse la paura. Oggi non può scriverlo. I dittatori avevano detto o noi o il caos, e si diedero da fare perché fosse vero."
   fonti: [bouazizi, tahrir, rabaa, undp, lynch]
 collegati:

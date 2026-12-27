@@ -34,6 +34,7 @@ prospettive:
   - parte: Re e nobili maya
     ruolo: sconfitto
     sintesi: I nostri antenati parlano attraverso di noi.
+    frase: sintesi
     racconto: Fecero scrivere nascite, guerre, prigionieri sacrificati e cerimonie. Quasi mai ammisero sconfitte o carestie. Poi le iscrizioni si interrompono.
     voce: diretta
     motivi:
@@ -45,6 +46,7 @@ prospettive:
   - parte: Contadini e artigiani
     ruolo: vittima
     sintesi: Il mais non cresce più. Andiamo dove c’è acqua.
+    frase: sintesi
     racconto: Vivevano in case di legno e terra, di cui restano le basi. Scavi e resti di campi mostrano lavoro intenso, terrazze e cisterne, poi l’abbandono. Molti si spostarono a nord, sulla costa e negli altipiani.
     voce: diretta
     motivi:
@@ -56,6 +58,7 @@ prospettive:
   - parte: Maya di oggi
     ruolo: terzo
     sintesi: Non siamo un popolo scomparso.
+    frase: sintesi
     racconto: Milioni di persone parlano lingue maya in Messico, Guatemala, Belize e Honduras. Gli accordi di pace guatemaltechi del 1995 riconobbero identità e diritti dei popoli maya, dopo una guerra in cui furono le vittime principali.
     voce: diretta
     motivi:
@@ -66,6 +69,7 @@ prospettive:
   - parte: Studiosi
     ruolo: osservatore
     sintesi: Non una causa, ma una catena di cause.
+    frase: sintesi
     racconto: Nel tempo hanno proposto invasioni, epidemie, suoli esauriti, siccità. Oggi si parla di crisi diverse da città a città, legate tra loro da guerre e scambi.
     voce: diretta
     interessi: "Ogni epoca vi proietta le proprie paure. Negli anni recenti è il cambiamento del clima."

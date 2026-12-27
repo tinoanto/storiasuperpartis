@@ -36,7 +36,8 @@ prospettive:
   - parte: "Movimenti nazionali"
     ruolo: vincitore
     sintesi: "Non usciamo dall’Unione, non ci siamo mai entrati."
-    racconto: "Così i lituani, guidati dal musicologo Landsbergis. A Vilnius quattordici persone disarmate morirono sotto i carri davanti alla torre della televisione."
+    frase: sintesi
+    racconto: "Era la posizione dei lituani, guidati dal musicologo Landsbergis, perché l’annessione del 1940 era illegale. A Vilnius quattordici persone disarmate morirono sotto i carri davanti alla torre della televisione."
     voce: diretta
     motivi:
       obiettivi: "Indipendenza, ritorno in Europa."
@@ -46,6 +47,8 @@ prospettive:
   - parte: "Gorbačëv e i riformatori"
     ruolo: sconfitto
     sintesi: "La società ha ottenuto la libertà."
+    frase: citazione
+    verificaFrase: "https://www.marxists.org/archive/gorbachev/1991/december-25.htm"
     racconto: "Lo disse nel discorso delle dimissioni. Non volle usare l’esercito su larga scala, e non seppe fare la riforma economica. Le morti di Tbilisi e Vilnius restarono senza un colpevole chiaro."
     voce: diretta
     motivi:
@@ -56,7 +59,9 @@ prospettive:
   - parte: "El’cin e i liberali russi"
     ruolo: vincitore
     sintesi: "Prendete tutta la sovranità che riuscite a inghiottire."
-    racconto: "Salì su un carro armato contro i golpisti. Due anni dopo fece bombardare il parlamento. Vendette lo Stato a prezzi stracciati con consiglieri occidentali."
+    frase: citazione
+    verificaFrase: "https://jamestown.org/?p=14179"
+    racconto: "El’cin lo disse in Tatarstan nel 1990. Salì su un carro armato contro i golpisti. Due anni dopo fece bombardare il parlamento. Vendette lo Stato a prezzi stracciati con consiglieri occidentali."
     voce: diretta
     motivi:
       obiettivi: "Potere, mercato, Russia."
@@ -66,7 +71,8 @@ prospettive:
   - parte: "Cittadini comuni"
     ruolo: vittima
     sintesi: "Vivevamo in un paese e una mattina ce n’era un altro."
-    racconto: "Svetlana Aleksievič raccolse suicidi, innamorati, venditori di pentole. La maestra che aveva la pensione di dieci anni comprò un cappotto."
+    frase: sintesi
+    racconto: "Svetlana Aleksievič raccolse suicidi, innamorati, venditori di pentole. Tra le voci ci sono maestre, pensionati, medici, camerieri."
     voce: diretta
     motivi:
       obiettivi: "Pane, un lavoro, verità."
@@ -76,6 +82,8 @@ prospettive:
   - parte: "Golpisti e nostalgici"
     ruolo: sconfitto
     sintesi: "Un pericolo mortale incombe sulla patria."
+    frase: citazione
+    verificaFrase: "https://soviethistory.msu.edu/1991/august-coup/august-coup-texts/putsch-addresses-the-soviet-people/"
     racconto: "Così il comunicato del 19 agosto. Putin definì poi la fine dell’Unione la più grande catastrofe geopolitica del secolo."
     voce: diretta
     motivi:
@@ -86,6 +94,8 @@ prospettive:
   - parte: "Stati Uniti e Occidente"
     ruolo: vincitore
     sintesi: "Per grazia di Dio l’America ha vinto la guerra fredda."
+    frase: citazione
+    verificaFrase: "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-0"
     racconto: "Bush lo disse nel gennaio 1992. Pochi mesi prima, a Kiev, aveva invitato gli ucraini a evitare un nazionalismo suicida."
     voce: diretta
     motivi:

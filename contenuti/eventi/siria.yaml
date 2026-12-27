@@ -39,7 +39,9 @@ prospettive:
   - parte: "Oppositori civili"
     ruolo: vittima
     sintesi: "Uno, uno, uno, il popolo siriano è uno."
-    racconto: "Ghiath Matar offriva acqua e fiori ai soldati. Il suo corpo tornò alla famiglia torturato. Razan Zaitouneh, avvocata, documentava i crimini di tutti e fu rapita nel 2013, probabilmente da ribelli islamisti."
+    frase: citazione
+    verificaFrase: "https://mei.edu/ar/publication/syrian-revolution-role-emerging-leaders/"
+    racconto: "Era un coro delle manifestazioni del 2011. Ghiath Matar offriva acqua e fiori ai soldati. Il suo corpo tornò alla famiglia torturato. Razan Zaitouneh, avvocata, documentava i crimini di tutti e fu rapita nel 2013, probabilmente da ribelli islamisti."
     voce: diretta
     motivi:
       obiettivi: "Libertà e dignità."
@@ -49,6 +51,8 @@ prospettive:
   - parte: "Regime e sostenitori"
     ruolo: responsabile
     sintesi: "Assad o bruciamo il paese."
+    frase: citazione
+    verificaFrase: "https://syriadirect.org/assad-loyalists-graffiti-poster-for-rival-candidate/"
     racconto: "Era scritto sui muri. Alawiti, cristiani e altri avevano paura di essere massacrati. Molti giovani alawiti poveri morirono per una famiglia che si arricchiva."
     voce: diretta
     motivi:
@@ -59,6 +63,7 @@ prospettive:
   - parte: "Gruppi armati e jihadisti"
     ruolo: responsabile
     sintesi: "Cominciammo per proteggere le manifestazioni."
+    frase: sintesi
     racconto: "Il denaro del Golfo premiava chi aveva la barba più lunga. Lo Stato islamico decapitava e vendeva donne."
     voce: diretta
     motivi:
@@ -69,7 +74,9 @@ prospettive:
   - parte: "Curdi"
     ruolo: terzo
     sintesi: "Kobane non cadrà."
-    racconto: "Combatterono lo Stato islamico con l’appoggio americano. Uomini e donne ebbero pari cariche. Reclutarono anche minorenni e cacciarono abitanti arabi da alcuni villaggi. La Turchia li attaccò e li espulse da Afrin."
+    frase: citazione
+    verificaFrase: "https://www.rudaw.net/english/world/12102014"
+    racconto: "Lo promise il dirigente curdo Salih Muslim nell’ottobre 2014. Combatterono lo Stato islamico con l’appoggio americano. Uomini e donne ebbero pari cariche. Reclutarono anche minorenni e cacciarono abitanti arabi da alcuni villaggi. La Turchia li attaccò e li espulse da Afrin."
     voce: diretta
     motivi:
       obiettivi: "Autonomia."
@@ -79,7 +86,9 @@ prospettive:
   - parte: "Potenze esterne"
     ruolo: responsabile
     sintesi: "Una linea rossa per noi sono le armi chimiche."
-    racconto: "Obama lo disse e poi non intervenne. Mosca pose oltre quindici veti all’ONU. Teheran, Ankara e Riad volevano ognuna la propria Siria. Israele bombardò e occupò altro territorio nel 2024."
+    frase: citazione
+    verificaFrase: "https://www.politifact.com/article/2013/sep/05/context-president-obama-syria-red-line/"
+    racconto: "Obama lo disse nell’agosto 2012 e poi non intervenne. Mosca pose oltre quindici veti all’ONU. Teheran, Ankara e Riad volevano ognuna la propria Siria. Israele bombardò e occupò altro territorio nel 2024."
     voce: diretta
     motivi:
       obiettivi: "Basi, rotte, rivali da colpire."
@@ -88,8 +97,10 @@ prospettive:
     fonti: [vetisiria, phillips]
   - parte: "Profughi e famiglie"
     ruolo: vittima
-    sintesi: "Aprirono la porta e chiesero che anno fosse."
-    racconto: "I detenuti liberati nel dicembre 2024 uscirono in una città cambiata. Alan Kurdi, due anni, era morto su una spiaggia turca nel 2015. L’Europa pagò la Turchia per tenere i profughi."
+    sintesi: "Che cosa è successo?"
+    frase: citazione
+    verificaFrase: "https://www.al-monitor.com/originals/2024/12/prisoners-stagger-free-syrias-slaughterhouse-jail"
+    racconto: "Lo chiedevano i detenuti liberati dal carcere di Saydnaya nel dicembre 2024. Alan Kurdi, due anni, era morto su una spiaggia turca nel 2015. L’Europa pagò la Turchia per tenere i profughi."
     voce: diretta
     motivi:
       obiettivi: "Tornare, sapere."

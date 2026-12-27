@@ -35,8 +35,10 @@ bilancio:
 prospettive:
   - parte: "Civili non arabi"
     ruolo: vittima
-    sintesi: "Gridavano che eravamo schiavi e che la terra era loro."
-    racconto: "Disegni di bambini dei campi in Ciad mostrano elicotteri e cavalli. La Corte li ha ammessi come elementi di contesto."
+    sintesi: "Ci dissero che la terra era liberata, e che non avevamo più il diritto di coltivarla."
+    frase: citazione
+    verificaFrase: "https://www.hrw.org/legacy/backgrounder/africa/darfur1104/4.htm"
+    racconto: "Così gli sfollati riferirono a Human Rights Watch, nel 2004, le parole dei janjaweed. Disegni di bambini dei campi in Ciad mostrano elicotteri e cavalli. La Corte li ha ammessi come elementi di contesto."
     voce: diretta
     motivi:
       obiettivi: "Tornare, essere protetti."
@@ -46,7 +48,9 @@ prospettive:
   - parte: "Governo del Sudan"
     ruolo: responsabile
     sintesi: "Non sono morte più di diecimila persone."
-    racconto: "Al-Bashir lo ripeteva. Khartoum trattava allora la pace con il sud e non voleva un secondo fronte."
+    frase: citazione
+    verificaFrase: "https://content.time.com/time/world/article/0,8599,1916262,00.html"
+    racconto: "Il presidente al-Bashir lo ripeté per anni, contro stime molto più alte. Khartoum trattava allora la pace con il sud e non voleva un secondo fronte."
     voce: diretta
     motivi:
       obiettivi: "Restare al potere spendendo poco."
@@ -56,7 +60,8 @@ prospettive:
   - parte: "Janjaweed e pastori arabi"
     ruolo: responsabile
     sintesi: "Ci diedero fucili, paga e una ragione."
-    racconto: "Musa Hilal dichiarò di avere risposto alla chiamata del governo. Altri gruppi arabi, come i rizeigat del sud, rifiutarono di partecipare. Pascoli e pozzi si stavano davvero riducendo."
+    frase: sintesi
+    racconto: "Musa Hilal, uno dei capi, dichiarò nel 2004 che a dirigere le operazioni era il governo. Altri gruppi arabi, come i rizeigat del sud, rifiutarono di partecipare. Pascoli e pozzi si stavano davvero riducendo."
     voce: diretta
     motivi:
       obiettivi: "Terra, bestiame, riconoscimento."
@@ -66,6 +71,7 @@ prospettive:
   - parte: "Ribelli"
     ruolo: terzo
     sintesi: "Khartoum mangia e noi guardiamo."
+    frase: sintesi
     racconto: "Un libro nero circolato nel 2000 contava ministri e fondi per regione. I movimenti si divisero in decine di fazioni e colpirono anche loro civili e convogli."
     voce: diretta
     motivi:
@@ -76,6 +82,7 @@ prospettive:
   - parte: "Mondo esterno"
     ruolo: osservatore
     sintesi: "Mai più, dissero, e intanto accadeva."
+    frase: sintesi
     racconto: "Milioni di persone negli Stati Uniti manifestarono. L’Unione africana mandò pochi soldati, la Cina comprò petrolio e vendette armi."
     voce: diretta
     interessi: "Salvare, senza rischiare."

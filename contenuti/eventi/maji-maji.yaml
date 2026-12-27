@@ -32,8 +32,10 @@ bilancio:
 prospettive:
   - parte: "Gli insorti"
     ruolo: sconfitto
-    sintesi: "Era una frusta che ci chiamò alla guerra."
-    racconto: "Nel 1967-1968 studenti di Dar es Salaam raccolsero le voci degli ultimi testimoni. Raccontano donne picchiate nei campi di cotone, e il messaggio passato in segreto: siamo tutti figli di Dio, l’acqua ci renderà uno."
+    sintesi: "Dietro di noi stava un sorvegliante, e il suo lavoro era frustarci."
+    frase: citazione
+    verificaFrase: "https://static1.squarespace.com/static/5aad77b79d5abb173493cbd2/t/5db1ee8ed358ae764af540d5/1571942033478/Track+C%2C+Case+Study+6+-+Final.pdf"
+    racconto: "Lo raccontò un anziano allo storico Gwassa, nel 1967. Nel 1967-1968 studenti di Dar es Salaam raccolsero le voci degli ultimi testimoni. Raccontano la frusta nei campi di cotone, e un’acqua sacra che doveva unire tutti."
     voce: diretta
     motivi:
       obiettivi: "Coltivare per sé, cacciare gli europei."
@@ -43,6 +45,8 @@ prospettive:
   - parte: "Governatore e ufficiali tedeschi"
     ruolo: responsabile
     sintesi: "Solo la fame e la miseria possono portare alla sottomissione definitiva."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion"
     racconto: "Lo scrisse il capitano Wangenheim nell’ottobre 1905. Le azioni militari, aggiunse, sono gocce nel mare. Götzen approvò il metodo e lo spiegò in un libro."
     voce: diretta
     motivi:
@@ -52,7 +56,8 @@ prospettive:
     fonti: [wangenheim, gotzen]
   - parte: "Soldati africani e popoli alleati dei tedeschi"
     ruolo: terzo
-    sintesi: "Combattevo per la paga, in un paese che non era il mio."
+    sintesi: "Combattevamo per la paga, spesso lontano da casa."
+    frase: sintesi
     racconto: "Gli askari venivano dal Sudan, dal Mozambico, dalle stesse regioni. Gli hehe, sconfitti dai tedeschi pochi anni prima, stavolta scelsero di stare con loro."
     voce: altrui
     motivi:
@@ -62,7 +67,8 @@ prospettive:
     fonti: [iliffe]
   - parte: "Missionari e critici tedeschi"
     ruolo: osservatore
-    sintesi: "Non c’è più un villaggio tra qui e il lago."
+    sintesi: "La fame ha svuotato villaggi interi."
+    frase: sintesi
     racconto: "Missionari benedettini raccontarono la carestia e i leoni che tornavano nei campi vuoti. Anche loro erano stati attaccati e alcuni uccisi. Al Reichstag socialisti e cattolici chiesero conto delle colonie."
     voce: diretta
     interessi: "Aiutare i superstiti, riformare le colonie."
