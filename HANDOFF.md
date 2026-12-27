@@ -19,32 +19,21 @@ Principi voluti dall'utente:
 
 ## Stato
 
-- 275 schede in `contenuti/eventi/`, tutte valide. L'elenco per epoca è in `contenuti/programma.yaml`.
-- Il controllo delle frasi attribuite è completo per le 270 schede precedenti. Ogni frase è `citazione`, `attribuita` o `sintesi`.
-- Ultime cinque schede: `guerra-iran-2026`, `cuba-2026`, `dopoguerra-italiano`, `stragi-italia`, `caso-moro`.
-- L'anteprima è un artifact privato, «Storia Superpartis», aggiornato alle 275 schede. Il link non è qui perché il repository è pubblico.
+- 277 schede in `contenuti/eventi/`, tutte valide. L'elenco per epoca è in `contenuti/programma.yaml`.
+- Il controllo delle frasi attribuite è completo. Ogni frase è `citazione`, `attribuita` o `sintesi`.
+- Controllo in rete delle cinque schede `guerra-iran-2026`, `cuba-2026`, `dopoguerra-italiano`, `stragi-italia`, `caso-moro`: fatto il 27 dicembre 2026. Le opere mai consultate sono state sostituite, oppure una nota dichiara che sono lette attraverso riassunti.
+- Due schede nuove: `mafia-stragi` (1992-1993) e `tangentopoli` (1992-1994), collegate tra loro e alle altre sull'Italia.
+- L'anteprima è un artifact privato, «Storia Superpartis», aggiornato alle 277 schede. Il link non è qui perché il repository è pubblico.
 
 ## Prossimi passi
 
-L'utente ha approvato entrambi, in quest'ordine: «Sì, procedi con il controllo e poi con la scheda».
+I due passi approvati dall'utente sono conclusi. Nessun altro lavoro è stato chiesto. Restano aperti:
 
-### 1. Controllo delle cinque schede recenti
+- **Limite principale:** in questo ambiente le pagine web non si possono aprire (la rete le blocca), si possono solo fare ricerche che restituiscono riassunti. Le parole esatte delle citazioni non sono state rilette alla fonte. Se l'utente consente l'accesso, rileggere per prime: la lettera di Moro del 24 aprile 1978, la definizione di Gladio data da Andreotti, la relazione all'amnistia del 1946, la lettera di Moroni.
+- Da aggiornare quando ci sono novità: processo a quattro poliziotti per via D'Amelio, processo Zorzi e ricorso Toffaloni per Brescia, «pista nera» su Capaci, Iran, Cuba. Nelle due schede del 2026 aggiornare anche `aggiornataAl`.
+- Fonti discordi, dichiarate nel testo: ergastoli del processo Moro in appello (22 o 23), detenuti usciti dal carcere duro nel 1993 (334 o 326), conteggi di Mani pulite, vittime delle Brigate rosse.
 
-Verificare in rete i fatti e le fonti scritti a memoria, correggere, poi riferire che cosa è cambiato. Da controllare almeno:
-
-- `stragi-italia`: Italicus (12 morti, nessun condannato); piano De Lorenzo; tre anni di carcere di Valpreda; condanne per l'omicidio Calabresi; parti civili di Brescia condannate alle spese nel 2012; frase di Napolitano su Pinelli nel 2009; caduta del governo Forlani e scioglimento della P2; origine di Gladio; esplosivo messo su un treno per depistare; articolo del Corriere e parole esatte di Pasolini; definizione di Gladio data da Andreotti.
-- `caso-moro`: richieste delle famiglie degli agenti; dimissioni e parole di Cossiga; fine dell'accordo DC-PCI nel gennaio 1979; ruolo di Dalla Chiesa; revisione Triaca (2013 o 2014, le fonti divergono); accuse del 7 aprile; D'Antona e Biagi; citazione della lettera di Moro (le trascrizioni variano).
-- `dopoguerra-italiano`: titolo e anno del saggio di Focardi e Klinkhammer e del volume sull'epurazione; Azzariti; condanna di Borghese; riforma agraria; frase della relazione all'amnistia (senza link) e quella di De Gasperi; accordo effettivo di Stalin sui 600.000 dollari.
-- `cuba-2026`: dati ONEI sugli investimenti in alberghi; Pérez; documento Mallory.
-- `guerra-iran-2026`: antefatti attribuiti ad Abrahamian e Crisis Group.
-- Le due schede del 2026 hanno `aggiornataAl`: se si aggiornano i fatti, aggiornare la data.
-- Opere citate ma non consultate: Ginsborg, Satta, Clementi, Tobagi, Zavoli, Pavone. Trovare un riscontro o sostituirle con fonti realmente viste.
-
-### 2. Nuova scheda
-
-Mafia, stragi del 1992-1993 e Tangentopoli, con la fine dei vecchi partiti. Partire dagli antefatti (per esempio Portella, il maxiprocesso) e collegarla a `dopoguerra-italiano`, `stragi-italia` e `caso-moro`. Tenere separati sentenze definitive, ricostruzioni e ipotesi, in particolare sulla presunta trattativa Stato-mafia: verificare gli esiti dei processi. Valutare se servano due schede distinte.
-
-Poi aggiornare il numero 275 in `src/lib/lib.test.ts` (tre punti) e in `README.md`, aggiungere l'id al programma e i collegamenti di ritorno.
+Quando si aggiungono schede: aggiornare il numero 277 in `src/lib/lib.test.ts` (tre punti), `README.md` e `index.html`, aggiungere l'id al programma e i collegamenti di ritorno.
 
 ## Che cosa ha funzionato
 
@@ -57,6 +46,8 @@ Poi aggiornare il numero 275 in `src/lib/lib.test.ts` (tre punti) e in `README.m
 
 ## Che cosa non ha funzionato
 
+- Fidarsi di un aneddoto molto ripetuto: la vedova della scorta di Moro che minacciava di darsi fuoco era una notizia falsa.
+- Le ricerche normali falliscono su frasi e dettagli precisi. Ripeterle in modalità estesa di solito basta.
 - Link scritti a memoria: alcuni erano sbagliati. Usare solo quelli restituiti da una ricerca.
 - Troppe pagine del browser insieme: scadono i tempi. Le prove sono già divise in due gruppi.
 - Leggere l'elenco della mappa subito dopo il clic: dava falsi errori. La prova ora aspetta che l'elenco sia aggiornato.

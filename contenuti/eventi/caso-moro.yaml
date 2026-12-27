@@ -162,6 +162,8 @@ collegati:
   - {id: sessantotto, nota: "Il movimento da cui alcuni uscirono con le armi."}
   - {id: cile-1973, nota: "Il golpe che ispirò il compromesso storico."}
   - {id: guerra-fredda, nota: "I due blocchi che non volevano eccezioni."}
+  - {id: mafia-stragi, nota: "Dalla Chiesa ucciso a Palermo e lo Stato davanti a un altro ricatto."}
+  - {id: tangentopoli, nota: "La crisi dei partiti che l’accordo di Moro voleva evitare."}
 fonti:
   - {id: lettere, tipo: primaria, citazione: "Aldo Moro, Lettere dalla prigionia, a cura di M. Gotor, 2008"}
   - {id: comunicati, tipo: primaria, citazione: "Brigate rosse, comunicati durante il sequestro Moro, marzo-maggio 1978, archivio MeMo78"}

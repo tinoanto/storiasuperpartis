@@ -180,6 +180,8 @@ collegati:
   - {id: etiopia-1935, nota: "L’occupazione di cui l’Etiopia chiese giustizia."}
   - {id: guerra-fredda, nota: "Lo scontro che decise chi era utile."}
   - {id: stragi-italia, nota: "Che cosa divennero alcuni di quei legami."}
+  - {id: mafia-stragi, nota: "La mafia dopo Portella, fino alle stragi del 1992-1993."}
+  - {id: tangentopoli, nota: "La fine dei partiti nati in quegli anni."}
 fonti:
   - {id: decreto, tipo: primaria, citazione: "Decreto presidenziale 22 giugno 1946, n. 4, con relazione del ministro, Gazzetta Ufficiale n. 137"}
   - {id: costituente, tipo: primaria, citazione: "Assemblea costituente, resoconti delle sedute, febbraio-ottobre 1947"}

@@ -1,0 +1,195 @@
+id: mafia-stragi
+titolo: "La mafia, lo Stato e le stragi del 1992-1993"
+inizio: 1992
+fine: 1993
+dataTesto: "1992-1993"
+periodoLocale: "Fine della prima Repubblica Italiana"
+luoghi:
+  - {nome: "Capaci", lat: 38.18, lon: 13.24}
+  - {nome: "Palermo, via D’Amelio", lat: 38.14, lon: 13.35}
+  - {nome: "Firenze, via dei Georgofili", lat: 43.77, lon: 11.25}
+  - {nome: "Milano, via Palestro", lat: 45.47, lon: 9.2}
+  - {nome: "Roma", lat: 41.9, lon: 12.5}
+aree: [europa]
+temi: [diritti, economia]
+inBreve: "Per un secolo la mafia siciliana vive accanto al potere, e spesso dentro. Quando un grande processo condanna i suoi capi, risponde con le bombe. In quattordici mesi uccide ventuno persone, tra cui i giudici Falcone, Morvillo e Borsellino. Uomini dello Stato arrestano i boss. Altri costruiscono una falsa pista che manda in carcere innocenti. Alcuni carabinieri cercano un contatto con i mafiosi: per la giustizia non è un reato, per molti resta una domanda."
+antefatti:
+  - {quando: "Ottocento", testo: "In Sicilia i grandi proprietari vivono in città e affittano le terre a intermediari armati. Con gli agrumi nasce il commercio della protezione: si paga per non avere danni. I politici trovano comodo chi sa portare voti.", fonti: [origini], evento: unita-italia}
+  - {quando: "1947", testo: "A Portella della Ginestra una banda spara sui contadini in festa. I mandanti non sono mai stati individuati.", fonti: [santino92], evento: dopoguerra-italiano}
+  - {quando: "1981-1983", testo: "I Corleonesi di Salvatore Riina prendono il comando di Cosa nostra. La guerra tra clan fa probabilmente più di mille morti. Vengono uccisi anche giudici, poliziotti e politici, come il comunista Pio La Torre e il generale Dalla Chiesa, nel 1982.", fonti: [guerra81, latorre82]}
+  - {quando: "settembre 1982", testo: "Dieci giorni dopo la morte di Dalla Chiesa il Parlamento approva la legge preparata da La Torre. L’associazione mafiosa diventa un reato e i beni si possono confiscare.", fonti: [latorre82]}
+  - {quando: "1986-1987", testo: "A Palermo si tiene il maxiprocesso, preparato da Falcone, Borsellino e altri giudici con l’aiuto di mafiosi pentiti. Gli imputati sono 475, le condanne oltre 330, gli ergastoli 19.", fonti: [maxi]}
+fatti:
+  - {testo: "Il 30 gennaio 1992 la Cassazione confermò le condanne del maxiprocesso. Il 12 marzo fu ucciso Salvo Lima, uomo di Andreotti in Sicilia. Secondo le ricostruzioni i boss lo punirono perché non aveva garantito l’impunità.", fonti: [maxi, lima]}
+  - {testo: "Il 23 maggio 1992 una bomba sotto l’autostrada a Capaci uccise i magistrati Giovanni Falcone e Francesca Morvillo, sua moglie, e gli agenti Vito Schifani, Rocco Dicillo e Antonio Montinaro.", fonti: [capaci]}
+  - {testo: "Il 19 luglio, in via D’Amelio a Palermo, un’autobomba uccise Paolo Borsellino e gli agenti Agostino Catalano, Emanuela Loi, Vincenzo Li Muli, Walter Cosina e Claudio Traina. La sua agenda rossa non fu mai ritrovata.", fonti: [verita21, quater]}
+  - {testo: "Il 15 gennaio 1993 i carabinieri del Ros arrestarono Riina. Il suo covo non fu perquisito subito. Quando vi entrarono, diciotto giorni dopo, era vuoto. Gli ufficiali processati furono assolti.", fonti: [covo]}
+  - {testo: "Il 27 maggio 1993, in via dei Georgofili a Firenze, un’autobomba uccise Angela Fiume, Fabrizio Nencioni, le loro figlie Nadia, di nove anni, e Caterina, di circa due mesi, e lo studente Dario Capolicchio.", fonti: [georgofili]}
+  - {testo: "Il 27 luglio 1993, in via Palestro a Milano, un’altra autobomba uccise i vigili del fuoco Carlo La Catena, Sergio Pasotto e Stefano Picerno, il vigile urbano Alessandro Ferrari e Driss Moussafir, un uomo marocchino che dormiva su una panchina. Quella notte due bombe a Roma ferirono 22 persone.", fonti: [georgofili]}
+  - {testo: "Nel novembre 1993 il ministro della Giustizia Conso lasciò scadere il carcere duro per più di trecento detenuti, 334 o 326 secondo le fonti. Disse di avere deciso da solo.", fonti: [carcere93]}
+  - {testo: "I capi di Cosa nostra sono stati condannati all’ergastolo per le stragi in più processi. Matteo Messina Denaro, latitante per trent’anni, fu preso nel gennaio 2023 e morì in settembre.", fonti: [capaci, georgofili, denaro]}
+  - {testo: "Per via D’Amelio un falso pentito, Vincenzo Scarantino, fece condannare innocenti, alcuni all’ergastolo. Le confessioni di Gaspare Spatuzza lo smentirono, e nel 2017 quegli imputati furono assolti. I giudici hanno parlato di uno dei più gravi depistaggi della storia italiana.", fonti: [quater, revisione]}
+  - {testo: "Tre poliziotti, processati per quella falsa pista, non sono stati condannati: per due il reato è prescritto, il terzo era stato assolto. Altri quattro sono a processo per falsa testimonianza, ancora in corso nel dicembre 2026.", fonti: [depistaggio26]}
+potere:
+  rapporto: "Una società segreta armata di poche migliaia di uomini contro uno Stato intero. Ma in molti quartieri la mafia era più vicina dello Stato, e nello Stato aveva amici."
+  giustificazione: "I boss si dicevano uomini d’onore che proteggono la loro gente. Chi trattava con loro in politica parlava di voti, di quieto vivere, di male minore."
+  riscontro: "La protezione era un ricatto: chi rifiutava, come l’imprenditore Libero Grassi, veniva ucciso. Il codice che vietava di toccare donne e bambini non fermò le bombe né i rapimenti. Nel 2004 la Cassazione ha confermato la sentenza su Andreotti: associazione con i mafiosi fino alla primavera del 1980, reato ormai prescritto, e assoluzione per gli anni seguenti."
+  fonti: [grassi, georgofili, andreotti04]
+bilancio:
+  vantaggio: "Per decenni i mafiosi, i politici che ne ebbero i voti e gli imprenditori che ne ebbero gli appalti. Dopo le stragi, nessuno dei capi che le ordinò."
+  danno: "Gli uccisi e le loro famiglie. Gli innocenti in carcere per una bugia. I siciliani, impoveriti e chiamati tutti mafiosi. Chi lavorava onestamente e pagava due volte, allo Stato e al clan."
+  prevale: "Lo Stato sui Corleonesi, arrestati e condannati. Gli omicidi di tutte le mafie italiane, circa 700 nel 1991, furono 23 nel 2021. La mafia però non è finita: spara meno e fa affari."
+  fonti: [istat, denaro, lupo14]
+prospettive:
+  - parte: "Cosa nostra"
+    ruolo: responsabile
+    sintesi: "Dobbiamo fare la guerra per fare la pace."
+    frase: attribuita
+    verificaFrase: "http://www.giannibarbacetto.it/2017/11/17/toto-riina-si-chiude-il-sipario-sui-suoi-segreti/"
+    racconto: "Sono parole attribuite a Riina da altri mafiosi. Voleva punire chi lo aveva condannato e chi non lo aveva protetto, e costringere lo Stato a togliere il carcere duro e le confische. Lui non ammise mai nulla. Alcuni suoi uomini hanno poi raccontato tutto, spesso in cambio di pene più basse."
+    voce: altrui
+    motivi:
+      obiettivi: "Annullare il maxiprocesso, tornare all’impunità."
+      timori: "L’ergastolo vero, la perdita dei beni, i pentiti."
+      convinzioni: "Lo Stato cede a chi fa più paura."
+    fonti: [riina, capaci, carcere93]
+  - parte: "Giovanni Falcone e Paolo Borsellino"
+    ruolo: vittima
+    sintesi: "Si muore generalmente perché si è soli o perché si è entrati in un gioco troppo grande."
+    frase: citazione
+    verificaFrase: "https://www.editorialedomani.it/fatti/blof-mafie-uomini-soli-attilio-bolzoni-giovanni-falcone-w0ilfz3x"
+    racconto: "È in un libro di Falcone del 1991. Prima di morire fu attaccato da colleghi, politici e giornali, e più volte gli fu preferito un altro. Borsellino, il 25 giugno 1992, lo ricordò in pubblico parlando di tradimenti. Chi gli era vicino racconta che sapeva di essere il prossimo. Oggi quasi tutti li onorano, anche chi allora li isolò."
+    voce: diretta
+    motivi:
+      obiettivi: "Applicare la legge anche ai potenti, spezzare il silenzio."
+      timori: "Restare soli, mettere in pericolo chi stava loro accanto."
+      convinzioni: "La mafia è fatta di uomini e si può sconfiggere."
+    fonti: [falcone91, borsellino92]
+  - parte: "Vedove, genitori, figli"
+    ruolo: vittima
+    sintesi: "Io vi perdono, però vi dovete mettere in ginocchio."
+    frase: citazione
+    verificaFrase: "http://www.perlaretorica.it/reto/rosaria-schifani-discorso-al-funerale-del-marito-vito-schifani-e-di-giovanni-falcone-francesca-morvillo-rocco-dicillo-antonio-montinaro-palermo-25-maggio-1992/"
+    racconto: "Rosaria Costa Schifani lo disse ai mafiosi il 25 maggio 1992, al funerale del marito. Aveva un testo preparato e se ne staccò piangendo: loro non cambiano. A Firenze Giovanna Maggiani Chelli, madre di una ragazza ferita, seguì per anni ogni udienza e chiese un processo per i complici, non solo per gli esecutori."
+    voce: diretta
+    motivi:
+      obiettivi: "Sapere tutto, non solo chi premette il pulsante."
+      timori: "Le cerimonie al posto della verità."
+      convinzioni: "Chi ha aiutato gli assassini è ancora tra noi."
+    fonti: [schifani, chelli]
+  - parte: "Famiglia Borsellino e innocenti condannati"
+    ruolo: vittima
+    sintesi: "Mio padre fu lasciato solo e tradito."
+    frase: citazione
+    verificaFrase: "https://lespresso.it/c/attualita/2022/6/23/fiammetta-borsellino-non-partecipo-agli-anniversari-di-via-damelio-mio-padre-fu-lasciato-solo-e-tradito/12702"
+    racconto: "Fiammetta Borsellino non va più alle cerimonie ufficiali. Accusa poliziotti e anche magistrati che non videro o non vollero vedere la falsa pista. Intanto uomini senza colpa di quella strage erano in carcere a vita. Uno di loro, Giuseppe Orofino, è morto prima del risarcimento, che è andato agli eredi."
+    voce: diretta
+    motivi:
+      obiettivi: "I nomi di chi costruì la menzogna e perché."
+      timori: "La prescrizione e il silenzio."
+      convinzioni: "Una condanna falsa protegge i veri colpevoli."
+    fonti: [fiammetta, revisione, depistaggio26]
+  - parte: "Carabinieri del Ros e governi del 1992-1993"
+    ruolo: terzo
+    sintesi: "È stato restituito l’onore al Ros, ora basta cialtronate."
+    frase: citazione
+    verificaFrase: "https://www.ilfoglio.it/giustizia/2023/04/28/news/e-stato-restituito-lonore-al-ros-ora-basta-cialtronate-parla-mario-mori--169421"
+    racconto: "Lo disse il generale Mario Mori nel 2023, dopo l’assoluzione definitiva. Nel 1992 il Ros parlò con Vito Ciancimino, ex sindaco di Palermo legato ai Corleonesi. Per i carabinieri era un modo di fermare le stragi e prendere i latitanti. I ministri di allora hanno dato ricordi diversi e a volte tardivi."
+    voce: diretta
+    motivi:
+      obiettivi: "Fermare le bombe, arrestare i capi."
+      timori: "Altre stragi, essere trattati da complici."
+      convinzioni: "Per avere informazioni si parla anche con i nemici."
+    fonti: [trattativa23, mori23, covo]
+  - parte: "Politici e imprenditori in affari con la mafia"
+    ruolo: responsabile
+    sintesi: "Non chiediamo chi porta i voti, né chi garantisce la calma."
+    frase: sintesi
+    racconto: "Senza di loro Cosa nostra sarebbe stata una banda. Marcello Dell’Utri, braccio destro di Berlusconi e poi senatore, è stato condannato in via definitiva nel 2014 per fatti fino al 1992. Secondo quella sentenza fece da mediatore tra i boss e l’imprenditore, che pagava per essere protetto. Molti altri non sono mai stati processati."
+    voce: altrui
+    motivi:
+      obiettivi: "Voti, appalti, sicurezza per sé."
+      timori: "Rapimenti, attentati, perdere il potere."
+      convinzioni: "Con la mafia bisogna convivere."
+    fonti: [dellutri14, andreotti04, lima]
+  - parte: "Siciliani che si ribellarono"
+    ruolo: vittima
+    sintesi: "Volevo avvertire il nostro ignoto estortore di risparmiare le telefonate dal tono minaccioso."
+    frase: citazione
+    verificaFrase: "https://www.lasicilia.it/news/cronaca/1879142/mafia-32-anni-fa-moriva-libero-grassi-l-imprenditore-che-disse-no-al-racket.html"
+    racconto: "Libero Grassi, che produceva pigiami, lo scrisse a un giornale il 10 gennaio 1991. Molti imprenditori lo lasciarono solo, e in agosto fu ucciso. Dopo Capaci, Marta Cimino e altre donne appesero lenzuoli con scritte contro la mafia. Un altro gruppo digiunò in piazza. Fu una parte della città, non tutta."
+    voce: diretta
+    motivi:
+      obiettivi: "Lavorare senza padroni, vivere senza vergogna."
+      timori: "L’isolamento, più ancora delle armi."
+      convinzioni: "La Sicilia non è la mafia."
+    fonti: [grassi, lenzuoli]
+intreccio: "Lo Stato aveva convissuto con la mafia finché pochi suoi servitori smisero di farlo. I boss colpirono insieme chi li combatteva e chi li aveva protetti. Nella fretta di dare un colpevole, o per coprirne altri, una parte della polizia inventò una verità. Nello stesso momento le inchieste sulla corruzione facevano cadere i partiti: nessuno, in quei mesi, sapeva più con chi si potesse trattare o a chi credere."
+vociMancanti: "Rita Atria, diciassette anni, che aveva denunciato la mafia della sua famiglia e morì una settimana dopo Borsellino, suicida secondo le indagini, che i familiari chiedono di riaprire. Giuseppe Di Matteo, bambino, rapito nel 1993 perché il padre aveva parlato, e ucciso nel 1996. Chi ha pagato il pizzo in silenzio. Le mogli e i figli dei mafiosi. I funzionari che sanno della falsa pista e non hanno parlato."
+valutazione:
+  consenso:
+    - {testo: "Le stragi furono decise ed eseguite da Cosa nostra. Lo dicono più sentenze definitive.", fonti: [capaci, verita21, georgofili]}
+    - {testo: "Le indagini su via D’Amelio furono depistate da uomini dello Stato. Lo hanno stabilito i giudici, senza riuscire a condannare i responsabili.", fonti: [quater, depistaggio26]}
+    - {testo: "Rapporti tra mafia, politica e affari sono provati in più casi, per esempio quello di Dell’Utri.", fonti: [dellutri14, andreotti04]}
+  contesi:
+    - {testo: "La trattativa tra Stato e mafia. Nel 2018 un tribunale condannò mafiosi, ufficiali e Dell’Utri. Nel 2021 i giudici d’appello scrissero che i contatti ci furono, per fermare le stragi, e assolsero gli ufficiali. Nel 2023 la Cassazione li ha assolti per non avere commesso il fatto, criticando il metodo di quella ricostruzione, e ha dichiarato prescritto il tentativo di minaccia dei mafiosi.", fonti: [trattativa23, appello21]}
+    - {testo: "Che cosa resta di quella vicenda sul piano storico. Per Lupo e Fiandaca la mafia non vinse e non ottenne ciò che voleva. Altri, tra cui magistrati dell’accusa e familiari, ritengono che i contatti abbiano incoraggiato i boss.", fonti: [lupo14, chelli, trattativa23]}
+    - {testo: "Se ci furono mandanti fuori dalla mafia. Le accuse a Berlusconi e Dell’Utri per le bombe del 1993 sono state archiviate, l’ultima volta nel gennaio 2026, per mancanza di elementi concreti. L’ipotesi di un ruolo di neofascisti a Capaci divide i magistrati di Caltanissetta. Nessuna sentenza la conferma.", fonti: [archiviazione26, pistanera]}
+    - {testo: "Perché Borsellino fu ucciso così presto. La procura di Caltanissetta indica tra le cause il suo interesse per un rapporto su mafia e appalti. Un giudice ha archiviato quel filone nell’ottobre 2026: il clima attorno ai due magistrati era ostile, ma mancavano prove su singoli responsabili.", fonti: [appalti26]}
+  miti:
+    - {mito: "La mafia di una volta aveva un codice d’onore e non toccava gli innocenti.", realta: "Uccise contadini, sindacalisti, donne e bambini in ogni epoca. A Firenze la vittima più piccola aveva circa due mesi.", fonti: [santino92, georgofili]}
+    - {mito: "È provato che lo Stato ordinò le stragi.", realta: "Sono provati depistaggi, omissioni e rapporti di singoli politici con i boss. Un ordine dello Stato non è stato dimostrato.", fonti: [verita21, trattativa23, archiviazione26]}
+    - {mito: "I siciliani sono complici.", realta: "Quasi tutti gli uccisi dalla mafia in Sicilia erano siciliani, come i giudici, i giornalisti e gli imprenditori che la combatterono.", fonti: [guerra81, grassi, lenzuoli]}
+certezza: {livello: conteso, motivazione: "Esecutori e capi mafiosi sono accertati. Le complicità esterne, la fine dell’agenda rossa e il senso dei contatti con lo Stato restano discussi, e alcuni processi sono in corso."}
+conseguenze:
+  breve:
+    - {testo: "Carcere duro, aiuti ai pentiti, polizia e procure antimafia dedicate. In pochi anni caddero quasi tutti i capi corleonesi.", fonti: [carcere93, istat, covo]}
+    - {testo: "Cosa nostra smise di mettere bombe e tornò a farsi notare poco.", fonti: [lupo14, denaro]}
+  lungo:
+    - {testo: "Associazioni e scuole portano avanti la memoria. I beni confiscati ai boss si possono usare per scopi pubblici, ma recuperarli è spesso lento.", fonti: [latorre82, lenzuoli]}
+    - {testo: "Nel 2026, trentaquattro anni dopo, si celebrano ancora processi su quelle stragi.", fonti: [depistaggio26, appalti26]}
+lettura:
+  testo:
+    - "Le ragioni dei boss si possono descrivere, non condividere: chi mette una bomba sotto una strada, o sotto la casa di due bambine che dormono, non difende nessuno. La mafia non era un’altra giustizia per i poveri. Dei poveri viveva."
+    - "Dire che le stragi le fece Cosa nostra è vero e non basta. Qualcuno nello Stato mentì, qualcuno tacque, qualcuno prima aveva stretto mani che conosceva bene. Le assoluzioni vanno rispettate e le archiviazioni anche: un sospetto non è una prova. Ma chi ha perso un padre e ha ricevuto una bugia firmata dalla polizia ha diritto di continuare a chiedere. Non è un’ossessione, è il debito che resta."
+  fonti: [georgofili, quater, trattativa23, fiammetta, schifani]
+collegati:
+  - {id: dopoguerra-italiano, nota: "Portella e la mafia usata contro i contadini."}
+  - {id: stragi-italia, nota: "Altre bombe, altri depistaggi di Stato."}
+  - {id: caso-moro, nota: "Il generale Dalla Chiesa, dalle Brigate rosse a Palermo."}
+  - {id: tangentopoli, nota: "I partiti che cadevano negli stessi mesi."}
+  - {id: unita-italia, nota: "Lo Stato nuovo in cui la mafia prese forma."}
+fonti:
+  - {id: maxi, tipo: primaria, citazione: "Corte d’assise di Palermo, sentenza del maxiprocesso, 16 dicembre 1987, e Corte di cassazione, 30 gennaio 1992", nota: "Lette attraverso MicroMega, Domani e altre ricostruzioni, che contano 338 o 346 condanne."}
+  - {id: andreotti04, tipo: primaria, citazione: "Corte di cassazione, sentenza n. 49691 su Giulio Andreotti, 15 ottobre 2004"}
+  - {id: dellutri14, tipo: primaria, citazione: "Corte di cassazione, sentenza n. 28225 su Marcello Dell’Utri, 9 maggio 2014", nota: "Una decisione successiva sui suoi beni è letta in modi opposti dalla stampa. La condanna resta."}
+  - {id: trattativa23, tipo: primaria, citazione: "Corte di cassazione, sentenza n. 45506 sul processo per la trattativa, 27 aprile 2023, motivazioni del 10 novembre 2023", nota: "Letta attraverso ANSA, Giornale di Sicilia e Il Fatto Quotidiano, che la giudicano in modo diverso."}
+  - {id: falcone91, tipo: primaria, citazione: "G. Falcone e M. Padovani, Cose di Cosa nostra, 1991"}
+  - {id: borsellino92, tipo: primaria, citazione: "Paolo Borsellino, discorso alla Biblioteca comunale di Palermo, 25 giugno 1992"}
+  - {id: schifani, tipo: primaria, citazione: "Rosaria Costa Schifani, discorso ai funerali di Capaci, 25 maggio 1992"}
+  - {id: grassi, tipo: primaria, citazione: "Libero Grassi, lettera al Giornale di Sicilia, 10 gennaio 1991", nota: "Le trascrizioni variano di poco."}
+  - {id: fiammetta, tipo: primaria, citazione: "Fiammetta Borsellino, intervista a L’Espresso, 23 giugno 2022"}
+  - {id: mori23, tipo: primaria, citazione: "Mario Mori, intervista a Il Foglio, 28 aprile 2023"}
+  - {id: capaci, tipo: secondaria, citazione: "Internazionale, AGI e Sky TG24, sui processi per la strage di Capaci, 2014-2023"}
+  - {id: verita21, tipo: secondaria, citazione: "Questione giustizia, Le verità accertate sulle stragi di Capaci e di via Mariano D’Amelio, 2021", nota: "Rivista di Magistratura democratica."}
+  - {id: quater, tipo: secondaria, citazione: "L’Indipendente e Il Fatto Quotidiano, sulle sentenze del processo Borsellino quater, 2017-2026"}
+  - {id: revisione, tipo: secondaria, citazione: "LiveSicilia, La Sicilia e Fanpage, sulla revisione dei processi per via D’Amelio, 2011-2022"}
+  - {id: depistaggio26, tipo: secondaria, citazione: "Il Fatto Quotidiano e Giornale di Sicilia, sui processi per il depistaggio di via D’Amelio, giugno 2024 - dicembre 2026"}
+  - {id: georgofili, tipo: secondaria, citazione: "Il Post, Avvenire e raccolta delle sentenze sulle stragi del 1993"}
+  - {id: covo, tipo: secondaria, citazione: "Domani e La Sicilia, sulla cattura di Riina e il covo di via Bernini"}
+  - {id: carcere93, tipo: secondaria, citazione: "Domani e LiveSicilia, sul carcere duro nel 1992-1993, e atti della commissione antimafia"}
+  - {id: appello21, tipo: secondaria, citazione: "Avvenire, La trattativa Stato-mafia ci fu, per fermare le stragi, ma senza reato, 2022"}
+  - {id: archiviazione26, tipo: secondaria, citazione: "L’Espresso, Il Foglio e Il Fatto Quotidiano, sull’archiviazione dell’inchiesta di Firenze, 4 giugno 2026"}
+  - {id: pistanera, tipo: secondaria, citazione: "ANSA, La Notizia e Il Giornale, sulla cosiddetta pista nera per Capaci, 2025-2026", nota: "Interpretano in modo opposto la decisione della Cassazione."}
+  - {id: appalti26, tipo: secondaria, citazione: "AGI e Giornale di Sicilia, sull’archiviazione del filone mafia e appalti, 3-4 ottobre 2026"}
+  - {id: riina, tipo: secondaria, citazione: "G. Barbacetto, Totò Riina, si chiude il sipario sui suoi segreti, 2017", nota: "Giornalista critico verso lo Stato di quegli anni."}
+  - {id: lima, tipo: secondaria, citazione: "Il Post, L’omicidio di Salvo Lima, 2022"}
+  - {id: guerra81, tipo: secondaria, citazione: "Domani, La guerra dei Corleonesi, e Linkiesta, analisi degli omicidi di mafia 1970-1992, 2026"}
+  - {id: latorre82, tipo: secondaria, citazione: "Il Post, Pio La Torre e la legge sull’associazione mafiosa, 2022"}
+  - {id: denaro, tipo: secondaria, citazione: "RSI e Sky TG24, sulla morte di Matteo Messina Denaro, 25 settembre 2023"}
+  - {id: chelli, tipo: secondaria, citazione: "Il Fatto Quotidiano e La Nazione, sull’associazione dei familiari di via dei Georgofili, 2017-2024"}
+  - {id: lenzuoli, tipo: secondaria, citazione: "Università di Palermo, studio su Marta Cimino e il comitato dei lenzuoli, e rivista Cross, sulle donne del digiuno"}
+  - {id: istat, tipo: secondaria, citazione: "Istat, rapporti sulle vittime di omicidio, 2018-2022", nota: "Il dato del 1991 è calcolato da noi: 37,5 per cento di 1.916 omicidi. Riguarda tutte le mafie."}
+  - {id: lupo14, tipo: secondaria, citazione: "G. Fiandaca e S. Lupo, La mafia non ha vinto, 2014", nota: "Critici verso il processo sulla trattativa. Letto attraverso recensioni e interviste."}
+  - {id: origini, tipo: secondaria, citazione: "Studi sulle origini della mafia siciliana, da L. Franchetti, 1877, a S. Lupo, Storia della mafia, 1993", nota: "Letti attraverso sintesi."}
+  - {id: santino92, tipo: secondaria, citazione: "U. Santino, La strage di Portella della Ginestra, 2012, e Mafia and Antimafia, 2015", nota: "Letti attraverso riassunti."}

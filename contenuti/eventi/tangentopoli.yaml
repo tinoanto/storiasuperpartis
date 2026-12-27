@@ -1,0 +1,199 @@
+id: tangentopoli
+titolo: "Tangentopoli e la fine dei vecchi partiti"
+inizio: 1992
+fine: 1994
+dataTesto: "1992-1994"
+periodoLocale: "Fine della prima Repubblica Italiana"
+luoghi:
+  - {nome: "Milano", lat: 45.46, lon: 9.19}
+  - {nome: "Roma", lat: 41.9, lon: 12.5}
+  - {nome: "Hammamet", lat: 36.4, lon: 10.61}
+aree: [europa]
+temi: [economia, diritti]
+inBreve: "Un amministratore di Milano viene arrestato con una tangente in mano. Da lì i magistrati scoprono un sistema: chi vuole un appalto pubblico paga, e i soldi vanno a politici e partiti. In due anni crollano la Democrazia cristiana e i socialisti, che governavano da decenni. Molti si sentono liberati. Altri denunciano arresti usati per far confessare. Alcuni indagati si uccidono. Il posto vuoto lo prende Silvio Berlusconi. La corruzione non finisce."
+antefatti:
+  - {quando: "1948-1989", testo: "Con la guerra fredda i comunisti non possono andare al governo. Gli stessi partiti restano al potere per più di quarant’anni, e i due blocchi mandano soldi di nascosto ai loro amici italiani.", fonti: [cia92, crisi92], evento: dopoguerra-italiano}
+  - {quando: "1974", testo: "Si scopre che i petrolieri pagano i partiti di governo. Il Parlamento risponde con una legge che dà ai partiti denaro pubblico. Le tangenti continuano.", fonti: [petroli]}
+  - {quando: "28 luglio 1981", testo: "Il comunista Berlinguer dice che i partiti sono diventati macchine di potere e di clientela, e che hanno occupato lo Stato.", fonti: [berlinguer81]}
+  - {quando: "1980-1992", testo: "Il debito pubblico cresce molto. Le opere pubbliche arrivano a costare fino a quattro volte quelle di altri paesi europei. Imprese e politici si dividono gli appalti.", fonti: [personaggi, costi]}
+  - {quando: "1989-1991", testo: "Cade il muro di Berlino e il Partito comunista si divide. Votare per paura dei comunisti ha meno senso. Al Nord cresce la Lega, che attacca Roma e i partiti.", fonti: [crisi92, mulino92], evento: muro-berlino}
+fatti:
+  - {testo: "Il 17 febbraio 1992 a Milano fu arrestato Mario Chiesa, socialista, presidente di un ospizio per anziani. Aveva appena ricevuto sette milioni di lire da Luca Magni, un piccolo imprenditore delle pulizie che lo aveva denunciato.", fonti: [chiesa, magni]}
+  - {testo: "Craxi, capo dei socialisti, parlò di un mariuolo isolato. Chiesa raccontò il sistema ai magistrati, tra cui Antonio Di Pietro, guidati da Francesco Saverio Borrelli.", fonti: [chiesa, personaggi]}
+  - {testo: "Tra luglio e settembre 1992 lo Stato rischiò la crisi finanziaria. Il governo Amato prelevò il 6 per mille dai conti in banca. La lira fu svalutata e uscì dal sistema monetario europeo.", fonti: [lira]}
+  - {testo: "Il 2 settembre 1992 si uccise il deputato socialista Sergio Moroni. Il 20 luglio 1993 si uccise in carcere Gabriele Cagliari, ex presidente dell’Eni, dopo più di quattro mesi di detenzione. Tre giorni dopo si uccise l’imprenditore Raul Gardini. Le stime contano una trentina di suicidi legati alle inchieste.", fonti: [moroni, suicidi]}
+  - {testo: "Nel marzo 1993 il presidente Scalfaro rifiutò di firmare un decreto del governo che toglieva dal penale il finanziamento illecito ai partiti.", fonti: [decreti]}
+  - {testo: "Il 18 aprile 1993 un referendum abolì il finanziamento pubblico dei partiti con il 90 per cento dei voti e cambiò la legge elettorale del Senato con circa l’83.", fonti: [referendum93]}
+  - {testo: "Il 29 aprile 1993 la Camera negò ai giudici parte delle autorizzazioni a procedere contro Craxi. La sera dopo una folla gli lanciò monete davanti all’albergo.", fonti: [monetine]}
+  - {testo: "Nel processo per la tangente Enimont, pagata dal gruppo Ferruzzi a gran parte dei partiti, furono condannati in via definitiva nel 1998 tra gli altri Forlani, democristiano, e Bossi, capo della Lega.", fonti: [enimont]}
+  - {testo: "Nel gennaio 1994 la Democrazia cristiana si sciolse. Il 27 e 28 marzo vinse la destra di Silvio Berlusconi, imprenditore della televisione, con un partito nato da pochi mesi.", fonti: [finedc, voto94]}
+  - {testo: "In luglio il governo Berlusconi limitò per decreto il carcere prima del processo per i reati di corruzione. Dopo le proteste dei magistrati e di molti cittadini, il decreto cadde.", fonti: [decreti]}
+  - {testo: "In novembre Berlusconi fu chiamato dai giudici per tangenti alla Guardia di finanza. Condannato in primo grado, fu assolto in Cassazione nel 2001, mentre la condanna di alcuni suoi collaboratori divenne definitiva.", fonti: [berlusconi01]}
+  - {testo: "Nella primavera del 1994 Craxi si stabilì in Tunisia, e nel 1995 fu dichiarato latitante. Fu condannato in via definitiva a dieci anni in due processi e morì ad Hammamet il 19 gennaio 2000.", fonti: [craxi00]}
+potere:
+  rapporto: "Partiti che controllavano banche, aziende, televisione e appalti, contro cittadini che pagavano il conto. Poi, per due anni, magistrati con un consenso enorme contro indagati già condannati dai titoli dei giornali."
+  giustificazione: "I politici dicevano che la democrazia costa e che lo facevano tutti. I magistrati, che la legge è uguale per tutti e che il carcere serviva a impedire di nascondere le prove."
+  riscontro: "Lo facevano quasi tutti, ma non solo per la democrazia: una parte del denaro finì in tasche private. Quanto al carcere, la legge lo permetteva, ma secondo i critici si usciva quasi solo confessando. Nel 2002 la Corte europea dei diritti dell’uomo giudicò ingiusto uno dei processi a Craxi, perché non aveva potuto interrogare chi lo accusava."
+  fonti: [craxi92, personaggi, critiche, cedu02]
+bilancio:
+  vantaggio: "Prima, i partiti di governo, le imprese amiche e chi incassava. Dopo, chi seppe presentarsi come nuovo: la Lega, la destra e soprattutto Berlusconi, che aveva prosperato con i vecchi partiti."
+  danno: "I contribuenti, che pagarono opere più care e un debito più alto. Le imprese oneste, escluse. Le famiglie di chi si uccise. Gli indagati poi assolti."
+  prevale: "Il vecchio sistema dei partiti cadde. Le abitudini che lo avevano nutrito, in buona parte, no."
+  fonti: [costi, magni, suicidi, voto94, davigo]
+prospettive:
+  - parte: "Magistrati di Milano"
+    ruolo: protagonista
+    sintesi: "Volevamo fermare la corruzione, non distruggere i partiti."
+    frase: citazione
+    verificaFrase: "https://ilfoglio.it/giustizia/2025/04/07/news/la-zappa-e-il-codice-parla-di-pietro-non-rinnego-nulla-errori-inclusi--114339"
+    racconto: "Lo ha detto Antonio Di Pietro nel 2025. Ricorda che lavorava su documenti e confessioni, non su teorie. Lasciò la magistratura nel dicembre 1994, fu indagato e prosciolto, poi entrò in politica. Questo passo fece dire ai suoi critici che le inchieste avevano uno scopo di parte. Un suo collega, Davigo, sostiene che la corruzione si è estesa in forme nuove."
+    voce: diretta
+    motivi:
+      obiettivi: "Applicare la legge anche a chi comanda."
+      timori: "Leggi fatte per fermarli, prove distrutte."
+      convinzioni: "Chi non parla protegge il sistema."
+    fonti: [dipietro25, dipietro96, davigo]
+  - parte: "Bettino Craxi e i socialisti"
+    ruolo: sconfitto
+    sintesi: "Buona parte del finanziamento politico è irregolare o illegale."
+    frase: citazione
+    verificaFrase: "https://www.perlaretorica.it/reto/bettino-craxi-discorso-sul-finanziamento-politico-camera-dei-deputati-3-luglio-1992/"
+    racconto: "Craxi lo disse alla Camera il 3 luglio 1992 e sfidò i colleghi a giurare il contrario. Nessuno si alzò. Per lui si colpivano alcuni e si risparmiavano altri. Aveva ragione sul sistema, che però era anche il suo. I giudici accertarono tangenti, non solo contributi non dichiarati. Per i suoi è morto in esilio, per la legge era latitante."
+    voce: diretta
+    motivi:
+      obiettivi: "Una soluzione politica per tutti, salvare il partito e sé stesso."
+      timori: "Essere il solo a pagare."
+      convinzioni: "Senza soldi irregolari nessun partito sarebbe esistito."
+    fonti: [craxi92, craxi00, mulino92]
+  - parte: "Democrazia cristiana e alleati"
+    ruolo: sconfitto
+    sintesi: "Abbiamo tenuto il paese dalla parte giusta, e ora siamo tutti ladri."
+    frase: sintesi
+    racconto: "Molti iscritti onesti videro sparire in pochi mesi il partito della loro vita. I dirigenti avevano governato la ricostruzione, le scuole, gli ospedali, e anche il voto in cambio di favori. Senza il pericolo comunista persero la loro ragione più forte. Martinazzoli provò a ripartire con un nome antico, Partito popolare. Il voto li ridusse a poco."
+    voce: altrui
+    motivi:
+      obiettivi: "Restare il centro del potere."
+      timori: "I comunisti prima, i giudici poi."
+      convinzioni: "Il fine, la stabilità, copre qualche mezzo."
+    fonti: [finedc, crisi92, enimont]
+  - parte: "Ex comunisti del PDS"
+    ruolo: terzo
+    sintesi: "Noi siamo diversi."
+    frase: sintesi
+    racconto: "Avevano denunciato la questione morale. Primo Greganti, ex funzionario del partito, fu arrestato nel 1993 e condannato, senza mai accusare il partito. Indagini sui capi nazionali non portarono a prove. Per la destra è il segno di un occhio di riguardo. Per i magistrati, del fatto che mancavano i riscontri. I soldi sovietici del passato, intanto, erano veri."
+    voce: altrui
+    motivi:
+      obiettivi: "Andare finalmente al governo."
+      timori: "Finire nello stesso mucchio."
+      convinzioni: "La corruzione è degli altri."
+    fonti: [greganti, berlinguer81]
+  - parte: "Imprenditori"
+    ruolo: responsabile
+    sintesi: "Dopo la denuncia, gli enti pubblici non mi hanno più invitato alle gare."
+    frase: citazione
+    verificaFrase: "https://www.ansa.it/web/notizie/rubriche/cronaca/2012/02/08/visualizza_new.html_76460439.html"
+    racconto: "Lo racconta Luca Magni, che fece arrestare Chiesa. La sua ditta perse quasi tutto il lavoro in due anni. Le grandi aziende dissero di essere vittime di un ricatto. Per alcune era vero. Molte però pagavano volentieri, perché la tangente teneva fuori i concorrenti e il costo finiva nel conto dello Stato."
+    voce: diretta
+    motivi:
+      obiettivi: "Avere gli appalti, incassare in tempo."
+      timori: "Essere esclusi, fallire, finire in carcere."
+      convinzioni: "Pagare è una spesa come un’altra."
+    fonti: [magni, enimont, costi]
+  - parte: "Indagati in carcere e chi si tolse la vita"
+    ruolo: vittima
+    sintesi: "Prima mi hanno tolto il nome, poi mi hanno chiesto di parlare."
+    frase: sintesi
+    racconto: "Nella lettera al presidente della Camera, Moroni ammise contributi irregolari al partito, che riteneva una pratica di tutti, e chiese di distinguerli da chi si era arricchito. Cagliari scrisse alla famiglia che il carcere serviva ad annientare la persona. Essere vittime di un trattamento duro non rende innocenti, e le accuse non rendono giusto quel trattamento."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendersi da liberi, essere giudicati uno per uno."
+      timori: "La vergogna per i figli, la gogna."
+      convinzioni: "Un indagato non è un colpevole."
+    fonti: [moroni, cagliari, critiche]
+  - parte: "Cittadini"
+    ruolo: vittima
+    sintesi: "Pagavamo noi, e non lo sapevamo. O facevamo finta."
+    frase: sintesi
+    racconto: "In tanti andarono sotto il tribunale di Milano ad applaudire i giudici, e in tanti votarono al referendum. Fu una richiesta di pulizia vera. Alcuni lanciarono anche monete e insulti a chi non era ancora stato giudicato. E non tutti erano estranei: favori, posti e fatture evitate arrivavano fino in basso."
+    voce: altrui
+    motivi:
+      obiettivi: "Servizi decenti, politici onesti."
+      timori: "La crisi, le tasse, che non cambi nulla."
+      convinzioni: "Se li cacciamo tutti, andrà meglio."
+    fonti: [monetine, referendum93, critiche]
+  - parte: "Stati Uniti"
+    ruolo: osservatore
+    sintesi: "Seguiamo con interesse, i vecchi amici non servono più come prima."
+    frase: sintesi
+    racconto: "L’ex console americano a Milano, Peter Semler, disse nel 2012 di avere saputo in anticipo delle inchieste e che Washington le guardava con favore. L’ambasciatore Bartholomew raccontò invece di avere poi raffreddato i rapporti con i magistrati. Di Pietro giudicò il racconto in sostanza vero ma impreciso. Un ordine o un aiuto decisivo non è provato."
+    voce: diretta
+    interessi: "Un alleato stabile dopo la guerra fredda, mercati aperti."
+    fonti: [semler]
+intreccio: "I politici chiedevano, le imprese offrivano, e nessuno dei due denunciava l’altro finché i soldi bastavano. La fine della guerra fredda tolse ai partiti la paura che li proteggeva, la crisi del 1992 tolse il denaro. Quando il primo parlò, tutti corsero a parlare prima degli altri. I giudici colpivano dove trovavano le prove. I cittadini chiedevano giustizia e a volte anche vendetta. Chi possedeva le televisioni raccontò tutto, poi si candidò."
+vociMancanti: "Le imprese fallite perché non pagavano. Gli impiegati che dissero no e furono trasferiti. Gli assolti, di cui i giornali parlarono poco. Le donne, quasi assenti tra chi decideva in tutte le parti."
+valutazione:
+  consenso:
+    - {testo: "La corruzione era un sistema diffuso, non una serie di casi isolati. Lo ammisero anche protagonisti come Craxi.", fonti: [craxi92, enimont, personaggi]}
+    - {testo: "Le inchieste furono la causa immediata del crollo dei partiti, ma non la sola. Pesarono la fine della guerra fredda, il debito, la Lega e il voto del 1992.", fonti: [crisi92, mulino92]}
+  contesi:
+    - {testo: "I numeri. Per la sola Milano gli indagati vanno da circa 2.500 a 5.000 secondo i conteggi. Condanne e patteggiamenti sono tra 1.200 e 1.400. Le assoluzioni sono fra 400 e 550, e quasi altrettante le prescrizioni.", fonti: [numeri]}
+    - {testo: "Se il carcere fu usato per far confessare. Lo affermano avvocati, politici e giuristi. I magistrati negano e ricordano che i tribunali approvavano gli arresti. Il giurista Fiandaca parla di un’impresa giudiziaria straordinaria ma non esemplare.", fonti: [critiche, dipietro25, cedu02]}
+    - {testo: "Se le inchieste risparmiarono qualcuno, in particolare gli ex comunisti. Greganti fu condannato. Sui vertici non si trovarono prove, e su questo le letture restano opposte.", fonti: [greganti]}
+    - {testo: "Quanto costò. La stima più citata, dell’economista Mario Deaglio, è di diecimila miliardi di lire l’anno. È un ordine di grandezza, non un calcolo certo.", fonti: [costi]}
+  miti:
+    - {mito: "Fu un colpo di Stato dei giudici, guidato dagli americani.", realta: "Contatti con diplomatici ci furono. Nessun documento noto mostra una regia. Le tangenti erano vere e molti le confessarono.", fonti: [semler, enimont]}
+    - {mito: "Mani pulite ha ripulito l’Italia.", realta: "Cadde una classe politica, non la corruzione. Anche Davigo, uno dei magistrati, dice che si è adattata. Nel 2002 una legge rese più difficile punire i bilanci falsi, fino a una nuova riforma nel 2015.", fonti: [davigo, bilancio02]}
+    - {mito: "Finirono tutti in galera.", realta: "Molti patteggiarono, altri furono assolti o salvati dalla prescrizione. Pochi scontarono in carcere una condanna definitiva.", fonti: [numeri, critiche]}
+certezza: {livello: medio, motivazione: "Fatti e sentenze principali sono certi. Conteggi, costi e giudizio sui metodi variano secondo le fonti, spesso schierate."}
+conseguenze:
+  breve:
+    - {testo: "Sparirono o si divisero i partiti che avevano scritto la Costituzione. Nel 1994, per la prima volta dal 1946, sulla scheda non c’era il simbolo della Democrazia cristiana.", fonti: [finedc, voto94]}
+    - {testo: "Nell’ottobre 1993 il Parlamento aveva già rinunciato a gran parte dell’immunità: per indagare un deputato non serve più il suo permesso. Resta necessario per arrestarlo.", fonti: [art68]}
+  lungo:
+    - {testo: "Per vent’anni la politica italiana ruotò attorno a Berlusconi e al suo scontro con i magistrati.", fonti: [berlusconi01, voto94]}
+    - {testo: "La sfiducia verso i partiti è rimasta e ha nutrito movimenti che promettono di spazzare via tutti.", fonti: [critiche, davigo]}
+lettura:
+  testo:
+    - "La democrazia costa, ma quel costo fu nascosto a chi lo pagava. Rubare per il partito non è meglio che rubare per sé: in tutti e due i casi un ospizio, una strada, una scuola costano di più e valgono di meno. I magistrati che lo mostrarono fecero il loro dovere, e chi oggi racconta solo i loro errori dimentica le buste piene di soldi."
+    - "Dimenticare quegli errori, però, sarebbe un’altra comodità. Un uomo in cella in attesa di giudizio resta un uomo innocente per la legge, e una folla che applaude le manette non è giustizia. L’Italia chiese ai giudici di fare ciò che spettava agli elettori e alla politica: cambiare le regole, e un po’ anche sé stessa. Quella parte del lavoro è rimasta a metà."
+  fonti: [craxi92, moroni, critiche, magni, davigo]
+collegati:
+  - {id: mafia-stragi, nota: "Le bombe di Cosa nostra negli stessi mesi."}
+  - {id: dopoguerra-italiano, nota: "La nascita dei partiti e dei primi soldi segreti."}
+  - {id: caso-moro, nota: "L’accordo mancato che lasciò il sistema senza ricambio."}
+  - {id: stragi-italia, nota: "La loggia P2 e i segreti della stessa Repubblica."}
+  - {id: muro-berlino, nota: "La fine della paura che teneva in piedi i vecchi partiti."}
+  - {id: europa-unita, nota: "I vincoli europei che resero insostenibile il debito."}
+fonti:
+  - {id: craxi92, tipo: primaria, citazione: "Bettino Craxi, discorso alla Camera dei deputati, 3 luglio 1992"}
+  - {id: berlinguer81, tipo: primaria, citazione: "Enrico Berlinguer, intervista di E. Scalfari, la Repubblica, 28 luglio 1981"}
+  - {id: moroni, tipo: primaria, citazione: "Sergio Moroni, lettera al presidente della Camera Giorgio Napolitano, settembre 1992"}
+  - {id: cagliari, tipo: primaria, citazione: "Gabriele Cagliari, lettere dal carcere di San Vittore, luglio 1993", nota: "Lette attraverso la stampa."}
+  - {id: magni, tipo: primaria, citazione: "Luca Magni, intervista all’ANSA, 8 febbraio 2012"}
+  - {id: dipietro25, tipo: primaria, citazione: "Antonio Di Pietro, intervista a Il Foglio, 7 aprile 2025"}
+  - {id: cedu02, tipo: primaria, citazione: "Corte europea dei diritti dell’uomo, sentenza Craxi contro Italia, 5 dicembre 2002", nota: "Violazione riconosciuta in parte. Altre censure furono respinte."}
+  - {id: referendum93, tipo: primaria, citazione: "Ministero dell’Interno, risultati dei referendum del 18 aprile 1993"}
+  - {id: art68, tipo: primaria, citazione: "Legge costituzionale 29 ottobre 1993, n. 3, sull’immunità parlamentare"}
+  - {id: chiesa, tipo: secondaria, citazione: "Il Post, L’arresto da cui cominciò Mani pulite, 2022"}
+  - {id: personaggi, tipo: secondaria, citazione: "Il Post, Tangentopoli per chi non c’era, 2022"}
+  - {id: mulino92, tipo: secondaria, citazione: "Il Mulino, 3 luglio 1992: il discorso di Craxi al Parlamento"}
+  - {id: petroli, tipo: secondaria, citazione: "A. Possieri, studio sul finanziamento dei partiti e lo scandalo dei petroli, 2025, e l’Unità, febbraio 1974"}
+  - {id: cia92, tipo: secondaria, citazione: "Studi e testimonianze sui finanziamenti americani e sovietici ai partiti italiani", nota: "Si vedano le fonti della scheda sul dopoguerra."}
+  - {id: crisi92, tipo: secondaria, citazione: "Encyclopædia Universalis, L’Italia, gli sconvolgimenti degli anni novanta"}
+  - {id: costi, tipo: secondaria, citazione: "M. Deaglio, stima dei costi della corruzione, 1992, e Radio Radicale, dibattito su Tangentopoli, 2022", nota: "La stima è letta attraverso citazioni."}
+  - {id: lira, tipo: secondaria, citazione: "Moneta e credito e Money.it, sulla crisi della lira e il prelievo del 1992"}
+  - {id: suicidi, tipo: secondaria, citazione: "Il Post, I tre giorni più tragici dell’inchiesta Mani pulite, 2023"}
+  - {id: decreti, tipo: secondaria, citazione: "l’Unità, marzo 1993, BeeMagazine e atti della Camera, sui decreti del 1993 e del 1994", nota: "Il decreto del 1994 è detto ritirato da alcune fonti e bocciato dalla Camera da altre."}
+  - {id: monetine, tipo: secondaria, citazione: "Il Post, Le monetine contro Craxi, trent’anni fa, 2023, e Linkiesta, Con un’autorizzazione negata finì la prima Repubblica, 2012"}
+  - {id: enimont, tipo: secondaria, citazione: "Il Manifesto, Definitive le condanne per le tangenti Enimont, 14 giugno 1998"}
+  - {id: finedc, tipo: secondaria, citazione: "Il Post, Il giorno in cui finì la DC, 2018"}
+  - {id: voto94, tipo: secondaria, citazione: "Il Post, «Silvio Berlusconi ha vinto la sua battaglia», 2019"}
+  - {id: berlusconi01, tipo: secondaria, citazione: "G. Barbacetto, La vera storia delle tangenti pagate e di Silvio assolto, 2025, e AGI, Quarant’anni di processi, 2023", nota: "Barbacetto è critico di Berlusconi. La data e l’esito coincidono nelle altre fonti."}
+  - {id: craxi00, tipo: secondaria, citazione: "Il Fatto Quotidiano, sulle condanne di Bettino Craxi, 30 dicembre 2009", nota: "Giornale critico verso Craxi."}
+  - {id: dipietro96, tipo: secondaria, citazione: "UPI, 29 marzo 1996, e l’Unità, sui procedimenti di Brescia contro Antonio Di Pietro"}
+  - {id: greganti, tipo: secondaria, citazione: "L’Espresso, Tangenti rosse, archivio, e Il Post, Chi è Primo Greganti, 2014"}
+  - {id: numeri, tipo: secondaria, citazione: "Il Sole 24 Ore, Filodiritto e Corriere del Giorno, bilanci di Mani pulite, 2022", nota: "Usano date e metodi diversi."}
+  - {id: critiche, tipo: secondaria, citazione: "G. Fiandaca, Giustizia insieme, e F. Facci, Il Post, sui metodi di Mani pulite, 2012-2022", nota: "Facci è un critico severo delle inchieste."}
+  - {id: davigo, tipo: secondaria, citazione: "Il Fatto Quotidiano e Il Giorno, interviste a Piercamillo Davigo, 2017-2022"}
+  - {id: semler, tipo: secondaria, citazione: "Linkiesta, Il Foglio e Avvenire, sulle interviste a Reginald Bartholomew e Peter Semler, agosto 2012"}
+  - {id: bilancio02, tipo: secondaria, citazione: "Scuola superiore della magistratura e studi universitari, sul falso in bilancio dal decreto 61 del 2002 alla legge 69 del 2015"}

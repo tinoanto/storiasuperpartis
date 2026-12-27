@@ -163,6 +163,8 @@ collegati:
   - {id: caso-moro, nota: "Gli stessi anni, con le armi della sinistra estrema."}
   - {id: cile-1973, nota: "Il golpe che convinse Berlinguer a cercare un compromesso."}
   - {id: guerra-fredda, nota: "La paura usata come ragione."}
+  - {id: mafia-stragi, nota: "Altre bombe e altri depistaggi, vent’anni dopo."}
+  - {id: tangentopoli, nota: "La fine del sistema politico di quegli anni."}
 fonti:
   - {id: fontana, tipo: primaria, citazione: "Corte di cassazione, sentenza sulla strage di piazza Fontana, 3 maggio 2005"}
   - {id: loggia, tipo: primaria, citazione: "Corte di cassazione, sentenza sulla strage di piazza della Loggia, 20 giugno 2017"}
