@@ -36,7 +36,7 @@ prospettive:
   - parte: "Militari e governo giapponesi"
     ruolo: responsabile
     sintesi: "La Manciuria è la nostra linea di vita."
-    racconto: "Alcuni ufficiali agivano senza ordini e venivano promossi. Il generale Matsui, comandante a Nanchino, pianse per la condotta delle truppe e fu poi impiccato. Il comando aveva ordinato di non trattenere prigionieri."
+    racconto: "Alcuni ufficiali agivano senza ordini e venivano promossi. Il generale Matsui, comandante a Nanchino, pianse per la condotta delle truppe e fu poi impiccato. Il generale Nakajima annotò nel diario che la linea era, in sostanza, di non fare prigionieri."
     voce: diretta
     motivi:
       obiettivi: "Terra, carbone, un blocco asiatico."
@@ -113,7 +113,7 @@ fonti:
   - {id: rabe, tipo: primaria, citazione: "John Rabe, diario, 1937-1938", nota: "Cittadino di un paese alleato del Giappone."}
   - {id: xia, tipo: primaria, citazione: "Testimonianze di Xia Shuqin e Li Xiuying, 1946-2009"}
   - {id: tokyo, tipo: primaria, citazione: "Tribunale militare internazionale per l’Estremo Oriente, sentenza, novembre 1948", nota: "Tribunale dei vincitori, su prove di più parti."}
-  - {id: ishii, tipo: primaria, citazione: "Diari del generale Matsui Iwane e ordini della 13a e 16a divisione, dicembre 1937"}
+  - {id: ishii, tipo: primaria, citazione: "Diari dei generali Matsui Iwane e Nakajima Kesago, e ordini della 13a e 16a divisione, dicembre 1937"}
   - {id: khabarovsk, tipo: primaria, citazione: "Atti del processo di Chabarovsk, 1949, e documenti americani su Ishii Shirō, 1947", nota: "Processo sovietico, confermato in parte da carte americane."}
   - {id: himeta, tipo: primaria, citazione: "Azuma Shirō, diario, edito nel 1987, e testimonianze di reduci dell’associazione Chūkiren"}
   - {id: congiunta, tipo: secondaria, citazione: "Comitato congiunto Giappone-Cina per la ricerca storica, rapporto, 2010", nota: "Due versioni affiancate."}

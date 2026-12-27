@@ -21,7 +21,7 @@ fatti:
   - {testo: "Un’indagine dell’ONU ha elencato 617 gravi episodi tra il 1993 e il 2003. Ritiene che gli attacchi ai profughi hutu possano costituire genocidio, se provati in tribunale. Il Ruanda respinge.", fonti: [mapping, kagame]}
   - {testo: "Nel 1998 Kabila ruppe con Ruanda e Uganda, che invasero. Angola, Zimbabwe e Namibia lo difesero.", fonti: [prunier, cig05]}
   - {testo: "Eserciti e milizie saccheggiarono oro, coltan e legname. Esperti dell’ONU fecero i nomi di decine di aziende, anche occidentali.", fonti: [espertionu]}
-  - {testo: "Nel 2000 truppe di Ruanda e Uganda si combatterono a Kisangani, uccidendo circa 1.200 civili.", fonti: [mapping, cig05]}
+  - {testo: "Nel 2000 truppe di Ruanda e Uganda si combatterono a Kisangani, uccidendo centinaia di civili. L’ONU riporta stime tra 244 e 760, Amnesty fino a 1.200.", fonti: [mapping, cig05]}
   - {testo: "L’accordo del dicembre 2002 formò un governo comune nel 2003. A est la guerra non è finita.", fonti: [sunc, mukwege]}
 potere:
   rapporto: "Eserciti disciplinati di piccoli Stati contro un gigante vuoto. Tutti contro i civili."

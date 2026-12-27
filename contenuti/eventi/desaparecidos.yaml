@@ -11,7 +11,7 @@ luoghi:
   - {nome: "La Plata", lat: -34.92, lon: -57.95}
 aree: [sud-america]
 temi: [diritti]
-inBreve: "Li prendono di notte, su automobili senza targa. Le famiglie chiedono notizie e lo Stato risponde che forse sono all’estero. Molti, drogati, sono gettati vivi in mare dagli aerei. I bambini nati in prigionia sono regalati agli ufficiali. Quattordici donne con un fazzoletto bianco cominciano a girare in tondo davanti al palazzo del governo. Quattro mesi dopo il primo giro, anche tre di loro spariscono."
+inBreve: "Li prendono di notte, su automobili senza targa. Le famiglie chiedono notizie e lo Stato risponde che forse sono all’estero. Molti, drogati, sono gettati vivi in mare dagli aerei. I bambini nati in prigionia sono regalati agli ufficiali. Quattordici donne con un fazzoletto bianco cominciano a girare in tondo davanti al palazzo del governo. Prima che finisca l’anno, anche tre di loro spariscono."
 antefatti:
   - {quando: "1930-1973", testo: "Colpi di Stato ripetuti, il peronismo proibito per diciotto anni. Nascono guerriglie.", fonti: [novaro, feitlowitz]}
   - {quando: "1973-1976", testo: "Perón ritorna. I Montoneros e l’ERP uccidono poliziotti, militari e imprenditori. Una banda di Stato, la Triplice A, uccide centinaia di oppositori.", fonti: [novaro, conadep], evento: cile-1973}

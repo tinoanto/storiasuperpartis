@@ -11,7 +11,7 @@ luoghi:
   - {nome: "Mananjary", lat: -21.23, lon: 48.34}
 aree: [asia-orientale, africa-subsahariana]
 temi: [colonialismo, diritti, guerre]
-inBreve: "Due isole lontanissime, lo stesso inverno. A Taiwan un’ispettrice picchia una venditrice di sigarette e la città insorge. In Madagascar contadini con le lance attaccano le caserme. Un governo cinese e uno francese, usciti vincitori dalla guerra contro il fascismo, rispondono con stragi. Per decenni parlarne è proibito in un paese, e scomodo nell’altro."
+inBreve: "Due isole lontanissime, lo stesso inverno. A Taiwan un agente del monopolio colpisce con la pistola una venditrice di sigarette e la città insorge. In Madagascar contadini con le lance attaccano le caserme. Un governo cinese e uno francese, usciti vincitori dalla guerra contro il fascismo, rispondono con stragi. Per decenni parlarne è proibito in un paese, e scomodo nell’altro."
 antefatti:
   - {quando: "1895-1945", testo: "Taiwan è colonia giapponese. Nel 1945 passa alla Cina nazionalista, accolta con feste. Arrivano corruzione, inflazione e disprezzo.", fonti: [kerr, academia], evento: corea-giappone}
   - {quando: "1896-1946", testo: "La Francia conquista il Madagascar e impone lavoro forzato. Nel 1946 tre deputati malgasci chiedono l’indipendenza a Parigi.", fonti: [tronchon, fremigacci]}

@@ -100,7 +100,7 @@ conseguenze:
 lettura:
   testo:
     - "Lo stesso oggetto ha tre storie. Cadde sulle case di Londra, uccise chi lo costruiva in galleria e portò due uomini su un altro mondo. Un superstite di Dora aveva il diritto di non applaudire."
-    - "La predicazione di Abernathy davanti al razzo durò pochi minuti. Disse che in cima alla torre c’era una delle nostre conquiste più nobili, e chiese al governo di trattare la fame con la stessa serietà. Il capo della NASA lo ascoltò sotto la pioggia, con l’ombrello."
+    - "La predicazione di Abernathy davanti al razzo durò pochi minuti. Disse che in cima alla torre c’era una delle nostre conquiste più nobili, e chiese al governo di trattare la fame con la stessa serietà. Il capo della NASA lo ascoltò sotto una pioggia leggera, senza cappotto."
   fonti: [apollo, gagarin, whitey, dora, logsdon]
 collegati:
   - {id: seconda-guerra, nota: "I missili tedeschi."}

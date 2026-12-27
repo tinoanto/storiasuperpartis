@@ -21,7 +21,7 @@ fatti:
   - {testo: "La Società delle Nazioni votò sanzioni senza petrolio e senza chiudere Suez.", fonti: [selassie, delboca]}
   - {testo: "Addis Abeba cadde il 5 maggio 1936. La resistenza continuò nelle regioni.", fonti: [badoglio, zewde]}
   - {testo: "Dal 19 febbraio 1937, dopo un attentato al viceré Graziani, soldati e civili italiani uccisero migliaia di persone nella capitale. Lo storico Ian Campbell stima circa 19.000 morti, altre stime vanno da poche migliaia ai 30.000 indicati dall’Etiopia.", fonti: [campbell, sava]}
-  - {testo: "A maggio furono fucilati a Debre Libanos monaci e pellegrini. I telegrammi italiani ne contano 449, Campbell oltre 1.500.", fonti: [telegrammi, campbell]}
+  - {testo: "A maggio furono fucilati a Debre Libanos monaci e pellegrini. I telegrammi italiani ne contano 449, Campbell stima tra 1.800 e 2.200 vittime.", fonti: [telegrammi, campbell]}
 potere:
   rapporto: "Aerei, carri e gas contro un esercito quasi senza aviazione."
   giustificazione: "Portare la civiltà e abolire la schiavitù."
@@ -100,7 +100,7 @@ conseguenze:
     - {testo: "Nel 2005 Roma restituisce l’obelisco di Aksum. Nel 2012 ad Affile si inaugura un sacrario a Graziani.", fonti: [delboca, campbell]}
 lettura:
   testo:
-    - "L’imperatore chiese alla Società delle Nazioni di applicare il proprio statuto. Aveva ragione secondo la legge che i membri avevano scritto. Gli risposero con comprensione e gli tolsero le sanzioni all’Italia cinque giorni dopo."
+    - "L’imperatore chiese alla Società delle Nazioni di applicare il proprio statuto. Aveva ragione secondo la legge che i membri avevano scritto. Gli risposero con comprensione e quattro giorni dopo votarono per togliere le sanzioni all’Italia."
     - "Del Boca documentò i gas, e per trent’anni reduci e giornali gli diedero del bugiardo. Lo smentiva anche Indro Montanelli, che in Etiopia c’era stato. Nel 1996, davanti alle carte, Montanelli riconobbe l’errore."
   fonti: [telegrammi, selassie, junod, campbell, zewde]
 collegati:

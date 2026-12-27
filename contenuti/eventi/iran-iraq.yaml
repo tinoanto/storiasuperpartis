@@ -46,7 +46,7 @@ prospettive:
   - parte: "Iraq"
     ruolo: responsabile
     sintesi: "Difendiamo la porta orientale degli arabi."
-    racconto: "Saddam stracciò l’accordo in televisione. Molti sciiti iracheni combatterono lealmente per l’Iraq. Un tecnico disse che per gli insetti serve un insetticida."
+    racconto: "Saddam stracciò l’accordo in televisione. Molti sciiti iracheni combatterono lealmente per l’Iraq. Nel febbraio 1984 un avvertimento militare disse che per ogni insetto nocivo esiste un insetticida."
     voce: diretta
     motivi:
       obiettivi: "Lo Shatt al-Arab, il primato arabo."
@@ -105,7 +105,7 @@ conseguenze:
 lettura:
   testo:
     - "Il mondo sapeva dei gas, e lo scrisse in rapporti ben fatti. Quindici anni dopo quelle armi, ormai distrutte, furono la ragione di un’altra guerra. Quando si usavano davvero erano un dettaglio imbarazzante."
-    - "Saddam cominciò, e Khomeini poteva finire nel 1982. Metà dei morti cadde dopo quella data. Dare torto a chi ha cominciato non toglie la domanda a chi ha voluto continuare."
+    - "Saddam cominciò, e Khomeini poteva finire nel 1982. La guerra durò altri sei anni. Dare torto a chi ha cominciato non toglie la domanda a chi ha voluto continuare."
   fonti: [khomeini82, saddam, basij, onu91, hiltermann]
 collegati:
   - {id: iran-1979, nota: "La rivoluzione che Saddam temeva."}

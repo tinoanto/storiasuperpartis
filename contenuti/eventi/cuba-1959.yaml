@@ -10,7 +10,7 @@ luoghi:
   - {nome: "Baia dei Porci", lat: 22.07, lon: -81.03}
 aree: [mesoamerica-caraibi]
 temi: [diritti, economia, guerre]
-inBreve: "Dodici uomini sbarcati male da uno yacht finiscono per cacciare un dittatore. La rivoluzione dà terra, scuole e medici. Fucila gli aguzzini del vecchio regime dopo processi sommari, poi mette in carcere anche ex compagni. Gli Stati Uniti, che dell’isola possedevano quasi tutto, cercano di rovesciarla e di affamarla. Un milione di cubani se ne va."
+inBreve: "Una ventina di superstiti di uno sbarco finito male riesce, con l’aiuto delle città, a cacciare un dittatore. La rivoluzione dà terra, scuole e medici. Fucila gli aguzzini del vecchio regime dopo processi sommari, poi mette in carcere anche ex compagni. Gli Stati Uniti, che dell’isola possedevano quasi tutto, cercano di rovesciarla e di affamarla. Un milione di cubani se ne va."
 antefatti:
   - {quando: "1898-1934", testo: "Finita la dominazione spagnola, Washington occupa Cuba e si riserva per legge il diritto di intervenire.", fonti: [platt, perez], evento: filippine-1899}
   - {quando: "1952-1956", testo: "Fulgencio Batista prende il potere con un golpe. Nelle campagne pochi mesi di lavoro l’anno e quasi metà di analfabeti. L’Avana è un paradiso per turisti e mafia.", fonti: [perez, farber]}
@@ -91,7 +91,7 @@ valutazione:
     - {testo: "Se Castro fosse comunista prima del 1959 o lo sia diventato anche per l’ostilità americana.", fonti: [farber, perez]}
     - {testo: "Quanti furono giustiziati negli anni 1960. Si va da alcune centinaia a diverse migliaia.", fonti: [cij, farber]}
   miti:
-    - {mito: "Dodici uomini fecero tutto.", realta: "La rete delle città fornì armi, denaro e scioperi, e pagò il prezzo più alto.", fonti: [pais, farber]}
+    - {mito: "Dodici uomini fecero tutto.", realta: "Il numero è una leggenda, i superstiti dello sbarco furono forse una ventina. La rete delle città fornì armi, denaro e scioperi, e pagò il prezzo più alto.", fonti: [pais, farber]}
     - {mito: "Prima era un’isola fiorente.", realta: "Lo era per una parte dell’Avana. In campagna mancavano medici, acqua e scuole.", fonti: [perez, unesco61]}
 certezza: {livello: alto, motivazione: "Documenti americani aperti, archivi cubani in gran parte chiusi."}
 conseguenze:
@@ -102,7 +102,7 @@ conseguenze:
     - {testo: "L’embargo dura ancora. Nel 2026 un blocco del carburante imposto da Washington ha aggravato la penuria.", fonti: [pbs26]}
 lettura:
   testo:
-    - "Una ragazza di sedici anni partì con una lampada a insegnare a leggere. Un comandante di trentanove entrò in prigione per avere detto che la rivoluzione cambiava. Successe a due anni di distanza, nella stessa isola."
+    - "Una ragazza di sedici anni partì con una lampada a insegnare a leggere. Un comandante di quaranta entrò in prigione per avere detto che la rivoluzione cambiava. Successe a due anni di distanza, nella stessa isola."
     - "Washington voleva che i cubani soffrissero per ribellarsi, e lo mise per iscritto. L’Avana diede la colpa al blocco anche di ciò che aveva deciso da sola. Tra i due calcoli ci sono undici milioni di persone in coda."
   fonti: [castro53, mallory, matos, unesco61, farber]
 collegati:

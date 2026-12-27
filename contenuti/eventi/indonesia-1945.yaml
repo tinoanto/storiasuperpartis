@@ -17,7 +17,7 @@ antefatti:
   - {quando: "1942-1945", testo: "Il Giappone occupa le isole. Prima acclamato, porta lavori forzati e fame, e addestra giovani indonesiani. Molti olandesi muoiono nei campi.", fonti: [vickers, odgoi], evento: seconda-guerra}
 fatti:
   - {testo: "Il 17 agosto 1945 Sukarno e Hatta proclamarono l’indipendenza.", fonti: [proclama]}
-  - {testo: "Nei mesi seguenti gruppi armati uccisero circa 6.000 tra olandesi, euroasiatici, cinesi e altri, secondo le stime più recenti.", fonti: [odgoi]}
+  - {testo: "Nei mesi seguenti gruppi armati uccisero migliaia di olandesi, euroasiatici, cinesi e altri. Per olandesi ed euroasiatici le stime vanno da 3.500 a 30.000. Il direttore dell’istituto che guidò la ricerca del 2022 indica al massimo 6.000.", fonti: [odgoi]}
   - {testo: "A novembre, a Surabaya, le truppe britanniche bombardarono la città. Morirono migliaia di indonesiani.", fonti: [vickers, sutomo]}
   - {testo: "Nel 1947 e nel 1948 l’Olanda lanciò due offensive. A Rawagede i soldati uccisero quasi tutti gli uomini, 431 secondo il villaggio. A Celebes il capitano Westerling fece giustiziare migliaia di persone.", fonti: [rawagede, westerling]}
   - {testo: "Morirono circa 100.000 indonesiani e 5.300 soldati olandesi, metà dei quali per malattia o incidenti.", fonti: [odgoi, vickers]}

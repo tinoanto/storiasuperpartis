@@ -88,7 +88,7 @@ valutazione:
   consenso:
     - {testo: "Belgi e congolesi del Katanga lo uccisero con la conoscenza e il favore di Bruxelles. Washington lo voleva morto.", fonti: [commissione2001, dewitte, church75]}
   contesi:
-    - {testo: "Fino a che punto il governo belga diede un ordine diretto. La commissione non trovò un ordine scritto di uccidere.", fonti: [commissione2001, dewitte]}
+    - {testo: "Fino a che punto il governo belga diede un ordine diretto. La commissione non trovò un ordine scritto di uccidere.", fonti: [davignon, commissione2001, dewitte]}
     - {testo: "Come morì Hammarskjöld.", fonti: [hammarskjold]}
   miti:
     - {mito: "Lumumba era un agente sovietico.", realta: "I servizi americani stessi non ne avevano prove. Chiese aiuto prima all’ONU e a Washington.", fonti: [church75, nzongola]}
@@ -102,7 +102,7 @@ conseguenze:
 lettura:
   testo:
     - "Lumumba commise errori, governò settantacinque giorni e non ebbe tempo di rimediare. Mobutu ne ebbe undicimila e fu ricevuto da tutti. Fu il primo a essere descritto come un pericolo."
-    - "Quarant’anni dopo un sociologo belga aprì gli archivi e il suo parlamento gli diede in gran parte ragione. È giusto dirlo. Il figlio di Lumumba, a Bruxelles, chiese chi aveva firmato. Il processo per quella morte è ancora aperto."
+    - "Quarant’anni dopo un sociologo belga aprì gli archivi e il suo parlamento gli diede in gran parte ragione. È giusto dirlo. Il figlio di Lumumba, a Bruxelles, chiese chi aveva firmato. Nel marzo 2026 un tribunale rinviò a giudizio l’ultimo accusato ancora vivo, l’ex diplomatico Davignon, che negava. Morì in maggio, prima del processo."
   fonti: [discorso60, lettera61, commissione2001, church75, nzongola]
 collegati:
   - {id: congo, nota: "Il regno di Leopoldo celebrato quel giorno."}
@@ -118,6 +118,7 @@ fonti:
   - {id: church75, tipo: primaria, citazione: "Senato degli Stati Uniti, Alleged Assassination Plots Involving Foreign Leaders, novembre 1975"}
   - {id: commissione2001, tipo: primaria, citazione: "Camera dei rappresentanti del Belgio, commissione d’inchiesta sulla morte di Lumumba, 16 novembre 2001", nota: "Inchiesta del paese responsabile."}
   - {id: dente, tipo: primaria, citazione: "Procura federale belga, restituzione della reliquia, 20 giugno 2022"}
+  - {id: davignon, tipo: primaria, citazione: "Camera di consiglio di Bruxelles, rinvio a giudizio di Étienne Davignon, 17 marzo 2026", nota: "Decisione non definitiva. L’accusato è morto il 18 maggio 2026."}
   - {id: hammarskjold, tipo: primaria, citazione: "M. C. Othman, rapporti all’Assemblea generale ONU sulla morte di Dag Hammarskjöld, 2017-2024"}
   - {id: dewitte, tipo: secondaria, citazione: "L. De Witte, L’assassinio di Lumumba, 1999", nota: "Sociologo belga."}
   - {id: nzongola, tipo: secondaria, citazione: "G. Nzongola-Ntalaja, The Congo from Leopold to Kabila, 2002", nota: "Storico congolese."}

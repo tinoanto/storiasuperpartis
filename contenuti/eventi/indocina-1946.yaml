@@ -17,8 +17,8 @@ antefatti:
   - {quando: "1940-1945", testo: "Il Giappone occupa il paese lasciando in piedi l’amministrazione francese. Una carestia uccide tra uno e due milioni di persone nel nord.", fonti: [brocheux, dichiarazione45], evento: seconda-guerra}
 fatti:
   - {testo: "Il 2 settembre 1945 Ho Chi Minh dichiarò l’indipendenza ad Hanoi.", fonti: [dichiarazione45]}
-  - {testo: "Il 23 novembre 1946 la marina francese bombardò Haiphong. I morti furono migliaia.", fonti: [haiphong, goscha]}
-  - {testo: "A My Trach, nel 1947, soldati francesi uccisero circa 200 civili. Il Viet Minh assassinò trotskisti, cattolici e nazionalisti rivali.", fonti: [goscha]}
+  - {testo: "Il 23 novembre 1946 la marina francese bombardò Haiphong. La cifra più citata è di 6.000 morti, altre fonti parlano di 500-1.000.", fonti: [haiphong, goscha]}
+  - {testo: "A My Trach, nel 1947, soldati francesi uccisero oltre 300 civili, in gran parte donne e bambini. Il Viet Minh assassinò trotskisti, cattolici e nazionalisti rivali.", fonti: [goscha]}
   - {testo: "Dal 1950 la Cina armò il Viet Minh. Gli Stati Uniti coprirono fino all’80 per cento dei costi francesi.", fonti: [goscha, pentagono]}
   - {testo: "A Dien Bien Phu la guarnigione si arrese il 7 maggio 1954. Dei circa 10.000 prigionieri ne tornarono poco più di 3.000.", fonti: [giap, goscha]}
   - {testo: "Gli accordi di Ginevra divisero il paese al 17° parallelo, in attesa di elezioni nel 1956 che non si tennero.", fonti: [ginevra]}

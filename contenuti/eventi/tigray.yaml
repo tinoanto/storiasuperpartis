@@ -98,7 +98,7 @@ valutazione:
   consenso:
     - {testo: "Tutte le parti commisero crimini di guerra. L’ONU attribuisce alle forze etiopi ed eritree anche crimini contro l’umanità.", fonti: [ichree, hrwtigray, axumstrage]}
   contesi:
-    - {testo: "Quanti morirono. L’università di Gand stima da 162.000 a 378.000 civili, altri arrivano a 600.000 in tutto. Uno studio sottoposto a revisione calcola circa 102.000 morti in eccesso.", fonti: [ghent, studiotigray]}
+    - {testo: "Quanti morirono. L’università di Gand stima da 162.000 a 378.000 civili, altri arrivano a 600.000 in tutto. Uno studio del 2025, basato su interviste alla diaspora tigrina, calcola oltre 102.000 morti dovuti alla guerra tra chi aveva almeno 15 anni.", fonti: [ghent, studiotigray]}
     - {testo: "Se vi sia stato genocidio dei tigrini. Lo sostiene un rapporto di giuristi del New Lines Institute. L’ONU ha segnalato il rischio senza concludere.", fonti: [newlines, ichree]}
   miti:
     - {mito: "Fu una guerra tra il governo e un gruppo ribelle.", realta: "Combatté anche un esercito straniero, e la fame colpì tutti gli abitanti.", fonti: [axumstrage, ichree]}
@@ -134,6 +134,6 @@ fonti:
   - {id: ichree, tipo: secondaria, citazione: "ONU, commissione internazionale di esperti sull’Etiopia, rapporti, 2022-2023"}
   - {id: newlines, tipo: secondaria, citazione: "New Lines Institute, Genocide in Tigray, 2024"}
   - {id: ghent, tipo: secondaria, citazione: "Università di Gand, J. Nyssen et al., stime dei morti civili, 2021-2023"}
-  - {id: studiotigray, tipo: secondaria, citazione: "Stime di mortalità in eccesso nel Tigray, studio sottoposto a revisione, 2023-2024"}
+  - {id: studiotigray, tipo: secondaria, citazione: "McGowan et al., «Conflict-attributable mortality in Tigray Region, Ethiopia», Population Health Metrics 23, 2025"}
   - {id: plaut, tipo: secondaria, citazione: "M. Plaut, S. Vaughan, Understanding Ethiopia’s Tigray War, 2023"}
   - {id: markakis, tipo: secondaria, citazione: "J. Markakis, Ethiopia: The Last Two Frontiers, 2011"}
