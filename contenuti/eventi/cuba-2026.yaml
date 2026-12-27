@@ -1,0 +1,186 @@
+id: cuba-2026
+titolo: "La crisi di Cuba e il blocco del carburante"
+inizio: 2026
+fine: 2026
+dataTesto: "dal gennaio 2026, in corso"
+aggiornataAl: "27 dicembre 2026"
+periodoLocale: "Repubblica di Cuba"
+luoghi:
+  - {nome: "L’Avana", lat: 23.11, lon: -82.37}
+  - {nome: "Matanzas", lat: 23.05, lon: -81.58}
+  - {nome: "Guantánamo", lat: 19.9, lon: -75.15}
+  - {nome: "Miami", lat: 25.76, lon: -80.19}
+aree: [mesoamerica-caraibi, nord-america]
+temi: [economia, diritti]
+inBreve: "Cuba è già in rovina, tra embargo, pandemia e scelte sbagliate del governo. Un milione di persone se n’è andato. Nel gennaio 2026 gli Stati Uniti catturano il presidente venezuelano e chiudono il rubinetto del petrolio all’isola. Le luci si spengono, gli ospedali rinviano le operazioni, muoiono più neonati. Washington vuole che il governo cada. Il governo arresta chi protesta. A dicembre navi e marines americani sono vicino all’isola."
+antefatti:
+  - {quando: "1898-1959", testo: "Gli Stati Uniti occupano Cuba, si riservano per legge il diritto di intervenire e ne possiedono gran parte dell’economia.", fonti: [perez26], evento: filippine-1899}
+  - {quando: "1959-1962", testo: "La rivoluzione caccia Batista ed espropria le compagnie americane. Un documento di Washington propone di provocare fame e disperazione. Cominciano l’embargo e il partito unico.", fonti: [mallory26, perez26], evento: cuba-1959}
+  - {quando: "1991-2000", testo: "Finita l’Unione Sovietica, Cuba perde il suo sostegno e conosce la fame. Dal 2000 il Venezuela manda petrolio in cambio di medici.", fonti: [perez26], evento: fine-urss}
+  - {quando: "2014-2021", testo: "Obama riapre i rapporti, Trump li richiude e aggiunge oltre duecento misure. La pandemia ferma il turismo. Nel luglio 2021 migliaia di persone scendono in piazza e centinaia finiscono in carcere.", fonti: [crs26, hrw21]}
+  - {quando: "2019-2025", testo: "La popolazione cala di circa 1,4 milioni di persone in cinque anni. Il governo costruisce alberghi mentre le centrali si rompono. Già dal 2024 l’isola resta più volte al buio.", fonti: [demografia, onei, blackout]}
+fatti:
+  - {testo: "Il 3 gennaio 2026 forze americane catturarono a Caracas il presidente Maduro. Cuba dichiarò uccisi 32 propri militari. Le consegne venezuelane, il 61 per cento del petrolio importato nel 2025, cessarono.", fonti: [caracas, spglobal]}
+  - {testo: "Il 29 gennaio Trump dichiarò Cuba una minaccia insolita e straordinaria e annunciò dazi contro chi le vendeva petrolio. Il Messico, secondo fornitore, aveva già sospeso le consegne.", fonti: [ordine, messico]}
+  - {testo: "Il 20 febbraio la Corte suprema americana annullò quel tipo di dazi. Le pressioni e i fermi di navi in mare continuarono.", fonti: [cortesuprema, guardiacostiera]}
+  - {testo: "In un anno arrivò un solo grande carico russo, a fine marzo. A maggio il governo cubano disse di avere finito gasolio e olio combustibile. A settembre si contava il settimo blackout totale dell’anno.", fonti: [russo, blackout]}
+  - {testo: "L’ONU riferisce che la mortalità infantile è salita a 9,9 per mille nati, da circa 4 nel 2018. Le medicine essenziali sono al 30 per cento del normale.", fonti: [turk]}
+  - {testo: "A maggio gli Stati Uniti incriminarono Raúl Castro, novantaquattro anni, per l’abbattimento di due aerei civili nel 1996, in cui morirono quattro persone.", fonti: [castro26]}
+  - {testo: "Il gruppo Prisoners Defenders conta 1.360 prigionieri politici a fine novembre, il numero più alto dei suoi registri.", fonti: [prisoners]}
+  - {testo: "Il 28 ottobre l’Assemblea generale dell’ONU chiese la fine dell’embargo con 130 voti contro 17 e 25 astensioni. L’anno prima i favorevoli erano 165.", fonti: [onuvoto]}
+  - {testo: "A dicembre marines si addestrano a Guantánamo e una nave da guerra è vicina all’isola. Trump dice che deciderà nelle prossime settimane. Nel Congresso anche repubblicani si oppongono a un attacco.", fonti: [dicembre26]}
+potere:
+  rapporto: "La maggiore potenza del mondo contro un’isola di meno di dieci milioni di abitanti, a 150 chilometri. Sull’isola, uno Stato a partito unico contro chi protesta."
+  giustificazione: "Washington parla di minaccia alla sicurezza e di libertà per i cubani, e nega che ci sia un blocco. L’Avana chiama ogni protesta un’opera del nemico."
+  riscontro: "Esperti dell’ONU osservano che l’ordine americano non dimostra alcuna minaccia, e chiamano la misura affamamento energetico. Parlamentari dei due partiti americani non vedono un pericolo imminente. Tra gli arrestati ci sono cittadini comuni che chiedevano acqua e cibo."
+  fonti: [ordine, esperti, dicembre26, prisoners]
+bilancio:
+  vantaggio: "Chi a Washington e a Miami costruisce consenso sulla linea dura. Sull’isola, chi ha dollari o un posto nelle imprese dei militari."
+  danno: "I cubani senza parenti all’estero, i malati, i neonati, gli anziani con pensioni di circa tre dollari al mese."
+  prevale: "Nessuno per ora. Il governo è in piedi e l’isola si svuota."
+  fonti: [ap26, turk, crs26, fiu]
+prospettive:
+  - parte: "Governo degli Stati Uniti"
+    ruolo: responsabile
+    sintesi: "E la prossima è Cuba. Ma fate finta che non l’abbia detto."
+    frase: citazione
+    verificaFrase: "https://www.malaymail.com/news/world/2026/03/28/trump-warns-cuba-is-next-denies-losing-maga-support/214238"
+    racconto: "Lo disse Trump a Miami Beach il 27 marzo. Giorni prima aveva parlato dell’onore di prendere Cuba. Il segretario di Stato Rubio, figlio di cubani, sostiene che non c’è un blocco: è finito il petrolio gratis, che l’isola in parte rivendeva. Collega la fine dell’embargo a un cambio di governo."
+    voce: diretta
+    motivi:
+      obiettivi: "La caduta del governo comunista, un’isola aperta alle imprese americane."
+      timori: "Basi russe e cinesi vicine, una nuova ondata di profughi."
+      convinzioni: "Il regime è allo stremo, basta spingere."
+    fonti: [trumpcuba, rubio]
+  - parte: "Governo cubano"
+    ruolo: responsabile
+    sintesi: "Per chi ci attacca sarà l’inferno in terra."
+    frase: citazione
+    verificaFrase: "https://www.yahoo.com/news/us/articles/cuba-leader-vows-hell-earth-221228312.html"
+    racconto: "Díaz-Canel lo disse il 19 dicembre, aggiungendo di non volere uno scontro e di essere pronto al dialogo. Il blocco che denuncia è reale. Parla molto meno degli alberghi vuoti, dei conti segreti delle imprese militari e delle persone in carcere. Nell’anno ha annunciato tre rilasci di detenuti, pochi dei quali politici."
+    voce: diretta
+    motivi:
+      obiettivi: "Conservare il potere e l’indipendenza dell’isola."
+      timori: "La sorte di Maduro, una rivolta in casa."
+      convinzioni: "Cedere una volta significa tornare una colonia."
+    lente: "I giornali legali appartengono allo Stato. Ogni penuria vi è spiegata con l’embargo."
+    fonti: [diazcanel, prisoners, onei]
+  - parte: "Cubane e cubani sull’isola"
+    ruolo: vittima
+    sintesi: "Per ora penso di arrostire quattro patate dolci, con la lattuga."
+    frase: citazione
+    verificaFrase: "https://www.usnews.com/news/world/articles/2026-12-24/cubans-find-little-to-celebrate-this-holiday-season-as-hardships-mount-with-sanctions-and-blockade"
+    racconto: "Era il cenone di Lino Ruiz, pensionato di 65 anni. Mezzo chilo di maiale costa quasi una pensione mensile. Una dipendente pubblica disse alla stessa agenzia che i cubani non meritano un’invasione. Altri, sfiniti, la aspettano. Molti danno la colpa a tutti e due i governi."
+    voce: diretta
+    motivi:
+      obiettivi: "Luce, acqua, cibo, un futuro per i figli."
+      timori: "Le bombe, la polizia, un altro inverno così."
+      convinzioni: "Nessuno ci chiede che cosa vogliamo."
+    fonti: [ap26, npr26c]
+  - parte: "Malati, medici, neonati"
+    ruolo: vittima
+    sintesi: "Senza corrente e senza medicine si aspetta un’operazione che non arriva."
+    frase: sintesi
+    racconto: "Oltre centomila pazienti attendono un intervento. La sopravvivenza dei bambini malati di cancro è scesa dall’85 al 65 per cento. Il peggioramento era cominciato prima del 2026, ed è precipitato con il blocco. Anche migliaia di medici emigrati mancano negli ospedali."
+    voce: altrui
+    motivi:
+      obiettivi: "Curarsi, curare."
+      timori: "Che si spenga l’incubatrice."
+      convinzioni: "Una malattia non ha partito."
+    fonti: [turk, ap26, cepr]
+  - parte: "Dissidenti e prigionieri politici"
+    ruolo: vittima
+    sintesi: "Chiediamo acqua e cibo, e finiamo in carcere."
+    frase: sintesi
+    racconto: "Molti nuovi detenuti sono persone comuni che protestavano per la penuria. Il gruppo che li conta segnala anche minorenni. Oltre 130 ex prigionieri chiedono che tutti siano liberati prima di ogni accordo. José Daniel Ferrer, in esilio, sostiene che molti cubani accoglierebbero un intervento americano, ma non ne ha un sondaggio vero."
+    voce: diretta
+    motivi:
+      obiettivi: "Elezioni libere, la liberazione di tutti."
+      timori: "Un patto tra generali e affaristi sopra le loro teste."
+      convinzioni: "La colpa prima è di chi governa da sessantasette anni."
+    fonti: [prisoners, ferrer]
+  - parte: "Esuli cubani in Florida"
+    ruolo: terzo
+    sintesi: "Basta arricchire i comunisti."
+    frase: citazione
+    verificaFrase: "https://www.military.com/daily-news/2026/04/16/cuban-americans-support-us-military-attack-cuba-reject-economic-deal-poll-shows.html"
+    racconto: "Lo disse uno degli intervistati in un sondaggio di aprile, contrario a un accordo solo economico. Tra il 73 e il 79 per cento sostiene un intervento militare. Hanno perso case, parenti, anni di carcere. Molti mandano denaro e cibo alle famiglie che il blocco lascia al buio."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare in un paese libero, riavere giustizia."
+      timori: "Che il regime sopravviva anche questa volta."
+      convinzioni: "Solo la forza lo farà cadere."
+    fonti: [fiu, sondaggio26]
+  - parte: "ONU, Messico e altri vicini"
+    ruolo: osservatore
+    sintesi: "I bambini muoiono perché i medici non hanno medicine e materiali essenziali."
+    frase: citazione
+    verificaFrase: "https://www.un.org/en/children-are-dying-us-sanctions-push-cuba-brink-warns-un-human-rights-chief"
+    racconto: "Lo disse a giugno Volker Türk, che guida i diritti umani dell’ONU. Chiese di togliere le sanzioni americane e anche di liberare chi è detenuto in modo arbitrario. Il Messico mandò cibo, ma sospese il petrolio per timore dei dazi."
+    voce: diretta
+    interessi: "Evitare una guerra nei Caraibi e una fuga di massa, senza rompere con Washington."
+    fonti: [turk, messico, onuvoto]
+intreccio: "Per Washington la penuria prova che il regime è fallito, e il blocco la aumenta. Per L’Avana il blocco spiega tutto, e così copre i propri errori. Ciascun governo ha bisogno dell’altro per raccontare la propria versione. Chi vive in mezzo non può votare né per l’uno né per l’altro."
+vociMancanti: "Gli afrocubani dei quartieri poveri, che hanno meno parenti all’estero e meno dollari. I contadini delle province orientali, dove la luce arriva poche ore. I militari cubani morti a Caracas, che nessuno ha potuto intervistare. Chi è morto in mare tentando di partire."
+valutazione:
+  consenso:
+    - {testo: "La mancanza di carburante del 2026 dipende soprattutto dalla fine del petrolio venezuelano e dalle misure americane.", fonti: [spglobal, esperti, scienzepo]}
+    - {testo: "L’economia cubana era già in caduta prima del 2026, anche per scelte del governo.", fonti: [atlantic, demografia, onei]}
+  contesi:
+    - {testo: "Quanto pesano le sanzioni e quanto il governo. Il centro studi CEPR attribuisce alle sanzioni la causa principale dell’aumento della mortalità infantile. L’Atlantic Council insiste sul fallimento dell’economia di Stato. Molti economisti vedono le due cause sommarsi.", fonti: [cepr, atlantic]}
+    - {testo: "Se si possa chiamare blocco. Rubio lo nega, e non c’è un blocco navale dichiarato. Dazi minacciati, sanzioni e navi fermate hanno avuto un effetto simile.", fonti: [rubio, guardiacostiera, esperti]}
+    - {testo: "Che cosa vogliono i cubani dell’isola. Le stime su chi vorrebbe un intervento vengono da attivisti e non sono verificabili.", fonti: [ferrer, npr26c]}
+  miti:
+    - {mito: "È tutta colpa dell’embargo.", realta: "L’embargo e il blocco fanno danni gravi. Non obbligavano però a costruire alberghi invece di riparare centrali, né a incarcerare chi protesta.", fonti: [onei, prisoners]}
+    - {mito: "È tutta colpa del comunismo, le sanzioni colpiscono solo i capi.", realta: "I dati dell’ONU mostrano danni a neonati, malati e anziani. Già nel 1960 un documento americano indicava la penuria come mezzo.", fonti: [turk, mallory26]}
+certezza: {livello: medio, motivazione: "Le misure e i blackout sono documentati. I dati sanitari vengono in parte dallo Stato cubano, le trattative sono segrete e la crisi è in corso."}
+conseguenze:
+  breve:
+    - {testo: "L’economia si contrae di oltre l’11 per cento nel 2026, secondo la commissione economica dell’ONU per l’America latina.", fonti: [ap26]}
+    - {testo: "Contatti tra i due governi ci sono stati, ma non hanno prodotto un accordo.", fonti: [crs26, castro26]}
+  lungo:
+    - {testo: "Esiti aperti: un attacco, un patto, una rivolta o un’altra emigrazione di massa.", fonti: [dicembre26, scienzepo]}
+lettura:
+  testo:
+    - "Un governo che non si può mandare a casa con il voto e che mette in carcere chi chiede acqua è responsabile verso il suo popolo. Un governo straniero che toglie la corrente a quel popolo per farlo ribellare è responsabile di ciò che succede nelle corsie degli ospedali. Le due colpe non si annullano, si sommano addosso alle stesse persone."
+    - "Gli esuli hanno ragioni che nascono da perdite vere, e L’Avana ricorda un secolo di ingerenze vere. Ma nessuna delle due memorie autorizza a decidere per chi oggi cena al buio. A Cuba si è spesso parlato in nome dei cubani, prima da Madrid, poi da Washington, poi dal partito unico. Chiederlo a loro, con un voto libero e senza una nave davanti al porto, resta da fare."
+  fonti: [turk, prisoners, perez26, ap26]
+collegati:
+  - {id: cuba-1959, nota: "La rivoluzione, l’embargo e i primi esuli."}
+  - {id: missili-cuba, nota: "L’altra volta in cui navi americane circondarono l’isola."}
+  - {id: filippine-1899, nota: "La guerra che portò Cuba sotto tutela."}
+  - {id: guatemala, nota: "Un governo dell’area rovesciato da Washington."}
+  - {id: fine-urss, nota: "La perdita del primo alleato."}
+  - {id: guerra-iran-2026, nota: "La guerra che si combatteva negli stessi mesi."}
+fonti:
+  - {id: ordine, tipo: primaria, citazione: "Stati Uniti, ordine esecutivo 14380 su Cuba, 29 gennaio 2026"}
+  - {id: mallory26, tipo: primaria, citazione: "Lester Mallory, memorandum sul declino di Castro, 6 aprile 1960, Foreign Relations of the United States"}
+  - {id: trumpcuba, tipo: primaria, citazione: "Donald Trump, dichiarazioni su Cuba, 16 e 27 marzo 2026"}
+  - {id: rubio, tipo: primaria, citazione: "Marco Rubio, dichiarazioni su Cuba, gennaio-dicembre 2026"}
+  - {id: diazcanel, tipo: primaria, citazione: "Miguel Díaz-Canel, discorso del 19 dicembre 2026"}
+  - {id: cortesuprema, tipo: primaria, citazione: "Corte suprema degli Stati Uniti, Learning Resources contro Trump, 20 febbraio 2026"}
+  - {id: onuvoto, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione sull’embargo, GA/12801, 28 ottobre 2026"}
+  - {id: turk, tipo: secondaria, citazione: "Alto commissariato ONU per i diritti umani, dichiarazione di Volker Türk su Cuba, 8 giugno 2026"}
+  - {id: esperti, tipo: secondaria, citazione: "Esperti indipendenti dell’ONU, sull’«affamamento energetico» di Cuba, 7 maggio 2026"}
+  - {id: onei, tipo: secondaria, citazione: "Ufficio nazionale di statistica di Cuba, dati sugli investimenti, 2020-2025", nota: "Dati ufficiali cubani, più volte citati da economisti critici."}
+  - {id: hrw21, tipo: secondaria, citazione: "Human Rights Watch, Prison or Exile, 2022"}
+  - {id: prisoners, tipo: secondaria, citazione: "Prisoners Defenders, rapporti mensili sui prigionieri politici a Cuba, 2026", nota: "Organizzazione con sede a Madrid, vicina all’opposizione. Letta attraverso la stampa."}
+  - {id: caracas, tipo: secondaria, citazione: "Reuters e UPI, sui cubani uccisi a Caracas, 4-5 gennaio 2026", nota: "La cifra è del governo cubano."}
+  - {id: spglobal, tipo: secondaria, citazione: "S&P Global, sulle importazioni di petrolio di Cuba, 9 febbraio 2026"}
+  - {id: messico, tipo: secondaria, citazione: "Stampa internazionale, dichiarazioni di Claudia Sheinbaum sul petrolio a Cuba, gennaio-aprile 2026"}
+  - {id: russo, tipo: secondaria, citazione: "Korea Herald e agenzie, sull’arrivo della petroliera Anatoly Kolodkin, fine marzo 2026"}
+  - {id: guardiacostiera, tipo: secondaria, citazione: "Maritime Executive e ABC News, sulle navi dirette a Cuba fermate dalla guardia costiera americana, ottobre 2026"}
+  - {id: blackout, tipo: secondaria, citazione: "Cronologie dei blackout cubani su stampa internazionale, 2024-2026"}
+  - {id: castro26, tipo: secondaria, citazione: "NPR e CBS News, sull’incriminazione di Raúl Castro, 20 maggio 2026"}
+  - {id: crs26, tipo: secondaria, citazione: "Congressional Research Service, U.S.-Cuba Policy, R49526, 2026", nota: "Ufficio studi del Congresso americano."}
+  - {id: ap26, tipo: secondaria, citazione: "Associated Press, le feste di fine anno all’Avana, 24 dicembre 2026"}
+  - {id: npr26c, tipo: secondaria, citazione: "NPR e PBS NewsHour, voci da Cuba, 2026"}
+  - {id: ferrer, tipo: secondaria, citazione: "Fox News, intervista a José Daniel Ferrer, dicembre 2026", nota: "La cifra dell’80 per cento è una sua stima informale."}
+  - {id: fiu, tipo: secondaria, citazione: "Florida International University, sondaggio sui cubano-americani, settembre 2026"}
+  - {id: sondaggio26, tipo: secondaria, citazione: "Miami Herald e Bendixen & Amandi, sondaggio sui cubani della Florida, aprile 2026"}
+  - {id: cepr, tipo: secondaria, citazione: "Center for Economic and Policy Research, Sanctions and Cuba’s Infant Mortality, aprile 2026", nota: "Centro studi americano progressista, critico delle sanzioni."}
+  - {id: atlantic, tipo: secondaria, citazione: "Atlantic Council, sul collasso dell’economia statale cubana, 2026", nota: "Centro studi americano vicino alle posizioni della NATO."}
+  - {id: demografia, tipo: secondaria, citazione: "Columbia Law School, Horizonte Cubano, note sulla crisi dell’economia cubana, 2025-2026"}
+  - {id: scienzepo, tipo: secondaria, citazione: "Sciences Po, CERI, analisi sul blackout a Cuba, 2026"}
+  - {id: dicembre26, tipo: secondaria, citazione: "Time, NBC News e Al Jazeera, sulle opzioni militari americane, 25-27 dicembre 2026"}
+  - {id: perez26, tipo: secondaria, citazione: "L. A. Pérez Jr., Cuba. Between Reform and Revolution, 2014"}

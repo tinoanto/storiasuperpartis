@@ -118,6 +118,7 @@ collegati:
   - {id: suez-ungheria, nota: "La crisi regionale precedente."}
   - {id: hama-1982, nota: "Che cosa faceva intanto la Siria in casa."}
   - {id: siria, nota: "La guerra che tornò a Damasco."}
+  - {id: guerra-iran-2026, nota: "La guerra che tornò nel 2026."}
 fonti:
   - {id: chaftari, tipo: primaria, citazione: "Assaad Chaftari, lettera di scuse, febbraio 2000, e La vérité même si ma voix tremble, 2015", nota: "Ex capo dei servizi delle Forze libanesi."}
   - {id: jumblatt, tipo: primaria, citazione: "Kamal Jumblatt, I Speak for Lebanon, 1978"}

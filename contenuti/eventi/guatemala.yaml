@@ -118,6 +118,7 @@ collegati:
   - {id: guerra-fredda, nota: "La giustificazione usata."}
   - {id: cile-1973, nota: "Un altro governo eletto rovesciato."}
   - {id: cuba-1959, nota: "La rivoluzione che imparò da quel golpe."}
+  - {id: cuba-2026, nota: "La stessa pressione, in un’altra epoca."}
 fonti:
   - {id: decreto900, tipo: primaria, citazione: "Guatemala, decreto 900 di riforma agraria, 17 giugno 1952"}
   - {id: ciaguat, tipo: primaria, citazione: "CIA, documenti sull’operazione PBSUCCESS, declassificati dal 1997, e N. Cullather, Secret History, 1994", nota: "Storia interna."}

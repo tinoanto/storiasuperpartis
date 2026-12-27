@@ -117,6 +117,7 @@ collegati:
   - {id: guatemala, nota: "Lo stesso metodo, un anno dopo."}
   - {id: lumumba, nota: "Un altro primo ministro eletto e abbattuto."}
   - {id: iran-1979, nota: "La risposta, ventisei anni dopo."}
+  - {id: guerra-iran-2026, nota: "La guerra di settantatré anni dopo."}
 fonti:
   - {id: mossadeq, tipo: primaria, citazione: "Mohammad Mossadeq, arringa al processo, novembre-dicembre 1953, e memorie"}
   - {id: wilber, tipo: primaria, citazione: "CIA, D. N. Wilber, Overthrow of Premier Mossadeq, 1954, resa nota nel 2000", nota: "Storia interna dei responsabili."}

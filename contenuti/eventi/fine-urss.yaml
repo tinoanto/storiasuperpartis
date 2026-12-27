@@ -134,6 +134,7 @@ collegati:
   - {id: guerra-fredda, nota: "Lo scontro che si chiuse."}
   - {id: cecenia, nota: "L’indipendenza negata."}
   - {id: ucraina, nota: "L’indipendenza rimessa in discussione."}
+  - {id: cuba-2026, nota: "Che cosa restò a Cuba senza Mosca."}
 fonti:
   - {id: viabaltica, tipo: primaria, citazione: "Fronti popolari baltici, appello della Via baltica, 23 agosto 1989"}
   - {id: gennaiovilnius, tipo: primaria, citazione: "Tribunale di Vilnius, sentenza sui fatti del 13 gennaio 1991, 27 marzo 2019"}

@@ -1,0 +1,194 @@
+id: guerra-iran-2026
+titolo: "La guerra del 2026 in Iran"
+inizio: 2026
+fine: 2026
+dataTesto: "dal 28 febbraio 2026, in corso"
+aggiornataAl: "27 dicembre 2026"
+periodoLocale: "Repubblica islamica dell’Iran"
+luoghi:
+  - {nome: "Teheran", lat: 35.69, lon: 51.39}
+  - {nome: "Minab", lat: 27.13, lon: 57.08}
+  - {nome: "Stretto di Hormuz", lat: 26.57, lon: 56.25}
+  - {nome: "Beirut", lat: 33.89, lon: 35.5}
+aree: [vicino-oriente-nord-africa]
+temi: [guerre, diritti, economia]
+inBreve: "A gennaio lo Stato iraniano uccide migliaia di propri cittadini scesi in piazza. A fine febbraio, mentre si tratta sul nucleare, Stati Uniti e Israele attaccano l’Iran e uccidono la sua guida. Un missile americano colpisce una scuola e muoiono circa 120 bambini. L’Iran colpisce Israele e i paesi del Golfo e blocca lo stretto di Hormuz. Due tregue falliscono. Gli iraniani restano tra le bombe, il blocco e le impiccagioni. A fine anno si spara ancora."
+antefatti:
+  - {quando: "1953-1979", testo: "Stati Uniti e Gran Bretagna aiutano a rovesciare il governo che aveva nazionalizzato il petrolio. Lo scià torna e governa con la polizia segreta. La rivoluzione lo caccia e tiene in ostaggio 52 americani per 444 giorni.", fonti: [abrahamian], evento: iran-1979}
+  - {quando: "1980-1988", testo: "L’Iraq attacca l’Iran e usa i gas, con aiuti occidentali. Nel 1988 una nave americana abbatte un aereo di linea iraniano con 290 persone.", fonti: [abrahamian], evento: iran-iraq}
+  - {quando: "1982-2024", testo: "Teheran arma Hezbollah, poi Hamas e gli houthi, e i suoi capi auspicano la fine di Israele. Israele uccide scienziati e comandanti iraniani. Nel 2024 i due Stati si colpiscono direttamente.", fonti: [vaez, abrahamian], evento: gaza}
+  - {quando: "2015-2018", testo: "Un accordo limita il programma nucleare in cambio della fine delle sanzioni. Nel 2018 Trump ne esce, benché gli ispettori confermino che l’Iran lo rispetta. Dal 2019 l’Iran supera i limiti e arriva ad arricchire l’uranio al 60 per cento.", fonti: [accordo15, aiea]}
+  - {quando: "Giugno 2025", testo: "Israele bombarda l’Iran per dodici giorni, e gli Stati Uniti ne colpiscono gli impianti nucleari. Teheran conta oltre 900 morti, Israele 28.", fonti: [dodici]}
+  - {quando: "Dicembre 2025 – gennaio 2026", testo: "Proteste contro il carovita e il regime sono schiacciate nel sangue. Il governo ammette 3.117 morti, gruppi per i diritti umani ne documentano oltre 6.000. Altre stime, non verificabili, superano i 30.000. Trump scrive ai manifestanti che l’aiuto è in arrivo.", fonti: [onufeb, aiuto]}
+fatti:
+  - {testo: "Il 27 febbraio il ministro dell’Oman, mediatore, disse che l’Iran accettava di non accumulare uranio arricchito e che un accordo era vicino. Trump si disse scontento dei colloqui.", fonti: [oman]}
+  - {testo: "Il 28 febbraio Stati Uniti e Israele attaccarono, senza mandato dell’ONU. Fu uccisa la guida suprema Ali Khamenei. Gli succedette il figlio Mojtaba.", fonti: [trump28, netanyahu28, mojtaba]}
+  - {testo: "Quel giorno un missile Tomahawk colpì la scuola elementare di Minab. Morirono oltre 150 persone, circa 120 bambini. A Lamerd altri missili uccisero 22 civili. Per la missione d’inchiesta dell’ONU ci sono fondati motivi per ritenerli crimini di guerra degli Stati Uniti.", fonti: [onuset]}
+  - {testo: "L’Iran colpì Israele e i paesi del Golfo che ospitano basi americane, e bloccò lo stretto di Hormuz. Nel Golfo, fino a giugno, morirono circa 28 civili, molti dei quali lavoratori immigrati.", fonti: [amnestygolfo, hrwgolfo, mojtaba]}
+  - {testo: "Dal 2 marzo la guerra si estese al Libano, dove il ministero della Sanità contava 4.386 morti a settembre. Oltre un milione di persone lasciò la propria casa.", fonti: [libano26, unhcr]}
+  - {testo: "In Iran l’organizzazione HRANA ha documentato 3.684 morti, tra cui 1.721 civili. È un minimo, perché per mesi internet è rimasto spento. Il governo stimò fino a 3,2 milioni di sfollati temporanei.", fonti: [hrana26, unhcr]}
+  - {testo: "L’8 aprile il Pakistan mediò una tregua, il 17 giugno si firmò un memorandum. L’8 luglio gli scontri ripresero e gli Stati Uniti rimisero il blocco navale ai porti iraniani.", fonti: [islamabad]}
+  - {testo: "A fine dicembre le due parti dicono che non c’è un vero negoziato. Le petroliere vengono ancora colpite a Hormuz.", fonti: [dicembre]}
+potere:
+  rapporto: "La maggiore potenza militare e uno Stato con armi atomiche mai dichiarate, contro uno Stato regionale già indebolito. Quello Stato, a sua volta, contro cittadini disarmati e vicini più piccoli."
+  giustificazione: "Washington e Israele parlano di minaccia imminente, di bomba atomica e di libertà per gli iraniani. Teheran parla di autodifesa e chiama terroristi i propri manifestanti."
+  riscontro: "Secondo la Reuters, il Pentagono disse al Congresso di non avere indizi di un attacco iraniano imminente contro forze americane. L’uranio al 60 per cento era un rischio reale, e si stava trattando su quello. Attaccare i mercantili e i dormitori degli operai non è difesa. Liberare un popolo non spiega le bombe su una scuola."
+  fonti: [pentagono, aiea, oman, onuset, amnestygolfo]
+bilancio:
+  vantaggio: "I produttori di armi e chi vende petrolio lontano dal Golfo. In Iran gli apparati di sicurezza, che stringono il controllo sull’economia."
+  danno: "I civili iraniani, colpiti dai nemici e dal proprio Stato, e i libanesi. Lontano da lì, chi è troppo povero per pagare di più pane e fertilizzanti."
+  prevale: "Nessuno. Il regime è rimasto, il petrolio non passa liberamente, l’uranio non è sotto controllo."
+  fonti: [economia26, onuset, pam, aiea]
+prospettive:
+  - parte: "Governo degli Stati Uniti"
+    ruolo: responsabile
+    sintesi: "Prendete in mano il vostro governo."
+    frase: citazione
+    verificaFrase: "https://www.stlpr.org/npr/2026-02-28/trump-announces-major-combat-operations-in-iran"
+    racconto: "Trump lo disse agli iraniani annunciando l’attacco. Promise di distruggere i missili e di impedire la bomba. Il 7 aprile minacciò che un’intera civiltà sarebbe morta quella notte. L’inchiesta militare su Minab, secondo la stampa, parla di dati vecchi e di troppa fiducia in un sistema di intelligenza artificiale. Non è stata pubblicata."
+    voce: diretta
+    motivi:
+      obiettivi: "Fine del programma nucleare e missilistico, un governo diverso a Teheran."
+      timori: "Un Iran con la bomba, attacchi alle basi, l’umiliazione del 1979."
+      convinzioni: "La forza ottiene ciò che i negoziati non danno."
+    lente: "L’amministrazione deve spiegare al Congresso e agli elettori una guerra che non ha chiesto di autorizzare."
+    fonti: [trump28, civilta, minabpentagono]
+  - parte: "Governo e molti cittadini di Israele"
+    ruolo: responsabile
+    sintesi: "Eliminare la minaccia esistenziale del regime degli ayatollah."
+    frase: citazione
+    verificaFrase: "https://www.timesofisrael.com/full-text-of-netanyahus-message-as-israel-us-strike-iran-we-will-remove-existential-threat/"
+    racconto: "Così Netanyahu il 28 febbraio. Da decenni i capi iraniani annunciano la fine di Israele e ne armano i nemici. Missili iraniani hanno ucciso civili nelle case. Israele possiede da tempo armi atomiche che non dichiara, e l’Iran non era in grado di occuparlo."
+    voce: diretta
+    motivi:
+      obiettivi: "Togliere all’Iran missili, uranio e alleati."
+      timori: "Un’atomica iraniana, un altro 7 ottobre."
+      convinzioni: "Chi promette di distruggerti va preso in parola."
+    fonti: [netanyahu28, vaez]
+  - parte: "Repubblica islamica"
+    ruolo: responsabile
+    sintesi: "Per la seconda volta, durante i negoziati, gli Stati Uniti hanno tradito la diplomazia."
+    frase: citazione
+    verificaFrase: "https://press.un.org/en/2026/sc16307.doc.htm"
+    racconto: "Lo disse il delegato iraniano al Consiglio di sicurezza. Era stata attaccata davvero mentre trattava, nel 2025 e nel 2026. Per la missione dell’ONU, però, a gennaio aveva commesso contro i propri cittadini crimini contro l’umanità. Durante la guerra ha messo a morte almeno 29 uomini legati alle proteste."
+    voce: diretta
+    motivi:
+      obiettivi: "Sopravvivere, far pagare la guerra a tutti attraverso Hormuz."
+      timori: "Un altro 1953, e la propria popolazione."
+      convinzioni: "Chi protesta aiuta il nemico."
+    lente: "Lo Stato controlla internet e i giornali, e punisce chi dà cifre diverse."
+    fonti: [iranonu, onuset, mojtaba]
+  - parte: "Iraniane e iraniani"
+    ruolo: vittima
+    sintesi: "Con la guerra, il blocco e le sanzioni non si possono fare progetti."
+    frase: citazione
+    verificaFrase: "https://aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians"
+    racconto: "Lo disse a dicembre un abitante di Teheran. Le voci raccolte sono divise. Un negoziante era contento che si colpissero i paramilitari Basij, altri dicevano che si era andati troppo oltre. C’è chi piange Khamenei e chi ne ha festeggiato la morte. I prezzi in un anno sono quasi raddoppiati."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere, lavorare, scegliere chi governa."
+      timori: "Le bombe, la forca, la fame."
+      convinzioni: "Molte e opposte tra loro."
+    fonti: [npr26, aj26, economia26]
+  - parte: "Famiglie di Minab"
+    ruolo: vittima
+    sintesi: "Era affettuosa, allegra, piena di energia."
+    frase: citazione
+    verificaFrase: "https://www.freemalaysiatoday.com/category/world/2026/08/25/six-months-on-grief-still-raw-for-iran-school-parents"
+    racconto: "Così una madre, sei mesi dopo, ricordava la figlia. Non volle vederne il corpo, per conservare l’ultimo ricordo bello. Lo Stato iraniano usa il loro lutto nei propri discorsi. Chi la colpì non ha risposto alle domande dell’ONU."
+    voce: diretta
+    motivi:
+      obiettivi: "Sapere chi ha deciso, avere giustizia."
+      timori: "Diventare soltanto un manifesto."
+      convinzioni: "Una scuola è una scuola."
+    fonti: [afpminab, onuset]
+  - parte: "Libanesi e lavoratori immigrati nel Golfo"
+    ruolo: vittima
+    sintesi: "Ho visto un mio amico in fiamme."
+    frase: citazione
+    verificaFrase: "https://www.amnesty.org/en/latest/news/2026/06/iran-deadly-drone-strikes-on-bahrain-and-saudi-arabia-may-constitute-war-crimes-new-research/"
+    racconto: "Lo raccontò ad Amnesty un operaio del Bahrein. I droni iraniani colpirono un cantiere navale e un dormitorio di bangladesi. In Libano le bombe israeliane hanno ucciso più persone di quante ne siano documentate in Iran. Nessuno di loro aveva deciso questa guerra."
+    voce: diretta
+    motivi:
+      obiettivi: "Tornare a casa, mandare la paga alla famiglia."
+      timori: "Il prossimo attacco."
+      convinzioni: "Paghiamo una guerra di altri."
+    fonti: [amnestygolfo, libano26, unhcr]
+  - parte: "Mediatori: Oman e Pakistan"
+    ruolo: osservatore
+    sintesi: "Un accordo è alla nostra portata."
+    frase: citazione
+    verificaFrase: "https://www.aljazeera.com/news/2026/2/28/peace-within-reach-as-iran-agrees-no-nuclear-material-stockpile-oman-fm"
+    racconto: "Lo disse il ministro dell’Oman, Badr Albusaidi, poche ore prima delle bombe. È il giudizio del mediatore, non un testo firmato. Il Pakistan ospitò poi i colloqui della tregua."
+    voce: diretta
+    interessi: "Vicini esposti alla guerra, vogliono commerci sicuri e il ruolo di chi parla con tutti."
+    fonti: [oman, islamabad]
+intreccio: "Israele temeva la bomba, l’Iran temeva di essere rovesciato come nel 1953. Ogni attacco ha dato a Teheran una ragione in più per volerla. La strage di gennaio diede a Washington un argomento. Trattare sul nucleare e bombardare a trattativa aperta ha tolto valore a qualsiasi promessa. Hormuz ha trasformato la debolezza militare iraniana in un ricatto al mondo, pagato dai più poveri."
+vociMancanti: "I morti di gennaio, che non hanno potuto vedere che cosa è stato fatto in loro nome. I soldati di leva iraniani. I marinai bloccati o uccisi sulle petroliere. I condannati a morte, i profughi afghani in Iran. Con internet spento, chi parla da dentro spesso non può firmarsi."
+valutazione:
+  consenso:
+    - {testo: "L’attacco del 28 febbraio non aveva l’autorizzazione dell’ONU. Oltre cento giuristi lo ritengono contrario alla Carta, e il segretario generale lo ha condannato.", fonti: [giuristi, onusc]}
+    - {testo: "Le forze iraniane hanno ucciso in massa i manifestanti di gennaio, tra cui almeno 221 minori.", fonti: [onuott]}
+  contesi:
+    - {testo: "Quanto fosse vicina la bomba. L’Iran aveva circa 440 chili di uranio al 60 per cento, un livello senza veri usi civili. Nel 2025 l’agenzia atomica disse di non avere prove di un programma organizzato per costruirla. Dopo gli attacchi non sa più dove sia l’uranio.", fonti: [aiea]}
+    - {testo: "Se la forza potesse essere legittima. Alcuni studiosi, anche israeliani, riconoscono i problemi legali ma discutono di ragioni morali. Altri rispondono che questa eccezione varrebbe solo per i forti.", fonti: [shany, giuristi]}
+    - {testo: "Chi ruppe la tregua di luglio. Gli attacchi iraniani alle navi furono la causa immediata. Teheran accusa Washington di averla già violata, e il testo era vago sulle rotte.", fonti: [islamabad]}
+    - {testo: "Quanti sono i morti. I totali vanno da circa 8.500 a oltre 18.000, contando tutti i paesi. Le cifre alte comprendono perdite militari non verificate.", fonti: [conteggi, hrana26]}
+  miti:
+    - {mito: "Tutti gli iraniani volevano le bombe, oppure tutti stanno con il regime.", realta: "Le testimonianze mostrano un paese diviso, e anche famiglie divise. Nessun sondaggio libero è possibile.", fonti: [npr26]}
+    - {mito: "Le navi a Hormuz urtano mine per caso.", realta: "L’agenzia AFP ha esaminato circa 200 attacchi e non ha trovato prove delle mine di cui parla Teheran. Gli esperti indicano missili e droni iraniani.", fonti: [dicembre]}
+certezza: {livello: medio, motivazione: "Le date, Minab e la repressione sono documentate. Morti militari, trattative e uranio non sono verificabili. La guerra è in corso."}
+conseguenze:
+  breve:
+    - {testo: "Petrolio, gas e fertilizzanti rincarano. Il Programma alimentare mondiale ha avvertito che 45 milioni di persone in più rischiavano la fame acuta.", fonti: [pam]}
+    - {testo: "L’economia iraniana si contrae di oltre il 7 per cento, secondo il Fondo monetario. I prezzi del cibo raddoppiano.", fonti: [economia26]}
+  lungo:
+    - {testo: "Esiti aperti. Gli ispettori non hanno accesso all’uranio, e la repressione in Iran si intensifica, avverte l’ONU a dicembre.", fonti: [aiea, onudic]}
+lettura:
+  testo:
+    - "Si può volere la fine di un regime che spara sui propri figli e chiamare aggressione la guerra che gli è stata mossa. Le due cose sono vere insieme. La strage di gennaio non rende lecita quella di Minab, e Minab non assolve chi impicca i manifestanti."
+    - "Israele ha paure che nascono da minacce reali, l’Iran ha ricordi di ingerenze reali. Nessuna delle due storie dava il diritto di colpire mentre si trattava, né di colpire chi dormiva in un dormitorio del Golfo. Chi aveva meno potere ha pagato di più, da ogni lato. Come finirà non lo sappiamo."
+  fonti: [onuset, onuott, giuristi, amnestygolfo, oman]
+collegati:
+  - {id: iran-1953, nota: "Il golpe da cui nasce la sfiducia."}
+  - {id: iran-1979, nota: "La rivoluzione e lo Stato che ne uscì."}
+  - {id: iran-iraq, nota: "La guerra che formò i capi di oggi."}
+  - {id: gaza, nota: "La guerra che allargò lo scontro tra Israele e gli alleati dell’Iran."}
+  - {id: libano, nota: "Un paese ancora una volta campo di battaglia."}
+  - {id: iraq-2003, nota: "Un’altra guerra senza mandato, motivata da armi."}
+  - {id: cuba-2026, nota: "Il blocco del carburante negli stessi mesi."}
+fonti:
+  - {id: trump28, tipo: primaria, citazione: "Donald Trump, dichiarazione sull’Iran, 28 febbraio 2026"}
+  - {id: aiuto, tipo: primaria, citazione: "Donald Trump, messaggio ai manifestanti iraniani, 13 gennaio 2026"}
+  - {id: civilta, tipo: primaria, citazione: "Donald Trump, messaggio su Truth Social, 7 aprile 2026", nota: "Riportato dalle agenzie."}
+  - {id: netanyahu28, tipo: primaria, citazione: "Benjamin Netanyahu, messaggio video, 28 febbraio 2026"}
+  - {id: iranonu, tipo: primaria, citazione: "Consiglio di sicurezza dell’ONU, interventi sull’attacco all’Iran, SC/16307, 2026"}
+  - {id: mojtaba, tipo: primaria, citazione: "Mojtaba Khamenei, primo messaggio da guida suprema, 12 marzo 2026"}
+  - {id: oman, tipo: primaria, citazione: "Badr Albusaidi, ministro degli Esteri dell’Oman, intervista alla CBS, 27 febbraio 2026"}
+  - {id: accordo15, tipo: primaria, citazione: "Piano d’azione congiunto globale sul nucleare iraniano, Vienna, 14 luglio 2015"}
+  - {id: islamabad, tipo: secondaria, citazione: "EPIS, analisi sul fallimento del memorandum di Islamabad, 2026", nota: "Centro studi europeo. Letta attraverso un riassunto."}
+  - {id: onufeb, tipo: secondaria, citazione: "Relatrice speciale dell’ONU Mai Sato e Amnesty International, sulle uccisioni di gennaio 2026"}
+  - {id: onuset, tipo: secondaria, citazione: "ONU, missione d’inchiesta indipendente sull’Iran, rapporto A/HRC/63/61, settembre 2026"}
+  - {id: onuott, tipo: secondaria, citazione: "ONU, missione d’inchiesta sull’Iran, intervento di Viviana Krsticevic, ottobre 2026"}
+  - {id: onudic, tipo: secondaria, citazione: "ONU, missione d’inchiesta sull’Iran, dichiarazione, 23 dicembre 2026"}
+  - {id: onusc, tipo: primaria, citazione: "António Guterres, intervento al Consiglio di sicurezza, 28 febbraio 2026"}
+  - {id: aiea, tipo: secondaria, citazione: "Agenzia internazionale per l’energia atomica, rapporti e dichiarazioni di Rafael Grossi, 2018-2026"}
+  - {id: pentagono, tipo: secondaria, citazione: "Reuters, sui colloqui riservati tra Pentagono e Congresso, 1° marzo 2026", nota: "Due fonti anonime."}
+  - {id: minabpentagono, tipo: secondaria, citazione: "Bloomberg, sull’inchiesta militare americana riguardo a Minab, 18 settembre 2026", nota: "Il rapporto non è pubblico."}
+  - {id: giuristi, tipo: secondaria, citazione: "Lettera di oltre cento esperti di diritto internazionale, Just Security, aprile 2026"}
+  - {id: shany, tipo: secondaria, citazione: "Times of Israel, analisi con Yuval Shany su diritto e morale degli attacchi, 2026"}
+  - {id: amnestygolfo, tipo: secondaria, citazione: "Amnesty International, sui droni iraniani in Bahrein e Arabia Saudita, 17 giugno 2026"}
+  - {id: hrwgolfo, tipo: secondaria, citazione: "Human Rights Watch, sugli attacchi iraniani nel Golfo, 17 marzo 2026"}
+  - {id: hrana26, tipo: secondaria, citazione: "HRANA, vittime documentate in Iran, febbraio-dicembre 2026", nota: "Organizzazione iraniana in esilio negli Stati Uniti, critica del regime."}
+  - {id: conteggi, tipo: secondaria, citazione: "GlobalSecurity e altri conteggi giornalistici delle vittime, dicembre 2026", nota: "Usano date e metodi diversi."}
+  - {id: libano26, tipo: secondaria, citazione: "Ministero della Sanità libanese, vittime dal 2 marzo al 17 settembre 2026", nota: "Non distingue civili e combattenti."}
+  - {id: unhcr, tipo: secondaria, citazione: "UNHCR, aggiornamenti sull’emergenza in Medio Oriente, marzo-luglio 2026"}
+  - {id: afpminab, tipo: secondaria, citazione: "AFP, i genitori di Minab sei mesi dopo, agosto 2026"}
+  - {id: npr26, tipo: secondaria, citazione: "NPR, voci dall’Iran sotto le bombe, marzo-aprile 2026"}
+  - {id: aj26, tipo: secondaria, citazione: "Al Jazeera, guerra e inflazione in Iran, 26 dicembre 2026", nota: "Emittente finanziata dal Qatar, paese colpito dall’Iran."}
+  - {id: dodici, tipo: secondaria, citazione: "Al Jazeera e Times of Israel, bilanci della guerra dei dodici giorni, giugno-luglio 2025"}
+  - {id: pam, tipo: secondaria, citazione: "Programma alimentare mondiale dell’ONU, stime sulla fame legate a Hormuz, 2026"}
+  - {id: economia26, tipo: secondaria, citazione: "Fondo monetario internazionale e Reuters, sull’economia iraniana, novembre-dicembre 2026"}
+  - {id: dicembre, tipo: secondaria, citazione: "Reuters, AFP, CNBC e Al Jazeera, notizie su Hormuz e sui negoziati, 17-27 dicembre 2026"}
+  - {id: vaez, tipo: secondaria, citazione: "International Crisis Group, rapporti su Iran, Israele e alleati regionali, 2018-2025"}
+  - {id: abrahamian, tipo: secondaria, citazione: "E. Abrahamian, A History of Modern Iran, 2018"}

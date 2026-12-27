@@ -142,6 +142,7 @@ collegati:
   - {id: shoah, nota: "Eventi diversi. Dalla Shoah nacque la Convenzione del 1948, la stessa legge invocata oggi all’Aia."}
   - {id: ruanda, nota: "Che cosa serve, e quanto tempo passa, perché un tribunale riconosca un genocidio."}
   - {id: yemen, nota: "Gli attacchi nel mar Rosso."}
+  - {id: guerra-iran-2026, nota: "La guerra che ne allargò lo scontro alla regione."}
 fonti:
   - {id: rkhalidi, tipo: secondaria, citazione: "R. Khalidi, The Hundred Years’ War on Palestine, 2020", nota: "Storico palestinese-americano."}
   - {id: gallant, tipo: primaria, citazione: "Y. Gallant, dichiarazione video sull’assedio di Gaza, 9 ottobre 2023", nota: "Parole del ministro della Difesa israeliano."}

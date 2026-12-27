@@ -113,6 +113,7 @@ collegati:
   - {id: cuba-1959, nota: "La rivoluzione che portò i missili sull’isola."}
   - {id: guerra-fredda, nota: "La corsa alle armi."}
   - {id: hiroshima, nota: "Che cosa facevano quelle armi."}
+  - {id: cuba-2026, nota: "Il nuovo scontro del 2026."}
 fonti:
   - {id: kennedy62, tipo: primaria, citazione: "John F. Kennedy, discorso alla nazione, 22 ottobre 1962"}
   - {id: excomm, tipo: primaria, citazione: "Registrazioni delle riunioni alla Casa Bianca, 16-28 ottobre 1962"}
