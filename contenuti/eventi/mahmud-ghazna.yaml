@@ -79,8 +79,8 @@ prospettive:
   - parte: Impero britannico e politica moderna
     ruolo: osservatore
     sintesi: L’insulto di ottocento anni è finalmente vendicato.
-    frase: citazione
-    verificaFrase: "https://en.wikipedia.org/wiki/The_Proclamation_of_the_Gates"
+    frase: attribuita
+    verificaFrase: "https://api.parliament.uk/historic-hansard/commons/1843/mar/09/lord-ellenboroughs-proclamation-somnauth"
     racconto: "Lo proclamò nel 1842 il governatore Ellenborough, che fece portare da Ghazni presunte porte di Somnath. Non venivano da lì. Nel 1990 da Somnath partì una marcia nazionalista che precedette la distruzione della moschea di Ayodhya."
     voce: diretta
     interessi: "Agli inglesi conveniva apparire protettori degli indù. Ai nazionalisti, un torto antico da riparare su vicini di oggi."

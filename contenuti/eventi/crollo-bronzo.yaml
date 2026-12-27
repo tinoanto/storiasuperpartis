@@ -35,10 +35,10 @@ bilancio:
 prospettive:
   - parte: Palazzi e re
     ruolo: sconfitto
-    sintesi: Le navi del nemico sono arrivate, e il mio esercito è lontano.
+    sintesi: Le navi del nemico sono arrivate, le mie città sono state bruciate.
     frase: citazione
     verificaFrase: "https://en.wikipedia.org/wiki/Ammurapi"
-    racconto: Così scrive il re di Ugarit a quello di Cipro. I suoi soldati erano presso gli Ittiti, le navi in Licia. La città fu distrutta e mai ricostruita.
+    racconto: Così scrive il re di Ugarit a quello di Cipro. Aggiunge che i soldati sono presso gli Ittiti e le navi in Licia, e che il paese è senza difesa. La città fu distrutta e mai ricostruita.
     voce: diretta
     motivi:
       obiettivi: "Salvare città, scambi e alleanze."

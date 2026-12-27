@@ -49,9 +49,9 @@ prospettive:
     fonti: [famiglie911]
   - parte: "Al Qaida"
     ruolo: responsabile
-    sintesi: "Come voi ci uccidete, sarete uccisi."
+    sintesi: "Come voi assassinate, sarete assassinati. Come voi bombardate, sarete bombardati."
     frase: citazione
-    verificaFrase: "https://www.rferl.org/a/1101388.html"
+    verificaFrase: "https://www.pbs.org/newshour/show/bin-laden-tape"
     racconto: "Così Bin Laden in un messaggio del 2002. In altri elencò le truppe in Arabia, la Palestina, le sanzioni all’Iraq. Autorità islamiche di molti paesi risposero che nulla nella fede permetteva di uccidere innocenti."
     voce: diretta
     motivi:
