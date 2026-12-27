@@ -39,5 +39,6 @@ Le regole sono in `src/lib/schema.ts`; se una scheda non le rispetta, test e bui
 
 - `src/components/`: mappa, linea del tempo, filtri, scheda, elenco per epoche, pagina sul metodo
 - `src/lib/`: schema e caricamento dei contenuti, scala temporale, filtri
+- `strumenti/controlli/`: controlli completi, anche nel browser (`bash strumenti/controlli/tutto.sh`)
 
 Coste: Natural Earth (pubblico dominio), tramite `world-atlas`.

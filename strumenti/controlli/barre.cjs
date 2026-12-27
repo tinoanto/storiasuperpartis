@@ -1,0 +1,4 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch();let ok=0,n=0;const fuori=[];
+await Promise.all([0,1,2].map(async k=>{const p=await b.newPage({viewport:{width:1440,height:900}});await p.goto('http://localhost:4173/');await p.locator('.barra').first().waitFor();await p.waitForTimeout(400);n=await p.locator('.barra').count();
+for(let i=k;i<n;i+=3){const l=p.locator('.barra').nth(i);const t=await l.innerText();await l.click();try{await p.locator('.scheda h1').waitFor({timeout:10000});const h=await p.locator('h1').innerText();h===t?ok++:fuori.push([t,h])}catch{fuori.push([t,'non aperta'])}await p.goto('http://localhost:4173/#esplora');await p.locator('.barra').first().waitFor()}}));
+console.log(ok,'su',n,JSON.stringify(fuori));await b.close();process.exit(fuori.length||ok!==n?1:0)})()
