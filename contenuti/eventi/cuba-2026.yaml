@@ -14,11 +14,11 @@ aree: [mesoamerica-caraibi, nord-america]
 temi: [economia, diritti]
 inBreve: "Cuba è già in rovina, tra embargo, pandemia e scelte sbagliate del governo. Un milione di persone se n’è andato. Nel gennaio 2026 gli Stati Uniti catturano il presidente venezuelano e chiudono il rubinetto del petrolio all’isola. Le luci si spengono, gli ospedali rinviano le operazioni, muoiono più neonati. Washington vuole che il governo cada. Il governo arresta chi protesta. A dicembre navi e marines americani sono vicino all’isola."
 antefatti:
-  - {quando: "1898-1959", testo: "Gli Stati Uniti occupano Cuba, si riservano per legge il diritto di intervenire e ne possiedono gran parte dell’economia.", fonti: [perez26], evento: filippine-1899}
-  - {quando: "1959-1962", testo: "La rivoluzione caccia Batista ed espropria le compagnie americane. Un documento di Washington propone di provocare fame e disperazione. Cominciano l’embargo e il partito unico.", fonti: [mallory26, perez26], evento: cuba-1959}
-  - {quando: "1991-2000", testo: "Finita l’Unione Sovietica, Cuba perde il suo sostegno e conosce la fame. Dal 2000 il Venezuela manda petrolio in cambio di medici.", fonti: [perez26], evento: fine-urss}
+  - {quando: "1898-1959", testo: "Gli Stati Uniti occupano Cuba, si riservano per legge il diritto di intervenire, fino al 1934, e investono grandi capitali nello zucchero e nei commerci.", fonti: [platt], evento: filippine-1899}
+  - {quando: "1959-1962", testo: "La rivoluzione caccia Batista ed espropria le compagnie americane. Un documento di Washington riconosce che la maggioranza sostiene Castro e propone di provocare fame e disperazione. Cominciano l’embargo e il partito unico.", fonti: [mallory26, crs26], evento: cuba-1959}
+  - {quando: "1991-2000", testo: "Finita l’Unione Sovietica, Cuba perde il suo sostegno. L’economia cala di circa un terzo e le calorie quotidiane crollano. Dal 2000 il Venezuela manda petrolio in cambio di medici.", fonti: [periodo, caracas2000], evento: fine-urss}
   - {quando: "2014-2021", testo: "Obama riapre i rapporti, Trump li richiude e aggiunge oltre duecento misure. La pandemia ferma il turismo. Nel luglio 2021 migliaia di persone scendono in piazza e centinaia finiscono in carcere.", fonti: [crs26, hrw21]}
-  - {quando: "2019-2025", testo: "La popolazione cala di circa 1,4 milioni di persone in cinque anni. Il governo costruisce alberghi mentre le centrali si rompono. Già dal 2024 l’isola resta più volte al buio.", fonti: [demografia, onei, blackout]}
+  - {quando: "2019-2025", testo: "La popolazione cala di circa 1,4 milioni di persone in cinque anni. Per anni il governo costruisce alberghi mentre le centrali si rompono. Solo nel 2025 sposta la spesa sull’energia. Già dal 2024 l’isola resta più volte al buio.", fonti: [demografia, onei, blackout]}
 fatti:
   - {testo: "Il 3 gennaio 2026 forze americane catturarono a Caracas il presidente Maduro. Cuba dichiarò uccisi 32 propri militari. Le consegne venezuelane, il 61 per cento del petrolio importato nel 2025, cessarono.", fonti: [caracas, spglobal]}
   - {testo: "Il 29 gennaio Trump dichiarò Cuba una minaccia insolita e straordinaria e annunciò dazi contro chi le vendeva petrolio. Il Messico, secondo fornitore, aveva già sospeso le consegne.", fonti: [ordine, messico]}
@@ -131,7 +131,7 @@ valutazione:
     - {testo: "Se si possa chiamare blocco. Rubio lo nega, e non c’è un blocco navale dichiarato. Dazi minacciati, sanzioni e navi fermate hanno avuto un effetto simile.", fonti: [rubio, guardiacostiera, esperti]}
     - {testo: "Che cosa vogliono i cubani dell’isola. Le stime su chi vorrebbe un intervento vengono da attivisti e non sono verificabili.", fonti: [ferrer, npr26c]}
   miti:
-    - {mito: "È tutta colpa dell’embargo.", realta: "L’embargo e il blocco fanno danni gravi. Non obbligavano però a costruire alberghi invece di riparare centrali, né a incarcerare chi protesta.", fonti: [onei, prisoners]}
+    - {mito: "È tutta colpa dell’embargo.", realta: "L’embargo e il blocco fanno danni gravi. Non obbligavano però a preferire per anni gli alberghi alle centrali, come è avvenuto fino al 2024, né a incarcerare chi protesta.", fonti: [onei, prisoners]}
     - {mito: "È tutta colpa del comunismo, le sanzioni colpiscono solo i capi.", realta: "I dati dell’ONU mostrano danni a neonati, malati e anziani. Già nel 1960 un documento americano indicava la penuria come mezzo.", fonti: [turk, mallory26]}
 certezza: {livello: medio, motivazione: "Le misure e i blackout sono documentati. I dati sanitari vengono in parte dallo Stato cubano, le trattative sono segrete e la crisi è in corso."}
 conseguenze:
@@ -144,7 +144,7 @@ lettura:
   testo:
     - "Un governo che non si può mandare a casa con il voto e che mette in carcere chi chiede acqua è responsabile verso il suo popolo. Un governo straniero che toglie la corrente a quel popolo per farlo ribellare è responsabile di ciò che succede nelle corsie degli ospedali. Le due colpe non si annullano, si sommano addosso alle stesse persone."
     - "Gli esuli hanno ragioni che nascono da perdite vere, e L’Avana ricorda un secolo di ingerenze vere. Ma nessuna delle due memorie autorizza a decidere per chi oggi cena al buio. A Cuba si è spesso parlato in nome dei cubani, prima da Madrid, poi da Washington, poi dal partito unico. Chiederlo a loro, con un voto libero e senza una nave davanti al porto, resta da fare."
-  fonti: [turk, prisoners, perez26, ap26]
+  fonti: [turk, prisoners, platt, ap26]
 collegati:
   - {id: cuba-1959, nota: "La rivoluzione, l’embargo e i primi esuli."}
   - {id: missili-cuba, nota: "L’altra volta in cui navi americane circondarono l’isola."}
@@ -162,7 +162,7 @@ fonti:
   - {id: onuvoto, tipo: primaria, citazione: "Assemblea generale dell’ONU, risoluzione sull’embargo, GA/12801, 28 ottobre 2026"}
   - {id: turk, tipo: secondaria, citazione: "Alto commissariato ONU per i diritti umani, dichiarazione di Volker Türk su Cuba, 8 giugno 2026"}
   - {id: esperti, tipo: secondaria, citazione: "Esperti indipendenti dell’ONU, sull’«affamamento energetico» di Cuba, 7 maggio 2026"}
-  - {id: onei, tipo: secondaria, citazione: "Ufficio nazionale di statistica di Cuba, dati sugli investimenti, 2020-2025", nota: "Dati ufficiali cubani, più volte citati da economisti critici."}
+  - {id: onei, tipo: secondaria, citazione: "Ufficio nazionale di statistica di Cuba, dati sugli investimenti, 2020-2025", nota: "Dati ufficiali letti attraverso Cubadebate, di Stato, e Diario de Cuba, di opposizione. Nel 2025 energia, gas e acqua salgono dal 12,7 al 37 per cento, alberghi e ristoranti scendono dall’11,3 al 5,2."}
   - {id: hrw21, tipo: secondaria, citazione: "Human Rights Watch, Prison or Exile, 2022"}
   - {id: prisoners, tipo: secondaria, citazione: "Prisoners Defenders, rapporti mensili sui prigionieri politici a Cuba, 2026", nota: "Organizzazione con sede a Madrid, vicina all’opposizione. Letta attraverso la stampa."}
   - {id: caracas, tipo: secondaria, citazione: "Reuters e UPI, sui cubani uccisi a Caracas, 4-5 gennaio 2026", nota: "La cifra è del governo cubano."}
@@ -183,4 +183,6 @@ fonti:
   - {id: demografia, tipo: secondaria, citazione: "Columbia Law School, Horizonte Cubano, note sulla crisi dell’economia cubana, 2025-2026"}
   - {id: scienzepo, tipo: secondaria, citazione: "Sciences Po, CERI, analisi sul blackout a Cuba, 2026"}
   - {id: dicembre26, tipo: secondaria, citazione: "Time, NBC News e Al Jazeera, sulle opzioni militari americane, 25-27 dicembre 2026"}
-  - {id: perez26, tipo: secondaria, citazione: "L. A. Pérez Jr., Cuba. Between Reform and Revolution, 2014"}
+  - {id: platt, tipo: primaria, citazione: "Emendamento Platt, 1901, con note degli Archivi nazionali degli Stati Uniti"}
+  - {id: periodo, tipo: secondaria, citazione: "El Debate e altri studi sul «periodo speciale» cubano, 1991-2000", nota: "Le stime sulle calorie variano."}
+  - {id: caracas2000, tipo: secondaria, citazione: "Associated Press e Christian Science Monitor, sull’accordo petrolifero tra Chávez e Castro, ottobre-novembre 2000"}

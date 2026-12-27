@@ -13,9 +13,9 @@ aree: [europa]
 temi: [guerre, diritti]
 inBreve: "Alcuni giovani usciti da fabbriche e università decidono che la rivoluzione si fa con le armi. In diciotto anni le Brigate rosse uccidono circa ottanta persone. Nel 1978 rapiscono Aldo Moro, che stava portando i comunisti nella maggioranza di governo, e uccidono i cinque uomini della scorta. Lo Stato rifiuta di trattare. Dopo 55 giorni Moro viene ucciso. Restano domande serie su ciò che non fu fatto per salvarlo."
 antefatti:
-  - {quando: "1968-1969", testo: "Le lotte di studenti e operai chiedono un mondo diverso. Molti le proseguono nei sindacati e nei movimenti. Una minoranza studia la guerriglia.", fonti: [ginsborg78], evento: sessantotto}
-  - {quando: "12 dicembre 1969", testo: "La bomba di piazza Fontana e le bugie sui colpevoli convincono alcuni che lo Stato sia già in guerra con loro.", fonti: [ginsborg78, moretti], evento: stragi-italia}
-  - {quando: "1973-1976", testo: "Dopo il golpe in Cile il comunista Berlinguer propone un compromesso con i cattolici. Nel 1976 il PCI ottiene il 34,4 per cento dei voti, e Moro cerca un accordo.", fonti: [ginsborg78], evento: cile-1973}
+  - {quando: "1968-1969", testo: "Le lotte di studenti e operai chiedono un mondo diverso. Molti le proseguono nei sindacati e nei movimenti. Una minoranza studia la guerriglia.", fonti: [autunno78, clementi], evento: sessantotto}
+  - {quando: "12 dicembre 1969", testo: "La bomba di piazza Fontana e le bugie sui colpevoli convincono alcuni che lo Stato sia già in guerra con loro.", fonti: [moretti], evento: stragi-italia}
+  - {quando: "1973-1976", testo: "Dopo il golpe in Cile il comunista Berlinguer propone un compromesso con i cattolici. Nel 1976 il PCI ottiene il 34,4 per cento dei voti, e Moro cerca un accordo.", fonti: [nonsfiducia], evento: cile-1973}
 fatti:
   - {testo: "Le Brigate rosse nacquero nel 1970 tra Milano, Torino e Reggio Emilia. Cominciarono con incendi e sequestri brevi. I primi omicidi sono del 1974.", fonti: [zavoli, clementi]}
   - {testo: "Fino al 1988 rivendicarono circa 86 omicidi. Altri conteggi vanno da 80 a 89. Colpirono poliziotti, carabinieri, magistrati, politici, giornalisti, dirigenti e operai.", fonti: [zavoli]}
@@ -23,9 +23,9 @@ fatti:
   - {testo: "Dalla prigione Moro scrisse decine di lettere, chiedendo uno scambio di prigionieri. Democrazia cristiana e PCI rifiutarono. I socialisti di Craxi cercarono una via umanitaria.", fonti: [lettere, gotor]}
   - {testo: "Il 9 maggio il corpo fu lasciato in un’auto in via Caetani, nel centro di Roma. Moretti ammise anni dopo di avere sparato.", fonti: [moretti, clementi]}
   - {testo: "Il 24 gennaio 1979 le Brigate rosse uccisero a Genova Guido Rossa, operaio e sindacalista comunista, che aveva denunciato un loro fiancheggiatore. Ai funerali andarono circa 200.000 persone.", fonti: [rossa]}
-  - {testo: "Nel 1980 e nel 1982 leggi speciali allungarono la detenzione e ridussero le pene a chi collaborava. Il generale Dalla Chiesa smantellò gran parte dell’organizzazione. Furono inquisite 911 persone.", fonti: [leggi78, zavoli]}
-  - {testo: "Alcuni arrestati furono torturati dalla polizia. Nel 2013 la corte d’appello di Perugia riconobbe che Enrico Triaca, condannato per averlo detto, aveva detto la verità.", fonti: [tortura]}
-  - {testo: "Nel gennaio 1983 il primo processo Moro finì con 32 ergastoli, dieci dei quali annullati in appello.", fonti: [processi]}
+  - {testo: "Nel 1980 e nel 1982 leggi speciali allungarono la detenzione e ridussero le pene a chi collaborava. Il nucleo speciale del generale Dalla Chiesa arrestò molti capi. Uno di loro, Patrizio Peci, collaborò. Secondo Renato Curcio, uno dei fondatori, furono inquisite 911 persone.", fonti: [leggi78, dallachiesa, zavoli]}
+  - {testo: "Alcuni arrestati furono torturati dalla polizia. Enrico Triaca lo denunciò e fu condannato per calunnia. Il 15 ottobre 2013 la corte d’appello di Perugia cancellò la condanna: aveva detto la verità.", fonti: [tortura]}
+  - {testo: "Nel gennaio 1983 il primo processo Moro finì con 32 ergastoli. L’appello, nel 1985, li ridusse a 22 o 23, secondo le fonti.", fonti: [processi]}
 potere:
   rapporto: "Un gruppo clandestino di poche centinaia di persone contro lo Stato. Ma davanti alla porta di casa, la mattina, uno Stato intero era lontano: chi sparava sceglieva persone spesso sole e disarmate."
   giustificazione: "I brigatisti dicevano di processare in nome del popolo uno Stato al servizio delle multinazionali. Lo Stato spiegò il rifiuto di trattare e le leggi speciali con la difesa della democrazia."
@@ -35,7 +35,7 @@ bilancio:
   vantaggio: "Chi non voleva i comunisti al governo, a Washington come a Mosca e in una parte della DC. L’accordo cercato da Moro finì in meno di un anno."
   danno: "Gli uccisi e le loro famiglie, gli agenti di scorta mandati senza auto blindata. Le centinaia di feriti alle gambe. Una generazione di movimenti schiacciata tra le armi e i sospetti."
   prevale: "Lo Stato, che sconfisse le Brigate rosse senza abolire la democrazia, ma con leggi e metodi che in alcuni casi la ferirono."
-  fonti: [ginsborg78, fioroni, tortura, ricci]
+  fonti: [nonsfiducia, crisi79, fioroni, tortura, ricci]
 prospettive:
   - parte: "Brigate rosse"
     ruolo: responsabile
@@ -77,13 +77,13 @@ prospettive:
     ruolo: responsabile
     sintesi: "Se trattiamo oggi, domani rapiranno chiunque."
     frase: sintesi
-    racconto: "Andreotti, Cossiga e Zaccagnini da una parte, Berlinguer dall’altra. Alcune famiglie di agenti chiedevano di non cedere. Il PCI voleva dimostrare di essere un partito dello Stato. Cossiga si dimise e disse poi di avere sentito su di sé quella morte. Restano le indagini mancate, che nessuna fermezza spiega."
+    racconto: "Andreotti, Cossiga e Zaccagnini da una parte, Berlinguer dall’altra. Andreotti riferì che una vedova della scorta minacciava di darsi fuoco se si fosse trattato. La notizia finì sui giornali, ma risulta falsa. Il PCI voleva dimostrare di essere un partito dello Stato. Cossiga si dimise e per anni ripeté di sentire su di sé quella morte. Restano le indagini mancate, che nessuna fermezza spiega."
     voce: diretta
     motivi:
       obiettivi: "Non dare riconoscimento politico ai terroristi."
       timori: "Il crollo delle istituzioni, la rivolta delle forze dell’ordine."
       convinzioni: "Uno Stato che scambia prigionieri non è più uno Stato."
-    fonti: [fermezza, gotor, fioroni]
+    fonti: [fermezza, vedova78, cossiga, gotor, fioroni]
   - parte: "Famiglia Moro, Craxi e chi voleva trattare"
     ruolo: terzo
     sintesi: "Liberatelo, semplicemente, senza condizioni."
@@ -118,7 +118,7 @@ prospettive:
       obiettivi: "Un processo giusto e rapido."
       timori: "Essere tutti chiamati terroristi."
       convinzioni: "I diritti valgono anche per i colpevoli."
-    fonti: [tortura, aprile]
+    fonti: [tortura, aprile, amnesty7]
   - parte: "Stati Uniti e Unione Sovietica"
     ruolo: osservatore
     sintesi: "L’accordo tra Moro e Berlinguer non piace a nessuno di noi due."
@@ -126,7 +126,7 @@ prospettive:
     racconto: "Washington non voleva comunisti al governo in un paese della NATO. Mosca non gradiva un comunismo indipendente. La vedova di Moro riferì minacce americane degli anni precedenti. Steve Pieczenik, inviato dagli Stati Uniti, disse nel 2006 che Moro fu sacrificato. Cossiga lo accusò di cercare notorietà."
     voce: altrui
     interessi: "Mantenere i blocchi com’erano."
-    fonti: [pieczenik, ginsborg78]
+    fonti: [pieczenik, nonsfiducia]
 intreccio: "Moro voleva allargare la democrazia ai comunisti. Per i brigatisti era un inganno, per altri un pericolo. Le bugie dello Stato sulle stragi avevano dato ai terroristi un alibi, e il terrorismo diede allo Stato un motivo per chiudere spazi a tutti. Fermezza e trattativa divisero gente onesta. Il punto più grave non è la scelta fatta, è quanto poco si cercò quell’uomo."
 vociMancanti: "I feriti alle gambe, rimasti invalidi e dimenticati. Le donne delle Br, raccontate spesso solo come compagne di qualcuno. I giovani di sinistra e di destra uccisi in strada negli stessi anni. Le parti del memoriale di Moro mai ritrovate in originale."
 valutazione:
@@ -135,17 +135,17 @@ valutazione:
     - {testo: "Le ricerche ebbero ritardi, omissioni e lacune gravi. Lo ha scritto anche la commissione parlamentare chiusa nel 2017.", fonti: [fioroni]}
     - {testo: "Le lettere dalla prigione sono di Moro.", fonti: [gotor, lettere]}
   contesi:
-    - {testo: "Se le Br furono aiutate, infiltrate o lasciate fare. La commissione del 2017 indica versioni concordate e presenze mai chiarite. Clementi e Satta ritengono che le prove di una regia esterna manchino.", fonti: [fioroni, clementi, satta78]}
+    - {testo: "Se le Br furono aiutate, infiltrate o lasciate fare. La commissione del 2017 indica versioni concordate e presenze mai chiarite. Satta sostiene che decisero e agirono da sole, Clementi ne spiega le scelte con la loro storia interna. Un altro studioso, Flamigni, accusa Satta di omissioni.", fonti: [fioroni, clementi, satta78]}
     - {testo: "Il ruolo della P2. Molti responsabili dei servizi in quei giorni erano iscritti alla loggia. Che abbiano voluto la morte di Moro non è provato.", fonti: [anselmi78, gotor]}
     - {testo: "Se trattare lo avrebbe salvato.", fonti: [fermezza, gotor]}
   miti:
     - {mito: "Le lettere non erano sue, era drogato o impazzito.", realta: "Fu la versione di molti nel 1978. Lo studio dei testi mostra il suo stile e ragionamenti lucidi, con i limiti della prigionia.", fonti: [gotor]}
-    - {mito: "Tutta la sinistra stava con i terroristi.", realta: "Sindacati e PCI li combatterono e ne furono colpiti. Una parte della sinistra estrema fu ambigua o simpatizzò.", fonti: [rossa, ginsborg78]}
+    - {mito: "Tutta la sinistra stava con i terroristi.", realta: "Sindacati e PCI li combatterono e ne furono colpiti. Una parte della sinistra estrema fu ambigua o simpatizzò.", fonti: [rossa, clementi]}
     - {mito: "L’Italia vinse il terrorismo senza violare i diritti.", realta: "La democrazia resse, ma una corte ha riconosciuto le torture, e molti aspettarono anni in carcere un processo.", fonti: [tortura, aprile]}
 certezza: {livello: medio, motivazione: "Autori e vittime sono accertati da più processi. Discussi restano gli aiuti esterni, le omissioni e parte delle carte di Moro."}
 conseguenze:
   breve:
-    - {testo: "La collaborazione tra DC e PCI finì nel gennaio 1979.", fonti: [ginsborg78]}
+    - {testo: "La collaborazione tra DC e PCI finì nel gennaio 1979, quando i comunisti uscirono dalla maggioranza e il governo si dimise.", fonti: [crisi79]}
     - {testo: "Tra il 1978 e il 1982 si ebbero il massimo degli omicidi e poi il crollo delle Br, anche grazie a chi collaborò.", fonti: [zavoli, leggi78]}
   lungo:
     - {testo: "Nel 1990, dietro una parete a Milano, si trovarono altre carte di Moro, con accenni alla rete segreta poi chiamata Gladio.", fonti: [gotor]}
@@ -172,15 +172,21 @@ fonti:
   - {id: fioroni, tipo: secondaria, citazione: "Commissione parlamentare d’inchiesta su Aldo Moro, terza relazione, 6 dicembre 2017"}
   - {id: anselmi78, tipo: secondaria, citazione: "Commissione parlamentare d’inchiesta sulla loggia P2, relazione Anselmi, 1984"}
   - {id: gotor, tipo: secondaria, citazione: "M. Gotor, Il memoriale della Repubblica, 2011", nota: "Storico e per un periodo senatore di centrosinistra."}
-  - {id: clementi, tipo: secondaria, citazione: "M. Clementi, Storia delle Brigate rosse, 2007"}
-  - {id: satta78, tipo: secondaria, citazione: "V. Satta, Odissea nel caso Moro, 2003"}
-  - {id: zavoli, tipo: secondaria, citazione: "S. Zavoli, La notte della Repubblica, 1992, e conteggi successivi delle vittime"}
+  - {id: clementi, tipo: secondaria, citazione: "M. Clementi, Storia delle Brigate rosse, 2007, e audizione alla commissione parlamentare su Moro, 17 giugno 2015", nota: "Il libro è letto attraverso riassunti."}
+  - {id: satta78, tipo: secondaria, citazione: "V. Satta, Odissea nel caso Moro, 2003, e audizione alla commissione parlamentare su Moro, 1 luglio 2015", nota: "Il libro è letto attraverso recensioni favorevoli e contrarie."}
+  - {id: zavoli, tipo: secondaria, citazione: "S. Zavoli, La notte della Repubblica, 1992, e conteggi successivi delle vittime", nota: "Letti attraverso riassunti. Il numero degli inquisiti è di Renato Curcio."}
   - {id: processi, tipo: secondaria, citazione: "Cronache dei processi Moro, 1982-1988"}
   - {id: rossa, tipo: secondaria, citazione: "G. Fasanella e S. Rossa, Guido Rossa, mio padre, 2006"}
   - {id: fermezza, tipo: secondaria, citazione: "Cronaca del sequestro Moro e dibattito tra fermezza e trattativa, stampa e studi, 1978-2020"}
-  - {id: tortura, tipo: secondaria, citazione: "Questione giustizia e Il Post, sulle torture agli arrestati e la revisione del processo Triaca, 2013-2022"}
+  - {id: tortura, tipo: secondaria, citazione: "La Nazione, Questione giustizia e Il Post, sulle torture agli arrestati e la revisione del processo Triaca, 2013-2022"}
   - {id: aprile, tipo: secondaria, citazione: "Il Post, Gli arresti del 7 aprile, 40 anni fa, 2019"}
   - {id: leggi78, tipo: secondaria, citazione: "ANSA, Le leggi antiterrorismo e il fermo preventivo negli anni 70, 2026"}
   - {id: pieczenik, tipo: secondaria, citazione: "Stampa italiana, sulle dichiarazioni di Steve Pieczenik e la richiesta della procura generale di Roma, 2006-2014"}
   - {id: incontro, tipo: secondaria, citazione: "G. Bertagna, A. Ceretti e C. Mazzucato, Il libro dell’incontro, 2015"}
-  - {id: ginsborg78, tipo: secondaria, citazione: "P. Ginsborg, Storia d’Italia dal dopoguerra a oggi, 1989"}
+  - {id: autunno78, tipo: secondaria, citazione: "Il Post, La storia dello Statuto dei lavoratori, 2020, e Geopop, L’autunno caldo del 1969"}
+  - {id: nonsfiducia, tipo: secondaria, citazione: "Il Post, Il governo della «non sfiducia», nel 1976, 2013, e studi sul compromesso storico"}
+  - {id: crisi79, tipo: primaria, citazione: "l’Unità, sull’uscita del PCI dalla maggioranza, gennaio-febbraio 1979", nota: "Giornale del Partito comunista."}
+  - {id: dallachiesa, tipo: secondaria, citazione: "Domani, serie sul nucleo speciale antiterrorismo di Carlo Alberto Dalla Chiesa, 2022"}
+  - {id: vedova78, tipo: secondaria, citazione: "Storiamo, Se li liberate mi do fuoco: la falsa telefonata di una vedova di via Fani", nota: "Ricostruisce il titolo del Corriere della Sera del 4 maggio 1978 e le smentite."}
+  - {id: cossiga, tipo: primaria, citazione: "Francesco Cossiga, interviste sul caso Moro, 1993-2010", nota: "Lette attraverso la stampa."}
+  - {id: amnesty7, tipo: secondaria, citazione: "Centro diritti umani dell’Università di Padova, sintesi dei rapporti di Amnesty International sul processo 7 aprile, 1985-1988"}

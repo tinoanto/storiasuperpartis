@@ -16,10 +16,10 @@ antefatti:
   - {quando: "1922-1943", testo: "Il fascismo governa per vent’anni e forma magistrati, prefetti e poliziotti. Occupa Etiopia, Albania, Grecia e parte della Jugoslavia, con deportazioni e stragi.", fonti: [pavone, crimini], evento: fascismo}
   - {quando: "1943-1945", testo: "L’Italia si arrende agli Alleati. Nel Nord occupato dai tedeschi la Repubblica sociale combatte i partigiani. È guerra di liberazione e anche guerra civile.", fonti: [pavone, dondi], evento: seconda-guerra}
   - {quando: "autunno 1944", testo: "Prima ancora della resa, fascisti di Salò come Pino Romualdi hanno contatti con i servizi americani dell’OSS.", fonti: [parlato]}
-  - {quando: "1945-1947", testo: "Gli alleati contro Hitler diventano rivali. L’Italia sta nel campo occidentale e ha il partito comunista più forte di quel campo.", fonti: [ginsborg], evento: guerra-fredda}
+  - {quando: "1945-1947", testo: "Gli alleati contro Hitler diventano rivali. L’Italia sta nel campo occidentale e ha il partito comunista più forte di quel campo.", fonti: [crisi47], evento: guerra-fredda}
 fatti:
   - {testo: "Dopo la Liberazione furono uccise circa diecimila persone, fascisti veri o presunti e anche estranei. Il ministero dell’Interno ne contò 9.364 tra morti e scomparsi.", fonti: [dondi]}
-  - {testo: "Nel maggio 1945 James Angleton, dei servizi americani, portò da Milano a Roma Junio Valerio Borghese, capo della Decima Mas, sottraendolo ai partigiani. Fu poi consegnato agli italiani e condannato per collaborazionismo.", fonti: [borghese]}
+  - {testo: "Nel maggio 1945 James Angleton, dei servizi americani, portò da Milano a Roma Junio Valerio Borghese, capo della Decima Mas, sottraendolo ai partigiani. Fu poi consegnato agli italiani. Nel febbraio 1949 fu condannato per collaborazionismo e quasi subito liberato.", fonti: [borghese]}
   - {testo: "In autunno venti sabotatori della Decima furono messi in una lista degli Alleati a Venezia, cinque dei quali destinati agli Stati Uniti. Un messaggio del 16 ottobre 1945 li metteva al riparo dalle accuse.", fonti: [romano]}
   - {testo: "Il 22 giugno 1946 fu varata l’amnistia preparata da Togliatti, ministro della Giustizia e capo comunista. Escludeva le sevizie «particolarmente efferate». La Cassazione lesse quelle parole in modo da liberare molti torturatori. Uscirono circa diecimila fascisti secondo Franzinelli, altri conteggi sono più bassi.", fonti: [decreto, franzinelli]}
   - {testo: "La commissione dell’ONU sui crimini di guerra elencò 729 italiani chiesti dalla Jugoslavia e 111 dalla Grecia. L’Etiopia chiese Badoglio e Graziani. Nessuno fu consegnato.", fonti: [crimini]}
@@ -27,37 +27,38 @@ fatti:
   - {testo: "Il 26 dicembre 1946 reduci di Salò fondarono a Roma il Movimento sociale italiano.", fonti: [parlato, msi]}
   - {testo: "Il primo maggio 1947, a Portella della Ginestra, la banda di Salvatore Giuliano sparò sui contadini in festa. I morti furono undici, i feriti ventisette. Dieci giorni prima la sinistra aveva vinto le elezioni siciliane.", fonti: [viterbo, santino]}
   - {testo: "Nello stesso mese De Gasperi chiuse il governo con comunisti e socialisti. Il 18 aprile 1948 la Democrazia cristiana ottenne il 48,5 per cento, il Fronte popolare il 31.", fonti: [costituente, voto48]}
-  - {testo: "La CIA ammise di avere dato circa un milione di dollari ai partiti di centro. Washington avvertì che gli aiuti sarebbero finiti se avesse vinto la sinistra. Nel dicembre 1947 il comunista Secchia chiese a Stalin 600.000 dollari, e Stalin acconsentì.", fonti: [cia48, stalin47]}
+  - {testo: "La CIA ammise di avere dato circa un milione di dollari ai partiti di centro. Washington avvertì che gli aiuti sarebbero finiti se avesse vinto la sinistra. Nel dicembre 1947 il comunista Secchia chiese a Mosca 600.000 dollari. Secondo il verbale, Stalin rispose che si potevano dare subito.", fonti: [cia48, stalin47]}
   - {testo: "Il 14 luglio 1948 uno studente di destra sparò a Togliatti e lo ferì. Seguirono scioperi e scontri, con 16 morti secondo il governo e una trentina secondo altri. Togliatti invitò alla calma.", fonti: [togliatti48]}
   - {testo: "Il 9 gennaio 1950 a Modena la polizia uccise sei operai che protestavano contro i licenziamenti. Una fonte sindacale conta 62 lavoratori uccisi tra il 1948 e la metà del 1950.", fonti: [modena]}
 potere:
   rapporto: "Un paese sconfitto, affamato, occupato fino al 1947 dagli Alleati, dai cui aiuti dipendeva il pane. All’interno, proprietari, polizia e Chiesa contro braccianti e operai, ma anche un partito comunista di milioni di iscritti legato a Mosca."
   giustificazione: "L’amnistia fu spiegata con la pace tra italiani. L’uso di ex fascisti, i fondi segreti e gli spari in piazza con il pericolo di una rivoluzione comunista."
   riscontro: "Il timore non era inventato: nel febbraio 1948 a Praga i comunisti presero tutto il potere, e una parte dei partigiani teneva nascoste le armi. Ma i vertici del PCI, d’accordo con Mosca, non prepararono un’insurrezione. E i contadini uccisi chiedevano terra incolta, non la rivoluzione."
-  fonti: [ginsborg, zaslavsky, modena]
+  fonti: [crisi47, zaslavsky, modena]
 bilancio:
   vantaggio: "La Democrazia cristiana, che governò per oltre quarant’anni. I funzionari del regime rimasti al loro posto. Gli Stati Uniti, che ebbero un alleato sicuro."
   danno: "I torturati che videro liberi i loro torturatori. I popoli occupati, senza giustizia. I contadini siciliani. Gli esuli istriani, che pagarono con la casa una guerra voluta dal fascismo."
   prevale: "Il campo occidentale e moderato. La Costituzione, scritta insieme anche dagli sconfitti del 1948, prevale più lentamente: molte sue parti aspettarono decenni."
-  fonti: [ginsborg, pavone, crimini, pupo]
+  fonti: [voto48, pavone, crimini, pupo]
 prospettive:
   - parte: "De Gasperi e la Democrazia cristiana"
     ruolo: vincitore
     sintesi: "Vi è in Italia un quarto partito, che può non avere molti elettori, ma che è capace di paralizzare e di rendere vano ogni nostro sforzo."
     frase: attribuita
     verificaFrase: "https://le-citazioni.it/frasi/203275-alcide-de-gasperi-vi-e-in-italia-un-quarto-partito-che-puo-non-aver/"
-    racconto: "Il quarto partito erano i padroni del denaro. De Gasperi lo avrebbe detto ai ministri nella primavera del 1947: senza industriali e banche non si governa. Era un antifascista che aveva conosciuto il carcere. Temeva una dittatura comunista e aveva bisogno del grano americano."
+    racconto: "Il quarto partito erano i padroni del denaro. De Gasperi lo avrebbe detto ai ministri alla fine di aprile del 1947: senza industriali e banche non si governa. Le parole ci arrivano da Emilio Sereni, ministro comunista, che forse le forzò. Era un antifascista che aveva conosciuto il carcere. Temeva una dittatura comunista e aveva bisogno del grano americano."
     voce: diretta
     motivi:
       obiettivi: "Ricostruire, restare in Occidente, tenere insieme i cattolici."
       timori: "Una nuova Praga, la fame, il crollo della lira."
       convinzioni: "La libertà si salva solo con gli aiuti americani."
-    fonti: [costituente, ginsborg]
+    fonti: [costituente, sereni, crisi47]
   - parte: "Togliatti e il Partito comunista"
     ruolo: sconfitto
-    sintesi: "Riconciliazione e pacificazione di tutti i buoni italiani."
+    sintesi: "La riconciliazione e la pacificazione di tutti i buoni italiani."
     frase: attribuita
-    racconto: "Così le fonti riportano lo scopo dichiarato dell’amnistia. Togliatti voleva un partito di massa, accettato da tutti, anche dai giovani cresciuti sotto il regime. Molti partigiani si sentirono traditi. Il partito difese operai e contadini in Italia e tacque sui delitti di Stalin, di cui prendeva il denaro."
+    verificaFrase: "http://www.crtfiteldelducato.it/1/amnistia_togliatti_decreto_presidenziale_22_giugno_1946_n_4_11592985.html"
+    racconto: "Così la relazione al decreto spiegava lo scopo dell’amnistia. Togliatti voleva un partito di massa, accettato da tutti, anche dai giovani cresciuti sotto il regime. Molti partigiani si sentirono traditi. Il partito difese operai e contadini in Italia e tacque sui delitti di Stalin, di cui prendeva il denaro."
     voce: diretta
     motivi:
       obiettivi: "Entrare nello Stato e cambiarlo senza un’altra guerra."
@@ -122,7 +123,7 @@ prospettive:
       obiettivi: "Giustizia, non vendetta."
       timori: "Che tutto fosse stato inutile."
       convinzioni: "Senza giudizio non c’è pace."
-    fonti: [residori, franzinelli, epurazione]
+    fonti: [residori, franzinelli, epurazione, azzariti]
   - parte: "Popoli occupati dall’Italia"
     ruolo: vittima
     sintesi: "Conosciamo i nomi e li abbiamo consegnati. Nessuno è stato processato."
@@ -155,15 +156,15 @@ valutazione:
   contesi:
     - {testo: "Se gli americani abbiano fatto nascere il MSI. I contatti sono documentati. La testimonianza di Giulio Caradonna sui finanziamenti è giudicata con scetticismo dallo stesso Parlato. Altri studiosi danno più peso al Vaticano.", fonti: [parlato, dondi06]}
     - {testo: "Chi volle Portella. I processi condannarono solo la banda. I giudici respinsero le accuse ai politici, perché il bandito Pisciotta cambiò versione nove volte. Molti storici e familiari credono a mandanti mai trovati.", fonti: [viterbo, santino]}
-    - {testo: "Quanto pesarono i soldi stranieri sul voto del 1948. La distanza fu grande, e contarono anche la Chiesa, Praga e gli aiuti.", fonti: [ginsborg, voto48]}
+    - {testo: "Quanto pesarono i soldi stranieri sul voto del 1948. La distanza fu grande, e contarono anche la Chiesa, Praga e gli aiuti.", fonti: [cia48, voto48]}
   miti:
     - {mito: "L’Italia ha fatto i conti con il fascismo.", realta: "Li fece in piccola parte. Vi furono processi e condanne, poi amnistia, sentenze benevole e nessuna estradizione.", fonti: [franzinelli, crimini]}
     - {mito: "I partigiani uccisero centinaia di migliaia di persone dopo la guerra.", realta: "La cifra di 300.000 è propaganda. Gli studi e il ministero indicano circa diecimila uccisi, che restano molti.", fonti: [dondi]}
 certezza: {livello: medio, motivazione: "Leggi, voti e sentenze sono certi. I conteggi delle vittime variano, e sui finanziamenti segreti e sui mandanti di Portella le carte sono incomplete."}
 conseguenze:
   breve:
-    - {testo: "L’Italia entrò nella NATO nel 1949 e ricevette gli aiuti del piano Marshall. I comunisti restarono fuori dal governo nazionale per decenni.", fonti: [ginsborg]}
-    - {testo: "La riforma agraria del 1950 distribuì una parte delle terre per cui i contadini erano morti.", fonti: [ginsborg]}
+    - {testo: "L’Italia entrò nella NATO nel 1949, contro il voto della sinistra, e ricevette dal piano Marshall circa un miliardo e mezzo di dollari. I comunisti restarono fuori dal governo nazionale per decenni.", fonti: [nato49, crisi47]}
+    - {testo: "Le leggi agrarie del 1950 espropriarono e distribuirono una parte delle terre per cui i contadini erano morti, in Sicilia, in Calabria e in altre zone.", fonti: [agraria]}
   lungo:
     - {testo: "Uomini dei servizi e neofascisti di quegli anni, a cominciare da Borghese, tornarono nella storia dei tentati golpe.", fonti: [borghese, golpe]}
     - {testo: "I crimini italiani in Africa e nei Balcani restano poco conosciuti in Italia.", fonti: [crimini]}
@@ -188,20 +189,24 @@ fonti:
   - {id: petta, tipo: primaria, citazione: "Serafino Petta, interviste a PalermoToday e Giornale di Sicilia, 2017-2020"}
   - {id: voto48, tipo: secondaria, citazione: "Archivio Luce, 18 aprile 1948. Le prime elezioni politiche in Italia"}
   - {id: franzinelli, tipo: secondaria, citazione: "M. Franzinelli, L’amnistia Togliatti, 2006"}
-  - {id: pavone, tipo: secondaria, citazione: "C. Pavone, Alle origini della Repubblica, 1995"}
-  - {id: epurazione, tipo: secondaria, citazione: "A. Meniconi e G. Neppi Modona (a cura di), L’epurazione mancata, 2022"}
+  - {id: pavone, tipo: secondaria, citazione: "C. Pavone, Alle origini della Repubblica. Scritti su fascismo, antifascismo e continuità dello Stato, 1995", nota: "Letto attraverso studi successivi."}
+  - {id: epurazione, tipo: secondaria, citazione: "A. Meniconi e G. Neppi Modona (a cura di), L’epurazione mancata. La magistratura tra fascismo e Repubblica, 2022"}
   - {id: dondi, tipo: secondaria, citazione: "M. Dondi, La lunga liberazione, 1999"}
   - {id: dondi06, tipo: secondaria, citazione: "M. Dondi, recensione a Fascisti senza Mussolini, Storicamente"}
   - {id: parlato, tipo: secondaria, citazione: "G. Parlato, Fascisti senza Mussolini, 2006", nota: "Storico vicino alla cultura di destra, si basa su archivi americani e italiani."}
   - {id: msi, tipo: secondaria, citazione: "Treccani, Movimento sociale italiano"}
   - {id: borghese, tipo: secondaria, citazione: "Treccani, Dizionario biografico, Junio Valerio Borghese"}
   - {id: romano, tipo: secondaria, citazione: "F. Romanò, Quando gli USA arruolavano la Decima Mas", nota: "Pagina di un autore privato che cita documenti americani desecretati, da noi non visti."}
-  - {id: crimini, tipo: secondaria, citazione: "F. Focardi e L. Klinkhammer, La questione dei criminali di guerra italiani, Contemporanea, 2001"}
+  - {id: crimini, tipo: secondaria, citazione: "F. Focardi e L. Klinkhammer (a cura di), La questione dei «criminali di guerra» italiani e una Commissione di inchiesta dimenticata, Contemporanea, 2001"}
   - {id: pupo, tipo: secondaria, citazione: "R. Pupo, Il lungo esodo, 2005, e studi successivi sulle vittime"}
   - {id: santino, tipo: secondaria, citazione: "U. Santino, La strage di Portella della Ginestra, 2012", nota: "Fondatore del Centro Impastato, impegnato contro la mafia."}
   - {id: togliatti48, tipo: secondaria, citazione: "Il Post, L’attentato a Togliatti e quello che venne dopo, 2023"}
   - {id: modena, tipo: secondaria, citazione: "Il Deposito e Strisciarossa, sull’eccidio di Modena del 9 gennaio 1950", nota: "Fonti vicine al movimento operaio. Il totale di 62 uccisi è di parte e non verificato."}
   - {id: residori, tipo: secondaria, citazione: "S. Residori, Vittime e carnefici. Donne e violenza a Valdagno 1943-45, Istrevi"}
   - {id: zaslavsky, tipo: secondaria, citazione: "E. Aga Rossi e V. Zaslavsky, Togliatti e Stalin, 2007"}
-  - {id: ginsborg, tipo: secondaria, citazione: "P. Ginsborg, Storia d’Italia dal dopoguerra a oggi, 1989"}
   - {id: golpe, tipo: secondaria, citazione: "Il Post, Il golpe Borghese non poteva riuscire, 2020"}
+  - {id: sereni, tipo: secondaria, citazione: "E. Sereni, Il Mezzogiorno all’opposizione, 1948", nota: "Sereni era ministro comunista in quel governo. Letto attraverso citazioni."}
+  - {id: crisi47, tipo: secondaria, citazione: "La Civiltà Cattolica, Gli Stati Uniti e l’esclusione delle sinistre dal governo nel 1947", nota: "Rivista dei gesuiti."}
+  - {id: nato49, tipo: secondaria, citazione: "NATO, Italy and NATO, e studi sul piano Marshall in Italia", nota: "La NATO racconta sé stessa."}
+  - {id: agraria, tipo: secondaria, citazione: "Italian Review of Legal History, studio sulla riforma agraria del 1950, 2025, e atti parlamentari"}
+  - {id: azzariti, tipo: secondaria, citazione: "M. Boni, studio su Gaetano Azzariti, Storia e Futuro, 2022, e scheda della Corte costituzionale"}

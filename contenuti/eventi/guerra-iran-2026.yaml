@@ -14,9 +14,9 @@ aree: [vicino-oriente-nord-africa]
 temi: [guerre, diritti, economia]
 inBreve: "A gennaio lo Stato iraniano uccide migliaia di propri cittadini scesi in piazza. A fine febbraio, mentre si tratta sul nucleare, Stati Uniti e Israele attaccano l’Iran e uccidono la sua guida. Un missile americano colpisce una scuola e muoiono circa 120 bambini. L’Iran colpisce Israele e i paesi del Golfo e blocca lo stretto di Hormuz. Due tregue falliscono. Gli iraniani restano tra le bombe, il blocco e le impiccagioni. A fine anno si spara ancora."
 antefatti:
-  - {quando: "1953-1979", testo: "Stati Uniti e Gran Bretagna aiutano a rovesciare il governo che aveva nazionalizzato il petrolio. Lo scià torna e governa con la polizia segreta. La rivoluzione lo caccia e tiene in ostaggio 52 americani per 444 giorni.", fonti: [abrahamian], evento: iran-1979}
-  - {quando: "1980-1988", testo: "L’Iraq attacca l’Iran e usa i gas, con aiuti occidentali. Nel 1988 una nave americana abbatte un aereo di linea iraniano con 290 persone.", fonti: [abrahamian], evento: iran-iraq}
-  - {quando: "1982-2024", testo: "Teheran arma Hezbollah, poi Hamas e gli houthi, e i suoi capi auspicano la fine di Israele. Israele uccide scienziati e comandanti iraniani. Nel 2024 i due Stati si colpiscono direttamente.", fonti: [vaez, abrahamian], evento: gaza}
+  - {quando: "1953-1979", testo: "Stati Uniti e Gran Bretagna aiutano a rovesciare il governo che aveva nazionalizzato il petrolio. Lo scià torna e governa con la polizia segreta. La rivoluzione lo caccia e tiene in ostaggio 52 americani per 444 giorni.", fonti: [storiairan, savak], evento: iran-1979}
+  - {quando: "1980-1988", testo: "L’Iraq attacca l’Iran e usa i gas, con aiuti occidentali. Nel 1988 una nave americana abbatte un aereo di linea iraniano con 290 persone.", fonti: [storiairan], evento: iran-iraq}
+  - {quando: "1982-2024", testo: "Teheran arma Hezbollah, poi Hamas e gli houthi, e i suoi capi auspicano la fine di Israele. Cinque scienziati nucleari iraniani vengono assassinati. Teheran accusa Israele, che non conferma e non smentisce. Nel 2024 i due Stati si colpiscono direttamente.", fonti: [vaez, ombra], evento: gaza}
   - {quando: "2015-2018", testo: "Un accordo limita il programma nucleare in cambio della fine delle sanzioni. Nel 2018 Trump ne esce, benché gli ispettori confermino che l’Iran lo rispetta. Dal 2019 l’Iran supera i limiti e arriva ad arricchire l’uranio al 60 per cento.", fonti: [accordo15, aiea]}
   - {quando: "Giugno 2025", testo: "Israele bombarda l’Iran per dodici giorni, e gli Stati Uniti ne colpiscono gli impianti nucleari. Teheran conta oltre 900 morti, Israele 28.", fonti: [dodici]}
   - {quando: "Dicembre 2025 – gennaio 2026", testo: "Proteste contro il carovita e il regime sono schiacciate nel sangue. Il governo ammette 3.117 morti, gruppi per i diritti umani ne documentano oltre 6.000. Altre stime, non verificabili, superano i 30.000. Trump scrive ai manifestanti che l’aiuto è in arrivo.", fonti: [onufeb, aiuto]}
@@ -28,7 +28,7 @@ fatti:
   - {testo: "Dal 2 marzo la guerra si estese al Libano, dove il ministero della Sanità contava 4.386 morti a settembre. Oltre un milione di persone lasciò la propria casa.", fonti: [libano26, unhcr]}
   - {testo: "In Iran l’organizzazione HRANA ha documentato 3.684 morti, tra cui 1.721 civili. È un minimo, perché per mesi internet è rimasto spento. Il governo stimò fino a 3,2 milioni di sfollati temporanei.", fonti: [hrana26, unhcr]}
   - {testo: "L’8 aprile il Pakistan mediò una tregua, il 17 giugno si firmò un memorandum. L’8 luglio gli scontri ripresero e gli Stati Uniti rimisero il blocco navale ai porti iraniani.", fonti: [islamabad]}
-  - {testo: "A fine dicembre le due parti dicono che non c’è un vero negoziato. Le petroliere vengono ancora colpite a Hormuz.", fonti: [dicembre]}
+  - {testo: "A fine dicembre le due parti dicono che non c’è un vero negoziato. Le petroliere vengono ancora colpite a Hormuz. L’ONU riferisce passi avanti con Teheran su un sistema per far passare le navi, che però dipende da un accordo politico.", fonti: [dicembre]}
 potere:
   rapporto: "La maggiore potenza militare e uno Stato con armi atomiche mai dichiarate, contro uno Stato regionale già indebolito. Quello Stato, a sua volta, contro cittadini disarmati e vicini più piccoli."
   giustificazione: "Washington e Israele parlano di minaccia imminente, di bomba atomica e di libertà per gli iraniani. Teheran parla di autodifesa e chiama terroristi i propri manifestanti."
@@ -190,5 +190,7 @@ fonti:
   - {id: pam, tipo: secondaria, citazione: "Programma alimentare mondiale dell’ONU, stime sulla fame legate a Hormuz, 2026"}
   - {id: economia26, tipo: secondaria, citazione: "Fondo monetario internazionale e Reuters, sull’economia iraniana, novembre-dicembre 2026"}
   - {id: dicembre, tipo: secondaria, citazione: "Reuters, AFP, CNBC e Al Jazeera, notizie su Hormuz e sui negoziati, 17-27 dicembre 2026"}
-  - {id: vaez, tipo: secondaria, citazione: "International Crisis Group, rapporti su Iran, Israele e alleati regionali, 2018-2025"}
-  - {id: abrahamian, tipo: secondaria, citazione: "E. Abrahamian, A History of Modern Iran, 2018"}
+  - {id: vaez, tipo: secondaria, citazione: "International Crisis Group, cronologie e analisi su Iran, Israele e alleati regionali, 2024-2026", nota: "Lette attraverso riassunti."}
+  - {id: storiairan, tipo: secondaria, citazione: "NPR, 7 key points in U.S.-Iran relations since 1953, 2 marzo 2026, e The Conversation, US and Iran have a long, troubled history"}
+  - {id: savak, tipo: secondaria, citazione: "PBS, Global Connections, voce SAVAK"}
+  - {id: ombra, tipo: secondaria, citazione: "United States Institute of Peace, Iran Primer, Timeline: Israeli Attacks on Iran", nota: "Istituto finanziato dal Congresso americano."}
