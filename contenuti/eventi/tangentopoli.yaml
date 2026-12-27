@@ -101,9 +101,10 @@ prospettive:
     fonti: [magni, enimont, costi]
   - parte: "Indagati in carcere e chi si tolse la vita"
     ruolo: vittima
-    sintesi: "Prima mi hanno tolto il nome, poi mi hanno chiesto di parlare."
-    frase: sintesi
-    racconto: "Nella lettera al presidente della Camera, Moroni ammise contributi irregolari al partito, che riteneva una pratica di tutti, e chiese di distinguerli da chi si era arricchito. Cagliari scrisse alla famiglia che il carcere serviva ad annientare la persona. Essere vittime di un trattamento duro non rende innocenti, e le accuse non rendono giusto quel trattamento."
+    sintesi: "Stanno distruggendo le basi di fondo e la stessa cultura del diritto."
+    frase: citazione
+    verificaFrase: "https://it.wikipedia.org/wiki/Gabriele_Cagliari"
+    racconto: "Lo scrisse Cagliari alla famiglia il 3 luglio 1993, parlando dei magistrati. Fu trovato morto diciassette giorni dopo. Nella lettera al presidente della Camera, Moroni ammise l’errore di avere accettato contributi irregolari per il partito, come facevano tutti. Rifiutò la parola ladro, perché diceva di non avere mai preso una lira per sé. Essere vittime di un trattamento duro non rende innocenti, e le accuse non rendono giusto quel trattamento."
     voce: diretta
     motivi:
       obiettivi: "Difendersi da liberi, essere giudicati uno per uno."

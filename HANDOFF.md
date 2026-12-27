@@ -29,7 +29,7 @@ Principi voluti dall'utente:
 
 I due passi approvati dall'utente sono conclusi. Nessun altro lavoro è stato chiesto. Restano aperti:
 
-- **Limite principale:** in questo ambiente le pagine web non si possono aprire (la rete le blocca), si possono solo fare ricerche che restituiscono riassunti. Le parole esatte delle citazioni non sono state rilette alla fonte. Se l'utente consente l'accesso, rileggere per prime: la lettera di Moro del 24 aprile 1978, la definizione di Gladio data da Andreotti, la relazione all'amnistia del 1946, la lettera di Moroni.
+- **Rilettura delle citazioni alla fonte (27 dicembre 2026):** l'utente ha consentito 37 siti nell'ambiente. Delle 36 frasi con link nelle sette schede (cinque recenti e due nuove), 33 sono state rilette sulla pagina e corrette dove serviva. Tre no, perché i siti rifiutano la lettura automatica: Netanyahu (Times of Israel), il delegato iraniano all'ONU (press.un.org), Lino Ruiz (US News). Per le altre 270 schede i link non sono stati riaperti.
 - Da aggiornare quando ci sono novità: processo a quattro poliziotti per via D'Amelio, processo Zorzi e ricorso Toffaloni per Brescia, «pista nera» su Capaci, Iran, Cuba. Nelle due schede del 2026 aggiornare anche `aggiornataAl`.
 - Fonti discordi, dichiarate nel testo: ergastoli del processo Moro in appello (22 o 23), detenuti usciti dal carcere duro nel 1993 (334 o 326), conteggi di Mani pulite, vittime delle Brigate rosse.
 
@@ -48,6 +48,7 @@ Quando si aggiungono schede: aggiornare il numero 277 in `src/lib/lib.test.ts` (
 
 - Fidarsi di un aneddoto molto ripetuto: la vedova della scorta di Moro che minacciava di darsi fuoco era una notizia falsa.
 - Le ricerche normali falliscono su frasi e dettagli precisi. Ripeterle in modalità estesa di solito basta.
+- Link che col tempo cambiano: un sito con la lettera di Moro oggi è pubblicità di scommesse, un altro è sparito. Preferire Wikisource, archivi e testate stabili.
 - Link scritti a memoria: alcuni erano sbagliati. Usare solo quelli restituiti da una ricerca.
 - Troppe pagine del browser insieme: scadono i tempi. Le prove sono già divise in due gruppi.
 - Leggere l'elenco della mappa subito dopo il clic: dava falsi errori. La prova ora aspetta che l'elenco sia aggiornato.

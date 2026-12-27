@@ -51,10 +51,10 @@ prospettive:
     fonti: [comunicati, moretti, processi]
   - parte: "Aldo Moro"
     ruolo: vittima
-    sintesi: "Non creda la DC di avere chiuso il suo problema, liquidando Moro."
+    sintesi: "Non creda la D.C. di avere chiuso il suo problema, liquidando Moro."
     frase: citazione
-    verificaFrase: "https://agranelli.net/lettera-di-aldo-moro-dalla-prigione-del-popolo-n-53-a-benigno-zaccagnini-recapitata-il-24-aprile/"
-    racconto: "Lo scrisse al segretario del suo partito in aprile. Non voleva uomini di Stato al funerale. Amici e giornali dissero che non era più lui, che scriveva sotto dettatura. Oggi gli studiosi riconoscono nelle lettere la sua mente e la sua disperazione, pur dentro la censura dei carcerieri."
+    verificaFrase: "https://it.wikisource.org/wiki/Le_lettere_di_Aldo_Moro_dalla_prigionia_alla_storia/I_testi"
+    racconto: "Lo scrisse il 24 aprile al segretario del suo partito, Zaccagnini. Chiese che ai suoi funerali non andassero né autorità dello Stato né uomini di partito. Amici e giornali dissero che non era più lui, che scriveva sotto dettatura. Oggi gli studiosi riconoscono nelle lettere la sua mente e la sua disperazione, pur dentro la censura dei carcerieri."
     voce: diretta
     motivi:
       obiettivi: "Vivere, tornare dalla famiglia, salvare un’idea di politica."
@@ -86,10 +86,10 @@ prospettive:
     fonti: [fermezza, vedova78, cossiga, gotor, fioroni]
   - parte: "Famiglia Moro, Craxi e chi voleva trattare"
     ruolo: terzo
-    sintesi: "Liberatelo, semplicemente, senza condizioni."
-    frase: attribuita
+    sintesi: "Liberate l’onorevole Aldo Moro, semplicemente, senza condizioni."
+    frase: citazione
     verificaFrase: "https://www.vatican.va/content/paul-vi/it/letters/1978/documents/hf_p-vi_let_19780422_brigate-rosse.html"
-    racconto: "Sono parole di Paolo VI ai brigatisti, qui abbreviate. Alla famiglia parve che «senza condizioni» chiudesse la porta a uno scambio. Eleonora Moro chiese invano un gesto. Craxi unì la pietà a un calcolo di partito. Sciascia accusò lo Stato di avere scoperto la propria forza solo contro un prigioniero."
+    racconto: "Sono parole di Paolo VI ai brigatisti. Alla famiglia parve che «senza condizioni» chiudesse la porta a uno scambio. Eleonora Moro chiese invano un gesto. Craxi unì la pietà a un calcolo di partito. Sciascia accusò lo Stato di avere scoperto la propria forza solo contro un prigioniero."
     voce: diretta
     motivi:
       obiettivi: "Salvare una vita."

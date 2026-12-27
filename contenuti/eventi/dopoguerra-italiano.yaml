@@ -55,10 +55,10 @@ prospettive:
     fonti: [costituente, sereni, crisi47]
   - parte: "Togliatti e il Partito comunista"
     ruolo: sconfitto
-    sintesi: "La riconciliazione e la pacificazione di tutti i buoni italiani."
-    frase: attribuita
-    verificaFrase: "http://www.crtfiteldelducato.it/1/amnistia_togliatti_decreto_presidenziale_22_giugno_1946_n_4_11592985.html"
-    racconto: "Così la relazione al decreto spiegava lo scopo dell’amnistia. Togliatti voleva un partito di massa, accettato da tutti, anche dai giovani cresciuti sotto il regime. Molti partigiani si sentirono traditi. Il partito difese operai e contadini in Italia e tacque sui delitti di Stalin, di cui prendeva il denaro."
+    sintesi: "Un rapido avviamento del Paese a condizioni di pace politica e sociale."
+    frase: citazione
+    verificaFrase: "https://it.wikipedia.org/wiki/Amnistia_Togliatti"
+    racconto: "Così la relazione di Togliatti al decreto spiegava lo scopo dell’amnistia. Diceva anche che i responsabili più gravi dovevano essere puniti, ma i giudici ne liberarono molti. Togliatti voleva un partito di massa, accettato da tutti, anche dai giovani cresciuti sotto il regime. Molti partigiani si sentirono traditi. Il partito difese operai e contadini in Italia e tacque sui delitti di Stalin, di cui prendeva il denaro."
     voce: diretta
     motivi:
       obiettivi: "Entrare nello Stato e cambiarlo senza un’altra guerra."
