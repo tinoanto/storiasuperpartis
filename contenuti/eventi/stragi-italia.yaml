@@ -1,0 +1,190 @@
+id: stragi-italia
+titolo: "Le stragi, i tentati golpe e la P2 in Italia"
+inizio: 1969
+fine: 1980
+dataTesto: "1969-1980"
+periodoLocale: "Strategia della tensione, Repubblica Italiana"
+luoghi:
+  - {nome: "Milano, piazza Fontana", lat: 45.46, lon: 9.19}
+  - {nome: "Bologna", lat: 44.51, lon: 11.34}
+  - {nome: "Brescia", lat: 45.54, lon: 10.22}
+  - {nome: "Peteano", lat: 45.9, lon: 13.5}
+  - {nome: "Roma", lat: 41.9, lon: 12.5}
+aree: [europa]
+temi: [guerre, diritti]
+inBreve: "Bombe in una banca, in una piazza, su un treno, in una stazione. Tra il 1969 e il 1980 le stragi neofasciste uccidono circa 135 persone. Uomini dei servizi segreti proteggono i colpevoli e accusano innocenti. Si scoprono un tentato golpe, una loggia segreta e una rete armata clandestina. Le condanne arrivano dopo decenni, alcune mai. Qui distinguiamo ciò che dicono le sentenze da ciò che resta ipotesi."
+antefatti:
+  - {quando: "1945-1956", testo: "Ex fascisti restano negli apparati o vengono ingaggiati contro i comunisti. Con un accordo tra CIA e servizi italiani nasce Gladio, rete segreta da attivare in caso di invasione sovietica.", fonti: [gladio, parlato70], evento: dopoguerra-italiano}
+  - {quando: "1964-1967", testo: "Il capo dei carabinieri De Lorenzo prepara un piano per arrestare oppositori. In Grecia i colonnelli prendono il potere, e l’estrema destra italiana li ammira.", fonti: [ginsborg70, pellegrino]}
+  - {quando: "1968-1969", testo: "Studenti e operai riempiono le piazze. L’autunno caldo ottiene salari e diritti. Una parte del paese spera, un’altra ha paura.", fonti: [ginsborg70], evento: sessantotto}
+fatti:
+  - {testo: "Il 12 dicembre 1969 una bomba nella Banca nazionale dell’agricoltura di Milano uccise 17 persone. La polizia accusò subito gli anarchici. Pietro Valpreda passò tre anni in carcere da innocente.", fonti: [fontana, tobagi]}
+  - {testo: "Tre giorni dopo l’anarchico Giuseppe Pinelli precipitò da una finestra della questura di Milano, dove era trattenuto oltre i limiti di legge. Nel 1975 un giudice escluse omicidio e suicidio e parlò di malore. Il commissario Calabresi, indicato come colpevole e risultato assente dalla stanza, fu ucciso nel 1972. Per quel delitto furono condannati militanti di Lotta continua, uno solo dei quali confesso.", fonti: [dambrosio, tobagi]}
+  - {testo: "Nella notte tra il 7 e l’8 dicembre 1970 Borghese avviò un colpo di Stato e lo fermò. Gli imputati, condannati in parte nel 1978, furono assolti in appello nel 1984 e poi in Cassazione.", fonti: [golpe70]}
+  - {testo: "Il 31 maggio 1972 a Peteano un’autobomba uccise tre carabinieri. Ufficiali dei carabinieri accusarono sei giovani estranei. Il neofascista Vincenzo Vinciguerra confessò anni dopo. Un generale e un colonnello furono condannati per il depistaggio.", fonti: [peteano, vinciguerra]}
+  - {testo: "Il 28 maggio 1974 una bomba uccise otto persone a Brescia, durante una manifestazione antifascista. Nel 2017 divenne definitivo l’ergastolo per Carlo Maria Maggi, di Ordine nuovo, e Maurizio Tramonte, informatore dei servizi.", fonti: [loggia]}
+  - {testo: "Il 4 agosto 1974 un’altra bomba uccise dodici persone sul treno Italicus. Nessuno è stato condannato come autore.", fonti: [pellegrino, tobagi]}
+  - {testo: "Il 2 agosto 1980 una bomba alla stazione di Bologna uccise 85 persone e ne ferì circa duecento. Sono stati condannati in via definitiva Fioravanti, Mambro, Ciavardini, Cavallini e, nel luglio 2025, Bellini.", fonti: [bologna25, bologna95]}
+  - {testo: "Per avere depistato le indagini su Bologna furono condannati nel 1995 Licio Gelli, capo della loggia P2, il faccendiere Pazienza e due ufficiali dei servizi militari, Musumeci e Belmonte.", fonti: [bologna95]}
+  - {testo: "Il 17 marzo 1981 fu trovato un elenco di 962 iscritti alla P2: ministri, parlamentari, generali, magistrati, giornalisti e i capi dei servizi segreti.", fonti: [anselmi]}
+  - {testo: "Nell’ottobre 1990 il capo del governo Andreotti ammise l’esistenza di Gladio e consegnò un elenco di 622 nomi. La commissione parlamentare trovò liste che non coincidevano.", fonti: [gladio, pellegrino]}
+potere:
+  rapporto: "Piccoli gruppi armati, protetti da una parte degli apparati dello Stato, contro persone qualsiasi in una banca, in piazza, in sala d’attesa. Contro magistrati e giornalisti che cercavano, chi aveva il segreto di Stato."
+  giustificazione: "Gli stragisti parlavano di salvare la nazione dal comunismo. Chi depistava, di proteggere le istituzioni e le alleanze."
+  riscontro: "Le vittime non erano una minaccia per nessuno. I depistaggi non salvarono lo Stato, ma chi aveva ucciso tre dei suoi carabinieri. Lo dicono sentenze definitive."
+  fonti: [peteano, bologna95, loggia]
+bilancio:
+  vantaggio: "Gli autori e i protettori rimasti impuniti per decenni. Chi voleva fermare le riforme e l’avvicinamento dei comunisti al governo, anche se il risultato fu parziale."
+  danno: "I morti, i feriti e i familiari, che aspettarono fino a cinquant’anni. Gli innocenti accusati, come Valpreda e i giovani di Gorizia. La fiducia degli italiani nello Stato."
+  prevale: "Nessun golpe riuscì e la Costituzione resse. La verità dei tribunali è arrivata tardi e solo in parte, grazie anche alle associazioni dei familiari."
+  fonti: [ginsborg70, loggia, tobagi]
+prospettive:
+  - parte: "Neofascisti armati"
+    ruolo: responsabile
+    sintesi: "Si dovevano attaccare i civili, donne, bambini, persone innocenti."
+    frase: attribuita
+    verificaFrase: "https://it.wikiquote.org/wiki/Vincenzo_Vinciguerra"
+    racconto: "È la spiegazione che Vinciguerra dà della strategia altrui, riportata con parole un po’ diverse: spaventare la gente perché chieda più ordine. Lui rivendica Peteano come guerra allo Stato e accusa i camerati di averlo servito. Altri condannati, come Mambro e Fioravanti, ammettono molti omicidi e si dicono innocenti di Bologna."
+    voce: diretta
+    motivi:
+      obiettivi: "Uno Stato autoritario, la fine della democrazia dei partiti."
+      timori: "Il comunismo, l’essere dimenticati dalla storia."
+      convinzioni: "La violenza seleziona chi ha diritto di comandare."
+    fonti: [vinciguerra, bologna95, fontana]
+  - parte: "Settori dei servizi e dell’esercito"
+    ruolo: responsabile
+    sintesi: "Meglio un colpevole falso che uno scandalo vero."
+    frase: sintesi
+    racconto: "Aiutarono ricercati a fuggire all’estero, fabbricarono false piste, misero esplosivo su un treno per accusare altri. Alcuni erano iscritti alla P2. Altri uomini dello Stato fecero il contrario: giudici, poliziotti e carabinieri che trovarono le prove, a volte a prezzo della carriera o della vita."
+    voce: altrui
+    motivi:
+      obiettivi: "Controllare gli estremisti, tenere fuori i comunisti."
+      timori: "Lo scandalo, il giudizio degli alleati."
+      convinzioni: "La ragion di Stato viene prima della legge."
+    fonti: [bologna95, peteano, pellegrino]
+  - parte: "Licio Gelli e la P2"
+    ruolo: responsabile
+    sintesi: "Il burattinaio."
+    frase: citazione
+    verificaFrase: "https://www.ilfattoquotidiano.it/2021/03/16/licio-gelli-laspirante-burattinaio-salito-a-cavallo-di-una-tigre/6132339/"
+    racconto: "Rispose così, nel 1980, a chi gli chiedeva che cosa volesse fare da grande. Il suo Piano di rinascita voleva giornali, partiti e magistratura sotto controllo, più con il denaro che con i carri armati. Gelli negò sempre ogni ruolo nelle stragi. Le sentenze del 2022-2025 lo indicano come mandante di Bologna, ma era già morto e non poté difendersi."
+    voce: diretta
+    motivi:
+      obiettivi: "Influenza, affari, una democrazia guidata da pochi."
+      timori: "I comunisti, i giudici."
+      convinzioni: "Tutti hanno un prezzo o un segreto."
+    fonti: [anselmi, gelli80, bologna25]
+  - parte: "Governi democristiani"
+    ruolo: responsabile
+    sintesi: "Una struttura di informazione, risposta e salvaguardia."
+    frase: attribuita
+    verificaFrase: "https://it.wikipedia.org/wiki/Organizzazione_Gladio"
+    racconto: "Così Andreotti avrebbe definito Gladio nel 1990, dopo averne negato per anni l’attualità. Lui e Cossiga la difesero come legittima verso un nemico vero. Non ci sono sentenze che attribuiscano a ministri l’ordine di una strage. C’è la responsabilità politica di segreti opposti ai giudici e di uomini lasciati al loro posto."
+    voce: diretta
+    motivi:
+      obiettivi: "Governare, restare fedeli alla NATO, evitare il crollo delle istituzioni."
+      timori: "L’Armata rossa, i comunisti al governo, i propri stessi servizi."
+      convinzioni: "Certe cose i cittadini non devono saperle."
+    fonti: [gladio, pellegrino]
+  - parte: "Familiari delle vittime"
+    ruolo: vittima
+    sintesi: "Piegato su mia moglie, continuavo a chiamarla. Ma lei non c’era già più."
+    frase: citazione
+    verificaFrase: "https://www.ilgiorno.it/brescia/cronaca/strage-piazza-loggia-manlio-milani-2761cbe6"
+    racconto: "Manlio Milani perse a Brescia la moglie Livia, insegnante. Da allora segue ogni processo. Nel 2012, dopo un’assoluzione, alcune parti civili furono condannate a pagare le spese. Senza le loro associazioni molte indagini si sarebbero chiuse."
+    voce: diretta
+    motivi:
+      obiettivi: "Sapere chi e perché."
+      timori: "Morire prima della sentenza."
+      convinzioni: "La memoria senza verità non basta."
+    fonti: [milani, tobagi]
+  - parte: "Anarchici e altri innocenti accusati"
+    ruolo: vittima
+    sintesi: "Avevano già il colpevole, mancava soltanto la prova."
+    frase: sintesi
+    racconto: "Licia Pinelli chiese per tutta la vita che cosa accadde in quella stanza. Molti militanti di sinistra non credono al malore. Nel 2009 il presidente Napolitano definì Pinelli vittima due volte, dei sospetti e dell’assenza di verità, e lo onorò insieme alla famiglia Calabresi, anch’essa colpita dall’odio."
+    voce: diretta
+    motivi:
+      obiettivi: "Riabilitazione, verità."
+      timori: "Un’altra finestra."
+      convinzioni: "Le bombe servivano a incolpare noi."
+    fonti: [dambrosio, tobagi]
+  - parte: "Stati Uniti"
+    ruolo: terzo
+    sintesi: "L’Italia non deve avere comunisti al governo."
+    frase: sintesi
+    racconto: "Washington finanziò partiti amici. Nel 1972 l’ambasciatore diede 800.000 dollari al capo dei servizi militari Miceli, contro il parere della stessa CIA di Roma. L’ambasciata sapeva dei piani di Borghese. Alcuni storici leggono nelle carte un’opposizione al golpe, altri una tolleranza. Un ordine americano per una strage non è documentato."
+    voce: diretta
+    motivi:
+      obiettivi: "Basi sicure, un alleato stabile."
+      timori: "Un effetto domino nel Mediterraneo."
+      convinzioni: "I comunisti italiani restano legati a Mosca."
+    fonti: [pike, golpe70]
+  - parte: "Intellettuali e giornalisti d’inchiesta"
+    ruolo: osservatore
+    sintesi: "Io so. Ma non ho le prove."
+    frase: citazione
+    verificaFrase: "https://lavocedinewyork.com/news/primo-piano/2019/12/09/cose-questo-golpe-io-so-quando-pasolini-scrisse-della-strage-di-piazza-fontana"
+    racconto: "Lo scrisse Pasolini sul Corriere della Sera il 14 novembre 1974. Diceva di conoscere i responsabili delle stragi da intellettuale, collegando fatti lontani. È una denuncia, non una prova, e lui stesso lo dichiarava."
+    voce: diretta
+    interessi: "Rompere il silenzio. A volte anche confermare un’idea del potere già formata."
+    fonti: [pasolini, tobagi]
+intreccio: "Le bombe avevano bisogno di due mani: chi le metteva e chi confondeva le tracce. I neofascisti credevano di usare i servizi, una parte dei servizi credeva di usare loro. La paura del comunismo rendeva indulgenti molti che non avrebbero mai voluto una strage. E l’odio nato dalle menzogne spinse altri, a sinistra, verso le armi."
+vociMancanti: "Chi depistò e non ha mai parlato, spesso morto con i suoi segreti. I feriti, meno ricordati dei morti. Le famiglie dei carabinieri di Peteano, ingannate dai loro superiori. Gli archivi ancora chiusi, italiani e stranieri."
+valutazione:
+  consenso:
+    - {testo: "Piazza Fontana fu opera di neofascisti di Ordine nuovo. Nel 2005 la Cassazione ritenne accertata la responsabilità di Freda e Ventura, che non potevano più essere giudicati perché già assolti.", fonti: [fontana]}
+    - {testo: "Uomini dei servizi e dei carabinieri depistarono più indagini. È stabilito da condanne definitive.", fonti: [peteano, bologna95]}
+    - {testo: "Tra il 1969 e il 1975 la maggior parte degli episodi di violenza politica venne da destra. Negli anni seguenti crebbero gli omicidi dei gruppi armati di sinistra.", fonti: [cattaneo, ministero]}
+  contesi:
+    - {testo: "Se vi fu un’unica regia, detta strategia della tensione. Alcuni vedono un disegno comune di apparati e alleati. Altri vedono gruppi diversi, con protezioni diverse e fini a volte opposti.", fonti: [pellegrino, satta, tobagi]}
+    - {testo: "Il ruolo di Gladio. La rete era segreta e la sua legittimità è discussa. Nessuna sentenza ha provato che abbia compiuto stragi.", fonti: [gladio, satta]}
+    - {testo: "Bologna. Alcuni politici e studiosi difendono una pista palestinese, che i magistrati hanno esaminato e archiviato nel 2015. Le condanne dei neofascisti sono definitive.", fonti: [kram, bologna25]}
+    - {testo: "Quanto fosse serio il golpe Borghese. La Cassazione confermò le assoluzioni, molti storici parlano di un tentativo vero ma destinato a fallire.", fonti: [golpe70]}
+  miti:
+    - {mito: "Delle stragi non si è mai saputo niente.", realta: "Per Peteano, Brescia e Bologna ci sono condanne definitive. Per piazza Fontana c’è una responsabilità accertata senza pena. Restano oscuri molti mandanti e l’Italicus.", fonti: [fontana, loggia, bologna25, peteano]}
+    - {mito: "Dietro ogni cosa c’era la CIA.", realta: "Finanziamenti e contatti sono provati. Non lo è un comando americano sulle stragi, e questa idea può assolvere i responsabili italiani.", fonti: [pike, satta]}
+certezza: {livello: conteso, motivazione: "Autori ed esecutori sono in gran parte noti da sentenze. Mandanti e coperture politiche restano discussi, tra carte mancanti e processi durati mezzo secolo."}
+conseguenze:
+  breve:
+    - {testo: "Il governo Forlani cadde per lo scandalo P2 nel 1981 e la loggia fu sciolta per legge nel 1982.", fonti: [anselmi, ginsborg70]}
+    - {testo: "Leggi di polizia più severe furono approvate dal 1975.", fonti: [leggi]}
+  lungo:
+    - {testo: "I processi continuano. Nel 2025 un tribunale ha condannato Marco Toffaloni come esecutore a Brescia, in primo grado.", fonti: [toffaloni]}
+    - {testo: "Una sfiducia profonda nello Stato e nelle versioni ufficiali, che nutre insieme la ricerca e i complottismi.", fonti: [tobagi, satta]}
+lettura:
+  testo:
+    - "Si può capire la paura di chi vedeva i carri sovietici a Budapest e a Praga. Ma chi aveva giurato di difendere i cittadini e coprì chi li faceva saltare in aria tradì proprio ciò che diceva di proteggere. Le persone in fila allo sportello di quella banca non erano il prezzo di niente."
+    - "Per rispetto verso di loro vanno evitate due comodità: dire che non si saprà mai, e dire che si sa già tutto. Le sentenze indicano neofascisti che uccisero e uomini dello Stato che mentirono. Oltre quel confine ci sono indizi forti, ipotesi serie e fantasie. Tenerle distinte è il modo più onesto di chiedere ancora conto a chi tace."
+  fonti: [fontana, peteano, bologna25, tobagi, milani]
+collegati:
+  - {id: dopoguerra-italiano, nota: "L’amnistia e gli ex fascisti riutilizzati."}
+  - {id: sessantotto, nota: "Le proteste che spaventarono una parte del paese."}
+  - {id: caso-moro, nota: "Gli stessi anni, con le armi della sinistra estrema."}
+  - {id: cile-1973, nota: "Il golpe che convinse Berlinguer a cercare un compromesso."}
+  - {id: guerra-fredda, nota: "La paura usata come ragione."}
+fonti:
+  - {id: fontana, tipo: primaria, citazione: "Corte di cassazione, sentenza sulla strage di piazza Fontana, 3 maggio 2005"}
+  - {id: loggia, tipo: primaria, citazione: "Corte di cassazione, sentenza sulla strage di piazza della Loggia, 20 giugno 2017"}
+  - {id: bologna95, tipo: primaria, citazione: "Corte di cassazione, sezioni unite, sentenza sulla strage di Bologna, 23 novembre 1995"}
+  - {id: bologna25, tipo: primaria, citazione: "Corte di cassazione, sentenza su Paolo Bellini e altri, 1 luglio 2025"}
+  - {id: dambrosio, tipo: primaria, citazione: "G. D’Ambrosio, sentenza istruttoria sulla morte di Giuseppe Pinelli, 27 ottobre 1975"}
+  - {id: anselmi, tipo: primaria, citazione: "Commissione parlamentare d’inchiesta sulla loggia P2, relazione di Tina Anselmi, luglio 1984", nota: "Approvata a maggioranza. Esistono relazioni di minoranza."}
+  - {id: gelli80, tipo: primaria, citazione: "M. Costanzo, intervista a Licio Gelli, Corriere della Sera, 5 ottobre 1980", nota: "Anche l’intervistatore risultò iscritto alla P2."}
+  - {id: vinciguerra, tipo: primaria, citazione: "Vincenzo Vinciguerra, deposizioni e interviste, 1984-1992", nota: "Confessione confermata per Peteano. Le accuse più ampie sono sue."}
+  - {id: milani, tipo: primaria, citazione: "Manlio Milani, interviste su piazza della Loggia, Il Giorno e Sky TG24, 2024"}
+  - {id: pasolini, tipo: primaria, citazione: "P. P. Pasolini, Che cos’è questo golpe?, Corriere della Sera, 14 novembre 1974"}
+  - {id: pellegrino, tipo: secondaria, citazione: "Commissione parlamentare sulle stragi, presidente G. Pellegrino, atti e proposta di relazione, 1995-2001"}
+  - {id: peteano, tipo: secondaria, citazione: "Il Mulino, 31 maggio 1972: la strage di Peteano, 2022"}
+  - {id: gladio, tipo: secondaria, citazione: "Il Post, La storia di Gladio, 2020"}
+  - {id: golpe70, tipo: secondaria, citazione: "Il Post, Il golpe Borghese non poteva riuscire, 2020"}
+  - {id: pike, tipo: secondaria, citazione: "Notizie sul rapporto Pike del Congresso americano, La Stampa, gennaio 1976, e biografie di Vito Miceli"}
+  - {id: kram, tipo: secondaria, citazione: "Il Resto del Carlino, sulla pista palestinese e Thomas Kram"}
+  - {id: toffaloni, tipo: secondaria, citazione: "LaPresse e Il Giorno, sulla condanna di Marco Toffaloni, 3 aprile 2025"}
+  - {id: cattaneo, tipo: secondaria, citazione: "D. della Porta e M. Rossi, Cifre crudeli. Bilancio dei terrorismi italiani, Istituto Cattaneo, 1984"}
+  - {id: ministero, tipo: secondaria, citazione: "Ministero della Cultura, I terrorismi politici in Italia, dati sulle vittime"}
+  - {id: leggi, tipo: secondaria, citazione: "ANSA, Le leggi antiterrorismo e il fermo preventivo negli anni 70, 2026"}
+  - {id: tobagi, tipo: secondaria, citazione: "B. Tobagi, Piazza Fontana. Il processo impossibile, 2019", nota: "Storica, figlia di un giornalista ucciso da terroristi di sinistra."}
+  - {id: satta, tipo: secondaria, citazione: "V. Satta, I nemici della Repubblica, 2016", nota: "Critico verso l’idea di una regia unica."}
+  - {id: parlato70, tipo: secondaria, citazione: "G. Parlato, Fascisti senza Mussolini, 2006"}
+  - {id: ginsborg70, tipo: secondaria, citazione: "P. Ginsborg, Storia d’Italia dal dopoguerra a oggi, 1989"}

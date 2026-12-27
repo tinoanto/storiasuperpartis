@@ -135,6 +135,8 @@ collegati:
   - {id: chernobyl, nota: "Il segreto che esplose."}
   - {id: muro-berlino, nota: "La notte in cui cominciò a finire."}
   - {id: fine-urss, nota: "La fine dello scontro."}
+  - {id: dopoguerra-italiano, nota: "Il voto italiano conteso dai due blocchi."}
+  - {id: stragi-italia, nota: "La paura del comunismo dentro un paese alleato."}
 fonti:
   - {id: truman, tipo: primaria, citazione: "Harry Truman, discorso al Congresso, 12 marzo 1947"}
   - {id: kennan, tipo: primaria, citazione: "George Kennan, telegramma lungo, 22 febbraio 1946"}

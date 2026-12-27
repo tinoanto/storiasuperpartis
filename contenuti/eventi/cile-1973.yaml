@@ -116,6 +116,7 @@ collegati:
   - {id: guerra-fredda, nota: "Lo scontro mondiale in cui avvenne."}
   - {id: guatemala, nota: "Il precedente in America centrale."}
   - {id: desaparecidos, nota: "La dittatura vicina, tre anni dopo."}
+  - {id: caso-moro, nota: "Il compromesso storico, nato da quel golpe."}
 fonti:
   - {id: allende, tipo: primaria, citazione: "S. Allende, ultimo discorso a Radio Magallanes, 11 settembre 1973"}
   - {id: bando, tipo: primaria, citazione: "Giunta militare, Bando n. 5, 11 settembre 1973", nota: "Versione dei golpisti."}

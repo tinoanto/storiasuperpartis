@@ -117,6 +117,7 @@ collegati:
   - {id: libia, nota: "I metodi già usati da Graziani."}
   - {id: aksum, nota: "La civiltà antica del paese invaso."}
   - {id: tigray, nota: "Un’altra guerra taciuta."}
+  - {id: dopoguerra-italiano, nota: "La giustizia negata agli etiopi."}
 fonti:
   - {id: telegrammi, tipo: primaria, citazione: "Telegrammi di Mussolini, Badoglio, Graziani e Maletti, 1935-1937, Archivio centrale dello Stato", nota: "Ammissione dei responsabili."}
   - {id: badoglio, tipo: primaria, citazione: "Pietro Badoglio, La guerra d’Etiopia, 1936"}

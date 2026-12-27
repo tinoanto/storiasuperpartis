@@ -1,0 +1,186 @@
+id: caso-moro
+titolo: "Le Brigate rosse e il caso Moro"
+inizio: 1970
+fine: 1988
+dataTesto: "1970-1988"
+periodoLocale: "Anni di piombo, Repubblica Italiana"
+luoghi:
+  - {nome: "Roma, via Fani", lat: 41.94, lon: 12.44}
+  - {nome: "Torino", lat: 45.07, lon: 7.69}
+  - {nome: "Genova", lat: 44.41, lon: 8.93}
+  - {nome: "Padova", lat: 45.41, lon: 11.88}
+aree: [europa]
+temi: [guerre, diritti]
+inBreve: "Alcuni giovani usciti da fabbriche e università decidono che la rivoluzione si fa con le armi. In diciotto anni le Brigate rosse uccidono circa ottanta persone. Nel 1978 rapiscono Aldo Moro, che stava portando i comunisti nella maggioranza di governo, e uccidono i cinque uomini della scorta. Lo Stato rifiuta di trattare. Dopo 55 giorni Moro viene ucciso. Restano domande serie su ciò che non fu fatto per salvarlo."
+antefatti:
+  - {quando: "1968-1969", testo: "Le lotte di studenti e operai chiedono un mondo diverso. Molti le proseguono nei sindacati e nei movimenti. Una minoranza studia la guerriglia.", fonti: [ginsborg78], evento: sessantotto}
+  - {quando: "12 dicembre 1969", testo: "La bomba di piazza Fontana e le bugie sui colpevoli convincono alcuni che lo Stato sia già in guerra con loro.", fonti: [ginsborg78, moretti], evento: stragi-italia}
+  - {quando: "1973-1976", testo: "Dopo il golpe in Cile il comunista Berlinguer propone un compromesso con i cattolici. Nel 1976 il PCI ottiene il 34,4 per cento dei voti, e Moro cerca un accordo.", fonti: [ginsborg78], evento: cile-1973}
+fatti:
+  - {testo: "Le Brigate rosse nacquero nel 1970 tra Milano, Torino e Reggio Emilia. Cominciarono con incendi e sequestri brevi. I primi omicidi sono del 1974.", fonti: [zavoli, clementi]}
+  - {testo: "Fino al 1988 rivendicarono circa 86 omicidi. Altri conteggi vanno da 80 a 89. Colpirono poliziotti, carabinieri, magistrati, politici, giornalisti, dirigenti e operai.", fonti: [zavoli]}
+  - {testo: "Il 16 marzo 1978 in via Fani, a Roma, un commando rapì Moro. Uccise Oreste Leonardi, Domenico Ricci, Raffaele Iozzino, Giulio Rivera e Francesco Zizzi. Quel giorno il governo sostenuto anche dai comunisti chiedeva la fiducia.", fonti: [fioroni, clementi]}
+  - {testo: "Dalla prigione Moro scrisse decine di lettere, chiedendo uno scambio di prigionieri. Democrazia cristiana e PCI rifiutarono. I socialisti di Craxi cercarono una via umanitaria.", fonti: [lettere, gotor]}
+  - {testo: "Il 9 maggio il corpo fu lasciato in un’auto in via Caetani, nel centro di Roma. Moretti ammise anni dopo di avere sparato.", fonti: [moretti, clementi]}
+  - {testo: "Il 24 gennaio 1979 le Brigate rosse uccisero a Genova Guido Rossa, operaio e sindacalista comunista, che aveva denunciato un loro fiancheggiatore. Ai funerali andarono circa 200.000 persone.", fonti: [rossa]}
+  - {testo: "Nel 1980 e nel 1982 leggi speciali allungarono la detenzione e ridussero le pene a chi collaborava. Il generale Dalla Chiesa smantellò gran parte dell’organizzazione. Furono inquisite 911 persone.", fonti: [leggi78, zavoli]}
+  - {testo: "Alcuni arrestati furono torturati dalla polizia. Nel 2013 la corte d’appello di Perugia riconobbe che Enrico Triaca, condannato per averlo detto, aveva detto la verità.", fonti: [tortura]}
+  - {testo: "Nel gennaio 1983 il primo processo Moro finì con 32 ergastoli, dieci dei quali annullati in appello.", fonti: [processi]}
+potere:
+  rapporto: "Un gruppo clandestino di poche centinaia di persone contro lo Stato. Ma davanti alla porta di casa, la mattina, uno Stato intero era lontano: chi sparava sceglieva persone spesso sole e disarmate."
+  giustificazione: "I brigatisti dicevano di processare in nome del popolo uno Stato al servizio delle multinazionali. Lo Stato spiegò il rifiuto di trattare e le leggi speciali con la difesa della democrazia."
+  riscontro: "Il popolo non li seguì: gli operai scioperarono contro di loro. L’Italia aveva elezioni, sindacati e un forte partito comunista, e anche stragi impunite. Quanto alla fermezza, le commissioni parlamentari mostrarono indagini lente e piene di errori: il rifiuto di trattare non fu accompagnato da uno sforzo adeguato."
+  fonti: [comunicati, rossa, fioroni]
+bilancio:
+  vantaggio: "Chi non voleva i comunisti al governo, a Washington come a Mosca e in una parte della DC. L’accordo cercato da Moro finì in meno di un anno."
+  danno: "Gli uccisi e le loro famiglie, gli agenti di scorta mandati senza auto blindata. Le centinaia di feriti alle gambe. Una generazione di movimenti schiacciata tra le armi e i sospetti."
+  prevale: "Lo Stato, che sconfisse le Brigate rosse senza abolire la democrazia, ma con leggi e metodi che in alcuni casi la ferirono."
+  fonti: [ginsborg78, fioroni, tortura, ricci]
+prospettive:
+  - parte: "Brigate rosse"
+    ruolo: responsabile
+    sintesi: "Portare l’attacco allo Stato imperialista delle multinazionali."
+    frase: citazione
+    verificaFrase: "https://www.scudit.net/mdmoro_com1.htm"
+    racconto: "È nel primo comunicato del sequestro. Venivano dalle fabbriche, dalle parrocchie, dall’università, e si credevano eredi dei partigiani. Trattarono le persone come simboli. Morucci e Faranda dicono di essersi opposti all’uccisione di Moro. Alcuni si sono pentiti, altri hanno solo dichiarato chiusa quella guerra."
+    voce: diretta
+    motivi:
+      obiettivi: "Una rivoluzione comunista, essere riconosciuti come avversario politico."
+      timori: "Un golpe, che il PCI accettasse il sistema."
+      convinzioni: "Colpirne uno sveglierà le masse."
+    fonti: [comunicati, moretti, processi]
+  - parte: "Aldo Moro"
+    ruolo: vittima
+    sintesi: "Non creda la DC di avere chiuso il suo problema, liquidando Moro."
+    frase: citazione
+    verificaFrase: "https://agranelli.net/lettera-di-aldo-moro-dalla-prigione-del-popolo-n-53-a-benigno-zaccagnini-recapitata-il-24-aprile/"
+    racconto: "Lo scrisse al segretario del suo partito in aprile. Non voleva uomini di Stato al funerale. Amici e giornali dissero che non era più lui, che scriveva sotto dettatura. Oggi gli studiosi riconoscono nelle lettere la sua mente e la sua disperazione, pur dentro la censura dei carcerieri."
+    voce: diretta
+    motivi:
+      obiettivi: "Vivere, tornare dalla famiglia, salvare un’idea di politica."
+      timori: "Essere abbandonato e dichiarato pazzo."
+      convinzioni: "Lo Stato esiste per le persone, non il contrario."
+    fonti: [lettere, gotor]
+  - parte: "Uomini della scorta e loro famiglie"
+    ruolo: vittima
+    sintesi: "In via Fani ho perso mio papà. Ma oggi ho perdonato."
+    frase: citazione
+    verificaFrase: "https://lavocealessandrina.it/blog/2023/03/30/via-fani-aldo-moro-domenico-ricci/"
+    racconto: "Giovanni Ricci era un bambino. Vide la foto del padre ucciso sulla prima pagina di un giornale. Racconta che l’auto blindata era stata chiesta e mai arrivata. Da adulto ha incontrato chi sparò. Altri familiari non hanno voluto, e hanno lo stesso diritto. Per anni si parlò di Moro e appena dei cinque."
+    voce: diretta
+    motivi:
+      obiettivi: "Che si dicano i loro cinque nomi."
+      timori: "Che restino soltanto la scorta."
+      convinzioni: "Erano persone, prima che agenti."
+    fonti: [ricci, fioroni]
+  - parte: "Fronte della fermezza, DC e PCI"
+    ruolo: responsabile
+    sintesi: "Se trattiamo oggi, domani rapiranno chiunque."
+    frase: sintesi
+    racconto: "Andreotti, Cossiga e Zaccagnini da una parte, Berlinguer dall’altra. Alcune famiglie di agenti chiedevano di non cedere. Il PCI voleva dimostrare di essere un partito dello Stato. Cossiga si dimise e disse poi di avere sentito su di sé quella morte. Restano le indagini mancate, che nessuna fermezza spiega."
+    voce: diretta
+    motivi:
+      obiettivi: "Non dare riconoscimento politico ai terroristi."
+      timori: "Il crollo delle istituzioni, la rivolta delle forze dell’ordine."
+      convinzioni: "Uno Stato che scambia prigionieri non è più uno Stato."
+    fonti: [fermezza, gotor, fioroni]
+  - parte: "Famiglia Moro, Craxi e chi voleva trattare"
+    ruolo: terzo
+    sintesi: "Liberatelo, semplicemente, senza condizioni."
+    frase: attribuita
+    verificaFrase: "https://www.vatican.va/content/paul-vi/it/letters/1978/documents/hf_p-vi_let_19780422_brigate-rosse.html"
+    racconto: "Sono parole di Paolo VI ai brigatisti, qui abbreviate. Alla famiglia parve che «senza condizioni» chiudesse la porta a uno scambio. Eleonora Moro chiese invano un gesto. Craxi unì la pietà a un calcolo di partito. Sciascia accusò lo Stato di avere scoperto la propria forza solo contro un prigioniero."
+    voce: diretta
+    motivi:
+      obiettivi: "Salvare una vita."
+      timori: "Il cinismo travestito da principio."
+      convinzioni: "Un gesto umano non è una resa."
+    fonti: [paolovi, fermezza, sciascia]
+  - parte: "Guido Rossa e gli operai"
+    ruolo: vittima
+    sintesi: "Lo Stato lasciò solo mio padre Guido quando sfidò le Br."
+    frase: citazione
+    verificaFrase: "https://www.open.online/2019/01/24/sabina-rossa-lo-stato-lascio-solo-mio-padre-guido-quando-sfido-le-br-lintervista-di-open/"
+    racconto: "Lo dice la figlia Sabina. Altri avevano visto, solo lui testimoniò. Dopo la sua morte le Brigate rosse persero ciò che dicevano di rappresentare. Sabina Rossa ha cercato chi sparò e ne ha poi sostenuto la liberazione."
+    voce: diretta
+    motivi:
+      obiettivi: "Difendere sindacato e democrazia in fabbrica."
+      timori: "La solitudine, il silenzio dei compagni."
+      convinzioni: "Chi spara agli operai non è dalla loro parte."
+    fonti: [rossa]
+  - parte: "Arrestati, torturati, militanti accusati a torto"
+    ruolo: vittima
+    sintesi: "Ho denunciato le torture, e hanno condannato me."
+    frase: sintesi
+    racconto: "È la storia di Triaca, colpevole di far parte delle Br e insieme vittima di un reato dello Stato. Il 7 aprile 1979 furono arrestati Toni Negri e altri di Autonomia, accusati anche di dirigere le Br. Quell’accusa cadde. Restarono condanne per altri reati, ridotte in appello, e anni di carcere prima del processo, criticati da Amnesty International."
+    voce: diretta
+    motivi:
+      obiettivi: "Un processo giusto e rapido."
+      timori: "Essere tutti chiamati terroristi."
+      convinzioni: "I diritti valgono anche per i colpevoli."
+    fonti: [tortura, aprile]
+  - parte: "Stati Uniti e Unione Sovietica"
+    ruolo: osservatore
+    sintesi: "L’accordo tra Moro e Berlinguer non piace a nessuno di noi due."
+    frase: sintesi
+    racconto: "Washington non voleva comunisti al governo in un paese della NATO. Mosca non gradiva un comunismo indipendente. La vedova di Moro riferì minacce americane degli anni precedenti. Steve Pieczenik, inviato dagli Stati Uniti, disse nel 2006 che Moro fu sacrificato. Cossiga lo accusò di cercare notorietà."
+    voce: altrui
+    interessi: "Mantenere i blocchi com’erano."
+    fonti: [pieczenik, ginsborg78]
+intreccio: "Moro voleva allargare la democrazia ai comunisti. Per i brigatisti era un inganno, per altri un pericolo. Le bugie dello Stato sulle stragi avevano dato ai terroristi un alibi, e il terrorismo diede allo Stato un motivo per chiudere spazi a tutti. Fermezza e trattativa divisero gente onesta. Il punto più grave non è la scelta fatta, è quanto poco si cercò quell’uomo."
+vociMancanti: "I feriti alle gambe, rimasti invalidi e dimenticati. Le donne delle Br, raccontate spesso solo come compagne di qualcuno. I giovani di sinistra e di destra uccisi in strada negli stessi anni. Le parti del memoriale di Moro mai ritrovate in originale."
+valutazione:
+  consenso:
+    - {testo: "Moro fu rapito e ucciso dalle Brigate rosse, un gruppo italiano nato da una storia italiana.", fonti: [clementi, satta78, processi]}
+    - {testo: "Le ricerche ebbero ritardi, omissioni e lacune gravi. Lo ha scritto anche la commissione parlamentare chiusa nel 2017.", fonti: [fioroni]}
+    - {testo: "Le lettere dalla prigione sono di Moro.", fonti: [gotor, lettere]}
+  contesi:
+    - {testo: "Se le Br furono aiutate, infiltrate o lasciate fare. La commissione del 2017 indica versioni concordate e presenze mai chiarite. Clementi e Satta ritengono che le prove di una regia esterna manchino.", fonti: [fioroni, clementi, satta78]}
+    - {testo: "Il ruolo della P2. Molti responsabili dei servizi in quei giorni erano iscritti alla loggia. Che abbiano voluto la morte di Moro non è provato.", fonti: [anselmi78, gotor]}
+    - {testo: "Se trattare lo avrebbe salvato.", fonti: [fermezza, gotor]}
+  miti:
+    - {mito: "Le lettere non erano sue, era drogato o impazzito.", realta: "Fu la versione di molti nel 1978. Lo studio dei testi mostra il suo stile e ragionamenti lucidi, con i limiti della prigionia.", fonti: [gotor]}
+    - {mito: "Tutta la sinistra stava con i terroristi.", realta: "Sindacati e PCI li combatterono e ne furono colpiti. Una parte della sinistra estrema fu ambigua o simpatizzò.", fonti: [rossa, ginsborg78]}
+    - {mito: "L’Italia vinse il terrorismo senza violare i diritti.", realta: "La democrazia resse, ma una corte ha riconosciuto le torture, e molti aspettarono anni in carcere un processo.", fonti: [tortura, aprile]}
+certezza: {livello: medio, motivazione: "Autori e vittime sono accertati da più processi. Discussi restano gli aiuti esterni, le omissioni e parte delle carte di Moro."}
+conseguenze:
+  breve:
+    - {testo: "La collaborazione tra DC e PCI finì nel gennaio 1979.", fonti: [ginsborg78]}
+    - {testo: "Tra il 1978 e il 1982 si ebbero il massimo degli omicidi e poi il crollo delle Br, anche grazie a chi collaborò.", fonti: [zavoli, leggi78]}
+  lungo:
+    - {testo: "Nel 1990, dietro una parete a Milano, si trovarono altre carte di Moro, con accenni alla rete segreta poi chiamata Gladio.", fonti: [gotor]}
+    - {testo: "Piccoli gruppi ripresero il nome e uccisero ancora, come i giuristi D’Antona nel 1999 e Biagi nel 2002.", fonti: [zavoli]}
+    - {testo: "Alcuni familiari ed ex terroristi hanno scelto di incontrarsi. Agnese Moro ne è una voce.", fonti: [incontro, ricci]}
+lettura:
+  testo:
+    - "Le Brigate rosse partirono da ingiustizie vere e ne commisero una più grande: decidere che la vita di un altro fosse un messaggio. Il dolore per le stragi impunite spiega la rabbia di molti giovani, che però in grandissima parte non sparò. Chi sparò scelse."
+    - "Anche lo Stato scelse. Si può pensare che non dovesse trattare e insieme chiedergli perché cercò così male, perché chiamò pazzo un uomo che implorava, perché qualcuno torturò in suo nome. Nessuna di queste domande toglie un grammo di colpa agli assassini. Cinque uomini furono colpiti a morte in via Fani in pochi minuti, uno fu ucciso dopo cinquantacinque giorni. Erano sei, e meritano lo stesso posto."
+  fonti: [clementi, fioroni, lettere, tortura, ricci]
+collegati:
+  - {id: stragi-italia, nota: "Le bombe neofasciste e i depistaggi degli stessi anni."}
+  - {id: dopoguerra-italiano, nota: "La Resistenza che i brigatisti dicevano di continuare."}
+  - {id: sessantotto, nota: "Il movimento da cui alcuni uscirono con le armi."}
+  - {id: cile-1973, nota: "Il golpe che ispirò il compromesso storico."}
+  - {id: guerra-fredda, nota: "I due blocchi che non volevano eccezioni."}
+fonti:
+  - {id: lettere, tipo: primaria, citazione: "Aldo Moro, Lettere dalla prigionia, a cura di M. Gotor, 2008"}
+  - {id: comunicati, tipo: primaria, citazione: "Brigate rosse, comunicati durante il sequestro Moro, marzo-maggio 1978, archivio MeMo78"}
+  - {id: paolovi, tipo: primaria, citazione: "Paolo VI, lettera alle Brigate rosse, 21 aprile 1978"}
+  - {id: moretti, tipo: primaria, citazione: "M. Moretti, C. Mosca e R. Rossanda, Brigate rosse. Una storia italiana, 1994", nota: "Il racconto del capo del sequestro, da leggere con cautela."}
+  - {id: ricci, tipo: primaria, citazione: "Giovanni Ricci, interviste sul padre Domenico, 2021-2023"}
+  - {id: sciascia, tipo: primaria, citazione: "L. Sciascia, L’affaire Moro, 1978"}
+  - {id: fioroni, tipo: secondaria, citazione: "Commissione parlamentare d’inchiesta su Aldo Moro, terza relazione, 6 dicembre 2017"}
+  - {id: anselmi78, tipo: secondaria, citazione: "Commissione parlamentare d’inchiesta sulla loggia P2, relazione Anselmi, 1984"}
+  - {id: gotor, tipo: secondaria, citazione: "M. Gotor, Il memoriale della Repubblica, 2011", nota: "Storico e per un periodo senatore di centrosinistra."}
+  - {id: clementi, tipo: secondaria, citazione: "M. Clementi, Storia delle Brigate rosse, 2007"}
+  - {id: satta78, tipo: secondaria, citazione: "V. Satta, Odissea nel caso Moro, 2003"}
+  - {id: zavoli, tipo: secondaria, citazione: "S. Zavoli, La notte della Repubblica, 1992, e conteggi successivi delle vittime"}
+  - {id: processi, tipo: secondaria, citazione: "Cronache dei processi Moro, 1982-1988"}
+  - {id: rossa, tipo: secondaria, citazione: "G. Fasanella e S. Rossa, Guido Rossa, mio padre, 2006"}
+  - {id: fermezza, tipo: secondaria, citazione: "Cronaca del sequestro Moro e dibattito tra fermezza e trattativa, stampa e studi, 1978-2020"}
+  - {id: tortura, tipo: secondaria, citazione: "Questione giustizia e Il Post, sulle torture agli arrestati e la revisione del processo Triaca, 2013-2022"}
+  - {id: aprile, tipo: secondaria, citazione: "Il Post, Gli arresti del 7 aprile, 40 anni fa, 2019"}
+  - {id: leggi78, tipo: secondaria, citazione: "ANSA, Le leggi antiterrorismo e il fermo preventivo negli anni 70, 2026"}
+  - {id: pieczenik, tipo: secondaria, citazione: "Stampa italiana, sulle dichiarazioni di Steve Pieczenik e la richiesta della procura generale di Roma, 2006-2014"}
+  - {id: incontro, tipo: secondaria, citazione: "G. Bertagna, A. Ceretti e C. Mazzucato, Il libro dell’incontro, 2015"}
+  - {id: ginsborg78, tipo: secondaria, citazione: "P. Ginsborg, Storia d’Italia dal dopoguerra a oggi, 1989"}

@@ -1,0 +1,207 @@
+id: dopoguerra-italiano
+titolo: "Il dopoguerra italiano: amnistia, ex fascisti e soldi stranieri"
+inizio: 1945
+fine: 1950
+dataTesto: "1945-1950"
+periodoLocale: "Nascita della Repubblica Italiana"
+luoghi:
+  - {nome: "Roma", lat: 41.9, lon: 12.5}
+  - {nome: "Portella della Ginestra", lat: 37.98, lon: 13.26}
+  - {nome: "Modena", lat: 44.65, lon: 10.93}
+  - {nome: "Pola", lat: 44.87, lon: 13.85}
+aree: [europa]
+temi: [diritti, economia]
+inBreve: "Finita la guerra, l’Italia vuole ricominciare. Un’amnistia libera migliaia di fascisti, compresi torturatori. Nessun italiano accusato di crimini di guerra viene consegnato ai paesi occupati. I servizi americani ingaggiano ex nemici contro i comunisti. Nel 1948 il paese vota mentre Washington e Mosca finanziano i rispettivi amici. Contadini e operai che protestano vengono uccisi. Molto di questo resta fuori dai libri di scuola."
+antefatti:
+  - {quando: "1922-1943", testo: "Il fascismo governa per vent’anni e forma magistrati, prefetti e poliziotti. Occupa Etiopia, Albania, Grecia e parte della Jugoslavia, con deportazioni e stragi.", fonti: [pavone, crimini], evento: fascismo}
+  - {quando: "1943-1945", testo: "L’Italia si arrende agli Alleati. Nel Nord occupato dai tedeschi la Repubblica sociale combatte i partigiani. È guerra di liberazione e anche guerra civile.", fonti: [pavone, dondi], evento: seconda-guerra}
+  - {quando: "autunno 1944", testo: "Prima ancora della resa, fascisti di Salò come Pino Romualdi hanno contatti con i servizi americani dell’OSS.", fonti: [parlato]}
+  - {quando: "1945-1947", testo: "Gli alleati contro Hitler diventano rivali. L’Italia sta nel campo occidentale e ha il partito comunista più forte di quel campo.", fonti: [ginsborg], evento: guerra-fredda}
+fatti:
+  - {testo: "Dopo la Liberazione furono uccise circa diecimila persone, fascisti veri o presunti e anche estranei. Il ministero dell’Interno ne contò 9.364 tra morti e scomparsi.", fonti: [dondi]}
+  - {testo: "Nel maggio 1945 James Angleton, dei servizi americani, portò da Milano a Roma Junio Valerio Borghese, capo della Decima Mas, sottraendolo ai partigiani. Fu poi consegnato agli italiani e condannato per collaborazionismo.", fonti: [borghese]}
+  - {testo: "In autunno venti sabotatori della Decima furono messi in una lista degli Alleati a Venezia, cinque dei quali destinati agli Stati Uniti. Un messaggio del 16 ottobre 1945 li metteva al riparo dalle accuse.", fonti: [romano]}
+  - {testo: "Il 22 giugno 1946 fu varata l’amnistia preparata da Togliatti, ministro della Giustizia e capo comunista. Escludeva le sevizie «particolarmente efferate». La Cassazione lesse quelle parole in modo da liberare molti torturatori. Uscirono circa diecimila fascisti secondo Franzinelli, altri conteggi sono più bassi.", fonti: [decreto, franzinelli]}
+  - {testo: "La commissione dell’ONU sui crimini di guerra elencò 729 italiani chiesti dalla Jugoslavia e 111 dalla Grecia. L’Etiopia chiese Badoglio e Graziani. Nessuno fu consegnato.", fonti: [crimini]}
+  - {testo: "Dall’Istria, da Fiume e dalla Dalmazia, passate alla Jugoslavia, partirono in circa quindici anni almeno 250.000 persone, quasi tutte italiane. Tra il 1943 e il 1945 vi erano stati uccisi da 3.000 a 5.000 italiani.", fonti: [pupo]}
+  - {testo: "Il 26 dicembre 1946 reduci di Salò fondarono a Roma il Movimento sociale italiano.", fonti: [parlato, msi]}
+  - {testo: "Il primo maggio 1947, a Portella della Ginestra, la banda di Salvatore Giuliano sparò sui contadini in festa. I morti furono undici, i feriti ventisette. Dieci giorni prima la sinistra aveva vinto le elezioni siciliane.", fonti: [viterbo, santino]}
+  - {testo: "Nello stesso mese De Gasperi chiuse il governo con comunisti e socialisti. Il 18 aprile 1948 la Democrazia cristiana ottenne il 48,5 per cento, il Fronte popolare il 31.", fonti: [costituente, voto48]}
+  - {testo: "La CIA ammise di avere dato circa un milione di dollari ai partiti di centro. Washington avvertì che gli aiuti sarebbero finiti se avesse vinto la sinistra. Nel dicembre 1947 il comunista Secchia chiese a Stalin 600.000 dollari, e Stalin acconsentì.", fonti: [cia48, stalin47]}
+  - {testo: "Il 14 luglio 1948 uno studente di destra sparò a Togliatti e lo ferì. Seguirono scioperi e scontri, con 16 morti secondo il governo e una trentina secondo altri. Togliatti invitò alla calma.", fonti: [togliatti48]}
+  - {testo: "Il 9 gennaio 1950 a Modena la polizia uccise sei operai che protestavano contro i licenziamenti. Una fonte sindacale conta 62 lavoratori uccisi tra il 1948 e la metà del 1950.", fonti: [modena]}
+potere:
+  rapporto: "Un paese sconfitto, affamato, occupato fino al 1947 dagli Alleati, dai cui aiuti dipendeva il pane. All’interno, proprietari, polizia e Chiesa contro braccianti e operai, ma anche un partito comunista di milioni di iscritti legato a Mosca."
+  giustificazione: "L’amnistia fu spiegata con la pace tra italiani. L’uso di ex fascisti, i fondi segreti e gli spari in piazza con il pericolo di una rivoluzione comunista."
+  riscontro: "Il timore non era inventato: nel febbraio 1948 a Praga i comunisti presero tutto il potere, e una parte dei partigiani teneva nascoste le armi. Ma i vertici del PCI, d’accordo con Mosca, non prepararono un’insurrezione. E i contadini uccisi chiedevano terra incolta, non la rivoluzione."
+  fonti: [ginsborg, zaslavsky, modena]
+bilancio:
+  vantaggio: "La Democrazia cristiana, che governò per oltre quarant’anni. I funzionari del regime rimasti al loro posto. Gli Stati Uniti, che ebbero un alleato sicuro."
+  danno: "I torturati che videro liberi i loro torturatori. I popoli occupati, senza giustizia. I contadini siciliani. Gli esuli istriani, che pagarono con la casa una guerra voluta dal fascismo."
+  prevale: "Il campo occidentale e moderato. La Costituzione, scritta insieme anche dagli sconfitti del 1948, prevale più lentamente: molte sue parti aspettarono decenni."
+  fonti: [ginsborg, pavone, crimini, pupo]
+prospettive:
+  - parte: "De Gasperi e la Democrazia cristiana"
+    ruolo: vincitore
+    sintesi: "Vi è in Italia un quarto partito, che può non avere molti elettori, ma che è capace di paralizzare e di rendere vano ogni nostro sforzo."
+    frase: attribuita
+    verificaFrase: "https://le-citazioni.it/frasi/203275-alcide-de-gasperi-vi-e-in-italia-un-quarto-partito-che-puo-non-aver/"
+    racconto: "Il quarto partito erano i padroni del denaro. De Gasperi lo avrebbe detto ai ministri nella primavera del 1947: senza industriali e banche non si governa. Era un antifascista che aveva conosciuto il carcere. Temeva una dittatura comunista e aveva bisogno del grano americano."
+    voce: diretta
+    motivi:
+      obiettivi: "Ricostruire, restare in Occidente, tenere insieme i cattolici."
+      timori: "Una nuova Praga, la fame, il crollo della lira."
+      convinzioni: "La libertà si salva solo con gli aiuti americani."
+    fonti: [costituente, ginsborg]
+  - parte: "Togliatti e il Partito comunista"
+    ruolo: sconfitto
+    sintesi: "Riconciliazione e pacificazione di tutti i buoni italiani."
+    frase: attribuita
+    racconto: "Così le fonti riportano lo scopo dichiarato dell’amnistia. Togliatti voleva un partito di massa, accettato da tutti, anche dai giovani cresciuti sotto il regime. Molti partigiani si sentirono traditi. Il partito difese operai e contadini in Italia e tacque sui delitti di Stalin, di cui prendeva il denaro."
+    voce: diretta
+    motivi:
+      obiettivi: "Entrare nello Stato e cambiarlo senza un’altra guerra."
+      timori: "La sorte dei comunisti greci, schiacciati con l’aiuto inglese e americano."
+      convinzioni: "L’Unione Sovietica è dalla parte giusta."
+    lente: "Per decenni il partito parlò poco della paternità dell’amnistia e dei finanziamenti sovietici."
+    fonti: [decreto, franzinelli, zaslavsky, stalin47]
+  - parte: "Reduci di Salò e fondatori del MSI"
+    ruolo: sconfitto
+    sintesi: "Non rinnegare, non restaurare."
+    frase: citazione
+    verificaFrase: "https://it.wikipedia.org/wiki/Movimento_Sociale_Italiano"
+    racconto: "È il motto di Augusto De Marsanich. Si sentivano esclusi e ricordavano i compagni uccisi dopo la resa. Offrirono agli americani la loro esperienza contro i comunisti, in cambio di protezione. Raramente parlarono delle deportazioni di ebrei e delle torture compiute dalla loro parte."
+    voce: diretta
+    motivi:
+      obiettivi: "Uscire dal carcere, tornare in politica."
+      timori: "Le vendette, il comunismo."
+      convinzioni: "Abbiamo difeso l’onore della nazione."
+    fonti: [msi, parlato, romano]
+  - parte: "Stati Uniti"
+    ruolo: terzo
+    sintesi: "Avevamo sacchi di denaro che consegnavamo a politici scelti."
+    frase: citazione
+    verificaFrase: "https://en.wikipedia.org/wiki/CIA_activities_in_Italy"
+    racconto: "Lo raccontò Mark Wyatt, agente della CIA in Italia, dopo la guerra fredda. Il denaro serviva per manifesti e spese elettorali. Gli americani avevano combattuto e sfamato il paese. Decisero anche che un certo risultato del voto non era accettabile."
+    voce: diretta
+    motivi:
+      obiettivi: "Tenere l’Italia e il Mediterraneo fuori dall’orbita sovietica."
+      timori: "Che i comunisti vincessero con il voto."
+      convinzioni: "Contro Mosca ogni alleato è utile."
+    fonti: [cia48, borghese]
+  - parte: "Unione Sovietica"
+    ruolo: terzo
+    sintesi: "Aiutiamo i compagni italiani, ma senza una guerra con l’America."
+    frase: sintesi
+    racconto: "Stalin considerava l’Italia parte dell’altro campo. Finanziò il partito e ne guidò la politica estera, ma sconsigliò l’insurrezione. Nei paesi che controllava, intanto, le elezioni libere finivano."
+    voce: altrui
+    motivi:
+      obiettivi: "Un partito amico, forte e obbediente."
+      timori: "Una guerra troppo presto."
+      convinzioni: "Le zone d’influenza si rispettano."
+    fonti: [zaslavsky, stalin47]
+  - parte: "Contadini di Portella e operai uccisi"
+    ruolo: vittima
+    sintesi: "Quando spararono mi nascosi in una buca."
+    frase: citazione
+    verificaFrase: "https://www.palermotoday.it/cronaca/strage-portella-ginestra-sopravvissuto-serafino-petta.html"
+    racconto: "Serafino Petta aveva sedici anni. Prese i primi colpi per i petardi della festa. Poi cercò suo padre tra i corpi. Per tutta la vita ha detto che a sparare fu la banda, ma che ad armarla furono mafia, politici e grandi proprietari."
+    voce: diretta
+    motivi:
+      obiettivi: "La terra incolta, il lavoro, un primo maggio in pace."
+      timori: "I campieri, la mafia, i licenziamenti."
+      convinzioni: "La Repubblica è anche nostra."
+    fonti: [petta, santino, modena]
+  - parte: "Partigiane, partigiani e perseguitati"
+    ruolo: vittima
+    sintesi: "Incontriamo per strada chi ci ha torturati, e la legge dice che non fu abbastanza."
+    frase: sintesi
+    racconto: "Le violenze sulle partigiane furono spesso ridotte dai giudici a offese all’onore. Nei paesi del Veneto vittime e carnefici tornarono a vivere vicini. Gaetano Azzariti, che aveva presieduto il tribunale della razza, divenne nel 1957 presidente della Corte costituzionale."
+    voce: diretta
+    motivi:
+      obiettivi: "Giustizia, non vendetta."
+      timori: "Che tutto fosse stato inutile."
+      convinzioni: "Senza giudizio non c’è pace."
+    fonti: [residori, franzinelli, epurazione]
+  - parte: "Popoli occupati dall’Italia"
+    ruolo: vittima
+    sintesi: "Conosciamo i nomi e li abbiamo consegnati. Nessuno è stato processato."
+    frase: sintesi
+    racconto: "Jugoslavi, greci, albanesi ed etiopi presentarono elenchi e prove. Il governo italiano promise di giudicare in patria e non lo fece. Londra e Washington lasciarono cadere le richieste. Così nacque il mito degli italiani brava gente."
+    voce: diretta
+    motivi:
+      obiettivi: "Processi come a Norimberga."
+      timori: "L’oblio."
+      convinzioni: "Un crimine italiano vale quanto uno tedesco."
+    fonti: [crimini]
+  - parte: "Esuli istriani e famiglie degli uccisi dopo la Liberazione"
+    ruolo: vittima
+    sintesi: "Il nostro dolore era scomodo per tutti, e ci chiesero di tacere."
+    frase: sintesi
+    racconto: "Gli esuli trovarono campi profughi e a volte insulti: chi fuggiva da Tito era creduto fascista. Anche tra gli uccisi dell’estate 1945 c’erano innocenti e vittime di rancori privati. I crimini italiani contro gli slavi spiegano una parte dell’odio, non rendono giusto uccidere o cacciare chi non aveva colpe."
+    voce: diretta
+    motivi:
+      obiettivi: "Una casa, una tomba, un riconoscimento."
+      timori: "La polizia jugoslava, il silenzio italiano."
+      convinzioni: "Abbiamo pagato noi per tutti."
+    fonti: [pupo, dondi]
+intreccio: "Quasi tutti i potenti avevano un motivo per dimenticare. I moderati avevano bisogno dei funzionari del regime, i comunisti dei voti dei suoi ex sostenitori, gli Alleati di spie esperte. Processare i crimini italiani all’estero avrebbe indebolito la richiesta di avere colpevoli tedeschi. Il conto del silenzio andò a chi non sedeva al tavolo."
+vociMancanti: "Le donne violentate dai soldati di ogni esercito, che spesso non denunciarono. Le vittime etiopi e libiche, quasi mai ascoltate in Italia. I contadini analfabeti del Sud. Le carte dei servizi e della mafia su Portella, incomplete o scomparse."
+valutazione:
+  consenso:
+    - {testo: "L’epurazione fallì in gran parte e molti funzionari fascisti continuarono la carriera nella Repubblica.", fonti: [pavone, epurazione]}
+    - {testo: "Neofascisti e servizi americani ebbero contatti e interessi comuni contro i comunisti già dal 1944-1946.", fonti: [parlato, romano]}
+    - {testo: "Nel 1948 tutti e due i blocchi finanziarono i loro alleati italiani.", fonti: [cia48, stalin47]}
+  contesi:
+    - {testo: "Se gli americani abbiano fatto nascere il MSI. I contatti sono documentati. La testimonianza di Giulio Caradonna sui finanziamenti è giudicata con scetticismo dallo stesso Parlato. Altri studiosi danno più peso al Vaticano.", fonti: [parlato, dondi06]}
+    - {testo: "Chi volle Portella. I processi condannarono solo la banda. I giudici respinsero le accuse ai politici, perché il bandito Pisciotta cambiò versione nove volte. Molti storici e familiari credono a mandanti mai trovati.", fonti: [viterbo, santino]}
+    - {testo: "Quanto pesarono i soldi stranieri sul voto del 1948. La distanza fu grande, e contarono anche la Chiesa, Praga e gli aiuti.", fonti: [ginsborg, voto48]}
+  miti:
+    - {mito: "L’Italia ha fatto i conti con il fascismo.", realta: "Li fece in piccola parte. Vi furono processi e condanne, poi amnistia, sentenze benevole e nessuna estradizione.", fonti: [franzinelli, crimini]}
+    - {mito: "I partigiani uccisero centinaia di migliaia di persone dopo la guerra.", realta: "La cifra di 300.000 è propaganda. Gli studi e il ministero indicano circa diecimila uccisi, che restano molti.", fonti: [dondi]}
+certezza: {livello: medio, motivazione: "Leggi, voti e sentenze sono certi. I conteggi delle vittime variano, e sui finanziamenti segreti e sui mandanti di Portella le carte sono incomplete."}
+conseguenze:
+  breve:
+    - {testo: "L’Italia entrò nella NATO nel 1949 e ricevette gli aiuti del piano Marshall. I comunisti restarono fuori dal governo nazionale per decenni.", fonti: [ginsborg]}
+    - {testo: "La riforma agraria del 1950 distribuì una parte delle terre per cui i contadini erano morti.", fonti: [ginsborg]}
+  lungo:
+    - {testo: "Uomini dei servizi e neofascisti di quegli anni, a cominciare da Borghese, tornarono nella storia dei tentati golpe.", fonti: [borghese, golpe]}
+    - {testo: "I crimini italiani in Africa e nei Balcani restano poco conosciuti in Italia.", fonti: [crimini]}
+lettura:
+  testo:
+    - "Chiudere una guerra civile è difficile, e nessuno dei governanti del 1946 aveva scelte pulite. Un’amnistia può essere saggia se dice prima la verità. Quella italiana saltò questo passaggio: liberò i colpevoli senza raccontare che cosa avevano fatto, e chiese alle vittime di essere loro a portare il peso della pace."
+    - "Le paure erano vere da ogni parte, dei comunisti a Praga come dei fascisti a Roma. Ma i sacchi di denaro, da qualunque capitale venissero, trattavano gli italiani come una posta in gioco. E chi pagò con la vita, a Portella, a Modena, sulle doline del Carso o in un villaggio greco, non aveva deciso nulla."
+  fonti: [franzinelli, cia48, stalin47, pupo, santino, crimini]
+collegati:
+  - {id: fascismo, nota: "Il regime con cui si evitò di fare i conti."}
+  - {id: seconda-guerra, nota: "La guerra da cui l’Italia usciva sconfitta e divisa."}
+  - {id: libia-balcani, nota: "I crimini per cui nessuno fu consegnato."}
+  - {id: etiopia-1935, nota: "L’occupazione di cui l’Etiopia chiese giustizia."}
+  - {id: guerra-fredda, nota: "Lo scontro che decise chi era utile."}
+  - {id: stragi-italia, nota: "Che cosa divennero alcuni di quei legami."}
+fonti:
+  - {id: decreto, tipo: primaria, citazione: "Decreto presidenziale 22 giugno 1946, n. 4, con relazione del ministro, Gazzetta Ufficiale n. 137"}
+  - {id: costituente, tipo: primaria, citazione: "Assemblea costituente, resoconti delle sedute, febbraio-ottobre 1947"}
+  - {id: stalin47, tipo: primaria, citazione: "Verbale del colloquio tra Stalin e Pietro Secchia, dicembre 1947, archivi di Mosca", nota: "Letto attraverso la stampa italiana. La consegna effettiva della somma non è documentata nelle fonti consultate."}
+  - {id: cia48, tipo: primaria, citazione: "F. Mark Wyatt, testimonianza sulle elezioni italiane del 1948, e ammissioni della CIA", nota: "Lette attraverso riassunti. Altre stime sono molto più alte."}
+  - {id: viterbo, tipo: primaria, citazione: "Corte d’assise di Viterbo, sentenza sulla strage di Portella della Ginestra, 3 maggio 1952"}
+  - {id: petta, tipo: primaria, citazione: "Serafino Petta, interviste a PalermoToday e Giornale di Sicilia, 2017-2020"}
+  - {id: voto48, tipo: secondaria, citazione: "Archivio Luce, 18 aprile 1948. Le prime elezioni politiche in Italia"}
+  - {id: franzinelli, tipo: secondaria, citazione: "M. Franzinelli, L’amnistia Togliatti, 2006"}
+  - {id: pavone, tipo: secondaria, citazione: "C. Pavone, Alle origini della Repubblica, 1995"}
+  - {id: epurazione, tipo: secondaria, citazione: "A. Meniconi e G. Neppi Modona (a cura di), L’epurazione mancata, 2022"}
+  - {id: dondi, tipo: secondaria, citazione: "M. Dondi, La lunga liberazione, 1999"}
+  - {id: dondi06, tipo: secondaria, citazione: "M. Dondi, recensione a Fascisti senza Mussolini, Storicamente"}
+  - {id: parlato, tipo: secondaria, citazione: "G. Parlato, Fascisti senza Mussolini, 2006", nota: "Storico vicino alla cultura di destra, si basa su archivi americani e italiani."}
+  - {id: msi, tipo: secondaria, citazione: "Treccani, Movimento sociale italiano"}
+  - {id: borghese, tipo: secondaria, citazione: "Treccani, Dizionario biografico, Junio Valerio Borghese"}
+  - {id: romano, tipo: secondaria, citazione: "F. Romanò, Quando gli USA arruolavano la Decima Mas", nota: "Pagina di un autore privato che cita documenti americani desecretati, da noi non visti."}
+  - {id: crimini, tipo: secondaria, citazione: "F. Focardi e L. Klinkhammer, La questione dei criminali di guerra italiani, Contemporanea, 2001"}
+  - {id: pupo, tipo: secondaria, citazione: "R. Pupo, Il lungo esodo, 2005, e studi successivi sulle vittime"}
+  - {id: santino, tipo: secondaria, citazione: "U. Santino, La strage di Portella della Ginestra, 2012", nota: "Fondatore del Centro Impastato, impegnato contro la mafia."}
+  - {id: togliatti48, tipo: secondaria, citazione: "Il Post, L’attentato a Togliatti e quello che venne dopo, 2023"}
+  - {id: modena, tipo: secondaria, citazione: "Il Deposito e Strisciarossa, sull’eccidio di Modena del 9 gennaio 1950", nota: "Fonti vicine al movimento operaio. Il totale di 62 uccisi è di parte e non verificato."}
+  - {id: residori, tipo: secondaria, citazione: "S. Residori, Vittime e carnefici. Donne e violenza a Valdagno 1943-45, Istrevi"}
+  - {id: zaslavsky, tipo: secondaria, citazione: "E. Aga Rossi e V. Zaslavsky, Togliatti e Stalin, 2007"}
+  - {id: ginsborg, tipo: secondaria, citazione: "P. Ginsborg, Storia d’Italia dal dopoguerra a oggi, 1989"}
+  - {id: golpe, tipo: secondaria, citazione: "Il Post, Il golpe Borghese non poteva riuscire, 2020"}

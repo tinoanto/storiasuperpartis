@@ -121,6 +121,7 @@ collegati:
   - {id: nazismo, nota: "Il regime che lo prese a modello e poi lo trascinò."}
   - {id: etiopia-1935, nota: "La guerra coloniale del regime."}
   - {id: guerra-spagna, nota: "L’intervento in Spagna."}
+  - {id: dopoguerra-italiano, nota: "I conti rimasti aperti dopo la guerra."}
 fonti:
   - {id: matteotti, tipo: primaria, citazione: "Giacomo Matteotti, Un anno di dominazione fascista, 1924, e discorso alla Camera, 30 maggio 1924", nota: "Vittima del regime."}
   - {id: mussolini, tipo: primaria, citazione: "Benito Mussolini, discorsi, 28 ottobre 1925, 3 gennaio 1925 e 10 giugno 1940", nota: "Il responsabile."}

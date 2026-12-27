@@ -116,6 +116,7 @@ collegati:
   - {id: circassi, nota: "Altri profughi musulmani, cinquant’anni prima."}
   - {id: cause-grande-guerra, nota: "La crisi che portò al 1914."}
   - {id: greco-turca, nota: "Le espulsioni che continuarono."}
+  - {id: dopoguerra-italiano, nota: "I responsabili che nessuno consegnò."}
 fonti:
   - {id: ultimatum, tipo: primaria, citazione: "Ultimatum italiano all’impero ottomano, 26-28 settembre 1911"}
   - {id: pascoli, tipo: primaria, citazione: "Giovanni Pascoli, La grande proletaria si è mossa, 26 novembre 1911"}
